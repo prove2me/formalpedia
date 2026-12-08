@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_cc.Thm_PositivityTheory_PfSWUS_SwSpanR_evX_lz
 -- name    : PositivityTheory.PfSWUS.SwSpanR.evX_lz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:50:01.64894+00:00
 -- url     : https://prove2.me/theorems/a1cc90e3-e4c6-530e-bb48-5ffe6f264a0d

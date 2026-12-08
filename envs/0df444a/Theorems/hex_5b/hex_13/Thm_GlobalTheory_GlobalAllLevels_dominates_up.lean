@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_13.Thm_GlobalTheory_GlobalAllLevels_dominates_up
 -- name    : GlobalTheory.GlobalAllLevels.dominates_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:05:26.518477+00:00
 -- url     : https://prove2.me/theorems/5b136a93-c500-5ac1-b8d4-60a099df5cd2

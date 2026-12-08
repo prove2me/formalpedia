@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_69.Thm_Formalism_L2_Col_mem_localization_stepLattice_iff
 -- name    : Formalism.L2.Col.mem_localization_stepLattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:42:46.940207+00:00
 -- url     : https://prove2.me/theorems/476935cb-84bf-5c5f-af8f-d5ee9fd386cc

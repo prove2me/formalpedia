@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_2e.Thm_Formalism_L2_Col_twPrX_le_Q
 -- name    : Formalism.L2.Col.twPrX_le_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:45:18.136546+00:00
 -- url     : https://prove2.me/theorems/f82e8aaf-8081-5f19-b666-bf329db9c1be

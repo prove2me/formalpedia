@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ab.Thm_GlobalTheory_RowLevel_Std_std_isolate
 -- name    : GlobalTheory.RowLevel.Std.std_isolate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:07:06.767614+00:00
 -- url     : https://prove2.me/theorems/43ab818d-4d2c-5cc1-a425-eac82dec0e61

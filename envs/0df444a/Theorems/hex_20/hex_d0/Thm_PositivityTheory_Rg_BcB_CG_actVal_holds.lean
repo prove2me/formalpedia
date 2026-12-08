@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d0.Thm_PositivityTheory_Rg_BcB_CG_actVal_holds
 -- name    : PositivityTheory.Rg.BcB.CG.actVal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:24:14.729194+00:00
 -- url     : https://prove2.me/theorems/20d0e9e6-aa1d-543d-b38a-4aa3b68ca863

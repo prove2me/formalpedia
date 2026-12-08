@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_62.Thm_PositivityTheory_AdelicQuotientData_fundamental_domain_of
 -- name    : PositivityTheory.AdelicQuotientData.fundamental_domain_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:43:24.961369+00:00
 -- url     : https://prove2.me/theorems/3f627816-dd34-5aa1-b4de-b111a4b868f1

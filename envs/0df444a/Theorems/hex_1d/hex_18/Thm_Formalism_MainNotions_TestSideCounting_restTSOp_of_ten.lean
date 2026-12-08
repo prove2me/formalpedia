@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_18.Thm_Formalism_MainNotions_TestSideCounting_restTSOp_of_ten
 -- name    : Formalism.MainNotions.TestSideCounting.restTSOp_of_ten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:10:38.995178+00:00
 -- url     : https://prove2.me/theorems/1d1866b1-fa77-5108-80cc-de3366d982da

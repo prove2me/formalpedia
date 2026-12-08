@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_31.Thm_P2M_GlobalTheory_CompanionTheory_ThTw_halfTr_add___fcdeff1e084c
 -- name    : P2M_GlobalTheory_CompanionTheory_ThTw_halfTr_add___fcdeff1e084c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:45:38.882961+00:00
 -- url     : https://prove2.me/theorems/923150dd-f523-5f41-bd7d-8212d2c95f6f

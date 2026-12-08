@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b2.Thm_PositivityTheory_Rg_Rs_StrStepD_match_right
 -- name    : PositivityTheory.Rg.Rs.StrStepD.match_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:28:19.600402+00:00
 -- url     : https://prove2.me/theorems/bfb23d8b-e78f-5b17-bede-0a1624686eb7

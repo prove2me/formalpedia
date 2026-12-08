@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_22.Thm_GlobalTheory_BumpMixLevel_exists_level_pair
 -- name    : GlobalTheory.BumpMixLevel.exists_level_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:47:09.961054+00:00
 -- url     : https://prove2.me/theorems/e722583d-a110-5dad-a460-848f87ba91d9

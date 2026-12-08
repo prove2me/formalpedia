@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_3f.Thm_GlobalTheory_CompanionTheory_ThetaCoefND_inner_invPt
 -- name    : GlobalTheory.CompanionTheory.ThetaCoefND.inner_invPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:04:41.52712+00:00
 -- url     : https://prove2.me/theorems/b23f0db4-3a4b-5069-bf24-b8d1e89bce1d

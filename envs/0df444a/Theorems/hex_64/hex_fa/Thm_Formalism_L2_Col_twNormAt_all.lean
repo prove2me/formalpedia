@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_fa.Thm_Formalism_L2_Col_twNormAt_all
 -- name    : Formalism.L2.Col.twNormAt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:44:52.731935+00:00
 -- url     : https://prove2.me/theorems/64fa5136-203a-5f91-a454-bd274bc0c903

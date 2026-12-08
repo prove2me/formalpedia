@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_dc.Thm_GDPRDataMarkets_Rights_eq2_personalized_price
 -- name    : GDPRDataMarkets.Rights.eq2_personalized_price
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T22:58:49.053053+00:00
 -- url     : https://prove2.me/theorems/dbdc07ab-b6d3-4577-a522-ea102f56443a

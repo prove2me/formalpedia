@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_63.Thm_GlobalTheory_CompanionTheory_MM_RealId_block_matrix_map
 -- name    : GlobalTheory.CompanionTheory.MM.RealId.block_matrix_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:03:52.556812+00:00
 -- url     : https://prove2.me/theorems/7463a014-e7a0-5bae-a51e-140c792f8ae8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_6f.Thm_PositivityTheory_Rg_Rsw_L_LThCoef_rat_dl
 -- name    : PositivityTheory.Rg.Rsw.L.LThCoef.rat_dl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:49:46.8332+00:00
 -- url     : https://prove2.me/theorems/8c6f9eba-3cae-5dde-94ba-1d7cdfb9570a

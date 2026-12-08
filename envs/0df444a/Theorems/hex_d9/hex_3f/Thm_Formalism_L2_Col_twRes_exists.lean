@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_3f.Thm_Formalism_L2_Col_twRes_exists
 -- name    : Formalism.L2.Col.twRes_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:43:51.920299+00:00
 -- url     : https://prove2.me/theorems/d93f373b-363c-540f-be20-285e3d5bc7df

@@ -45003,11 +45003,11 @@
 {"parent": "GlobalTheory.Published.ParamAboveModel.rhs_eq", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PhiTie.exists_reduced_basis_le_phiCy", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PhiTie.exists_reduced_basis_le_phiCy", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CrudeVal", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PhiTie.exists_reduced_basis_le_phiCy", "child": "GlobalTheory.KuennethOne.loc", "via": ["statement"]}
+{"parent": "GlobalTheory.PhiTie.exists_reduced_basis_le_phiCy", "child": "GlobalTheory.KuennethOne.loc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PhiTie.exists_reduced_basis_le_phiCy", "child": "Development_AbelianVarietyTheory_Definitions_Jets_JetsOnCopiesCompatibleFrames", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PhiTie.exists_reduced_basis_le_phiCy", "child": "GlobalTheory.AmpleLocal.Gen.loc", "via": ["statement"]}
+{"parent": "GlobalTheory.PhiTie.exists_reduced_basis_le_phiCy", "child": "GlobalTheory.AmpleLocal.Gen.loc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PhiTie.exists_reduced_basis_le_phiCy", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_PsiUnitOnAbelianLocusUniformisation", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PhiTie.exists_reduced_basis_le_phiCy", "child": "Formalism.FrobeniusOrbits.DiscrB.rdE", "via": ["statement"]}
+{"parent": "GlobalTheory.PhiTie.exists_reduced_basis_le_phiCy", "child": "Formalism.FrobeniusOrbits.DiscrB.rdE", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PhiTie.exists_reduced_basis_le_phiCy", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_ValuationFormPsiBalancedSymmetricPeriodForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PhiTie.exists_reduced_basis_le_phiCy", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_DegenerationDataAtModelPointOfUniformisation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PhiTie.exists_reduced_basis_le_phiCy", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}

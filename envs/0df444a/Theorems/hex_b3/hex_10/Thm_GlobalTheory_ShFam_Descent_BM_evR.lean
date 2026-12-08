@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_10.Thm_GlobalTheory_ShFam_Descent_BM_evR
 -- name    : GlobalTheory.ShFam.Descent.BM.evR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:50:41.988041+00:00
 -- url     : https://prove2.me/theorems/b31012ee-486f-5d96-a09f-cacbd8b6de66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f6.Thm_GlobalTheory_CompanionTheory_ThTw_adj_B
 -- name    : GlobalTheory.CompanionTheory.ThTw.adj_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:09:58.759696+00:00
 -- url     : https://prove2.me/theorems/76f608aa-d36d-5457-b467-fe67c1739b9b

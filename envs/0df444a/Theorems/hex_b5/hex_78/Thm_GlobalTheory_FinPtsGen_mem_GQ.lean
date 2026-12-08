@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_78.Thm_GlobalTheory_FinPtsGen_mem_GQ
 -- name    : GlobalTheory.FinPtsGen.mem_GQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:42:22.68235+00:00
 -- url     : https://prove2.me/theorems/b5783339-68e9-5f29-8a4e-2628cf53fd63

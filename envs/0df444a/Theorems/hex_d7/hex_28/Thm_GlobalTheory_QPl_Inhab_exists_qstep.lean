@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_28.Thm_GlobalTheory_QPl_Inhab_exists_qstep
 -- name    : GlobalTheory.QPl.Inhab.exists_qstep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:38:53.098829+00:00
 -- url     : https://prove2.me/theorems/d7289dc4-973f-5a41-b3b4-d44f7ff95ec2

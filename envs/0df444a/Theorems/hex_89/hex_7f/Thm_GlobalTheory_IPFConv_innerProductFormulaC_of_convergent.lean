@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_7f.Thm_GlobalTheory_IPFConv_innerProductFormulaC_of_convergent
 -- name    : GlobalTheory.IPFConv.innerProductFormulaC_of_convergent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:42:11.715914+00:00
 -- url     : https://prove2.me/theorems/897f78d0-27bf-50fb-9271-9f690f021d7c

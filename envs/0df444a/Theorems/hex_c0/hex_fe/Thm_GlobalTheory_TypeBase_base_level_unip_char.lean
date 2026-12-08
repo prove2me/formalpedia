@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_fe.Thm_GlobalTheory_TypeBase_base_level_unip_char
 -- name    : GlobalTheory.TypeBase.base_level_unip_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:07:48.462198+00:00
 -- url     : https://prove2.me/theorems/c0feb1a2-679c-5985-be88-8b04208bcc0c

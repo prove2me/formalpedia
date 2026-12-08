@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a0.Thm_GlobalTheory_TypeFrameCover_mulVec_reindex
 -- name    : GlobalTheory.TypeFrameCover.mulVec_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:13:34.551012+00:00
 -- url     : https://prove2.me/theorems/72a0bc7b-7890-520f-a97f-8f4e6d784e06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_1c.Thm_GlobalTheory_T_siegelTorus_tsum_majorant_translatedRationalPoints_le
 -- name    : GlobalTheory.T.siegelTorus_tsum_majorant_translatedRationalPoints_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:24:51.989481+00:00
 -- url     : https://prove2.me/theorems/701ca33a-60ac-5710-a004-52f37ec755c1

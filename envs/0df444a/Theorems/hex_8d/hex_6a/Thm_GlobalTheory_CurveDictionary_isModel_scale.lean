@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6a.Thm_GlobalTheory_CurveDictionary_isModel_scale
 -- name    : GlobalTheory.CurveDictionary.isModel_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:21:19.364956+00:00
 -- url     : https://prove2.me/theorems/8d6a5289-a4fd-5ffe-8a7a-321bee8f102b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9c.Thm_GlobalTheory_FourierRealPart_integral_preimage_eq_zero
 -- name    : GlobalTheory.FourierRealPart.integral_preimage_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:04:54.910663+00:00
 -- url     : https://prove2.me/theorems/b39cb551-3257-510f-afe5-9d608f68dc61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c9.Thm_GlobalTheory_CuspFieldChange_linearIndependent_rulBC
 -- name    : GlobalTheory.CuspFieldChange.linearIndependent_rulBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:12:21.649998+00:00
 -- url     : https://prove2.me/theorems/86c91a13-1e47-5ebf-8ada-95d77b9f2ae0

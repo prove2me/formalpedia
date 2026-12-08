@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_af.Thm_GlobalTheory_ModuliGenus_isTower_id
 -- name    : GlobalTheory.ModuliGenus.isTower_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:12:07.51569+00:00
 -- url     : https://prove2.me/theorems/cbaf3914-e498-5d99-808f-f7dc22d4617a

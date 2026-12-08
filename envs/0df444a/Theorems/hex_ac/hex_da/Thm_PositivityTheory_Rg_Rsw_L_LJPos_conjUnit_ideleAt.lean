@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_da.Thm_PositivityTheory_Rg_Rsw_L_LJPos_conjUnit_ideleAt
 -- name    : PositivityTheory.Rg.Rsw.L.LJPos.conjUnit_ideleAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:14:01.905282+00:00
 -- url     : https://prove2.me/theorems/acda4228-c284-5d12-820c-7feaebbfc519

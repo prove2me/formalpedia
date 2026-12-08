@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_2b.Thm_GlobalTheory_FinPl_KOpen_exists_lift_latV
 -- name    : GlobalTheory.FinPl.KOpen.exists_lift_latV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:58:19.597197+00:00
 -- url     : https://prove2.me/theorems/8d2b9687-ecc7-548d-8d8c-b8f6541dd63f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d6.Thm_GlobalTheory_TorRef_lin_iff_linA
 -- name    : GlobalTheory.TorRef.lin_iff_linA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:18:30.594376+00:00
 -- url     : https://prove2.me/theorems/56d6fda6-2b83-5f8a-b144-4de951c9f006

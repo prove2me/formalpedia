@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_06.Thm_Noba2018_Periodic_observation_measurability
 -- name    : Noba2018.Periodic.observation_measurability
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:48:02.401726+00:00
 -- url     : https://prove2.me/theorems/7e060467-681a-540a-a178-d6e46f7afa37

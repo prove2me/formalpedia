@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_0b.Thm_GlobalTheory_CompanionTheory_ThTw_pr_def
 -- name    : GlobalTheory.CompanionTheory.ThTw.pr_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:47:48.103384+00:00
 -- url     : https://prove2.me/theorems/500b8a13-a480-5672-943d-99f8550040f8

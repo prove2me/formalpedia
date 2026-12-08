@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7a.Thm_GlobalTheory_ShFam_DatOf_lat_fin
 -- name    : GlobalTheory.ShFam.DatOf.lat_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:49:27.94817+00:00
 -- url     : https://prove2.me/theorems/3f7a35f5-e8e3-54b3-93ed-9a8282aca3d2

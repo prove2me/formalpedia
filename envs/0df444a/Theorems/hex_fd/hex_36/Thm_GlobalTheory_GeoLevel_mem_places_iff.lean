@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_36.Thm_GlobalTheory_GeoLevel_mem_places_iff
 -- name    : GlobalTheory.GeoLevel.mem_places_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:05:14.751438+00:00
 -- url     : https://prove2.me/theorems/fd365e89-9f56-553a-bf2e-cdbdbbe1eb7f

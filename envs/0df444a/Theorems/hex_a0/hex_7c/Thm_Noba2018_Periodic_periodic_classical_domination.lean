@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_7c.Thm_Noba2018_Periodic_periodic_classical_domination
 -- name    : Noba2018.Periodic.periodic_classical_domination
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:50:33.807785+00:00
 -- url     : https://prove2.me/theorems/a07c7de6-ce9f-52c3-9869-a05a72058278

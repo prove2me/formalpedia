@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c3.Thm_Formalism_L2_Col_recGLevP_fr
 -- name    : Formalism.L2.Col.recGLevP_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:44:55.87876+00:00
 -- url     : https://prove2.me/theorems/cac3db0d-6eb6-5d0a-b3c0-e0979c462436

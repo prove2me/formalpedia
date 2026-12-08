@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_6f.Thm_GlobalTheory_CompanionTheory_SetCell_w_mem_GF
 -- name    : GlobalTheory.CompanionTheory.SetCell.w_mem_GF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:03:57.006258+00:00
 -- url     : https://prove2.me/theorems/cb6f16f0-7239-5929-8daf-c2b4f75f858a

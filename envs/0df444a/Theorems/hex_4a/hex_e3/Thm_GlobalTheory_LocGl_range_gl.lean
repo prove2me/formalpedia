@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e3.Thm_GlobalTheory_LocGl_range_gl
 -- name    : GlobalTheory.LocGl.range_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:49:26.704889+00:00
 -- url     : https://prove2.me/theorems/4ae32f40-f96b-5c2d-be70-c4600f0d0f01

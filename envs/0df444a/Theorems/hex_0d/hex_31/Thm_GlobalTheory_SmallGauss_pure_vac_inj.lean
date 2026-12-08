@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_31.Thm_GlobalTheory_SmallGauss_pure_vac_inj
 -- name    : GlobalTheory.SmallGauss.pure_vac_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:10:38.47802+00:00
 -- url     : https://prove2.me/theorems/0d314876-31b6-5c13-8af5-8dcd921574d3

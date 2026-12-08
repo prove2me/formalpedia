@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d7.Thm_GlobalTheory_TopFlip_LinGlob_smul_add_smul
 -- name    : GlobalTheory.TopFlip.LinGlob.smul_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:11:51.20897+00:00
 -- url     : https://prove2.me/theorems/cdd7be03-76e2-582f-84e1-ad430ca4cdb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_1f.Thm_Kyprianou_Ch10_Draft_result_10_2_reverse
 -- name    : Kyprianou.Ch10.Draft.result_10_2_reverse
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-06T17:11:56.38542+00:00
 -- url     : https://prove2.me/theorems/c61fb091-34cd-52ab-b8d8-d61b361bffde

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_45.Thm_GlobalTheory_ConjRowMult_conj_row_eq_eval_mult
 -- name    : GlobalTheory.ConjRowMult.conj_row_eq_eval_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:20:47.097926+00:00
 -- url     : https://prove2.me/theorems/6045e5b0-3303-51c9-87ea-832f5d1fa734

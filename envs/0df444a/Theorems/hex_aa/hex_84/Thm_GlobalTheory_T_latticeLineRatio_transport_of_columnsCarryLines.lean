@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_84.Thm_GlobalTheory_T_latticeLineRatio_transport_of_columnsCarryLines
 -- name    : GlobalTheory.T.latticeLineRatio_transport_of_columnsCarryLines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:23:02.533488+00:00
 -- url     : https://prove2.me/theorems/aa842226-5952-5218-a8a5-9c11b5d86854

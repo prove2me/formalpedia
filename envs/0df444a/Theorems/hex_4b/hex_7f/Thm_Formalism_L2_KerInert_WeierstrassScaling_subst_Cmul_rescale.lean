@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_7f.Thm_Formalism_L2_KerInert_WeierstrassScaling_subst_Cmul_rescale
 -- name    : Formalism.L2.KerInert.WeierstrassScaling.subst_Cmul_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:47:14.439932+00:00
 -- url     : https://prove2.me/theorems/4b7fa172-f228-5f6d-ae02-8f0317a4a749

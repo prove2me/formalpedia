@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ee.Thm_Noba2018_Periodic_clock_properties
 -- name    : Noba2018.Periodic.clock_properties
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:41:32.39115+00:00
 -- url     : https://prove2.me/theorems/a0ee29cc-5bee-5282-9e67-32f243789632

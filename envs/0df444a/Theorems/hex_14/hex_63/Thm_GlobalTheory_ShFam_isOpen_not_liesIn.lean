@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_63.Thm_GlobalTheory_ShFam_isOpen_not_liesIn
 -- name    : GlobalTheory.ShFam.isOpen_not_liesIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:51:21.710483+00:00
 -- url     : https://prove2.me/theorems/1463ac97-01bd-51c8-aa0e-00dde1aa5031

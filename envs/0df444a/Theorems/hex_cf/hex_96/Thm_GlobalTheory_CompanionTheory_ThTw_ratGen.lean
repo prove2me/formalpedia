@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_96.Thm_GlobalTheory_CompanionTheory_ThTw_ratGen
 -- name    : GlobalTheory.CompanionTheory.ThTw.ratGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:08:10.607189+00:00
 -- url     : https://prove2.me/theorems/cf9659f8-d013-5284-aa03-cf2f301cedaa

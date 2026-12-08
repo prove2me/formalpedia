@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_bb.Thm_GlobalTheory_RowLevConj_mem_St_of_split
 -- name    : GlobalTheory.RowLevConj.mem_St_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:53:13.597625+00:00
 -- url     : https://prove2.me/theorems/1abb6db6-0d32-5d9d-a206-dd73d035bfb9

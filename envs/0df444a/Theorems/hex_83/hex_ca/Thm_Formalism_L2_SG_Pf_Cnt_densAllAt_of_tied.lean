@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ca.Thm_Formalism_L2_SG_Pf_Cnt_densAllAt_of_tied
 -- name    : Formalism.L2.SG.Pf.Cnt.densAllAt_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:03:45.146489+00:00
 -- url     : https://prove2.me/theorems/83cac412-7af7-592b-9d68-f3e6ffc21e82

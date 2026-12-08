@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c5.Thm_GlobalTheory_ClassLatticeSelfDual_eq_globLat
 -- name    : GlobalTheory.ClassLatticeSelfDual.eq_globLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:15:52.911237+00:00
 -- url     : https://prove2.me/theorems/24c57bed-7ccc-5d2a-84ea-02f73681bd26

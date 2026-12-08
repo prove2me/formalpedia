@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_81.Thm_GlobalTheory_SliceSumTarget_isThetaFunO_sliceT
 -- name    : GlobalTheory.SliceSumTarget.isThetaFunO_sliceT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:05:35.540227+00:00
 -- url     : https://prove2.me/theorems/b5816b46-4d2c-5d1c-be37-2579802cb1c1

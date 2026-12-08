@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ae.Thm_GlobalTheory_CompanionTheory_FinActCore_hint_prod_eq_foldr
 -- name    : GlobalTheory.CompanionTheory.FinActCore.hint_prod_eq_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:06:00.183014+00:00
 -- url     : https://prove2.me/theorems/08aec06d-5e83-539a-b005-22bf8bc70e67

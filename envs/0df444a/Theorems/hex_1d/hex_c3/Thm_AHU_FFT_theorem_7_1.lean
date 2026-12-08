@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c3.Thm_AHU_FFT_theorem_7_1
 -- name    : AHU.FFT.theorem_7_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:53:41.280123+00:00
 -- url     : https://prove2.me/theorems/1dc33cfe-154a-537e-a46a-fad9c79e6887

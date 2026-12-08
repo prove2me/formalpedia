@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_16.Thm_MFIrrev_Equilibrium_proposition_4_1
 -- name    : MFIrrev.Equilibrium.proposition_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T06:26:32.575985+00:00
 -- url     : https://prove2.me/theorems/0e16bb0d-f7d3-4245-a2ef-8da8fd83ba51

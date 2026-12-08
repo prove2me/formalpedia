@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_74.Thm_GlobalTheory_FinPl_AllBij_cmul_mem
 -- name    : GlobalTheory.FinPl.AllBij.cmul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:48:15.601513+00:00
 -- url     : https://prove2.me/theorems/b6743bcf-59ff-556d-aeaf-debf4db0714a

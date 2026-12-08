@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_98.Thm_GlobalTheory_Fam_unitRatio_laws
 -- name    : GlobalTheory.Fam.unitRatio_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:00:58.899583+00:00
 -- url     : https://prove2.me/theorems/7198380e-2cba-5ff8-a61e-d070f8f18fe7

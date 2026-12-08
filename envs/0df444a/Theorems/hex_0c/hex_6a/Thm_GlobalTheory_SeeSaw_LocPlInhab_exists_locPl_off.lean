@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6a.Thm_GlobalTheory_SeeSaw_LocPlInhab_exists_locPl_off
 -- name    : GlobalTheory.SeeSaw.LocPlInhab.exists_locPl_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:25:08.267381+00:00
 -- url     : https://prove2.me/theorems/0c6a7bab-2e40-5b67-bf6a-b16ceb4d98f9

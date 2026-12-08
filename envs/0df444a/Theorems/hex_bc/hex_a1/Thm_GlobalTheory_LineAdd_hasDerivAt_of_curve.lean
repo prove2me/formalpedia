@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a1.Thm_GlobalTheory_LineAdd_hasDerivAt_of_curve
 -- name    : GlobalTheory.LineAdd.hasDerivAt_of_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:46:20.500201+00:00
 -- url     : https://prove2.me/theorems/bca159d8-9b70-52bb-8d8e-39f5d841636e

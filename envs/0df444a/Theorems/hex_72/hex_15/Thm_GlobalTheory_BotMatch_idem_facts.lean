@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_15.Thm_GlobalTheory_BotMatch_idem_facts
 -- name    : GlobalTheory.BotMatch.idem_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:49:03.956944+00:00
 -- url     : https://prove2.me/theorems/72158b00-3b1b-519a-b2a2-193bf6621779

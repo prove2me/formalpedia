@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_5e.Thm_GlobalTheory_ShFam_EigLoc_spMap_inj
 -- name    : GlobalTheory.ShFam.EigLoc.spMap_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:50:12.307228+00:00
 -- url     : https://prove2.me/theorems/415e8908-a99c-5bb9-b628-931fe8c88c68

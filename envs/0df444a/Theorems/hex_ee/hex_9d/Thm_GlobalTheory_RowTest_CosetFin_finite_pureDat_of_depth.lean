@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_9d.Thm_GlobalTheory_RowTest_CosetFin_finite_pureDat_of_depth
 -- name    : GlobalTheory.RowTest.CosetFin.finite_pureDat_of_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:12:37.560613+00:00
 -- url     : https://prove2.me/theorems/ee9d9ba8-5bf5-5b8e-9d01-e2834fafbb44

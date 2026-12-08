@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e9.Thm_GlobalTheory_Mem_Col2_RowTie_ufGL_mem
 -- name    : GlobalTheory.Mem.Col2.RowTie.ufGL_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:01:43.744694+00:00
 -- url     : https://prove2.me/theorems/f2e91d59-0f29-5ab5-8a7f-f06cbb7a5797

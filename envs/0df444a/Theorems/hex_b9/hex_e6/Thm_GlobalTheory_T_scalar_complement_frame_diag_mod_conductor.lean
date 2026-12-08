@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e6.Thm_GlobalTheory_T_scalar_complement_frame_diag_mod_conductor
 -- name    : GlobalTheory.T.scalar_complement_frame_diag_mod_conductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:09:35.250863+00:00
 -- url     : https://prove2.me/theorems/b9e65ba6-8dab-5ce2-9d61-f59ef9f37321

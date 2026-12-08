@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c5.Thm_GlobalTheory_Mem_Col2_TopCh_toGLm_entry
 -- name    : GlobalTheory.Mem.Col2.TopCh.toGLm_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:43:56.045687+00:00
 -- url     : https://prove2.me/theorems/ebc58d30-e64d-50b0-8f4d-f0839ba8f58d

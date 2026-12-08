@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_97.Thm_GlobalTheory_T_operator_eigen_good_place_second
 -- name    : GlobalTheory.T.operator_eigen_good_place_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:02:15.981836+00:00
 -- url     : https://prove2.me/theorems/8097e141-735a-545a-ab6e-6ce145416707

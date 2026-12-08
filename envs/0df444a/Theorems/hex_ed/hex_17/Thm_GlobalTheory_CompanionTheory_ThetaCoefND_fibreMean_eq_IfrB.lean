@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_17.Thm_GlobalTheory_CompanionTheory_ThetaCoefND_fibreMean_eq_IfrB
 -- name    : GlobalTheory.CompanionTheory.ThetaCoefND.fibreMean_eq_IfrB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:00:52.038486+00:00
 -- url     : https://prove2.me/theorems/ed17de23-8fab-52e0-a991-fac5f75d4355

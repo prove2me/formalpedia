@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_af.Thm_PositivityTheory_ThKW_AdelicSchwartzProperties_dbl_map
 -- name    : PositivityTheory.ThKW.AdelicSchwartzProperties.dbl_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:47:46.771195+00:00
 -- url     : https://prove2.me/theorems/c5afebed-2fca-5345-a3ba-d46aefc64eee

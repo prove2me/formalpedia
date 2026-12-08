@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7b.Thm_GlobalTheory_T_twistPlace_couplingIndex_finite_level_stable
 -- name    : GlobalTheory.T.twistPlace_couplingIndex_finite_level_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:00:05.851055+00:00
 -- url     : https://prove2.me/theorems/807b7cc5-c40c-5977-8d10-e20c24334c5e

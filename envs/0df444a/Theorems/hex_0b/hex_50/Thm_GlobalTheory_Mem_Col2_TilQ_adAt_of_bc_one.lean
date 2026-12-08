@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_50.Thm_GlobalTheory_Mem_Col2_TilQ_adAt_of_bc_one
 -- name    : GlobalTheory.Mem.Col2.TilQ.adAt_of_bc_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:04:17.608324+00:00
 -- url     : https://prove2.me/theorems/0b507b06-a91b-520d-9d72-d14b9e031173

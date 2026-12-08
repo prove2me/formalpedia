@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_82.Thm_GlobalTheory_SphEis_ColImg_adMat_gram
 -- name    : GlobalTheory.SphEis.ColImg.adMat_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:04:33.577474+00:00
 -- url     : https://prove2.me/theorems/e382b693-a45d-59d9-a535-4c2f9c00be95

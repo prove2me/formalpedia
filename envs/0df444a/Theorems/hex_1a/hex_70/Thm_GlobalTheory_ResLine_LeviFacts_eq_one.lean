@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_70.Thm_GlobalTheory_ResLine_LeviFacts_eq_one
 -- name    : GlobalTheory.ResLine.LeviFacts.eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:04:28.049736+00:00
 -- url     : https://prove2.me/theorems/1a7051aa-be69-54ba-bef2-d1198ffe7404

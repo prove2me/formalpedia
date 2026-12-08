@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c5.Thm_GlobalTheory_T_otherPlacesConvolution_finite_away_orthogonal
 -- name    : GlobalTheory.T.otherPlacesConvolution_finite_away_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:30:14.575733+00:00
 -- url     : https://prove2.me/theorems/e7c53e72-77ca-592b-abd8-1f48b3bbeb24

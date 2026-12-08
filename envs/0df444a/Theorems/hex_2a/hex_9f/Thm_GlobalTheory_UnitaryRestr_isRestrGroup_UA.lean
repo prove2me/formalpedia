@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_9f.Thm_GlobalTheory_UnitaryRestr_isRestrGroup_UA
 -- name    : GlobalTheory.UnitaryRestr.isRestrGroup_UA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:15:53.231787+00:00
 -- url     : https://prove2.me/theorems/2a9fe578-b63b-55d2-b365-f705b5d1f1e2

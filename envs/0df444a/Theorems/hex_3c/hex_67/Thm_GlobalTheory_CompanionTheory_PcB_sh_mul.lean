@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_67.Thm_GlobalTheory_CompanionTheory_PcB_sh_mul
 -- name    : GlobalTheory.CompanionTheory.PcB.sh_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:05:04.436563+00:00
 -- url     : https://prove2.me/theorems/3c67a607-49e7-5bc9-8e61-a57c3119521e

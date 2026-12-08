@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_3e.Thm_GlobalTheory_CompanionTheory_Jp_psiV_lift
 -- name    : GlobalTheory.CompanionTheory.Jp.psiV_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:05:47.651264+00:00
 -- url     : https://prove2.me/theorems/bd3e8a23-dc38-5845-8740-c6e8ab36e93c

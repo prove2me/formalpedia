@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_37.Thm_P2M_GlobalTheory_T_isotropic_orbit_orthogonal_at_place__86b458137bff
 -- name    : P2M_GlobalTheory_T_isotropic_orbit_orthogonal_at_place__86b458137bff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:14:58.537577+00:00
 -- url     : https://prove2.me/theorems/bf3785ea-9374-5f5c-9165-e74ca1fb5a51

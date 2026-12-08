@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_0f.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_IdxMatch_pi_conj
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.IdxMatch.pi_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:07:26.340883+00:00
 -- url     : https://prove2.me/theorems/5d0fd696-e6b8-597b-aac8-574f23f403d2

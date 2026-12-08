@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_f6.hex_73.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsUnitaryOnWeilDatumTransportAdelicSchwartz
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsUnitaryOnWeilDatumTransportAdelicSchwartz
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-08T17:13:38.145466+00:00
+-- url     : https://prove2.me/theorems/f6731a0f-9bb8-52b5-ad87-18b3c8a965b0
+-- title:
+--   Is Unitary On Weil Datum Transport Adelic Schwartz
+-- statement:
+--   Definitions and structural lemmas for Is Unitary On Weil Datum Transport Adelic Schwartz, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsUnitaryOnWeilDatumTransportAdelicSchwartz.lean
+
+import Mathlib
+import Definitions.hex_24.hex_b3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTransportF
+import Definitions.hex_bb.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemRatPairIff
+import Definitions.hex_c8.hex_01.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLintegralSqEqMulSetLIntegralThetaTransformStatement
+import Definitions.hex_5b.hex_09.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUnitaryPairPartnerCmExtensionStatement
+import Definitions.hex_90.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaTransformRationalTranslateQuasiInvariantCmStatement
+import Definitions.hex_3b.hex_de.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaTransformAdelicSchwartzHasFiniteLevelCMStatement
+import Definitions.hex_aa.hex_34.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousThetaTransformSchwartzCmStatement
+import Definitions.hex_74.hex_8d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContDiffThetaTransformArchimedeanCmStatement
+import Definitions.hex_f7.hex_6d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DarbouxCoordsTransferHaarFundamentalDomainCmStatement
+import Definitions.hex_ab.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHaarFundamentalDomainRationalMatricesTowerStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct Matrix
+open NumberField IsDedekindDomain Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes MeasureTheory
+open GlobalTheory.WeilM GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels
+open Formalism.IndefR.DatumF
+noncomputable section
+namespace GlobalTheory.WeilUnitaryTransportF
+end GlobalTheory.WeilUnitaryTransportF
+end
+
+

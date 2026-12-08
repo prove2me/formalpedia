@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_3e.Thm_Helfgott_etaStar_char_assembly_book
 -- name    : Helfgott.etaStar_char_assembly_book
--- status  : Open
+-- status  : Disproved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T14:22:59.212566+00:00
 -- url     : https://prove2.me/theorems/8d3e4348-7fd4-554c-8659-c06b21e55e62

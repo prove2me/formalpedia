@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_50.Thm_GlobalTheory_VacTransfer_exists_darboux_cS
 -- name    : GlobalTheory.VacTransfer.exists_darboux_cS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:16:29.35669+00:00
 -- url     : https://prove2.me/theorems/bf503e5d-c2ef-51d7-b49c-efb075b3edfe

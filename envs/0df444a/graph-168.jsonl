@@ -30201,23 +30201,23 @@
 {"parent": "GlobalTheory.ArchDeriv.adeleJoin_add_arch", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsContOnOfLocal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchDeriv.adeleJoin_add_arch", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdeleJoinZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchDeriv.adeleJoin_add_arch", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchroedingerDerivativeSliceDirectionalAddPhase", "via": ["solution", "statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_Supplement_dirTensorPow", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_Uncontrolled", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_gatesRev", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Example_qex", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_gates12", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_readFp", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QAlgorithms_Defs_Circuit", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "Section5Verified_Section5OrientationDecision", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "Section5Verified_Section5MixedQEXMeasurement", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "Section5Verified_Section5OrientationAmplification", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_Supplement_ForwardOnly", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "Section5Verified_Section5OrientationLayout", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "HKOT23_PureTomography", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_Supplement_probMixed", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_Supplement_padDensity", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_Supplement_IsStateOnSpan", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QAlgorithms_Defs_MatrixDistances", "via": ["statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_Supplement_dirTensorPow", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_Uncontrolled", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_gatesRev", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Example_qex", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_gates12", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_readFp", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QAlgorithms_Defs_Circuit", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "Section5Verified_Section5OrientationDecision", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "Section5Verified_Section5MixedQEXMeasurement", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "Section5Verified_Section5OrientationAmplification", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_Supplement_ForwardOnly", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "Section5Verified_Section5OrientationLayout", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "HKOT23_PureTomography", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_Supplement_probMixed", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_Supplement_padDensity", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QuantumLTF_Membership_Supplement_IsStateOnSpan", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical", "child": "QAlgorithms_Defs_MatrixDistances", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnivGood.splitSet_of_split", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExistsIsScalar", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnivGood.splitSet_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIdempotentSumAuxiliaryPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnivGood.splitSet_of_split", "child": "Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec", "via": ["solution", "statement"]}
@@ -53660,17 +53660,17 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FixPartEqBotOfLt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolEqISupFockDeg", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FixPartEqBotOfLt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndLineInf", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FixPartEqBotOfLt", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["statement"]}
-{"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
+{"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsGeomPtRangeEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueHeckeQuotientReducedBase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjPull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabCancel", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
+{"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsIsogenyPullbackHeckeModuliObjectStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_KerScheme", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
+{"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_HeckeQuotientClassifyingMapIsogenyUniqueStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.existsUnique_heckeQuot", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_NonemptyHeckeCorrespondenceSchemeStatement", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_eb.Thm_GlobalTheory_GeoLevel_phiC_eq
 -- name    : GlobalTheory.GeoLevel.phiC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:04:59.385979+00:00
 -- url     : https://prove2.me/theorems/8feb20bb-f15e-5a4d-aa7c-140904ade80c

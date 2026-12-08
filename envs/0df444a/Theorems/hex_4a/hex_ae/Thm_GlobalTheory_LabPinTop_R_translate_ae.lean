@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ae.Thm_GlobalTheory_LabPinTop_R_translate_ae
 -- name    : GlobalTheory.LabPinTop.R_translate_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:10:28.615301+00:00
 -- url     : https://prove2.me/theorems/4aae1765-781d-50d3-928d-0752839fcf95

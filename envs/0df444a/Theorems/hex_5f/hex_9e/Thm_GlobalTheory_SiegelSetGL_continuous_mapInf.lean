@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_9e.Thm_GlobalTheory_SiegelSetGL_continuous_mapInf
 -- name    : GlobalTheory.SiegelSetGL.continuous_mapInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:05:04.270204+00:00
 -- url     : https://prove2.me/theorems/5f9edefc-e449-5d2a-95a0-6b0a433d36eb

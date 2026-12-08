@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e1.Thm_GlobalTheory_LocM_IsFrame_exists_comb
 -- name    : GlobalTheory.LocM.IsFrame.exists_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:53:36.360317+00:00
 -- url     : https://prove2.me/theorems/5ee1d52a-cc95-5662-a9bf-c33939883d02

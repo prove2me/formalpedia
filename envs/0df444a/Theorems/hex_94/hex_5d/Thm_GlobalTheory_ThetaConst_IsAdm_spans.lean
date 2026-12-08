@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_5d.Thm_GlobalTheory_ThetaConst_IsAdm_spans
 -- name    : GlobalTheory.ThetaConst.IsAdm.spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:50:23.205943+00:00
 -- url     : https://prove2.me/theorems/945d54d2-6c55-5f46-8cad-1ff8af64050d

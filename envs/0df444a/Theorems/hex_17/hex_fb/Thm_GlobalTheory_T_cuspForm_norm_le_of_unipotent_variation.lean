@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_fb.Thm_GlobalTheory_T_cuspForm_norm_le_of_unipotent_variation
 -- name    : GlobalTheory.T.cuspForm_norm_le_of_unipotent_variation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:06:59.915163+00:00
 -- url     : https://prove2.me/theorems/17fbfd78-0986-51bd-8434-622287938b97

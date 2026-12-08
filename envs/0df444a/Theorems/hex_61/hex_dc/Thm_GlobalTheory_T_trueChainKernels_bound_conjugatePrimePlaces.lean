@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_dc.Thm_GlobalTheory_T_trueChainKernels_bound_conjugatePrimePlaces
 -- name    : GlobalTheory.T.trueChainKernels_bound_conjugatePrimePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:13:51.308509+00:00
 -- url     : https://prove2.me/theorems/61dccc3d-e24e-5c0b-9426-4263c75517fc

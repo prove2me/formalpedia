@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_2e.Thm_GlobalTheory_LatCoordRed_coord_red
 -- name    : GlobalTheory.LatCoordRed.coord_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:21:20.547272+00:00
 -- url     : https://prove2.me/theorems/f72e35dc-6cdd-57cc-8fef-3acad7d474cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_2e.Thm_GlobalTheory_FlagFibreInt_dens_neg
 -- name    : GlobalTheory.FlagFibreInt.dens_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:11:07.046617+00:00
 -- url     : https://prove2.me/theorems/592ebb2c-45d5-5486-a68c-f35b5a31626b

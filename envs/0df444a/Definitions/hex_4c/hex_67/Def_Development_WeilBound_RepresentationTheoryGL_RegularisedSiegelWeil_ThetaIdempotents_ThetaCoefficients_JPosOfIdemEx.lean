@@ -1,0 +1,38 @@
+-- Prove2me | Definitions.hex_4c.hex_67.Def_Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_ThetaCoefficients_JPosOfIdemEx
+-- name    : Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_ThetaCoefficients_JPosOfIdemEx
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-08T17:27:38.139668+00:00
+-- url     : https://prove2.me/theorems/4c67fb84-ffe2-59bf-9d92-5d0a57465f7a
+-- title:
+--   JPos Of Idem Ex
+-- statement:
+--   Definitions and structural lemmas for JPos Of Idem Ex, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/RegularisedSiegelWeil/ThetaIdempotents/ThetaCoefficients/JPosOfIdemEx.lean
+
+import Mathlib
+import Definitions.hex_cf.hex_a4.Def_Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_SingularNullSets_WeakApproximationFinitePlace
+import Definitions.hex_d4.hex_19.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SectionEigenfunctionMaximalCompact
+import Definitions.hex_e1.hex_a7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IwasawaDecompositionStatementStatement
+import Definitions.hex_fa.hex_cd.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HeightBoundStatementStatement
+import Definitions.hex_0b.hex_71.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UniformBoundednessStatementStatement
+import Definitions.hex_17.hex_8a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CompactnessStatementStatement
+import Definitions.hex_d3.hex_bb.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PositivityStatementStatement
+import Definitions.hex_1a.hex_b1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AlternativeLocalComputationOfComponentsStatement
+import Definitions.hex_c5.hex_56.Def_Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_ThetaCoefficients_JacquetPiatetskiBoundHolds
+import Definitions.hex_e2.hex_c5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitPlaceRankCutOfAlternativeStatement
+import Definitions.hex_18.hex_da.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SectionEigenfunctionMaximalCompactBis
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory.Rg.Rsw PositivityTheory.Rg.Rsw.L
+namespace GlobalTheory.CompanionTheory.Jp
+end GlobalTheory.CompanionTheory.Jp
+
+

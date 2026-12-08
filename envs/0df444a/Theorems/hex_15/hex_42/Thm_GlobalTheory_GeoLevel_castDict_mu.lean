@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_42.Thm_GlobalTheory_GeoLevel_castDict_mu
 -- name    : GlobalTheory.GeoLevel.castDict_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:07:16.093595+00:00
 -- url     : https://prove2.me/theorems/15424d2a-221a-538f-a905-68672a643d70

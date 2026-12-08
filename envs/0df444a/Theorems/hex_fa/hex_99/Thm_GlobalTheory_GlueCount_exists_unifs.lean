@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_99.Thm_GlobalTheory_GlueCount_exists_unifs
 -- name    : GlobalTheory.GlueCount.exists_unifs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:02:22.240485+00:00
 -- url     : https://prove2.me/theorems/fa99a199-80a6-55e9-9cc4-b5ac22d56ee4

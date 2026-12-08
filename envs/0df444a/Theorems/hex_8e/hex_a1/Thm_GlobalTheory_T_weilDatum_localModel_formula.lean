@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a1.Thm_GlobalTheory_T_weilDatum_localModel_formula
 -- name    : GlobalTheory.T.weilDatum_localModel_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:15:41.314684+00:00
 -- url     : https://prove2.me/theorems/8ea14a8b-dc6a-5f66-a430-1d4914cd58df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d9.Thm_Formalism_MainNotions_TestSideWords_plMon_add
 -- name    : Formalism.MainNotions.TestSideWords.plMon_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:20:30.177381+00:00
 -- url     : https://prove2.me/theorems/90d9dde3-f07d-5a3b-80fb-041a186b2aee

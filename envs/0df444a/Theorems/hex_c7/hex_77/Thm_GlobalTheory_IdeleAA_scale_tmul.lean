@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_77.Thm_GlobalTheory_IdeleAA_scale_tmul
 -- name    : GlobalTheory.IdeleAA.scale_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:03:29.924009+00:00
 -- url     : https://prove2.me/theorems/c7778e78-87d0-5027-b8f6-2f1d849c3c0b

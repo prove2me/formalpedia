@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_5d.Thm_GlobalTheory_T_centre_character_commutator
 -- name    : GlobalTheory.T.centre_character_commutator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:47:39.713487+00:00
 -- url     : https://prove2.me/theorems/fe5de16b-6e5a-5310-b0bf-ce1f5e1139ed

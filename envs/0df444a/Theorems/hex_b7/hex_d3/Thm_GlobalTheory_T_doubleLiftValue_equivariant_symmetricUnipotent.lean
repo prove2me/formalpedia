@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d3.Thm_GlobalTheory_T_doubleLiftValue_equivariant_symmetricUnipotent
 -- name    : GlobalTheory.T.doubleLiftValue_equivariant_symmetricUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:27:17.342937+00:00
 -- url     : https://prove2.me/theorems/b7d36691-a60f-580f-bc98-ddb968962519

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_81.Thm_GlobalTheory_T_modulus_upper_parabolic_local
 -- name    : GlobalTheory.T.modulus_upper_parabolic_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:10:45.091696+00:00
 -- url     : https://prove2.me/theorems/67815d3a-743f-56f5-8aca-c4c3a5af207b

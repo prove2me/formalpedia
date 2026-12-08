@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_13.Thm_GlobalTheory_TorRef_lin_one_of
 -- name    : GlobalTheory.TorRef.lin_one_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:20:52.042999+00:00
 -- url     : https://prove2.me/theorems/4d130add-f4b6-55b9-9d51-5e8358aa2a18

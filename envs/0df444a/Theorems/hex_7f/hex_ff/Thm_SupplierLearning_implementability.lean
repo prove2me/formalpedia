@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ff.Thm_SupplierLearning_implementability
 -- name    : SupplierLearning.implementability
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-30T19:51:25.808353+00:00
 -- url     : https://prove2.me/theorems/7fffed90-ecaf-41a1-9da0-b97e94f148d3

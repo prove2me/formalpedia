@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_64.Thm_GlobalTheory_IkedaSch_integral_halves
 -- name    : GlobalTheory.IkedaSch.integral_halves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:18:01.006432+00:00
 -- url     : https://prove2.me/theorems/b164fd8f-f8af-524e-af66-a66837c69a5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_db.Thm_GlobalTheory_SeeSaw_MoveZero_stepC
 -- name    : GlobalTheory.SeeSaw.MoveZero.stepC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:57:21.615732+00:00
 -- url     : https://prove2.me/theorems/15db7787-4b92-563e-bf22-0ee7b6be1c3d

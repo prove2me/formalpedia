@@ -47838,7 +47838,7 @@
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.slope_formula_of_compatible_slice", "child": "Formalism_LocalToGlobal_Columns_SliceIntegralDeltaNeBot", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.slope_formula_of_compatible_slice", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_DiagonalSlopes_GroupActionMulSingleEqDilation", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.slope_formula_of_compatible_slice", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_RamifiedLatticePropsOfModel", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.barrier_construction", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.barrier_construction", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2077", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k1286", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k4151", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -68456,7 +68456,7 @@
 {"parent": "Formalism.L2.S.S7.ZsCovSum.muA_FD", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CasimirVolumeRatios_VolumeClassRepresentatives_ZsCovMeas", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.S.S7.ZsCovSum.muA_FD", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CasimirVolumeRatios_VolumeClassRepresentatives_UnfoldingVolume", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.S.S7.ZsCovSum.muA_FD", "child": "Formalism_LocalToGlobal_GlobalTheory_GL5_PNamed", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.observation_measurability", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.observation_measurability", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OntoChain.leafMackey", "child": "Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OntoChain.leafMackey", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_LiftWeightComplexPointEqTwist", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OntoChain.leafMackey", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_ONLeaves", "via": ["solution", "statement"]}

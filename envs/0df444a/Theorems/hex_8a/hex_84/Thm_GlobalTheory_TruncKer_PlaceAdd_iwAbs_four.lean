@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_84.Thm_GlobalTheory_TruncKer_PlaceAdd_iwAbs_four
 -- name    : GlobalTheory.TruncKer.PlaceAdd.iwAbs_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:10:58.916108+00:00
 -- url     : https://prove2.me/theorems/8a8484c5-037f-563e-add5-bd08063a3a33

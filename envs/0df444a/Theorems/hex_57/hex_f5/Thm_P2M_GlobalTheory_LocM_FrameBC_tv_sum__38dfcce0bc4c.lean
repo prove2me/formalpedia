@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f5.Thm_P2M_GlobalTheory_LocM_FrameBC_tv_sum__38dfcce0bc4c
 -- name    : P2M_GlobalTheory_LocM_FrameBC_tv_sum__38dfcce0bc4c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:18:05.207811+00:00
 -- url     : https://prove2.me/theorems/57f5a9b2-9ea4-5316-802b-3e333c3495e3

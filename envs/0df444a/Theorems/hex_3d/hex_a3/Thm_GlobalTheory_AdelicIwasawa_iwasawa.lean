@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a3.Thm_GlobalTheory_AdelicIwasawa_iwasawa
 -- name    : GlobalTheory.AdelicIwasawa.iwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:56:43.039792+00:00
 -- url     : https://prove2.me/theorems/3da32680-cbc0-5126-ad22-9fb9acdaaa9d

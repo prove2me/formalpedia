@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_4e.Thm_GlobalTheory_ShFam_Descent_BM_x_eq
 -- name    : GlobalTheory.ShFam.Descent.BM.x_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:50:33.826011+00:00
 -- url     : https://prove2.me/theorems/774e06d6-a2a7-57b7-98d4-c7d7f72be35d

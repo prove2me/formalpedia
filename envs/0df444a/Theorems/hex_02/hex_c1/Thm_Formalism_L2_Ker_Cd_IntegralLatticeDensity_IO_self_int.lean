@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c1.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IO_self_int
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.self_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:06:10.414665+00:00
 -- url     : https://prove2.me/theorems/02c1fd5f-dfb5-5438-a54e-bef5bd31877b

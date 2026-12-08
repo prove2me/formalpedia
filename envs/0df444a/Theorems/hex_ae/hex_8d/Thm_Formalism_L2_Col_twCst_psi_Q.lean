@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8d.Thm_Formalism_L2_Col_twCst_psi_Q
 -- name    : Formalism.L2.Col.twCst_psi_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:44:40.139185+00:00
 -- url     : https://prove2.me/theorems/ae8d3429-155e-577e-be8e-6382bbb90900

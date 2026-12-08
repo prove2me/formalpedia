@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_05.Thm_GlobalTheory_T_finiteDimensional_of_commuting_finiteAlgebra_jointEigen
 -- name    : GlobalTheory.T.finiteDimensional_of_commuting_finiteAlgebra_jointEigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:48:02.535382+00:00
 -- url     : https://prove2.me/theorems/a405b714-7e77-5f81-9308-27f49379e45f

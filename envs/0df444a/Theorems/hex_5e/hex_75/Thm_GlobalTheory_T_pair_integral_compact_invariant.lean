@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_75.Thm_GlobalTheory_T_pair_integral_compact_invariant
 -- name    : GlobalTheory.T.pair_integral_compact_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:00:12.49915+00:00
 -- url     : https://prove2.me/theorems/5e75b34d-3557-5dc5-894b-245c9f2ba189

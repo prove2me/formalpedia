@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ec.Thm_GlobalTheory_GlueDense_ext_of_fromSpecStalk
 -- name    : GlobalTheory.GlueDense.ext_of_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:08:41.324041+00:00
 -- url     : https://prove2.me/theorems/44ec49dd-362a-5f1f-a9af-003ee9d63663

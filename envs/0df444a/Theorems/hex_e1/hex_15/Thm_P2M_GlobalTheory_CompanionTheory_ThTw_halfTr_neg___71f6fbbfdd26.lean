@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_15.Thm_P2M_GlobalTheory_CompanionTheory_ThTw_halfTr_neg___71f6fbbfdd26
 -- name    : P2M_GlobalTheory_CompanionTheory_ThTw_halfTr_neg___71f6fbbfdd26
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:46:24.331692+00:00
 -- url     : https://prove2.me/theorems/e115c0fc-e1ea-570b-a00c-195948e32a6a

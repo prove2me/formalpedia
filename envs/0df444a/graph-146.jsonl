@@ -35642,17 +35642,17 @@
 {"parent": "GlobalTheory.OpConv.isIntegralOp_conv_and_translate", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ExponentSeparation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OpConv.isIntegralOp_conv_and_translate", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeckeOperatorConvolutionAndLeftTranslate", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k0730", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "Formalism_SatakeDualWeyl_KpqSubgroupCompact", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
+{"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftTransferHeckePolySplitPrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftTransferHeckePolySplitPrimeStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["statement"]}
+{"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.orderAtLeastLocus_sup", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedOrderReduction_OrderReductionAlgorithm", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.orderAtLeastLocus_sup", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_IdealSheafOrder", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.orderAtLeastLocus_sup", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_OrderAtMultiplicativity", "via": ["solution", "statement"]}

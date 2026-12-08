@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_89.Thm_GlobalTheory_Packing_packing_count
 -- name    : GlobalTheory.Packing.packing_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:04:37.585593+00:00
 -- url     : https://prove2.me/theorems/d2892ad4-ce54-579b-8963-e2b51ff726b7

@@ -1,0 +1,77 @@
+-- Prove2me | solution 1 for PositivityTheory.ThKCT.Ext.genSmall
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-08T17:08:21.954996+00:00
+-- url     : https://prove2.me/submissions/559b8914-9a38-4b75-a896-a4308f6dbdd9
+
+import Definitions.hex_82.hex_5b.Def_Development_WeilBound_ThetaLifts_SmallCones_ThetaUniq
+import Definitions.hex_7f.hex_11.Def_Development_WeilBound_ThetaLifts_SmallCones_Leaves
+import Definitions.hex_d0.hex_77.Def_Development_WeilBound_ThetaLifts_SmallCones_GenSmallOf
+import Definitions.hex_f6.hex_ad.Def_Development_WeilBound_ThetaLifts_SmallCones_Kernel
+import Definitions.hex_37.hex_4d.Def_Development_WeilBound_ThetaLifts_SmallCones_MixABOf
+import Definitions.hex_08.hex_de.Def_Development_WeilBound_ThetaLifts_SmallCones_TwoExp
+import Definitions.hex_0a.hex_8d.Def_Development_WeilBound_ThetaLifts_SmallCones_SliceSummable
+import Definitions.hex_66.hex_de.Def_Development_WeilBound_ThetaLifts_SmallCones_NormLeSum
+import Definitions.hex_ef.hex_6f.Def_Development_WeilBound_ThetaLifts_SmallCones_LineInt
+import Definitions.hex_8d.hex_fc.Def_Development_WeilBound_ThetaLifts_SmallCones_SchInt
+import Definitions.hex_7a.hex_b1.Def_Development_WeilBound_ThetaLifts_SmallCones_TateAbs
+import Definitions.hex_b1.hex_3f.Def_Development_WeilBound_ThetaLifts_SmallCones_IntegrableProdOfBound
+import Definitions.hex_ec.hex_51.Def_Development_WeilBound_ThetaLifts_SmallCones_Unfold
+import Definitions.hex_26.hex_6a.Def_Development_WeilBound_ThetaLifts_SmallCones_UnipEx
+import Definitions.hex_20.hex_ac.Def_Development_WeilBound_ThetaLifts_SmallCones_StabDec
+import Definitions.hex_93.hex_db.Def_Development_WeilBound_ThetaLifts_SmallCones_WittOf
+import Definitions.hex_0e.hex_7c.Def_Development_WeilBound_ThetaLifts_SmallCones_SplitLatMap
+import Definitions.hex_06.hex_11.Def_Development_WeilBound_ThetaLifts_SmallCones_IwaExOf
+import Definitions.hex_1c.hex_e0.Def_Development_WeilBound_ThetaLifts_SmallCones_KFinDataOf
+import Definitions.hex_0f.hex_a6.Def_Development_WeilBound_ThetaLifts_SmallCones_SoStab
+import Definitions.hex_8a.hex_ee.Def_Development_WeilBound_ThetaLifts_SmallCones_FormSwapZero
+import Definitions.hex_f5.hex_cd.Def_Development_WeilBound_ThetaLifts_SmallCones_LinExOf
+import Definitions.hex_65.hex_15.Def_Development_WeilBound_ThetaLifts_SmallCones_SoZero
+import Definitions.hex_1e.hex_c0.Def_Development_WeilBound_ThetaLifts_SmallCones_ThetaExp
+import Theorems.hex_41.hex_75.Thm_PositivityTheory_ThKCT_thetaExp
+import Theorems.hex_87.hex_31.Thm_PositivityTheory_ThKCT_evUniq
+import Theorems.hex_47.hex_32.Thm_PositivityTheory_ThKCT_Ext_kernel
+import Theorems.hex_43.hex_4d.Thm_PositivityTheory_ThKCT_Ext_fub
+import Theorems.hex_cc.hex_8c.Thm_PositivityTheory_ThKCT_Ext_mixAB
+import Theorems.hex_13.hex_8c.Thm_PositivityTheory_ThKCT_Ext_coneB
+import Theorems.hex_bb.hex_63.Thm_Formalism_L2_Theta_PhiYupTied_kernel
+import Theorems.hex_09.hex_86.Thm_GlobalTheory_Doubling_HasIwasawa_fin
+import Theorems.hex_53.hex_06.Thm_GlobalTheory_Grow_RapidDec_decay
+import Theorems.hex_7f.hex_a4.Thm_GlobalTheory_HeckeParts_CentralRel_top
+import Theorems.hex_5c.hex_90.Thm_P2M_PositivityTheory_ThKCT_soZeroA__of_4f4389654a6a
+import Theorems.hex_1e.hex_3b.Thm_PositivityTheory_Member_ZakTransform_Z_decay
+import Theorems.hex_49.hex_56.Thm_PositivityTheory_ThKCT_Arch_decay
+import Theorems.hex_4c.hex_f2.Thm_PositivityTheory_ThKCT_Ker_twoExp_of
+import Theorems.hex_40.hex_5f.Thm_PositivityTheory_ThKCT_LineOK_fin
+import Theorems.hex_26.hex_6e.Thm_PositivityTheory_ThKCT_genSmall_of
+import Theorems.hex_a8.hex_90.Thm_PositivityTheory_ThKCT_linEx_of
+import Theorems.hex_18.hex_4a.Thm_PositivityTheory_ThKCT_low_of
+import Theorems.hex_d6.hex_13.Thm_PositivityTheory_ThKCT_soEv_of
+import Theorems.hex_1c.hex_6c.Thm_PositivityTheory_ThKCT_soStab_of
+import Theorems.hex_d0.hex_ba.Thm_PositivityTheory_ThKCT_stabDec_of
+import Theorems.hex_00.hex_22.Thm_PositivityTheory_ThKCT_unipEx_of
+import Theorems.hex_dd.hex_d4.Thm_PositivityTheory_ThKCT_witt_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PositivityTheory PositivityTheory.ThKCT
+open scoped TensorProduct NNReal ENNReal Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK PositivityTheory.ThKEst PositivityTheory.ThKG PositivityTheory.ThKG.Tow
+open GlobalTheory.Doubling (absE)
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E] {σ : E →ₐ[F] E}
+namespace PositivityTheory.ThKCT
+namespace Ext
+theorem _root_.solution (h : Ext) : GenSmall :=
+  genSmall_of h.kernel h.fub h.coneB (Ker.twoExp_of thetaExp) h.mixAB h.mixW h.evCone witt_of stabDec_of unipEx_of h.basic h.top h.eps
+    h.decay h.vol h.fin soStab_of (soZeroA'_of linEx_of h.mixX thetaExp evUniq) (soEv_of linEx_of low_of)
+end Ext
+end PositivityTheory.ThKCT

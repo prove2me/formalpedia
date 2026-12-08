@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c7.Thm_Formalism_L2_Col_ctl_lamJsym_lamJ
 -- name    : Formalism.L2.Col.ctl_lamJsym_lamJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:43:41.819405+00:00
 -- url     : https://prove2.me/theorems/8fc7ea5f-7edb-5c39-b603-01051cbfafbf

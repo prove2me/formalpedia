@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_df.Thm_GlobalTheory_ThetaConst_ex_tau_key
 -- name    : GlobalTheory.ThetaConst.ex_tau_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:18:13.966806+00:00
 -- url     : https://prove2.me/theorems/0adf0e1a-444f-56e8-8107-93775b46fc7c

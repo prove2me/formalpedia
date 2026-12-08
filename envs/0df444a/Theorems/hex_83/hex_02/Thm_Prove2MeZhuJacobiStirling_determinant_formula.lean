@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_02.Thm_Prove2MeZhuJacobiStirling_determinant_formula
 -- name    : Prove2MeZhuJacobiStirling.determinant_formula
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T03:28:13.19939+00:00
 -- url     : https://prove2.me/theorems/8302e980-9b54-51d0-a5eb-704b661db3ce

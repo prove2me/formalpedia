@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_6f.Thm_GlobalTheory_FrameZero_vecMul_row
 -- name    : GlobalTheory.FrameZero.vecMul_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:11:10.733896+00:00
 -- url     : https://prove2.me/theorems/576f45d4-0743-5a10-ad1c-a50ce4bd23ef

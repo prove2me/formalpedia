@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ee.Thm_GlobalTheory_T_centre_character_continuous_unit
 -- name    : GlobalTheory.T.centre_character_continuous_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:44:50.766922+00:00
 -- url     : https://prove2.me/theorems/00eec17a-790d-50c8-a36b-c1f96f219702

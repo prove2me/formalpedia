@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_63.Thm_GlobalTheory_StairFrame_sec_mulVec
 -- name    : GlobalTheory.StairFrame.sec_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:12:57.493415+00:00
 -- url     : https://prove2.me/theorems/bd633547-9ede-55b2-8d99-0b54c780d66b

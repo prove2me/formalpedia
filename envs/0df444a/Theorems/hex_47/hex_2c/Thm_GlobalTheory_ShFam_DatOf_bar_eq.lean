@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_2c.Thm_GlobalTheory_ShFam_DatOf_bar_eq
 -- name    : GlobalTheory.ShFam.DatOf.bar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:09:03.028871+00:00
 -- url     : https://prove2.me/theorems/472ce29a-9c8c-5e93-a7dc-a5339db7bbc1

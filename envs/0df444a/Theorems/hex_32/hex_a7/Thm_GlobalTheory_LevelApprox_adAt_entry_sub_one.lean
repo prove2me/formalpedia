@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a7.Thm_GlobalTheory_LevelApprox_adAt_entry_sub_one
 -- name    : GlobalTheory.LevelApprox.adAt_entry_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:05:03.775515+00:00
 -- url     : https://prove2.me/theorems/32a72ce9-00dd-5f91-be24-3435ec2f4b84

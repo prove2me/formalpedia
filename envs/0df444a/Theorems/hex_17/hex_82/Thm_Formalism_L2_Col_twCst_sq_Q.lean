@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_82.Thm_Formalism_L2_Col_twCst_sq_Q
 -- name    : Formalism.L2.Col.twCst_sq_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:43:47.240959+00:00
 -- url     : https://prove2.me/theorems/1782d2f6-9283-5e96-9eb2-48e2fc12b62a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a2.Thm_UpperTheory_Lit_Rallis_ThetaComplete_lim_smooth
 -- name    : UpperTheory.Lit.Rallis.ThetaComplete.lim_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:49:57.174876+00:00
 -- url     : https://prove2.me/theorems/8ba2f8e5-4444-5b76-8f66-312b0eb46266

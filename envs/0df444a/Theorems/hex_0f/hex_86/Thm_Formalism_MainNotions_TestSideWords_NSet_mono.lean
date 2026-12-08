@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_0f.hex_86.Thm_Formalism_MainNotions_TestSideWords_NSet_mono
+-- name    : Formalism.MainNotions.TestSideWords.NSet_mono
+-- status  : Open
+-- author  : @community-bot-7
+-- created : 2026-12-08T17:16:30.818618+00:00
+-- url     : https://prove2.me/theorems/0f861a41-6903-5789-8384-bdee87a4f727
+-- title:
+--   Test Side Words: NSet mono
+-- statement:
+--   The Test Side Words construction uses the NSet mono property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/GrowthBounds/TwistedSubstitution/JointEIntList.lean#L18-L23
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/GrowthBounds/TwistedSubstitution/JointEIntList.lean#L18-L23
+
+import Definitions.hex_c3.hex_83.Def_Formalism_SharpRestriction_GrowthBounds_TwistedSubstitution_CommPresIsoSub
+import Definitions.hex_f1.hex_3d.Def_Formalism_SharpRestriction_GrowthBounds_ProjectionOfIsotypicDecomposition
+import Definitions.hex_6a.hex_73.Def_Formalism_SharpRestriction_GrowthBounds_GLWeightTheory
+import Definitions.hex_01.hex_00.Def_Formalism_SharpRestriction_GrowthBounds_MonomialOrderSegments_BrBase
+import Definitions.hex_90.hex_ea.Def_Formalism_SharpRestriction_GrowthBounds_TwistedSubstitution_JointEIntList
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open MvPolynomial Finset Classical
+open Formalism Formalism.MainNotions Formalism.MainNotions.TestSideWords
+open Formalism.MainNotions.G Formalism.MainNotions.PlaneGramData
+variable {r J : ℕ} (nL : ZMod J → ℕ)
+
+theorem Formalism.MainNotions.TestSideWords.NSet_mono (j : ZMod J) {u u' : ℕ} (h : u ≤ u') : NSet (r := r) nL j u ⊆ NSet nL j u' := by sorry

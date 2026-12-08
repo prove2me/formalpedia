@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_45.Thm_GlobalTheory_DiscChar_isDiscreteWith_cusp
 -- name    : GlobalTheory.DiscChar.isDiscreteWith_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:46:01.863071+00:00
 -- url     : https://prove2.me/theorems/47450f19-b0bc-5429-87b7-7d510f6d5413

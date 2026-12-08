@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_8f.Thm_P2M_PositivityTheory_Rg_Sw_Glob_DerOneBH_mt_mul__66ee6f518ad2
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_DerOneBH_mt_mul__66ee6f518ad2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:18:04.142749+00:00
 -- url     : https://prove2.me/theorems/188f76a2-8e65-5b4a-8ff4-e8b9524c566c

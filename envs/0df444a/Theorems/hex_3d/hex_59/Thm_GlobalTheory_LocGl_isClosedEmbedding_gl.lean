@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_59.Thm_GlobalTheory_LocGl_isClosedEmbedding_gl
 -- name    : GlobalTheory.LocGl.isClosedEmbedding_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:48:22.558574+00:00
 -- url     : https://prove2.me/theorems/3d591e0a-ee28-5ef8-b7d0-0211f0da6f07

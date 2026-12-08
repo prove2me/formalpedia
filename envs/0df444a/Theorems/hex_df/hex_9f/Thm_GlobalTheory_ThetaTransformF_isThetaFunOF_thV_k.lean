@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_9f.Thm_GlobalTheory_ThetaTransformF_isThetaFunOF_thV_k
 -- name    : GlobalTheory.ThetaTransformF.isThetaFunOF_thV_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:51:53.75223+00:00
 -- url     : https://prove2.me/theorems/df9f0c9c-0bbd-5a14-843a-155e74c9d49f

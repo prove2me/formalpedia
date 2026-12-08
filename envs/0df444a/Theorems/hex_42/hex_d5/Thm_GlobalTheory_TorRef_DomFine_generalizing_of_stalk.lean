@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d5.Thm_GlobalTheory_TorRef_DomFine_generalizing_of_stalk
 -- name    : GlobalTheory.TorRef.DomFine.generalizing_of_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:16:06.732796+00:00
 -- url     : https://prove2.me/theorems/42d5adfa-a018-5070-b53f-916e9d7028f9

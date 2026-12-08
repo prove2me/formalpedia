@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8a.Thm_GlobalTheory_IwLine_iwasawa_line
 -- name    : GlobalTheory.IwLine.iwasawa_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:00:35.327948+00:00
 -- url     : https://prove2.me/theorems/e88ab2e9-1557-5424-98c3-82f7610232cc

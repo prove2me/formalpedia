@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_c2.Thm_GlobalTheory_LocM_coeff_ext
 -- name    : GlobalTheory.LocM.coeff_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:50:18.477059+00:00
 -- url     : https://prove2.me/theorems/c1c2ec12-3f6d-5353-8ae6-e2ac93d32083

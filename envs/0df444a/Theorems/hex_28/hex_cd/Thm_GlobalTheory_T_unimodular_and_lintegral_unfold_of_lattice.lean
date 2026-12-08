@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_cd.Thm_GlobalTheory_T_unimodular_and_lintegral_unfold_of_lattice
 -- name    : GlobalTheory.T.unimodular_and_lintegral_unfold_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:10:46.48876+00:00
 -- url     : https://prove2.me/theorems/28cd7685-23ef-5c62-bf3b-b3c246ae7b35

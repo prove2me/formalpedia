@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_8a.Thm_GlobalTheory_Adopt_thetaTransform_injOn_adelicSchwartzSpace
 -- name    : GlobalTheory.Adopt.thetaTransform_injOn_adelicSchwartzSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:06:21.310626+00:00
 -- url     : https://prove2.me/theorems/788aa0cd-0106-5ba0-acdb-81f0e13c5f37

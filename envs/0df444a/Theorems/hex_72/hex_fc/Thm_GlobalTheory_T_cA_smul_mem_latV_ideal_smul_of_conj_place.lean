@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_fc.Thm_GlobalTheory_T_cA_smul_mem_latV_ideal_smul_of_conj_place
 -- name    : GlobalTheory.T.cA_smul_mem_latV_ideal_smul_of_conj_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:06:20.063699+00:00
 -- url     : https://prove2.me/theorems/72fced85-8000-5d24-b519-d5eefc76da26

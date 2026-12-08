@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f5.Thm_Formalism_MainNotions_ColumnSystems_Pf_third_key_of_order
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.third_key_of_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:06:42.031755+00:00
 -- url     : https://prove2.me/theorems/8af57027-e04f-5ffa-948f-d8592492bb56

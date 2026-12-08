@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4e.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_trm_cont
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IL.trm_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:04:04.577514+00:00
 -- url     : https://prove2.me/theorems/214e336e-b4da-5dab-81e2-ea7f201a7862

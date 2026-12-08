@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f7.Thm_GlobalTheory_CompanionTheory_PcB_nzx_zero
 -- name    : GlobalTheory.CompanionTheory.PcB.nzx_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:05:31.905362+00:00
 -- url     : https://prove2.me/theorems/6ff7d3d7-141c-5b6f-a870-7dbd38224e07

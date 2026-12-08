@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9b.Thm_GlobalTheory_SeeSaw_prod_local_cells
 -- name    : GlobalTheory.SeeSaw.prod_local_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:22:57.163903+00:00
 -- url     : https://prove2.me/theorems/779b4022-9114-51a8-94da-4b5e6660a50f

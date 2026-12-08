@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_36.Thm_Formalism_L2_Col_ctl_det_red
 -- name    : Formalism.L2.Col.ctl_det_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:45:53.762547+00:00
 -- url     : https://prove2.me/theorems/c3369c68-17de-5d0b-93d0-07503ea1840b

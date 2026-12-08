@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c9.Thm_Formalism_MainNotions_TestSideWords_tenOp_of_OB
 -- name    : Formalism.MainNotions.TestSideWords.tenOp_of_OB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:47:57.307967+00:00
 -- url     : https://prove2.me/theorems/ddc9e406-b341-5987-8398-ae1ef54306e3

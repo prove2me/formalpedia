@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_48.Thm_Formalism_L2_Col_th_pull_tauOf
 -- name    : Formalism.L2.Col.th_pull_tauOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:42:56.207924+00:00
 -- url     : https://prove2.me/theorems/6148e867-c7f0-5663-a5a2-a7fbf749fefe

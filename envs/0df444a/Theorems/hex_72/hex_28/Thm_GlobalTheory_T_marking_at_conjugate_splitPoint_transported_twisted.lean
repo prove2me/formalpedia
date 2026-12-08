@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_28.Thm_GlobalTheory_T_marking_at_conjugate_splitPoint_transported_twisted
 -- name    : GlobalTheory.T.marking_at_conjugate_splitPoint_transported_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:13:30.380621+00:00
 -- url     : https://prove2.me/theorems/72281b7b-07f4-5913-afcf-4393fb7dd79d

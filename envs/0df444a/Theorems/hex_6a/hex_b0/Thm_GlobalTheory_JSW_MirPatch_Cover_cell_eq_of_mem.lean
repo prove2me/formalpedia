@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b0.Thm_GlobalTheory_JSW_MirPatch_Cover_cell_eq_of_mem
 -- name    : GlobalTheory.JSW.MirPatch.Cover.cell_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:50:30.298583+00:00
 -- url     : https://prove2.me/theorems/6ab0578b-32c9-59bc-a7b4-76e0aeae5901

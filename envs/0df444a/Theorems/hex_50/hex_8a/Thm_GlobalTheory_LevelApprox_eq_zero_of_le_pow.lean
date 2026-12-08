@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_8a.Thm_GlobalTheory_LevelApprox_eq_zero_of_le_pow
 -- name    : GlobalTheory.LevelApprox.eq_zero_of_le_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:09:09.934974+00:00
 -- url     : https://prove2.me/theorems/508a7967-e405-5883-9556-34e11ba92f1f

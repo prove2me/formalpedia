@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_35.Thm_GlobalTheory_T_unipotentRadical_adelic_eq_rat_mul_boundedReal_mul_level
 -- name    : GlobalTheory.T.unipotentRadical_adelic_eq_rat_mul_boundedReal_mul_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:27:02.059647+00:00
 -- url     : https://prove2.me/theorems/4f358013-f265-5b70-a33e-053007d13a77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_60.Thm_GlobalTheory_Mem_R3_LiftBrg_ActQ_castGL_castGL_symm
 -- name    : GlobalTheory.Mem.R3.LiftBrg.ActQ.castGL_castGL_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:05:36.758462+00:00
 -- url     : https://prove2.me/theorems/7f60d0f9-b757-5698-8ed9-78abd6e1afca

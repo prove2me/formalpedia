@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f9.Thm_PositivityTheory_Rg_Rsw_L_cutId
 -- name    : PositivityTheory.Rg.Rsw.L.cutId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:50:27.694845+00:00
 -- url     : https://prove2.me/theorems/28f9a743-2f8a-5fee-b1dc-b0a00f63a36d

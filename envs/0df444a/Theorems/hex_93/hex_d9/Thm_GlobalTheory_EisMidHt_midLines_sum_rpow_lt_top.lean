@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d9.Thm_GlobalTheory_EisMidHt_midLines_sum_rpow_lt_top
 -- name    : GlobalTheory.EisMidHt.midLines_sum_rpow_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:19:21.464288+00:00
 -- url     : https://prove2.me/theorems/93d98bb2-0341-58bc-b8a1-e06b22258b20

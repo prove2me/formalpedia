@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b5.Thm_GlobalTheory_CompanionTheory_ThTot_continuous_integral_mul_of_bdd
 -- name    : GlobalTheory.CompanionTheory.ThTot.continuous_integral_mul_of_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:01:06.658152+00:00
 -- url     : https://prove2.me/theorems/07b5bb2c-74cd-5aca-9217-91929084cdbf

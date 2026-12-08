@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_37.Thm_GlobalTheory_ShFam_OpenReg_mono_spMap_algebraMap
 -- name    : GlobalTheory.ShFam.OpenReg.mono_spMap_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:08:39.415785+00:00
 -- url     : https://prove2.me/theorems/48375cd8-5cad-5fa5-b47f-32f1ba21d985

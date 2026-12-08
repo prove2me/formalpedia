@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_6b.Thm_GlobalTheory_LeviSplitChar_levi_chars_split
 -- name    : GlobalTheory.LeviSplitChar.levi_chars_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:51:48.139256+00:00
 -- url     : https://prove2.me/theorems/416b1305-e63a-5344-a5b1-b2c4b9b5ec66

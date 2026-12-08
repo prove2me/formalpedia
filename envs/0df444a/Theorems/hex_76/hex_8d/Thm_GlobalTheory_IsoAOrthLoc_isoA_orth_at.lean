@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_8d.Thm_GlobalTheory_IsoAOrthLoc_isoA_orth_at
 -- name    : GlobalTheory.IsoAOrthLoc.isoA_orth_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:19:32.455382+00:00
 -- url     : https://prove2.me/theorems/768d645c-da86-5596-9000-95477033bdf5

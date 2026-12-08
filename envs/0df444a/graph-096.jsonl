@@ -29935,7 +29935,7 @@
 {"parent": "Development_WeilBound_CoreStatements_TorusUniformisation_ChowMahlerFamilies_XSPullback", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsBundles", "via": ["statement"]}
 {"parent": "Development_WeilBound_CoreStatements_TorusUniformisation_ChowMahlerFamilies_XSPullback", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PComponentDim", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k2858", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ImprovedSteinerForest.Main.bad_block_coefficients_finite", "child": "ImprovedSteinerForest_Main_Certificate", "via": ["statement"]}
+{"parent": "ImprovedSteinerForest.Main.bad_block_coefficients_finite", "child": "ImprovedSteinerForest_Main_Certificate", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k4879", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.bc_transLat", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_BaseCh", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.bc_transLat", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_NablaIndependenceHolds", "via": ["solution", "statement"]}
@@ -77434,7 +77434,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.BaseCount.comp_inlV_mem", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PGenFibreChartDeg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.BaseCount.comp_inlV_mem", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.BaseCount.comp_inlV_mem", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PCoordArithOfFnField", "via": ["solution", "statement"]}
-{"parent": "ImprovedSteinerForest.Main.good_block_coefficients_finite", "child": "ImprovedSteinerForest_Main_Certificate", "via": ["statement"]}
+{"parent": "ImprovedSteinerForest.Main.good_block_coefficients_finite", "child": "ImprovedSteinerForest_Main_Certificate", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Num.LatFlag.flag_pair_of_lat", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_HeckeSectionsIsotropicCommutatorPairingPower", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Num.LatFlag.flag_pair_of_lat", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsFlagIndependence", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Num.LatFlag.flag_pair_of_lat", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsLatFlagPair", "via": ["solution", "statement"]}

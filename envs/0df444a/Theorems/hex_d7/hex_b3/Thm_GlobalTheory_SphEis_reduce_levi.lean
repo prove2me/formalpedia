@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b3.Thm_GlobalTheory_SphEis_reduce_levi
 -- name    : GlobalTheory.SphEis.reduce_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:04:30.673697+00:00
 -- url     : https://prove2.me/theorems/d7b38798-f15e-5edd-8ebe-e9fa5a91cb65

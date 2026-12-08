@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c8.Thm_GlobalTheory_FinPl_RatioStep_conj_transv
 -- name    : GlobalTheory.FinPl.RatioStep.conj_transv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:04:22.330235+00:00
 -- url     : https://prove2.me/theorems/f1c8ff37-6684-5067-94c7-47798e2c1423

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_8d.Thm_Formalism_MainNotions_TestSideWords_nsAt_of
 -- name    : Formalism.MainNotions.TestSideWords.nsAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:00:44.821749+00:00
 -- url     : https://prove2.me/theorems/768d175d-f3ab-5d41-9e90-6b27e1fa427b

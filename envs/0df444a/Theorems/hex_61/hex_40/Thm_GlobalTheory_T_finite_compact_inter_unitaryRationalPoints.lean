@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_40.Thm_GlobalTheory_T_finite_compact_inter_unitaryRationalPoints
 -- name    : GlobalTheory.T.finite_compact_inter_unitaryRationalPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:09:10.635504+00:00
 -- url     : https://prove2.me/theorems/61401732-03ba-5c35-b46b-843d43f84fad

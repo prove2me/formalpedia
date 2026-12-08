@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_7f.Thm_GlobalTheory_StairFrame_exists_basis
 -- name    : GlobalTheory.StairFrame.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:14:02.782868+00:00
 -- url     : https://prove2.me/theorems/e07f4630-1648-503b-aff4-0a1439786716

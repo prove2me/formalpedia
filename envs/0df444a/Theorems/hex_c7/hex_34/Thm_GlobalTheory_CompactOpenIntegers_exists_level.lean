@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_34.Thm_GlobalTheory_CompactOpenIntegers_exists_level
 -- name    : GlobalTheory.CompactOpenIntegers.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:25:53.516481+00:00
 -- url     : https://prove2.me/theorems/c734b60f-bd23-5b13-8f30-e1059117eb01

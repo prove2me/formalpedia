@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_9b.Thm_Formalism_L2_Col_Deco_SameOff_dia
 -- name    : Formalism.L2.Col.Deco.SameOff.dia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:43:05.559198+00:00
 -- url     : https://prove2.me/theorems/b09b7513-3904-57ad-a8d0-1499b106c029

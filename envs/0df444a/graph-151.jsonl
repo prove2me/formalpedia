@@ -23573,11 +23573,11 @@
 {"parent": "GlobalTheory.CompanionTheory.CellTop.idem_eq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EvFinSSOneNot", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CellTop.idem_eq", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_HermitianCellMeasures_CellDefs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CellTop.idem_eq", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SplittingCharactersUnramifiedOffLevelsStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftLevelsGoodPrimesPropertiesStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
+{"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaVacuaMatchingConjugatePrimeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaVacuumHeckeIdentitySplitPlaceStatement", "via": ["solution", "statement"]}
@@ -23588,9 +23588,9 @@
 {"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaAtOfIsEtaConj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CardKerSubspacesAndHeckePolyOfConvolution", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_PeterssonFormProportionalClassSumAllLevelsStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["statement"]}
+{"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["statement"]}
+{"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.exists_transfer", "child": "Formalism_SatakeDualWeyl_KpqSubgroupCompact", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Af.Gk.conjCusp", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HeckeAdjoints_HasPairingOfHerm", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Af.Gk.conjCusp", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HeckeAdjoints_ConjCusp", "via": ["solution", "statement"]}

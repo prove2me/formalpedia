@@ -88633,31 +88633,31 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k2685", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Ad3.K.GA.CtvP.survV_eq", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteAdelicGaussians_HeisenbergLowerCommuteMiddle", "via": ["solution", "statement"]}
 {"parent": "Ad3.K.GA.CtvP.survV_eq", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteAdelicGaussians_InverseLowerLeftNeZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_TwoSidedHeckePartnerInertPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaLiftAdjointKeepsSphericalPartsOffTuple", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaLiftAdjointPreservesHeckeEigenvectorsMatcheStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSplitPrimeHeckeTransferCompositeLift", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSphericalOperatorsRowsNormalEigenspaces", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EqOfSplitVec", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_RealizationFamilyNormalOperators", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LiftIntegOfCuspRapidDecay", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsOpsTuple", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "GlobalTheory.SmVec.GelfScalar.LinAdjOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchurConstantsExistOnChainOfCuspRapidDecay", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftLevelsGoodPrimesProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SingleSplitLabMemSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "GlobalTheory.SmGL.IsSmoothChar.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EigSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsAdjoinSplitHeckeGeneratorsDualsSpherical", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_WeightCocharacterEqOfGoodPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_RealLowestKTypeCoeffSquareIntegrable", "via": ["statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_TwoSidedHeckePartnerInertPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaLiftAdjointKeepsSphericalPartsOffTuple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaLiftAdjointPreservesHeckeEigenvectorsMatcheStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSplitPrimeHeckeTransferCompositeLift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSphericalOperatorsRowsNormalEigenspaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EqOfSplitVec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_RealizationFamilyNormalOperators", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LiftIntegOfCuspRapidDecay", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsOpsTuple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "GlobalTheory.SmVec.GelfScalar.LinAdjOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchurConstantsExistOnChainOfCuspRapidDecay", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftLevelsGoodPrimesProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SingleSplitLabMemSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "GlobalTheory.SmGL.IsSmoothChar.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EigSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsAdjoinSplitHeckeGeneratorsDualsSpherical", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_WeightCocharacterEqOfGoodPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KeptRows.transfer_good", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_RealLowestKTypeCoeffSquareIntegrable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2DualWhittakerPair.CellFubini.integrable_Ff", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeftRightPartialFourierIntegralEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2DualWhittakerPair.CellFubini.integrable_Ff", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegralGL2EqFiberCoordinates", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2DualWhittakerPair.CellFubini.integrable_Ff", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_Lpart", "via": ["solution", "statement"]}

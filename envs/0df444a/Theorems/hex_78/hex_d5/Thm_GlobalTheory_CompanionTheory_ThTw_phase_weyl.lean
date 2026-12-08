@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d5.Thm_GlobalTheory_CompanionTheory_ThTw_phase_weyl
 -- name    : GlobalTheory.CompanionTheory.ThTw.phase_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:13:19.912729+00:00
 -- url     : https://prove2.me/theorems/78d55cb9-2e11-59d6-a4a5-277a19bb457d

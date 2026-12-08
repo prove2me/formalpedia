@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_5b.Thm_GlobalTheory_HCParam_Transposable_smul
 -- name    : GlobalTheory.HCParam.Transposable.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:44:34.898541+00:00
 -- url     : https://prove2.me/theorems/455b9a11-0033-5f20-a578-ac97de4dbd6f

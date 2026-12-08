@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9d.Thm_GlobalTheory_TopFlip_LinGlob_symp_ptA
 -- name    : GlobalTheory.TopFlip.LinGlob.symp_ptA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:17:54.112343+00:00
 -- url     : https://prove2.me/theorems/c29db313-5a68-57f9-a290-9ad8f8937dd4

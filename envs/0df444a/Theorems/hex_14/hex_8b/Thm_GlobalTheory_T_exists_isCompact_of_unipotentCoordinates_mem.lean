@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_8b.Thm_GlobalTheory_T_exists_isCompact_of_unipotentCoordinates_mem
 -- name    : GlobalTheory.T.exists_isCompact_of_unipotentCoordinates_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:04:42.333212+00:00
 -- url     : https://prove2.me/theorems/148b1052-93ed-5835-a3b5-8e184cf06248

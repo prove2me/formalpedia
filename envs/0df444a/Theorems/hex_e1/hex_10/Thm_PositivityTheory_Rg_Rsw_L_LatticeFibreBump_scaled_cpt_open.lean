@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_10.Thm_PositivityTheory_Rg_Rsw_L_LatticeFibreBump_scaled_cpt_open
 -- name    : PositivityTheory.Rg.Rsw.L.LatticeFibreBump.scaled_cpt_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:32:55.662368+00:00
 -- url     : https://prove2.me/theorems/e110f625-7a63-52e3-901c-fbea7cd0c44a

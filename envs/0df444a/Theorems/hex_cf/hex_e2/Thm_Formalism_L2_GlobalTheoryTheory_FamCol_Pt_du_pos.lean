@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e2.Thm_Formalism_L2_GlobalTheoryTheory_FamCol_Pt_du_pos
 -- name    : Formalism.L2.GlobalTheoryTheory.FamCol.Pt.du_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:59:36.006991+00:00
 -- url     : https://prove2.me/theorems/cfe281e1-525d-5e6c-85a6-aefc7388ef2f

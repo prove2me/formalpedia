@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_81.Thm_GlobalTheory_LatBridge_sub_mem_hatL
 -- name    : GlobalTheory.LatBridge.sub_mem_hatL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:07:32.161478+00:00
 -- url     : https://prove2.me/theorems/fe81b326-f2d3-50b9-8ab7-f80740967962

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_1b.Thm_GlobalTheory_LocM_Inhab_eps_over
 -- name    : GlobalTheory.LocM.Inhab.eps_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:47:39.653913+00:00
 -- url     : https://prove2.me/theorems/a01ba62c-ee11-597f-8e67-208515aad491

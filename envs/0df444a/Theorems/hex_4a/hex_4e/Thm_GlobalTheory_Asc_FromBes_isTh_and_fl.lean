@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_4e.Thm_GlobalTheory_Asc_FromBes_isTh_and_fl
 -- name    : GlobalTheory.Asc.FromBes.isTh_and_fl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:02:11.652713+00:00
 -- url     : https://prove2.me/theorems/4a4e8a3c-6fa9-53df-b51e-39de7e8d41b1

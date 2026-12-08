@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6c.Thm_GlobalTheory_T_seesaw_unfolding_symmetry
 -- name    : GlobalTheory.T.seesaw_unfolding_symmetry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:47:53.452826+00:00
 -- url     : https://prove2.me/theorems/186ce9fd-ee4b-525b-abf8-66b7a298acea

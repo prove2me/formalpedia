@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b8.Thm_GlobalTheory_T_isBesselFrame_of_besselDatum_realPlace
 -- name    : GlobalTheory.T.isBesselFrame_of_besselDatum_realPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:32:38.927336+00:00
 -- url     : https://prove2.me/theorems/89b87acd-f17a-58ce-bdc4-fd734c1b9e36

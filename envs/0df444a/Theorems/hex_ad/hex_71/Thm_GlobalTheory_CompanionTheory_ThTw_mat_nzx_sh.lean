@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_71.Thm_GlobalTheory_CompanionTheory_ThTw_mat_nzx_sh
 -- name    : GlobalTheory.CompanionTheory.ThTw.mat_nzx_sh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:48:05.726515+00:00
 -- url     : https://prove2.me/theorems/ad719dae-4678-5e89-8354-5b0068637918

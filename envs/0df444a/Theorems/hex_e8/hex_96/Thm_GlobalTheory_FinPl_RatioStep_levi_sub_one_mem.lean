@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_96.Thm_GlobalTheory_FinPl_RatioStep_levi_sub_one_mem
 -- name    : GlobalTheory.FinPl.RatioStep.levi_sub_one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:03:12.20134+00:00
 -- url     : https://prove2.me/theorems/e8969981-5306-568d-a19d-12b5cce69e53

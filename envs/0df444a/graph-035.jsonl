@@ -30616,7 +30616,7 @@
 {"parent": "PermBlockchain.Failure.proposition_4_6", "child": "agt_games", "via": ["solution", "statement"]}
 {"parent": "PermBlockchain.Failure.proposition_4_7", "child": "PermBlockchain_Failure_Setting", "via": ["solution", "statement"]}
 {"parent": "PermBlockchain.Failure.proposition_4_7", "child": "agt_games", "via": ["solution", "statement"]}
-{"parent": "PermBlockchain.Transfers.lemma_B_1_a", "child": "PermBlockchain_Transfers_Setting", "via": ["statement"]}
+{"parent": "PermBlockchain.Transfers.lemma_B_1_a", "child": "PermBlockchain_Transfers_Setting", "via": ["solution", "statement"]}
 {"parent": "PermBlockchain.Transfers.lemma_B_1_b_threshold_exists_not_unique", "child": "PermBlockchain_Transfers_feeGain", "via": ["statement"]}
 {"parent": "PermBlockchain.Transfers.proof_lemma_B_1_b_ivt_threshold", "child": "PermBlockchain_Transfers_feeGain", "via": ["statement"]}
 {"parent": "PermBlockchain.Transfers.proof_prop_4_9_fee_rule_threshold", "child": "PermBlockchain_Transfers_IsConsistentBelief", "via": ["statement"]}
@@ -83138,7 +83138,7 @@
 {"parent": "ProRataUC.Sustain.Supplement.theorem_4", "child": "ProRataUC_Sustain_Setting", "via": ["solution", "statement"]}
 {"parent": "ProRataUC.Sustain.Supplement.theorem_4", "child": "ProRataUC_Sustain_Supplement_CoalitionValue", "via": ["solution", "statement"]}
 {"parent": "ProRataUC.Sustain.Supplement.theorem_4", "child": "ProRataUC_Sustain_Supplement_Core", "via": ["solution", "statement"]}
-{"parent": "ProRataUC.Sustain.eq_10", "child": "ProRataUC_Sustain_Setting", "via": ["statement"]}
+{"parent": "ProRataUC.Sustain.eq_10", "child": "ProRataUC_Sustain_Setting", "via": ["solution", "statement"]}
 {"parent": "ProRataUC.Sustain.eq_11", "child": "ProRataUC_Sustain_Setting", "via": ["solution", "statement"]}
 {"parent": "ProRataUC.Sustain.lemma_1", "child": "ProRataUC_Sustain_Setting", "via": ["statement"]}
 {"parent": "ProRataUC.Sustain.lemma_6", "child": "ProRataUC_Sustain_Setting", "via": ["statement"]}

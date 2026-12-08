@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b7.Thm_Formalism_L2_GlobalTheoryTheory_FamCol_SameNumbers_symm
 -- name    : Formalism.L2.GlobalTheoryTheory.FamCol.SameNumbers.symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:42:32.399385+00:00
 -- url     : https://prove2.me/theorems/c1b7edfb-fd00-553d-b5b5-0beaede5dbd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_3a.Thm_GlobalTheory_CompanionTheory_ThTw_chi_rat
 -- name    : GlobalTheory.CompanionTheory.ThTw.chi_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:08:14.260222+00:00
 -- url     : https://prove2.me/theorems/b23a841a-bc8b-5ada-99da-313113861a18

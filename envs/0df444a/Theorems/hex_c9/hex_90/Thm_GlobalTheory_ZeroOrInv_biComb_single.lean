@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_90.Thm_GlobalTheory_ZeroOrInv_biComb_single
 -- name    : GlobalTheory.ZeroOrInv.biComb_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:09:23.729831+00:00
 -- url     : https://prove2.me/theorems/c99030bf-00d4-552e-9d73-1b73ae9a10bf

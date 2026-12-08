@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_93.Thm_GlobalTheory_GlueDense_eq_of_specializes_of_isDomain
 -- name    : GlobalTheory.GlueDense.eq_of_specializes_of_isDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:09:21.944111+00:00
 -- url     : https://prove2.me/theorems/6a9351a1-ada2-5605-9669-28aaa1fada72

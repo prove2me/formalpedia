@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_1c.Thm_GlobalTheory_LocMod_Exist_exists_place_closed
 -- name    : GlobalTheory.LocMod.Exist.exists_place_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:26:59.443609+00:00
 -- url     : https://prove2.me/theorems/bc1cc0b4-a69e-51e7-b9f5-a8b562f4c9e2

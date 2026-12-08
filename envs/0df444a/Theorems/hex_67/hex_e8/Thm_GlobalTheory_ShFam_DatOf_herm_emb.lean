@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e8.Thm_GlobalTheory_ShFam_DatOf_herm_emb
 -- name    : GlobalTheory.ShFam.DatOf.herm_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:06:43.334357+00:00
 -- url     : https://prove2.me/theorems/67e86582-a1a7-55a0-ab3f-a8ac33ec3841

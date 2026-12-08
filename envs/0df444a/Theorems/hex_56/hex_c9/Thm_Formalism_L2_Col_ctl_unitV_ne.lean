@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c9.Thm_Formalism_L2_Col_ctl_unitV_ne
 -- name    : Formalism.L2.Col.ctl_unitV_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:43:28.334053+00:00
 -- url     : https://prove2.me/theorems/56c952ea-e7cf-5600-81cc-6a98dde4f036

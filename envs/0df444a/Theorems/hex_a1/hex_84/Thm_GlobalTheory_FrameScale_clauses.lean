@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_84.Thm_GlobalTheory_FrameScale_clauses
 -- name    : GlobalTheory.FrameScale.clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:06:35.702575+00:00
 -- url     : https://prove2.me/theorems/a184f688-c3f9-5c7d-9a43-6a51645d4ffe

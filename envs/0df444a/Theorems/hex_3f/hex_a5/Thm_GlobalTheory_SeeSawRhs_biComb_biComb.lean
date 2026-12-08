@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a5.Thm_GlobalTheory_SeeSawRhs_biComb_biComb
 -- name    : GlobalTheory.SeeSawRhs.biComb_biComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:09:03.181783+00:00
 -- url     : https://prove2.me/theorems/3fa5a760-98e5-5f8c-9137-b19e660d0528

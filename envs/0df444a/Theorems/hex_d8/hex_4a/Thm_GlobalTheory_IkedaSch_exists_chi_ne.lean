@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_4a.Thm_GlobalTheory_IkedaSch_exists_chi_ne
 -- name    : GlobalTheory.IkedaSch.exists_chi_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:19:43.262084+00:00
 -- url     : https://prove2.me/theorems/d84ad146-b274-5765-a68c-6448cdcf4c94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_80.Thm_GlobalTheory_FinPl_Inhab_exists_dia_eq
 -- name    : GlobalTheory.FinPl.Inhab.exists_dia_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:26:28.012291+00:00
 -- url     : https://prove2.me/theorems/2380d323-28ad-5232-8738-bb17d8e2d725

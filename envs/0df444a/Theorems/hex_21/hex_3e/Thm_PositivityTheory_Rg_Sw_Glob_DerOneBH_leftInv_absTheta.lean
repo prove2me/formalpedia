@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_3e.Thm_PositivityTheory_Rg_Sw_Glob_DerOneBH_leftInv_absTheta
 -- name    : PositivityTheory.Rg.Sw.Glob.DerOneBH.leftInv_absTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:19:12.030753+00:00
 -- url     : https://prove2.me/theorems/213e9a8a-8624-5f2a-9e6a-f306c3d14595

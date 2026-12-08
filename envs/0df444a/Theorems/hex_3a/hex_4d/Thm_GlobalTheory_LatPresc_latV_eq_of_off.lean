@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_4d.Thm_GlobalTheory_LatPresc_latV_eq_of_off
 -- name    : GlobalTheory.LatPresc.latV_eq_of_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:24:24.954583+00:00
 -- url     : https://prove2.me/theorems/3a4dafaf-2c6e-5419-8eb9-3a3e5c51082c

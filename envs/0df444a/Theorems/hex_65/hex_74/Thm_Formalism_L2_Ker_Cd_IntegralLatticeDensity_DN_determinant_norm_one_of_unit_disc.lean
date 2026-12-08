@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_74.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_DN_determinant_norm_one_of_unit_disc
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.DN.determinant_norm_one_of_unit_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:03:40.818873+00:00
 -- url     : https://prove2.me/theorems/657416f4-8827-5b52-8dcb-755f6cafe388

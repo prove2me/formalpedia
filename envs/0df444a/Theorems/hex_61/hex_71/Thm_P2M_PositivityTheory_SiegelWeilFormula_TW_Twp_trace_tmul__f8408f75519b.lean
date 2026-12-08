@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_71.Thm_P2M_PositivityTheory_SiegelWeilFormula_TW_Twp_trace_tmul__f8408f75519b
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_TW_Twp_trace_tmul__f8408f75519b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:49:41.963328+00:00
 -- url     : https://prove2.me/theorems/6171da5e-8cd9-5b36-ab01-bc53ebd94b7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ee.Thm_GlobalTheory_DStepLev_comm_inf_fin
 -- name    : GlobalTheory.DStepLev.comm_inf_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:08:27.684689+00:00
 -- url     : https://prove2.me/theorems/77eea39d-2891-513a-b1f0-a565452daa80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_cd.Thm_GlobalTheory_ModuliGenus_exists_crt
 -- name    : GlobalTheory.ModuliGenus.exists_crt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:07:09.284555+00:00
 -- url     : https://prove2.me/theorems/5ccde967-edfa-5b8d-a534-f40d623f2fa7

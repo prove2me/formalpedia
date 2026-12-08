@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_19.Thm_GlobalTheory_GlueDense_isDominant_specMap_stalkSpecializes
 -- name    : GlobalTheory.GlueDense.isDominant_specMap_stalkSpecializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:09:02.018302+00:00
 -- url     : https://prove2.me/theorems/62198c2b-742c-5e44-81e2-523ca03a1c54

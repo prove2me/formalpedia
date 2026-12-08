@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_5b.Thm_GlobalTheory_Mem_Col2_TilQ_prH_single_iC
 -- name    : GlobalTheory.Mem.Col2.TilQ.prH_single_iC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:08:41.054785+00:00
 -- url     : https://prove2.me/theorems/3c5b0a4f-afbd-5e40-9877-519e98f1ba3a

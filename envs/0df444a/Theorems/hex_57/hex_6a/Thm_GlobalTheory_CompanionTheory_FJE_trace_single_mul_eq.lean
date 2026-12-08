@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_6a.Thm_GlobalTheory_CompanionTheory_FJE_trace_single_mul_eq
 -- name    : GlobalTheory.CompanionTheory.FJE.trace_single_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:05:25.832211+00:00
 -- url     : https://prove2.me/theorems/576a48f5-3c82-5871-a040-451287ffe27e

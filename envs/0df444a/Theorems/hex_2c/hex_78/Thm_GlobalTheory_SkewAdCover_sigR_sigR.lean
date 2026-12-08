@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_78.Thm_GlobalTheory_SkewAdCover_sigR_sigR
 -- name    : GlobalTheory.SkewAdCover.sigR_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:04:26.295486+00:00
 -- url     : https://prove2.me/theorems/2c782154-dd86-5d0b-b156-8287c0e61f36

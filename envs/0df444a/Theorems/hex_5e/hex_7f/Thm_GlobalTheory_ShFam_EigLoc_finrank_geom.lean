@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_7f.Thm_GlobalTheory_ShFam_EigLoc_finrank_geom
 -- name    : GlobalTheory.ShFam.EigLoc.finrank_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:12:18.888726+00:00
 -- url     : https://prove2.me/theorems/5e7f0b5a-3bed-59f8-afa9-4e4c74ac703d

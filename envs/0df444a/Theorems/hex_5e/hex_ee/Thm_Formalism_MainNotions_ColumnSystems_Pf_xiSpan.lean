@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ee.Thm_Formalism_MainNotions_ColumnSystems_Pf_xiSpan
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.xiSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:44:46.8784+00:00
 -- url     : https://prove2.me/theorems/5eee0253-67b4-5602-9b7b-7c045866c62c

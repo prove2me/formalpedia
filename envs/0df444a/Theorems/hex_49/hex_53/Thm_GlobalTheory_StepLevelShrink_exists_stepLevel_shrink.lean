@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_53.Thm_GlobalTheory_StepLevelShrink_exists_stepLevel_shrink
 -- name    : GlobalTheory.StepLevelShrink.exists_stepLevel_shrink
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:08:36.398832+00:00
 -- url     : https://prove2.me/theorems/4953416a-f4fe-5d89-8a82-5eed2cd5e010

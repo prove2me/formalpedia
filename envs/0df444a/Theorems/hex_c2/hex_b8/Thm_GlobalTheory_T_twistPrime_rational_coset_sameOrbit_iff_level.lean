@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b8.Thm_GlobalTheory_T_twistPrime_rational_coset_sameOrbit_iff_level
 -- name    : GlobalTheory.T.twistPrime_rational_coset_sameOrbit_iff_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:04:41.758304+00:00
 -- url     : https://prove2.me/theorems/c2b8bea3-8846-51c9-b74f-538cfe8004bf

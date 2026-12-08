@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1a.Thm_GlobalTheory_ThK_CuspTransfer_Smooth_lie_split
 -- name    : GlobalTheory.ThK.CuspTransfer.Smooth.lie_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:31:45.125648+00:00
 -- url     : https://prove2.me/theorems/711a9bce-aa78-5e28-b156-fe08a65d23ee

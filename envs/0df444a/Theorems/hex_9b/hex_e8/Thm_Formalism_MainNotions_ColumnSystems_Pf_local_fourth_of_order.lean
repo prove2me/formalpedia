@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e8.Thm_Formalism_MainNotions_ColumnSystems_Pf_local_fourth_of_order
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.local_fourth_of_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:05:59.774137+00:00
 -- url     : https://prove2.me/theorems/9be8b1fe-dc13-5d82-b60e-57ec56a8dc9b

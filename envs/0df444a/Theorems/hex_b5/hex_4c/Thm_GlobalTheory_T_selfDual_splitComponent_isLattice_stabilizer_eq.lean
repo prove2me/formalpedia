@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4c.Thm_GlobalTheory_T_selfDual_splitComponent_isLattice_stabilizer_eq
 -- name    : GlobalTheory.T.selfDual_splitComponent_isLattice_stabilizer_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:03:39.903898+00:00
 -- url     : https://prove2.me/theorems/b54c3322-8119-56fc-a38b-bb125b9ed9a9

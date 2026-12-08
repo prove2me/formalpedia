@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_9e.Thm_GlobalTheory_T_exists_downArrow_realIntertwiner_with_adjoint
 -- name    : GlobalTheory.T.exists_downArrow_realIntertwiner_with_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:19:21.399318+00:00
 -- url     : https://prove2.me/theorems/ca9e2bc1-1ff4-5baa-9550-c9c153fcf806

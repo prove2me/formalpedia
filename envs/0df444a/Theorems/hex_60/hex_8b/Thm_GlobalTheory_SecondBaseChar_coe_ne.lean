@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_8b.Thm_GlobalTheory_SecondBaseChar_coe_ne
 -- name    : GlobalTheory.SecondBaseChar.coe_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:48:35.998272+00:00
 -- url     : https://prove2.me/theorems/608b7732-4338-566a-824d-f5503d017361

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_93.Thm_GlobalTheory_FoldLine_levi_mul
 -- name    : GlobalTheory.FoldLine.levi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:50:18.162272+00:00
 -- url     : https://prove2.me/theorems/db93a137-5583-5da9-8b99-08382ed8b0ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2d.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_CU_normOne_ideal_pow
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.CU.normOne_ideal_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:27:50.689231+00:00
 -- url     : https://prove2.me/theorems/7e2d1aca-4162-5e1c-8c28-efbe7a92dc57

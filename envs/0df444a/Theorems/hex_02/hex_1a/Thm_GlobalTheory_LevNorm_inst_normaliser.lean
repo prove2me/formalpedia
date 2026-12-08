@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_1a.Thm_GlobalTheory_LevNorm_inst_normaliser
 -- name    : GlobalTheory.LevNorm.inst_normaliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:27:56.348865+00:00
 -- url     : https://prove2.me/theorems/021ac95f-8414-54c3-b629-a30f170850c4

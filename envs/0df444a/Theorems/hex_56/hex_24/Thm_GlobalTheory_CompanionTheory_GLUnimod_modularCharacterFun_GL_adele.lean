@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_24.Thm_GlobalTheory_CompanionTheory_GLUnimod_modularCharacterFun_GL_adele
 -- name    : GlobalTheory.CompanionTheory.GLUnimod.modularCharacterFun_GL_adele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:20:09.028258+00:00
 -- url     : https://prove2.me/theorems/562447fa-bc5f-5805-8b63-baadc2e5fb74

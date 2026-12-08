@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_55.Thm_GlobalTheory_T_exists_homeomorph_wittFlagCoordinates
 -- name    : GlobalTheory.T.exists_homeomorph_wittFlagCoordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:06:07.675498+00:00
 -- url     : https://prove2.me/theorems/ef550f7c-1faf-5f4b-a94d-0647b0e1119c

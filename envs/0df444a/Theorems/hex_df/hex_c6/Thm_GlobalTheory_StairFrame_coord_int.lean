@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c6.Thm_GlobalTheory_StairFrame_coord_int
 -- name    : GlobalTheory.StairFrame.coord_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:14:11.277813+00:00
 -- url     : https://prove2.me/theorems/dfc6779b-434c-5c68-aac6-3f8d2f42d6e5

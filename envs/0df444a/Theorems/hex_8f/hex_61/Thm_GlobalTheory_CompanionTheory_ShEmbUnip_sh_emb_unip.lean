@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_61.Thm_GlobalTheory_CompanionTheory_ShEmbUnip_sh_emb_unip
 -- name    : GlobalTheory.CompanionTheory.ShEmbUnip.sh_emb_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:04:13.633399+00:00
 -- url     : https://prove2.me/theorems/8f61e399-75d7-540d-87a3-c5c688745082

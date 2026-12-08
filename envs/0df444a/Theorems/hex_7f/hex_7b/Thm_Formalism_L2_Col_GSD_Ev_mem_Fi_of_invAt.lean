@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7b.Thm_Formalism_L2_Col_GSD_Ev_mem_Fi_of_invAt
 -- name    : Formalism.L2.Col.GSD.Ev.mem_Fi_of_invAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:45:00.349292+00:00
 -- url     : https://prove2.me/theorems/7f7b0da9-2a53-5a33-a6ab-d9ab6a065a3e

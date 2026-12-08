@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a3.Thm_GlobalTheory_CompanionTheory_IwJac_jacHk
 -- name    : GlobalTheory.CompanionTheory.IwJac.jacHk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:48:01.167164+00:00
 -- url     : https://prove2.me/theorems/59a35f02-d584-5eb8-9944-259443d39b2e

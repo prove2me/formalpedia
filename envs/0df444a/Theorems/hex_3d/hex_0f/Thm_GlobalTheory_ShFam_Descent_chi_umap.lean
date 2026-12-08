@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_0f.Thm_GlobalTheory_ShFam_Descent_chi_umap
 -- name    : GlobalTheory.ShFam.Descent.chi_umap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:50:50.956731+00:00
 -- url     : https://prove2.me/theorems/3d0f3426-3344-5b7c-a168-46afc1e19176

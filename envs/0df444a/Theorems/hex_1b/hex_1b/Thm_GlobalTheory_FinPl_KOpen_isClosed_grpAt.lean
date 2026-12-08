@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1b.Thm_GlobalTheory_FinPl_KOpen_isClosed_grpAt
 -- name    : GlobalTheory.FinPl.KOpen.isClosed_grpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:01:33.024768+00:00
 -- url     : https://prove2.me/theorems/1b1bef33-08bf-5554-b950-1f6ce688f3ae

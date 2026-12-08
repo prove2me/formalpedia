@@ -16423,40 +16423,40 @@
 {"parent": "Formalism.FourierDecayAlt.Final.qx_actualStart", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FinitePointSets", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.Final.qx_actualStart", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FixedPointsGramVector", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.Final.qx_actualStart", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LeftTypeAction", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsQProjOverBaseChangeAndFiniteRestrict", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsEquivStdSymp", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsGoodThetaComplexClassUnitaryFullLevelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsWeilIsRoot", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaLevelShapePrimitivityPullbackDescent", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueMapToThetaFamilyOpenPartStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsThetaLevelAbelianSchemePullback", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaClosureOpenFamilyQprojFlatReducedExtStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsPrimitiveRootMapOfNatCastNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_NonemptyThetaFamilyOverOpenClosureStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ActOfGenerators", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LeRingKrullDimThetaFamilyGenericFibreStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModuliPrimePowerFullLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsIsPELOfTmap", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsGrpPullbackOfIso", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_MinimalAndDimLe", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SmoothOfRelativeDimensionOfDimOfDirectionsLe", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsIsPELTripleOfDenseFibresStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_TangentLeDimStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PelObjectFibreFromComplexCharZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaLevelPullbackIdCompCancel", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AbProj", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsQProjOverBaseChangeAndFiniteRestrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsEquivStdSymp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsGoodThetaComplexClassUnitaryFullLevelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsWeilIsRoot", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaLevelShapePrimitivityPullbackDescent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueMapToThetaFamilyOpenPartStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsThetaLevelAbelianSchemePullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaClosureOpenFamilyQprojFlatReducedExtStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsPrimitiveRootMapOfNatCastNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_NonemptyThetaFamilyOverOpenClosureStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ActOfGenerators", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LeRingKrullDimThetaFamilyGenericFibreStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModuliPrimePowerFullLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsIsPELOfTmap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsGrpPullbackOfIso", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_MinimalAndDimLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SmoothOfRelativeDimensionOfDimOfDirectionsLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsIsPELTripleOfDenseFibresStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_TangentLeDimStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PelObjectFibreFromComplexCharZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaLevelPullbackIdCompCancel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AbProj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_moduli_prime_power_level", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Vanish2.ninf_closed", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_HermitianETransportInvariant", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Vanish2.ninf_closed", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_ConcreteLevelAdelicSubset", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Vanish2.ninf_closed", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_NilradicalLatticeZMemSpan", "via": ["solution", "statement"]}
@@ -44190,7 +44190,7 @@
 {"parent": "PositivityTheory.ThKG.Tow.Levi.sig_sig", "child": "Development_WeilBound_ThetaLifts_EigenvalueEndgame_PlaneRemovalConfiguration", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.Tow.Levi.sig_sig", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_EqPlaceIdemOfIsPrimeIdem", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.Tow.Levi.sig_sig", "child": "Development_WeilBound_ThetaLifts_TowerModels_LeviAd", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.two_sided_exit", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.two_sided_exit", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx3.AD.ld_vanish", "child": "Formalism_HermitianCurvature_StatementFr", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx3.AD.ld_vanish", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_DerivedCoefficientIntegrable", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx3.AD.ld_vanish", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_InterlaceSignTwo", "via": ["solution", "statement"]}

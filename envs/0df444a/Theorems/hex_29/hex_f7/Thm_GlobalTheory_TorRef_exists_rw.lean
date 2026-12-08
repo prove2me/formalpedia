@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f7.Thm_GlobalTheory_TorRef_exists_rw
 -- name    : GlobalTheory.TorRef.exists_rw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:18:31.379386+00:00
 -- url     : https://prove2.me/theorems/29f70a8b-e8dc-5be6-ba8c-809b0355ebab

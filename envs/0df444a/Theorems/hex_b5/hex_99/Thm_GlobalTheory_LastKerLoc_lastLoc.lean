@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_99.Thm_GlobalTheory_LastKerLoc_lastLoc
 -- name    : GlobalTheory.LastKerLoc.lastLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:38:30.783991+00:00
 -- url     : https://prove2.me/theorems/b5998f0c-e756-59b5-abc2-a06fc50e4ddb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_eb.Thm_GlobalTheory_IsoTermMean_mean_isoTerm_invariant
 -- name    : GlobalTheory.IsoTermMean.mean_isoTerm_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:17:45.932195+00:00
 -- url     : https://prove2.me/theorems/c6eb10c5-c483-544f-9de7-8588862ed92b

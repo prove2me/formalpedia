@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ce.Thm_Formalism_L2_Col_mem_RatSpanG_iff
 -- name    : Formalism.L2.Col.mem_RatSpanG_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:39:47.079417+00:00
 -- url     : https://prove2.me/theorems/38cee16a-8542-5561-b624-6145854199a3

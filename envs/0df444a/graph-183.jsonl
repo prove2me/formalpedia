@@ -12274,7 +12274,7 @@
 {"parent": "GlobalTheory.ArchKX.isLinearMap_archActX", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsCompactIsOpenUnitsAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchKX.isLinearMap_archActX", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k4042", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.exists_holoDisk_family_of_chartDbarOp_curve", "child": "FiniteEnergyPlane_DiskSobolevJets", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_holoDisk_family_of_chartDbarOp_curve", "child": "FiniteEnergyPlane_DiskSobolevJets", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LFUDom.digitSum_mul_zpow", "child": "GroundTheory_AutomorphicForms_MacdonaldWhittaker", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LFUDom.digitSum_mul_zpow", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FintypeResidue", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LFUDom.digitSum_mul_zpow", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalFunctionalSectionNonvanishing", "via": ["solution", "statement"]}

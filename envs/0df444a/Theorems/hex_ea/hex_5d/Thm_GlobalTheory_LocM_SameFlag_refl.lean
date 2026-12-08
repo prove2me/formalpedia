@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5d.Thm_GlobalTheory_LocM_SameFlag_refl
 -- name    : GlobalTheory.LocM.SameFlag.refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:49:48.02326+00:00
 -- url     : https://prove2.me/theorems/ea5dbfa3-004a-52cf-bf00-19bcac890dce

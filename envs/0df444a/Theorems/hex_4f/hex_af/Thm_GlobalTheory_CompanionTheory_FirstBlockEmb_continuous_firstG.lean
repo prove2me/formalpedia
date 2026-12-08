@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_af.Thm_GlobalTheory_CompanionTheory_FirstBlockEmb_continuous_firstG
 -- name    : GlobalTheory.CompanionTheory.FirstBlockEmb.continuous_firstG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:03:21.39658+00:00
 -- url     : https://prove2.me/theorems/4fafaf28-238b-5603-a61a-895bf96c3eec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_89.Thm_GlobalTheory_LocM_Mdl_affineOpenChart_comp_structure_eq_spMap
 -- name    : GlobalTheory.LocM.Mdl.affineOpenChart_comp_structure_eq_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:49:23.380195+00:00
 -- url     : https://prove2.me/theorems/8689328b-6157-50a5-9b89-78ef49abe81c

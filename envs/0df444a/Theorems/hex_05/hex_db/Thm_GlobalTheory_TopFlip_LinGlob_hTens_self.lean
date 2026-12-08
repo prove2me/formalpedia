@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_db.Thm_GlobalTheory_TopFlip_LinGlob_hTens_self
 -- name    : GlobalTheory.TopFlip.LinGlob.hTens_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:19:07.351454+00:00
 -- url     : https://prove2.me/theorems/05dbb367-d9e1-51fa-927a-da01304cf6e6

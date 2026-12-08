@@ -1,0 +1,42 @@
+-- Prove2me | solution 2 for PositivityTheory.HtPt.Ktw.k_twins
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-08T17:07:11.292371+00:00
+-- url     : https://prove2.me/submissions/480dd8f0-96cc-4971-8fcf-fd61f611f262
+
+import Mathlib
+import Definitions.hex_a3.hex_3d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_TargetSt
+import Definitions.hex_ff.hex_20.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_GenericPointSectionHypotheses
+import Definitions.hex_2a.hex_e7.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsFieldSubalgebraSelf
+import Definitions.hex_b4.hex_3d.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsKodairaGeneric
+import Definitions.hex_07.hex_ef.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_KleimanNefF
+import Definitions.hex_de.hex_79.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsNeZeroOfIsSubvarAlt
+import Definitions.hex_ba.hex_ad.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ChartRingOverOneBlockBase
+import Definitions.hex_4d.hex_57.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ImportsSide
+import Definitions.hex_41.hex_6c.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsNeZeroOfIsSubvar
+import Definitions.hex_23.hex_82.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsSumEqOneOfMulEqOne
+import Definitions.hex_78.hex_ec.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ImportsTer
+import Definitions.hex_7e.hex_28.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ZpowMemSubringOfInvMem
+import Definitions.hex_d8.hex_9e.Def_Development_WeilBound_CoreStatements_HodgeTatePoints_A28
+import Definitions.hex_15.hex_24.Def_Development_WeilBound_CoreStatements_HodgeTatePoints_A53
+import Definitions.hex_f5.hex_bb.Def_Development_WeilBound_CoreStatements_HodgeTatePoints_KTwins
+import Theorems.hex_5e.hex_3c.Thm_PositivityTheory_HtPt_Ktw_a64
+import Theorems.hex_47.hex_f4.Thm_PositivityTheory_HtPt_Ktw_a73
+import Theorems.hex_db.hex_de.Thm_PositivityTheory_HtPt_Ktw_a77
+import Theorems.hex_88.hex_6d.Thm_P2M_UpperTheory_Reformulated_B_DYla1_main__4c524b73bdcb
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.HtPt PositivityTheory.HtPt.Ktw
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.KH GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.Kleiman2
+namespace PositivityTheory.HtPt.Ktw
+theorem _root_.solution : GroundTheory.Heights₂.Heights.Kleiman.GenericPointSectionInput.Statement.{0, 0} → NefProductNonneg.Statement ∧ VeryAmpleNefPlusAmple.Statement ∧ SectionCount.Statement :=
+  fun hR => ⟨a64 hR, a73 hR, a77 hR⟩
+end PositivityTheory.HtPt.Ktw

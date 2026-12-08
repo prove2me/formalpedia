@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_72.Thm_GlobalTheory_Mem_R3_LiftBrg_ActQ_castGL_mem_St_one
 -- name    : GlobalTheory.Mem.R3.LiftBrg.ActQ.castGL_mem_St_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:06:55.181771+00:00
 -- url     : https://prove2.me/theorems/d2726566-7ff4-571f-be6c-5096a79a0201

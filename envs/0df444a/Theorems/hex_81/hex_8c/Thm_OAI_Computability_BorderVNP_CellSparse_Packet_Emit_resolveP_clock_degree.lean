@@ -1,0 +1,28 @@
+-- Prove2me | Theorems.hex_81.hex_8c.Thm_OAI_Computability_BorderVNP_CellSparse_Packet_Emit_resolveP_clock_degree
+-- name    : OAI.Computability.BorderVNP.CellSparse.Packet.Emit.resolveP_clock_degree
+-- status  : Proved
+-- author  : @plainreed
+-- created : 2026-12-08T17:03:43.022565+00:00
+-- url     : https://prove2.me/theorems/818cd310-f1e9-5800-b59b-16f4b9c42680
+-- title:
+--   A clock degree bound for resolving a box reference
+-- statement:
+--   The natural degree of the cost polynomial for resolving a box reference is at most 9. The estimate concerns the fixed polynomial of the concrete procedure.
+-- source:
+--   https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Computability/BorderVNP/CellBoxResolutionMeter.lean#L54
+
+import Mathlib
+import Definitions.hex_e4.hex_fa.Def_BorderMachine433D01
+import Definitions.hex_0a.hex_62.Def_BorderMachine433D02
+import Definitions.hex_c6.hex_46.Def_BorderMachine433D04
+import Definitions.hex_a9.hex_20.Def_OAIQ682EF000
+
+/- Derived from OpenAI, openai/math 3344da59991ed94f9ba711217b29c1d760badfa6
+   (Apache 2.0). Adapted to Prove2Me, Lean 4.33.1. -/
+set_option linter.all false
+-- Reduced names in polynomial degree certificates.
+set_option autoImplicit false
+namespace OAI.Computability.BorderVNP.CellSparse.Packet.Emit
+open OAI.ExactQuantumFactoring.BitStackProgram
+theorem resolveP_clock_degree : resolveP.bound.natDegree ≤ 9 := by sorry
+end OAI.Computability.BorderVNP.CellSparse.Packet.Emit

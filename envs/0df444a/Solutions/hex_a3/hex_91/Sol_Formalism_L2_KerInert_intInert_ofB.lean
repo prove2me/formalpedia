@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for Formalism.L2.KerInert.intInert_ofB
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-08T17:07:42.959697+00:00
+-- url     : https://prove2.me/submissions/fcc7c6f9-9fe9-498b-bc1a-9786e7cb6a0e
+
+import Definitions.hex_3e.hex_4b.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntAsm
+import Definitions.hex_35.hex_b7.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntEasy
+import Definitions.hex_c5.hex_4b.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntPull
+import Definitions.hex_5d.hex_5e.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntStd
+import Definitions.hex_d4.hex_df.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntBasis
+import Definitions.hex_9b.hex_cb.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntTens
+import Definitions.hex_22.hex_01.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_ThFourIntOf
+import Definitions.hex_f5.hex_d1.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_UnitSubstOfLoc
+import Definitions.hex_89.hex_b8.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_MMFour
+import Definitions.hex_a3.hex_c3.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntUnit
+import Definitions.hex_3a.hex_45.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_DegreeLeOfCoeffProdNe
+import Definitions.hex_b7.hex_b7.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_TestVectorMemSchwartzBruhat
+import Definitions.hex_cc.hex_cb.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_JetsModel
+import Definitions.hex_9c.hex_41.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_JetsOrth
+import Definitions.hex_b6.hex_c4.Def_Formalism_LocalToGlobal_InertKernelTheory_FinalB
+import Theorems.hex_2d.hex_3b.Thm_Formalism_L2_KerInert_AlgGrP_algFact_of_transPrime
+import Theorems.hex_f1.hex_d2.Thm_Formalism_L2_KerInert_AlgGrP_algZero_of_transPrime
+import Theorems.hex_6e.hex_41.Thm_Formalism_L2_KerInert_basisInv_of_unitSubst
+import Theorems.hex_df.hex_aa.Thm_Formalism_L2_KerInert_combination_fact
+import Theorems.hex_e5.hex_7e.Thm_Formalism_L2_KerInert_four_products_from_one
+import Theorems.hex_b5.hex_38.Thm_Formalism_L2_KerInert_intInert_of
+import Theorems.hex_f2.hex_65.Thm_Formalism_L2_KerInert_locInv_of
+import Theorems.hex_d3.hex_f8.Thm_Formalism_L2_KerInert_pairing_fact
+import Theorems.hex_22.hex_fb.Thm_Formalism_L2_KerInert_pairs_standard_at_p
+import Theorems.hex_67.hex_e8.Thm_Formalism_L2_KerInert_power_series_linearity
+import Theorems.hex_5b.hex_0b.Thm_Formalism_L2_KerInert_pullback_fact
+import Theorems.hex_b7.hex_5d.Thm_Formalism_L2_KerInert_pullback_torsion
+import Theorems.hex_17.hex_89.Thm_Formalism_L2_KerInert_tensor_matrix_units_fact
+import Theorems.hex_50.hex_e3.Thm_Formalism_L2_KerInert_thFourInt_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.KerInert
+namespace Formalism.L2.KerInert
+theorem _root_.solution (h : FactsB) : IntInert :=
+  intInert_of combination_fact pairing_fact h.1 pullback_torsion pullback_fact (AlgGrP.algFact_of_transPrime h.2.2.2.2.2)
+    power_series_linearity pairs_standard_at_p (basisInv_of_unitSubst h.2.1) tensor_matrix_units_fact
+    (thFourInt_of h.2.2.2.2.1 (locInv_of h.2.2.1) four_products_from_one h.2.2.2.1 (AlgGrP.algZero_of_transPrime h.2.2.2.2.2))
+end Formalism.L2.KerInert

@@ -20989,7 +20989,7 @@
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SiegelPullbackIffEighthPowerPullbackStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LeRingKrullDimThetaFamilyGenericFibreStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SiegelPullbackIdCompCancel", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsIsE8IsSharpBasis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsSeparatedOfIsQProjOver", "via": ["solution", "statement"]}
@@ -20998,11 +20998,11 @@
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueMapToThetaFamilyOpenPartStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_NonemptySiegelFamilyOverArithmeticBase", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsEighthPowerPrincipalSiegelOfDenseStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsGoodThetaComplexClassE8SharpStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaLevelShapePrimitivityPullbackDescentStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsThetaObjectEighthPowerPrincipalSiegelStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["solution", "statement"]}
@@ -21011,11 +21011,11 @@
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SiegelFamilyTangentDimensionBoundStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaLevelPullbackIdCompCancelStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_E8SharpObjectFibreFromComplexCharZeroStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AbProj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_NonemptyThetaFamilyOverOpenClosureStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.StabilizerIndexVolumes.volume_index_b_bounded", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_StabilizerIndexVolumes_VolumeIndexBBounded", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.StabilizerIndexVolumes.volume_index_b_bounded", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_StabilizerIndexVolumes_VolumeIndexAStable", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.StabilizerIndexVolumes.volume_index_b_bounded", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_StabilizerIndexVolumes_VolumeIndexBStable", "via": ["solution", "statement"]}
@@ -58155,7 +58155,7 @@
 {"parent": "Formalism.L2.SG.Pf.MainEqAna.ampVanishG_sc", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_MainEqSteps", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.MainEqAna.ampVanishG_sc", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NGAnalytic", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.MainEqAna.ampVanishG_sc", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_MainEqAna", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.periodic_classical_domination", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.periodic_classical_domination", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsTerExtra", "child": "Formalism_LocalToGlobal_IndefiniteReal_CxLemmas", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsTerExtra", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_TwistChoiceExample", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsTerExtra", "child": "Formalism_HermitianLattices_HermitianLatticesProofs_LocDual", "via": ["statement"]}
@@ -68465,7 +68465,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ZpowMemOfValOne", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaloisOfPolarized", "via": ["statement"]}
 {"parent": "PositivityTheory.ThKG.Tow.Pln.form_add_right", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.Tow.Pln.form_add_right", "child": "Development_WeilBound_ThetaLifts_TowerModels_PlaneForm", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.clock_properties", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.clock_properties", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaPrime.countable_of_finiteType", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsVeryGeneralPointOfHolomorphicFamily", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaPrime.countable_of_finiteType", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaIdealPrimeAvoidingVariable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaPrime.countable_of_finiteType", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}

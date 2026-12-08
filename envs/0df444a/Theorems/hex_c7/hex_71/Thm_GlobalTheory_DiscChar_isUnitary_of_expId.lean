@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_71.Thm_GlobalTheory_DiscChar_isUnitary_of_expId
 -- name    : GlobalTheory.DiscChar.isUnitary_of_expId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:44:11.432617+00:00
 -- url     : https://prove2.me/theorems/c771d5bc-a4d4-5531-af9e-a58fb55af241

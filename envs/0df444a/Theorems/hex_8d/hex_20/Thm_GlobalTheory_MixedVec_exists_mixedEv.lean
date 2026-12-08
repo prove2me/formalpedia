@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_20.Thm_GlobalTheory_MixedVec_exists_mixedEv
 -- name    : GlobalTheory.MixedVec.exists_mixedEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:14:45.957801+00:00
 -- url     : https://prove2.me/theorems/8d209b45-ccec-5e3f-97c7-52a5108c3caa

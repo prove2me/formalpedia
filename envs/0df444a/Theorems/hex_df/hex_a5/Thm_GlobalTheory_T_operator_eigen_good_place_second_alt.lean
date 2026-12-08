@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a5.Thm_GlobalTheory_T_operator_eigen_good_place_second_alt
 -- name    : GlobalTheory.T.operator_eigen_good_place_second_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:55:10.13423+00:00
 -- url     : https://prove2.me/theorems/dfa54945-b70e-5304-acd5-c23e5188a88d

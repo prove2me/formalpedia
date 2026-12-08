@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c4.Thm_GlobalTheory_ShFam_Pad_RelDim_smooth_XF
 -- name    : GlobalTheory.ShFam.Pad.RelDim.smooth_XF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:14:24.401574+00:00
 -- url     : https://prove2.me/theorems/27c4b823-a74f-53ea-ba4e-b5e3ecae1c24

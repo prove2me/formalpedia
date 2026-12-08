@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_97.Thm_GlobalTheory_SphEis_ColImg_cT_gram
 -- name    : GlobalTheory.SphEis.ColImg.cT_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:04:36.825992+00:00
 -- url     : https://prove2.me/theorems/0c97274f-46f3-5163-892c-bbf96fce99ef

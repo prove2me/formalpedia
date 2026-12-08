@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_02.Thm_GlobalTheory_BiActRight_conjSource_conjAdjoint_apply
 -- name    : GlobalTheory.BiActRight.conjSource_conjAdjoint_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:01:22.755476+00:00
 -- url     : https://prove2.me/theorems/7002d6ca-1afc-5c45-8c98-5a942afd3cbf

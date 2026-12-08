@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_8b.Thm_GlobalTheory_T_levi_embedding_local_stabilizer_mem
 -- name    : GlobalTheory.T.levi_embedding_local_stabilizer_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:20:26.363376+00:00
 -- url     : https://prove2.me/theorems/b88b754b-7707-5f7f-bb7c-f468853af45e

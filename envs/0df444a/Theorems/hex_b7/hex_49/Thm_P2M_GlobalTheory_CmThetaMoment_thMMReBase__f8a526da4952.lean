@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_49.Thm_P2M_GlobalTheory_CmThetaMoment_thMMReBase__f8a526da4952
 -- name    : P2M_GlobalTheory_CmThetaMoment_thMMReBase__f8a526da4952
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:28:29.071024+00:00
 -- url     : https://prove2.me/theorems/b7491e44-1e6d-5b4b-b441-070f4934e07f

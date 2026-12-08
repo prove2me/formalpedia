@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_75.Thm_PositivityTheory_Rg_Rsw_L_LThBdd_theta_levi
 -- name    : PositivityTheory.Rg.Rsw.L.LThBdd.theta_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:15:38.814434+00:00
 -- url     : https://prove2.me/theorems/c975fe62-27f4-51e5-ba70-c4ca768be135

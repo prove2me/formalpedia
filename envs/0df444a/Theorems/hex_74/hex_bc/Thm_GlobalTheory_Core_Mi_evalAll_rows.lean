@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_bc.Thm_GlobalTheory_Core_Mi_evalAll_rows
 -- name    : GlobalTheory.Core.Mi.evalAll_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:35:09.485822+00:00
 -- url     : https://prove2.me/theorems/74bc87f5-bbff-50ec-9819-6a5ca54942d5

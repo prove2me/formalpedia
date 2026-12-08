@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0a.Thm_GlobalTheory_T_doubling_integral_degenerate_section_herm
 -- name    : GlobalTheory.T.doubling_integral_degenerate_section_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:31:06.735853+00:00
 -- url     : https://prove2.me/theorems/750ab524-766b-5455-af9a-862c86db61da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_1c.Thm_PositivityTheory_Rg_Rsw_L_LJPos_snd_ideleAt_mem
 -- name    : PositivityTheory.Rg.Rsw.L.LJPos.snd_ideleAt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:14:57.229956+00:00
 -- url     : https://prove2.me/theorems/a51cec2f-9cb8-544d-b67c-0b807b0ca23e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_4e.Thm_GlobalTheory_LabPinTop_kap_mem_GfC
 -- name    : GlobalTheory.LabPinTop.kap_mem_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:10:02.88193+00:00
 -- url     : https://prove2.me/theorems/e04eb8ab-785d-58df-a472-a4909f69b887

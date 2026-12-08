@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_16.Thm_Formalism_L2_Col_ctl_lamXmsym_congr
 -- name    : Formalism.L2.Col.ctl_lamXmsym_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:43:40.958903+00:00
 -- url     : https://prove2.me/theorems/5416fa30-4da3-56b1-8628-a569891b8365

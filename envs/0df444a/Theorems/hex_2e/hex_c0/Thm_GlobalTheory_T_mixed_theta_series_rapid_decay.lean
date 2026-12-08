@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c0.Thm_GlobalTheory_T_mixed_theta_series_rapid_decay
 -- name    : GlobalTheory.T.mixed_theta_series_rapid_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:42:24.616289+00:00
 -- url     : https://prove2.me/theorems/2ec0d0aa-fb3a-5742-80c0-89043a96fa4a

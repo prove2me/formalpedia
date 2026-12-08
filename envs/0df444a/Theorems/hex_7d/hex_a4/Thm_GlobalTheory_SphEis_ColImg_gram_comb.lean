@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_a4.Thm_GlobalTheory_SphEis_ColImg_gram_comb
 -- name    : GlobalTheory.SphEis.ColImg.gram_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:45:58.112819+00:00
 -- url     : https://prove2.me/theorems/7da40821-a36f-5b08-9fcf-944ed224e7ee

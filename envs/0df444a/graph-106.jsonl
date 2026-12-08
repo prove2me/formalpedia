@@ -43148,7 +43148,7 @@
 {"parent": "GlobalTheory.FieldSize.weberSet_finite_algebraic_permuted", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_LFunctionPositiveConductorFourEight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FieldSize.weberSet_finite_algebraic_permuted", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_InvariantIsAlgebraic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FieldSize.weberSet_finite_algebraic_permuted", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GalStarComplexMultiplicationPoints", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.policy_measurability", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.policy_measurability", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SphLabelOps.exists_hyp", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SupportedSubgroupSplitCommutePrimeIdempotents", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SphLabelOps.exists_hyp", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CompletedLatticeIntegralityFacts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SphLabelOps.exists_hyp", "child": "Formalism_LocalToGlobal_ProjectiveLattices_UnramBridgeHolds", "via": ["solution", "statement"]}

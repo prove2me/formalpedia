@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_97.Thm_PositivityTheory_ThKW_AdelicSchwartzProperties_C_C
 -- name    : PositivityTheory.ThKW.AdelicSchwartzProperties.C_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:13:44.015855+00:00
 -- url     : https://prove2.me/theorems/17972cf6-4e3c-5992-8275-64246746c59a

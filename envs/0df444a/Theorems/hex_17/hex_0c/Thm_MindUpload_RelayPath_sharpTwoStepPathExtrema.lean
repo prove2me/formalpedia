@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0c.Thm_MindUpload_RelayPath_sharpTwoStepPathExtrema
 -- name    : MindUpload.RelayPath.sharpTwoStepPathExtrema
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-08T08:33:12.494154+00:00
 -- url     : https://prove2.me/theorems/170ca895-708c-5c05-881a-c0ff5832d6b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d4.Thm_Formalism_L2_Col_GSD_Dua_ip_jOf
 -- name    : Formalism.L2.Col.GSD.Dua.ip_jOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:15:38.724521+00:00
 -- url     : https://prove2.me/theorems/6dd4075f-0d19-5339-a6fa-fce6d82998bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9f.Thm_GlobalTheory_T_annihilationOperator_doubledHermitianSpace_decomp
 -- name    : GlobalTheory.T.annihilationOperator_doubledHermitianSpace_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:46:38.492279+00:00
 -- url     : https://prove2.me/theorems/959f54da-d193-540b-8357-230e751c119b

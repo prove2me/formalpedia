@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c7.Thm_GlobalTheory_ShFam_EigLoc_exists_generisation
 -- name    : GlobalTheory.ShFam.EigLoc.exists_generisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:49:27.342967+00:00
 -- url     : https://prove2.me/theorems/20c7539f-f5e8-5ebc-98ae-332a9d126bb7

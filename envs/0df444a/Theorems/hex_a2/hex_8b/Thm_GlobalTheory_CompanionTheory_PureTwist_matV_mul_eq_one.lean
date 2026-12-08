@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_8b.Thm_GlobalTheory_CompanionTheory_PureTwist_matV_mul_eq_one
 -- name    : GlobalTheory.CompanionTheory.PureTwist.matV_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:00:25.724653+00:00
 -- url     : https://prove2.me/theorems/a28bd5bd-f70d-50d4-b77c-f259c41c8dc0

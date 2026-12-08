@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a9.Thm_GlobalTheory_T_fockCreationOperatorMultiplier_antilinear
 -- name    : GlobalTheory.T.fockCreationOperatorMultiplier_antilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:11:44.101489+00:00
 -- url     : https://prove2.me/theorems/78a9b8ce-ebeb-5ac5-ada0-e7a2d15dbebd

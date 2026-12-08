@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_3f.Thm_GlobalTheory_CompanionTheory_MM_LatCO_matV_one
 -- name    : GlobalTheory.CompanionTheory.MM.LatCO.matV_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:48:57.448073+00:00
 -- url     : https://prove2.me/theorems/673ff84a-f58c-516e-b544-5db846db3259

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_31.Thm_GlobalTheory_Core_Mi_exists_sBes_unscaled_dual
 -- name    : GlobalTheory.Core.Mi.exists_sBes_unscaled_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:59:31.453602+00:00
 -- url     : https://prove2.me/theorems/6d312f87-141f-5b70-8978-5be345e9b67a

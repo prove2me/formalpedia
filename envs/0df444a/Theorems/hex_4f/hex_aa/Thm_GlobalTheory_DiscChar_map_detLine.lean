@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_aa.Thm_GlobalTheory_DiscChar_map_detLine
 -- name    : GlobalTheory.DiscChar.map_detLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:07:01.608243+00:00
 -- url     : https://prove2.me/theorems/4faa9b63-f39a-5298-aea5-d1b41a2a07c9

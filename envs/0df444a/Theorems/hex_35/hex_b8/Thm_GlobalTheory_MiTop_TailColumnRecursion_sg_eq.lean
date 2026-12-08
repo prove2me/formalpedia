@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b8.Thm_GlobalTheory_MiTop_TailColumnRecursion_sg_eq
 -- name    : GlobalTheory.MiTop.TailColumnRecursion.sg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:47:31.452744+00:00
 -- url     : https://prove2.me/theorems/35b8ad7b-9844-542b-bdc5-91d08cdce9b2

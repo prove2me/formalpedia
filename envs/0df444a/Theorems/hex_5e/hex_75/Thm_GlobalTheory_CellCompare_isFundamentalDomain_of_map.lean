@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_75.Thm_GlobalTheory_CellCompare_isFundamentalDomain_of_map
 -- name    : GlobalTheory.CellCompare.isFundamentalDomain_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:02:13.90742+00:00
 -- url     : https://prove2.me/theorems/5e757f18-5d4d-5870-89d7-ea39b32f824f

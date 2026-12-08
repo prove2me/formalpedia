@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_8a.Thm_GlobalTheory_T_lastStep_tuple_group_classes_coordinates
 -- name    : GlobalTheory.T.lastStep_tuple_group_classes_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:44:29.306654+00:00
 -- url     : https://prove2.me/theorems/2c8a3f8a-4a6b-5ac0-b763-211c93ce77be

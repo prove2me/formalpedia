@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f6.Thm_GlobalTheory_T_unipotent_radical_stabilizer_property
 -- name    : GlobalTheory.T.unipotent_radical_stabilizer_property
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:56:08.851681+00:00
 -- url     : https://prove2.me/theorems/b3f6c5dc-73dc-5db2-a97b-7694095cb7c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_88.Thm_GlobalTheory_GoodPlaceAct_act_omB
 -- name    : GlobalTheory.GoodPlaceAct.act_omB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:48:32.776685+00:00
 -- url     : https://prove2.me/theorems/bc88d8a5-763b-5faa-bf82-790ada7fd069

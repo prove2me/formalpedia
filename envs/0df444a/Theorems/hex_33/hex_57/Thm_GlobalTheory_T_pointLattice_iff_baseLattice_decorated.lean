@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_57.Thm_GlobalTheory_T_pointLattice_iff_baseLattice_decorated
 -- name    : GlobalTheory.T.pointLattice_iff_baseLattice_decorated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:09:10.664522+00:00
 -- url     : https://prove2.me/theorems/33570984-725d-5eb9-bea5-5ba3fc4a7c23

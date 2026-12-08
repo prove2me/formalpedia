@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_dc.Thm_GlobalTheory_T_integral_multiple_path_trivial_character
 -- name    : GlobalTheory.T.integral_multiple_path_trivial_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:17:16.171539+00:00
 -- url     : https://prove2.me/theorems/1fdcc700-f9d6-598c-8bd3-20605e28bf97

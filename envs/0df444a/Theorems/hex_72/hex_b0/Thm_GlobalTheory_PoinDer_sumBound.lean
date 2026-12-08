@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b0.Thm_GlobalTheory_PoinDer_sumBound
 -- name    : GlobalTheory.PoinDer.sumBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:13:50.44963+00:00
 -- url     : https://prove2.me/theorems/72b07bd4-cb60-5c9d-80ff-c1024d7cc5d5

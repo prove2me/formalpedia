@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_93.Thm_GlobalTheory_Mem_Col2_TopCh_eventually_localComponent_mem
 -- name    : GlobalTheory.Mem.Col2.TopCh.eventually_localComponent_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:05:16.8384+00:00
 -- url     : https://prove2.me/theorems/fa933a18-eb0a-5911-a84b-e5989f815c2d

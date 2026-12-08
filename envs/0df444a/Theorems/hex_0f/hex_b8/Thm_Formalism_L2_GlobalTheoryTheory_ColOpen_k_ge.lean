@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b8.Thm_Formalism_L2_GlobalTheoryTheory_ColOpen_k_ge
 -- name    : Formalism.L2.GlobalTheoryTheory.ColOpen.k_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:43:06.364642+00:00
 -- url     : https://prove2.me/theorems/0fb8e8e5-4270-5b5e-b5c8-3aeccd032765

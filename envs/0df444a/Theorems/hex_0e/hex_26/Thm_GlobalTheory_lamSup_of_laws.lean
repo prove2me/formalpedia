@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_26.Thm_GlobalTheory_lamSup_of_laws
 -- name    : GlobalTheory.lamSup_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:48:41.787429+00:00
 -- url     : https://prove2.me/theorems/0e2619c8-17ca-526f-bd7e-c3e71e8f91ab

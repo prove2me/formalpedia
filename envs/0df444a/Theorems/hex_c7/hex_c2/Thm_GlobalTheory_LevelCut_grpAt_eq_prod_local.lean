@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c2.Thm_GlobalTheory_LevelCut_grpAt_eq_prod_local
 -- name    : GlobalTheory.LevelCut.grpAt_eq_prod_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:23:26.209502+00:00
 -- url     : https://prove2.me/theorems/c7c23dc1-ca06-550f-ac6f-d0dbce76ce79

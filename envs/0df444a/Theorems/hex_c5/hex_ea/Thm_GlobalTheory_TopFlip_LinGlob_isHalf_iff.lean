@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ea.Thm_GlobalTheory_TopFlip_LinGlob_isHalf_iff
 -- name    : GlobalTheory.TopFlip.LinGlob.isHalf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:47:31.402483+00:00
 -- url     : https://prove2.me/theorems/c5eafd72-f9d9-587f-9039-49e0d5f325fe

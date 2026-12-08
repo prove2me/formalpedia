@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_3d.Thm_GlobalTheory_FinPl_Inhab_valuation_of_stab
 -- name    : GlobalTheory.FinPl.Inhab.valuation_of_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:25:10.053391+00:00
 -- url     : https://prove2.me/theorems/8e3d9951-7099-57ad-8657-641dbc5c8e72

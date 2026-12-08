@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_1c.Thm_GlobalTheory_T_hermitian_local_data_almost_all
 -- name    : GlobalTheory.T.hermitian_local_data_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:59:21.038871+00:00
 -- url     : https://prove2.me/theorems/3a1c99ea-cde7-553f-a0bd-163d54b7b594

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b2.Thm_Formalism_MainNotions_ColumnSystems_Pf_HomW_one
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.HomW.one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:46:12.604953+00:00
 -- url     : https://prove2.me/theorems/ddb2a1ba-6127-5bdb-98c2-93f01c741a1c

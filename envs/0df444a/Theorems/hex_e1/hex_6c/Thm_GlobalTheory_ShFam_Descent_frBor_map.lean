@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_6c.Thm_GlobalTheory_ShFam_Descent_frBor_map
 -- name    : GlobalTheory.ShFam.Descent.frBor_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:51:20.363476+00:00
 -- url     : https://prove2.me/theorems/e16c1639-4aa0-5a59-9297-f7857cc48818

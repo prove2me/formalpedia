@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ba.Thm_GlobalTheory_T_centralEigenTheta_isFockVector_bounded_degree
 -- name    : GlobalTheory.T.centralEigenTheta_isFockVector_bounded_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:27:24.941509+00:00
 -- url     : https://prove2.me/theorems/10ba5ea8-6415-500b-8f61-a7090c707abf

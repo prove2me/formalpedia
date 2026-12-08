@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_9e.Thm_GlobalTheory_MixedAbsGrowth_actO_actO_inv
 -- name    : GlobalTheory.MixedAbsGrowth.actO_actO_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:05:41.116467+00:00
 -- url     : https://prove2.me/theorems/de9eaccf-5514-5c66-ac23-c592a6ab7e16

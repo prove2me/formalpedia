@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_66.Thm_GlobalTheory_TransportF_thetaTr_eqF
 -- name    : GlobalTheory.TransportF.thetaTr_eqF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:46:56.729412+00:00
 -- url     : https://prove2.me/theorems/55665810-675f-5e49-8b44-cf0ddd677017

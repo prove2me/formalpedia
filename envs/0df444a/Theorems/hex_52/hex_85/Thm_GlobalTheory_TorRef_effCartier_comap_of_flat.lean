@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_85.Thm_GlobalTheory_TorRef_effCartier_comap_of_flat
 -- name    : GlobalTheory.TorRef.effCartier_comap_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:49:36.25869+00:00
 -- url     : https://prove2.me/theorems/52857639-57ec-5387-8a2f-731a2cc03c4e

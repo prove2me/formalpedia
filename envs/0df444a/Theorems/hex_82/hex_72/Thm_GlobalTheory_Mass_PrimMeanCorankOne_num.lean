@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_72.Thm_GlobalTheory_Mass_PrimMeanCorankOne_num
 -- name    : GlobalTheory.Mass.PrimMeanCorankOne.num
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:11:03.350686+00:00
 -- url     : https://prove2.me/theorems/8272cfcc-4603-58ae-aa5d-20036a8994ed

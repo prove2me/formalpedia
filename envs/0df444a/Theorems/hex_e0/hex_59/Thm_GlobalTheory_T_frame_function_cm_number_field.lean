@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_59.Thm_GlobalTheory_T_frame_function_cm_number_field
 -- name    : GlobalTheory.T.frame_function_cm_number_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:42:36.897113+00:00
 -- url     : https://prove2.me/theorems/e059ced8-d32b-5c7c-a6e8-5ff4d6fb39f2

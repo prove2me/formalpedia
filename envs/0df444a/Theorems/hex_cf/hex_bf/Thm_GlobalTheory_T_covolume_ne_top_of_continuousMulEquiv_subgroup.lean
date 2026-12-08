@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_bf.Thm_GlobalTheory_T_covolume_ne_top_of_continuousMulEquiv_subgroup
 -- name    : GlobalTheory.T.covolume_ne_top_of_continuousMulEquiv_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:05:33.883539+00:00
 -- url     : https://prove2.me/theorems/cfbfc54c-a28f-5cc1-91c0-f3181c12f6f3

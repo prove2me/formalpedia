@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d4.Thm_GlobalTheory_RowArrow_lifts_neg
 -- name    : GlobalTheory.RowArrow.lifts_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:25:08.944133+00:00
 -- url     : https://prove2.me/theorems/27d4f82f-5179-589c-a304-135527c4d851

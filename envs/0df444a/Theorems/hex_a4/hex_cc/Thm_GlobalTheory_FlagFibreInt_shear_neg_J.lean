@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_cc.Thm_GlobalTheory_FlagFibreInt_shear_neg_J
 -- name    : GlobalTheory.FlagFibreInt.shear_neg_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:50:26.082303+00:00
 -- url     : https://prove2.me/theorems/a4cc1d39-f559-5228-8db4-94eaf0b4e571

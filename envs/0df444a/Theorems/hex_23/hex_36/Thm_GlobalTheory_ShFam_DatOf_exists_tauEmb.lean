@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_36.Thm_GlobalTheory_ShFam_DatOf_exists_tauEmb
 -- name    : GlobalTheory.ShFam.DatOf.exists_tauEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:49:05.182483+00:00
 -- url     : https://prove2.me/theorems/23368abd-f2cc-5990-abac-334d899cd0b2

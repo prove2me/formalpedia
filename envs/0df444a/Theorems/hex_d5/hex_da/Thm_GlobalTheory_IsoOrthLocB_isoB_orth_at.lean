@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_da.Thm_GlobalTheory_IsoOrthLocB_isoB_orth_at
 -- name    : GlobalTheory.IsoOrthLocB.isoB_orth_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:20:13.411633+00:00
 -- url     : https://prove2.me/theorems/d5da4ae3-0f2d-55a5-aff3-109b0d49c109

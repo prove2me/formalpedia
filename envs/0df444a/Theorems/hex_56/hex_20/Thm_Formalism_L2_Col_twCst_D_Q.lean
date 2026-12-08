@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_20.Thm_Formalism_L2_Col_twCst_D_Q
 -- name    : Formalism.L2.Col.twCst_D_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:43:37.062701+00:00
 -- url     : https://prove2.me/theorems/56205496-d2c0-5874-a39b-1d73f109876b

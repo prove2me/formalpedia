@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_17.Thm_GlobalTheory_LocMod_SplitHecke_tame_and_res
 -- name    : GlobalTheory.LocMod.SplitHecke.tame_and_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:46:42.799999+00:00
 -- url     : https://prove2.me/theorems/1c17cdb0-bdd8-5daa-ad69-ab029f8e332d

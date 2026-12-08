@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b9.Thm_GlobalTheory_LocM_Inhab_zs
 -- name    : GlobalTheory.LocM.Inhab.zs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:13:56.088084+00:00
 -- url     : https://prove2.me/theorems/d8b9e5f1-8305-5786-a848-194d87f2fdae

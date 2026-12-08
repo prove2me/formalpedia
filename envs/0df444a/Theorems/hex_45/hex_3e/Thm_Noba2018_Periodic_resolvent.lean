@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_3e.Thm_Noba2018_Periodic_resolvent
 -- name    : Noba2018.Periodic.resolvent
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:42:33.006058+00:00
 -- url     : https://prove2.me/theorems/453e5c84-3993-5217-966a-f6fc4a12f257

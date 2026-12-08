@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_17.Thm_GlobalTheory_SeeSaw_TupModel_valLastX
 -- name    : GlobalTheory.SeeSaw.TupModel.valLastX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:25:32.583066+00:00
 -- url     : https://prove2.me/theorems/8817d263-8c2d-5ba5-aa26-fc553e7a045b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_67.Thm_GlobalTheory_CompanionTheory_EisE_eisMeas
 -- name    : GlobalTheory.CompanionTheory.EisE.eisMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:09:21.607707+00:00
 -- url     : https://prove2.me/theorems/1a67eae4-bef0-5201-80a6-d35d080da752

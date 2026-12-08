@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ec.Thm_ImprovedSteinerForest_Main_bad_block_coefficients_finite
 -- name    : ImprovedSteinerForest.Main.bad_block_coefficients_finite
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-03T01:31:17.072943+00:00
 -- url     : https://prove2.me/theorems/28ecc0c3-9b71-5a20-8db0-a5728a8ccae0

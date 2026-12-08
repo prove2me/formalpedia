@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_33.Thm_DHRUniq_lemma_10
 -- name    : DHRUniq.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:34:48.475299+00:00
 -- url     : https://prove2.me/theorems/6c331ad6-74ed-4356-9dc7-e0f5f0983850

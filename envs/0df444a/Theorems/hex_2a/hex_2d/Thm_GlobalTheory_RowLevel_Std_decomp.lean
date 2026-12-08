@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_2d.Thm_GlobalTheory_RowLevel_Std_decomp
 -- name    : GlobalTheory.RowLevel.Std.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:47:27.632037+00:00
 -- url     : https://prove2.me/theorems/2a2d299c-230d-55f9-b9f5-2441944b2b4b

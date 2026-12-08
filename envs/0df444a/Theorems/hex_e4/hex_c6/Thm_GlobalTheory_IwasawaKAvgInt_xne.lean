@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c6.Thm_GlobalTheory_IwasawaKAvgInt_xne
 -- name    : GlobalTheory.IwasawaKAvgInt.xne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:04:54.223012+00:00
 -- url     : https://prove2.me/theorems/e4c64ee7-f65d-5690-a273-ab418cd2809b

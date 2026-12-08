@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_36.Thm_GlobalTheory_SliceTwo_slice_cpt_mem
 -- name    : GlobalTheory.SliceTwo.slice_cpt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:03:02.828001+00:00
 -- url     : https://prove2.me/theorems/76366e3f-cc52-5967-a97e-aaae0a6b8af2

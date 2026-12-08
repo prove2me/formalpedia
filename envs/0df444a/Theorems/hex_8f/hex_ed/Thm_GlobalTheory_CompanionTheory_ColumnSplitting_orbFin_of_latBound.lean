@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ed.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_orbFin_of_latBound
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.orbFin_of_latBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:40:56.430214+00:00
 -- url     : https://prove2.me/theorems/8fedb8f0-f01f-55c3-9ea7-f81869a801b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ce.Thm_Formalism_L2_Col_twZeta_ne
 -- name    : Formalism.L2.Col.twZeta_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:58:21.678726+00:00
 -- url     : https://prove2.me/theorems/48ce1633-f579-5d33-b5c4-964eeb7a9f4e

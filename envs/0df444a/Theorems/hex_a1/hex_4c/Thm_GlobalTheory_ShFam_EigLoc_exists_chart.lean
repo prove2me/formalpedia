@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_4c.Thm_GlobalTheory_ShFam_EigLoc_exists_chart
 -- name    : GlobalTheory.ShFam.EigLoc.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:49:31.115148+00:00
 -- url     : https://prove2.me/theorems/a14c06f6-43f1-59a8-808b-93032d328e2e

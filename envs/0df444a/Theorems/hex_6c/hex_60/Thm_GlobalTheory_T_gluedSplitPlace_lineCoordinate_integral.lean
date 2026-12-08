@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_60.Thm_GlobalTheory_T_gluedSplitPlace_lineCoordinate_integral
 -- name    : GlobalTheory.T.gluedSplitPlace_lineCoordinate_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:43:26.427646+00:00
 -- url     : https://prove2.me/theorems/6c600583-af1d-5faf-b6b3-5248f5b9a37d

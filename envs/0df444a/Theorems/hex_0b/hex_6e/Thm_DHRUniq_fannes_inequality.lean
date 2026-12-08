@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_6e.Thm_DHRUniq_fannes_inequality
 -- name    : DHRUniq.fannes_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:33:11.461005+00:00
 -- url     : https://prove2.me/theorems/0b6ea8e5-28b3-4d73-93d9-34f774670ece

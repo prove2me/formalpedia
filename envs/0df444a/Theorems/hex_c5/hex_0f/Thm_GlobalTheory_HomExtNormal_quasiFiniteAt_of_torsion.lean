@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_0f.Thm_GlobalTheory_HomExtNormal_quasiFiniteAt_of_torsion
 -- name    : GlobalTheory.HomExtNormal.quasiFiniteAt_of_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:50:07.871327+00:00
 -- url     : https://prove2.me/theorems/c50f8d93-1cd2-56da-a19f-3cf74e7ed50b

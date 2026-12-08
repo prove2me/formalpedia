@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_6a.Thm_GlobalTheory_ShFam_OpenReg_prod_iff
 -- name    : GlobalTheory.ShFam.OpenReg.prod_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:45:59.823383+00:00
 -- url     : https://prove2.me/theorems/166abaec-3d7c-50d0-bb9f-1e6539ce65ca

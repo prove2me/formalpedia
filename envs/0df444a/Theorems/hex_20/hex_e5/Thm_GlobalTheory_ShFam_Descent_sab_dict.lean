@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e5.Thm_GlobalTheory_ShFam_Descent_sab_dict
 -- name    : GlobalTheory.ShFam.Descent.sab_dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:49:34.779749+00:00
 -- url     : https://prove2.me/theorems/20e53ba5-c848-5183-939f-d92873b66ad7

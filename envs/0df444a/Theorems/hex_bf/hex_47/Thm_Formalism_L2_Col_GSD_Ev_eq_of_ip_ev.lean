@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_47.Thm_Formalism_L2_Col_GSD_Ev_eq_of_ip_ev
 -- name    : Formalism.L2.Col.GSD.Ev.eq_of_ip_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:16:13.429036+00:00
 -- url     : https://prove2.me/theorems/bf47760d-f12d-5aca-8264-e62cc6c15c43

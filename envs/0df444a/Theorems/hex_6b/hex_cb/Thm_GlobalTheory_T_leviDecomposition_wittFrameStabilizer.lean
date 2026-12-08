@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_cb.Thm_GlobalTheory_T_leviDecomposition_wittFrameStabilizer
 -- name    : GlobalTheory.T.leviDecomposition_wittFrameStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:51:42.39701+00:00
 -- url     : https://prove2.me/theorems/6bcb77c9-5229-5cb7-a758-34bce9fae741

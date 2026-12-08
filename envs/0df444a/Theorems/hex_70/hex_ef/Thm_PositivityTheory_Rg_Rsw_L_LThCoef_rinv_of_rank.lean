@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ef.Thm_PositivityTheory_Rg_Rsw_L_LThCoef_rinv_of_rank
 -- name    : PositivityTheory.Rg.Rsw.L.LThCoef.rinv_of_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:17:47.102708+00:00
 -- url     : https://prove2.me/theorems/70efe9d7-24f0-5197-aef9-bc134347d7f0

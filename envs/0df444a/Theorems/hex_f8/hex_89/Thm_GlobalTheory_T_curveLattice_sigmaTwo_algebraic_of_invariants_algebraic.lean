@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_89.Thm_GlobalTheory_T_curveLattice_sigmaTwo_algebraic_of_invariants_algebraic
 -- name    : GlobalTheory.T.curveLattice_sigmaTwo_algebraic_of_invariants_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:07:53.115227+00:00
 -- url     : https://prove2.me/theorems/f889d675-cdf0-5136-88c2-c40a985bc5ae

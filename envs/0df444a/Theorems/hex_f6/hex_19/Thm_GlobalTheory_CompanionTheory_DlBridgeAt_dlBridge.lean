@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_19.Thm_GlobalTheory_CompanionTheory_DlBridgeAt_dlBridge
 -- name    : GlobalTheory.CompanionTheory.DlBridgeAt.dlBridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:02:54.816755+00:00
 -- url     : https://prove2.me/theorems/f6192581-59db-5a5f-bbc1-682059bcdc63

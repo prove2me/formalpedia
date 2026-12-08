@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_52.Thm_Noba2018_Periodic_positive_drift_periodic
 -- name    : Noba2018.Periodic.positive_drift_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:52:07.512848+00:00
 -- url     : https://prove2.me/theorems/14529176-aab2-538e-904b-e285e5ebdc76

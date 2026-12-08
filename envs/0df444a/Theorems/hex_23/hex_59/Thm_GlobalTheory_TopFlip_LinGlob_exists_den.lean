@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_59.Thm_GlobalTheory_TopFlip_LinGlob_exists_den
 -- name    : GlobalTheory.TopFlip.LinGlob.exists_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:15:02.983002+00:00
 -- url     : https://prove2.me/theorems/2359c389-3270-5354-8b60-cfd4833c6822

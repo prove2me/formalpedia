@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_da.Thm_Formalism_L2_Col_twCst_psi_g
 -- name    : Formalism.L2.Col.twCst_psi_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:44:31.777565+00:00
 -- url     : https://prove2.me/theorems/75dabba6-1a5c-5881-a0ef-90f6bda15edf

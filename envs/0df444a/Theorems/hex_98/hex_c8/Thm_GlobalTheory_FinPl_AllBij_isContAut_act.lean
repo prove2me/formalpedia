@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c8.Thm_GlobalTheory_FinPl_AllBij_isContAut_act
 -- name    : GlobalTheory.FinPl.AllBij.isContAut_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:50:01.627771+00:00
 -- url     : https://prove2.me/theorems/98c8f8a6-c73c-5c6c-a882-16342bdfb846

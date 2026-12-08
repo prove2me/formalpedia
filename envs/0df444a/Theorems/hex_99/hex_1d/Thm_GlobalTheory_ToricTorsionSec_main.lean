@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_1d.Thm_GlobalTheory_ToricTorsionSec_main
 -- name    : GlobalTheory.ToricTorsionSec.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:48:11.706306+00:00
 -- url     : https://prove2.me/theorems/991d496c-4653-5ba3-abd4-4a8ce5943de2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b3.Thm_GlobalTheory_LeviOrigin_alpha_eq
 -- name    : GlobalTheory.LeviOrigin.alpha_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:01:59.55996+00:00
 -- url     : https://prove2.me/theorems/cab304bf-21df-5da8-ba86-35bb29d687f4

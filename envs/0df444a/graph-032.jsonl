@@ -75186,8 +75186,8 @@
 {"parent": "OfflineStochMatch_InfinitePatience_Setting", "child": "EdmondsMatching65_Polyhedron_Graph", "via": ["statement"]}
 {"parent": "OfflineStochMatch_UnitPatience_Setting", "child": "OfflineStochMatch_Attenuation_Setting", "via": ["statement"]}
 {"parent": "OfflineStochMatch_UnitPatience_Setting", "child": "OfflineStochMatch_InfinitePatience_Setting", "via": ["statement"]}
-{"parent": "OfflineStochMatching.UnitPatience.degree_le_one_unit_side", "child": "OfflineStochMatching_UnitPatience_IsDependentRounding", "via": ["statement"]}
-{"parent": "OfflineStochMatching.UnitPatience.degree_le_one_unit_side", "child": "OfflineStochMatching_UnitPatience_IsLPFeasible", "via": ["statement"]}
+{"parent": "OfflineStochMatching.UnitPatience.degree_le_one_unit_side", "child": "OfflineStochMatching_UnitPatience_IsDependentRounding", "via": ["solution", "statement"]}
+{"parent": "OfflineStochMatching.UnitPatience.degree_le_one_unit_side", "child": "OfflineStochMatching_UnitPatience_IsLPFeasible", "via": ["solution", "statement"]}
 {"parent": "OfflineStochMatching.UnitPatience.lemma_1_lp_upper_bound", "child": "OfflineStochMatching_UnitPatience_IsLPOptimal", "via": ["statement"]}
 {"parent": "OfflineStochMatching.UnitPatience.lemma_1_lp_upper_bound", "child": "OfflineStochMatching_UnitPatience_IsValidPolicy", "via": ["statement"]}
 {"parent": "OfflineStochMatching.UnitPatience.lemma_1_lp_upper_bound", "child": "OfflineStochMatching_UnitPatience_policyValue", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_01.Thm_GlobalTheory_EvenOnto_upNe_of_heckeForm
 -- name    : GlobalTheory.EvenOnto.upNe_of_heckeForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:07:26.957116+00:00
 -- url     : https://prove2.me/theorems/8c0197dc-1b4c-515d-90dd-b141576519ed

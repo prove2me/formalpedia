@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6f.Thm_GlobalTheory_RowEx_BottomHecke_weilDatumO_stdLatSp
 -- name    : GlobalTheory.RowEx.BottomHecke.weilDatumO_stdLatSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:08:09.633175+00:00
 -- url     : https://prove2.me/theorems/746f17b0-ab91-528d-bc2c-cd69ba67cf19

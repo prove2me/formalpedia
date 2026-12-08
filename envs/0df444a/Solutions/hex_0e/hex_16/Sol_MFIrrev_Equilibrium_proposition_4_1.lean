@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for MFIrrev.Equilibrium.proposition_4_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-01T14:17:18.375159+00:00
 -- url     : https://prove2.me/submissions/d05f11a4-742e-4994-9c0c-09c7a9c5d05b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_7f.hex_04.Thm_MFIrrev_Equilibrium_barrier_admissible
 import Theorems.hex_2e.hex_67.Thm_MFIrrev_Equilibrium_proposition_4_1_verification

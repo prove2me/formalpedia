@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ca.Thm_GlobalTheory_SplitTransfer_heckeVec_eq_of_isCompAlong
 -- name    : GlobalTheory.SplitTransfer.heckeVec_eq_of_isCompAlong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:05:36.744147+00:00
 -- url     : https://prove2.me/theorems/95cab964-066e-5843-b860-7b4eb3eb464a

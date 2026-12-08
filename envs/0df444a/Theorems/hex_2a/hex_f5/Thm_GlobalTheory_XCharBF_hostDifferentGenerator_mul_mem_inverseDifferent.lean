@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f5.Thm_GlobalTheory_XCharBF_hostDifferentGenerator_mul_mem_inverseDifferent
 -- name    : GlobalTheory.XCharBF.hostDifferentGenerator_mul_mem_inverseDifferent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:17:03.882729+00:00
 -- url     : https://prove2.me/theorems/2af5faca-a696-5292-a8b6-15662aef99f6

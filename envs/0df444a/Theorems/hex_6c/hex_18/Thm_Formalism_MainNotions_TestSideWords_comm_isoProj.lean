@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_18.Thm_Formalism_MainNotions_TestSideWords_comm_isoProj
 -- name    : Formalism.MainNotions.TestSideWords.comm_isoProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:44:25.730693+00:00
 -- url     : https://prove2.me/theorems/6c18f370-ba6e-544d-9d0d-a61e77bd60d8

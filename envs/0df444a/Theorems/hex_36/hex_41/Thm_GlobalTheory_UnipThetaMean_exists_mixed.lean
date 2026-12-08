@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_41.Thm_GlobalTheory_UnipThetaMean_exists_mixed
 -- name    : GlobalTheory.UnipThetaMean.exists_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:27:11.549248+00:00
 -- url     : https://prove2.me/theorems/3641a5eb-6776-5968-b5f3-714b56e58dd7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d6.Thm_GlobalTheory_CompanionTheory_PcFc_MeanBlocks_blk_rat
 -- name    : GlobalTheory.CompanionTheory.PcFc.MeanBlocks.blk_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:04:15.692705+00:00
 -- url     : https://prove2.me/theorems/98d67098-a773-5607-9f24-e3284ededc3e

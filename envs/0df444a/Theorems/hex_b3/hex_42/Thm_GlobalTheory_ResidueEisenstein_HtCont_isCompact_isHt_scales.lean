@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_42.Thm_GlobalTheory_ResidueEisenstein_HtCont_isCompact_isHt_scales
 -- name    : GlobalTheory.ResidueEisenstein.HtCont.isCompact_isHt_scales
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:06:02.968666+00:00
 -- url     : https://prove2.me/theorems/b342584b-c95c-5dd9-bb79-40abbe782e4e

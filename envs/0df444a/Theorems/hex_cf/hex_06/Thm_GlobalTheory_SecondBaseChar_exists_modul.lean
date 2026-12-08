@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_06.Thm_GlobalTheory_SecondBaseChar_exists_modul
 -- name    : GlobalTheory.SecondBaseChar.exists_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:05:12.823678+00:00
 -- url     : https://prove2.me/theorems/cf066d02-782e-500f-b970-5ae493fe2eec

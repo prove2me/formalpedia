@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f3.Thm_GlobalTheory_ptField_main
 -- name    : GlobalTheory.ptField_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:42:54.01059+00:00
 -- url     : https://prove2.me/theorems/edf372eb-c1ec-5aa0-bdf4-9af35ccc2e58

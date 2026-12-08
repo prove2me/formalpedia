@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_2f.Thm_P2M_GlobalTheory_T_mul_lintegral_rpow_le_of_shell_bound__ed42bd9ab8b6
 -- name    : P2M_GlobalTheory_T_mul_lintegral_rpow_le_of_shell_bound__ed42bd9ab8b6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:08:14.25028+00:00
 -- url     : https://prove2.me/theorems/2a2fc0a4-02aa-50dc-86e4-fc242dc3dd2b

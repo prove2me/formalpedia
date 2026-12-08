@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ee.Thm_AHU_PathProblems_theorem_5_5
 -- name    : AHU.PathProblems.theorem_5_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:55:15.917492+00:00
 -- url     : https://prove2.me/theorems/26eef89e-1dc7-5fe4-b1a7-f2fca7fb7cf4

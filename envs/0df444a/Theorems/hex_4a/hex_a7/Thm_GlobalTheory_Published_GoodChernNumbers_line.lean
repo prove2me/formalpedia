@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a7.Thm_GlobalTheory_Published_GoodChernNumbers_line
 -- name    : GlobalTheory.Published.GoodChernNumbers.line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:51:03.180157+00:00
 -- url     : https://prove2.me/theorems/4aa729cd-18c8-5520-8a46-8329898aac0f

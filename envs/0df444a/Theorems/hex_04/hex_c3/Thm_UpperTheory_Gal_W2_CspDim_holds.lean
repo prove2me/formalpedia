@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c3.Thm_UpperTheory_Gal_W2_CspDim_holds
 -- name    : UpperTheory.Gal.W2.CspDim_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:31:44.961792+00:00
 -- url     : https://prove2.me/theorems/04c3912b-8946-53d5-8307-4d1f1c1a2019

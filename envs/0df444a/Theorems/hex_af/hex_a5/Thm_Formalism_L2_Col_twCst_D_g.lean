@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a5.Thm_Formalism_L2_Col_twCst_D_g
 -- name    : Formalism.L2.Col.twCst_D_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:44:11.54511+00:00
 -- url     : https://prove2.me/theorems/afa55268-4808-53a6-9416-ecb83f0370fe

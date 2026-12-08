@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_27.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_vol_unionFd
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IL.vol_unionFd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:01:23.464571+00:00
 -- url     : https://prove2.me/theorems/cc27407b-c860-5676-a909-58cb30f82e7c

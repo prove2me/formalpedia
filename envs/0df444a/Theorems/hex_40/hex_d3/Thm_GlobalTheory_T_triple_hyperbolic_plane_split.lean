@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d3.Thm_GlobalTheory_T_triple_hyperbolic_plane_split
 -- name    : GlobalTheory.T.triple_hyperbolic_plane_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:30:47.781487+00:00
 -- url     : https://prove2.me/theorems/40d341a9-ae1a-5d46-9831-ffb79b4937e7

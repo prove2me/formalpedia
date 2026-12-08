@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_55.Thm_DiscreteGroups_T1_G_Dcy_redSize_nonneg
 -- name    : DiscreteGroups.T1.G.Dcy.redSize_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:08:06.49968+00:00
 -- url     : https://prove2.me/theorems/12557c87-a9e6-5269-8164-7462b18a14ee

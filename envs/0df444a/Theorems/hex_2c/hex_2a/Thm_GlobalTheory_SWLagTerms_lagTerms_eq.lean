@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2a.Thm_GlobalTheory_SWLagTerms_lagTerms_eq
 -- name    : GlobalTheory.SWLagTerms.lagTerms_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:47:50.778998+00:00
 -- url     : https://prove2.me/theorems/2c2ab25f-9ce2-54d2-a5eb-e1e44e31b2a4

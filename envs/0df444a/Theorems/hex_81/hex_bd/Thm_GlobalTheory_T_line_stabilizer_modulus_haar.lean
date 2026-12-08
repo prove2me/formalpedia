@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_bd.Thm_GlobalTheory_T_line_stabilizer_modulus_haar
 -- name    : GlobalTheory.T.line_stabilizer_modulus_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:31:26.881063+00:00
 -- url     : https://prove2.me/theorems/81bd4e1a-7731-51a2-a54b-94edcb56a7b6

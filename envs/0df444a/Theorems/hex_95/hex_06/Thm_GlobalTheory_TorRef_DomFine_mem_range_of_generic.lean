@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_06.Thm_GlobalTheory_TorRef_DomFine_mem_range_of_generic
 -- name    : GlobalTheory.TorRef.DomFine.mem_range_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:14:12.279624+00:00
 -- url     : https://prove2.me/theorems/95067bf3-9246-525f-acd0-242cb42b478e

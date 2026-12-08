@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_fa.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_CU_pow_unitary
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.CU.pow_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:27:57.480513+00:00
 -- url     : https://prove2.me/theorems/d1fa5cbf-03a8-5c9d-933b-ef6b328dc310

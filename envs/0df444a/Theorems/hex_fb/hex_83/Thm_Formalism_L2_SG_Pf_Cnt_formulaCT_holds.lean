@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_83.Thm_Formalism_L2_SG_Pf_Cnt_formulaCT_holds
 -- name    : Formalism.L2.SG.Pf.Cnt.formulaCT_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:46:58.859691+00:00
 -- url     : https://prove2.me/theorems/fb83fb1b-d59e-5276-9824-68f09c9ec855

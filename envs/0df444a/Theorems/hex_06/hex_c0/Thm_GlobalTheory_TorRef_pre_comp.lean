@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c0.Thm_GlobalTheory_TorRef_pre_comp
 -- name    : GlobalTheory.TorRef.pre_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:12:43.182348+00:00
 -- url     : https://prove2.me/theorems/06c0c2d2-48b9-5100-b8a9-3648fbe75a25

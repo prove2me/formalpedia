@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_97.Thm_GlobalTheory_QTw_QExt_bottom_one
 -- name    : GlobalTheory.QTw.QExt.bottom_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:54:02.975109+00:00
 -- url     : https://prove2.me/theorems/0b977401-1e81-5fa4-82cb-b18223ce2dae

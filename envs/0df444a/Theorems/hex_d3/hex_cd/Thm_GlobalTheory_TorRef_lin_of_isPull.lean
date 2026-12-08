@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_cd.Thm_GlobalTheory_TorRef_lin_of_isPull
 -- name    : GlobalTheory.TorRef.lin_of_isPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:18:46.928483+00:00
 -- url     : https://prove2.me/theorems/d3cd2d26-2736-5330-8ed8-abe3a61edffb

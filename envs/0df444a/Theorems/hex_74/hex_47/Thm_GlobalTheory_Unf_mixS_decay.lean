@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_47.Thm_GlobalTheory_Unf_mixS_decay
 -- name    : GlobalTheory.Unf.mixS_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:45:37.238633+00:00
 -- url     : https://prove2.me/theorems/74473c7c-684d-5445-ab37-a00ff9fe906d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_62.Thm_GlobalTheory_rapidDecay_real
 -- name    : GlobalTheory.rapidDecay_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:25:58.617019+00:00
 -- url     : https://prove2.me/theorems/a8627c7c-c071-52d2-84eb-818bb298d135

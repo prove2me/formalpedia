@@ -7831,17 +7831,17 @@
 {"parent": "GlobalTheory.JacquetLevi.conj_mem_UAt", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsPairOfIsTriple", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JacquetLevi.conj_mem_UAt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaActionExistsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JacquetLevi.conj_mem_UAt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviActionLocalGoodPlace", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "GlobalTheory.PlaceModelSum.IsOrthSum.idem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FiniteIdeleModulusConjLevelDetEqOneStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SmulMtCutPartCompl", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ValuationGdetKapAt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FiniteIdeleModulusConjLevelDetEqOne", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "GlobalTheory.HeckeParts.CentralRel.top", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HighestWeightBelow", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "GlobalTheory.PlaceModelSum.isOrthSum_of_isIdemSum", "via": ["statement"]}
+{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "GlobalTheory.PlaceModelSum.IsOrthSum.idem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FiniteIdeleModulusConjLevelDetEqOneStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SmulMtCutPartCompl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ValuationGdetKapAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FiniteIdeleModulusConjLevelDetEqOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "GlobalTheory.HeckeParts.CentralRel.top", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HighestWeightBelow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one", "child": "GlobalTheory.PlaceModelSum.isOrthSum_of_isIdemSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviModulus.HCoord.continuous_hA", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousCA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviModulus.HCoord.continuous_hA", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipotentRadicalHomeomorphHeisenberg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviModulus.HCoord.continuous_hA", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IncMMulVecIncV", "via": ["solution", "statement"]}

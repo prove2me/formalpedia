@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_9c.Thm_GlobalTheory_T_conjugateHalf_lineMultiple_mem_iff_integral
 -- name    : GlobalTheory.T.conjugateHalf_lineMultiple_mem_iff_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:30:04.101377+00:00
 -- url     : https://prove2.me/theorems/4f9c2c80-b500-5301-99a0-3ac7f8478738

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_db.Thm_Formalism_L2_Col_PtY_mv_smul
 -- name    : Formalism.L2.Col.PtY.mv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:45:25.861495+00:00
 -- url     : https://prove2.me/theorems/34dbe34d-4c06-549d-a277-502ab7a06419

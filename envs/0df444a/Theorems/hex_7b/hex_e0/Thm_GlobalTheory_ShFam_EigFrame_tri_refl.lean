@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e0.Thm_GlobalTheory_ShFam_EigFrame_tri_refl
 -- name    : GlobalTheory.ShFam.EigFrame.tri_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:48:25.983726+00:00
 -- url     : https://prove2.me/theorems/7be09f40-151e-5a5e-b6fe-6ae19ba1ac3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a7.Thm_GlobalTheory_SecondBaseChar_mem_of_forall_mul
 -- name    : GlobalTheory.SecondBaseChar.mem_of_forall_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:09:09.802519+00:00
 -- url     : https://prove2.me/theorems/8aa7c2ed-2bd3-5432-80e1-e52c6771728f

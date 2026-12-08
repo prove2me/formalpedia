@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_16.Thm_GlobalTheory_MiTop_PairingL2_iota_symm_eq
 -- name    : GlobalTheory.MiTop.PairingL2.iota_symm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:04:50.602424+00:00
 -- url     : https://prove2.me/theorems/cc165d48-d1ac-54f5-bd46-e7d176faa908

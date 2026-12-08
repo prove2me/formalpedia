@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a0.Thm_Formalism_L2_Col_twDvd_of_intAt
 -- name    : Formalism.L2.Col.twDvd_of_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:44:15.541691+00:00
 -- url     : https://prove2.me/theorems/7fa094f7-fc49-50c9-a6fa-fb9a15a5f3ee

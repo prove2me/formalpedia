@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e2.Thm_P2M_GlobalTheory_T_divisionPairing_rational_on_rationalPoints__ebd83d8a0e6a
 -- name    : P2M_GlobalTheory_T_divisionPairing_rational_on_rationalPoints__ebd83d8a0e6a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:33:09.234189+00:00
 -- url     : https://prove2.me/theorems/5be2a02c-50f0-5c4b-9ee9-6fef9ec8a1d8

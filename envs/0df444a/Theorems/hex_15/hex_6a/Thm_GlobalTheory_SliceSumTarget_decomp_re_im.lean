@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6a.Thm_GlobalTheory_SliceSumTarget_decomp_re_im
 -- name    : GlobalTheory.SliceSumTarget.decomp_re_im
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:10:44.679405+00:00
 -- url     : https://prove2.me/theorems/156ac668-75cd-590d-8064-1100ca48ec67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d6.Thm_GlobalTheory_KeyFourth_kch_eq
 -- name    : GlobalTheory.KeyFourth.kch_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:49:27.387734+00:00
 -- url     : https://prove2.me/theorems/7cd62b13-0b3d-5e86-b025-6cdd05fdee4b

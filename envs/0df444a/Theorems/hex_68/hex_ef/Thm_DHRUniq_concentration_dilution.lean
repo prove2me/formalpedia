@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ef.Thm_DHRUniq_concentration_dilution
 -- name    : DHRUniq.concentration_dilution
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:35:37.177211+00:00
 -- url     : https://prove2.me/theorems/68efca61-3251-4e1b-9192-8eb301d93f2b

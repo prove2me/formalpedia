@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_34.Thm_GlobalTheory_Unf_FlatForm_enorm_psi
 -- name    : GlobalTheory.Unf.FlatForm.enorm_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:45:01.680127+00:00
 -- url     : https://prove2.me/theorems/0634dd3c-1416-50f0-a540-4b09fc02613e

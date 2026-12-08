@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_38.Thm_GlobalTheory_Mem_Col2_TopCh_topChi_finite_order_and_trivial
 -- name    : GlobalTheory.Mem.Col2.TopCh.topChi_finite_order_and_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:46:52.309906+00:00
 -- url     : https://prove2.me/theorems/17382542-cf45-5b9e-81bf-abf3c5e0fb8a

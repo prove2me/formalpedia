@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_49.Thm_GlobalTheory_CompanionTheory_AbsProd_absA_eq_prod
 -- name    : GlobalTheory.CompanionTheory.AbsProd.absA_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:03:25.490005+00:00
 -- url     : https://prove2.me/theorems/d9496a55-ca83-527e-9484-65fc195ae97b

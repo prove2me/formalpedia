@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d9.Thm_GlobalTheory_T_doubleStepValue_eq_trilinearTensorValue
 -- name    : GlobalTheory.T.doubleStepValue_eq_trilinearTensorValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:28:59.178111+00:00
 -- url     : https://prove2.me/theorems/93d9e8e6-fb89-57a1-9a1b-81184575403c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_9a.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Deg_hyp_pull
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Deg.hyp_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:41:47.795572+00:00
 -- url     : https://prove2.me/theorems/009a3f85-2c3b-54ed-829c-9e94aee3de59

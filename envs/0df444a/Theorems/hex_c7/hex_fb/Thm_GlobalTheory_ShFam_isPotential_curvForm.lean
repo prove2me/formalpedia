@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_fb.Thm_GlobalTheory_ShFam_isPotential_curvForm
 -- name    : GlobalTheory.ShFam.isPotential_curvForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:51:30.7925+00:00
 -- url     : https://prove2.me/theorems/c7fbdf13-efe8-56e2-a7e1-e6ad92ef0a67

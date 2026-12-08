@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_71.Thm_Formalism_L2_Col_vdil_put
 -- name    : Formalism.L2.Col.vdil_put
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:44:34.106475+00:00
 -- url     : https://prove2.me/theorems/2d71d60c-6341-5627-b5ad-60113a0a1acb

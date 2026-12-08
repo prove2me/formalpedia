@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d2.Thm_GlobalTheory_SmallGauss_compAt_mapB
 -- name    : GlobalTheory.SmallGauss.compAt_mapB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:08:07.720248+00:00
 -- url     : https://prove2.me/theorems/91d2f8b7-8ba6-56b1-9bb8-6920f63d29a9

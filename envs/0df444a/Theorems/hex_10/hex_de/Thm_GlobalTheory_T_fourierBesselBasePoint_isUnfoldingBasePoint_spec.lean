@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_de.Thm_GlobalTheory_T_fourierBesselBasePoint_isUnfoldingBasePoint_spec
 -- name    : GlobalTheory.T.fourierBesselBasePoint_isUnfoldingBasePoint_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:33:12.496868+00:00
 -- url     : https://prove2.me/theorems/10de3c4e-bb05-5ee6-a635-9c7402963606

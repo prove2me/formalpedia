@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_36.Thm_GlobalTheory_CompanionTheory_FJE_rt_add_periodic
 -- name    : GlobalTheory.CompanionTheory.FJE.rt_add_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:01:34.003339+00:00
 -- url     : https://prove2.me/theorems/ee361241-4bb4-5ac2-b39a-0d4cd7d9d70e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_36.Thm_GlobalTheory_LocM_Mdl_exists_chart_fac
 -- name    : GlobalTheory.LocM.Mdl.exists_chart_fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:51:11.505431+00:00
 -- url     : https://prove2.me/theorems/d73639a0-7790-5160-b588-6e6989b1bb0a

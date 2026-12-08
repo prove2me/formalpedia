@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_7a.Thm_GlobalTheory_SplitCartanGen_single_mem
 -- name    : GlobalTheory.SplitCartanGen.single_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:11:32.968689+00:00
 -- url     : https://prove2.me/theorems/e67ac2b3-4f88-51d9-a73e-ec1757e3eacc

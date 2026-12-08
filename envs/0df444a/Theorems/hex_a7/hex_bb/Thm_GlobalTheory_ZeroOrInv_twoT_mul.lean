@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_bb.Thm_GlobalTheory_ZeroOrInv_twoT_mul
 -- name    : GlobalTheory.ZeroOrInv.twoT_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:46:41.939333+00:00
 -- url     : https://prove2.me/theorems/a7bb197b-b0a7-5e07-b84f-4552059d3f7a

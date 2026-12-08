@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_2c.Thm_GlobalTheory_T_mem_unitaryRationalPoints_of_frameImages_rational
 -- name    : GlobalTheory.T.mem_unitaryRationalPoints_of_frameImages_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:19:54.929329+00:00
 -- url     : https://prove2.me/theorems/c52c06bc-9f1e-5f19-99af-b6d924855d27

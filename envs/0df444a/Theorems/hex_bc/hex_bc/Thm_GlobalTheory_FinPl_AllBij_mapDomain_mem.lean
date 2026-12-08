@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_bc.Thm_GlobalTheory_FinPl_AllBij_mapDomain_mem
 -- name    : GlobalTheory.FinPl.AllBij.mapDomain_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:48:58.450454+00:00
 -- url     : https://prove2.me/theorems/bcbc528e-c9a9-5b1a-a7e7-e3dd193fafe3

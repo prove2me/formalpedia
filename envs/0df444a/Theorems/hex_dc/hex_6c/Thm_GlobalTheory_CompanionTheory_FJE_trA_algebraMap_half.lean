@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_6c.Thm_GlobalTheory_CompanionTheory_FJE_trA_algebraMap_half
 -- name    : GlobalTheory.CompanionTheory.FJE.trA_algebraMap_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:05:32.810309+00:00
 -- url     : https://prove2.me/theorems/dc6ce59d-51cf-5059-b699-c4364ce55b93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c7.Thm_GlobalTheory_T_weilAction_levi_origin_eq_charScalar
 -- name    : GlobalTheory.T.weilAction_levi_origin_eq_charScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:52:09.282886+00:00
 -- url     : https://prove2.me/theorems/dac797c1-58b9-58aa-b298-6a60dfbb7412

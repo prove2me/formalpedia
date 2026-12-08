@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_8e.Thm_Formalism_MainNotions_TestSideWords_list_selfadj
 -- name    : Formalism.MainNotions.TestSideWords.list_selfadj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:58:19.153895+00:00
 -- url     : https://prove2.me/theorems/858e2bbc-5cc9-57b8-94f9-6735a771dec0

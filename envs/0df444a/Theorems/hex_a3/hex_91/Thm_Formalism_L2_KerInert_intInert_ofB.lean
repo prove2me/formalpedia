@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_91.Thm_Formalism_L2_KerInert_intInert_ofB
 -- name    : Formalism.L2.KerInert.intInert_ofB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:45:10.2048+00:00
 -- url     : https://prove2.me/theorems/a39118d5-fa57-55d2-b678-593345b56621

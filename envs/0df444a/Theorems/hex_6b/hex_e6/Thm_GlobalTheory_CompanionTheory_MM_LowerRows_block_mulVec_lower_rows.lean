@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e6.Thm_GlobalTheory_CompanionTheory_MM_LowerRows_block_mulVec_lower_rows
 -- name    : GlobalTheory.CompanionTheory.MM.LowerRows.block_mulVec_lower_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:04:20.888803+00:00
 -- url     : https://prove2.me/theorems/6be6f554-c8b5-5691-b16e-32d801cc1332

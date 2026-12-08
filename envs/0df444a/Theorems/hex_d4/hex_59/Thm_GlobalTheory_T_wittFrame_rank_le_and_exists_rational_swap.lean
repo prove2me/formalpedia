@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_59.Thm_GlobalTheory_T_wittFrame_rank_le_and_exists_rational_swap
 -- name    : GlobalTheory.T.wittFrame_rank_le_and_exists_rational_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:14:50.030242+00:00
 -- url     : https://prove2.me/theorems/d45987c1-170b-5dd9-9360-39cdb1acc46b

@@ -10899,7 +10899,7 @@
 {"parent": "GlobalTheory.LevelActionOnto.levelPin_actionPin", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsLevelChangeActionOnCuspForms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelActionOnto.levelPin_actionPin", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelActionOnto.levelPin_actionPin", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsDetOfMemSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LevelActionOnto.levelPin_actionPin", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
+{"parent": "GlobalTheory.LevelActionOnto.levelPin_actionPin", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelActionOnto.levelPin_actionPin", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapAllComparison", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelActionOnto.levelPin_actionPin", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelActionOnto.levelPin_actionPin", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["solution", "statement"]}
@@ -63269,7 +63269,7 @@
 {"parent": "GlobalTheory.RunIn.scalB_rec", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_AdmissibleModuleIffLatticeQuotients", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.scalB_rec", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_RunScalarsNeZeroAndLogBoundedStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.scalB_rec", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ShortGeneratorsScaledThetaLatticeStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RunIn.scalB_rec", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
+{"parent": "GlobalTheory.RunIn.scalB_rec", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.scalB_rec", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ThetaLatticeWeightScalarNeZeroAndLogBoundsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.scalB_rec", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_SupBoundPageRows", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.scalB_rec", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
@@ -63277,7 +63277,7 @@
 {"parent": "GlobalTheory.RunIn.scalB_rec", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsFiniteSpanningShortGeneratorsSmallSupNormStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.scalB_rec", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ScaledFamily", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.scalB_rec", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_RunScalarsNonzeroBoundedSupBound", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RunIn.scalB_rec", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
+{"parent": "GlobalTheory.RunIn.scalB_rec", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.scalB_rec", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_LatOfLamSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.scalB_rec", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_PageTwoLeLAndSigns", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.scalB_rec", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_SupBoundsLeGeneratorConstantMulSizeStatement", "via": ["solution", "statement"]}

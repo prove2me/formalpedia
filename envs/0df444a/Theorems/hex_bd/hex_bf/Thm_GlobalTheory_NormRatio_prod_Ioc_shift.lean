@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_bf.Thm_GlobalTheory_NormRatio_prod_Ioc_shift
 -- name    : GlobalTheory.NormRatio.prod_Ioc_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:13:35.638528+00:00
 -- url     : https://prove2.me/theorems/bdbf2366-385d-5fde-aac3-c0ca254bf6f2

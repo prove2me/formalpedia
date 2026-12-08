@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_57.Thm_Formalism_L2_GlobalTheoryTheory_ColOpen_hcSeq_eq_colU
 -- name    : Formalism.L2.GlobalTheoryTheory.ColOpen.hcSeq_eq_colU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:00:20.57816+00:00
 -- url     : https://prove2.me/theorems/6c57f52e-4aac-59a8-a0f6-8a0b2aff1eb9

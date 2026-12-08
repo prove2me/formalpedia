@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_af.Thm_GlobalTheory_T_theta_contraction_isBiSmooth
 -- name    : GlobalTheory.T.theta_contraction_isBiSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:10:22.956754+00:00
 -- url     : https://prove2.me/theorems/6aafeff2-3bc3-505a-881e-208288694820

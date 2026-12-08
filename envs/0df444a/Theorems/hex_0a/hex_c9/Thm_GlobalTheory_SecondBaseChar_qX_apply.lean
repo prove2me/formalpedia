@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c9.Thm_GlobalTheory_SecondBaseChar_qX_apply
 -- name    : GlobalTheory.SecondBaseChar.qX_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:06:26.499163+00:00
 -- url     : https://prove2.me/theorems/0ac9ee15-4134-59fd-b88e-9b2b69c76ed6

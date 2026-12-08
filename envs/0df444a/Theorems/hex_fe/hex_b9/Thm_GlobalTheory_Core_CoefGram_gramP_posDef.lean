@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b9.Thm_GlobalTheory_Core_CoefGram_gramP_posDef
 -- name    : GlobalTheory.Core.CoefGram.gramP_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:16:18.04013+00:00
 -- url     : https://prove2.me/theorems/feb974d9-f8ca-5106-9aef-b269173940b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_24.Thm_Formalism_L2_SG_Closed_StepPinExists_holds
 -- name    : Formalism.L2.SG.Closed.StepPinExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:02:59.987889+00:00
 -- url     : https://prove2.me/theorems/0c240769-6ed6-598a-b48e-3c72e7ea9e98

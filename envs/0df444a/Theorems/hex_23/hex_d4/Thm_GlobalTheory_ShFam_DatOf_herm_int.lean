@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d4.Thm_GlobalTheory_ShFam_DatOf_herm_int
 -- name    : GlobalTheory.ShFam.DatOf.herm_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:05:50.345174+00:00
 -- url     : https://prove2.me/theorems/23d42e5b-1c87-5977-99f0-01f6779d50eb

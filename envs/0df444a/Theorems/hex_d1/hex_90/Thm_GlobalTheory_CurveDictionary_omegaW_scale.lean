@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_90.Thm_GlobalTheory_CurveDictionary_omegaW_scale
 -- name    : GlobalTheory.CurveDictionary.omegaW_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:21:35.197488+00:00
 -- url     : https://prove2.me/theorems/d1902dd9-78ce-563a-af71-983c90e2f8bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_08.Thm_GlobalTheory_Mem_Col2_TopCh_chi_eq_of_J0
 -- name    : GlobalTheory.Mem.Col2.TopCh.chi_eq_of_J0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:08:28.852032+00:00
 -- url     : https://prove2.me/theorems/c2089f87-e172-5501-9908-53872f4551cf

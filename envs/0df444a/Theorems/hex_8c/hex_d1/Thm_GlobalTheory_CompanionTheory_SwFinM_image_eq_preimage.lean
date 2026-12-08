@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d1.Thm_GlobalTheory_CompanionTheory_SwFinM_image_eq_preimage
 -- name    : GlobalTheory.CompanionTheory.SwFinM.image_eq_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:01:30.122579+00:00
 -- url     : https://prove2.me/theorems/8cd1dc30-8549-5f9f-a0c2-5ce8f9d61b00

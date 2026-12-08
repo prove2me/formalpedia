@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_03.Thm_GlobalTheory_GeoTie_mem_span_locBall
 -- name    : GlobalTheory.GeoTie.mem_span_locBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:20:47.365825+00:00
 -- url     : https://prove2.me/theorems/7e03e58c-c8c7-53de-95aa-4a39882a17f4

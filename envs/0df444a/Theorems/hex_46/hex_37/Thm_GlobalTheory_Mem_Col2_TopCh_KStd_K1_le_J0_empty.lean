@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_37.Thm_GlobalTheory_Mem_Col2_TopCh_KStd_K1_le_J0_empty
 -- name    : GlobalTheory.Mem.Col2.TopCh.KStd.K1_le_J0_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:08:30.138137+00:00
 -- url     : https://prove2.me/theorems/46378f75-da84-5f9c-b78d-e50ba6a29e3d

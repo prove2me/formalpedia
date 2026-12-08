@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_90.Thm_GlobalTheory_T_finiteDimensional_eigen_intertwiners
 -- name    : GlobalTheory.T.finiteDimensional_eigen_intertwiners
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:22:18.41287+00:00
 -- url     : https://prove2.me/theorems/bd9000da-82eb-58b6-aace-8e2e08c90774

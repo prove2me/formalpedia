@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c3.Thm_Formalism_L2_Col_GSD_Dua_partner
 -- name    : Formalism.L2.Col.GSD.Dua.partner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:15:40.843093+00:00
 -- url     : https://prove2.me/theorems/ddc3c068-6fff-5940-bef6-76e45354cf9f

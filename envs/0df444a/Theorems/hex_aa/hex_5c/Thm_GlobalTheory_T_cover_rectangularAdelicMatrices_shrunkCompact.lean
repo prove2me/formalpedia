@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5c.Thm_GlobalTheory_T_cover_rectangularAdelicMatrices_shrunkCompact
 -- name    : GlobalTheory.T.cover_rectangularAdelicMatrices_shrunkCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:08:16.392956+00:00
 -- url     : https://prove2.me/theorems/aa5c6e79-31f6-5a58-b844-c843206fa284

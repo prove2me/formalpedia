@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ce.Thm_GlobalTheory_Mean4O_exists_manIs
 -- name    : GlobalTheory.Mean4O.exists_manIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:30:37.100853+00:00
 -- url     : https://prove2.me/theorems/94ce056f-3c0e-5c7f-88ac-47ac3badea57

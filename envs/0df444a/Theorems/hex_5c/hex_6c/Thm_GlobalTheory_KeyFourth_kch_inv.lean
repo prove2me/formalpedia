@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6c.Thm_GlobalTheory_KeyFourth_kch_inv
 -- name    : GlobalTheory.KeyFourth.kch_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:08:29.5123+00:00
 -- url     : https://prove2.me/theorems/5c6c93e9-d092-57d9-83e0-551964fbb922

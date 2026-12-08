@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_3a.Thm_Formalism_MainNotions_ColumnSystems_Pf_locR_lift
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.locR_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:44:11.389153+00:00
 -- url     : https://prove2.me/theorems/943a64ca-9de0-505b-8822-9a9d4b16bcbd

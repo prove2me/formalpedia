@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1c.Thm_GlobalTheory_TorRef_exists_sabMap_pull
 -- name    : GlobalTheory.TorRef.exists_sabMap_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:49:24.820972+00:00
 -- url     : https://prove2.me/theorems/bb1c9619-62a5-585f-a146-65bc3c44436a

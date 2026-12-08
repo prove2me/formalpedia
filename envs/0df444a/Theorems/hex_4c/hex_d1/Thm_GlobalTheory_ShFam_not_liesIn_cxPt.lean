@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d1.Thm_GlobalTheory_ShFam_not_liesIn_cxPt
 -- name    : GlobalTheory.ShFam.not_liesIn_cxPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:48:30.81157+00:00
 -- url     : https://prove2.me/theorems/4cd13fbc-a4f2-52d4-b8a3-d891c73177d7

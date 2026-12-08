@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e6.Thm_GlobalTheory_T_schwartzBruhatAdelicMatrix_continuous_le_majorant
 -- name    : GlobalTheory.T.schwartzBruhatAdelicMatrix_continuous_le_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:38:42.841906+00:00
 -- url     : https://prove2.me/theorems/dae69184-651b-58c6-a66e-87cf1dcfe284

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_eb.Thm_P2M_GlobalTheory_XCharBF_psiE_zero__838fa2495a6e
 -- name    : P2M_GlobalTheory_XCharBF_psiE_zero__838fa2495a6e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:16:18.947347+00:00
 -- url     : https://prove2.me/theorems/b7eb4349-1a1c-5adf-aea8-00c63fda03d3

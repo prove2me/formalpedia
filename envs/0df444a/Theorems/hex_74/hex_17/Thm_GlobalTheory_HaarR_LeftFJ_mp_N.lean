@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_17.Thm_GlobalTheory_HaarR_LeftFJ_mp_N
 -- name    : GlobalTheory.HaarR.LeftFJ.mp_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:00:55.744465+00:00
 -- url     : https://prove2.me/theorems/74178729-a276-5ae6-8353-7dfd6079ed16

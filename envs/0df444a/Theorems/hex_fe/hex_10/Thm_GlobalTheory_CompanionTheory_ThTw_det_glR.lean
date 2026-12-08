@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_10.Thm_GlobalTheory_CompanionTheory_ThTw_det_glR
 -- name    : GlobalTheory.CompanionTheory.ThTw.det_glR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:08:23.674477+00:00
 -- url     : https://prove2.me/theorems/fe10dd51-9a9b-57fa-91d3-4de22bb3d289

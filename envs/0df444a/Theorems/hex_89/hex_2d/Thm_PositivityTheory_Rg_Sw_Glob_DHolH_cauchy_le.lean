@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_2d.Thm_PositivityTheory_Rg_Sw_Glob_DHolH_cauchy_le
 -- name    : PositivityTheory.Rg.Sw.Glob.DHolH.cauchy_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:49:11.316042+00:00
 -- url     : https://prove2.me/theorems/892d54fc-6dfe-52e6-a98b-ac3f3f0ad928

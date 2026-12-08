@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e5.Thm_GlobalTheory_T_seesaw_weil_zeta_factor
 -- name    : GlobalTheory.T.seesaw_weil_zeta_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:49:21.909231+00:00
 -- url     : https://prove2.me/theorems/9ee5876b-09fa-5821-a315-e12129bce9d3

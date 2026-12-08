@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f1.Thm_GlobalTheory_Unf_FlatForm_integrable_integrandT
 -- name    : GlobalTheory.Unf.FlatForm.integrable_integrandT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:15:57.792365+00:00
 -- url     : https://prove2.me/theorems/9bf175d1-dbb9-5666-a932-9c25b7a59e76

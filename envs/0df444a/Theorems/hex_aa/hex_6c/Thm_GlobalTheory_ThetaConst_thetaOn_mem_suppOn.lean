@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_6c.Thm_GlobalTheory_ThetaConst_thetaOn_mem_suppOn
 -- name    : GlobalTheory.ThetaConst.thetaOn_mem_suppOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:46:46.081924+00:00
 -- url     : https://prove2.me/theorems/aa6cfc4b-af35-529e-bfa7-a9855da93b11

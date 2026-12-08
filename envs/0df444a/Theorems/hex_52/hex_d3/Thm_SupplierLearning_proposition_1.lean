@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d3.Thm_SupplierLearning_proposition_1
 -- name    : SupplierLearning.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-30T19:53:30.847427+00:00
 -- url     : https://prove2.me/theorems/52d32f6c-6503-404d-9073-e4c4be57e2b6

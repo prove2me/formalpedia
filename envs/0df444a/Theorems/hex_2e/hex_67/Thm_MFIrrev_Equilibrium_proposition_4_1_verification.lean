@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_67.Thm_MFIrrev_Equilibrium_proposition_4_1_verification
 -- name    : MFIrrev.Equilibrium.proposition_4_1_verification
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-01T14:17:01.583089+00:00
 -- url     : https://prove2.me/theorems/2e67764d-2844-5a36-9e4f-e61b3ac37fd0

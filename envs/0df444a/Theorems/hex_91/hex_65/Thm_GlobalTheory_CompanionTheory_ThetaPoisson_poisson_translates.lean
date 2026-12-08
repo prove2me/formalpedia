@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_65.Thm_GlobalTheory_CompanionTheory_ThetaPoisson_poisson_translates
 -- name    : GlobalTheory.CompanionTheory.ThetaPoisson.poisson_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:06:30.056471+00:00
 -- url     : https://prove2.me/theorems/9165e9c8-f1b0-5182-9aca-0ce33b07eee7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_4a.Thm_GlobalTheory_CompanionTheory_SwFinM_mem_ringOf
 -- name    : GlobalTheory.CompanionTheory.SwFinM.mem_ringOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:50:13.084196+00:00
 -- url     : https://prove2.me/theorems/874abd82-a48b-54af-8341-eb61a5770475

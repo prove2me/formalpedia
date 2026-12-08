@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a9.Thm_GlobalTheory_ProjCore_rat_mul_mem_hatMx
 -- name    : GlobalTheory.ProjCore.rat_mul_mem_hatMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:06:40.676761+00:00
 -- url     : https://prove2.me/theorems/94a92799-76ce-54e7-8f6e-d92d52e7ca53

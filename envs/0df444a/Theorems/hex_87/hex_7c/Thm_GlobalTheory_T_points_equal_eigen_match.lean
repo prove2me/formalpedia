@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7c.Thm_GlobalTheory_T_points_equal_eigen_match
 -- name    : GlobalTheory.T.points_equal_eigen_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:13:28.132707+00:00
 -- url     : https://prove2.me/theorems/877c2002-e16e-559d-9b8d-66446fe55c49

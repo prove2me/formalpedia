@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_91.Thm_GlobalTheory_PosOne_oneDbl_smul
 -- name    : GlobalTheory.PosOne.oneDbl_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:04:23.79793+00:00
 -- url     : https://prove2.me/theorems/5291d2b6-4967-5a94-8da9-d3482eedb76d

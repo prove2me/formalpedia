@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_45.Thm_GlobalTheory_SeeEval_rg_fix
 -- name    : GlobalTheory.SeeEval.rg_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:08:29.501022+00:00
 -- url     : https://prove2.me/theorems/5b451253-326a-5eb1-942c-02ae0f3a8181

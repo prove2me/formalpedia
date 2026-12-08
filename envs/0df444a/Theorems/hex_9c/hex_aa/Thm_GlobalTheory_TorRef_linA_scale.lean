@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_aa.Thm_GlobalTheory_TorRef_linA_scale
 -- name    : GlobalTheory.TorRef.linA_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:18:37.583513+00:00
 -- url     : https://prove2.me/theorems/9caa71d4-9fd4-55bf-8ce6-cbca88a0704e

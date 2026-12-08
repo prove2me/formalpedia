@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_04.Thm_PositivityTheory_Rg_BcB_F_F0_bump_one
 -- name    : PositivityTheory.Rg.BcB.F.F0.bump_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:50:27.005481+00:00
 -- url     : https://prove2.me/theorems/960458ab-38dc-56ce-b25b-7f7aea62a05f

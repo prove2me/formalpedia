@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_16.Thm_GlobalTheory_T_gridModulus_exact_order_witness
 -- name    : GlobalTheory.T.gridModulus_exact_order_witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:10:24.58866+00:00
 -- url     : https://prove2.me/theorems/6d16dce1-4072-584d-bd10-f5a194243376

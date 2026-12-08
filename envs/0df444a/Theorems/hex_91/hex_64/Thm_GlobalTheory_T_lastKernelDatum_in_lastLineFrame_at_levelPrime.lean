@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_64.Thm_GlobalTheory_T_lastKernelDatum_in_lastLineFrame_at_levelPrime
 -- name    : GlobalTheory.T.lastKernelDatum_in_lastLineFrame_at_levelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:26:54.673503+00:00
 -- url     : https://prove2.me/theorems/9164150a-0bec-58ea-8d54-165cffcaa94e

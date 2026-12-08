@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_40.Thm_GlobalTheory_IdeleAA_claimC
 -- name    : GlobalTheory.IdeleAA.claimC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:03:02.254163+00:00
 -- url     : https://prove2.me/theorems/9e40303d-bba4-5636-92b2-2592d1e96d07

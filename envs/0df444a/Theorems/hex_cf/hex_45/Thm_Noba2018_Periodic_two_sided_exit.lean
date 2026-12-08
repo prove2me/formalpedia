@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_45.Thm_Noba2018_Periodic_two_sided_exit
 -- name    : Noba2018.Periodic.two_sided_exit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:41:57.379177+00:00
 -- url     : https://prove2.me/theorems/cf45eaa3-482b-5f26-b9ef-523b4464bf51

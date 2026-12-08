@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_4a.Thm_Formalism_MainNotions_TestSideWords_LD_C
 -- name    : Formalism.MainNotions.TestSideWords.LD_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:17:44.876486+00:00
 -- url     : https://prove2.me/theorems/584a8fa1-8f20-5767-8e8a-1be0667a479a

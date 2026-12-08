@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_41.Thm_GlobalTheory_CompanionTheory_LocalModule_det_mulVecA
 -- name    : GlobalTheory.CompanionTheory.LocalModule.det_mulVecA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:02:37.331954+00:00
 -- url     : https://prove2.me/theorems/09412d8a-adc4-591b-9680-4aca83f3ba87

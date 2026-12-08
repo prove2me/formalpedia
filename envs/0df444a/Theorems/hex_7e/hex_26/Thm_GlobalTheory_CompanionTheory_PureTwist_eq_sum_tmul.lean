@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_26.Thm_GlobalTheory_CompanionTheory_PureTwist_eq_sum_tmul
 -- name    : GlobalTheory.CompanionTheory.PureTwist.eq_sum_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:47:33.020186+00:00
 -- url     : https://prove2.me/theorems/7e261b7a-c7f4-53d4-a155-b4672de14502

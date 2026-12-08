@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f6.Thm_GlobalTheory_LineAdd_tens_add_smul
 -- name    : GlobalTheory.LineAdd.tens_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:44:52.220662+00:00
 -- url     : https://prove2.me/theorems/a4f65cef-fe9b-5e15-ae48-a1afedba61f5

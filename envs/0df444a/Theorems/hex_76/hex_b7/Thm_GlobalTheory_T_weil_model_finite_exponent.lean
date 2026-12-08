@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b7.Thm_GlobalTheory_T_weil_model_finite_exponent
 -- name    : GlobalTheory.T.weil_model_finite_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:00:26.938035+00:00
 -- url     : https://prove2.me/theorems/76b70e4c-d5fa-57bc-bfd0-353940c24a89

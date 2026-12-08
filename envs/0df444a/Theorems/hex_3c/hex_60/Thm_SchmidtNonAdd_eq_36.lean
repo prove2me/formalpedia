@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_60.Thm_SchmidtNonAdd_eq_36
 -- name    : SchmidtNonAdd.eq_36
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:27:40.823366+00:00
 -- url     : https://prove2.me/theorems/3c605462-51ae-5228-b678-0d7742984771

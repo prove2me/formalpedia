@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c2.Thm_GlobalTheory_SeeSaw_LiftSum_integrand_eq
 -- name    : GlobalTheory.SeeSaw.LiftSum.integrand_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:08:17.317839+00:00
 -- url     : https://prove2.me/theorems/62c24bf5-8ea6-545b-b8f4-d266d5f4046d

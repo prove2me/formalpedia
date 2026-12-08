@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2b.Thm_GlobalTheory_SplitTransfer_heckeVec_indicator
 -- name    : GlobalTheory.SplitTransfer.heckeVec_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:05:19.878837+00:00
 -- url     : https://prove2.me/theorems/0a2b7ee5-dba6-5177-92ab-f6860f513f62

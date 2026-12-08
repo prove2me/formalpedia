@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_1b.Thm_GlobalTheory_Mem_Col2_RowTie_Lsh_empty
 -- name    : GlobalTheory.Mem.Col2.RowTie.Lsh_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:46:01.719991+00:00
 -- url     : https://prove2.me/theorems/801b190d-dbbf-5fc3-a202-239c79a491ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_8c.Thm_GlobalTheory_TorRef_exists_thr_iso
 -- name    : GlobalTheory.TorRef.exists_thr_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:50:04.694861+00:00
 -- url     : https://prove2.me/theorems/598c7e5f-8241-53d2-a0ab-0c939e8f6794

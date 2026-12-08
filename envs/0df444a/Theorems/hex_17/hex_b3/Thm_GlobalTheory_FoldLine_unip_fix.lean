@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b3.Thm_GlobalTheory_FoldLine_unip_fix
 -- name    : GlobalTheory.FoldLine.unip_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:49:40.639601+00:00
 -- url     : https://prove2.me/theorems/17b3963e-b989-50e6-9095-07699af85a34

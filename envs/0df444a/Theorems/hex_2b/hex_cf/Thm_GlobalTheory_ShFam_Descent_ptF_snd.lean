@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_cf.Thm_GlobalTheory_ShFam_Descent_ptF_snd
 -- name    : GlobalTheory.ShFam.Descent.ptF_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:53:15.018363+00:00
 -- url     : https://prove2.me/theorems/2bcfaa13-beb7-539c-b42b-3452bdd9b092

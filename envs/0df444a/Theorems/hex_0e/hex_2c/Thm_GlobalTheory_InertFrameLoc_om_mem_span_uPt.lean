@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2c.Thm_GlobalTheory_InertFrameLoc_om_mem_span_uPt
 -- name    : GlobalTheory.InertFrameLoc.om_mem_span_uPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:46:06.975597+00:00
 -- url     : https://prove2.me/theorems/0e2c8556-16ee-56e3-b3e3-22d86fd7bb89

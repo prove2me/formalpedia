@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e1.Thm_MindUpload_FourLevelMoments_exactTopBinFromFirstTwoMoments
 -- name    : MindUpload.FourLevelMoments.exactTopBinFromFirstTwoMoments
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-08T07:03:33.981182+00:00
 -- url     : https://prove2.me/theorems/c8e14fae-4f31-5376-8695-609d660ec396

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_54.Thm_GlobalTheory_PeriodChartOnto_fderiv_injective
 -- name    : GlobalTheory.PeriodChartOnto.fderiv_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:01:23.645194+00:00
 -- url     : https://prove2.me/theorems/c1542986-ff78-5d23-98f0-30b4345d1026

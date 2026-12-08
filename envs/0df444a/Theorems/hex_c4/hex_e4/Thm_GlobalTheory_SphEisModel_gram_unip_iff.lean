@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e4.Thm_GlobalTheory_SphEisModel_gram_unip_iff
 -- name    : GlobalTheory.SphEisModel.gram_unip_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:05:23.058702+00:00
 -- url     : https://prove2.me/theorems/c4e465d4-0ef7-5f45-b361-d76b8d027d12

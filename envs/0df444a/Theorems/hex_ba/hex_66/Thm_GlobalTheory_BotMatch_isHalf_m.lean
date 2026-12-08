@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_66.Thm_GlobalTheory_BotMatch_isHalf_m
 -- name    : GlobalTheory.BotMatch.isHalf_m
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:47:50.983114+00:00
 -- url     : https://prove2.me/theorems/ba66bde4-ecb1-542f-9b3d-060f42491879

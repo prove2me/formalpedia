@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_69.Thm_Formalism_L2_Col_lamSH_isHCParam
 -- name    : Formalism.L2.Col.lamSH_isHCParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:05:19.17461+00:00
 -- url     : https://prove2.me/theorems/6869ec8a-168d-502d-b1a0-c5a43163f9af

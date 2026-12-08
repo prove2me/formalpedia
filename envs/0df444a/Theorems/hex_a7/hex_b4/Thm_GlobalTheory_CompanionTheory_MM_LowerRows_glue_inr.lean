@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b4.Thm_GlobalTheory_CompanionTheory_MM_LowerRows_glue_inr
 -- name    : GlobalTheory.CompanionTheory.MM.LowerRows.glue_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:44:48.169699+00:00
 -- url     : https://prove2.me/theorems/a7b4dc8e-a257-5aea-bcdf-5c37cdf74a38

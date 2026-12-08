@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f2.Thm_GlobalTheory_EisMaxCompare_mem_parFlag_of_local
 -- name    : GlobalTheory.EisMaxCompare.mem_parFlag_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:05:14.85206+00:00
 -- url     : https://prove2.me/theorems/b4f2eca5-cb56-59c3-bf09-bddac4526e2c

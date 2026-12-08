@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_6a.Thm_GlobalTheory_IwLineGen_fin_iwasawa
 -- name    : GlobalTheory.IwLineGen.fin_iwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:03:10.344484+00:00
 -- url     : https://prove2.me/theorems/ec6ae1fc-fa42-5589-9a41-942065b207bf

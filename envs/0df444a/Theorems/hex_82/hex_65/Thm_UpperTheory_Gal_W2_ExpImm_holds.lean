@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_65.Thm_UpperTheory_Gal_W2_ExpImm_holds
 -- name    : UpperTheory.Gal.W2.ExpImm_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:33:20.555242+00:00
 -- url     : https://prove2.me/theorems/8265d97a-5197-519d-8691-1e868121f1e2

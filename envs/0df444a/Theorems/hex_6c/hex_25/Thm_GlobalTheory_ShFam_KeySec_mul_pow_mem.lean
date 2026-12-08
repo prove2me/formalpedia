@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_25.Thm_GlobalTheory_ShFam_KeySec_mul_pow_mem
 -- name    : GlobalTheory.ShFam.KeySec.mul_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:06:38.338602+00:00
 -- url     : https://prove2.me/theorems/6c25e78d-4e2b-574e-80ee-e4a867e36711

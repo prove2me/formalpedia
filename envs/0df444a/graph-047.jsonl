@@ -68682,29 +68682,29 @@
 {"parent": "SupplierLearning.deviation_payoff", "child": "SupplierLearning_Params_Feasible", "via": ["solution", "statement"]}
 {"parent": "SupplierLearning.deviation_payoff", "child": "SupplierLearning_Params_Standing", "via": ["solution", "statement"]}
 {"parent": "SupplierLearning.deviation_payoff", "child": "SupplierLearning_Params_supplierPayoff", "via": ["solution", "statement"]}
-{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params", "via": ["statement"]}
-{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_Candidate", "via": ["statement"]}
-{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_FirstBestAdmissible", "via": ["statement"]}
-{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_SecondOrder", "via": ["statement"]}
-{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_Standing", "via": ["statement"]}
-{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_contractStar", "via": ["statement"]}
-{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_deltaC", "via": ["statement"]}
-{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_firstBestOne", "via": ["statement"]}
-{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_firstBestTwo", "via": ["statement"]}
-{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_rent", "via": ["statement"]}
-{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_rentFloor", "via": ["statement"]}
-{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_supplierPayoff", "via": ["statement"]}
-{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params", "via": ["statement"]}
-{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_Candidate", "via": ["statement"]}
-{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_SecondOrder", "via": ["statement"]}
-{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_Standing", "via": ["statement"]}
-{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_capacityDomain", "via": ["statement"]}
-{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_kinkPoint", "via": ["statement"]}
-{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_periodTwoHigh", "via": ["statement"]}
-{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_periodTwoLow", "via": ["statement"]}
-{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_reducedValue", "via": ["statement"]}
-{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_slopeGap", "via": ["statement"]}
-{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_slopeRight", "via": ["statement"]}
+{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_Candidate", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_FirstBestAdmissible", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_SecondOrder", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_Standing", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_contractStar", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_deltaC", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_firstBestOne", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_firstBestTwo", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_rent", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_rentFloor", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.implementability", "child": "SupplierLearning_Params_supplierPayoff", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_Candidate", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_SecondOrder", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_Standing", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_capacityDomain", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_kinkPoint", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_periodTwoHigh", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_periodTwoLow", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_reducedValue", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_slopeGap", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_slopeRight", "via": ["solution", "statement"]}
 {"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params", "via": ["solution", "statement"]}
 {"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_Standing", "via": ["solution", "statement"]}
 {"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_firstBestOne", "via": ["solution", "statement"]}
@@ -68737,27 +68737,27 @@
 {"parent": "SupplierLearning.period_two_single", "child": "SupplierLearning_Params_poolingQuantity", "via": ["solution", "statement"]}
 {"parent": "SupplierLearning.period_two_single", "child": "SupplierLearning_Params_separatingHigh", "via": ["solution", "statement"]}
 {"parent": "SupplierLearning.period_two_single", "child": "SupplierLearning_Params_separatingLow", "via": ["solution", "statement"]}
-{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params", "via": ["statement"]}
-{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_Candidate", "via": ["statement"]}
-{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_Feasible", "via": ["statement"]}
-{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_FirstBestAdmissible", "via": ["statement"]}
-{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_IsOptimal", "via": ["statement"]}
-{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_PrintedRentCondition", "via": ["statement"]}
-{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_SecondOrder", "via": ["statement"]}
-{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_Standing", "via": ["statement"]}
-{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_U", "via": ["statement"]}
-{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_contractStar", "via": ["statement"]}
-{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_kappa", "via": ["statement"]}
-{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_marginalRent", "via": ["statement"]}
-{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_printedContract", "via": ["statement"]}
-{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_rent", "via": ["statement"]}
-{"parent": "SupplierLearning.reduced_value_concave", "child": "SupplierLearning_Params", "via": ["statement"]}
-{"parent": "SupplierLearning.reduced_value_concave", "child": "SupplierLearning_Params_SecondOrder", "via": ["statement"]}
-{"parent": "SupplierLearning.reduced_value_concave", "child": "SupplierLearning_Params_Standing", "via": ["statement"]}
-{"parent": "SupplierLearning.reduced_value_concave", "child": "SupplierLearning_Params_capacityDomain", "via": ["statement"]}
-{"parent": "SupplierLearning.reduced_value_concave", "child": "SupplierLearning_Params_kinkPoint", "via": ["statement"]}
-{"parent": "SupplierLearning.reduced_value_concave", "child": "SupplierLearning_Params_poolingThreshold", "via": ["statement"]}
-{"parent": "SupplierLearning.reduced_value_concave", "child": "SupplierLearning_Params_reducedValue", "via": ["statement"]}
+{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_Candidate", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_Feasible", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_FirstBestAdmissible", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_IsOptimal", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_PrintedRentCondition", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_SecondOrder", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_Standing", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_U", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_contractStar", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_kappa", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_marginalRent", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_printedContract", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.proposition_1", "child": "SupplierLearning_Params_rent", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.reduced_value_concave", "child": "SupplierLearning_Params", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.reduced_value_concave", "child": "SupplierLearning_Params_SecondOrder", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.reduced_value_concave", "child": "SupplierLearning_Params_Standing", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.reduced_value_concave", "child": "SupplierLearning_Params_capacityDomain", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.reduced_value_concave", "child": "SupplierLearning_Params_kinkPoint", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.reduced_value_concave", "child": "SupplierLearning_Params_poolingThreshold", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.reduced_value_concave", "child": "SupplierLearning_Params_reducedValue", "via": ["solution", "statement"]}
 {"parent": "SupplierLearning_Contract", "child": "SupplierLearning_SupplierType", "via": ["statement"]}
 {"parent": "SupplierLearning_Contract", "child": "SupplierLearning_Term", "via": ["statement"]}
 {"parent": "SupplierLearning_Params_B", "child": "SupplierLearning_Params", "via": ["statement"]}

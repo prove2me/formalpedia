@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d2.Thm_GlobalTheory_RegSch_CentreWeilComm_integrable_of_mem
 -- name    : GlobalTheory.RegSch.CentreWeilComm.integrable_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:38:46.408204+00:00
 -- url     : https://prove2.me/theorems/c7d2524e-79cc-54d7-b9dc-7fc5d2ecfc5f

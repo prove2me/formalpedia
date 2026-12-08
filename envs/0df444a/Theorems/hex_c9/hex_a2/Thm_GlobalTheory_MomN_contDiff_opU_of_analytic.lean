@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a2.Thm_GlobalTheory_MomN_contDiff_opU_of_analytic
 -- name    : GlobalTheory.MomN.contDiff_opU_of_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:07:55.642479+00:00
 -- url     : https://prove2.me/theorems/c9a2bdb6-bb75-5195-b651-00809f5a83ea

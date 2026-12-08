@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d4.Thm_GlobalTheory_T_weilOperator_first_commutes_heisenbergDerivative_second
 -- name    : GlobalTheory.T.weilOperator_first_commutes_heisenbergDerivative_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:56:40.019368+00:00
 -- url     : https://prove2.me/theorems/dad4b8d8-9bcb-5def-98cf-f34e0db8c837

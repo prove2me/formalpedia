@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_6d.Thm_GlobalTheory_KeptRows_transfer_good
 -- name    : GlobalTheory.KeptRows.transfer_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:56:44.221308+00:00
 -- url     : https://prove2.me/theorems/506d5f8e-bc46-5dc7-ab14-9a6c4306c611

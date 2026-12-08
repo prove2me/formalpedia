@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_28.Thm_GlobalTheory_T_wittLeviTransvection_mem_compactAtPlace
 -- name    : GlobalTheory.T.wittLeviTransvection_mem_compactAtPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:23:17.81406+00:00
 -- url     : https://prove2.me/theorems/a728ad82-eae4-51be-abb4-ae3a648df965

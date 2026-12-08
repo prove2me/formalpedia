@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_67.Thm_GlobalTheory_GlueDense_exists_generic_specializes
 -- name    : GlobalTheory.GlueDense.exists_generic_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:06:28.689208+00:00
 -- url     : https://prove2.me/theorems/fd677729-732e-5125-aa58-5da7935f80fa

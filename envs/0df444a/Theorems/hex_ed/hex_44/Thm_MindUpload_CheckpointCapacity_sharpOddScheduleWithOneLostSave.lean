@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_44.Thm_MindUpload_CheckpointCapacity_sharpOddScheduleWithOneLostSave
 -- name    : MindUpload.CheckpointCapacity.sharpOddScheduleWithOneLostSave
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-08T12:38:18.18167+00:00
 -- url     : https://prove2.me/theorems/ed44cfed-9fc0-5588-a860-ce52307ee7da

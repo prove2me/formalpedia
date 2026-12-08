@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ff.Thm_GlobalTheory_LineProj_lineProj_mem_latO
 -- name    : GlobalTheory.LineProj.lineProj_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:55:32.899723+00:00
 -- url     : https://prove2.me/theorems/4fff47b7-a08e-53ac-a1b9-83775958361a

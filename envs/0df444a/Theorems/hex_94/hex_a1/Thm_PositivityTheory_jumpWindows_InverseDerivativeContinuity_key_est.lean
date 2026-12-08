@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a1.Thm_PositivityTheory_jumpWindows_InverseDerivativeContinuity_key_est
 -- name    : PositivityTheory.jumpWindows.InverseDerivativeContinuity.key_est
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:13:50.82816+00:00
 -- url     : https://prove2.me/theorems/94a18a6e-3c3e-52d3-9a3d-50dce45becd3

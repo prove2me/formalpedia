@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_1b.Thm_GlobalTheory_ArchInputs_archAt_nonempty
 -- name    : GlobalTheory.ArchInputs.archAt_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:08:57.299652+00:00
 -- url     : https://prove2.me/theorems/7f1b6a7b-e01d-5afc-8229-15ecf76e6de6

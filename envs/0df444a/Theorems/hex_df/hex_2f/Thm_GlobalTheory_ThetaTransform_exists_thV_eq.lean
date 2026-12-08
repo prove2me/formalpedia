@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2f.Thm_GlobalTheory_ThetaTransform_exists_thV_eq
 -- name    : GlobalTheory.ThetaTransform.exists_thV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:55:49.132432+00:00
 -- url     : https://prove2.me/theorems/df2f54de-b8d9-5ab9-a176-0cfac0d03ce8

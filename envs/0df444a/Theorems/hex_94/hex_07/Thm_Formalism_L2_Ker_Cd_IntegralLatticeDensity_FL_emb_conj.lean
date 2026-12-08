@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_07.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_FL_emb_conj
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.emb_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:42:33.994521+00:00
 -- url     : https://prove2.me/theorems/94072c71-1d9c-567b-8eaf-1ac6f8863be4

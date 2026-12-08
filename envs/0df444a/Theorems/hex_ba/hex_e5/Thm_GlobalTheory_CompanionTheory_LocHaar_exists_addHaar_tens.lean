@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e5.Thm_GlobalTheory_CompanionTheory_LocHaar_exists_addHaar_tens
 -- name    : GlobalTheory.CompanionTheory.LocHaar.exists_addHaar_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:05:21.807527+00:00
 -- url     : https://prove2.me/theorems/bae5d319-790b-5f72-9d8f-5c236bf6445e

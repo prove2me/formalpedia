@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_17.Thm_Formalism_MainNotions_ColumnSystems_Pf_FacSys_liftable
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.FacSys.liftable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:06:32.1046+00:00
 -- url     : https://prove2.me/theorems/69178c0f-1ce0-5aa2-8620-0e05d9ce7daf

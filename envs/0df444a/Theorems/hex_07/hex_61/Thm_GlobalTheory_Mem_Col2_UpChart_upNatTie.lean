@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_61.Thm_GlobalTheory_Mem_Col2_UpChart_upNatTie
 -- name    : GlobalTheory.Mem.Col2.UpChart.upNatTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:20:36.377076+00:00
 -- url     : https://prove2.me/theorems/076190e0-f802-5cf1-bda8-40d52a62497e

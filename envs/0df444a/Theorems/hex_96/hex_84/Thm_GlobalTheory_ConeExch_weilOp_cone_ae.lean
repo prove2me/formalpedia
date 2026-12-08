@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_84.Thm_GlobalTheory_ConeExch_weilOp_cone_ae
 -- name    : GlobalTheory.ConeExch.weilOp_cone_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:17:25.202621+00:00
 -- url     : https://prove2.me/theorems/9684fd4f-e388-5800-9d60-c51720405cb0

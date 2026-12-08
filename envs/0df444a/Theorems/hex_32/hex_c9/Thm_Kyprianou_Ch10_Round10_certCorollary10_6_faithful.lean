@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c9.Thm_Kyprianou_Ch10_Round10_certCorollary10_6_faithful
 -- name    : Kyprianou.Ch10.Round10.certCorollary10_6_faithful
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-06T15:58:19.933485+00:00
 -- url     : https://prove2.me/theorems/32c985ef-f7bf-57c7-aa0a-591d4612be60

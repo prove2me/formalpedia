@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b9.Thm_P2M_GlobalTheory_ZeroOrInv_symplO_skew__eb24765a632b
 -- name    : P2M_GlobalTheory_ZeroOrInv_symplO_skew__eb24765a632b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:47:30.72848+00:00
 -- url     : https://prove2.me/theorems/b8b9f4aa-2542-535d-9709-e10ca5b8be25

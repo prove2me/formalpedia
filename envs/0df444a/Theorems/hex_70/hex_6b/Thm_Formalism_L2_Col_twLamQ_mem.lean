@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6b.Thm_Formalism_L2_Col_twLamQ_mem
 -- name    : Formalism.L2.Col.twLamQ_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:44:28.922954+00:00
 -- url     : https://prove2.me/theorems/706bc2c8-4b5b-5981-9c1a-6544aea1b77a

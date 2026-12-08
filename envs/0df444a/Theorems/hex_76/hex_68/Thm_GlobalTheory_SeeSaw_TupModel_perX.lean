@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_68.Thm_GlobalTheory_SeeSaw_TupModel_perX
 -- name    : GlobalTheory.SeeSaw.TupModel.perX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:25:25.367382+00:00
 -- url     : https://prove2.me/theorems/76687a9e-ce60-5926-9a3d-b81c4fba9a77

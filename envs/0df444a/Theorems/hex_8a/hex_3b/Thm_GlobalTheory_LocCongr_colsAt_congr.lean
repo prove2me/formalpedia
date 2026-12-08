@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_3b.Thm_GlobalTheory_LocCongr_colsAt_congr
 -- name    : GlobalTheory.LocCongr.colsAt_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:55:01.772496+00:00
 -- url     : https://prove2.me/theorems/8a3bf4b3-8e56-5763-a932-2633b15faf8a

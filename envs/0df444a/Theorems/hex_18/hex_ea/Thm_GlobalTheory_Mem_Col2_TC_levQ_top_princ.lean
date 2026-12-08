@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ea.Thm_GlobalTheory_Mem_Col2_TC_levQ_top_princ
 -- name    : GlobalTheory.Mem.Col2.TC.levQ_top_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:04:10.546188+00:00
 -- url     : https://prove2.me/theorems/18ea1f4d-4c5f-5602-aad0-066dc00f7662

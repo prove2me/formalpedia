@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0b.Thm_GlobalTheory_T_conjByColumnUnipotent_preserves_unipotentHaar
 -- name    : GlobalTheory.T.conjByColumnUnipotent_preserves_unipotentHaar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:29:13.458367+00:00
 -- url     : https://prove2.me/theorems/0d0b1d4f-ef8d-52f5-826b-f32487e72a13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_33.Thm_Formalism_MainNotions_ColumnSystems_Pf_mono_sum
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.mono_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:43:47.587915+00:00
 -- url     : https://prove2.me/theorems/4b33068a-899b-5d4c-8853-2e7eb6d4c083

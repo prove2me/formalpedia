@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_7e.Thm_GlobalTheory_Mem_Col2_RowTie_mem_baseL_one
 -- name    : GlobalTheory.Mem.Col2.RowTie.mem_baseL_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:02:07.588792+00:00
 -- url     : https://prove2.me/theorems/c87e0d8f-2168-5d3e-8c50-95af4535beee

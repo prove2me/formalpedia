@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_34.Thm_Formalism_L2_Col_twZeta_pow
 -- name    : Formalism.L2.Col.twZeta_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:44:00.480192+00:00
 -- url     : https://prove2.me/theorems/a7341579-5a80-5bca-a32a-976c2884b0ca

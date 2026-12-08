@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d3.Thm_GlobalTheory_RowEx_FourierSelfDualModel_mem_qbar_of_pow
 -- name    : GlobalTheory.RowEx.FourierSelfDualModel.mem_qbar_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:09:27.505325+00:00
 -- url     : https://prove2.me/theorems/efd3f450-3479-5355-ba5c-9912737f87fc

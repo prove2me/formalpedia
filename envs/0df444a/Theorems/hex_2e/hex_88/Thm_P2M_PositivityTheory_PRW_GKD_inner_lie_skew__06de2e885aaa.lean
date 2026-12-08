@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_88.Thm_P2M_PositivityTheory_PRW_GKD_inner_lie_skew__06de2e885aaa
 -- name    : P2M_PositivityTheory_PRW_GKD_inner_lie_skew__06de2e885aaa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:43:18.239847+00:00
 -- url     : https://prove2.me/theorems/2e889197-982a-56c7-aeb2-3ea8928d0f7a

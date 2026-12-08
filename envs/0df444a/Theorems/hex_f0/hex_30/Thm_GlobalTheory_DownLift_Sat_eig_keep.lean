@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_30.Thm_GlobalTheory_DownLift_Sat_eig_keep
 -- name    : GlobalTheory.DownLift.Sat.eig_keep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:13:08.186841+00:00
 -- url     : https://prove2.me/theorems/f030c965-e40c-57f3-9bb0-27d26ddf11fd

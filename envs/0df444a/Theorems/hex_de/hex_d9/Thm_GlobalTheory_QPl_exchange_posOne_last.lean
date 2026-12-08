@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d9.Thm_GlobalTheory_QPl_exchange_posOne_last
 -- name    : GlobalTheory.QPl.exchange_posOne_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:21:02.226201+00:00
 -- url     : https://prove2.me/theorems/ded93df6-94a6-5fb1-a627-ca9cd884c460

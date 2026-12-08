@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b5.Thm_GlobalTheory_KJInf_ValPol_finiteDimensional_valC
 -- name    : GlobalTheory.KJInf.ValPol.finiteDimensional_valC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:27:01.247494+00:00
 -- url     : https://prove2.me/theorems/aab5e00e-76f1-5922-a9cc-706c7dc87cf3

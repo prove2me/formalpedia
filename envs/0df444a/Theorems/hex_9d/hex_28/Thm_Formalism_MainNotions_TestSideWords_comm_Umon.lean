@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_28.Thm_Formalism_MainNotions_TestSideWords_comm_Umon
 -- name    : Formalism.MainNotions.TestSideWords.comm_Umon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:59:39.643901+00:00
 -- url     : https://prove2.me/theorems/9d284c2c-3c1d-5af2-9b2a-cd6824557e36

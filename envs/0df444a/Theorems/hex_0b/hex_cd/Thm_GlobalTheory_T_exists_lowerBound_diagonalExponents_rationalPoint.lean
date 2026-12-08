@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_cd.Thm_GlobalTheory_T_exists_lowerBound_diagonalExponents_rationalPoint
 -- name    : GlobalTheory.T.exists_lowerBound_diagonalExponents_rationalPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:06:30.273741+00:00
 -- url     : https://prove2.me/theorems/0bcdf810-6cdc-59ec-8091-18a11b768222

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ef.Thm_GlobalTheory_FinPl_RatioStep_psiFlag_transv
 -- name    : GlobalTheory.FinPl.RatioStep.psiFlag_transv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:05:53.665848+00:00
 -- url     : https://prove2.me/theorems/76efc572-1d1e-5028-aa0c-96d04fb7fc28

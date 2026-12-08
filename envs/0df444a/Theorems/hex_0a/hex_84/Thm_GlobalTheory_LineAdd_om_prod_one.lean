@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_84.Thm_GlobalTheory_LineAdd_om_prod_one
 -- name    : GlobalTheory.LineAdd.om_prod_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:48:32.095284+00:00
 -- url     : https://prove2.me/theorems/0a848782-84b0-5bcf-b725-8ad021e743b6

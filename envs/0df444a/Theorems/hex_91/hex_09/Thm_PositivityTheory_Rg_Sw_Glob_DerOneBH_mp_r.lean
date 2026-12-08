@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_09.Thm_PositivityTheory_Rg_Sw_Glob_DerOneBH_mp_r
 -- name    : PositivityTheory.Rg.Sw.Glob.DerOneBH.mp_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:48:13.090961+00:00
 -- url     : https://prove2.me/theorems/9109c613-3be4-59f8-b38a-16adbb119fdd

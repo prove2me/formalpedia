@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f4.Thm_GlobalTheory_Mass_PrimMeanRow_fDeg_E
 -- name    : GlobalTheory.Mass.PrimMeanRow.fDeg_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:45:43.109706+00:00
 -- url     : https://prove2.me/theorems/c8f48108-7790-51ee-afe0-8c7f8b789c16

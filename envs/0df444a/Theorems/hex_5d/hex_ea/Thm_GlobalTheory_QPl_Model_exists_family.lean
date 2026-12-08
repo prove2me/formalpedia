@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ea.Thm_GlobalTheory_QPl_Model_exists_family
 -- name    : GlobalTheory.QPl.Model.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:43:43.063303+00:00
 -- url     : https://prove2.me/theorems/5deac71d-5dbe-5454-9134-5d999bb9ace5

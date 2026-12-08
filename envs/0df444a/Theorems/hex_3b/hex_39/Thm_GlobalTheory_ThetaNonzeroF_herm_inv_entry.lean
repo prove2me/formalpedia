@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_39.Thm_GlobalTheory_ThetaNonzeroF_herm_inv_entry
 -- name    : GlobalTheory.ThetaNonzeroF.herm_inv_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:45:47.753603+00:00
 -- url     : https://prove2.me/theorems/3b393fc4-d0ee-557c-84c1-5c4a092b88dc

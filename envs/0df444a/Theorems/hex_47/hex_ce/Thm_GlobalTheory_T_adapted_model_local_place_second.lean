@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ce.Thm_GlobalTheory_T_adapted_model_local_place_second
 -- name    : GlobalTheory.T.adapted_model_local_place_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:23:01.572651+00:00
 -- url     : https://prove2.me/theorems/47ce5e75-2132-565b-bb1e-8762309dad0f

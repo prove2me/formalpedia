@@ -26055,21 +26055,21 @@
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_DxEuler_adele_eq_95dcda13dcba", "child": "GroundTheory_GlobalFields_TateThesis_IdeleMeasure", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_DxEuler_adele_eq_95dcda13dcba", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k1403", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Counterexamples_HeightSurvey_StarPurelyImaginaryEqNeg", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilCompatibleOfSameSplittingCharacterStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnipotentRadicalMeanEqVolumeMulRationalMeanStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsotropicTermMeanInvariantUnipotentRadical", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_AdjointIsotropicDecomposition", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_RealIdemMulOfReal", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaRestrictIsotropicQuotientWittTowerPropertieStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsEtaTildeUnramified", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsWeilDatumOfSplittingCharactersStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Counterexamples_HeightSurvey_EmbRelExistsUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InfPartOneSubEInfSmul", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasChr", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnipotentRadicalTargetPreservesIsotropicMeanStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WittTowerRestrictionUnipotentRadicalInvariantStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Counterexamples_HeightSurvey_StarPurelyImaginaryEqNeg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilCompatibleOfSameSplittingCharacterStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnipotentRadicalMeanEqVolumeMulRationalMeanStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsotropicTermMeanInvariantUnipotentRadical", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_AdjointIsotropicDecomposition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_RealIdemMulOfReal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaRestrictIsotropicQuotientWittTowerPropertieStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsEtaTildeUnramified", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsWeilDatumOfSplittingCharactersStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Counterexamples_HeightSurvey_EmbRelExistsUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InfPartOneSubEInfSmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasChr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnipotentRadicalTargetPreservesIsotropicMeanStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoTermMean.mean_isoTerm_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WittTowerRestrictionUnipotentRadicalInvariantStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k0917", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k4570", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k3173", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -48767,28 +48767,28 @@
 {"parent": "GlobalTheory.TrueGeo.CutModel.cutHt_unit", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IsProjOverCompOfIsClosedImmersion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TrueGeo.CutModel.cutHt_unit", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsTangent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TrueGeo.CutModel.cutHt_unit", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExistsTangentOrigin", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_UnderEqOfConj", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilActionLiftPairStepVectorInvLevelChar", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsPlacesThetaFunctionFixedVectorShape", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GramMapMulInv", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalHeisenbergSpanPreservesTypeRelationsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Formalism.MainNotions.BridgeLemma.LocGen.span", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_EvalVAlgebraMapMem", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaShapeRelationDropSplitPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ProductDatumThetaHasShapeAdjointPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSelfDualCoordLatticeOfSelfDualFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaCoefficientIsSchwartzBruhatUniformSplitStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalGenerationThetaFunctionsTwistPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsLocalTranslatesSpanPrescribedCoefficientStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PadOneMemSecondBlockTriangular", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaFunctionMemSpanOfCoefficientSpanStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsInvariantForm", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitPlaceInvariantFormsSeparateThetaFunctionsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InfPartOneSubEInfSmul", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemSpanTranslatesConjugateHalfTwistPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasShape", "via": ["statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_UnderEqOfConj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilActionLiftPairStepVectorInvLevelChar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsPlacesThetaFunctionFixedVectorShape", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GramMapMulInv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalHeisenbergSpanPreservesTypeRelationsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Formalism.MainNotions.BridgeLemma.LocGen.span", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_EvalVAlgebraMapMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaShapeRelationDropSplitPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ProductDatumThetaHasShapeAdjointPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSelfDualCoordLatticeOfSelfDualFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaCoefficientIsSchwartzBruhatUniformSplitStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalGenerationThetaFunctionsTwistPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsLocalTranslatesSpanPrescribedCoefficientStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PadOneMemSecondBlockTriangular", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaFunctionMemSpanOfCoefficientSpanStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsInvariantForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitPlaceInvariantFormsSeparateThetaFunctionsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InfPartOneSubEInfSmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemSpanTranslatesConjugateHalfTwistPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenTwist.step_twist", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasShape", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKCT.conjUnit_val", "child": "Development_WeilBound_ThetaLifts_SmallCones_ExpAlg", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKCT.conjUnit_val", "child": "Development_WeilBound_ThetaLifts_SmallCones_ConeLaw", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKCT.conjUnit_val", "child": "Development_WeilBound_ThetaLifts_SmallCones_ConeLawAB", "via": ["solution", "statement"]}

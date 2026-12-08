@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_0d.Thm_GlobalTheory_CuspQuot_hasCuspImage_of_splitInvariant
 -- name    : GlobalTheory.CuspQuot.hasCuspImage_of_splitInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:04:12.768921+00:00
 -- url     : https://prove2.me/theorems/2d0d9757-cf71-5a31-bcdf-a39c0f32d10c

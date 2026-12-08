@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e8.Thm_GlobalTheory_LatticeTranslateSum_sum_translates_bounded
 -- name    : GlobalTheory.LatticeTranslateSum.sum_translates_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:13:11.510387+00:00
 -- url     : https://prove2.me/theorems/20e8e088-a38a-5f27-9eb1-737060978ef4

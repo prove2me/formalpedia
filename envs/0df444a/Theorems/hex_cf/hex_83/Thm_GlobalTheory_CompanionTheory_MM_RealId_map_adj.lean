@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_83.Thm_GlobalTheory_CompanionTheory_MM_RealId_map_adj
 -- name    : GlobalTheory.CompanionTheory.MM.RealId.map_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:05:33.820345+00:00
 -- url     : https://prove2.me/theorems/cf83da0a-e48b-585e-905f-8647d9c672ea

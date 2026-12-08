@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_7f.Thm_GlobalTheory_ConstTermGrowth_norm_constTerm_le
 -- name    : GlobalTheory.ConstTermGrowth.norm_constTerm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:48:39.398713+00:00
 -- url     : https://prove2.me/theorems/d87f1679-8588-5ce2-8b7d-a6ecc97e0f16

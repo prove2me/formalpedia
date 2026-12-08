@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_23.Thm_GlobalTheory_IwaFlag_exists_flag_basis
 -- name    : GlobalTheory.IwaFlag.exists_flag_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:42:51.633269+00:00
 -- url     : https://prove2.me/theorems/ee230689-7bee-57c6-a21d-702f48bb34a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_dc.Thm_GlobalTheory_FoldLine_units_lcsc
 -- name    : GlobalTheory.FoldLine.units_lcsc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:48:39.263179+00:00
 -- url     : https://prove2.me/theorems/42dccd7e-929e-5ea2-a510-c4e81a224e80

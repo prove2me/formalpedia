@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_93.Thm_ProRataUC_Sustain_eq_10
 -- name    : ProRataUC.Sustain.eq_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:16:22.542636+00:00
 -- url     : https://prove2.me/theorems/9893512b-ab71-48ec-b003-7ec17b7b0784

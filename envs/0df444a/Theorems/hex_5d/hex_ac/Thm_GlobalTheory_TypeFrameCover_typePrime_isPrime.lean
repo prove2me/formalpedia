@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ac.Thm_GlobalTheory_TypeFrameCover_typePrime_isPrime
 -- name    : GlobalTheory.TypeFrameCover.typePrime_isPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:49:36.921466+00:00
 -- url     : https://prove2.me/theorems/5dace107-df9d-5c3c-929a-5ab7e75046d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_2d.Thm_GlobalTheory_SecondBaseChar_col_mem
 -- name    : GlobalTheory.SecondBaseChar.col_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:06:56.193798+00:00
 -- url     : https://prove2.me/theorems/222d45c0-b6d9-57b9-9bf1-d0033b914a7d

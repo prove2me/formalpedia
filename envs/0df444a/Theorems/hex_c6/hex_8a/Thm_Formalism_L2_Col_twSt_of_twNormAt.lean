@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8a.Thm_Formalism_L2_Col_twSt_of_twNormAt
 -- name    : Formalism.L2.Col.twSt_of_twNormAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:44:47.879437+00:00
 -- url     : https://prove2.me/theorems/c68aca89-d61f-5724-8aa0-d556d9d5dfc4

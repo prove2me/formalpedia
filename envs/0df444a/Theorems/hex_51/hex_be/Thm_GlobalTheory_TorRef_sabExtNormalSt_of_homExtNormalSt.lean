@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_be.Thm_GlobalTheory_TorRef_sabExtNormalSt_of_homExtNormalSt
 -- name    : GlobalTheory.TorRef.sabExtNormalSt_of_homExtNormalSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:49:12.820586+00:00
 -- url     : https://prove2.me/theorems/51be1b6b-1ebd-595b-a227-78138e9bd6c4

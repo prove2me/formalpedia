@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_12.Thm_Formalism_L2_Col_closedLevels_by_entries_holds
 -- name    : Formalism.L2.Col.closedLevels_by_entries_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:17:07.901845+00:00
 -- url     : https://prove2.me/theorems/30120789-9385-5a88-8e4f-6dd898526c03

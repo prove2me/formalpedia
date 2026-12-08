@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e5.Thm_GlobalTheory_BotMatch_thM_smul
 -- name    : GlobalTheory.BotMatch.thM_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:59:32.052692+00:00
 -- url     : https://prove2.me/theorems/3ee59cdc-e091-512a-938e-57cbd641f4ad

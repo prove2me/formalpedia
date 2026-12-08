@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_75.Thm_Formalism_MainNotions_TestSideWords_noMon_add
 -- name    : Formalism.MainNotions.TestSideWords.noMon_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:17:50.659187+00:00
 -- url     : https://prove2.me/theorems/4c753376-dd9d-5f33-a5cd-7af422790d36

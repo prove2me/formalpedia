@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_3f.Thm_GlobalTheory_IkedaSch_chi_rat
 -- name    : GlobalTheory.IkedaSch.chi_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:17:15.122123+00:00
 -- url     : https://prove2.me/theorems/ca3fd866-a6a6-5540-8ff8-fdc277ac3b98

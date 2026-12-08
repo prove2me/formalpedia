@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_6d.Thm_GlobalTheory_TopFlip_MeasLevel_relIndex_lev
 -- name    : GlobalTheory.TopFlip.MeasLevel.relIndex_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:14:19.942895+00:00
 -- url     : https://prove2.me/theorems/5e6dcca3-917a-5c43-a5d4-3a89d62aaed3

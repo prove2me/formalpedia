@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6c.Thm_GlobalTheory_IdeleAA_indicatorIdempotent_mul
 -- name    : GlobalTheory.IdeleAA.indicatorIdempotent_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:04:45.400012+00:00
 -- url     : https://prove2.me/theorems/946c611e-01b9-5128-88e2-3b7b3b62e1fc

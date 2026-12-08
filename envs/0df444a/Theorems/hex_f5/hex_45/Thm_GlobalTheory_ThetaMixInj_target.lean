@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_45.Thm_GlobalTheory_ThetaMixInj_target
 -- name    : GlobalTheory.ThetaMixInj.target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:46:56.354988+00:00
 -- url     : https://prove2.me/theorems/f5455eaa-3509-5b3e-af5b-648d859da423

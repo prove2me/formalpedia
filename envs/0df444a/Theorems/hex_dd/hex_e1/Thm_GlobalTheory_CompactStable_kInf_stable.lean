@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e1.Thm_GlobalTheory_CompactStable_kInf_stable
 -- name    : GlobalTheory.CompactStable.kInf_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:04:58.277767+00:00
 -- url     : https://prove2.me/theorems/dde1d387-e05e-5c46-a4b3-6f4b184ae287

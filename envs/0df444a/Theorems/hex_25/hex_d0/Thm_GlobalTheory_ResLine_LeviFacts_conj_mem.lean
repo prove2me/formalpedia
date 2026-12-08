@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d0.Thm_GlobalTheory_ResLine_LeviFacts_conj_mem
 -- name    : GlobalTheory.ResLine.LeviFacts.conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:06:27.366767+00:00
 -- url     : https://prove2.me/theorems/25d09886-96fe-566f-ae45-c54317c588f1

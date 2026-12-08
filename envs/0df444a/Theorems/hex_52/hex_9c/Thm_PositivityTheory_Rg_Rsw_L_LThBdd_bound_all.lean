@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9c.Thm_PositivityTheory_Rg_Rsw_L_LThBdd_bound_all
 -- name    : PositivityTheory.Rg.Rsw.L.LThBdd.bound_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:20:24.220258+00:00
 -- url     : https://prove2.me/theorems/529cc53b-43c6-51a6-aba3-4f940223b089

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d8.Thm_GlobalTheory_EndPullNu_main
 -- name    : GlobalTheory.EndPullNu.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:02:27.453735+00:00
 -- url     : https://prove2.me/theorems/30d84a6f-3d0c-51de-bd0c-d7245661e534

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_25.Thm_GlobalTheory_SphEis_exists_crd_of_mem_unipRad
 -- name    : GlobalTheory.SphEis.exists_crd_of_mem_unipRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:50:32.101475+00:00
 -- url     : https://prove2.me/theorems/f525a1ec-7670-54c8-9eaf-b6efb47db0ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_69.Thm_GlobalTheory_CompanionTheory_ThetaCoefND_hasSum_twist
 -- name    : GlobalTheory.CompanionTheory.ThetaCoefND.hasSum_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:00:55.577484+00:00
 -- url     : https://prove2.me/theorems/af694549-a485-588a-8924-64fffb7b8a17

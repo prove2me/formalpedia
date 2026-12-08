@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_fa.Thm_GlobalTheory_CompanionTheory_BigCellJ_continuous_phase
 -- name    : GlobalTheory.CompanionTheory.BigCellJ.continuous_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:04:39.507278+00:00
 -- url     : https://prove2.me/theorems/3afab3d3-01b2-5910-8013-dfe7be8868cf

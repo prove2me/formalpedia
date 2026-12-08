@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_4c.Thm_GlobalTheory_SquareAgree_LieEq_polMatch_der
 -- name    : GlobalTheory.SquareAgree.LieEq.polMatch_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:41:18.226535+00:00
 -- url     : https://prove2.me/theorems/e84c64ba-ebde-5ca2-b275-79fe8add8ea7

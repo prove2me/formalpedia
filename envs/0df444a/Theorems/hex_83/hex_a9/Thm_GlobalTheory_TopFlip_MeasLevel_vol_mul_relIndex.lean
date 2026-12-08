@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a9.Thm_GlobalTheory_TopFlip_MeasLevel_vol_mul_relIndex
 -- name    : GlobalTheory.TopFlip.MeasLevel.vol_mul_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:51:11.130249+00:00
 -- url     : https://prove2.me/theorems/83a9557d-e2ed-5010-9f07-4b0988bcd42e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_57.Thm_Formalism_MainNotions_ColumnSystems_Pf_map_xvL
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.map_xvL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:58:59.346067+00:00
 -- url     : https://prove2.me/theorems/1557d2a4-df92-5d04-a83c-7912bb8a870d

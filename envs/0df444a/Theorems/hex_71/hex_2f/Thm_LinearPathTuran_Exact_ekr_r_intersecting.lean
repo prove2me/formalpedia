@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_2f.Thm_LinearPathTuran_Exact_ekr_r_intersecting
 -- name    : LinearPathTuran.Exact.ekr_r_intersecting
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:21:55.09532+00:00
 -- url     : https://prove2.me/theorems/712f1ae5-4a0e-4441-a24c-0eccb64b1768

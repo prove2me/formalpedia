@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e2.Thm_Formalism_L2_Col_twE_int
 -- name    : Formalism.L2.Col.twE_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:45:07.649357+00:00
 -- url     : https://prove2.me/theorems/2ae22bbb-70b7-598f-a9ee-f9bb86c4a7be

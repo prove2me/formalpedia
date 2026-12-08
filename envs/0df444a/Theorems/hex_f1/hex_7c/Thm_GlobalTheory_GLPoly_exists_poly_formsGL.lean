@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_7c.Thm_GlobalTheory_GLPoly_exists_poly_formsGL
 -- name    : GlobalTheory.GLPoly.exists_poly_formsGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:11:21.68673+00:00
 -- url     : https://prove2.me/theorems/f17c9561-e6a9-5d1d-bc5a-04cf6e17fb70

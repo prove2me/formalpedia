@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_31.Thm_GlobalTheory_SpanFamily_evR_of_frMap
 -- name    : GlobalTheory.SpanFamily.evR_of_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:12:18.687119+00:00
 -- url     : https://prove2.me/theorems/a831f9a6-a535-512f-8029-331b5a1662bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_da.Thm_GlobalTheory_CompanionTheory_SwFinM_repr_map
 -- name    : GlobalTheory.CompanionTheory.SwFinM.repr_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:07:49.156267+00:00
 -- url     : https://prove2.me/theorems/e9da6dcf-7973-5343-895f-3a3937d6d5bb

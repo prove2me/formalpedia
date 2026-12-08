@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_87.Thm_GlobalTheory_HomExtNormal_pullMap_snd
 -- name    : GlobalTheory.HomExtNormal.pullMap_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:49:44.030065+00:00
 -- url     : https://prove2.me/theorems/c387cab7-68ae-56f7-a89f-6a525d4864a9

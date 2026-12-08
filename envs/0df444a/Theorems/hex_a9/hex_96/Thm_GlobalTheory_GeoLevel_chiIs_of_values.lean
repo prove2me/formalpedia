@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_96.Thm_GlobalTheory_GeoLevel_chiIs_of_values
 -- name    : GlobalTheory.GeoLevel.chiIs_of_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:08:23.3729+00:00
 -- url     : https://prove2.me/theorems/a9969fa0-cd05-5257-a9fe-9fe3b3b9a362

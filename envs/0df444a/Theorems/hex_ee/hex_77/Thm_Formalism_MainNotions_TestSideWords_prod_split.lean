@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_77.Thm_Formalism_MainNotions_TestSideWords_prod_split
 -- name    : Formalism.MainNotions.TestSideWords.prod_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:58:36.543176+00:00
 -- url     : https://prove2.me/theorems/ee7773c8-d970-52d5-a8ee-a926876fbd52

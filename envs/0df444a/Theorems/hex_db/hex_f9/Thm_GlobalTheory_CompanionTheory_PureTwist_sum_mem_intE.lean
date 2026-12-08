@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f9.Thm_GlobalTheory_CompanionTheory_PureTwist_sum_mem_intE
 -- name    : GlobalTheory.CompanionTheory.PureTwist.sum_mem_intE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:48:56.471468+00:00
 -- url     : https://prove2.me/theorems/dbf98887-51ac-55f8-9e03-59b01dca6fee

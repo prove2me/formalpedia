@@ -35845,7 +35845,7 @@
 {"parent": "GDPRDataMarkets.Rights.assumption1_case_i", "child": "GDPRDataMarkets_Rights_ClosedForms", "via": ["solution", "statement"]}
 {"parent": "GDPRDataMarkets.Rights.assumption1_case_i", "child": "GDPRDataMarkets_Rights_Model", "via": ["solution", "statement"]}
 {"parent": "GDPRDataMarkets.Rights.eq1_personalized_price", "child": "GDPRDataMarkets_Rights_Model", "via": ["solution", "statement"]}
-{"parent": "GDPRDataMarkets.Rights.eq2_personalized_price", "child": "GDPRDataMarkets_Rights_Model", "via": ["statement"]}
+{"parent": "GDPRDataMarkets.Rights.eq2_personalized_price", "child": "GDPRDataMarkets_Rights_Model", "via": ["solution", "statement"]}
 {"parent": "GDPRDataMarkets.Rights.eq3_second_period_basic_price", "child": "GDPRDataMarkets_Rights_ClosedForms", "via": ["statement"]}
 {"parent": "GDPRDataMarkets.Rights.eq3_second_period_basic_price", "child": "GDPRDataMarkets_Rights_Model", "via": ["statement"]}
 {"parent": "GDPRDataMarkets.Rights.eq4_opt_in_threshold", "child": "GDPRDataMarkets_Rights_ClosedForms", "via": ["statement"]}

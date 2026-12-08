@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8d.Thm_Formalism_MainNotions_ColumnSystems_Pf_ycond_factor
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ycond_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:56:57.046396+00:00
 -- url     : https://prove2.me/theorems/5b8df27b-f49e-58bf-9842-67ed014a9814

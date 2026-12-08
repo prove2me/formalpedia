@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_9a.Thm_PositivityTheory_Rg_Rsw_L_LCutLow_vanish_at
 -- name    : PositivityTheory.Rg.Rsw.L.LCutLow.vanish_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:11:07.580045+00:00
 -- url     : https://prove2.me/theorems/2f9ae18c-e29c-57ef-8478-1ee225be0887

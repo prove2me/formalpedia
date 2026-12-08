@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_4e.Thm_GlobalTheory_BiComb_comb_bimodel_and_line
 -- name    : GlobalTheory.BiComb.comb_bimodel_and_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:46:22.158636+00:00
 -- url     : https://prove2.me/theorems/da4e63db-88fe-5952-8b72-68e7ca25d50e

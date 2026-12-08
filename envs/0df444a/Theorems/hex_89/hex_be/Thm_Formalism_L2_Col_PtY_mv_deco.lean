@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_be.Thm_Formalism_L2_Col_PtY_mv_deco
 -- name    : Formalism.L2.Col.PtY.mv_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:09:52.888175+00:00
 -- url     : https://prove2.me/theorems/89bee963-1941-5bd6-8c0c-6a87221480d5

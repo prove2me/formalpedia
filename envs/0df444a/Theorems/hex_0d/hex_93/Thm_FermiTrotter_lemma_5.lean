@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_93.Thm_FermiTrotter_lemma_5
 -- name    : FermiTrotter.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:44:29.787669+00:00
 -- url     : https://prove2.me/theorems/0d93b82b-781a-58a1-adda-bd6474b5d452

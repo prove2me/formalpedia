@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3e.Thm_GlobalTheory_SphEisModel_mul_inv_ad
 -- name    : GlobalTheory.SphEisModel.mul_inv_ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T05:46:24.984349+00:00
 -- url     : https://prove2.me/theorems/5b3e2350-7fa0-5364-85b5-c2ce47c54fd3

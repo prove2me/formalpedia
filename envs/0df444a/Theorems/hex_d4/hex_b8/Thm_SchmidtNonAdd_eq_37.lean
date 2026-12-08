@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b8.Thm_SchmidtNonAdd_eq_37
 -- name    : SchmidtNonAdd.eq_37
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:27:40.90497+00:00
 -- url     : https://prove2.me/theorems/d4b83fef-2d2f-55e1-9470-c88ac3944057

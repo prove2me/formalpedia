@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_be.Thm_GlobalTheory_FinPl_emb_map_eq_one
 -- name    : GlobalTheory.FinPl.emb_map_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:06:27.164897+00:00
 -- url     : https://prove2.me/theorems/fbbe02ee-2d3f-53c4-848d-4af3e03a946a

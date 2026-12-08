@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_dc.Thm_OfflineStochMatching_UnitPatience_degree_le_one_unit_side
 -- name    : OfflineStochMatching.UnitPatience.degree_le_one_unit_side
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:38:30.713341+00:00
 -- url     : https://prove2.me/theorems/65dca055-d37c-4913-95f2-afdd81d6d0b6

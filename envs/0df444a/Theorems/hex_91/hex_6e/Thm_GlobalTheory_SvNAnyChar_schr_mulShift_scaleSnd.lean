@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_6e.Thm_GlobalTheory_SvNAnyChar_schr_mulShift_scaleSnd
 -- name    : GlobalTheory.SvNAnyChar.schr_mulShift_scaleSnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:11:12.044558+00:00
 -- url     : https://prove2.me/theorems/916e97d5-8601-5a68-825c-d5d9063887a7

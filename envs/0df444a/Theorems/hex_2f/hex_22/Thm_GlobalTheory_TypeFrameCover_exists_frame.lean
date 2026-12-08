@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_22.Thm_GlobalTheory_TypeFrameCover_exists_frame
 -- name    : GlobalTheory.TypeFrameCover.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:17:13.61305+00:00
 -- url     : https://prove2.me/theorems/2f22ad13-c02d-5d7d-955a-5ac7ee30fd47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_50.Thm_GlobalTheory_TorRef_exists_iso_cmp
 -- name    : GlobalTheory.TorRef.exists_iso_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:18:01.067052+00:00
 -- url     : https://prove2.me/theorems/78504847-87e2-5141-ac93-53e0fcf60a39

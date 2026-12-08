@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2d.Thm_GlobalTheory_UniOff_intAt_neg
 -- name    : GlobalTheory.UniOff.intAt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:16:27.291108+00:00
 -- url     : https://prove2.me/theorems/642dd9d4-b70f-5dee-8e18-b22304053a41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_4b.Thm_GlobalTheory_nonempty_zOn_thetaFam
 -- name    : GlobalTheory.nonempty_zOn_thetaFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:40:13.75093+00:00
 -- url     : https://prove2.me/theorems/394ba160-f3f3-5417-9684-3d3c14737366

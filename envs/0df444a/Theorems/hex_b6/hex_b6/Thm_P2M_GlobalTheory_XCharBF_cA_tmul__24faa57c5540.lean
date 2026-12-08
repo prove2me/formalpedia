@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b6.Thm_P2M_GlobalTheory_XCharBF_cA_tmul__24faa57c5540
 -- name    : P2M_GlobalTheory_XCharBF_cA_tmul__24faa57c5540
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:16:48.684212+00:00
 -- url     : https://prove2.me/theorems/b6b64672-db6d-5b49-b9d4-e8ce896a8d5b

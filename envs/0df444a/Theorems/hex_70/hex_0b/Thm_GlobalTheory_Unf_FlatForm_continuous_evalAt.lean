@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0b.Thm_GlobalTheory_Unf_FlatForm_continuous_evalAt
 -- name    : GlobalTheory.Unf.FlatForm.continuous_evalAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:15:40.636545+00:00
 -- url     : https://prove2.me/theorems/700bd086-5e8f-5115-8b1e-714b9e7f743b

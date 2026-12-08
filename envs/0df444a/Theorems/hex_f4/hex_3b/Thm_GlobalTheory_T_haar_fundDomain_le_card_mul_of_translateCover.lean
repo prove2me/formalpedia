@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_3b.Thm_GlobalTheory_T_haar_fundDomain_le_card_mul_of_translateCover
 -- name    : GlobalTheory.T.haar_fundDomain_le_card_mul_of_translateCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:04:43.720611+00:00
 -- url     : https://prove2.me/theorems/f43b6e57-afb0-5389-b9d9-a3ca527e95f3

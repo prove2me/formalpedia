@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a1.Thm_AHU_Sorting_theorem_3_7
 -- name    : AHU.Sorting.theorem_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:56:09.846476+00:00
 -- url     : https://prove2.me/theorems/9ba11401-56fd-5254-b771-7c4e72eb2715

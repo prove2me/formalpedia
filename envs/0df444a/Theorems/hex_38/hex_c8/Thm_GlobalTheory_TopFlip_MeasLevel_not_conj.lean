@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c8.Thm_GlobalTheory_TopFlip_MeasLevel_not_conj
 -- name    : GlobalTheory.TopFlip.MeasLevel.not_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:11:01.103861+00:00
 -- url     : https://prove2.me/theorems/38c87a8d-c7cc-5812-ba8b-dc9fd94cf3aa

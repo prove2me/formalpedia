@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f8.Thm_GlobalTheory_ShFam_EigFrame_ofFrPt_v
 -- name    : GlobalTheory.ShFam.EigFrame.ofFrPt_v
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:45:57.701961+00:00
 -- url     : https://prove2.me/theorems/7cf8b48d-3741-58e4-bb89-03792b7272a7

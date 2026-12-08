@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_2c.Thm_GlobalTheory_MiTop_TailColumnRecursion_pos_0
 -- name    : GlobalTheory.MiTop.TailColumnRecursion.pos_0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:50:42.153403+00:00
 -- url     : https://prove2.me/theorems/822cd72a-96a6-558b-90b9-3ff6a6e8b5f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_9b.Thm_P2M_GlobalTheory_HCFiniteSm_chart_sum__6417215be780
 -- name    : P2M_GlobalTheory_HCFiniteSm_chart_sum__6417215be780
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:13:17.041339+00:00
 -- url     : https://prove2.me/theorems/029ba43f-c388-5216-9023-3c350cc4f2fa

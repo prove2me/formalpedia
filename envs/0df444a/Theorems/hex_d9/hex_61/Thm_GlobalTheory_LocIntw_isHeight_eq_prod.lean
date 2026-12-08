@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_61.Thm_GlobalTheory_LocIntw_isHeight_eq_prod
 -- name    : GlobalTheory.LocIntw.isHeight_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:44:12.358745+00:00
 -- url     : https://prove2.me/theorems/d961f659-4bb5-5243-86da-cabcae69f710

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_81.Thm_P2M_GlobalTheory_TransportF_exists_transport__b447fc328df0
 -- name    : P2M_GlobalTheory_TransportF_exists_transport__b447fc328df0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:47:40.384379+00:00
 -- url     : https://prove2.me/theorems/5981c0a3-e68d-5902-b0a0-afb4827928ae

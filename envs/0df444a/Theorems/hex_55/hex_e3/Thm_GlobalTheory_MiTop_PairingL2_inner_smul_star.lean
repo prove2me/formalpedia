@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e3.Thm_GlobalTheory_MiTop_PairingL2_inner_smul_star
 -- name    : GlobalTheory.MiTop.PairingL2.inner_smul_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:50:33.574556+00:00
 -- url     : https://prove2.me/theorems/55e398e0-0a49-533e-87e0-d01200fe4ef7

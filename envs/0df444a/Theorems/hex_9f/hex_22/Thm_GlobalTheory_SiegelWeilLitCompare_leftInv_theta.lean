@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_22.Thm_GlobalTheory_SiegelWeilLitCompare_leftInv_theta
 -- name    : GlobalTheory.SiegelWeilLitCompare.leftInv_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:25:25.100585+00:00
 -- url     : https://prove2.me/theorems/9f224bb7-4820-5a80-b30c-bf8a8c86de0c

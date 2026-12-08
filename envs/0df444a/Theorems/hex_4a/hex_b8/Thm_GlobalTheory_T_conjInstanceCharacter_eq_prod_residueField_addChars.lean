@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b8.Thm_GlobalTheory_T_conjInstanceCharacter_eq_prod_residueField_addChars
 -- name    : GlobalTheory.T.conjInstanceCharacter_eq_prod_residueField_addChars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:58:31.827574+00:00
 -- url     : https://prove2.me/theorems/4ab87942-3454-5c91-a726-17e727b4c79e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_75.Thm_GlobalTheory_T_flagUnipotentUnfolding_besselFourierJacobi_eq
 -- name    : GlobalTheory.T.flagUnipotentUnfolding_besselFourierJacobi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:52:32.531012+00:00
 -- url     : https://prove2.me/theorems/6c750ae9-7461-53e2-ac66-bf97b215bdfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d4.Thm_GlobalTheory_FinPl_Inhab_ae_goodBF
 -- name    : GlobalTheory.FinPl.Inhab.ae_goodBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:24:42.275363+00:00
 -- url     : https://prove2.me/theorems/01d43eca-d830-55f4-9f25-ad897e079537

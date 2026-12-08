@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_4b.Thm_GlobalTheory_ChainOnto_SplitTransfer_transferOn_isSplit
 -- name    : GlobalTheory.ChainOnto.SplitTransfer.transferOn_isSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:51:43.869224+00:00
 -- url     : https://prove2.me/theorems/964b9d87-7733-5e00-bf16-614fb8cd636c

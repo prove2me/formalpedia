@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_bd.Thm_PermBlockchain_Transfers_lemma_B_1_a
 -- name    : PermBlockchain.Transfers.lemma_B_1_a
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T22:58:25.200586+00:00
 -- url     : https://prove2.me/theorems/c3bd0bf2-7603-466e-ad15-06851b9c7e3e

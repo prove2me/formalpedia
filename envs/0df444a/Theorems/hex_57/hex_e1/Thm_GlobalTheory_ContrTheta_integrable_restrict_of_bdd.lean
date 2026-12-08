@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e1.Thm_GlobalTheory_ContrTheta_integrable_restrict_of_bdd
 -- name    : GlobalTheory.ContrTheta.integrable_restrict_of_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:07:46.712605+00:00
 -- url     : https://prove2.me/theorems/57e1a64f-3b81-5ee3-adbf-05d6a7df93c2

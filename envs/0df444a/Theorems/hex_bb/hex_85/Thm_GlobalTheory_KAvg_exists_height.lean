@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_85.Thm_GlobalTheory_KAvg_exists_height
 -- name    : GlobalTheory.KAvg.exists_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:17:07.046545+00:00
 -- url     : https://prove2.me/theorems/bb854f93-e813-5d30-bc69-22e8ade67615

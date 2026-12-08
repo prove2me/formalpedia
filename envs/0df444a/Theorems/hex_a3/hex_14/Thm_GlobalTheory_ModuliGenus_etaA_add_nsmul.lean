@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_14.Thm_GlobalTheory_ModuliGenus_etaA_add_nsmul
 -- name    : GlobalTheory.ModuliGenus.etaA_add_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:12:51.281553+00:00
 -- url     : https://prove2.me/theorems/a3149c33-cf94-5a68-b276-b401de920d24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_25.Thm_GlobalTheory_ShFam_Descent_chi_one
 -- name    : GlobalTheory.ShFam.Descent.chi_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:50:21.118775+00:00
 -- url     : https://prove2.me/theorems/3d259625-794c-51a2-9dfd-32165642bd39

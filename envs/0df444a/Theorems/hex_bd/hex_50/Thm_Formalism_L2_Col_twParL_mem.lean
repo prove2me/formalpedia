@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_50.Thm_Formalism_L2_Col_twParL_mem
 -- name    : Formalism.L2.Col.twParL_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:44:28.213685+00:00
 -- url     : https://prove2.me/theorems/bd50e280-0742-5846-866b-d327233fa5fc

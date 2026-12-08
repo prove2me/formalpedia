@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_79.Thm_GlobalTheory_T_besselLine_contraction_thetaFunction_isLocalModel
 -- name    : GlobalTheory.T.besselLine_contraction_thetaFunction_isLocalModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:41:41.322469+00:00
 -- url     : https://prove2.me/theorems/fa79233b-a471-52e4-ae29-168309f1e25e

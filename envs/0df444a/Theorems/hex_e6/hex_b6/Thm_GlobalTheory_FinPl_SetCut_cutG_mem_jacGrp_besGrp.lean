@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b6.Thm_GlobalTheory_FinPl_SetCut_cutG_mem_jacGrp_besGrp
 -- name    : GlobalTheory.FinPl.SetCut.cutG_mem_jacGrp_besGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:01:58.394323+00:00
 -- url     : https://prove2.me/theorems/e6b6047f-8c1d-55aa-9008-4ade17e8698b

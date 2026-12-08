@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_9d.Thm_GlobalTheory_CompanionTheory_SwFinM_ev_int
 -- name    : GlobalTheory.CompanionTheory.SwFinM.ev_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:04:06.742057+00:00
 -- url     : https://prove2.me/theorems/2f9db702-6eae-55f4-a512-faea25a50984

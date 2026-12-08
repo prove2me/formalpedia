@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4a.Thm_P2M_GlobalTheory_TorRef_DomFine_spMap_comp__a1b5bb3e2106
 -- name    : P2M_GlobalTheory_TorRef_DomFine_spMap_comp__a1b5bb3e2106
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:46:04.748635+00:00
 -- url     : https://prove2.me/theorems/a84a0129-e581-577f-b093-ba9ca46c76e9

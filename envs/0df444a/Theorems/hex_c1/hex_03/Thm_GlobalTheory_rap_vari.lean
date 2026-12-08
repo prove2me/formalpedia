@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_03.Thm_GlobalTheory_rap_vari
 -- name    : GlobalTheory.rap_vari
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:08:43.964767+00:00
 -- url     : https://prove2.me/theorems/c10345be-001b-5767-ad2c-379af3ee43c1

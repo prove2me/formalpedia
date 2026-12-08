@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_0b.Thm_Formalism_MainNotions_TestSideWords_jointE_pres
 -- name    : Formalism.MainNotions.TestSideWords.jointE_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:00:41.221419+00:00
 -- url     : https://prove2.me/theorems/560b1323-13b2-5396-8460-1ab914d1fd4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_0d.Thm_GlobalTheory_FinPl_Inhab_ae_splitCore
 -- name    : GlobalTheory.FinPl.Inhab.ae_splitCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:23:42.168577+00:00
 -- url     : https://prove2.me/theorems/850df195-9d71-5d05-bcf2-6f4410611e37

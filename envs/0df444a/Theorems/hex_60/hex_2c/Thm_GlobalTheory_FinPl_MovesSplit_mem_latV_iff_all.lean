@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_2c.Thm_GlobalTheory_FinPl_MovesSplit_mem_latV_iff_all
 -- name    : GlobalTheory.FinPl.MovesSplit.mem_latV_iff_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:06:22.813725+00:00
 -- url     : https://prove2.me/theorems/602c081a-7d43-54e2-b46b-f1ef3d544564

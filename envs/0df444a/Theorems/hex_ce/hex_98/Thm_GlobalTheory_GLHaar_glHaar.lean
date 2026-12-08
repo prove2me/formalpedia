@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_98.Thm_GlobalTheory_GLHaar_glHaar
 -- name    : GlobalTheory.GLHaar.glHaar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:43:42.904616+00:00
 -- url     : https://prove2.me/theorems/ce986977-4751-5382-8398-03ffbd1272f3

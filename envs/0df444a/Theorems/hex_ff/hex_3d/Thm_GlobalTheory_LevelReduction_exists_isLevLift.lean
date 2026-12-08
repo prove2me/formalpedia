@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_3d.Thm_GlobalTheory_LevelReduction_exists_isLevLift
 -- name    : GlobalTheory.LevelReduction.exists_isLevLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:21:52.987497+00:00
 -- url     : https://prove2.me/theorems/ff3d8190-fac5-5246-96b9-c0ac331527ef

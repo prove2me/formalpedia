@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_43.Thm_DiscreteGroups_T1_G_Dcy_redSize_le
 -- name    : DiscreteGroups.T1.G.Dcy.redSize_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:10:00.57084+00:00
 -- url     : https://prove2.me/theorems/5643da6b-5bac-52d8-94fb-9e6698540972

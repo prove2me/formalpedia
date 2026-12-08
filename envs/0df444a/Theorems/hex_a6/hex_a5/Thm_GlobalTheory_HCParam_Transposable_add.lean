@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_a5.Thm_GlobalTheory_HCParam_Transposable_add
 -- name    : GlobalTheory.HCParam.Transposable.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:44:02.863247+00:00
 -- url     : https://prove2.me/theorems/a6a58535-1937-5ab0-a74c-f81a4b5a429a

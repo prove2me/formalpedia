@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_2c.Thm_GlobalTheory_T_continuous_unitaryAdelic_of_frameColumns
 -- name    : GlobalTheory.T.continuous_unitaryAdelic_of_frameColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:04:28.030385+00:00
 -- url     : https://prove2.me/theorems/a12c94a4-ba67-563e-a17e-485b313898c8

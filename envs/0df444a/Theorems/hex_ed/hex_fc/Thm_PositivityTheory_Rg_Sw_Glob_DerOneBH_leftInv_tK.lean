@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_fc.Thm_PositivityTheory_Rg_Sw_Glob_DerOneBH_leftInv_tK
 -- name    : PositivityTheory.Rg.Sw.Glob.DerOneBH.leftInv_tK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:14:34.225333+00:00
 -- url     : https://prove2.me/theorems/edfc6f09-9d99-54ae-af80-7e6dde522d3f

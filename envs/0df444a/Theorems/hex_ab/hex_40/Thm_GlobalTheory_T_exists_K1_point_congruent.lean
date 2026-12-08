@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_40.Thm_GlobalTheory_T_exists_K1_point_congruent
 -- name    : GlobalTheory.T.exists_K1_point_congruent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:05:07.174705+00:00
 -- url     : https://prove2.me/theorems/ab40b541-016c-56fe-b089-9087833a5c7f

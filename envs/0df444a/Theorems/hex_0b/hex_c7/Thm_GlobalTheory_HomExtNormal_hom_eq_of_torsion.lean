@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c7.Thm_GlobalTheory_HomExtNormal_hom_eq_of_torsion
 -- name    : GlobalTheory.HomExtNormal.hom_eq_of_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:50:23.665177+00:00
 -- url     : https://prove2.me/theorems/0bc7aa56-042a-5619-bc15-da6f84619eb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_83.Thm_GlobalTheory_ShFam_Descent_isUnit_diag
 -- name    : GlobalTheory.ShFam.Descent.isUnit_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:49:48.228549+00:00
 -- url     : https://prove2.me/theorems/9283b6b2-b994-54ea-9ef0-d2c1f2858970

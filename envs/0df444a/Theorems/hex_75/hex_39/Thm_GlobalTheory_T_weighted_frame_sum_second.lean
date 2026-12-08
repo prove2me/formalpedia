@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_39.Thm_GlobalTheory_T_weighted_frame_sum_second
 -- name    : GlobalTheory.T.weighted_frame_sum_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:12:30.941105+00:00
 -- url     : https://prove2.me/theorems/7539d527-88e9-5fd5-8def-450a3df08067

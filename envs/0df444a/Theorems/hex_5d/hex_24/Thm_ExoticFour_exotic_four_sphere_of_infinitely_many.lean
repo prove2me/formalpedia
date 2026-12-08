@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_24.Thm_ExoticFour_exotic_four_sphere_of_infinitely_many
 -- name    : ExoticFour.exotic_four_sphere_of_infinitely_many
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-05T22:14:50.569365+00:00
 -- url     : https://prove2.me/theorems/5d244ba6-8d4e-57ec-9ffe-fea0031c8563

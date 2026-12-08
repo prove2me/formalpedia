@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a3.Thm_GlobalTheory_T_twistPrimes_away_level_and_type_primes
 -- name    : GlobalTheory.T.twistPrimes_away_level_and_type_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:14:54.294925+00:00
 -- url     : https://prove2.me/theorems/b1a33ca4-994a-5ab5-8b0e-9935d13463c8

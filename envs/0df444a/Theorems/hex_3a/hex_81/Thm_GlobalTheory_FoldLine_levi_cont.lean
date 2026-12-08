@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_81.Thm_GlobalTheory_FoldLine_levi_cont
 -- name    : GlobalTheory.FoldLine.levi_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:49:15.695252+00:00
 -- url     : https://prove2.me/theorems/3a81f16c-c149-58a8-89d0-bdde34c2bd85

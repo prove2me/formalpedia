@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_65.Thm_GlobalTheory_Mem_Col2_TilQ_prH_single_iL
 -- name    : GlobalTheory.Mem.Col2.TilQ.prH_single_iL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:08:10.723831+00:00
 -- url     : https://prove2.me/theorems/f565b54a-b959-5a74-966e-928815cbb051

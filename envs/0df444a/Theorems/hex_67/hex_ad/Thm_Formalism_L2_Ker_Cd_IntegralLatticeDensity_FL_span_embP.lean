@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ad.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_FL_span_embP
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.span_embP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:26:45.181331+00:00
 -- url     : https://prove2.me/theorems/67ad0078-965c-59c0-b783-424f6e5cdfd9

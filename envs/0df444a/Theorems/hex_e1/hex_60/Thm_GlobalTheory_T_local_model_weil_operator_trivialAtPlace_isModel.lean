@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_60.Thm_GlobalTheory_T_local_model_weil_operator_trivialAtPlace_isModel
 -- name    : GlobalTheory.T.local_model_weil_operator_trivialAtPlace_isModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:55:15.496272+00:00
 -- url     : https://prove2.me/theorems/e16087a7-08d5-5c45-9d89-2b8502d60177

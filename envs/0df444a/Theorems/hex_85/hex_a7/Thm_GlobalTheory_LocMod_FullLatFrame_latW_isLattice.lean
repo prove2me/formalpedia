@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a7.Thm_GlobalTheory_LocMod_FullLatFrame_latW_isLattice
 -- name    : GlobalTheory.LocMod.FullLatFrame.latW_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:22:36.219481+00:00
 -- url     : https://prove2.me/theorems/85a7271b-c8f7-525b-b219-3a5fd9d0c6f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f1.Thm_GlobalTheory_ResLine_Scales_mul_scales
 -- name    : GlobalTheory.ResLine.Scales.mul_scales
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:07:59.077049+00:00
 -- url     : https://prove2.me/theorems/b6f1b43a-f389-508f-83bd-028f1ba303cf

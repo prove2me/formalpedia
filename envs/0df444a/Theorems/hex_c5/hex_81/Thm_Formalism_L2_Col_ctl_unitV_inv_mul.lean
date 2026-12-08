@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_81.Thm_Formalism_L2_Col_ctl_unitV_inv_mul
 -- name    : Formalism.L2.Col.ctl_unitV_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:44:19.678723+00:00
 -- url     : https://prove2.me/theorems/c5813b2d-138c-5877-bd63-5ecfead9bdb8

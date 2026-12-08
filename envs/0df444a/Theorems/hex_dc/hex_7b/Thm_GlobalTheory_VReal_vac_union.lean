@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7b.Thm_GlobalTheory_VReal_vac_union
 -- name    : GlobalTheory.VReal.vac_union
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:30:11.288293+00:00
 -- url     : https://prove2.me/theorems/dc7b0136-bd7d-5861-91f4-b58f2f07e285

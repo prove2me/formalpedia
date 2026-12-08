@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_10.Thm_GlobalTheory_LocM_Inhab_lift_ex
 -- name    : GlobalTheory.LocM.Inhab.lift_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:48:51.948708+00:00
 -- url     : https://prove2.me/theorems/4510e1d1-0c3d-58f9-acdc-d11e68d981cd

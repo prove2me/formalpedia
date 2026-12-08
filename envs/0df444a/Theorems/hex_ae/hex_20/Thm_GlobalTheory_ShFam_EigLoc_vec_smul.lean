@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_20.Thm_GlobalTheory_ShFam_EigLoc_vec_smul
 -- name    : GlobalTheory.ShFam.EigLoc.vec_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:49:02.548489+00:00
 -- url     : https://prove2.me/theorems/ae20178f-5884-5f48-8d0a-f07dcfbb9d89

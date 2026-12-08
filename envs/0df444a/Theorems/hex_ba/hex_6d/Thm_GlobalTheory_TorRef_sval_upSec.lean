@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_6d.Thm_GlobalTheory_TorRef_sval_upSec
 -- name    : GlobalTheory.TorRef.sval_upSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:47:52.087713+00:00
 -- url     : https://prove2.me/theorems/ba6dbdb7-cc7c-52fa-91fa-acd74ec504d7

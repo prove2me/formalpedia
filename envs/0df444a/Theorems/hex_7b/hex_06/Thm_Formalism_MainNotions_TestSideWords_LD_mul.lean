@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_06.Thm_Formalism_MainNotions_TestSideWords_LD_mul
 -- name    : Formalism.MainNotions.TestSideWords.LD_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:17:42.577039+00:00
 -- url     : https://prove2.me/theorems/7b06d310-cdf9-555d-b994-505dd6cb4e38

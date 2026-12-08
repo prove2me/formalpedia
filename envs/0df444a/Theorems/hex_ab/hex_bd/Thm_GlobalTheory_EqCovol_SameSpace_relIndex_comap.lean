@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_bd.Thm_GlobalTheory_EqCovol_SameSpace_relIndex_comap
 -- name    : GlobalTheory.EqCovol.SameSpace.relIndex_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:27:09.0884+00:00
 -- url     : https://prove2.me/theorems/abbda2b9-a3de-5d4b-8e7a-165be5590198

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_aa.Thm_GlobalTheory_T_homLatticeCompletion_le_closure_isotropicHalves
 -- name    : GlobalTheory.T.homLatticeCompletion_le_closure_isotropicHalves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:05:13.207284+00:00
 -- url     : https://prove2.me/theorems/4baa6370-60e9-5fbb-8002-c45b2c31dbc7

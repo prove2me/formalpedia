@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_84.Thm_GlobalTheory_SphEis_CoreIsom_unitary_core
 -- name    : GlobalTheory.SphEis.CoreIsom.unitary_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:07:07.446157+00:00
 -- url     : https://prove2.me/theorems/c2849eda-24a5-5e73-949a-e3d39f518f14

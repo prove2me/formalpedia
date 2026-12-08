@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_66.Thm_GlobalTheory_Mem_Col2_RowTie_exists_embF_iff
 -- name    : GlobalTheory.Mem.Col2.RowTie.exists_embF_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:12:30.736485+00:00
 -- url     : https://prove2.me/theorems/4e66b584-127c-525e-b194-194bf027e63a

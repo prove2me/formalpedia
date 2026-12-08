@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e8.Thm_GlobalTheory_Published_GoodChernWeil_flag
 -- name    : GlobalTheory.Published.GoodChernWeil.flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:45:56.024113+00:00
 -- url     : https://prove2.me/theorems/abe84195-9a24-5297-8589-5cf40d4d2fa4

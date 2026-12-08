@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_27.Thm_GlobalTheory_CompanionTheory_MM_RealId_lower_rows
 -- name    : GlobalTheory.CompanionTheory.MM.RealId.lower_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:04:08.954042+00:00
 -- url     : https://prove2.me/theorems/272709f7-4ea6-59d8-8caf-4e7d40f853de

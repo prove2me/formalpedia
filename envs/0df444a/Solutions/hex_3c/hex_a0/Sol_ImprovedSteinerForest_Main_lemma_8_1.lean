@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ImprovedSteinerForest.Main.lemma_8_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-03T01:27:17.356168+00:00
 -- url     : https://prove2.me/submissions/9d9e9d14-5b85-4f40-ac5a-f3f1ffc8764b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_79.hex_bf.Def_ImprovedSteinerForest_Main_Certificate
 import Theorems.hex_ac.hex_b6.Thm_ImprovedSteinerForest_Main_fixed_scalar_certificate

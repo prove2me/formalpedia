@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_15.Thm_GlobalTheory_NormRatio_conj_smul_le
 -- name    : GlobalTheory.NormRatio.conj_smul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:10:51.099245+00:00
 -- url     : https://prove2.me/theorems/4915fb5b-8922-5db4-810a-f2c42de333cf

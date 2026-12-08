@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_78.Thm_GlobalTheory_GeoLevel_castDict_mu_mul
 -- name    : GlobalTheory.GeoLevel.castDict_mu_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:43:23.907534+00:00
 -- url     : https://prove2.me/theorems/ef78a298-289d-52d3-8056-572834bd1b1f

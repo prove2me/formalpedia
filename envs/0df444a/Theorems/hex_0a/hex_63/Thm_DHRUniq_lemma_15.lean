@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_63.Thm_DHRUniq_lemma_15
 -- name    : DHRUniq.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:36:01.657679+00:00
 -- url     : https://prove2.me/theorems/0a63e902-7161-4317-8e9f-c17deeda6276

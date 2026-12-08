@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c9.Thm_GlobalTheory_ThetaOntoF_exists_thV_eqF
 -- name    : GlobalTheory.ThetaOntoF.exists_thV_eqF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:57:05.248906+00:00
 -- url     : https://prove2.me/theorems/a6c95156-aab0-5645-a308-df2328ea447e

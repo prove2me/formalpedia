@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_38.Thm_GlobalTheory_ValueAtOrigin_mixS_zero_target
 -- name    : GlobalTheory.ValueAtOrigin.mixS_zero_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:36:56.801236+00:00
 -- url     : https://prove2.me/theorems/22389bcf-f449-5176-81cd-60a5c46e3388

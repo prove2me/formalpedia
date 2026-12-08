@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_0c.Thm_GlobalTheory_StabSetFix_stab_fix_vac
 -- name    : GlobalTheory.StabSetFix.stab_fix_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:33:44.338409+00:00
 -- url     : https://prove2.me/theorems/550c2356-e866-5af2-9e75-6109c0eedc07

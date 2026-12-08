@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d8.Thm_GlobalTheory_ShFam_EigFrame_tri_iff
 -- name    : GlobalTheory.ShFam.EigFrame.tri_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:47:49.739946+00:00
 -- url     : https://prove2.me/theorems/b6d88b9f-86bb-568e-8ea9-85753fad5a38

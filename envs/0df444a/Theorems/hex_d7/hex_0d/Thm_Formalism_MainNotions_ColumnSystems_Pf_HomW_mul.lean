@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_0d.Thm_Formalism_MainNotions_ColumnSystems_Pf_HomW_mul
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.HomW.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:43:02.916573+00:00
 -- url     : https://prove2.me/theorems/d70dd668-ab8a-5d52-9959-7640e5cf56ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_07.Thm_GlobalTheory_TopFlip_LinGlob_smul_gen_mem
 -- name    : GlobalTheory.TopFlip.LinGlob.smul_gen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:20:01.115767+00:00
 -- url     : https://prove2.me/theorems/95073c01-6622-5bc6-88a4-e7f555a7c98a

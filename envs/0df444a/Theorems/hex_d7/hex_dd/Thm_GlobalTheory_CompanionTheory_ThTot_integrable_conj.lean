@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_dd.Thm_GlobalTheory_CompanionTheory_ThTot_integrable_conj
 -- name    : GlobalTheory.CompanionTheory.ThTot.integrable_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:02:14.230325+00:00
 -- url     : https://prove2.me/theorems/d7dd7438-b494-5844-b125-3d580ee2864c

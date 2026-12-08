@@ -1,0 +1,39 @@
+-- Prove2me | Definitions.hex_9e.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_NormalizedVectorTranslatesPrimeOrderIntegral
+-- name    : Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_NormalizedVectorTranslatesPrimeOrderIntegral
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-08T17:29:12.572221+00:00
+-- url     : https://prove2.me/theorems/9e4e9095-1810-57d8-aeed-9e05635184ef
+-- title:
+--   Normalized Vector Translates Prime Order Integral
+-- statement:
+--   Definitions and structural lemmas for Normalized Vector Translates Prime Order Integral, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/NormalizedVectorTranslatesPrimeOrderIntegral.lean
+
+import Mathlib
+import Definitions.hex_08.hex_4a.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_LatIntZero
+import Definitions.hex_8b.hex_6f.Def_Formalism_LocalToGlobal_KernelLattices_LateralTheory
+import Definitions.hex_75.hex_7d.Def_Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_IsAdmissibleFlagPairOfUnitriangularLeftAutomorph
+import Definitions.hex_74.hex_fe.Def_Formalism_LocalToGlobal_GlobalTheory_GL3_PStdOK
+import Definitions.hex_5d.hex_5e.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntStd
+import Definitions.hex_70.hex_30.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LatticeJetsAreBoundedMomentsProdAndSumStatement
+import Definitions.hex_2d.hex_48.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LatticeJetsAreBoundedMomentsPullbackStatement
+import Definitions.hex_70.hex_52.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_CmBaseThetaTensorPowerTranslatesIntegralStatement
+import Definitions.hex_fe.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TranslateNormalizedVectorIntegralCombTensorPowerStatement
+import Definitions.hex_e1.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_WeakApproximationUnitaryLatticesSplitPrimeStatement
+import Definitions.hex_36.hex_02.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_UnitaryPairPullbackLatticesTranslatesStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField Formalism.BasicNotions Classical Formalism.MainNotions Formalism.MainNotions.TaylorLogMetric Formalism.L2.Ker GlobalTheory.MomN
+namespace GlobalTheory.MomN
+end GlobalTheory.MomN
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_57.Thm_GlobalTheory_T_levi_stabilizer_unipotent_integral
 -- name    : GlobalTheory.T.levi_stabilizer_unipotent_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:11:23.767662+00:00
 -- url     : https://prove2.me/theorems/9e574c97-7a36-5bef-a5bb-e802a5fcf183

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_8e.Thm_GlobalTheory_T_besselPeriod_double_step_iterated_quotient_integral
 -- name    : GlobalTheory.T.besselPeriod_double_step_iterated_quotient_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:40:46.742916+00:00
 -- url     : https://prove2.me/theorems/a58e3b3f-d4e8-5c2b-b606-f0999ab2e51d

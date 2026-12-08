@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ea.Thm_PositivityTheory_PfSWUS_SwSpanR_trace_frame
 -- name    : PositivityTheory.PfSWUS.SwSpanR.trace_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:48:19.447716+00:00
 -- url     : https://prove2.me/theorems/41ea6c3f-8e76-5ebf-98ac-a63bf99e7b3a

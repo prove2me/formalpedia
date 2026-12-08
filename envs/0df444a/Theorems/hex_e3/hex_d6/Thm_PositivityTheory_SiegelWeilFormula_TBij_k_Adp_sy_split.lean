@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d6.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_sy_split
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.sy_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:13:40.204481+00:00
 -- url     : https://prove2.me/theorems/e3d66411-da5a-5588-bbe4-a3a508ee3fc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_db.Thm_GlobalTheory_BetaInv_beta_inv
 -- name    : GlobalTheory.BetaInv.beta_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:57:40.379484+00:00
 -- url     : https://prove2.me/theorems/54db498d-4428-5239-8b15-a054235def24

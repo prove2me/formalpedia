@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_12.Thm_GlobalTheory_T_mem_isotropicUnipotentRadical_iff_frame
 -- name    : GlobalTheory.T.mem_isotropicUnipotentRadical_iff_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:44:35.789621+00:00
 -- url     : https://prove2.me/theorems/d312687a-89f0-5eed-b6c9-6e5e025752cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_d2.Thm_GlobalTheory_ShFam_cxPt_congr
 -- name    : GlobalTheory.ShFam.cxPt_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:49:01.905482+00:00
 -- url     : https://prove2.me/theorems/1fd2dd24-c563-57d7-80c0-d3875d663f23

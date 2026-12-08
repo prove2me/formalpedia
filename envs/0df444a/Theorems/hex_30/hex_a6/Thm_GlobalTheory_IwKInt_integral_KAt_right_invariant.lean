@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a6.Thm_GlobalTheory_IwKInt_integral_KAt_right_invariant
 -- name    : GlobalTheory.IwKInt.integral_KAt_right_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:35:32.047177+00:00
 -- url     : https://prove2.me/theorems/30a66dad-976e-50a5-8631-9ab61c234de3

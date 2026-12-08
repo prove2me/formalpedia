@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ea.Thm_GlobalTheory_CompanionTheory_ThTw_character_phase_identity
 -- name    : GlobalTheory.CompanionTheory.ThTw.character_phase_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:11:59.387284+00:00
 -- url     : https://prove2.me/theorems/eaea6546-86c3-5893-a8e6-8300a066f5dc

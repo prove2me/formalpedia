@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_3d.Thm_GlobalTheory_ShFam_DatOf_coord_tmul
 -- name    : GlobalTheory.ShFam.DatOf.coord_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:49:56.405733+00:00
 -- url     : https://prove2.me/theorems/8c3d1cff-3c6a-5fc9-9b6f-746afd8e5759

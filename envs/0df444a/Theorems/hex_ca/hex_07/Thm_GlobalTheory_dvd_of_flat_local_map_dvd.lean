@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_07.Thm_GlobalTheory_dvd_of_flat_local_map_dvd
 -- name    : GlobalTheory.dvd_of_flat_local_map_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:18:53.194277+00:00
 -- url     : https://prove2.me/theorems/ca074e82-b83d-5f1c-8748-6ae701003db5

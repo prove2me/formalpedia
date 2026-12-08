@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c2.Thm_GlobalTheory_T_darboux_coords_good_model
 -- name    : GlobalTheory.T.darboux_coords_good_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:08:06.398887+00:00
 -- url     : https://prove2.me/theorems/96c2caa2-2ac2-58ab-acac-136caa321488

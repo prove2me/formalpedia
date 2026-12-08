@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ae.Thm_GlobalTheory_BiActRight_resS_symm_swap
 -- name    : GlobalTheory.BiActRight.resS_symm_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:01:40.225131+00:00
 -- url     : https://prove2.me/theorems/aaaef38b-696f-50ce-bd3f-14f1c0abbdfe

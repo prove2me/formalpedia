@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_9b.Thm_GlobalTheory_LocM_Inhab_frame_bc_univ
 -- name    : GlobalTheory.LocM.Inhab.frame_bc_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:06:14.144302+00:00
 -- url     : https://prove2.me/theorems/939b7e79-0a44-5c01-958d-dc5b6932f96a

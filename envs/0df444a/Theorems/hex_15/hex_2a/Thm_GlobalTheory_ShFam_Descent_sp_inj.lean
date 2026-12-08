@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_2a.Thm_GlobalTheory_ShFam_Descent_sp_inj
 -- name    : GlobalTheory.ShFam.Descent.sp_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:50:27.059244+00:00
 -- url     : https://prove2.me/theorems/152aa9df-adf2-5b8f-9721-2059e64a57d3

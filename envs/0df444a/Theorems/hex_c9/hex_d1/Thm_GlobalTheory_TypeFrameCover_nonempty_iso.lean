@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_d1.Thm_GlobalTheory_TypeFrameCover_nonempty_iso
 -- name    : GlobalTheory.TypeFrameCover.nonempty_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:13:32.904042+00:00
 -- url     : https://prove2.me/theorems/c9d1dc0d-bbbc-50df-8494-e9fe33a2ecb8

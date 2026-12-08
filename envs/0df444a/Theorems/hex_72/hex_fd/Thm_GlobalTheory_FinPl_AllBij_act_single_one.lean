@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_fd.Thm_GlobalTheory_FinPl_AllBij_act_single_one
 -- name    : GlobalTheory.FinPl.AllBij.act_single_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:50:12.350197+00:00
 -- url     : https://prove2.me/theorems/72fdfd12-1f8e-5dc9-a4cf-4d5b8bdb5d49

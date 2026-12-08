@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_6b.Thm_GlobalTheory_Mem_Col2_RowTie_petersson_apply
 -- name    : GlobalTheory.Mem.Col2.RowTie.petersson_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:02:13.362748+00:00
 -- url     : https://prove2.me/theorems/a66bc766-9634-5f84-94cd-388a0ded3e5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e6.Thm_GlobalTheory_FinPl_AllBij_congGrp_mono
 -- name    : GlobalTheory.FinPl.AllBij.congGrp_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:50:44.586479+00:00
 -- url     : https://prove2.me/theorems/99e6ad8e-00cd-5cf6-bb49-da45f0560438

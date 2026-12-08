@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9a.Thm_GlobalTheory_Unf_FlatForm_mixS_smul
 -- name    : GlobalTheory.Unf.FlatForm.mixS_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:43:48.652891+00:00
 -- url     : https://prove2.me/theorems/e79af338-97b7-5038-a7f0-2b6f402c6b81

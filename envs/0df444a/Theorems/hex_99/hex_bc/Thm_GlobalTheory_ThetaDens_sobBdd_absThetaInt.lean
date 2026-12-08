@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_bc.Thm_GlobalTheory_ThetaDens_sobBdd_absThetaInt
 -- name    : GlobalTheory.ThetaDens.sobBdd_absThetaInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:30:39.893485+00:00
 -- url     : https://prove2.me/theorems/99bc9a2a-aa39-5b1c-a0e8-e320fe867b8d

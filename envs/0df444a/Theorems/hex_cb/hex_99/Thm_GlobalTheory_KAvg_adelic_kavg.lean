@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_99.Thm_GlobalTheory_KAvg_adelic_kavg
 -- name    : GlobalTheory.KAvg.adelic_kavg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:16:32.579809+00:00
 -- url     : https://prove2.me/theorems/cb994cc5-4ed8-57c1-97a4-aba8c361c70f

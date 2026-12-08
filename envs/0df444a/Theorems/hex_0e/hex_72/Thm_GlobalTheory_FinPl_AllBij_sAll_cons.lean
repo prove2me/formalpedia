@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_72.Thm_GlobalTheory_FinPl_AllBij_sAll_cons
 -- name    : GlobalTheory.FinPl.AllBij.sAll_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:10:47.872129+00:00
 -- url     : https://prove2.me/theorems/0e723146-00a4-56c1-b779-418f86dbc291

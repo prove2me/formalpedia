@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_f5.Thm_GlobalTheory_ShFam_Descent_BM_of_frBor
 -- name    : GlobalTheory.ShFam.Descent.BM.of_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:51:26.000486+00:00
 -- url     : https://prove2.me/theorems/f8f53aba-5898-5b77-a01b-ca7bf210832b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_8c.Thm_GlobalTheory_SecondBaseChar_tmul_mem_bnd
 -- name    : GlobalTheory.SecondBaseChar.tmul_mem_bnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:03:09.630381+00:00
 -- url     : https://prove2.me/theorems/ea8c5f72-223a-5083-b060-acd873daf772

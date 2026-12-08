@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_14.Thm_GlobalTheory_SeeSaw_TupModel_stepVan_of_stepX
 -- name    : GlobalTheory.SeeSaw.TupModel.stepVan_of_stepX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:26:18.797805+00:00
 -- url     : https://prove2.me/theorems/b314d57c-a509-57e3-b19c-5051f8b8035e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9f.Thm_GlobalTheory_AvgMidUnif_exists_isotypic_uniform
 -- name    : GlobalTheory.AvgMidUnif.exists_isotypic_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:39:24.898705+00:00
 -- url     : https://prove2.me/theorems/c09fc153-b78d-511a-b632-8ebef825129f

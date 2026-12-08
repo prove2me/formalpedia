@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_27.Thm_GlobalTheory_T_height_function_compact_level_continuous
 -- name    : GlobalTheory.T.height_function_compact_level_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:10:41.172674+00:00
 -- url     : https://prove2.me/theorems/6427fa8c-03cf-58ef-94d9-3b4c28e39b2a

@@ -30884,69 +30884,69 @@
 {"parent": "DGPNash_WellSupported_Equilibria", "child": "agt_games", "via": ["statement"]}
 {"parent": "DGammaBallMeasure", "child": "Tablet_DGammaBallMeasure", "via": ["solution", "statement"]}
 {"parent": "DGammaBallMeasure", "child": "Tablet_dGamma", "via": ["solution", "statement"]}
-{"parent": "DHRUniq.P2_iff_P2prime_and_majorization", "child": "DHRUniq_BipartiteFunctional", "via": ["statement"]}
-{"parent": "DHRUniq.P2_iff_P2prime_and_majorization", "child": "DHRUniq_IsUnitVec", "via": ["statement"]}
-{"parent": "DHRUniq.P2_iff_P2prime_and_majorization", "child": "DHRUniq_Majorizes", "via": ["statement"]}
-{"parent": "DHRUniq.P2_iff_P2prime_and_majorization", "child": "DHRUniq_P2", "via": ["statement"]}
-{"parent": "DHRUniq.P2_iff_P2prime_and_majorization", "child": "DHRUniq_P2prime", "via": ["statement"]}
-{"parent": "DHRUniq.P2_iff_P2prime_and_majorization", "child": "DHRUniq_schmidtCoeffs", "via": ["statement"]}
-{"parent": "DHRUniq.P2_iff_P2prime_and_majorization", "child": "ObliviousRSP_pureState", "via": ["statement"]}
-{"parent": "DHRUniq.concentration_dilution", "child": "DHRUniq_IsLQCC", "via": ["statement"]}
-{"parent": "DHRUniq.concentration_dilution", "child": "DHRUniq_IsMaxEntRep", "via": ["statement"]}
-{"parent": "DHRUniq.concentration_dilution", "child": "DHRUniq_IsSchmidtDecomp", "via": ["statement"]}
-{"parent": "DHRUniq.concentration_dilution", "child": "DHRUniq_IsUnitVec", "via": ["statement"]}
-{"parent": "DHRUniq.concentration_dilution", "child": "DHRUniq_truncatedState", "via": ["statement"]}
-{"parent": "DHRUniq.concentration_dilution", "child": "ObliviousRSP_pureState", "via": ["statement"]}
-{"parent": "DHRUniq.concentration_dilution", "child": "WildeQIT_EntManip_entEntropy", "via": ["statement"]}
-{"parent": "DHRUniq.concentration_dilution", "child": "WildeQIT_EntManip_tensorPowVec", "via": ["statement"]}
-{"parent": "DHRUniq.fannes_inequality", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "DHRUniq.fannes_inequality", "child": "WildeQIT_QMemory_vonNeumann", "via": ["statement"]}
-{"parent": "DHRUniq.fannes_inequality", "child": "WildeQIT_traceNorm", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_10", "child": "DHRUniq_BipartiteFunctional", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_10", "child": "DHRUniq_E4", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_10", "child": "DHRUniq_E4prime", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_10", "child": "DHRUniq_LocallyInvariant", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_10", "child": "DHRUniq_P4", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_10", "child": "DHRUniq_P4prime", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_BipartiteFunctional", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_E0", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_E2", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_E6prime", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_P0", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_P1", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_P1prime", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_P2", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_P4", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_11", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_15", "child": "DHRUniq_IsLQCC", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_15", "child": "DHRUniq_IsMaxEntRep", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_15", "child": "DHRUniq_IsUnitVec", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_15", "child": "ObliviousRSP_pureState", "via": ["statement"]}
-{"parent": "DHRUniq.lemma_15", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "DHRUniq.nielsen_theorem", "child": "DHRUniq_IsLQCC", "via": ["statement"]}
-{"parent": "DHRUniq.nielsen_theorem", "child": "DHRUniq_IsSchmidtDecomp", "via": ["statement"]}
-{"parent": "DHRUniq.nielsen_theorem", "child": "DHRUniq_IsUnitVec", "via": ["statement"]}
-{"parent": "DHRUniq.nielsen_theorem", "child": "DHRUniq_Majorizes", "via": ["statement"]}
-{"parent": "DHRUniq.nielsen_theorem", "child": "ObliviousRSP_pureState", "via": ["statement"]}
-{"parent": "DHRUniq.traceNorm_partialTrace_le", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "DHRUniq.traceNorm_partialTrace_le", "child": "WildeQIT_partialTrace", "via": ["statement"]}
-{"parent": "DHRUniq.traceNorm_partialTrace_le", "child": "WildeQIT_traceNorm", "via": ["statement"]}
+{"parent": "DHRUniq.P2_iff_P2prime_and_majorization", "child": "DHRUniq_BipartiteFunctional", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.P2_iff_P2prime_and_majorization", "child": "DHRUniq_IsUnitVec", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.P2_iff_P2prime_and_majorization", "child": "DHRUniq_Majorizes", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.P2_iff_P2prime_and_majorization", "child": "DHRUniq_P2", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.P2_iff_P2prime_and_majorization", "child": "DHRUniq_P2prime", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.P2_iff_P2prime_and_majorization", "child": "DHRUniq_schmidtCoeffs", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.P2_iff_P2prime_and_majorization", "child": "ObliviousRSP_pureState", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.concentration_dilution", "child": "DHRUniq_IsLQCC", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.concentration_dilution", "child": "DHRUniq_IsMaxEntRep", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.concentration_dilution", "child": "DHRUniq_IsSchmidtDecomp", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.concentration_dilution", "child": "DHRUniq_IsUnitVec", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.concentration_dilution", "child": "DHRUniq_truncatedState", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.concentration_dilution", "child": "ObliviousRSP_pureState", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.concentration_dilution", "child": "WildeQIT_EntManip_entEntropy", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.concentration_dilution", "child": "WildeQIT_EntManip_tensorPowVec", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.fannes_inequality", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.fannes_inequality", "child": "WildeQIT_QMemory_vonNeumann", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.fannes_inequality", "child": "WildeQIT_traceNorm", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_10", "child": "DHRUniq_BipartiteFunctional", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_10", "child": "DHRUniq_E4", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_10", "child": "DHRUniq_E4prime", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_10", "child": "DHRUniq_LocallyInvariant", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_10", "child": "DHRUniq_P4", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_10", "child": "DHRUniq_P4prime", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_BipartiteFunctional", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_E0", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_E2", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_E6prime", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_P0", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_P1", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_P1prime", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_P2", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_11", "child": "DHRUniq_P4", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_11", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_15", "child": "DHRUniq_IsLQCC", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_15", "child": "DHRUniq_IsMaxEntRep", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_15", "child": "DHRUniq_IsUnitVec", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_15", "child": "ObliviousRSP_pureState", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.lemma_15", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.nielsen_theorem", "child": "DHRUniq_IsLQCC", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.nielsen_theorem", "child": "DHRUniq_IsSchmidtDecomp", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.nielsen_theorem", "child": "DHRUniq_IsUnitVec", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.nielsen_theorem", "child": "DHRUniq_Majorizes", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.nielsen_theorem", "child": "ObliviousRSP_pureState", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.traceNorm_partialTrace_le", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.traceNorm_partialTrace_le", "child": "WildeQIT_partialTrace", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.traceNorm_partialTrace_le", "child": "WildeQIT_traceNorm", "via": ["solution", "statement"]}
 {"parent": "DHRUniq.traceNorm_pureState_sub", "child": "DHRUniq_IsUnitVec", "via": ["solution", "statement"]}
 {"parent": "DHRUniq.traceNorm_pureState_sub", "child": "ObliviousRSP_pureState", "via": ["solution", "statement"]}
 {"parent": "DHRUniq.traceNorm_pureState_sub", "child": "WildeQIT_traceNorm", "via": ["solution", "statement"]}
-{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_BipartiteFunctional", "via": ["statement"]}
-{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_IsUnitVec", "via": ["statement"]}
-{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P0", "via": ["statement"]}
-{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P1", "via": ["statement"]}
-{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P1prime", "via": ["statement"]}
-{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P2", "via": ["statement"]}
-{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P3", "via": ["statement"]}
-{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P4", "via": ["statement"]}
-{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P4prime", "via": ["statement"]}
-{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P5dprime", "via": ["statement"]}
-{"parent": "DHRUniq.uniqueness_theorem", "child": "ObliviousRSP_pureState", "via": ["statement"]}
-{"parent": "DHRUniq.uniqueness_theorem", "child": "WildeQIT_EntManip_entEntropy", "via": ["statement"]}
-{"parent": "DHRUniq.uniqueness_theorem", "child": "WildeQIT_EntManip_tensorPowVec", "via": ["statement"]}
+{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_BipartiteFunctional", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_IsUnitVec", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P0", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P1", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P1prime", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P2", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P3", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P4", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P4prime", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P5dprime", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.uniqueness_theorem", "child": "ObliviousRSP_pureState", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.uniqueness_theorem", "child": "WildeQIT_EntManip_entEntropy", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.uniqueness_theorem", "child": "WildeQIT_EntManip_tensorPowVec", "via": ["solution", "statement"]}
 {"parent": "DHRUniq_E0", "child": "DHRUniq_BipartiteFunctional", "via": ["statement"]}
 {"parent": "DHRUniq_E0", "child": "DHRUniq_IsSeparable", "via": ["statement"]}
 {"parent": "DHRUniq_E2", "child": "DHRUniq_BipartiteFunctional", "via": ["statement"]}

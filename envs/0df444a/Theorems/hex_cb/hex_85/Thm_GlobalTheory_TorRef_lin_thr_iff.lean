@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_85.Thm_GlobalTheory_TorRef_lin_thr_iff
 -- name    : GlobalTheory.TorRef.lin_thr_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:19:45.288815+00:00
 -- url     : https://prove2.me/theorems/cb8540ca-2a3f-5865-ad3c-5dd57f05a655

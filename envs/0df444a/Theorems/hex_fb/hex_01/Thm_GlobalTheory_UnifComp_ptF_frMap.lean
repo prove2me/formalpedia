@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_01.Thm_GlobalTheory_UnifComp_ptF_frMap
 -- name    : GlobalTheory.UnifComp.ptF_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:49:00.694549+00:00
 -- url     : https://prove2.me/theorems/fb01a090-7115-53ed-9164-3b51b5febbb9

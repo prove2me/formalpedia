@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_95.Thm_GlobalTheory_T_besselLink_kappa_surjective_supported_conjugateHalf
 -- name    : GlobalTheory.T.besselLink_kappa_surjective_supported_conjugateHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:10:27.545089+00:00
 -- url     : https://prove2.me/theorems/1f95e083-f3af-560a-be3e-5efc687e6826

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_dc.Thm_Formalism_L2_Col_twAlg
 -- name    : Formalism.L2.Col.twAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:43:34.744426+00:00
 -- url     : https://prove2.me/theorems/a5dcd493-4a8b-5b12-b5be-30c675b7069d

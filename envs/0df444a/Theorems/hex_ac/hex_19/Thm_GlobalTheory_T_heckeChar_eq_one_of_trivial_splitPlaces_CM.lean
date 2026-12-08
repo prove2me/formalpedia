@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_19.Thm_GlobalTheory_T_heckeChar_eq_one_of_trivial_splitPlaces_CM
 -- name    : GlobalTheory.T.heckeChar_eq_one_of_trivial_splitPlaces_CM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:07:49.147508+00:00
 -- url     : https://prove2.me/theorems/ac19c2f8-a91c-5cb0-ba4c-5a3d0c7d52a0

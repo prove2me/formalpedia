@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_55.Thm_GlobalTheory_StoneVN_intertwiner_matrix
 -- name    : GlobalTheory.StoneVN.intertwiner_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:20:06.161017+00:00
 -- url     : https://prove2.me/theorems/0455426f-e6ee-5056-84c6-38dfd3e5fd57

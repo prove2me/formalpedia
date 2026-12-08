@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_7b.Thm_Formalism_L2_KerInert_genus_one_witt_exists
 -- name    : Formalism.L2.KerInert.genus_one_witt_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:03:21.911046+00:00
 -- url     : https://prove2.me/theorems/1b7b4c59-f4f9-59ae-98c7-de50d23d8b58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8f.Thm_Formalism_L2_Col_ctl_ob2M
 -- name    : Formalism.L2.Col.ctl_ob2M
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:45:41.51839+00:00
 -- url     : https://prove2.me/theorems/988fb0a9-2e8e-537d-915d-45a205f3ce7d

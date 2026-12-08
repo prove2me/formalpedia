@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_21.Thm_Formalism_L2_Col_xiEquiv_one
 -- name    : Formalism.L2.Col.xiEquiv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:36:36.679499+00:00
 -- url     : https://prove2.me/theorems/f221666a-1b9f-5b4e-8300-a2993a99f1c5

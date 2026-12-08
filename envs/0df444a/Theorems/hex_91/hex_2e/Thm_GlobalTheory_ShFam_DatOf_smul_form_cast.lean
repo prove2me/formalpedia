@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_2e.Thm_GlobalTheory_ShFam_DatOf_smul_form_cast
 -- name    : GlobalTheory.ShFam.DatOf.smul_form_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:10:48.68579+00:00
 -- url     : https://prove2.me/theorems/912e657b-3709-5c91-b54e-42dc1fefdd59

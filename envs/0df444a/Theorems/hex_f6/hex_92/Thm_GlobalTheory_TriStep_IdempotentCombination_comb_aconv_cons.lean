@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_92.Thm_GlobalTheory_TriStep_IdempotentCombination_comb_aconv_cons
 -- name    : GlobalTheory.TriStep.IdempotentCombination.comb_aconv_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:01:11.839015+00:00
 -- url     : https://prove2.me/theorems/f692a55b-f1ea-569c-a68e-08f7b3fa6ddd

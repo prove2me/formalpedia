@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_91.Thm_GlobalTheory_LocM_Vecs_bc_bc
 -- name    : GlobalTheory.LocM.Vecs.bc_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:52:48.023666+00:00
 -- url     : https://prove2.me/theorems/2191b9cf-6237-5b91-bc55-5a7703ffb863

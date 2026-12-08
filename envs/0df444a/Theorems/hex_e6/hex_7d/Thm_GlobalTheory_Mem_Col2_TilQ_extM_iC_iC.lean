@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_7d.Thm_GlobalTheory_Mem_Col2_TilQ_extM_iC_iC
 -- name    : GlobalTheory.Mem.Col2.TilQ.extM_iC_iC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:07:54.225731+00:00
 -- url     : https://prove2.me/theorems/e67d13e1-70fe-5e9e-8a82-28f034ea5b86

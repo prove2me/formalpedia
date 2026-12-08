@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_35.Thm_GlobalTheory_ShFam_Descent_frBor_unique
 -- name    : GlobalTheory.ShFam.Descent.frBor_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:11:22.8925+00:00
 -- url     : https://prove2.me/theorems/cb35763b-904f-5608-b3bc-13d5aae73a9b

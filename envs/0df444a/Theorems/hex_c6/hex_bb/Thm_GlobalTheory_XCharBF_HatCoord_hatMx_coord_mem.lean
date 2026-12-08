@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_bb.Thm_GlobalTheory_XCharBF_HatCoord_hatMx_coord_mem
 -- name    : GlobalTheory.XCharBF.HatCoord.hatMx_coord_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:57:39.379126+00:00
 -- url     : https://prove2.me/theorems/c6bb9606-ef02-5b4a-962d-c9fd98b13845

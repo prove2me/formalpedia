@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_39.Thm_GlobalTheory_ShFam_FlagCpt_LEx_exKey
 -- name    : GlobalTheory.ShFam.FlagCpt.LEx_exKey
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:09:35.258427+00:00
 -- url     : https://prove2.me/theorems/c339428e-577a-5c5a-917c-14075123fd15

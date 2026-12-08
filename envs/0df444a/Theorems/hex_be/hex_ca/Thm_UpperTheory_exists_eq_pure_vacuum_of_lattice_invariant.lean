@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ca.Thm_UpperTheory_exists_eq_pure_vacuum_of_lattice_invariant
 -- name    : UpperTheory.exists_eq_pure_vacuum_of_lattice_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:14:56.575433+00:00
 -- url     : https://prove2.me/theorems/becaa3d9-1c84-5c1d-92a1-452a98ab5cbb

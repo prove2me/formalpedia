@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_38.Thm_GlobalTheory_T_conjugate_half_annihilator_mem_completed_hom_lattice
 -- name    : GlobalTheory.T.conjugate_half_annihilator_mem_completed_hom_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:43:54.435386+00:00
 -- url     : https://prove2.me/theorems/3d380b8d-8a7f-51b2-8200-2f49045c28ab

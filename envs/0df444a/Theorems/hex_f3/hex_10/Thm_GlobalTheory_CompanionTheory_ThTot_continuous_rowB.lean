@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_10.Thm_GlobalTheory_CompanionTheory_ThTot_continuous_rowB
 -- name    : GlobalTheory.CompanionTheory.ThTot.continuous_rowB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:01:22.006204+00:00
 -- url     : https://prove2.me/theorems/f310002e-b14f-571a-a8d0-99195ca5f128

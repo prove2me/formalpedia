@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_96.Thm_GlobalTheory_MixedAbsGrowth_map_infPart_nsmul
 -- name    : GlobalTheory.MixedAbsGrowth.map_infPart_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:05:46.080607+00:00
 -- url     : https://prove2.me/theorems/80963738-c671-5b85-a384-966acd137b1a

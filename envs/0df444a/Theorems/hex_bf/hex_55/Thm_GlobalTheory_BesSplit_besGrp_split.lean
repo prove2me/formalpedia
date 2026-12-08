@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_55.Thm_GlobalTheory_BesSplit_besGrp_split
 -- name    : GlobalTheory.BesSplit.besGrp_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:05:32.426742+00:00
 -- url     : https://prove2.me/theorems/bf559cb1-18c5-5e2b-b1f7-6ce8ffbc88fc

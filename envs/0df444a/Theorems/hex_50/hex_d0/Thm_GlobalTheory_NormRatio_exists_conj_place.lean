@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d0.Thm_GlobalTheory_NormRatio_exists_conj_place
 -- name    : GlobalTheory.NormRatio.exists_conj_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:14:22.414467+00:00
 -- url     : https://prove2.me/theorems/50d09865-123b-59ac-9f49-9773e51cb259

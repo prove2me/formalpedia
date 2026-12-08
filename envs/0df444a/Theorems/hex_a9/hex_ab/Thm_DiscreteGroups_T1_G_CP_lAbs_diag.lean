@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ab.Thm_DiscreteGroups_T1_G_CP_lAbs_diag
 -- name    : DiscreteGroups.T1.G.CP.lAbs_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:50:43.821355+00:00
 -- url     : https://prove2.me/theorems/a9ab1665-d3d6-5be0-adfe-c9ab36408206

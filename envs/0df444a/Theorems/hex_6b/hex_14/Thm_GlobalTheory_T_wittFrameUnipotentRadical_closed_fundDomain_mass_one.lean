@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_14.Thm_GlobalTheory_T_wittFrameUnipotentRadical_closed_fundDomain_mass_one
 -- name    : GlobalTheory.T.wittFrameUnipotentRadical_closed_fundDomain_mass_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:14:49.973223+00:00
 -- url     : https://prove2.me/theorems/6b14e2a2-302b-5487-bca6-aaafdb528f3f

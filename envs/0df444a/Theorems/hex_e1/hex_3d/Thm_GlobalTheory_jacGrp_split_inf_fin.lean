@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3d.Thm_GlobalTheory_jacGrp_split_inf_fin
 -- name    : GlobalTheory.jacGrp_split_inf_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:01:54.579192+00:00
 -- url     : https://prove2.me/theorems/e13d1713-f84f-52d3-8476-ee9a67336063

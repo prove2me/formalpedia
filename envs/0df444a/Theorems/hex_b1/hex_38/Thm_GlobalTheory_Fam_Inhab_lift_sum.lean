@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_38.Thm_GlobalTheory_Fam_Inhab_lift_sum
 -- name    : GlobalTheory.Fam.Inhab.lift_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:03:17.938953+00:00
 -- url     : https://prove2.me/theorems/b1382d2c-5ea1-5cb4-a860-39aa52882259

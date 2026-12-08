@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_b0.Thm_GlobalTheory_CurveDictionary_isWq_scale
 -- name    : GlobalTheory.CurveDictionary.isWq_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:19:33.360961+00:00
 -- url     : https://prove2.me/theorems/0db0fc1f-e3b7-51d1-9727-6ff6eb7ce34a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_2e.Thm_GlobalTheory_QPl_PinTest_sum_orbits
 -- name    : GlobalTheory.QPl.PinTest.sum_orbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:35:20.101296+00:00
 -- url     : https://prove2.me/theorems/592ee73a-d1a6-5204-95a5-c33cb23e3a47

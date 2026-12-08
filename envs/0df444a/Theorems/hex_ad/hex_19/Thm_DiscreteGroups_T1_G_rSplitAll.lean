@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_19.Thm_DiscreteGroups_T1_G_rSplitAll
 -- name    : DiscreteGroups.T1.G.rSplitAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:58:20.779587+00:00
 -- url     : https://prove2.me/theorems/ad193ed6-3c90-55ee-8edc-e18112105aba

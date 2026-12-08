@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_3d.Thm_GlobalTheory_LocM_comb_bc
 -- name    : GlobalTheory.LocM.comb_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:48:57.39944+00:00
 -- url     : https://prove2.me/theorems/7a3df565-df35-5b86-b8d7-64c9edbc683c

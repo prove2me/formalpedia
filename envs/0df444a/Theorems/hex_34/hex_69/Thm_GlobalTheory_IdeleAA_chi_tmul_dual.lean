@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_69.Thm_GlobalTheory_IdeleAA_chi_tmul_dual
 -- name    : GlobalTheory.IdeleAA.chi_tmul_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:47:26.387664+00:00
 -- url     : https://prove2.me/theorems/346975f5-9928-584d-907a-f1ab664c3e33

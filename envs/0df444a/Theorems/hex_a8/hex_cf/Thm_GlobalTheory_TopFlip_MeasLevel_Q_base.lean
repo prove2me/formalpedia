@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_cf.Thm_GlobalTheory_TopFlip_MeasLevel_Q_base
 -- name    : GlobalTheory.TopFlip.MeasLevel.Q_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:49:09.670571+00:00
 -- url     : https://prove2.me/theorems/a8cfdfe6-d174-5201-bdff-4a2fd8fb156e

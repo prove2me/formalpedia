@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_2b.Thm_GlobalTheory_GeoLevel_eval_injective
 -- name    : GlobalTheory.GeoLevel.eval_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:01:56.222351+00:00
 -- url     : https://prove2.me/theorems/da2b5b1f-f021-519a-a570-3277917bdb8c

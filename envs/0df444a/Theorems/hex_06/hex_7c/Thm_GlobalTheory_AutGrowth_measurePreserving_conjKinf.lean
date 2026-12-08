@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_7c.Thm_GlobalTheory_AutGrowth_measurePreserving_conjKinf
 -- name    : GlobalTheory.AutGrowth.measurePreserving_conjKinf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:47:01.717303+00:00
 -- url     : https://prove2.me/theorems/067c7803-d448-5a44-924a-118fe6a20652

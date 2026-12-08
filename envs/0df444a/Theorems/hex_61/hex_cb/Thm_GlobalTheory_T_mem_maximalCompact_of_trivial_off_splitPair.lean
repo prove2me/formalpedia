@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_cb.Thm_GlobalTheory_T_mem_maximalCompact_of_trivial_off_splitPair
 -- name    : GlobalTheory.T.mem_maximalCompact_of_trivial_off_splitPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:45:49.913484+00:00
 -- url     : https://prove2.me/theorems/61cb96eb-e9cc-5975-b6d7-b78aa5368893

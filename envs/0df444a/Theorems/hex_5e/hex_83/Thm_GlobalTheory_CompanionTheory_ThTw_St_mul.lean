@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_83.Thm_GlobalTheory_CompanionTheory_ThTw_St_mul
 -- name    : GlobalTheory.CompanionTheory.ThTw.St_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:06:32.031262+00:00
 -- url     : https://prove2.me/theorems/5e837e29-a132-5114-a3de-f7914e6f43a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_6d.Thm_GlobalTheory_Mem_Col2_RowTie_rowPar_eq
 -- name    : GlobalTheory.Mem.Col2.RowTie.rowPar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:05:32.633124+00:00
 -- url     : https://prove2.me/theorems/636df049-c2dd-5c14-949d-2c405068a0e3

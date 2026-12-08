@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2e.Thm_GlobalTheory_T_levelZeroForm_cutoff_tendsto_of_density_domination
 -- name    : GlobalTheory.T.levelZeroForm_cutoff_tendsto_of_density_domination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T16:33:28.233022+00:00
 -- url     : https://prove2.me/theorems/0a2e53ab-952d-5c12-856f-95a6a9425c75

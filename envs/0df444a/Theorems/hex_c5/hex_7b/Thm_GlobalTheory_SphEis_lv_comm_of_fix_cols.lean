@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_7b.Thm_GlobalTheory_SphEis_lv_comm_of_fix_cols
 -- name    : GlobalTheory.SphEis.lv_comm_of_fix_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:46:27.258648+00:00
 -- url     : https://prove2.me/theorems/c57b8c0f-7191-5be0-927c-3a705edb7a6e

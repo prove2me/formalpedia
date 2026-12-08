@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_21.Thm_GlobalTheory_CompanionTheory_PureTwist_eventually_adele
 -- name    : GlobalTheory.CompanionTheory.PureTwist.eventually_adele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:46:42.611061+00:00
 -- url     : https://prove2.me/theorems/2c219133-2dbc-5f31-9ee3-9f36cb547601

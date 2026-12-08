@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_69.Thm_GlobalTheory_ShFam_EigFrame_existsUnique_sum
 -- name    : GlobalTheory.ShFam.EigFrame.existsUnique_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:51:12.043051+00:00
 -- url     : https://prove2.me/theorems/a86929c0-e46f-516f-a493-1ed3550f5e82

@@ -14029,8 +14029,8 @@
 {"parent": "VRPTWColGen92.Bound.restricted_optimal_is_optimal", "child": "VRPTWColGen92_Bound_CoveringLP", "via": ["statement"]}
 {"parent": "VRPTWColGen92.Bound.restricted_optimal_is_optimal", "child": "VRPTWColGen92_Bound_Network", "via": ["statement"]}
 {"parent": "VRPTWColGen92.Bound.route_isPath3", "child": "VRPTWColGen92_Bound_Network", "via": ["solution", "statement"]}
-{"parent": "VRPTWColGen92.Bound.vrptw_solution_lp_feasible", "child": "VRPTWColGen92_Bound_CoveringLP", "via": ["statement"]}
-{"parent": "VRPTWColGen92.Bound.vrptw_solution_lp_feasible", "child": "VRPTWColGen92_Bound_Network", "via": ["statement"]}
+{"parent": "VRPTWColGen92.Bound.vrptw_solution_lp_feasible", "child": "VRPTWColGen92_Bound_CoveringLP", "via": ["solution", "statement"]}
+{"parent": "VRPTWColGen92.Bound.vrptw_solution_lp_feasible", "child": "VRPTWColGen92_Bound_Network", "via": ["solution", "statement"]}
 {"parent": "VRPTWColGen92.Bound.window_reduction_preserves_paths", "child": "VRPTWColGen92_Bound_Network", "via": ["statement"]}
 {"parent": "VRPTWColGen92.Bound.window_reduction_preserves_paths", "child": "VRPTWColGen92_Bound_WindowReduction", "via": ["statement"]}
 {"parent": "VRPTWColGen92_Bound_CoveringLP", "child": "VRPTWColGen92_Bound_Network", "via": ["statement"]}

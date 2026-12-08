@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8e.Thm_GlobalTheory_CompanionTheory_MM_LatStd_matV_mul_eq_one
 -- name    : GlobalTheory.CompanionTheory.MM.LatStd.matV_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:02:42.386318+00:00
 -- url     : https://prove2.me/theorems/a68efb97-55c9-53a0-884d-19ab851674bb

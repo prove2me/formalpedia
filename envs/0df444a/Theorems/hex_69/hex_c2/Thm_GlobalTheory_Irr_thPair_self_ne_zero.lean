@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c2.Thm_GlobalTheory_Irr_thPair_self_ne_zero
 -- name    : GlobalTheory.Irr.thPair_self_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:05:26.019182+00:00
 -- url     : https://prove2.me/theorems/69c285b5-4102-543e-bdaf-fbe8ebfbd3b4

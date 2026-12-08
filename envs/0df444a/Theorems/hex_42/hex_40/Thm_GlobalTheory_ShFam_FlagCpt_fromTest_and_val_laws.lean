@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_40.Thm_GlobalTheory_ShFam_FlagCpt_fromTest_and_val_laws
 -- name    : GlobalTheory.ShFam.FlagCpt.fromTest_and_val_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:54:32.710112+00:00
 -- url     : https://prove2.me/theorems/42401d3e-12a9-5a1c-aa7f-1dca94eb1c7a

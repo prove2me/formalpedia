@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_bb.Thm_GlobalTheory_T_mem_maximal_compact_iff_integral_image
 -- name    : GlobalTheory.T.mem_maximal_compact_iff_integral_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:11:20.358468+00:00
 -- url     : https://prove2.me/theorems/40bb1931-3514-59cc-a18b-0a8fb029ddc1

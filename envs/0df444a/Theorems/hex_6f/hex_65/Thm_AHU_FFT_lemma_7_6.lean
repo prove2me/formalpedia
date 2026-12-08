@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_65.Thm_AHU_FFT_lemma_7_6
 -- name    : AHU.FFT.lemma_7_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:51:50.684464+00:00
 -- url     : https://prove2.me/theorems/6f65f775-cfe4-5054-9005-f9d5ac4ab185

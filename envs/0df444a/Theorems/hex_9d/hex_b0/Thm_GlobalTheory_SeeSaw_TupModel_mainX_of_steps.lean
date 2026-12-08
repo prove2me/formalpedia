@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b0.Thm_GlobalTheory_SeeSaw_TupModel_mainX_of_steps
 -- name    : GlobalTheory.SeeSaw.TupModel.mainX_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:25:55.677367+00:00
 -- url     : https://prove2.me/theorems/9db01be2-cbe0-55db-93a0-b7ba1e3ee637

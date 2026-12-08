@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b3.Thm_Formalism_MainNotions_TestSideWords_umon_mul_E
 -- name    : Formalism.MainNotions.TestSideWords.umon_mul_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:01:12.644658+00:00
 -- url     : https://prove2.me/theorems/fdb39fce-b80d-5ac7-965c-2bc81c290a45

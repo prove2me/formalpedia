@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4a.Thm_GlobalTheory_T_parabolic_line_stabilizer_decomposition
 -- name    : GlobalTheory.T.parabolic_line_stabilizer_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:11:12.647677+00:00
 -- url     : https://prove2.me/theorems/8e4a4045-9025-57f3-a5b6-7ecc0f9953d1

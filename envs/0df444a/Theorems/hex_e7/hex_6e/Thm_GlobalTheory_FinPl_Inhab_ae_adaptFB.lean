@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6e.Thm_GlobalTheory_FinPl_Inhab_ae_adaptFB
 -- name    : GlobalTheory.FinPl.Inhab.ae_adaptFB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:25:05.729532+00:00
 -- url     : https://prove2.me/theorems/e76e045b-28d7-58ca-b6ed-ac9ab4d3537a

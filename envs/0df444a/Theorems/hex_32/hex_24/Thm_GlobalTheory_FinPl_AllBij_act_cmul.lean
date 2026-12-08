@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_24.Thm_GlobalTheory_FinPl_AllBij_act_cmul
 -- name    : GlobalTheory.FinPl.AllBij.act_cmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:50:51.926299+00:00
 -- url     : https://prove2.me/theorems/3224aa67-c4dc-5d45-98ca-5da514a8b375

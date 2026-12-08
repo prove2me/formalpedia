@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ac.Thm_GlobalTheory_ThetaConst_TauValAt_dvd
 -- name    : GlobalTheory.ThetaConst.TauValAt.dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:50:21.474278+00:00
 -- url     : https://prove2.me/theorems/01acf48e-6299-5505-a925-26644fd8842c

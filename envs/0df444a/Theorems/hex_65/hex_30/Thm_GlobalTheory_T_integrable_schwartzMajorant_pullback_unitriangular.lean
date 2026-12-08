@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_30.Thm_GlobalTheory_T_integrable_schwartzMajorant_pullback_unitriangular
 -- name    : GlobalTheory.T.integrable_schwartzMajorant_pullback_unitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:45:34.142541+00:00
 -- url     : https://prove2.me/theorems/6530012b-722e-5bd5-8fb9-1ed92f9843ee

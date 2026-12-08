@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_34.Thm_AHU_Arith_lemma_8_1
 -- name    : AHU.Arith.lemma_8_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:51:47.507492+00:00
 -- url     : https://prove2.me/theorems/ff34bea9-b01b-533c-9cfc-a44a47fbaae1

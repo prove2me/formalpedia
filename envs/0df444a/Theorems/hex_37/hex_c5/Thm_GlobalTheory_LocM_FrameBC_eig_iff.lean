@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c5.Thm_GlobalTheory_LocM_FrameBC_eig_iff
 -- name    : GlobalTheory.LocM.FrameBC.eig_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:47:57.845719+00:00
 -- url     : https://prove2.me/theorems/37c54437-72e5-5c6b-a6c2-515d52cf21d3

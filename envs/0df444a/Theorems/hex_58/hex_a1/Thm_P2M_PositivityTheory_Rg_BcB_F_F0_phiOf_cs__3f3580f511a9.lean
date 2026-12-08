@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a1.Thm_P2M_PositivityTheory_Rg_BcB_F_F0_phiOf_cs__3f3580f511a9
 -- name    : P2M_PositivityTheory_Rg_BcB_F_F0_phiOf_cs__3f3580f511a9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:33:05.121518+00:00
 -- url     : https://prove2.me/theorems/58a17ae2-6fba-5542-b00c-0ece465ce892

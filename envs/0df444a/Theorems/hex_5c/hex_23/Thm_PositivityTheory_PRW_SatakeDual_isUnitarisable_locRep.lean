@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_23.Thm_PositivityTheory_PRW_SatakeDual_isUnitarisable_locRep
 -- name    : PositivityTheory.PRW.SatakeDual.isUnitarisable_locRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:04:04.619314+00:00
 -- url     : https://prove2.me/theorems/5c2385e0-8cc1-5e5c-8d0d-de8891b59908

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_fe.Thm_GlobalTheory_MiTop_PairingL2_inner_sp
 -- name    : GlobalTheory.MiTop.PairingL2.inner_sp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:08:21.037479+00:00
 -- url     : https://prove2.me/theorems/f8fe1c38-a4fb-5d78-a9fb-4c89a41d16a0

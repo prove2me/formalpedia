@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_8b.Thm_GlobalTheory_HaarR_LeftFJ_measurable_fibFJ
 -- name    : GlobalTheory.HaarR.LeftFJ.measurable_fibFJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:02:16.359707+00:00
 -- url     : https://prove2.me/theorems/ad8b844b-7c09-5375-8f6f-02a824ea4949

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a4.Thm_GlobalTheory_LocM_SameFlag_mono
 -- name    : GlobalTheory.LocM.SameFlag.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:50:35.629551+00:00
 -- url     : https://prove2.me/theorems/4fa4539d-a349-5c1b-80e6-b17257356c7a

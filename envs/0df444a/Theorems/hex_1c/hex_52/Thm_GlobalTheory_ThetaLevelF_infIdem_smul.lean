@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_52.Thm_GlobalTheory_ThetaLevelF_infIdem_smul
 -- name    : GlobalTheory.ThetaLevelF.infIdem_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:13:59.817753+00:00
 -- url     : https://prove2.me/theorems/1c527a68-a040-5e86-9380-574359c91afc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_7a.Thm_GlobalTheory_T_bijective_local_unitary_to_GL
 -- name    : GlobalTheory.T.bijective_local_unitary_to_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:12:47.330525+00:00
 -- url     : https://prove2.me/theorems/b77ac6ab-8a13-522a-8f46-f1cd92298976

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_72.Thm_P2M_GlobalTheory_IdeleAA_claimC__7f7587e0be34
 -- name    : P2M_GlobalTheory_IdeleAA_claimC__7f7587e0be34
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:09:49.796488+00:00
 -- url     : https://prove2.me/theorems/55728fcd-01e4-5b3a-8a00-ebe82678288d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6a.Thm_GlobalTheory_TorRef_jC_toBase
 -- name    : GlobalTheory.TorRef.jC_toBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:45:57.018435+00:00
 -- url     : https://prove2.me/theorems/8b6a966a-2ff2-5c08-9f89-c1763e1e81a9

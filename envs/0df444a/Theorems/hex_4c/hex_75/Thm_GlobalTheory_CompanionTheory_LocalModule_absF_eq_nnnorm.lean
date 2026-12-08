@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_75.Thm_GlobalTheory_CompanionTheory_LocalModule_absF_eq_nnnorm
 -- name    : GlobalTheory.CompanionTheory.LocalModule.absF_eq_nnnorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:03:01.824482+00:00
 -- url     : https://prove2.me/theorems/4c75d661-9731-57df-91e2-e22d6201a274

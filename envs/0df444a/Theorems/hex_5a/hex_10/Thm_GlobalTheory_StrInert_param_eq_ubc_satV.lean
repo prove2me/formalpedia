@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_10.Thm_GlobalTheory_StrInert_param_eq_ubc_satV
 -- name    : GlobalTheory.StrInert.param_eq_ubc_satV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:30:26.501492+00:00
 -- url     : https://prove2.me/theorems/5a109e40-f8a9-5919-8ca0-f74d1b65b61b

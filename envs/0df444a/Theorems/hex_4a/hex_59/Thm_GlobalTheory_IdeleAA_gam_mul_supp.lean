@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_59.Thm_GlobalTheory_IdeleAA_gam_mul_supp
 -- name    : GlobalTheory.IdeleAA.gam_mul_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T05:48:18.627561+00:00
 -- url     : https://prove2.me/theorems/4a59e09a-cf46-503d-81d4-db5ca7d0316e

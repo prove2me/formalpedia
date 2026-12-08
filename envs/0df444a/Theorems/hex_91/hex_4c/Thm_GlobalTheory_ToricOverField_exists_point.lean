@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_4c.Thm_GlobalTheory_ToricOverField_exists_point
 -- name    : GlobalTheory.ToricOverField.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:50:53.610371+00:00
 -- url     : https://prove2.me/theorems/914c80ee-44cd-5cb7-87df-885bf6f4bf33

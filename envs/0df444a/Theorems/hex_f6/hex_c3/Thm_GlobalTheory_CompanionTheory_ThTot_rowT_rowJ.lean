@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c3.Thm_GlobalTheory_CompanionTheory_ThTot_rowT_rowJ
 -- name    : GlobalTheory.CompanionTheory.ThTot.rowT_rowJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:09:58.977411+00:00
 -- url     : https://prove2.me/theorems/f6c35d92-d3eb-5f74-b96a-c817ea0d28c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f4.Thm_GlobalTheory_MiTop_TailColumnRecursion_pos_G
 -- name    : GlobalTheory.MiTop.TailColumnRecursion.pos_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:48:54.21841+00:00
 -- url     : https://prove2.me/theorems/e3f4872f-b7cf-5b0a-82fb-232330883f70

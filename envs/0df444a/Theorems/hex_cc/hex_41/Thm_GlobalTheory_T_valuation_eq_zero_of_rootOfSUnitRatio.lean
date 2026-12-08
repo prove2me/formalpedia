@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_41.Thm_GlobalTheory_T_valuation_eq_zero_of_rootOfSUnitRatio
 -- name    : GlobalTheory.T.valuation_eq_zero_of_rootOfSUnitRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:07:43.50849+00:00
 -- url     : https://prove2.me/theorems/cc417353-a534-5c2c-b68e-149349326e6f

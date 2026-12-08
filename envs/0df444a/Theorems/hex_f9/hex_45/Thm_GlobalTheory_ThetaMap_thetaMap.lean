@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_45.Thm_GlobalTheory_ThetaMap_thetaMap
 -- name    : GlobalTheory.ThetaMap.thetaMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:23:14.987904+00:00
 -- url     : https://prove2.me/theorems/f9457b7e-356c-5410-847b-af071b336713

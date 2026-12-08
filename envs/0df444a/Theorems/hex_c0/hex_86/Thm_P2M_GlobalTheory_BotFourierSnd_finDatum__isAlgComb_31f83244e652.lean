@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_86.Thm_P2M_GlobalTheory_BotFourierSnd_finDatum__isAlgComb_31f83244e652
 -- name    : P2M_GlobalTheory_BotFourierSnd_finDatum__isAlgComb_31f83244e652
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:30:13.668229+00:00
 -- url     : https://prove2.me/theorems/c0869f26-2125-54f2-9acd-08e1ce0365b5

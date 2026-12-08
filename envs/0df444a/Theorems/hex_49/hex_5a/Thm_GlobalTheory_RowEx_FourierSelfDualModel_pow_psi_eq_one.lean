@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5a.Thm_GlobalTheory_RowEx_FourierSelfDualModel_pow_psi_eq_one
 -- name    : GlobalTheory.RowEx.FourierSelfDualModel.pow_psi_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:14:54.305406+00:00
 -- url     : https://prove2.me/theorems/495a7c2c-1d34-5332-b0f9-2f43b7e71874

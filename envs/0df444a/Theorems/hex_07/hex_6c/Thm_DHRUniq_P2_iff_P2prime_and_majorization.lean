@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_6c.Thm_DHRUniq_P2_iff_P2prime_and_majorization
 -- name    : DHRUniq.P2_iff_P2prime_and_majorization
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:35:38.710192+00:00
 -- url     : https://prove2.me/theorems/076c9937-07aa-4679-90a7-7bb32bec7b50

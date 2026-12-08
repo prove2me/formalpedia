@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_1b.Thm_GlobalTheory_SecondBaseChar_latO_le
 -- name    : GlobalTheory.SecondBaseChar.latO_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:09:02.376746+00:00
 -- url     : https://prove2.me/theorems/1e1be44e-eb48-5e20-a99d-0c538a8675f6

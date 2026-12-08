@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_55.Thm_Formalism_MainNotions_TestSideCounting_restFlat_of_Xi
 -- name    : Formalism.MainNotions.TestSideCounting.restFlat_of_Xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:39:27.847183+00:00
 -- url     : https://prove2.me/theorems/5a55a2e5-44c9-5344-86d9-59582e92997a

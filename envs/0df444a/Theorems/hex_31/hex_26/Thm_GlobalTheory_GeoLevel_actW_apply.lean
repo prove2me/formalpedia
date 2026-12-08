@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_26.Thm_GlobalTheory_GeoLevel_actW_apply
 -- name    : GlobalTheory.GeoLevel.actW_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:07:49.577882+00:00
 -- url     : https://prove2.me/theorems/3126b766-1176-58af-b259-392fb55f709b

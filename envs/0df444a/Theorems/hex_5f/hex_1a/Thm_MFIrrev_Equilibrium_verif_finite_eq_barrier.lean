@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_1a.Thm_MFIrrev_Equilibrium_verif_finite_eq_barrier
 -- name    : MFIrrev.Equilibrium.verif_finite_eq_barrier
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-01T15:35:12.347178+00:00
 -- url     : https://prove2.me/theorems/5f1aeb67-f9d2-5cd9-a0dc-d4f5eb6942ea

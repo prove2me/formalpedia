@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f4.Thm_GlobalTheory_FinValAlg_exists_pow_mul_int
 -- name    : GlobalTheory.FinValAlg.exists_pow_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:22:48.354863+00:00
 -- url     : https://prove2.me/theorems/44f44531-2fe2-5079-92e4-4070b4d978b6

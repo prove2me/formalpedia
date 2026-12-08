@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_36.Thm_PositivityTheory_ThKW_ParsevalPolarization_parseval_rational_pairing
 -- name    : PositivityTheory.ThKW.ParsevalPolarization.parseval_rational_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:16:42.18031+00:00
 -- url     : https://prove2.me/theorems/0b365473-8884-5cc9-9f88-9439a8e2c277

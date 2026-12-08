@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_92.Thm_GlobalTheory_ShFam_OpenReg_exists_lift
 -- name    : GlobalTheory.ShFam.OpenReg.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:49:24.724763+00:00
 -- url     : https://prove2.me/theorems/0f92dab9-78b8-5cde-ac2f-b479dcb52fde

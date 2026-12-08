@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_af.Thm_PositivityTheory_Rg_Sw_Glob_DerOneBH_lint_q
 -- name    : PositivityTheory.Rg.Sw.Glob.DerOneBH.lint_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:48:15.265868+00:00
 -- url     : https://prove2.me/theorems/66af880b-8114-568e-b865-cf4fb970f858

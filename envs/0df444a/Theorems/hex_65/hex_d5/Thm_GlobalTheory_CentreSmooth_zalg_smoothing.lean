@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d5.Thm_GlobalTheory_CentreSmooth_zalg_smoothing
 -- name    : GlobalTheory.CentreSmooth.zalg_smoothing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:10:54.673825+00:00
 -- url     : https://prove2.me/theorems/65d5afd1-6918-5158-8891-4609317bbdb7

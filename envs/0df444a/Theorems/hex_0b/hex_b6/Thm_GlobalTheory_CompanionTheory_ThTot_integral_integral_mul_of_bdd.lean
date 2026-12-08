@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b6.Thm_GlobalTheory_CompanionTheory_ThTot_integral_integral_mul_of_bdd
 -- name    : GlobalTheory.CompanionTheory.ThTot.integral_integral_mul_of_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:05:52.847047+00:00
 -- url     : https://prove2.me/theorems/0bb64aad-4801-5087-812d-d01d532fd1f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_bb.Thm_Prove2MeZhuJacobiStirling_negative_coefficient
 -- name    : Prove2MeZhuJacobiStirling.negative_coefficient
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T03:26:35.436673+00:00
 -- url     : https://prove2.me/theorems/60bbe583-b871-543b-8db6-015efc78763c

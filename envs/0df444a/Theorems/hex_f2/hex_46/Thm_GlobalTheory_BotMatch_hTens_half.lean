@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_46.Thm_GlobalTheory_BotMatch_hTens_half
 -- name    : GlobalTheory.BotMatch.hTens_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:02:47.647695+00:00
 -- url     : https://prove2.me/theorems/f2460b23-8d29-5d7f-9a09-da757c75e5e1

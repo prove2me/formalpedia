@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c9.Thm_GlobalTheory_T_heisenbergCombination_disjoint_places_commute_vacua
 -- name    : GlobalTheory.T.heisenbergCombination_disjoint_places_commute_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:59:59.730114+00:00
 -- url     : https://prove2.me/theorems/2cc9c44d-2966-5245-95d0-2a11c421c801

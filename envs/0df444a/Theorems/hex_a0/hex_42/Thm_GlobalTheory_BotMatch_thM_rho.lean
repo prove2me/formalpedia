@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_42.Thm_GlobalTheory_BotMatch_thM_rho
 -- name    : GlobalTheory.BotMatch.thM_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:49:50.045973+00:00
 -- url     : https://prove2.me/theorems/a042caba-d790-563e-ba87-30a8b9d8f0ce

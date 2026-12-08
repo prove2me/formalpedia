@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_34.Thm_PositivityTheory_Rg_Rs_JInitBnd_uniform_exp
 -- name    : PositivityTheory.Rg.Rs.JInitBnd.uniform_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:04:40.372731+00:00
 -- url     : https://prove2.me/theorems/b13449bf-0eda-5f9a-b289-37a43f113fb3

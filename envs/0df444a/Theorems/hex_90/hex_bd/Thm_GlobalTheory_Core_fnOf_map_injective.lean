@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_bd.Thm_GlobalTheory_Core_fnOf_map_injective
 -- name    : GlobalTheory.Core.fnOf_map_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:04:06.465062+00:00
 -- url     : https://prove2.me/theorems/90bdf4c2-cd8c-5b3a-8a7d-418683a77aa5

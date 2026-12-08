@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_59.Thm_Formalism_L2_Col_ctl_stab0
 -- name    : Formalism.L2.Col.ctl_stab0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:46:01.456832+00:00
 -- url     : https://prove2.me/theorems/53591e23-eb86-5de0-a7f6-bc73fcac294b

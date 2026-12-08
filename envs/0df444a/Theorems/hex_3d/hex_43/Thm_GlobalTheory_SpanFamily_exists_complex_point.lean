@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_43.Thm_GlobalTheory_SpanFamily_exists_complex_point
 -- name    : GlobalTheory.SpanFamily.exists_complex_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:06:03.613025+00:00
 -- url     : https://prove2.me/theorems/3d433619-4be3-5b6b-ae03-fcb30232356b

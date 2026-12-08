@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_eb.Thm_GlobalTheory_ShFam_DatOf_formQ_alt
 -- name    : GlobalTheory.ShFam.DatOf.formQ_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:07:48.642044+00:00
 -- url     : https://prove2.me/theorems/81ebf894-3cad-5584-8f33-dec98045b2e5

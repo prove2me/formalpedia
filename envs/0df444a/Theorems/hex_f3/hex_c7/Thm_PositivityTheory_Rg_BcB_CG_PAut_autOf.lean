@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c7.Thm_PositivityTheory_Rg_BcB_CG_PAut_autOf
 -- name    : PositivityTheory.Rg.BcB.CG.PAut.autOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:48:56.315326+00:00
 -- url     : https://prove2.me/theorems/f3c7e352-0d19-573a-9baa-0aab45795871

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_93.Thm_GlobalTheory_IdeleAA_pair_scale
 -- name    : GlobalTheory.IdeleAA.pair_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T05:49:03.775948+00:00
 -- url     : https://prove2.me/theorems/3493a5c2-39ed-5e74-b034-3c88d1280fec

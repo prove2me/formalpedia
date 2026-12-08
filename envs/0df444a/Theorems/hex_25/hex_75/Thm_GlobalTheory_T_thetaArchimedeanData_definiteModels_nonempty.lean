@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_75.Thm_GlobalTheory_T_thetaArchimedeanData_definiteModels_nonempty
 -- name    : GlobalTheory.T.thetaArchimedeanData_definiteModels_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:27:43.533567+00:00
 -- url     : https://prove2.me/theorems/25753486-3c4e-51ac-b4ca-21c5543cfc59

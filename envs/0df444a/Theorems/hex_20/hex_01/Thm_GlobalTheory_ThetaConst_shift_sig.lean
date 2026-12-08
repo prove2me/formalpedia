@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_01.Thm_GlobalTheory_ThetaConst_shift_sig
 -- name    : GlobalTheory.ThetaConst.shift_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:49:54.353552+00:00
 -- url     : https://prove2.me/theorems/2001cfb0-f0dd-5858-85f5-2e82c857a213

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_3b.Thm_GlobalTheory_SplitCharAlg_beta_isAlgebraic
 -- name    : GlobalTheory.SplitCharAlg.beta_isAlgebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:10:40.8539+00:00
 -- url     : https://prove2.me/theorems/d13b56dc-57f6-5660-82f5-51dd39c08814

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ab.Thm_GlobalTheory_HaarCoords_haar_coords
 -- name    : GlobalTheory.HaarCoords.haar_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:06:41.991362+00:00
 -- url     : https://prove2.me/theorems/09ab2149-3211-57f7-94cb-5428a16e10e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b8.Thm_GlobalTheory_CartanInertPf_exists_unif_star
 -- name    : GlobalTheory.CartanInertPf.exists_unif_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T05:43:59.16529+00:00
 -- url     : https://prove2.me/theorems/c6b8ac5c-1f26-5760-a198-71b7328fc02c

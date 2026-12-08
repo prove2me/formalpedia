@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_3b.Thm_DiscreteGroups_T1_G_CP_lAbs_one
 -- name    : DiscreteGroups.T1.G.CP.lAbs_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T05:51:00.074505+00:00
 -- url     : https://prove2.me/theorems/d63bb0e7-e32a-54ec-979a-373904fa05bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a1.Thm_GlobalTheory_CompanionTheory_ThTw_continuous_psi_Pp
 -- name    : GlobalTheory.CompanionTheory.ThTw.continuous_psi_Pp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:13:00.703904+00:00
 -- url     : https://prove2.me/theorems/44a18cbe-29cc-5a66-aa35-41d7bddfe296

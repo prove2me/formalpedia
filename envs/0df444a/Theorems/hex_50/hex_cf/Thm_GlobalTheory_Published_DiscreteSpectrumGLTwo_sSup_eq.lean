@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_cf.Thm_GlobalTheory_Published_DiscreteSpectrumGLTwo_sSup_eq
 -- name    : GlobalTheory.Published.DiscreteSpectrumGLTwo.sSup_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:10:37.149017+00:00
 -- url     : https://prove2.me/theorems/50cffce9-cfa0-529e-9809-ec533912077f

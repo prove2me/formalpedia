@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_49.Thm_GlobalTheory_BotMatch_mem_graphP_of_intertwines
 -- name    : GlobalTheory.BotMatch.mem_graphP_of_intertwines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:03:32.323205+00:00
 -- url     : https://prove2.me/theorems/084906e6-8e83-5d37-ace0-af78d5dfb14d

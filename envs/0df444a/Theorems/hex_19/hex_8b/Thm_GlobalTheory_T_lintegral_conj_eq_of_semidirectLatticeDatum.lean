@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_8b.Thm_GlobalTheory_T_lintegral_conj_eq_of_semidirectLatticeDatum
 -- name    : GlobalTheory.T.lintegral_conj_eq_of_semidirectLatticeDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:05:23.021483+00:00
 -- url     : https://prove2.me/theorems/198b7ac7-d6a1-56d7-a776-a14f38a02f2c

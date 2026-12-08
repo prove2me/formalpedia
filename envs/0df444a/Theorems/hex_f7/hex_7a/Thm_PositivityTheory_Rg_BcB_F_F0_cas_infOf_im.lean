@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_7a.Thm_PositivityTheory_Rg_BcB_F_F0_cas_infOf_im
 -- name    : PositivityTheory.Rg.BcB.F.F0.cas_infOf_im
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:48:30.645301+00:00
 -- url     : https://prove2.me/theorems/f77a4d93-effd-5347-b3f6-d112c27d321d

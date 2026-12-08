@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3f.Thm_ImprovedSteinerForest_Main_bad_block_coefficients_nonneg
 -- name    : ImprovedSteinerForest.Main.bad_block_coefficients_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-03T01:22:32.720356+00:00
 -- url     : https://prove2.me/theorems/9e3f3f59-0433-571d-a2bd-cdefc72e60c3

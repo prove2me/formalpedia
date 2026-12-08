@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_29.Thm_Formalism_L2_Col_ctl_congr
 -- name    : Formalism.L2.Col.ctl_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:45:52.937331+00:00
 -- url     : https://prove2.me/theorems/302978ec-febf-525f-950d-1ea844fc47cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_1f.Thm_GlobalTheory_DStepOffSnd_vac_off
 -- name    : GlobalTheory.DStepOffSnd.vac_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:05:10.748428+00:00
 -- url     : https://prove2.me/theorems/e41fa6d1-ffb2-5211-92ee-6359ccd5a630

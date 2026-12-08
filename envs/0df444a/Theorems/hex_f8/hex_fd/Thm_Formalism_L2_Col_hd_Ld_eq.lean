@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_fd.Thm_Formalism_L2_Col_hd_Ld_eq
 -- name    : Formalism.L2.Col.hd_Ld_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:45:28.131326+00:00
 -- url     : https://prove2.me/theorems/f8fdc8bf-4a49-500e-97fa-2dec9bce2bac

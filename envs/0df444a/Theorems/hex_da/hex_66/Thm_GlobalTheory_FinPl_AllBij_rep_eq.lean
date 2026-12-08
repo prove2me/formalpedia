@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_66.Thm_GlobalTheory_FinPl_AllBij_rep_eq
 -- name    : GlobalTheory.FinPl.AllBij.rep_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:10:05.948355+00:00
 -- url     : https://prove2.me/theorems/da66ba2c-a3f6-5c37-ba56-be0105b55155

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_20.Thm_GlobalTheory_LocM_Inhab_normal_of_iso
 -- name    : GlobalTheory.LocM.Inhab.normal_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:10:24.513814+00:00
 -- url     : https://prove2.me/theorems/d3206959-c3d7-5fd0-a9b0-1c4a27b32722

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_56.Thm_PositivityTheory_ThKW_AdelicSchwartzProperties_modTop
 -- name    : PositivityTheory.ThKW.AdelicSchwartzProperties.modTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:46:30.698403+00:00
 -- url     : https://prove2.me/theorems/c55650fd-dc39-5f8d-998b-f4be3c804a54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_61.Thm_GlobalTheory_BumpMixSum_mixS_poinX
 -- name    : GlobalTheory.BumpMixSum.mixS_poinX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:05:33.53587+00:00
 -- url     : https://prove2.me/theorems/81616bb3-6b50-5ebf-af78-ab8e5077535e

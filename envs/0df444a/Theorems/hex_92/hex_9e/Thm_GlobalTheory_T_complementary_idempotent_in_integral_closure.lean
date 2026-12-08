@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_9e.Thm_GlobalTheory_T_complementary_idempotent_in_integral_closure
 -- name    : GlobalTheory.T.complementary_idempotent_in_integral_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:07:00.707219+00:00
 -- url     : https://prove2.me/theorems/929e48cf-244a-581f-aa8b-25057c0dde63

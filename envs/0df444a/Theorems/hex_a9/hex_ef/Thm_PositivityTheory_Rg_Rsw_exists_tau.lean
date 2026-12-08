@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ef.Thm_PositivityTheory_Rg_Rsw_exists_tau
 -- name    : PositivityTheory.Rg.Rsw.exists_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:12:49.854534+00:00
 -- url     : https://prove2.me/theorems/a9efac27-2345-5d94-9283-0119a23f79c7

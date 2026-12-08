@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_4d.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_IdxMatch_cosetOne
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.IdxMatch.cosetOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:44:35.227332+00:00
 -- url     : https://prove2.me/theorems/854d256a-077e-5b8b-9d0d-88c5b2338cb4

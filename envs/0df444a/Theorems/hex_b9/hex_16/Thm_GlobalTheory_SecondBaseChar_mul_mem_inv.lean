@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_16.Thm_GlobalTheory_SecondBaseChar_mul_mem_inv
 -- name    : GlobalTheory.SecondBaseChar.mul_mem_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:11:35.408396+00:00
 -- url     : https://prove2.me/theorems/b916932b-a6da-515d-a65e-7d07bbb655bf

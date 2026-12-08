@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_13.Thm_GlobalTheory_ModuliGenus_surj_mod
 -- name    : GlobalTheory.ModuliGenus.surj_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:09:01.686243+00:00
 -- url     : https://prove2.me/theorems/32135294-3001-5dca-9a3d-70825f96023a

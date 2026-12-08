@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_4e.Thm_Formalism_L2_KerInert_IntegralUnitSubstitution_lin_partial
 -- name    : Formalism.L2.KerInert.IntegralUnitSubstitution.lin_partial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:09:37.969827+00:00
 -- url     : https://prove2.me/theorems/ea4eaab0-be68-52f5-96bd-facc4e221c86

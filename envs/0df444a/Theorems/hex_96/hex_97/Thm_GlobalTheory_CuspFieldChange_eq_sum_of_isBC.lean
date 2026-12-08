@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_97.Thm_GlobalTheory_CuspFieldChange_eq_sum_of_isBC
 -- name    : GlobalTheory.CuspFieldChange.eq_sum_of_isBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:10:03.211138+00:00
 -- url     : https://prove2.me/theorems/96974ba5-8a44-5cb5-988c-1d0fba8fe855

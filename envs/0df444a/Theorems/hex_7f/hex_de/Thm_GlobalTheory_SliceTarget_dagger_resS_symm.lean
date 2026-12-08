@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_de.Thm_GlobalTheory_SliceTarget_dagger_resS_symm
 -- name    : GlobalTheory.SliceTarget.dagger_resS_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:25:49.478612+00:00
 -- url     : https://prove2.me/theorems/7fdeb36e-a7d2-5701-96b4-0fabeef40a24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b5.Thm_GlobalTheory_PerQ_RowIntModel_exists_trueCols_rowInt
 -- name    : GlobalTheory.PerQ.RowIntModel.exists_trueCols_rowInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:41:32.733564+00:00
 -- url     : https://prove2.me/theorems/39b59863-b488-5dec-907a-287db369d44b

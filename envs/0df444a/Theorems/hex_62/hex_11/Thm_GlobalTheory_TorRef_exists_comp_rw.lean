@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_11.Thm_GlobalTheory_TorRef_exists_comp_rw
 -- name    : GlobalTheory.TorRef.exists_comp_rw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:16:10.961377+00:00
 -- url     : https://prove2.me/theorems/6211744d-1ec6-5553-bc51-965a12cff827

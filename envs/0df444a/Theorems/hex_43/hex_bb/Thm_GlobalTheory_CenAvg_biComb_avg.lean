@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_bb.Thm_GlobalTheory_CenAvg_biComb_avg
 -- name    : GlobalTheory.CenAvg.biComb_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:08:11.611584+00:00
 -- url     : https://prove2.me/theorems/43bbf376-caff-5947-b71f-173a7557b6ae

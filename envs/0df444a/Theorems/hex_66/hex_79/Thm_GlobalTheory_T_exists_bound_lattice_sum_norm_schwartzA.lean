@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_79.Thm_GlobalTheory_T_exists_bound_lattice_sum_norm_schwartzA
 -- name    : GlobalTheory.T.exists_bound_lattice_sum_norm_schwartzA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:49:59.744485+00:00
 -- url     : https://prove2.me/theorems/6679b6f9-51d7-5643-91fd-fc584cc3b30c

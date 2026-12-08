@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_3a.Thm_GlobalTheory_T_local_hypotheses_hold
 -- name    : GlobalTheory.T.local_hypotheses_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:48:12.055476+00:00
 -- url     : https://prove2.me/theorems/1d3a7880-747d-5227-87a6-7ac86050b6a7

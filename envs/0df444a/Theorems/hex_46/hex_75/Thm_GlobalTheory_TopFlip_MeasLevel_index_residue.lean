@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_75.Thm_GlobalTheory_TopFlip_MeasLevel_index_residue
 -- name    : GlobalTheory.TopFlip.MeasLevel.index_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:19:47.075662+00:00
 -- url     : https://prove2.me/theorems/4675e09f-6fcf-5d32-b4f2-a948f4779c54

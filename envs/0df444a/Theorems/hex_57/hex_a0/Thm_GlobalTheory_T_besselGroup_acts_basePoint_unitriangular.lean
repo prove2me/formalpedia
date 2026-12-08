@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a0.Thm_GlobalTheory_T_besselGroup_acts_basePoint_unitriangular
 -- name    : GlobalTheory.T.besselGroup_acts_basePoint_unitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:26:20.261297+00:00
 -- url     : https://prove2.me/theorems/57a04308-b48f-5ab8-9f40-57a4c7c21e97

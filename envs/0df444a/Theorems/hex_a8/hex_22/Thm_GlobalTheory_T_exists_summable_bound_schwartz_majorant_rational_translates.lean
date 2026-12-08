@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_22.Thm_GlobalTheory_T_exists_summable_bound_schwartz_majorant_rational_translates
 -- name    : GlobalTheory.T.exists_summable_bound_schwartz_majorant_rational_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:08:54.237033+00:00
 -- url     : https://prove2.me/theorems/a82293b5-7ac1-50a4-85ef-123eb3339dce

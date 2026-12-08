@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_6a.Thm_PositivityTheory_Rg_Sw_Glob_DHolH_iF_succ
 -- name    : PositivityTheory.Rg.Sw.Glob.DHolH.iF_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:45:54.966854+00:00
 -- url     : https://prove2.me/theorems/816a3085-accf-5a05-b897-412d8dd55b9b

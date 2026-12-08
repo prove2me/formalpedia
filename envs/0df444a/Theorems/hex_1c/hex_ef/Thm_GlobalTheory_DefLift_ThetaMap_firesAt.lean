@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ef.Thm_GlobalTheory_DefLift_ThetaMap_firesAt
 -- name    : GlobalTheory.DefLift.ThetaMap.firesAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T23:47:16.337993+00:00
 -- url     : https://prove2.me/theorems/1cef1a6e-2f83-57fb-b3f6-332fa789aa58

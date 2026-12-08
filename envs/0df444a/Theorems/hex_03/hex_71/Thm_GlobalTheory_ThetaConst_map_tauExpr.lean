@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_71.Thm_GlobalTheory_ThetaConst_map_tauExpr
 -- name    : GlobalTheory.ThetaConst.map_tauExpr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:14:11.996832+00:00
 -- url     : https://prove2.me/theorems/03716536-5d84-5619-b0a4-e17965754c40

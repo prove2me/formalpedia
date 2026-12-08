@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_96.Thm_GlobalTheory_SphEis_exists_fr_of_isotropic
 -- name    : GlobalTheory.SphEis.exists_fr_of_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:46:41.234564+00:00
 -- url     : https://prove2.me/theorems/919662b1-0eec-5756-b666-94fd3ca680ec

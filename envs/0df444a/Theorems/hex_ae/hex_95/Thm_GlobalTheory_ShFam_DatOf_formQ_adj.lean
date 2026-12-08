@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_95.Thm_GlobalTheory_ShFam_DatOf_formQ_adj
 -- name    : GlobalTheory.ShFam.DatOf.formQ_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:03:34.588915+00:00
 -- url     : https://prove2.me/theorems/ae95abc5-6ed6-589d-b496-05dee512fee1

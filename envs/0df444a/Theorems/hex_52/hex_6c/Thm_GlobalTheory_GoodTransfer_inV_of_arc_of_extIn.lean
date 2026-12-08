@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_6c.Thm_GlobalTheory_GoodTransfer_inV_of_arc_of_extIn
 -- name    : GlobalTheory.GoodTransfer.inV_of_arc_of_extIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T16:29:45.128141+00:00
 -- url     : https://prove2.me/theorems/526c7f84-047d-5fb4-8334-5e722a9e4ee0

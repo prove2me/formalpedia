@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_78.Thm_GlobalTheory_TopFlip_MeasLevel_gl_residue_surjective
 -- name    : GlobalTheory.TopFlip.MeasLevel.gl_residue_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:20:37.400345+00:00
 -- url     : https://prove2.me/theorems/477834c6-66d5-50b2-9875-fba2e7cc19bb

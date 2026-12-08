@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_7a.Thm_GlobalTheory_T_theta_flatMap_indep_unfoldingStep
 -- name    : GlobalTheory.T.theta_flatMap_indep_unfoldingStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:05:30.478989+00:00
 -- url     : https://prove2.me/theorems/557adb51-864c-554d-b7c3-aefe0e006bcb

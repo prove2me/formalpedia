@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a7.Thm_UpperTheory_V_Lit_Bor_petEx
 -- name    : UpperTheory.V.Lit.Bor.petEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:40:00.346583+00:00
 -- url     : https://prove2.me/theorems/c0a7cbc4-17a7-5cfb-b344-b59c6941bd52

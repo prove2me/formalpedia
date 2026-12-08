@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_42.Thm_GlobalTheory_LastOpPf_lastOp
 -- name    : GlobalTheory.LastOpPf.lastOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:51:54.874478+00:00
 -- url     : https://prove2.me/theorems/01425bc1-5a7f-5edb-928b-57e3a11933e0

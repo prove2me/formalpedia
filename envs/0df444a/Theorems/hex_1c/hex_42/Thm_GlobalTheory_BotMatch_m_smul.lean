@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_42.Thm_GlobalTheory_BotMatch_m_smul
 -- name    : GlobalTheory.BotMatch.m_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:49:31.007377+00:00
 -- url     : https://prove2.me/theorems/1c42007f-4291-54f8-83be-4e157ca3a7f5

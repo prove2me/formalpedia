@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d4.Thm_GlobalTheory_SplitOnto_one_place
 -- name    : GlobalTheory.SplitOnto.one_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:32:34.476631+00:00
 -- url     : https://prove2.me/theorems/21d432c1-5c7c-582f-8c1c-bfca8b06f9ef

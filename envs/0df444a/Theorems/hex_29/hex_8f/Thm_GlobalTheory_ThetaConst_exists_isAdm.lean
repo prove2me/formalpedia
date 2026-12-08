@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_8f.Thm_GlobalTheory_ThetaConst_exists_isAdm
 -- name    : GlobalTheory.ThetaConst.exists_isAdm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:49:18.69249+00:00
 -- url     : https://prove2.me/theorems/298f5709-1bf0-522c-8432-177372d63798

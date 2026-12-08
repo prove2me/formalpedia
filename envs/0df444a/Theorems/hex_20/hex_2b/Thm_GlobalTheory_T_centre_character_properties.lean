@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2b.Thm_GlobalTheory_T_centre_character_properties
 -- name    : GlobalTheory.T.centre_character_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:47:06.962133+00:00
 -- url     : https://prove2.me/theorems/202bf74d-20ad-52c3-95e4-4e67c47f4e5c

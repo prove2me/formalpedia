@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_6c.Thm_GlobalTheory_CompanionTheory_ThetaCoefND_setIntegral_pairH
 -- name    : GlobalTheory.CompanionTheory.ThetaCoefND.setIntegral_pairH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T05:47:54.858489+00:00
 -- url     : https://prove2.me/theorems/a56c2730-a125-53a2-aabf-181e8e3fa114

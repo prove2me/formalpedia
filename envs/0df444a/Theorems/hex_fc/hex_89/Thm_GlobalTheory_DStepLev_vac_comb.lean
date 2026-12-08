@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_89.Thm_GlobalTheory_DStepLev_vac_comb
 -- name    : GlobalTheory.DStepLev.vac_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:04:15.656115+00:00
 -- url     : https://prove2.me/theorems/fc89d686-63b7-5f0e-b9e2-066d4593eb90

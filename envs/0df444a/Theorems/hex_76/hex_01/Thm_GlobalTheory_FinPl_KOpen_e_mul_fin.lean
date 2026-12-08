@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_01.Thm_GlobalTheory_FinPl_KOpen_e_mul_fin
 -- name    : GlobalTheory.FinPl.KOpen.e_mul_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:58:55.94025+00:00
 -- url     : https://prove2.me/theorems/7601e204-dafd-5692-8bcb-a7faed8e2b84

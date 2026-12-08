@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_fa.Thm_GlobalTheory_DStepLev_integ_lev
 -- name    : GlobalTheory.DStepLev.integ_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:07:47.646431+00:00
 -- url     : https://prove2.me/theorems/15fa358a-1ed1-526b-bb0d-906ebabd6fa4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_65.Thm_GlobalTheory_ContrTheta_continuous_linkKappa
 -- name    : GlobalTheory.ContrTheta.continuous_linkKappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:05:46.905759+00:00
 -- url     : https://prove2.me/theorems/3f659246-c7a2-59c6-81ff-7ddfac49e8bc

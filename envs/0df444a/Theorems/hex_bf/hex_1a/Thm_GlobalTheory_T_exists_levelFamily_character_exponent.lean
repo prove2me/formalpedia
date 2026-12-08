@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1a.Thm_GlobalTheory_T_exists_levelFamily_character_exponent
 -- name    : GlobalTheory.T.exists_levelFamily_character_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:05:16.941187+00:00
 -- url     : https://prove2.me/theorems/bf1a6b53-b9ad-5d74-a8a6-dece982e9f24

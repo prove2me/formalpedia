@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_fe.Thm_GlobalTheory_LocM_Corr_natCorr
 -- name    : GlobalTheory.LocM.Corr.natCorr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:05:32.350609+00:00
 -- url     : https://prove2.me/theorems/91fe16ce-6b2f-550e-842c-f6ff7bfe47c8

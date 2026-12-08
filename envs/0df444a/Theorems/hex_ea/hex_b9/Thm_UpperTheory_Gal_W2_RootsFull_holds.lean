@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b9.Thm_UpperTheory_Gal_W2_RootsFull_holds
 -- name    : UpperTheory.Gal.W2.RootsFull_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:32:59.758627+00:00
 -- url     : https://prove2.me/theorems/eab98cc8-6c03-532b-8294-2b8e23c74625

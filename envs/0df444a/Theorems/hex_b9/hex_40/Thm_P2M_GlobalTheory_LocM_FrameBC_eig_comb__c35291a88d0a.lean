@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_40.Thm_P2M_GlobalTheory_LocM_FrameBC_eig_comb__c35291a88d0a
 -- name    : P2M_GlobalTheory_LocM_FrameBC_eig_comb__c35291a88d0a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:48:31.105126+00:00
 -- url     : https://prove2.me/theorems/b94003f1-e1c5-5ee2-b012-aad7684addd1

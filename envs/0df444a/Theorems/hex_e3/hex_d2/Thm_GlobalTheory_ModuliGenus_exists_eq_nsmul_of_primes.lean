@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d2.Thm_GlobalTheory_ModuliGenus_exists_eq_nsmul_of_primes
 -- name    : GlobalTheory.ModuliGenus.exists_eq_nsmul_of_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:04:20.538532+00:00
 -- url     : https://prove2.me/theorems/e3d22b3e-1262-5215-8792-da9cffd0e3ed

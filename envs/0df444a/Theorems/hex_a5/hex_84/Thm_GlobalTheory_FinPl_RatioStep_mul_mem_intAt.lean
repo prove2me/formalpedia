@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_84.Thm_GlobalTheory_FinPl_RatioStep_mul_mem_intAt
 -- name    : GlobalTheory.FinPl.RatioStep.mul_mem_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:04:13.917301+00:00
 -- url     : https://prove2.me/theorems/a584df06-f933-5d6f-9904-4ccb798ef8e6

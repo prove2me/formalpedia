@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_0a.Thm_Formalism_L2_Col_updn_prV_pullV
 -- name    : Formalism.L2.Col.updn_prV_pullV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:45:36.546932+00:00
 -- url     : https://prove2.me/theorems/110a278f-1fe2-50ad-a358-631fa317572a

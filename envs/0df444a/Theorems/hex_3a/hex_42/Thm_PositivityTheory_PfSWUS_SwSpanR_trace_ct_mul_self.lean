@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_42.Thm_PositivityTheory_PfSWUS_SwSpanR_trace_ct_mul_self
 -- name    : PositivityTheory.PfSWUS.SwSpanR.trace_ct_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:49:29.32548+00:00
 -- url     : https://prove2.me/theorems/3a42a68f-3018-573d-aa81-4ca54a0baf8c

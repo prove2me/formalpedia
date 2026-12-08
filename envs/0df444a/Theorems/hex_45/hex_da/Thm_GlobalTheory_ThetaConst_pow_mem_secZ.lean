@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_da.Thm_GlobalTheory_ThetaConst_pow_mem_secZ
 -- name    : GlobalTheory.ThetaConst.pow_mem_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:47:56.873506+00:00
 -- url     : https://prove2.me/theorems/45dac787-8c44-59ff-8315-e49885a86dd4

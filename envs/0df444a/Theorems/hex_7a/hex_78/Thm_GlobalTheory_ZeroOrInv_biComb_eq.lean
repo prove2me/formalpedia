@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_78.Thm_GlobalTheory_ZeroOrInv_biComb_eq
 -- name    : GlobalTheory.ZeroOrInv.biComb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:47:31.013684+00:00
 -- url     : https://prove2.me/theorems/7a78e1df-8892-594d-bc5b-acf772e90b7e

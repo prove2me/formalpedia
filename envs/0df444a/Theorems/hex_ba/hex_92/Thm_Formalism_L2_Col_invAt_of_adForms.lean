@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_92.Thm_Formalism_L2_Col_invAt_of_adForms
 -- name    : Formalism.L2.Col.invAt_of_adForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:48:47.414478+00:00
 -- url     : https://prove2.me/theorems/ba9212e9-6e3f-587d-8f74-c0ad2f676cf3

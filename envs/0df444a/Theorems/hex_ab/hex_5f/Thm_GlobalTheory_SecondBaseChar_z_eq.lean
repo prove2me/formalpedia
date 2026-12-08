@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_5f.Thm_GlobalTheory_SecondBaseChar_z_eq
 -- name    : GlobalTheory.SecondBaseChar.z_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:08:12.655083+00:00
 -- url     : https://prove2.me/theorems/ab5fb52a-8493-50c3-89c8-869a693b319a

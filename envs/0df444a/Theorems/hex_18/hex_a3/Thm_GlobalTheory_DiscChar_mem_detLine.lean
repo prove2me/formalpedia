@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a3.Thm_GlobalTheory_DiscChar_mem_detLine
 -- name    : GlobalTheory.DiscChar.mem_detLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:06:14.025922+00:00
 -- url     : https://prove2.me/theorems/18a3d3f2-0377-53c5-afb9-6c01680b55ae

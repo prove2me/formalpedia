@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_14.Thm_GlobalTheory_VReal_latVac_sum
 -- name    : GlobalTheory.VReal.latVac_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:29:36.125423+00:00
 -- url     : https://prove2.me/theorems/b614ed2b-6053-5005-81c7-7c8aee552862

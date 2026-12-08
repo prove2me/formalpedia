@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_98.Thm_GlobalTheory_CompanionTheory_MM_LowerRows_glue_inl
 -- name    : GlobalTheory.CompanionTheory.MM.LowerRows.glue_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:50:45.371961+00:00
 -- url     : https://prove2.me/theorems/ef981f8d-1d8b-5d1c-bf9c-4f9fd7f27acc

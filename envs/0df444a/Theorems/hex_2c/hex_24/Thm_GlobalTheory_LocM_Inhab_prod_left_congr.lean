@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_24.Thm_GlobalTheory_LocM_Inhab_prod_left_congr
 -- name    : GlobalTheory.LocM.Inhab.prod_left_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:07:04.64434+00:00
 -- url     : https://prove2.me/theorems/2c24a53b-315e-556b-bbb0-ae5579cd5412

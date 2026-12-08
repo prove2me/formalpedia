@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_dd.Thm_GlobalTheory_T_exists_algebraicInvariantForm_vacuum_splitPlace
 -- name    : GlobalTheory.T.exists_algebraicInvariantForm_vacuum_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:10:04.583335+00:00
 -- url     : https://prove2.me/theorems/19dd0498-70b6-5a99-a996-3ec312c85f41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_26.Thm_PositivityTheory_Rg_Rsw_L_LThBdd_bound_triv
 -- name    : PositivityTheory.Rg.Rsw.L.LThBdd.bound_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:18:37.607807+00:00
 -- url     : https://prove2.me/theorems/3826ae22-3c24-5d34-a818-d6bec938231d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_19.Thm_GlobalTheory_TorRef_exists_pt
 -- name    : GlobalTheory.TorRef.exists_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:46:03.772771+00:00
 -- url     : https://prove2.me/theorems/9e190aa4-a44d-5291-8f72-5c45017ef641

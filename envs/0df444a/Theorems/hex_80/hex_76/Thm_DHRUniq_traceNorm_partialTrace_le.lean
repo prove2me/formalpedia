@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_76.Thm_DHRUniq_traceNorm_partialTrace_le
 -- name    : DHRUniq.traceNorm_partialTrace_le
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:32:59.886896+00:00
 -- url     : https://prove2.me/theorems/80760da8-8884-43fe-ae24-59c730c2ce49

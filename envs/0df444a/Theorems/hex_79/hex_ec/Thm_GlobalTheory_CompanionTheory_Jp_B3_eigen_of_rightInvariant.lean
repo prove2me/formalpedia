@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ec.Thm_GlobalTheory_CompanionTheory_Jp_B3_eigen_of_rightInvariant
 -- name    : GlobalTheory.CompanionTheory.Jp.B3.eigen_of_rightInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:19:17.750528+00:00
 -- url     : https://prove2.me/theorems/79ec4d46-1e44-562a-8b75-b3d0d83ad09f

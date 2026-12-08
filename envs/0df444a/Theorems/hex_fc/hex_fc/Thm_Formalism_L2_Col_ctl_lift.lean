@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_fc.Thm_Formalism_L2_Col_ctl_lift
 -- name    : Formalism.L2.Col.ctl_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:45:37.062594+00:00
 -- url     : https://prove2.me/theorems/fcfc1bc6-a42c-517a-a9ca-28c8f1721828

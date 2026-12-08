@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_fa.Thm_GlobalTheory_T_rational_boundedInfinite_compactFinite_polyCount
 -- name    : GlobalTheory.T.rational_boundedInfinite_compactFinite_polyCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:51:37.307229+00:00
 -- url     : https://prove2.me/theorems/71fabf92-1ce7-52aa-8c32-eaf1069dd8f9

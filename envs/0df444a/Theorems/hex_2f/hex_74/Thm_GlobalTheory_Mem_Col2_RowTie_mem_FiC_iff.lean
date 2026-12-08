@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_74.Thm_GlobalTheory_Mem_Col2_RowTie_mem_FiC_iff
 -- name    : GlobalTheory.Mem.Col2.RowTie.mem_FiC_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:01:46.987714+00:00
 -- url     : https://prove2.me/theorems/2f746186-ae09-5199-93e2-e08059baa1f1

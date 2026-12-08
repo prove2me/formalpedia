@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_1c.Thm_GlobalTheory_T_frame_function_cm_value
 -- name    : GlobalTheory.T.frame_function_cm_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T18:40:20.970544+00:00
 -- url     : https://prove2.me/theorems/f01c7336-d78c-5818-9283-9e40b6957be8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_25.Thm_GlobalTheory_FlatBFLoc_flatBF_of_laws
 -- name    : GlobalTheory.FlatBFLoc.flatBF_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:37:51.740191+00:00
 -- url     : https://prove2.me/theorems/46254ac9-54e5-565a-9b33-89eb1f6a9208

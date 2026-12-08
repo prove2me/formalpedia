@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_6d.Thm_PositivityTheory_ThKCT_Ext_genSmall
 -- name    : PositivityTheory.ThKCT.Ext.genSmall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:04:19.072607+00:00
 -- url     : https://prove2.me/theorems/146d032c-e7dc-5d83-811a-a6a5cb184b70

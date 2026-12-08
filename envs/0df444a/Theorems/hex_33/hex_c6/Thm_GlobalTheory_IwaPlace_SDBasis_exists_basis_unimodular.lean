@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c6.Thm_GlobalTheory_IwaPlace_SDBasis_exists_basis_unimodular
 -- name    : GlobalTheory.IwaPlace.SDBasis.exists_basis_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:20:18.762341+00:00
 -- url     : https://prove2.me/theorems/33c6132d-7320-5b5f-826e-eda10a3cc0d9

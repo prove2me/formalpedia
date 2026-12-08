@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c2.Thm_GlobalTheory_T_adelicLift_mem_cuspForm_multiplicitySpace
 -- name    : GlobalTheory.T.adelicLift_mem_cuspForm_multiplicitySpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:41:15.936528+00:00
 -- url     : https://prove2.me/theorems/69c2f39b-ff52-529c-ac03-0a34e321c1a5

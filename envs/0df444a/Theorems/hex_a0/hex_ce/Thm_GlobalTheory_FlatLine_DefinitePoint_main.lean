@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ce.Thm_GlobalTheory_FlatLine_DefinitePoint_main
 -- name    : GlobalTheory.FlatLine.DefinitePoint.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:50:56.255856+00:00
 -- url     : https://prove2.me/theorems/a0ce6351-99f1-57c4-899a-9073b73652ad

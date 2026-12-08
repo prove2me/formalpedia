@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_9e.Thm_GlobalTheory_Unf_FlatForm_mixT_add
 -- name    : GlobalTheory.Unf.FlatForm.mixT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:16:29.782101+00:00
 -- url     : https://prove2.me/theorems/6b9e3c52-fce6-5391-aecd-3887983867b2

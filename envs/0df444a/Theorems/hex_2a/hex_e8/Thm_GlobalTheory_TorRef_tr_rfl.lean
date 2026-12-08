@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e8.Thm_GlobalTheory_TorRef_tr_rfl
 -- name    : GlobalTheory.TorRef.tr_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:48:04.521318+00:00
 -- url     : https://prove2.me/theorems/2ae84292-573c-5545-a332-2f0c0e6f9635

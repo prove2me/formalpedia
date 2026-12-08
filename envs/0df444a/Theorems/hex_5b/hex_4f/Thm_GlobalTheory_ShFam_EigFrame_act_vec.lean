@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4f.Thm_GlobalTheory_ShFam_EigFrame_act_vec
 -- name    : GlobalTheory.ShFam.EigFrame.act_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:50:55.478705+00:00
 -- url     : https://prove2.me/theorems/5b4f8596-6d50-5fe1-92ed-0b68786a0224

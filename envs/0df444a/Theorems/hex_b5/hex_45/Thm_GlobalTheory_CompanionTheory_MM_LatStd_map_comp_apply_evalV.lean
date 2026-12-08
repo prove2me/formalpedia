@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_45.Thm_GlobalTheory_CompanionTheory_MM_LatStd_map_comp_apply_evalV
 -- name    : GlobalTheory.CompanionTheory.MM.LatStd.map_comp_apply_evalV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:05:49.887002+00:00
 -- url     : https://prove2.me/theorems/b5450c2d-6bd3-5d59-9009-cacb7735c1e7

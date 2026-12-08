@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2a.Thm_GlobalTheory_SeeEval_postOn_eq_of_mem
 -- name    : GlobalTheory.SeeEval.postOn_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:09:22.40662+00:00
 -- url     : https://prove2.me/theorems/6d2a8964-20b9-5ff4-a50a-328eec7a7972

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_9c.Thm_GlobalTheory_ShFam_IsDivNorm_of_anRead
 -- name    : GlobalTheory.ShFam.IsDivNorm.of_anRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:13:19.056699+00:00
 -- url     : https://prove2.me/theorems/479c1075-61d1-55be-9c1b-a038753e4796

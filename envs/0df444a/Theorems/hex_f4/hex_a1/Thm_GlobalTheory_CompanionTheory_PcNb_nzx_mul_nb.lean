@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a1.Thm_GlobalTheory_CompanionTheory_PcNb_nzx_mul_nb
 -- name    : GlobalTheory.CompanionTheory.PcNb.nzx_mul_nb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:02:34.171673+00:00
 -- url     : https://prove2.me/theorems/f4a18879-6ce0-52dc-bdce-77333f421182

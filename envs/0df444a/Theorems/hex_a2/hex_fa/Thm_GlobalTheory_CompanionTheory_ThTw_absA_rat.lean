@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_fa.Thm_GlobalTheory_CompanionTheory_ThTw_absA_rat
 -- name    : GlobalTheory.CompanionTheory.ThTw.absA_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:11:35.178627+00:00
 -- url     : https://prove2.me/theorems/a2fa3299-581d-5b7d-9194-120eccc7fea2

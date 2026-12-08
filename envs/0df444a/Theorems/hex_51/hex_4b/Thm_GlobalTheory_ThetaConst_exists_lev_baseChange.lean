@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_4b.Thm_GlobalTheory_ThetaConst_exists_lev_baseChange
 -- name    : GlobalTheory.ThetaConst.exists_lev_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:14:54.193299+00:00
 -- url     : https://prove2.me/theorems/514b99d7-9035-542b-8e0d-81965744a9af

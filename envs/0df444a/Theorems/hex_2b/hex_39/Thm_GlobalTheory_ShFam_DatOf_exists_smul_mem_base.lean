@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_39.Thm_GlobalTheory_ShFam_DatOf_exists_smul_mem_base
 -- name    : GlobalTheory.ShFam.DatOf.exists_smul_mem_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:11:16.636583+00:00
 -- url     : https://prove2.me/theorems/2b39d148-badd-5b33-a2c0-8c265d4b6f38

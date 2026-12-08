@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_0e.Thm_GlobalTheory_StairFrame_perp_left
 -- name    : GlobalTheory.StairFrame.perp_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:10:31.308343+00:00
 -- url     : https://prove2.me/theorems/980ee719-fc40-5a7f-8888-d8a2ee6ba88b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_19.Thm_GlobalTheory_SphEis_unipRad_onZ
 -- name    : GlobalTheory.SphEis.unipRad_onZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:07:59.875485+00:00
 -- url     : https://prove2.me/theorems/de198ec0-b958-5c44-85ed-ddcaa3e25b3f

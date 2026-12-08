@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_82.Thm_GlobalTheory_T_heisenbergThetaMixedModelTarget_of_mixedModel
 -- name    : GlobalTheory.T.heisenbergThetaMixedModelTarget_of_mixedModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:57:42.086425+00:00
 -- url     : https://prove2.me/theorems/34822f67-e0b6-524f-a131-4cf47504077e

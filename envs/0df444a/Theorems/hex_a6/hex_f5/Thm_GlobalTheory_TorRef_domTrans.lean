@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f5.Thm_GlobalTheory_TorRef_domTrans
 -- name    : GlobalTheory.TorRef.domTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:16:11.976925+00:00
 -- url     : https://prove2.me/theorems/a6f5b62b-6732-525e-a23b-a230175d08a3

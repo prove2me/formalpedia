@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_cd.Thm_Formalism_L2_Col_dsigC_eq_dimVN
 -- name    : Formalism.L2.Col.dsigC_eq_dimVN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:30:22.974669+00:00
 -- url     : https://prove2.me/theorems/6bcd1279-7b64-5df8-84b2-38ed5fe6dce7

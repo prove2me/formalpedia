@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5e.Thm_Formalism_L2_KerInert_WeierstrassScaling_rescale_inv
 -- name    : Formalism.L2.KerInert.WeierstrassScaling.rescale_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:47:18.193836+00:00
 -- url     : https://prove2.me/theorems/355eb49c-8e7d-56cb-8580-159bacc4c707

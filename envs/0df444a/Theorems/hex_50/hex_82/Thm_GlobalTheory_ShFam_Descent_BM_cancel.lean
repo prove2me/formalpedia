@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_82.Thm_GlobalTheory_ShFam_Descent_BM_cancel
 -- name    : GlobalTheory.ShFam.Descent.BM.cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:50:18.090541+00:00
 -- url     : https://prove2.me/theorems/5082f395-5aac-5ebb-9265-0b0187385b54

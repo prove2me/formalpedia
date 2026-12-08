@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_fc.Thm_Formalism_L2_Col_hd_fam_coprime
 -- name    : Formalism.L2.Col.hd_fam_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:42:57.556142+00:00
 -- url     : https://prove2.me/theorems/04fc0059-e4fa-568e-a004-ae2d82ffbf2a

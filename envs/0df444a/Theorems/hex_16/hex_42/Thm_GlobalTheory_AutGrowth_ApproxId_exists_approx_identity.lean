@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_42.Thm_GlobalTheory_AutGrowth_ApproxId_exists_approx_identity
 -- name    : GlobalTheory.AutGrowth.ApproxId.exists_approx_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:10:02.965757+00:00
 -- url     : https://prove2.me/theorems/1642689e-0b04-501d-bd10-68aeac5c492f

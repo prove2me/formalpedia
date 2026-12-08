@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_77.Thm_QBehNSA_proposition_S3
 -- name    : QBehNSA.proposition_S3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:10:44.528769+00:00
 -- url     : https://prove2.me/theorems/86771417-06da-5dea-bc7a-a23a79bbe4ef

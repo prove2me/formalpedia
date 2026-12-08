@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_59.Thm_GlobalTheory_CompanionTheory_FJE_TransportInt_transport_int
 -- name    : GlobalTheory.CompanionTheory.FJE.TransportInt.transport_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:24:21.218889+00:00
 -- url     : https://prove2.me/theorems/ac5921e4-4197-574f-9423-32bbce7e886c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b0.Thm_Formalism_L2_Col_adOf_mem
 -- name    : Formalism.L2.Col.adOf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:44:41.212856+00:00
 -- url     : https://prove2.me/theorems/e4b06c4f-1641-54b6-932a-41063df255e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ae.Thm_GlobalTheory_Mem_SRe_evalOn_all
 -- name    : GlobalTheory.Mem.SRe.evalOn_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:22:10.858098+00:00
 -- url     : https://prove2.me/theorems/29ae3588-00c0-52e9-952e-596c8515124f

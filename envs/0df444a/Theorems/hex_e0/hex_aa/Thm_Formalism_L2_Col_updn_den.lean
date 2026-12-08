@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_aa.Thm_Formalism_L2_Col_updn_den
 -- name    : Formalism.L2.Col.updn_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:43:34.432073+00:00
 -- url     : https://prove2.me/theorems/e0aa1405-a315-5807-8329-bebc1174794a

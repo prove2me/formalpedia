@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_4d.Thm_GlobalTheory_Mem_Col2_TwUnit_exists_tw
 -- name    : GlobalTheory.Mem.Col2.TwUnit.exists_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:44:59.999188+00:00
 -- url     : https://prove2.me/theorems/374dd179-c946-5016-986a-a135108adc11

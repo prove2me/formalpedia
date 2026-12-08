@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_41.Thm_GlobalTheory_T_localFlatMapContraction_support_finitelyManyCells
 -- name    : GlobalTheory.T.localFlatMapContraction_support_finitelyManyCells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:29:44.55342+00:00
 -- url     : https://prove2.me/theorems/3a414129-92f1-577d-8e74-7e1aac6ee97b

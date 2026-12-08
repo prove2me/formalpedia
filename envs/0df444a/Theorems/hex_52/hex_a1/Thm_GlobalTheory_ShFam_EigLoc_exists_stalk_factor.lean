@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a1.Thm_GlobalTheory_ShFam_EigLoc_exists_stalk_factor
 -- name    : GlobalTheory.ShFam.EigLoc.exists_stalk_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:47:36.979779+00:00
 -- url     : https://prove2.me/theorems/52a176b3-9b3d-581a-98d5-d0651ce84903

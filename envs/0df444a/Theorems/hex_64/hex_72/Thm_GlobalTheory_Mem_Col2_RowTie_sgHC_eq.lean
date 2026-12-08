@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_72.Thm_GlobalTheory_Mem_Col2_RowTie_sgHC_eq
 -- name    : GlobalTheory.Mem.Col2.RowTie.sgHC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:04:41.386263+00:00
 -- url     : https://prove2.me/theorems/64727ba1-eef6-5dd0-94d8-898b332fd8c6

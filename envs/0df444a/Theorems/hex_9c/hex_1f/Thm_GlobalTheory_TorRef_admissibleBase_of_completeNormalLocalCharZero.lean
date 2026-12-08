@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1f.Thm_GlobalTheory_TorRef_admissibleBase_of_completeNormalLocalCharZero
 -- name    : GlobalTheory.TorRef.admissibleBase_of_completeNormalLocalCharZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:49:05.946323+00:00
 -- url     : https://prove2.me/theorems/9c1fd6ca-6ef3-5982-a9a8-d2b3cfd8ca2b

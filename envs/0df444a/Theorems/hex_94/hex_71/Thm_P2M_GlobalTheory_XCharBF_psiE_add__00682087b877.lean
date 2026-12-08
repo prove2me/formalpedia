@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_71.Thm_P2M_GlobalTheory_XCharBF_psiE_add__00682087b877
 -- name    : P2M_GlobalTheory_XCharBF_psiE_add__00682087b877
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:14:46.197803+00:00
 -- url     : https://prove2.me/theorems/94718fab-011e-5011-97db-776cac93d9e2

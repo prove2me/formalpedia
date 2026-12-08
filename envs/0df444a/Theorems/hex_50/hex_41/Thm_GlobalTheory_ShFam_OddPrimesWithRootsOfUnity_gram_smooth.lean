@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_41.Thm_GlobalTheory_ShFam_OddPrimesWithRootsOfUnity_gram_smooth
 -- name    : GlobalTheory.ShFam.OddPrimesWithRootsOfUnity.gram_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:48:57.674045+00:00
 -- url     : https://prove2.me/theorems/50410600-2e55-5e5b-965c-e56274bcfcf5

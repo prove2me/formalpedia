@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_71.Thm_GlobalTheory_ResLine_tsum_split_lattice
 -- name    : GlobalTheory.ResLine.tsum_split_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:12:05.306+00:00
 -- url     : https://prove2.me/theorems/ae71e277-e9e9-5050-ae59-b6d29a302e70

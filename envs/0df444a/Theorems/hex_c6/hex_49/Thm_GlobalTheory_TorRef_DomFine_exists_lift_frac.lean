@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_49.Thm_GlobalTheory_TorRef_DomFine_exists_lift_frac
 -- name    : GlobalTheory.TorRef.DomFine.exists_lift_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:16:25.307471+00:00
 -- url     : https://prove2.me/theorems/c649cad1-f73c-571f-8243-d5aebb1cb20e

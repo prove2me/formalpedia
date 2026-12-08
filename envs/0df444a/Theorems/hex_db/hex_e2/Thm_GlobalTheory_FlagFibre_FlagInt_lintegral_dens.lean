@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e2.Thm_GlobalTheory_FlagFibre_FlagInt_lintegral_dens
 -- name    : GlobalTheory.FlagFibre.FlagInt.lintegral_dens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:08:05.870474+00:00
 -- url     : https://prove2.me/theorems/dbe291e5-f1a7-53e6-93ce-39c5291718fc

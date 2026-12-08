@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_92.Thm_GlobalTheory_SpreadFromGeneric_maximalIdeal_stalk_eq_bot
 -- name    : GlobalTheory.SpreadFromGeneric.maximalIdeal_stalk_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:10:34.002163+00:00
 -- url     : https://prove2.me/theorems/8492151d-366d-58ef-9086-7d23699103a1

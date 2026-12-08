@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ca.Thm_Formalism_L2_Col_hd_red_ker
 -- name    : Formalism.L2.Col.hd_red_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:42:37.994584+00:00
 -- url     : https://prove2.me/theorems/07cab6ab-2c3a-5aa6-b21e-dba47183d15d

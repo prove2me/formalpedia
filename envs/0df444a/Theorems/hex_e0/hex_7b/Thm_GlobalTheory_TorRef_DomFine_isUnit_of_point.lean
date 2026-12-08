@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_7b.Thm_GlobalTheory_TorRef_DomFine_isUnit_of_point
 -- name    : GlobalTheory.TorRef.DomFine.isUnit_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:15:06.665915+00:00
 -- url     : https://prove2.me/theorems/e07b8c13-c484-5e3b-9a4e-58e72088e420

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_86.Thm_GlobalTheory_SplitIdeleModulus_absFin_idemAt
 -- name    : GlobalTheory.SplitIdeleModulus.absFin_idemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:09:32.136482+00:00
 -- url     : https://prove2.me/theorems/55866ee5-880a-5e80-9484-2623fd7560ee

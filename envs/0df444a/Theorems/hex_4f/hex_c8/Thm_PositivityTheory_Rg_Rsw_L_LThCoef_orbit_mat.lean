@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c8.Thm_PositivityTheory_Rg_Rsw_L_LThCoef_orbit_mat
 -- name    : PositivityTheory.Rg.Rsw.L.LThCoef.orbit_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:18:25.900611+00:00
 -- url     : https://prove2.me/theorems/4fc8ea19-f7e2-50ea-966a-5ea000db5eb8

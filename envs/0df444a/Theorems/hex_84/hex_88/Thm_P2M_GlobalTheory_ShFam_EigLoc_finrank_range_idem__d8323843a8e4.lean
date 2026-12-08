@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_88.Thm_P2M_GlobalTheory_ShFam_EigLoc_finrank_range_idem__d8323843a8e4
 -- name    : P2M_GlobalTheory_ShFam_EigLoc_finrank_range_idem__d8323843a8e4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:18:20.011261+00:00
 -- url     : https://prove2.me/theorems/8488cab6-aedc-589a-ab37-e48063977bc0

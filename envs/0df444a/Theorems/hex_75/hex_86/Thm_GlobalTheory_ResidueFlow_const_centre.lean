@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_86.Thm_GlobalTheory_ResidueFlow_const_centre
 -- name    : GlobalTheory.ResidueFlow.const_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:05:00.712675+00:00
 -- url     : https://prove2.me/theorems/7586e3f2-5874-55ee-90ae-bc4fc7400e3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5d.Thm_GlobalTheory_RegSch_CentreWeilComm_continuous_of_mem
 -- name    : GlobalTheory.RegSch.CentreWeilComm.continuous_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:38:33.242562+00:00
 -- url     : https://prove2.me/theorems/7d5d7793-2070-541e-a41f-6cfc12e792ef

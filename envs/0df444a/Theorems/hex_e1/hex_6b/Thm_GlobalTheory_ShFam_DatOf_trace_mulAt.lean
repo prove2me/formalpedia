@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_6b.Thm_GlobalTheory_ShFam_DatOf_trace_mulAt
 -- name    : GlobalTheory.ShFam.DatOf.trace_mulAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:06:40.610496+00:00
 -- url     : https://prove2.me/theorems/e16b517e-fb97-54c1-af86-4945a2869251

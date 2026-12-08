@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b1.Thm_GlobalTheory_StairFrame_emb_int
 -- name    : GlobalTheory.StairFrame.emb_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:09:45.747517+00:00
 -- url     : https://prove2.me/theorems/6eb1c577-d175-54f1-9492-aa70a7a268d4

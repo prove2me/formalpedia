@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_56.Thm_Formalism_L2_Col_roundEv_exists_emb_iff
 -- name    : Formalism.L2.Col.roundEv_exists_emb_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:39:15.93658+00:00
 -- url     : https://prove2.me/theorems/fc5650ff-ac75-59b3-b920-0bfd85fe7bcd

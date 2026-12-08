@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_9b.Thm_GlobalTheory_BotMatch_genP_subset
 -- name    : GlobalTheory.BotMatch.genP_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:49:48.832867+00:00
 -- url     : https://prove2.me/theorems/af9be41f-3bff-5ba6-abea-d13ba3c00344

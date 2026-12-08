@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_bd.Thm_GlobalTheory_T_laplacianPolynomialKernel_of_polynomial_laplacian
 -- name    : GlobalTheory.T.laplacianPolynomialKernel_of_polynomial_laplacian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:47:17.193731+00:00
 -- url     : https://prove2.me/theorems/44bd51b1-8b71-5e37-a7e4-1a924428eef6

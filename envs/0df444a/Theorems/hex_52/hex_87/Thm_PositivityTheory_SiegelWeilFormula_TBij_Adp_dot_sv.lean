@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_87.Thm_PositivityTheory_SiegelWeilFormula_TBij_Adp_dot_sv
 -- name    : PositivityTheory.SiegelWeilFormula.TBij.Adp.dot_sv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:48:37.293295+00:00
 -- url     : https://prove2.me/theorems/528726a6-79f2-5ca0-906e-51615a7c7ed1

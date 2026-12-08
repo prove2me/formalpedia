@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f7.Thm_PositivityTheory_ThKW_ParsevalPolarization_parseval_adelic_pair_fundamental
 -- name    : PositivityTheory.ThKW.ParsevalPolarization.parseval_adelic_pair_fundamental
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:27:58.666481+00:00
 -- url     : https://prove2.me/theorems/69f71b98-43ae-5e4d-ba6a-d7a10522ea1e

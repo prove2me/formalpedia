@@ -30853,7 +30853,7 @@
 {"parent": "Formalism.L2.clC_mono", "child": "Formalism_LocalRingCardinality_DataIdx", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.clC_mono", "child": "Formalism_LocalToGlobal_GaloisLevelStructure_TiedGal", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.clC_mono", "child": "Formalism_LocalToGlobal_NormalizedHeckeFactors_WittCoreInclusionMulVecMemLatticeCompletionAtPla", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.optimality", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.optimality", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsExtPairStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsTranslSum", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsExtPairStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsExtPair", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TransferSumProjectionsDegreeZero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LowDegreeComparisonIndependentOfChoiceStatement", "via": ["statement"]}
@@ -66395,14 +66395,14 @@
 {"parent": "GlobalTheory.SplitLinear.splitLinearModel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IdempotentMulCutSubOneEntry", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitLinear.splitLinearModel", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUnitaryGroupCharacterOfHeckeChar", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitLinear.splitLinearModel", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_SplitLinearModelNorm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitLinear.splitLinearModel", "child": "GlobalTheory.WeilVacMove.mt_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitLinear.splitLinearModel", "child": "GlobalTheory.WeilVacMove.mt_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitLinear.splitLinearModel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilRepThetaDatumHalfEqSmul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitLinear.splitLinearModel", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSplitSupportedUnitaryComponent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitLinear.splitLinearModel", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RelativeLatticeVolumeOfDetValuation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitLinear.splitLinearModel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_OmEqSumLattice", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitLinear.splitLinearModel", "child": "GlobalTheory.WeilVacMove.mt_one", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLinear.splitLinearModel", "child": "GlobalTheory.AdelicLatMove.mt_mul", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLinear.splitLinearModel", "child": "GlobalTheory.AdelicLatMove.mt_one", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitLinear.splitLinearModel", "child": "GlobalTheory.WeilVacMove.mt_one", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLinear.splitLinearModel", "child": "GlobalTheory.AdelicLatMove.mt_mul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLinear.splitLinearModel", "child": "GlobalTheory.AdelicLatMove.mt_one", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.FibQ.locU_int", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_AaF", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.FibQ.locU_int", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_MemSpanAaF", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.FibQ.locU_int", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_LocFacts", "via": ["solution", "statement"]}

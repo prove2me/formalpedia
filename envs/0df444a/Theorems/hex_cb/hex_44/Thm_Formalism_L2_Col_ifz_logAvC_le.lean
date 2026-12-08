@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_44.Thm_Formalism_L2_Col_ifz_logAvC_le
 -- name    : Formalism.L2.Col.ifz_logAvC_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:03:09.717601+00:00
 -- url     : https://prove2.me/theorems/cb44f022-a87b-5a93-9889-ff7fb4071f16

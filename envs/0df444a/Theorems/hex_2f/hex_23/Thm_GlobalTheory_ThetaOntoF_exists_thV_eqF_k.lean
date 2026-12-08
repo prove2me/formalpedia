@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_23.Thm_GlobalTheory_ThetaOntoF_exists_thV_eqF_k
 -- name    : GlobalTheory.ThetaOntoF.exists_thV_eqF_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:11:25.613246+00:00
 -- url     : https://prove2.me/theorems/2f23cdc4-5a68-5b2f-843b-921f6a7ab45a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_62.Thm_Formalism_L2_Col_hd_transport
 -- name    : Formalism.L2.Col.hd_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:45:29.936903+00:00
 -- url     : https://prove2.me/theorems/386287f7-ab22-51cf-8bdf-38d99040b301

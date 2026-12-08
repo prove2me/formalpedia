@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_7d.Thm_GlobalTheory_T_chainTwistPlaces_split_unramifiedQuotients
 -- name    : GlobalTheory.T.chainTwistPlaces_split_unramifiedQuotients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:07:30.22888+00:00
 -- url     : https://prove2.me/theorems/217d74ca-a10f-5aa8-9a22-0f37e90829a2

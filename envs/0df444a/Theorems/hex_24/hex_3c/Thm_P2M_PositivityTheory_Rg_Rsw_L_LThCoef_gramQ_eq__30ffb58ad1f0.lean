@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_3c.Thm_P2M_PositivityTheory_Rg_Rsw_L_LThCoef_gramQ_eq__30ffb58ad1f0
 -- name    : P2M_PositivityTheory_Rg_Rsw_L_LThCoef_gramQ_eq__30ffb58ad1f0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:16:05.107883+00:00
 -- url     : https://prove2.me/theorems/243c89d9-c821-59da-852f-174f44bd93b4

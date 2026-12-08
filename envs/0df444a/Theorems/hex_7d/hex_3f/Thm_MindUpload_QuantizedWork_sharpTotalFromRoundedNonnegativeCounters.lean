@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_3f.Thm_MindUpload_QuantizedWork_sharpTotalFromRoundedNonnegativeCounters
 -- name    : MindUpload.QuantizedWork.sharpTotalFromRoundedNonnegativeCounters
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-08T16:32:08.013594+00:00
 -- url     : https://prove2.me/theorems/7d3f05d8-d1c6-5fd9-92c5-b71bd7a4ec31

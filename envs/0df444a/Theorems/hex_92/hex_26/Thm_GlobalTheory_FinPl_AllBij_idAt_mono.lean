@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_26.Thm_GlobalTheory_FinPl_AllBij_idAt_mono
 -- name    : GlobalTheory.FinPl.AllBij.idAt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:50:55.568372+00:00
 -- url     : https://prove2.me/theorems/92263cac-9ce7-590d-9d6c-6c7ef501ac3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f1.Thm_GlobalTheory_SecondBaseChar_val_le_of_mem_one
 -- name    : GlobalTheory.SecondBaseChar.val_le_of_mem_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:07:54.114893+00:00
 -- url     : https://prove2.me/theorems/4ff18c9e-158c-541a-a272-f07159bc7f55

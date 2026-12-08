@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_27.Thm_GlobalTheory_CompanionTheory_ColSlice_integrable_slice
 -- name    : GlobalTheory.CompanionTheory.ColSlice.integrable_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:24:18.38368+00:00
 -- url     : https://prove2.me/theorems/1227a272-9370-52fc-b6ab-3d687521f55a

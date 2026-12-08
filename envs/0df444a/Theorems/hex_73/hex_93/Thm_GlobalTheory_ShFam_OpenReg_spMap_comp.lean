@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_93.Thm_GlobalTheory_ShFam_OpenReg_spMap_comp
 -- name    : GlobalTheory.ShFam.OpenReg.spMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:49:41.935579+00:00
 -- url     : https://prove2.me/theorems/7393e7a4-cf84-5f19-a172-1d6ca8b28b4c

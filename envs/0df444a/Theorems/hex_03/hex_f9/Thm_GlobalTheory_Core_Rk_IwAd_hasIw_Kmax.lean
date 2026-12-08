@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f9.Thm_GlobalTheory_Core_Rk_IwAd_hasIw_Kmax
 -- name    : GlobalTheory.Core.Rk.IwAd.hasIw_Kmax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:03:17.267783+00:00
 -- url     : https://prove2.me/theorems/03f98de3-42d9-5c27-816a-65cdf642225f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_39.Thm_GlobalTheory_UniOff_idem_incA
 -- name    : GlobalTheory.UniOff.idem_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:11:26.486043+00:00
 -- url     : https://prove2.me/theorems/71390814-c11f-51e8-bf88-fd9eea3fde82

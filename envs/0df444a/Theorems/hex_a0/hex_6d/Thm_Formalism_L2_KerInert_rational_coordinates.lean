@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_6d.Thm_Formalism_L2_KerInert_rational_coordinates
 -- name    : Formalism.L2.KerInert.rational_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:11:21.200489+00:00
 -- url     : https://prove2.me/theorems/a06d8008-c685-5943-8cd6-08b0464025cd

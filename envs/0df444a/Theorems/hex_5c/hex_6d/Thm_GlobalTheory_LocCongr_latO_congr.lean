@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6d.Thm_GlobalTheory_LocCongr_latO_congr
 -- name    : GlobalTheory.LocCongr.latO_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:00:03.403766+00:00
 -- url     : https://prove2.me/theorems/5c6dec12-73e9-5b8b-bfd3-b7884c3c7dfd

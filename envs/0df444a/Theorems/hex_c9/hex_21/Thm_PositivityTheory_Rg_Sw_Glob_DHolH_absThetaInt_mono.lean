@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_21.Thm_PositivityTheory_Rg_Sw_Glob_DHolH_absThetaInt_mono
 -- name    : PositivityTheory.Rg.Sw.Glob.DHolH.absThetaInt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:10:49.249098+00:00
 -- url     : https://prove2.me/theorems/c921c4e8-2686-5e10-b2d9-a934b66ef5f5

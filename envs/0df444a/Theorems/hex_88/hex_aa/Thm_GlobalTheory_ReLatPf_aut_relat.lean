@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_aa.Thm_GlobalTheory_ReLatPf_aut_relat
 -- name    : GlobalTheory.ReLatPf.aut_relat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:07:07.573211+00:00
 -- url     : https://prove2.me/theorems/88aa02f7-7984-5521-8472-3334a261752c

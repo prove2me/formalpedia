@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_72.Thm_GlobalTheory_LocM_Inhab_isOpenImmersion_generic
 -- name    : GlobalTheory.LocM.Inhab.isOpenImmersion_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:48:12.557796+00:00
 -- url     : https://prove2.me/theorems/d3723afc-2a4b-5739-817f-c3187b1b0d5e

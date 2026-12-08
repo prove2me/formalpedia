@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_98.Thm_PositivityTheory_Rg_Sw_Glob_DerOneBH_absTheta_eq
 -- name    : PositivityTheory.Rg.Sw.Glob.DerOneBH.absTheta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:17:39.427471+00:00
 -- url     : https://prove2.me/theorems/5a98170d-0d0b-5de4-80fd-c082d8c0a426

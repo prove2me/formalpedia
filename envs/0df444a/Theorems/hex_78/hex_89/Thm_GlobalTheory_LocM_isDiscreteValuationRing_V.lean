@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_89.Thm_GlobalTheory_LocM_isDiscreteValuationRing_V
 -- name    : GlobalTheory.LocM.isDiscreteValuationRing_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:48:59.338983+00:00
 -- url     : https://prove2.me/theorems/788929da-32aa-5b4e-8374-978ac8e9b0d7

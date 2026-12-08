@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ce.Thm_GlobalTheory_Mass_MaxFormula_localMassFactor_eq_of_mem_badPrimes
 -- name    : GlobalTheory.Mass.MaxFormula.localMassFactor_eq_of_mem_badPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:07:01.532503+00:00
 -- url     : https://prove2.me/theorems/14ce54bc-dc6e-5294-8f32-a2a796430dde

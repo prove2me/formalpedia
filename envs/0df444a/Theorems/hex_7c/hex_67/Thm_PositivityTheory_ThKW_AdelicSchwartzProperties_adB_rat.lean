@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_67.Thm_PositivityTheory_ThKW_AdelicSchwartzProperties_adB_rat
 -- name    : PositivityTheory.ThKW.AdelicSchwartzProperties.adB_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:47:34.158465+00:00
 -- url     : https://prove2.me/theorems/7c670a53-a558-50b1-81e7-48e005f66282

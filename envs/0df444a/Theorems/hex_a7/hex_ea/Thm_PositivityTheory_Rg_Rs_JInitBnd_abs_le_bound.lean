@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ea.Thm_PositivityTheory_Rg_Rs_JInitBnd_abs_le_bound
 -- name    : PositivityTheory.Rg.Rs.JInitBnd.abs_le_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:03:15.753788+00:00
 -- url     : https://prove2.me/theorems/a7eaea27-1ab7-5192-81c3-f4b6c10206a8

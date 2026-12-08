@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a0.Thm_GlobalTheory_MiTop_PairingL2_op_eq
 -- name    : GlobalTheory.MiTop.PairingL2.op_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:45:32.796285+00:00
 -- url     : https://prove2.me/theorems/65a01ec2-af1a-5b4c-acb7-cf1057a42ff3

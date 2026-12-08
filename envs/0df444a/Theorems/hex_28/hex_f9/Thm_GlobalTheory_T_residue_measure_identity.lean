@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f9.Thm_GlobalTheory_T_residue_measure_identity
 -- name    : GlobalTheory.T.residue_measure_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:29:49.222282+00:00
 -- url     : https://prove2.me/theorems/28f9b54f-807a-5b7b-bf33-954a02816096

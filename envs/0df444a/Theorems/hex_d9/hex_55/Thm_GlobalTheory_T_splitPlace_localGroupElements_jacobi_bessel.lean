@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_55.Thm_GlobalTheory_T_splitPlace_localGroupElements_jacobi_bessel
 -- name    : GlobalTheory.T.splitPlace_localGroupElements_jacobi_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:24:48.776751+00:00
 -- url     : https://prove2.me/theorems/d955f33d-6340-54c1-bca3-0cc05d01c393

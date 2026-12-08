@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_01.Thm_PositivityTheory_Rg_Sw_Glob_DHolH_leftInv_thS
 -- name    : PositivityTheory.Rg.Sw.Glob.DHolH.leftInv_thS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:15:37.814491+00:00
 -- url     : https://prove2.me/theorems/25017585-c55f-5428-9651-c88f95311d66

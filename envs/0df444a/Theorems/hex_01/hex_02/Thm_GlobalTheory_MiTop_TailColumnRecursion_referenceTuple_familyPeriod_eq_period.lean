@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_02.Thm_GlobalTheory_MiTop_TailColumnRecursion_referenceTuple_familyPeriod_eq_period
 -- name    : GlobalTheory.MiTop.TailColumnRecursion.referenceTuple_familyPeriod_eq_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:47:51.909983+00:00
 -- url     : https://prove2.me/theorems/0102aa22-6fea-570d-894c-882730676f1c

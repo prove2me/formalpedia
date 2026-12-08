@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f6.Thm_GlobalTheory_LineAdd_om_one_one
 -- name    : GlobalTheory.LineAdd.om_one_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:49:27.908047+00:00
 -- url     : https://prove2.me/theorems/3ef602f2-491b-575d-acbe-350b89665553

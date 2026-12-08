@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_3d.Thm_Formalism_L2_KerInert_WeierstrassScaling_subst_rescale_arg
 -- name    : Formalism.L2.KerInert.WeierstrassScaling.subst_rescale_arg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:47:03.075694+00:00
 -- url     : https://prove2.me/theorems/1d3dbf04-4d5a-5e6e-b28f-5ff81fc2069a

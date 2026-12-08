@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_33.Thm_GlobalTheory_SplitInt_mem_KO_of_moves
 -- name    : GlobalTheory.SplitInt.mem_KO_of_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:06:25.92941+00:00
 -- url     : https://prove2.me/theorems/db3385d6-4563-5079-9d05-39ea546895c6

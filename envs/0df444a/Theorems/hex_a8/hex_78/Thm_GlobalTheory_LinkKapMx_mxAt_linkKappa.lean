@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_78.Thm_GlobalTheory_LinkKapMx_mxAt_linkKappa
 -- name    : GlobalTheory.LinkKapMx.mxAt_linkKappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:09:45.578436+00:00
 -- url     : https://prove2.me/theorems/a8786425-bc19-51cd-8969-c3eabb2272a7

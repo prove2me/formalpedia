@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c8.Thm_GlobalTheory_T_rationalPairing_eq_columnPairing
 -- name    : GlobalTheory.T.rationalPairing_eq_columnPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:33:51.80374+00:00
 -- url     : https://prove2.me/theorems/4ec87981-a42f-50cb-ac0f-57098de83973

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_6d.Thm_GlobalTheory_T_weilRep_conj_sourceLine_eq_targetLine
 -- name    : GlobalTheory.T.weilRep_conj_sourceLine_eq_targetLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:52:17.526481+00:00
 -- url     : https://prove2.me/theorems/516dc31b-ab10-5f20-8c43-c4950b000483

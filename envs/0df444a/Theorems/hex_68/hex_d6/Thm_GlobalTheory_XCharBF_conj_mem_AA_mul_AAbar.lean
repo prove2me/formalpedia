@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d6.Thm_GlobalTheory_XCharBF_conj_mem_AA_mul_AAbar
 -- name    : GlobalTheory.XCharBF.conj_mem_AA_mul_AAbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:12:57.484018+00:00
 -- url     : https://prove2.me/theorems/68d6bafd-7350-5afc-83e8-3cbaeccded20

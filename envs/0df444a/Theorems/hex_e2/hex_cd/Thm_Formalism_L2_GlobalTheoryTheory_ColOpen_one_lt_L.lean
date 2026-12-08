@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_cd.Thm_Formalism_L2_GlobalTheoryTheory_ColOpen_one_lt_L
 -- name    : Formalism.L2.GlobalTheoryTheory.ColOpen.one_lt_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:58:41.934621+00:00
 -- url     : https://prove2.me/theorems/e2cd677e-2dcd-5e3d-9ad6-dc412b0a3f4b

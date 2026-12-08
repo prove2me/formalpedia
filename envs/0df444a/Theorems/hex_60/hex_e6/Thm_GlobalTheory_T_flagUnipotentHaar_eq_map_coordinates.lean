@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e6.Thm_GlobalTheory_T_flagUnipotentHaar_eq_map_coordinates
 -- name    : GlobalTheory.T.flagUnipotentHaar_eq_map_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:27:04.83171+00:00
 -- url     : https://prove2.me/theorems/60e64d38-03da-548c-be32-6ce34c16d731

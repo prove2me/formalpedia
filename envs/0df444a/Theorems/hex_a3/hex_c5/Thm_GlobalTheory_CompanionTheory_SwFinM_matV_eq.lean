@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c5.Thm_GlobalTheory_CompanionTheory_SwFinM_matV_eq
 -- name    : GlobalTheory.CompanionTheory.SwFinM.matV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:50:08.956592+00:00
 -- url     : https://prove2.me/theorems/a3c50250-1611-55c5-89f8-ed7925d15685

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_0e.Thm_AHU_Recurrence_theorem_2_1_closed_form
 -- name    : AHU.Recurrence.theorem_2_1_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:51:08.955797+00:00
 -- url     : https://prove2.me/theorems/490eb790-f001-5ca0-9fc7-bf2bbef52b20

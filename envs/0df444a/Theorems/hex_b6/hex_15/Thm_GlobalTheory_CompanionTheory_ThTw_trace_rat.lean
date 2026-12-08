@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_15.Thm_GlobalTheory_CompanionTheory_ThTw_trace_rat
 -- name    : GlobalTheory.CompanionTheory.ThTw.trace_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:08:39.092843+00:00
 -- url     : https://prove2.me/theorems/b615f5a2-2c8f-5a88-88f4-b93bb300e37b

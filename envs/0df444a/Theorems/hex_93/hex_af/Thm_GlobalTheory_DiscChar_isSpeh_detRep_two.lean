@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_af.Thm_GlobalTheory_DiscChar_isSpeh_detRep_two
 -- name    : GlobalTheory.DiscChar.isSpeh_detRep_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:07:03.925155+00:00
 -- url     : https://prove2.me/theorems/93af67de-1474-5aa1-aa38-ae27feff0291

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_33.Thm_VRPTWColGen92_Bound_vrptw_solution_lp_feasible
 -- name    : VRPTWColGen92.Bound.vrptw_solution_lp_feasible
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T06:37:52.234969+00:00
 -- url     : https://prove2.me/theorems/4f333d01-d63a-4879-8878-525cad5c68b5

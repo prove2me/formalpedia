@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_3f.Thm_GlobalTheory_GeoLevel_actLev_integral
 -- name    : GlobalTheory.GeoLevel.actLev_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:06:58.291882+00:00
 -- url     : https://prove2.me/theorems/8e3fed15-5c95-58ea-a5cf-fde9ce894052

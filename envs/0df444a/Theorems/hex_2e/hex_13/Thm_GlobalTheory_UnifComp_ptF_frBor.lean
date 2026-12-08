@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_13.Thm_GlobalTheory_UnifComp_ptF_frBor
 -- name    : GlobalTheory.UnifComp.ptF_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:49:30.319488+00:00
 -- url     : https://prove2.me/theorems/2e13b66d-5000-5d70-8a55-e37e29d94ca1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_79.Thm_GlobalTheory_InertGenusOne_datum_exists_lattice
 -- name    : GlobalTheory.InertGenusOne.datum_exists_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:10:12.161972+00:00
 -- url     : https://prove2.me/theorems/4079bbae-63fc-5801-8fa9-273f3a9b70c4

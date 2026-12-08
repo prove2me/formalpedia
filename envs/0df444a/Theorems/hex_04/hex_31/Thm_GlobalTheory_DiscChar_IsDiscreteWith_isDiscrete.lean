@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_31.Thm_GlobalTheory_DiscChar_IsDiscreteWith_isDiscrete
 -- name    : GlobalTheory.DiscChar.IsDiscreteWith.isDiscrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:44:42.53517+00:00
 -- url     : https://prove2.me/theorems/04314ff0-357a-5381-93be-de18cc3d2932

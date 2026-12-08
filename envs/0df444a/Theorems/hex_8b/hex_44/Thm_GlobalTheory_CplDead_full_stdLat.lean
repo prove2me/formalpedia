@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_44.Thm_GlobalTheory_CplDead_full_stdLat
 -- name    : GlobalTheory.CplDead.full_stdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:18:55.472487+00:00
 -- url     : https://prove2.me/theorems/8b444659-4c8e-5fa6-a997-34f466dfac07

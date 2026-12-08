@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_52.Thm_GlobalTheory_FinPl_KSplit_inK_iff_prod
 -- name    : GlobalTheory.FinPl.KSplit.inK_iff_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:58:33.074314+00:00
 -- url     : https://prove2.me/theorems/d052958f-b74d-5520-a9d9-8b9420df8b26

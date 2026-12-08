@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d5.Thm_GlobalTheory_T_schrodingerDeriv_relation_of_heisenbergDeriv
 -- name    : GlobalTheory.T.schrodingerDeriv_relation_of_heisenbergDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:12:35.617098+00:00
 -- url     : https://prove2.me/theorems/f1d57668-e104-59b6-928d-c9d8bb01ef4d

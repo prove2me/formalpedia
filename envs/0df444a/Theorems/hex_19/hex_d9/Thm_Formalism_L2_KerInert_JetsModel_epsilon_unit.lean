@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d9.Thm_Formalism_L2_KerInert_JetsModel_epsilon_unit
 -- name    : Formalism.L2.KerInert.JetsModel.epsilon_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:02:16.993481+00:00
 -- url     : https://prove2.me/theorems/19d95e64-fed7-5bd7-bf23-d3b91a5fcc78

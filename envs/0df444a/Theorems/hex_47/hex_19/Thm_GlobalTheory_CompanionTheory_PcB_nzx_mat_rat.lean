@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_19.Thm_GlobalTheory_CompanionTheory_PcB_nzx_mat_rat
 -- name    : GlobalTheory.CompanionTheory.PcB.nzx_mat_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:22:52.291496+00:00
 -- url     : https://prove2.me/theorems/47193ffa-074c-507b-a957-25f7c094238c

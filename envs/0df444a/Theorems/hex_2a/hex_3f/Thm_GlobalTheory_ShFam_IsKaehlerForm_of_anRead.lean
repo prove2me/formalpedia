@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_3f.Thm_GlobalTheory_ShFam_IsKaehlerForm_of_anRead
 -- name    : GlobalTheory.ShFam.IsKaehlerForm.of_anRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:08:57.762313+00:00
 -- url     : https://prove2.me/theorems/2a3f45d5-c148-50c4-b9b5-56598575a458

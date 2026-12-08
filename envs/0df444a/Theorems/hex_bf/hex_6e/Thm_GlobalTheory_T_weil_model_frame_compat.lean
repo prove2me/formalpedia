@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6e.Thm_GlobalTheory_T_weil_model_frame_compat
 -- name    : GlobalTheory.T.weil_model_frame_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:18:23.424985+00:00
 -- url     : https://prove2.me/theorems/bf6e0dfd-2a7a-5536-8501-6d879db445b7

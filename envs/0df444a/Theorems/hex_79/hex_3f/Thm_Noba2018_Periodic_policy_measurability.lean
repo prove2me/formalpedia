@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_3f.Thm_Noba2018_Periodic_policy_measurability
 -- name    : Noba2018.Periodic.policy_measurability
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:48:56.145899+00:00
 -- url     : https://prove2.me/theorems/793feeb7-179c-58d3-87f8-3fcff1e9e3ab

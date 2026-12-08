@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_8e.Thm_GlobalTheory_SpreadFromGeneric_isIso_stalkMap
 -- name    : GlobalTheory.SpreadFromGeneric.isIso_stalkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:09:43.815225+00:00
 -- url     : https://prove2.me/theorems/958e16c1-d822-5c86-8a53-ac7257a18313

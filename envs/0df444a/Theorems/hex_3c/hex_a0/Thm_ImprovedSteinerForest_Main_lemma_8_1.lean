@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a0.Thm_ImprovedSteinerForest_Main_lemma_8_1
 -- name    : ImprovedSteinerForest.Main.lemma_8_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T01:27:30.141926+00:00
 -- url     : https://prove2.me/theorems/3ca05d53-2cfa-4eea-b9d4-6bc2a2e2b63c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f2.Thm_GlobalTheory_Mem_Col2_TopCh_isPtOf_mul_J0
 -- name    : GlobalTheory.Mem.Col2.TopCh.isPtOf_mul_J0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T05:47:18.802857+00:00
 -- url     : https://prove2.me/theorems/1cf215ea-dca8-59e8-9293-3a7416024914

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_51.Thm_GlobalTheory_CompanionTheory_PureTwist_map_evalV_finPart
 -- name    : GlobalTheory.CompanionTheory.PureTwist.map_evalV_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:00:25.664911+00:00
 -- url     : https://prove2.me/theorems/19519c1a-4c97-50ab-848c-a33f43c95262

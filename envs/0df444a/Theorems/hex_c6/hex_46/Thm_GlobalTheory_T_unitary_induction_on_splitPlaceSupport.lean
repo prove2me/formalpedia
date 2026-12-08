@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_46.Thm_GlobalTheory_T_unitary_induction_on_splitPlaceSupport
 -- name    : GlobalTheory.T.unitary_induction_on_splitPlaceSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:46:26.46848+00:00
 -- url     : https://prove2.me/theorems/c646c278-d458-56f4-a9f1-710c2b94b180

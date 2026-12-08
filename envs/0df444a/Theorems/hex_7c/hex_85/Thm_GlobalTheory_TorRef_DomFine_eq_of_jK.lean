@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_85.Thm_GlobalTheory_TorRef_DomFine_eq_of_jK
 -- name    : GlobalTheory.TorRef.DomFine.eq_of_jK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:10:23.935519+00:00
 -- url     : https://prove2.me/theorems/7c856d35-1deb-5fbe-8d0d-f97262da1811

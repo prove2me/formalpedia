@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_8c.Thm_GlobalTheory_FinPl_SelfDualCompl_selfDual_latV
 -- name    : GlobalTheory.FinPl.SelfDualCompl.selfDual_latV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:57:19.161426+00:00
 -- url     : https://prove2.me/theorems/478cfa81-b7a4-5fe8-ae5b-973cf98dc216

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_16.Thm_GlobalTheory_SecondBaseChar_coef_mem
 -- name    : GlobalTheory.SecondBaseChar.coef_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:46:49.76221+00:00
 -- url     : https://prove2.me/theorems/62169bc8-ba54-53a2-8104-4b985a6a6ef8

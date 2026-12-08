@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_18.Thm_GlobalTheory_Mem_Col2_RowTie_natW_shW
 -- name    : GlobalTheory.Mem.Col2.RowTie.natW_shW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:44:22.298714+00:00
 -- url     : https://prove2.me/theorems/0118f56d-1f83-5ca4-b422-49ec828643f6

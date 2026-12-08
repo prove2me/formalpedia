@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_5a.Thm_GlobalTheory_CompanionTheory_MM_LowerRows_blockMatrix_map
 -- name    : GlobalTheory.CompanionTheory.MM.LowerRows.blockMatrix_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:04:02.870687+00:00
 -- url     : https://prove2.me/theorems/a75abb3b-d0da-53fc-88c6-bc40a0569d24

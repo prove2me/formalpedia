@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e8.Thm_GlobalTheory_DistRel_thURel_of_tie
 -- name    : GlobalTheory.DistRel.thURel_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:36:26.045606+00:00
 -- url     : https://prove2.me/theorems/8fe8d788-3620-597e-80fa-92ee4103666f

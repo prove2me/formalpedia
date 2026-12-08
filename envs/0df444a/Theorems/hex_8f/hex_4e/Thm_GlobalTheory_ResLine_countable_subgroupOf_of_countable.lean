@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_4e.Thm_GlobalTheory_ResLine_countable_subgroupOf_of_countable
 -- name    : GlobalTheory.ResLine.countable_subgroupOf_of_countable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:08:36.398119+00:00
 -- url     : https://prove2.me/theorems/8f4e09da-d2ec-51c5-9fb3-6f11c67e80a3

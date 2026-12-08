@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e3.Thm_GlobalTheory_KeyFourth_kch_mul
 -- name    : GlobalTheory.KeyFourth.kch_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:08:25.92894+00:00
 -- url     : https://prove2.me/theorems/a6e386a8-5e7d-5bf4-a430-0649d5930c9f

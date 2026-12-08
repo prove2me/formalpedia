@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_79.Thm_GlobalTheory_T_lattice_orthogonal_sum_line_at_split_place
 -- name    : GlobalTheory.T.lattice_orthogonal_sum_line_at_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:42:02.130473+00:00
 -- url     : https://prove2.me/theorems/f9795501-836a-5de8-91fb-7c418a365da6

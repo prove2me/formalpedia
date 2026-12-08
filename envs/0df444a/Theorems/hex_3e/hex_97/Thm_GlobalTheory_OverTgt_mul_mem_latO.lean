@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_97.Thm_GlobalTheory_OverTgt_mul_mem_latO
 -- name    : GlobalTheory.OverTgt.mul_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:04:42.527698+00:00
 -- url     : https://prove2.me/theorems/3e974573-b731-55cd-95b8-64e46bde4e9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_de.Thm_GlobalTheory_EisReduce_eisAtMinusRho_of_core
 -- name    : GlobalTheory.EisReduce.eisAtMinusRho_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:21:10.872943+00:00
 -- url     : https://prove2.me/theorems/b1de14b5-6ff0-5af6-9ecd-00acacfd877f

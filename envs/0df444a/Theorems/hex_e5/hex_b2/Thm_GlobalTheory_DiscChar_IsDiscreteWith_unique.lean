@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b2.Thm_GlobalTheory_DiscChar_IsDiscreteWith_unique
 -- name    : GlobalTheory.DiscChar.IsDiscreteWith.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:43:21.12648+00:00
 -- url     : https://prove2.me/theorems/e5b25493-a66b-5271-95a0-b3b547d0fde9

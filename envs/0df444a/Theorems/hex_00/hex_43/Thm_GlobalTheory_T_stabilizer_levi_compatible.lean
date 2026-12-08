@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_43.Thm_GlobalTheory_T_stabilizer_levi_compatible
 -- name    : GlobalTheory.T.stabilizer_levi_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:14:18.823476+00:00
 -- url     : https://prove2.me/theorems/00439a80-56e3-5f9a-8ccb-3dadf5d5a30f

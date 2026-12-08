@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_79.Thm_GlobalTheory_CovolIndep_lintegral_mul_eq_of_measurable
 -- name    : GlobalTheory.CovolIndep.lintegral_mul_eq_of_measurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:01:46.240574+00:00
 -- url     : https://prove2.me/theorems/547960f0-840e-52df-a41e-5cd61230ca54

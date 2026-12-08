@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_4a.Thm_GlobalTheory_CompanionTheory_PcB_sh_emb_levi
 -- name    : GlobalTheory.CompanionTheory.PcB.sh_emb_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:02:51.54314+00:00
 -- url     : https://prove2.me/theorems/034a560e-7214-5836-9059-4404280cbfdf

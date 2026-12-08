@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_4d.Thm_GlobalTheory_T_selfDual_image_adelicPoint_wittCore
 -- name    : GlobalTheory.T.selfDual_image_adelicPoint_wittCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:04:32.318999+00:00
 -- url     : https://prove2.me/theorems/da4da46d-01c5-5806-a14f-a863ba2c4ae6

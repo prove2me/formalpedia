@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_46.Thm_GlobalTheory_ThetaConst_tauValAt_self
 -- name    : GlobalTheory.ThetaConst.tauValAt_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:50:38.3627+00:00
 -- url     : https://prove2.me/theorems/4b460035-52a9-5d80-99ad-6f260b6c2b8b

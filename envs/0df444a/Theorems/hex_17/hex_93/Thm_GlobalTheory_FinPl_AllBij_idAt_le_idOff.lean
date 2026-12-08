@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_93.Thm_GlobalTheory_FinPl_AllBij_idAt_le_idOff
 -- name    : GlobalTheory.FinPl.AllBij.idAt_le_idOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:10:05.691131+00:00
 -- url     : https://prove2.me/theorems/17934c7d-b6ee-5b4d-9601-23ac2bed3b10

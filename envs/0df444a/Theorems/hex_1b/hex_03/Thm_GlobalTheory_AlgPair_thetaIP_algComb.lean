@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_03.Thm_GlobalTheory_AlgPair_thetaIP_algComb
 -- name    : GlobalTheory.AlgPair.thetaIP_algComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:05:34.420472+00:00
 -- url     : https://prove2.me/theorems/1b031ac5-3eca-5c67-b940-8885d70fc6b6

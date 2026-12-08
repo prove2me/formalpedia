@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_02.Thm_GlobalTheory_MixSupport_mixS_support_integral
 -- name    : GlobalTheory.MixSupport.mixS_support_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:06:34.034758+00:00
 -- url     : https://prove2.me/theorems/39021440-0037-5012-8b7a-81cc7ef5660f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_19.Thm_GlobalTheory_ShFam_OddPrimesWithRootsOfUnity_liesIn_genBd_iff
 -- name    : GlobalTheory.ShFam.OddPrimesWithRootsOfUnity.liesIn_genBd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:49:35.610173+00:00
 -- url     : https://prove2.me/theorems/01196e8d-4e2d-5199-bd99-e8bdef914833

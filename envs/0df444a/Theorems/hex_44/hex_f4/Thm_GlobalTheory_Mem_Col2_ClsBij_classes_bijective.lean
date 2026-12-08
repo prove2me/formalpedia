@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f4.Thm_GlobalTheory_Mem_Col2_ClsBij_classes_bijective
 -- name    : GlobalTheory.Mem.Col2.ClsBij.classes_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:04:21.147753+00:00
 -- url     : https://prove2.me/theorems/44f4f16f-1ca8-5e7a-b0b4-fbf448972b56

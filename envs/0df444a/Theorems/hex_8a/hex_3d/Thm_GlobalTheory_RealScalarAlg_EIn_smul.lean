@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_3d.Thm_GlobalTheory_RealScalarAlg_EIn_smul
 -- name    : GlobalTheory.RealScalarAlg.EIn.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:48:07.35382+00:00
 -- url     : https://prove2.me/theorems/8a3df1c3-f6c4-51b2-94f3-5f6edb4c250d

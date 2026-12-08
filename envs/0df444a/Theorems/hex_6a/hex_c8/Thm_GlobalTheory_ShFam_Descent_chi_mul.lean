@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c8.Thm_GlobalTheory_ShFam_Descent_chi_mul
 -- name    : GlobalTheory.ShFam.Descent.chi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:50:37.680603+00:00
 -- url     : https://prove2.me/theorems/6ac86c19-4c72-519f-bd76-38f214228f32

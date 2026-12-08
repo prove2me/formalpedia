@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_5e.Thm_GlobalTheory_FlagFibreInt_flagConst_pos
 -- name    : GlobalTheory.FlagFibreInt.flagConst_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:49:54.689244+00:00
 -- url     : https://prove2.me/theorems/6b5ef6d9-51b0-5dba-ad0c-4ae9f66e763a

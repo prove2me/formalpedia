@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_4a.Thm_GlobalTheory_ShFam_OddPrimesWithRootsOfUnity_gram_change
 -- name    : GlobalTheory.ShFam.OddPrimesWithRootsOfUnity.gram_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:46:52.998331+00:00
 -- url     : https://prove2.me/theorems/114a4e65-bc24-5d9a-9e5e-f5247b547321

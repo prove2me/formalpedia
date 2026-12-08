@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e6.Thm_GlobalTheory_CompanionTheory_ThTot_continuous_th_one
 -- name    : GlobalTheory.CompanionTheory.ThTot.continuous_th_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:02:10.299029+00:00
 -- url     : https://prove2.me/theorems/d0e616cf-0b3e-5c65-b91d-79b00d59130b

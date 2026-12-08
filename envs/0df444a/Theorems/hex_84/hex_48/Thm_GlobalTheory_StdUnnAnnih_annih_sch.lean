@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_48.Thm_GlobalTheory_StdUnnAnnih_annih_sch
 -- name    : GlobalTheory.StdUnnAnnih.annih_sch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:24:29.577487+00:00
 -- url     : https://prove2.me/theorems/84484503-7f41-5e18-9f98-3e49094188ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_07.Thm_Formalism_L2_Col_twApply_coord
 -- name    : Formalism.L2.Col.twApply_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:43:51.835143+00:00
 -- url     : https://prove2.me/theorems/9107c614-7d01-589d-aa74-ced1b31d2c52

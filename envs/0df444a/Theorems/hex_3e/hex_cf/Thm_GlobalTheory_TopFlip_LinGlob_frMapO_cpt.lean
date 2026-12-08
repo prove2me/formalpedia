@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_cf.Thm_GlobalTheory_TopFlip_LinGlob_frMapO_cpt
 -- name    : GlobalTheory.TopFlip.LinGlob.frMapO_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:51:47.662539+00:00
 -- url     : https://prove2.me/theorems/3ecf9da6-83b0-593b-a1a1-534f510adaf1

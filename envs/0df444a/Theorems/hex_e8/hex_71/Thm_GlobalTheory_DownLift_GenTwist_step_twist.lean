@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_71.Thm_GlobalTheory_DownLift_GenTwist_step_twist
 -- name    : GlobalTheory.DownLift.GenTwist.step_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:01:30.473512+00:00
 -- url     : https://prove2.me/theorems/e871e847-d10e-5fdb-b2a5-47cdc6e4ae29

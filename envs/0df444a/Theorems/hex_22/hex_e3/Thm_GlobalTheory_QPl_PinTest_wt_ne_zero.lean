@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e3.Thm_GlobalTheory_QPl_PinTest_wt_ne_zero
 -- name    : GlobalTheory.QPl.PinTest.wt_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:37:17.589601+00:00
 -- url     : https://prove2.me/theorems/22e38ff3-cd99-5714-94d5-4031a729c461

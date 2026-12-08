@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ce.Thm_GlobalTheory_SphEis_lintegral_conj_eq_const_mul
 -- name    : GlobalTheory.SphEis.lintegral_conj_eq_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:09:22.93801+00:00
 -- url     : https://prove2.me/theorems/6ece9ecf-d93a-58cf-857e-fe23a5d8bd57

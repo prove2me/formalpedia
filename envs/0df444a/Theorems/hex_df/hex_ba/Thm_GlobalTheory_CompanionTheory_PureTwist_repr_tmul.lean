@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ba.Thm_GlobalTheory_CompanionTheory_PureTwist_repr_tmul
 -- name    : GlobalTheory.CompanionTheory.PureTwist.repr_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:47:57.575486+00:00
 -- url     : https://prove2.me/theorems/dfba6d90-4ac9-51f3-bfb1-544162adca17

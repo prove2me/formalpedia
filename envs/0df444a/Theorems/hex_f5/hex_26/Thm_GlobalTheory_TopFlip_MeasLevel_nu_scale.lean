@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_26.Thm_GlobalTheory_TopFlip_MeasLevel_nu_scale
 -- name    : GlobalTheory.TopFlip.MeasLevel.nu_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:14:17.594142+00:00
 -- url     : https://prove2.me/theorems/f5263bca-5440-50be-bfae-3014a7c80eb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ab.Thm_Airr_9AJRYP_ym225_polar_angle_pythagorean_identity
 -- name    : Airr_9AJRYP.ym225_polar_angle_pythagorean_identity
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T11:05:26.972729+00:00
 -- url     : https://prove2.me/theorems/66ab394c-4524-5710-a90e-d5642e1ac95b

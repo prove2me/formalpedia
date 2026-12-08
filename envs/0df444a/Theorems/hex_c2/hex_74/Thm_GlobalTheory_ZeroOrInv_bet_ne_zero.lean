@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_74.Thm_GlobalTheory_ZeroOrInv_bet_ne_zero
 -- name    : GlobalTheory.ZeroOrInv.bet_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:09:51.611765+00:00
 -- url     : https://prove2.me/theorems/c274d4b6-9bf3-575c-8f40-314e7bda62ba

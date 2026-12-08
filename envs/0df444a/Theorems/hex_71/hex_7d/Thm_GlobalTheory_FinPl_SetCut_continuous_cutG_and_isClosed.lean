@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_7d.Thm_GlobalTheory_FinPl_SetCut_continuous_cutG_and_isClosed
 -- name    : GlobalTheory.FinPl.SetCut.continuous_cutG_and_isClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:59:27.477639+00:00
 -- url     : https://prove2.me/theorems/717dace6-c2b1-54dd-86c8-88c7b4ec463d

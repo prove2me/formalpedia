@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ba.Thm_GlobalTheory_LocM_Inhab_compactSpace_XF
 -- name    : GlobalTheory.LocM.Inhab.compactSpace_XF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:08:34.852686+00:00
 -- url     : https://prove2.me/theorems/efbaccc1-362c-5537-9333-45d1193d0900

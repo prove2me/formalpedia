@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_99.Thm_GlobalTheory_CompRat_fnAlgClosed_of_curveOver
 -- name    : GlobalTheory.CompRat.fnAlgClosed_of_curveOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:23:00.109455+00:00
 -- url     : https://prove2.me/theorems/51999c3a-400f-5697-9869-23bbf927d990

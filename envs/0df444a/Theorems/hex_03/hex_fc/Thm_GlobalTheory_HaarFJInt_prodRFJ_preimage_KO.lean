@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_fc.Thm_GlobalTheory_HaarFJInt_prodRFJ_preimage_KO
 -- name    : GlobalTheory.HaarFJInt.prodRFJ_preimage_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:01:57.351832+00:00
 -- url     : https://prove2.me/theorems/03fc89ab-a949-5f00-a2f7-a6f2bd14c8e7

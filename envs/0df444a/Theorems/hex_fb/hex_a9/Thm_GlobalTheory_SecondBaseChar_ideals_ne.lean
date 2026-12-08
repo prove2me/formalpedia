@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a9.Thm_GlobalTheory_SecondBaseChar_ideals_ne
 -- name    : GlobalTheory.SecondBaseChar.ideals_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:47:10.853597+00:00
 -- url     : https://prove2.me/theorems/fba93841-359f-5731-ac10-ecc0cbf82799

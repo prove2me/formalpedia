@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3d.Thm_ImprovedSteinerForest_Main_good_block_coefficients_finite
 -- name    : ImprovedSteinerForest.Main.good_block_coefficients_finite
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-03T01:31:05.089449+00:00
 -- url     : https://prove2.me/theorems/9d3d9ced-fb58-51ed-a409-c728cf611af8

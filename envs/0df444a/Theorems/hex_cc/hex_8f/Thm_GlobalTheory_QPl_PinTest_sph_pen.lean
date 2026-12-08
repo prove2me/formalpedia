@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8f.Thm_GlobalTheory_QPl_PinTest_sph_pen
 -- name    : GlobalTheory.QPl.PinTest.sph_pen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:35:55.626747+00:00
 -- url     : https://prove2.me/theorems/cc8fe3b0-50af-5b31-b26f-bd53b35e7652

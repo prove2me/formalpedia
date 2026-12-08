@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b5.Thm_GlobalTheory_PosOne_rescale_one_eq
 -- name    : GlobalTheory.PosOne.rescale_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:06:15.72404+00:00
 -- url     : https://prove2.me/theorems/3bb5d2a0-9cff-5825-9728-947cb5ad527a

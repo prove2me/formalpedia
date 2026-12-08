@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b1.Thm_GlobalTheory_CompanionTheory_MM_LatCO_isCO_std
 -- name    : GlobalTheory.CompanionTheory.MM.LatCO.isCO_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:00:55.861264+00:00
 -- url     : https://prove2.me/theorems/91b18372-8fc1-5385-8e04-0403d52a9eff

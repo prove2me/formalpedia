@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_4f.Thm_GlobalTheory_T_latticeCompletionAAScaled_eq_at_unitSplitPlaces
 -- name    : GlobalTheory.T.latticeCompletionAAScaled_eq_at_unitSplitPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:08:34.260146+00:00
 -- url     : https://prove2.me/theorems/024ffb5d-de1a-5491-89df-897d4d802e4b

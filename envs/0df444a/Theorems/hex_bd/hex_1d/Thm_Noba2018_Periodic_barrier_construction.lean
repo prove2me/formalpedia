@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_1d.Thm_Noba2018_Periodic_barrier_construction
 -- name    : Noba2018.Periodic.barrier_construction
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:41:44.793375+00:00
 -- url     : https://prove2.me/theorems/bd1d40e0-ef44-5f18-a109-9dff5beccaa8

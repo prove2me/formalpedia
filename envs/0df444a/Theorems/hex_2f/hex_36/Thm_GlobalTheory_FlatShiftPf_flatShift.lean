@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_36.Thm_GlobalTheory_FlatShiftPf_flatShift
 -- name    : GlobalTheory.FlatShiftPf.flatShift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:04:48.414559+00:00
 -- url     : https://prove2.me/theorems/2f363e7d-ff92-59c0-aac4-f7c8dd11b7fc

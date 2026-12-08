@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_49.Thm_GlobalTheory_CharsFromWeil_charUnram_of_weil
 -- name    : GlobalTheory.CharsFromWeil.charUnram_of_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:55:50.7111+00:00
 -- url     : https://prove2.me/theorems/9549116d-5601-5cc7-ac25-fdb5a0b5b69e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_cb.Thm_GlobalTheory_NormalBaseChange_normal_noetherian_tensor
 -- name    : GlobalTheory.NormalBaseChange.normal_noetherian_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:12:03.817533+00:00
 -- url     : https://prove2.me/theorems/cfcb808d-dec6-5862-a36b-ff608c71b73b

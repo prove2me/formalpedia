@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_47.Thm_GlobalTheory_Unf_FlatForm_continuous_upSum
 -- name    : GlobalTheory.Unf.FlatForm.continuous_upSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:15:47.093818+00:00
 -- url     : https://prove2.me/theorems/db471bf2-2f57-56e9-ac44-5d8aa315df84

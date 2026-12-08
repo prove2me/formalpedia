@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_1c.Thm_GlobalTheory_IdeleAA_ex_scale
 -- name    : GlobalTheory.IdeleAA.ex_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:05:01.549047+00:00
 -- url     : https://prove2.me/theorems/6c1cd101-a143-540d-8f12-d15929079566

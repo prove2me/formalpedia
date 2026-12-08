@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_70.Thm_GlobalTheory_LocM_Inhab_zeta_mem
 -- name    : GlobalTheory.LocM.Inhab.zeta_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:15:23.169714+00:00
 -- url     : https://prove2.me/theorems/8970d989-b6ee-5daf-b5d1-1ae86bd6721c

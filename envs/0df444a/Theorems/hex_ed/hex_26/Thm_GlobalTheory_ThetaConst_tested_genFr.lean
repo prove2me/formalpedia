@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_26.Thm_GlobalTheory_ThetaConst_tested_genFr
 -- name    : GlobalTheory.ThetaConst.tested_genFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:46:20.873987+00:00
 -- url     : https://prove2.me/theorems/ed26a6bd-2438-5dfe-90a0-967c5e5db362

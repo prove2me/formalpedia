@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_20.Thm_GlobalTheory_T_finiteIdeleModulus_conjLevelDet_eq_one
 -- name    : GlobalTheory.T.finiteIdeleModulus_conjLevelDet_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:59:42.477211+00:00
 -- url     : https://prove2.me/theorems/ef206ff8-7c0f-5c3a-8a0d-3f2d217e4f81

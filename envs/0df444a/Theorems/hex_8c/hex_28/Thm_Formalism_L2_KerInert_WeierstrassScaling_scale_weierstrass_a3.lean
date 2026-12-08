@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_28.Thm_Formalism_L2_KerInert_WeierstrassScaling_scale_weierstrass_a3
 -- name    : Formalism.L2.KerInert.WeierstrassScaling.scale_weierstrass_a3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:46:46.766928+00:00
 -- url     : https://prove2.me/theorems/8c28ae4c-4043-565a-b3ad-5b8b58629ada

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f7.Thm_GlobalTheory_CompanionTheory_ThTw_psi_halfTr_rat
 -- name    : GlobalTheory.CompanionTheory.ThTw.psi_halfTr_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:05:39.775669+00:00
 -- url     : https://prove2.me/theorems/48f74218-4543-56d4-98af-787ddb9eaf8d

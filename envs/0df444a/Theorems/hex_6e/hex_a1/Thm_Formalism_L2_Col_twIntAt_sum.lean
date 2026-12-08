@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a1.Thm_Formalism_L2_Col_twIntAt_sum
 -- name    : Formalism.L2.Col.twIntAt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:44:48.844326+00:00
 -- url     : https://prove2.me/theorems/6ea1adcd-7846-57fc-bf76-0af034727a3e

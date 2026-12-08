@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_fa.Thm_GlobalTheory_T_finiteUnitaryPoint_darboux_trivial_archimedean
 -- name    : GlobalTheory.T.finiteUnitaryPoint_darboux_trivial_archimedean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:49:30.703114+00:00
 -- url     : https://prove2.me/theorems/33fa95c1-3acf-55b8-8304-45bb27e59445

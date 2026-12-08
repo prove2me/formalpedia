@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_07.Thm_Formalism_MainNotions_TestSideWords_jointE_comm
 -- name    : Formalism.MainNotions.TestSideWords.jointE_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:44:04.519376+00:00
 -- url     : https://prove2.me/theorems/f107a0ec-5f55-57b1-851e-a3894e574102

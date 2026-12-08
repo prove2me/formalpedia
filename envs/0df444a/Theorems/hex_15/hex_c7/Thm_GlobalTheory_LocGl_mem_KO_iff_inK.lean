@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c7.Thm_GlobalTheory_LocGl_mem_KO_iff_inK
 -- name    : GlobalTheory.LocGl.mem_KO_iff_inK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:49:53.193579+00:00
 -- url     : https://prove2.me/theorems/15c7ebca-fca0-5652-817a-78043f554b18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_76.Thm_GlobalTheory_T_cusp_forms_finite_dimensional
 -- name    : GlobalTheory.T.cusp_forms_finite_dimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:15:31.999724+00:00
 -- url     : https://prove2.me/theorems/8276cfb5-c881-5e31-9c39-a3565cb625bc

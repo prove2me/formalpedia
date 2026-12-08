@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_21.Thm_Formalism_MainNotions_TestSideWords_lowDiv_phVar
 -- name    : Formalism.MainNotions.TestSideWords.lowDiv_phVar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:17:35.252191+00:00
 -- url     : https://prove2.me/theorems/42217ba2-62bb-5900-b9f6-f34ff46d92f0

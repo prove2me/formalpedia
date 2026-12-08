@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b1.Thm_GlobalTheory_Petersson_aesm_mul_conj
 -- name    : GlobalTheory.Petersson.aesm_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:45:55.281227+00:00
 -- url     : https://prove2.me/theorems/ddb1745a-f644-5869-b39d-f00c3cdf347d

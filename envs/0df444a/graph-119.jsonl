@@ -36032,9 +36032,9 @@
 {"parent": "GlobalTheory.T.thetaDividedByConstant_nonvanishing_fibres", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ThetaDividedByConstantNonvanishingFibres", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaDividedByConstant_nonvanishing_fibres", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaDividedByConstant_nonvanishing_fibres", "child": "Development_AbelianVarietyTheory_Statements_SemistableTorsion_UTorsSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.thetaDividedByConstant_nonvanishing_fibres", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["statement"]}
+{"parent": "GlobalTheory.T.thetaDividedByConstant_nonvanishing_fibres", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaDividedByConstant_nonvanishing_fibres", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.thetaDividedByConstant_nonvanishing_fibres", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.T.thetaDividedByConstant_nonvanishing_fibres", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameNorm.abs_fn_frBor_good", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_FnFGFnTrdeg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameNorm.abs_fn_frBor_good", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFramedPointBaseChangeAlgebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameNorm.abs_fn_frBor_good", "child": "Development_AbelianVarietyTheory_Definitions_RegularCharts_BaseNorm", "via": ["solution", "statement"]}

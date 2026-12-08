@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_02.Thm_GlobalTheory_HomExtNormal_pullMap_fst
 -- name    : GlobalTheory.HomExtNormal.pullMap_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:48:59.352199+00:00
 -- url     : https://prove2.me/theorems/da02bf56-eb0e-5890-9715-b5ac19855220

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f5.Thm_GlobalTheory_GLFin_Inhab_exists_isDirac
 -- name    : GlobalTheory.GLFin.Inhab.exists_isDirac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:44:59.641707+00:00
 -- url     : https://prove2.me/theorems/50f5209b-58ce-53b5-b3ea-748debe76426

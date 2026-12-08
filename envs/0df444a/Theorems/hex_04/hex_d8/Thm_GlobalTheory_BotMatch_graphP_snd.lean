@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d8.Thm_GlobalTheory_BotMatch_graphP_snd
 -- name    : GlobalTheory.BotMatch.graphP_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:59:25.382046+00:00
 -- url     : https://prove2.me/theorems/04d82f4f-96a4-53fd-ac6d-7bdb7a7c385b

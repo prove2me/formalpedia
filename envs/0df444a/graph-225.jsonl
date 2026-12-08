@@ -34859,17 +34859,17 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FockTotalOfEuclidean", "child": "GlobalTheory.SmGL.IsSmoothChar.comp", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FockTotalOfEuclidean", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FockTotalOfEuclidean", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["statement"]}
-{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam", "via": ["statement"]}
-{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumTransportSourceRationalIsometryStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_AdjointIsotropicDecomposition", "via": ["statement"]}
-{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilCompatibleOfSameSplittingCharacterStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MixedCoordinateOriginWeilRepTargetEquivariant", "via": ["statement"]}
-{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WittSourceMixedCoordHeisenbergRestrictionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WittDecompositionMixedCoordsRankZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["statement"]}
-{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["statement"]}
+{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumTransportSourceRationalIsometryStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_AdjointIsotropicDecomposition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilCompatibleOfSameSplittingCharacterStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MixedCoordinateOriginWeilRepTargetEquivariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WittSourceMixedCoordHeisenbergRestrictionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WittDecompositionMixedCoordsRankZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValueAtOrigin.mixS_zero_target", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LocalModelBoxProductOrthogonalSumTargetStatement", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LocalModelBoxProductOrthogonalSumTarget", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LocalModelBoxProductOrthogonalSumTargetStatement", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LocalModelBoxProductOrthogonalSumTargetStatement", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsCombAt", "via": ["statement"]}
@@ -53962,33 +53962,33 @@
 {"parent": "GlobalTheory.SfinHaar.isClosed_cond", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedVolumeStatements_LevelSubgroupProperties", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CutOff.tauM_isUnit", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothCutoffTranslateContDiff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CutOff.tauM_isUnit", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LastRowMulRowGLInv", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelInductionFromPairs", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaPairAnalyticHypothesesOfDiscreteSeries", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "GlobalTheory.CoverDS.UnitEquiv.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_GridMinimalGapEqChiGridGapGammaOne", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "GlobalTheory.QuadSymbol.NormIndex.Nm.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FirstOccurrenceRuleThetaChainStepBothDirections", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsThetaFunOOfThetaAt", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsRealDiscreteSeriesDataThetaProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsFockVacAtOfIsThetaAt", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ParRowZero", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "GlobalTheory.SignedHC.HeInterlace.flip", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LowerTowerLiftsVanishOfVanishOnFock", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVectorFrameChangeSameCartan", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PairThetaLiftFactorsThroughIntertwiner", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LowerTowerLiftsVanishOnFock", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "GlobalTheory.FockCompare.Rel.cart", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HasInfExpOfOrder", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "GlobalTheory.LocalQuad.HermClass.Congr.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaLiftsCuspidalOfLowerTowerLiftsVanish", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContragredientThetaParamsAddBlockArrow", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsNegatedSpaceDiscreteSeriesModelTransport", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "GlobalTheory.HeckeParts.CentralRel.symm", "via": ["statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelInductionFromPairs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaPairAnalyticHypothesesOfDiscreteSeries", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "GlobalTheory.CoverDS.UnitEquiv.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_GridMinimalGapEqChiGridGapGammaOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "GlobalTheory.QuadSymbol.NormIndex.Nm.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FirstOccurrenceRuleThetaChainStepBothDirections", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsThetaFunOOfThetaAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsRealDiscreteSeriesDataThetaProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsFockVacAtOfIsThetaAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ParRowZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "GlobalTheory.SignedHC.HeInterlace.flip", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LowerTowerLiftsVanishOfVanishOnFock", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVectorFrameChangeSameCartan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PairThetaLiftFactorsThroughIntertwiner", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LowerTowerLiftsVanishOnFock", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "GlobalTheory.FockCompare.Rel.cart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HasInfExpOfOrder", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "GlobalTheory.LocalQuad.HermClass.Congr.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaLiftsCuspidalOfLowerTowerLiftsVanish", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContragredientThetaParamsAddBlockArrow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsNegatedSpaceDiscreteSeriesModelTransport", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.lifts_neg", "child": "GlobalTheory.HeckeParts.CentralRel.symm", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsFundamentalDomainProdOfKernelImageStatement", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsFundamentalDomainProdOfKernelImageStatement", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_KerBF", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsFundamentalDomainProdOfKernelImageStatement", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsFundamentalDomainProdOfKernelImage", "via": ["statement"]}

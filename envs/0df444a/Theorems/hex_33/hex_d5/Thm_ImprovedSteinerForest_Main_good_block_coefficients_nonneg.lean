@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d5.Thm_ImprovedSteinerForest_Main_good_block_coefficients_nonneg
 -- name    : ImprovedSteinerForest.Main.good_block_coefficients_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-03T01:22:45.65663+00:00
 -- url     : https://prove2.me/theorems/33d52425-b734-5f2f-b040-c41423ba481a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_90.Thm_GlobalTheory_ShFam_OddPrimesWithRootsOfUnity_m_eq_zero_iff
 -- name    : GlobalTheory.ShFam.OddPrimesWithRootsOfUnity.m_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:13:06.161894+00:00
 -- url     : https://prove2.me/theorems/fa90fe6c-ee5b-5c75-a9ab-5c24ccbf08b4

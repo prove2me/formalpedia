@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d6.Thm_GlobalTheory_ThetaConst_tauExpr_scale
 -- name    : GlobalTheory.ThetaConst.tauExpr_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:09:27.266718+00:00
 -- url     : https://prove2.me/theorems/99d6ab76-be77-511d-99d5-91da00e41a22

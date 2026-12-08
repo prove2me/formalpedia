@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_fa.Thm_GlobalTheory_ShFam_DatOf_mulAt_comm
 -- name    : GlobalTheory.ShFam.DatOf.mulAt_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:08:57.580157+00:00
 -- url     : https://prove2.me/theorems/08fa6071-777f-5628-a40d-8dabb0c0ec0b

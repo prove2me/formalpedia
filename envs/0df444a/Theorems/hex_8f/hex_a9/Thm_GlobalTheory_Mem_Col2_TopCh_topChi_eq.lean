@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a9.Thm_GlobalTheory_Mem_Col2_TopCh_topChi_eq
 -- name    : GlobalTheory.Mem.Col2.TopCh.topChi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:05:14.019618+00:00
 -- url     : https://prove2.me/theorems/8fa9b028-b3f7-57b2-b746-5778bcd4568a
