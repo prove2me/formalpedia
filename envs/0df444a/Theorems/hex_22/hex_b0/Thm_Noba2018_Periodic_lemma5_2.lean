@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b0.Thm_Noba2018_Periodic_lemma5_2
 -- name    : Noba2018.Periodic.lemma5_2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:45:23.063152+00:00
 -- url     : https://prove2.me/theorems/22b02094-8030-59c1-9808-e08908a14241

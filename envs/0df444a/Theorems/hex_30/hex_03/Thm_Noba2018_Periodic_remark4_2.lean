@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_03.Thm_Noba2018_Periodic_remark4_2
 -- name    : Noba2018.Periodic.remark4_2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:44:58.973189+00:00
 -- url     : https://prove2.me/theorems/300365cf-0088-5ee1-a03e-02ab8cb922a3

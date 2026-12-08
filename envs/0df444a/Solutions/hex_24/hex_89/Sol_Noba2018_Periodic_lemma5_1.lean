@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Noba2018.Periodic.lemma5_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-08T17:48:31.951705+00:00
 -- url     : https://prove2.me/submissions/695fbf34-4671-43e7-95fa-5d323124f5b7
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_01.hex_96.Def_Noba2018_Periodic_Model
 import Theorems.hex_79.hex_3f.Thm_Noba2018_Periodic_policy_measurability

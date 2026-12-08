@@ -21740,7 +21740,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.datumCoef_eqv", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.datumCoef_eqv", "child": "Formalism.FourierDecayAlt.P.EtaleIntegralityFacts.DB.comp", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.datumCoef_eqv", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJABddSSn", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.proposition5_1", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.proposition5_1", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LFun.UnitaryDiv.good_of_mem", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_Cartan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LFun.UnitaryDiv.good_of_mem", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_FSatakeA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LFun.UnitaryDiv.good_of_mem", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HeckeVecMemFixed", "via": ["solution", "statement"]}
@@ -99849,7 +99849,7 @@
 {"parent": "Formalism.L2.Ker.TE.mulL_apply", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_ThetaLocalEquivalence_AtZeroCompProdX", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.TE.mulL_apply", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_ThDistC", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.TE.mulL_apply", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_BlockShape", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.lemma5_5", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.lemma5_5", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsComplexArcDatumCmFibreStatement", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsComplexArcDatumCmFibre", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsComplexArcDatumCmFibreStatement", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_PrimAn", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsComplexArcDatumCmFibreStatement", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_ModelsAt", "via": ["statement"]}

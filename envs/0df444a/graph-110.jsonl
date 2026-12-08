@@ -36272,7 +36272,7 @@
 {"parent": "GlobalTheory.ArcPts.WeightZero.basePt_comp", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ExistsZeroGt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcPts.WeightZero.basePt_comp", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_MemRangeCompIffOfIsClosedImmersion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcPts.WeightZero.basePt_comp", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_IdealPart", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.proposition6_1", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.proposition6_1", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.RealObj.InfCut.JacobianCoordinates.JL.SetCorrespondence.colEntry", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_JacExGoodOfN", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.RealObj.InfCut.JacobianCoordinates.JL.SetCorrespondence.colEntry", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_MulVecMapMem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.RealObj.InfCut.JacobianCoordinates.JL.SetCorrespondence.colEntry", "child": "Formalism_FormalDegreeBessel_FormalDegreeRatio_GBasic", "via": ["solution", "statement"]}

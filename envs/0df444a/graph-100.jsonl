@@ -65741,7 +65741,7 @@
 {"parent": "GlobalTheory.PullbackValuation.div_of_mulA", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdFam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PullbackValuation.div_of_mulA", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_LevelFrameOfLaws", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PullbackValuation.div_of_mulA", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_QuadraticAlgebraValuation", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.remark4_2", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.remark4_2", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.D.rt_ideal", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_Imports", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.D.rt_ideal", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_WittExactSequences_ObFacts", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.D.rt_ideal", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_WittExactSequences_DesTens", "via": ["solution", "statement"]}
@@ -96672,7 +96672,7 @@
 {"parent": "GlobalTheory.ThetaDescent.exists_theta_pulled", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RosVal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaDescent.exists_theta_pulled", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaDescent.exists_theta_pulled", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DvrLem", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.resolvent_uniform_limit", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.resolvent_uniform_limit", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameNorm.Existence.cabs_mul", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FnTrdegOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameNorm.Existence.cabs_mul", "child": "Formalism_LocalToGlobal_ProjectiveLattices_AxHSup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameNorm.Existence.cabs_mul", "child": "Development_AbelianVarietyTheory_Definitions_RegularCharts_BaseNorm", "via": ["solution", "statement"]}

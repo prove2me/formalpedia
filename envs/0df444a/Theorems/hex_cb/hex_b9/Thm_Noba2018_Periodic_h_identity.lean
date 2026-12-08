@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b9.Thm_Noba2018_Periodic_h_identity
 -- name    : Noba2018.Periodic.h_identity
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:44:25.230811+00:00
 -- url     : https://prove2.me/theorems/cbb96b35-c424-5b0a-871c-8c36a664edc5

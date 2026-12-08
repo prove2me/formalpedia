@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_5b.Thm_Noba2018_Periodic_verification_finite_horizon
 -- name    : Noba2018.Periodic.verification_finite_horizon
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:50:53.743164+00:00
 -- url     : https://prove2.me/theorems/e65bba84-0767-59df-bf1e-ad30db7a6cd2

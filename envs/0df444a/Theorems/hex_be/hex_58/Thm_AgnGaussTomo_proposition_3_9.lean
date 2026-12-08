@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_58.Thm_AgnGaussTomo_proposition_3_9
 -- name    : AgnGaussTomo.proposition_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T20:25:43.259191+00:00
 -- url     : https://prove2.me/theorems/be58353c-7680-4933-808c-96dc06f77012

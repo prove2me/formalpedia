@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a9.Thm_Noba2018_Periodic_optimality
 -- name    : Noba2018.Periodic.optimality
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:46:48.323151+00:00
 -- url     : https://prove2.me/theorems/afa90e1e-8920-5d09-a0a2-7311ca12fcef

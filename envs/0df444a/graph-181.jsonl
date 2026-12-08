@@ -61459,8 +61459,6 @@
 {"parent": "GlobalTheory.CompanionTheory.RealTh.integrable_mono_gE", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RealWeilThetaRealization", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RealTh.integrable_mono_gE", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_ImportsSideMore", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k1318", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "PIT.permanent_requires_superpolynomial_circuits_char_ne_2", "child": "PIT_Circuits", "via": ["statement"]}
-{"parent": "PIT.permanent_requires_superpolynomial_circuits_char_ne_2", "child": "PIT_Permanent", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SphTheta.char_eq_one", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SphericalSplitOfPointwise", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SphTheta.char_eq_one", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntInd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GcdGen.wdiv", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_ConductorExponents", "via": ["solution", "statement"]}

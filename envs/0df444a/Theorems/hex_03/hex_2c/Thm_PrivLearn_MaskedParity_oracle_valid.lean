@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2c.Thm_PrivLearn_MaskedParity_oracle_valid
 -- name    : PrivLearn.MaskedParity.oracle_valid
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T06:47:33.356159+00:00
 -- url     : https://prove2.me/theorems/032cd8f6-f1ed-4f49-b774-1c1908d9933a

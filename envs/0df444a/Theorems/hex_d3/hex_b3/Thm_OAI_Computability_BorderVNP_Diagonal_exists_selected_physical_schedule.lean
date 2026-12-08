@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b3.Thm_OAI_Computability_BorderVNP_Diagonal_exists_selected_physical_schedule
 -- name    : OAI.Computability.BorderVNP.Diagonal.exists_selected_physical_schedule
--- status  : Open
+-- status  : Proved
 -- author  : @plainreed
 -- created : 2026-12-08T17:38:10.018899+00:00
 -- url     : https://prove2.me/theorems/d3b37724-ad23-5b83-a640-22040940a6db

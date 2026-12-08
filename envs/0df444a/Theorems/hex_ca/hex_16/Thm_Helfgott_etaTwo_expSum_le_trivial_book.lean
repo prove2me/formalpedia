@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_16.Thm_Helfgott_etaTwo_expSum_le_trivial_book
 -- name    : Helfgott.etaTwo_expSum_le_trivial_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T16:14:49.625787+00:00
 -- url     : https://prove2.me/theorems/ca1653f3-5afa-5935-b2bb-edeacec17f5e

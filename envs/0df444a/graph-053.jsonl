@@ -50737,9 +50737,9 @@
 {"parent": "e7_finite_interval_exp_ibp", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["statement"]}
 {"parent": "e7_finite_interval_exp_ibp", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["statement"]}
 {"parent": "e7_finite_interval_exp_ibp", "child": "auto_M04_6e37b463_processPast", "via": ["statement"]}
-{"parent": "e7_finite_map_restrict_mass", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["statement"]}
-{"parent": "e7_finite_map_restrict_mass", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["statement"]}
-{"parent": "e7_finite_map_restrict_mass", "child": "auto_M04_6e37b463_processPast", "via": ["statement"]}
+{"parent": "e7_finite_map_restrict_mass", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["solution", "statement"]}
+{"parent": "e7_finite_map_restrict_mass", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["solution", "statement"]}
+{"parent": "e7_finite_map_restrict_mass", "child": "auto_M04_6e37b463_processPast", "via": ["solution", "statement"]}
 {"parent": "e7_finite_map_restrict_of_finite_source", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["statement"]}
 {"parent": "e7_finite_map_restrict_of_finite_source", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["statement"]}
 {"parent": "e7_finite_map_restrict_of_finite_source", "child": "auto_M04_6e37b463_processPast", "via": ["statement"]}

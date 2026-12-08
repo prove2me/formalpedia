@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_82.Thm_MindUpload_Distributed_recoverJobAssignment_iff_groupOutageCapacity
 -- name    : MindUpload.Distributed.recoverJobAssignment_iff_groupOutageCapacity
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-05T00:33:50.901382+00:00
 -- url     : https://prove2.me/theorems/d0827565-6cf3-5342-b621-ac4e0de11102

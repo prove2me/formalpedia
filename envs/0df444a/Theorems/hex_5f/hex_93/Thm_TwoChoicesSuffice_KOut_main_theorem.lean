@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_93.Thm_TwoChoicesSuffice_KOut_main_theorem
 -- name    : TwoChoicesSuffice.KOut.main_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:35:36.117434+00:00
 -- url     : https://prove2.me/theorems/5f93f0b4-bea9-471b-889e-4c147cba1833

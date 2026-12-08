@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ce.Thm_MindUploadResources_periodic_link_exact_carry
 -- name    : MindUploadResources.periodic_link_exact_carry
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-03T16:44:09.716986+00:00
 -- url     : https://prove2.me/theorems/d3ce8adc-ebbf-5d45-ab2a-3a4196defe42

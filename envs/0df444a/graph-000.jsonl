@@ -22423,38 +22423,38 @@
 {"parent": "AgnGaussTomo.Supplement.theorem_5_6", "child": "AgnGaussTomo_vacuum", "via": ["statement"]}
 {"parent": "AgnGaussTomo.Supplement.theorem_5_6", "child": "BosonicLearn_traceDist", "via": ["statement"]}
 {"parent": "AgnGaussTomo.Supplement.theorem_5_6", "child": "WildeQIT_Schumacher_tensorPow", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_2_7", "child": "AgnGaussTomo_opNorm", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_2_7", "child": "AgnGaussTomo_psi", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_2_7", "child": "AgnGaussTomo_vacuum", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_2_7", "child": "BosonicLearn_traceDist", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_2_8", "child": "AgnGaussTomo_IsWilliamson", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_2_8", "child": "AgnGaussTomo_grouped", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_2_8", "child": "AgnGaussTomo_opNorm", "via": ["statement"]}
+{"parent": "AgnGaussTomo.lemma_2_7", "child": "AgnGaussTomo_opNorm", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_2_7", "child": "AgnGaussTomo_psi", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_2_7", "child": "AgnGaussTomo_vacuum", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_2_7", "child": "BosonicLearn_traceDist", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_2_8", "child": "AgnGaussTomo_IsWilliamson", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_2_8", "child": "AgnGaussTomo_grouped", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_2_8", "child": "AgnGaussTomo_opNorm", "via": ["solution", "statement"]}
 {"parent": "AgnGaussTomo.lemma_2_8", "child": "QAlgorithms_Papers_Independent_Support50_P14", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_3_10", "child": "AgnGaussTomo_Kop", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_3_10", "child": "AgnGaussTomo_LowPhoton", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_3_11", "child": "AgnGaussTomo_psi", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_3_16", "child": "AgnGaussTomo_IsSeededProjective", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_3_16", "child": "AgnGaussTomo_Succeeds", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_3_16", "child": "AgnGaussTomo_fobj", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_3_7", "child": "AgnGaussTomo_IsWilliamson", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_3_7", "child": "AgnGaussTomo_frobNorm", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_3_7", "child": "AgnGaussTomo_grouped", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_3_7", "child": "AgnGaussTomo_opNorm", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_3_7", "child": "BosonicLearn_traceDist", "via": ["statement"]}
-{"parent": "AgnGaussTomo.lemma_3_7", "child": "OptGaussTomo_boseGauss", "via": ["statement"]}
+{"parent": "AgnGaussTomo.lemma_3_10", "child": "AgnGaussTomo_Kop", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_3_10", "child": "AgnGaussTomo_LowPhoton", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_3_11", "child": "AgnGaussTomo_psi", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_3_16", "child": "AgnGaussTomo_IsSeededProjective", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_3_16", "child": "AgnGaussTomo_Succeeds", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_3_16", "child": "AgnGaussTomo_fobj", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_3_7", "child": "AgnGaussTomo_IsWilliamson", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_3_7", "child": "AgnGaussTomo_frobNorm", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_3_7", "child": "AgnGaussTomo_grouped", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_3_7", "child": "AgnGaussTomo_opNorm", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_3_7", "child": "BosonicLearn_traceDist", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.lemma_3_7", "child": "OptGaussTomo_boseGauss", "via": ["solution", "statement"]}
 {"parent": "AgnGaussTomo.proposition_3_15", "child": "AgnGaussTomo_Succeeds", "via": ["statement"]}
 {"parent": "AgnGaussTomo.proposition_3_15", "child": "AgnGaussTomo_optG", "via": ["statement"]}
 {"parent": "AgnGaussTomo.proposition_3_15", "child": "AgnGaussTomo_vacuum", "via": ["statement"]}
 {"parent": "AgnGaussTomo.proposition_3_15", "child": "BosonicLearn_traceDist", "via": ["statement"]}
 {"parent": "AgnGaussTomo.proposition_3_15", "child": "OptGaussTomo_boseGauss", "via": ["statement"]}
-{"parent": "AgnGaussTomo.proposition_3_9", "child": "AgnGaussTomo_fobj", "via": ["statement"]}
-{"parent": "AgnGaussTomo.proposition_3_9", "child": "AgnGaussTomo_vacuum", "via": ["statement"]}
-{"parent": "AgnGaussTomo.proposition_3_9", "child": "BosonicLearn_traceDist", "via": ["statement"]}
-{"parent": "AgnGaussTomo.theorem_3_2", "child": "AgnGaussTomo_Succeeds", "via": ["statement"]}
-{"parent": "AgnGaussTomo.theorem_3_2", "child": "AgnGaussTomo_energy", "via": ["statement"]}
+{"parent": "AgnGaussTomo.proposition_3_9", "child": "AgnGaussTomo_fobj", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.proposition_3_9", "child": "AgnGaussTomo_vacuum", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.proposition_3_9", "child": "BosonicLearn_traceDist", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.theorem_3_2", "child": "AgnGaussTomo_Succeeds", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.theorem_3_2", "child": "AgnGaussTomo_energy", "via": ["solution", "statement"]}
 {"parent": "AgnGaussTomo.theorem_3_2", "child": "BosonicLearn_traceDist", "via": ["statement"]}
-{"parent": "AgnGaussTomo.theorem_3_2", "child": "OptGaussTomo_boseGauss", "via": ["statement"]}
+{"parent": "AgnGaussTomo.theorem_3_2", "child": "OptGaussTomo_boseGauss", "via": ["solution", "statement"]}
 {"parent": "AgnGaussTomo.theorem_3_4", "child": "AgnGaussTomo_IsGaussianPOVM", "via": ["statement"]}
 {"parent": "AgnGaussTomo.theorem_3_4", "child": "AgnGaussTomo_LL", "via": ["statement"]}
 {"parent": "AgnGaussTomo.theorem_3_4", "child": "AgnGaussTomo_Succeeds", "via": ["statement"]}

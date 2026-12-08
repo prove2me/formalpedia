@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_b9.Thm_TwoChoicesSuffice_KOut_lemma_16
 -- name    : TwoChoicesSuffice.KOut.lemma_16
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:38:19.308922+00:00
 -- url     : https://prove2.me/theorems/5fb9ce83-8c2a-4a6f-977f-f787066ea094

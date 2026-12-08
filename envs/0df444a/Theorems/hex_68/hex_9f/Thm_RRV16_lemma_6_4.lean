@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_9f.Thm_RRV16_lemma_6_4
 -- name    : RRV16.lemma_6_4
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-08T18:30:18.528929+00:00
 -- url     : https://prove2.me/theorems/689fe121-a6ad-5ebc-8114-a3a1cff36b6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_28.Thm_RRV16_theorem_6_5
 -- name    : RRV16.theorem_6_5
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-08T18:31:57.592068+00:00
 -- url     : https://prove2.me/theorems/05280968-4fe7-5dea-8f6e-abd4539017d7

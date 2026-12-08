@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f9.Thm_KedlayaUmans_FrobeniusLift_eta_properties
 -- name    : KedlayaUmans.FrobeniusLift.eta_properties
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:49:18.205035+00:00
 -- url     : https://prove2.me/theorems/62f96184-df38-4f6d-83ab-bae566405036

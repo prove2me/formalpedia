@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f7.Thm_TwoChoicesSuffice_KOut_lemma_15
 -- name    : TwoChoicesSuffice.KOut.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:38:37.189663+00:00
 -- url     : https://prove2.me/theorems/5af77b8e-f534-43e3-bfef-e09f7a79a297

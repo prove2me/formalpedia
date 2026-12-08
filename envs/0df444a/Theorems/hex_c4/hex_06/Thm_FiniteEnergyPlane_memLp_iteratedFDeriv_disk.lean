@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_06.Thm_FiniteEnergyPlane_memLp_iteratedFDeriv_disk
 -- name    : FiniteEnergyPlane.memLp_iteratedFDeriv_disk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-08T18:00:25.711488+00:00
 -- url     : https://prove2.me/theorems/c4062247-570f-541a-8be5-872281d55a38

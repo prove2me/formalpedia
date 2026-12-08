@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_47.Thm_MindUpload_StratifiedAudit_exactStratifiedAuditMode
 -- name    : MindUpload.StratifiedAudit.exactStratifiedAuditMode
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-06T18:49:20.599146+00:00
 -- url     : https://prove2.me/theorems/024732e2-138a-5b3d-97e7-314cd0c9cf0a

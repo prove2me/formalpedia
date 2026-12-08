@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_5d.Thm_MindUpload_ScaleTransfer_exactMonotoneResponseAtUnmeasuredScale
 -- name    : MindUpload.ScaleTransfer.exactMonotoneResponseAtUnmeasuredScale
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-06T04:37:47.903193+00:00
 -- url     : https://prove2.me/theorems/485d2bbd-4db2-5ec1-b1ea-ef2780f82815

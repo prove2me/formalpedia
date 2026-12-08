@@ -1897,8 +1897,8 @@
 {"parent": "NesterovRCD.Accelerated.ab_growth", "child": "NesterovRCD_HighProb_Basic", "via": ["statement"]}
 {"parent": "NesterovRCD.Accelerated.acdm_params", "child": "NesterovRCD_Accelerated_ACDM", "via": ["statement"]}
 {"parent": "NesterovRCD.Accelerated.acdm_params", "child": "NesterovRCD_HighProb_Basic", "via": ["statement"]}
-{"parent": "NesterovRCD.Accelerated.eq_5_2", "child": "NesterovRCD_Accelerated_ACDM", "via": ["statement"]}
-{"parent": "NesterovRCD.Accelerated.eq_5_2", "child": "NesterovRCD_HighProb_Basic", "via": ["statement"]}
+{"parent": "NesterovRCD.Accelerated.eq_5_2", "child": "NesterovRCD_Accelerated_ACDM", "via": ["solution", "statement"]}
+{"parent": "NesterovRCD.Accelerated.eq_5_2", "child": "NesterovRCD_HighProb_Basic", "via": ["solution", "statement"]}
 {"parent": "NesterovRCD.Accelerated.eq_5_4", "child": "NesterovRCD_Accelerated_ACDM", "via": ["statement"]}
 {"parent": "NesterovRCD.Accelerated.eq_5_4", "child": "NesterovRCD_HighProb_Basic", "via": ["statement"]}
 {"parent": "NesterovRCD.Accelerated.eq_5_5", "child": "NesterovRCD_Accelerated_ACDM", "via": ["statement"]}

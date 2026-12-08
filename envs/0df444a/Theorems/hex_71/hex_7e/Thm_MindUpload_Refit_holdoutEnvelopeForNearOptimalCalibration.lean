@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_7e.Thm_MindUpload_Refit_holdoutEnvelopeForNearOptimalCalibration
 -- name    : MindUpload.Refit.holdoutEnvelopeForNearOptimalCalibration
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-05T14:33:11.542342+00:00
 -- url     : https://prove2.me/theorems/717edd99-160b-595d-b38f-d0c8c8857f61

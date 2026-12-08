@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f9.Thm_DriftVarCtrl_FixedLB_lemma_22
 -- name    : DriftVarCtrl.FixedLB.lemma_22
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-19T04:23:09.062674+00:00
 -- url     : https://prove2.me/theorems/dbf937e0-02d7-4deb-b1a2-4f9a58f41fdf

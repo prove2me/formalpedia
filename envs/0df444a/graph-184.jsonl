@@ -95395,8 +95395,6 @@
 {"parent": "PositivityTheory.ThKEnd.Cusp.Key.transv", "child": "Development_WeilBound_CoreStatements_LocallyConstantCoinvariants_PfDict", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEnd.Cusp.Key.transv", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEnd.Cusp.Key.transv", "child": "Development_WeilBound_ThetaLifts_EigenvalueEndgame_TowerCodimensionTwo", "via": ["solution", "statement"]}
-{"parent": "PIT.determinant_polynomial_circuits", "child": "PIT_Circuits", "via": ["statement"]}
-{"parent": "PIT.determinant_polynomial_circuits", "child": "PIT_Permanent", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k0782", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.OpenOrbit.io_one_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsSelfDualCFrameLat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.OpenOrbit.io_one_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoublingOpenOrbitUnfoldsToAdelicIntegral", "via": ["solution", "statement"]}

@@ -8297,7 +8297,7 @@
 {"parent": "Formalism.L2.SG.Pf.inHHC_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_InHHClosed", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.inHHC_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_InHHLeaf", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k3561", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.scale_preliminaries", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.scale_preliminaries", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UniformisationBaseChangeStatement", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UniformisationBaseChange", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UniformisationBaseChangeStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ValCalc", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UniformisationBaseChangeStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf", "via": ["statement"]}
@@ -22357,7 +22357,7 @@
 {"parent": "GlobalTheory.AdelicScalar.two_le_absNorm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SummableAbsNormInvSq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdelicScalar.two_le_absNorm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExpNegLeNormTprodOneSubInv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdelicScalar.two_le_absNorm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToNatFloorLe", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.lemma3_1", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.lemma3_1", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBF.form_castIx", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_PictureMemLevelZeroClass", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBF.form_castIx", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FormZeroEqSlotPairingOfLe", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBF.form_castIx", "child": "Formalism.FourierDecayAlt.P.Mx2.form", "via": ["solution", "statement"]}
@@ -22550,7 +22550,7 @@
 {"parent": "GlobalTheory.SmoothCyclic.translate_mem", "child": "Formalism_LocalToGlobal_IndefiniteReal_ScalarOnPartsFull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SmoothCyclic.translate_mem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmoothVecLowKSub", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SmoothCyclic.translate_mem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousWordTranslate", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.lemma5_3", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.lemma5_3", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_PointFamiliesEqOfValuesLevelsUniversalFamilyStatement", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_PointFamiliesEqOfValuesLevelsUniversalFamily", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_PointFamiliesEqOfValuesLevelsUniversalFamilyStatement", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_IdealPart", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_PointFamiliesEqOfValuesLevelsUniversalFamilyStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HasArcDataIff", "via": ["statement"]}
@@ -36593,7 +36593,7 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsSummableMajorantLatticeSum", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SchwartzBruhatUniformSummableMajorant", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsSummableMajorantLatticeSum", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_SummableProdCoord", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsSummableMajorantLatticeSum", "child": "GroundTheory_AutomorphicForms_GL2_GJMatrixAdelic", "via": ["statement"]}
-{"parent": "Noba2018.Periodic.proposition4_1", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.proposition4_1", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k1070", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.dLR_rl", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJABddScalProof", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.dLR_rl", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJABddGen", "via": ["solution", "statement"]}
@@ -91625,7 +91625,7 @@
 {"parent": "Formalism.L2.SG.Pf.ptEntry_eq_pv", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_PairValPf", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.ptEntry_eq_pv", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_BruhatCellsKronecker_CellBru", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k1847", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.lemma4_1", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.lemma4_1", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NormOneUnit.locK_tame", "child": "P2M_GlobalTheory_CharVal_conjP_conjP__30e8d6e9d4f6", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NormOneUnit.locK_tame", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousOfCongSet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NormOneUnit.locK_tame", "child": "GlobalTheory.CharVal.valuation_conjP", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_26.Thm_FiniteEnergyPlane_norm_diskJet1_sobolevNorm
 -- name    : FiniteEnergyPlane.norm_diskJet1_sobolevNorm
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-08T17:59:28.654864+00:00
 -- url     : https://prove2.me/theorems/af26669a-ada9-518a-8c63-ec2f4b6ea1c3

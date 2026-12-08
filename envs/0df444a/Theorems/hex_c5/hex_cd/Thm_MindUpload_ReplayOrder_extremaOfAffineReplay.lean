@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_cd.Thm_MindUpload_ReplayOrder_extremaOfAffineReplay
 -- name    : MindUpload.ReplayOrder.extremaOfAffineReplay
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-07T02:37:26.305329+00:00
 -- url     : https://prove2.me/theorems/c5cdef8b-1617-5bca-978c-ca482f08486e

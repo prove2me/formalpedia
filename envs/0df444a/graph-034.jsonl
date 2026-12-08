@@ -91986,12 +91986,12 @@
 {"parent": "PPSLattice.corollary_4_30", "child": "PPSLattice_PPS_ModeInd", "via": ["statement"]}
 {"parent": "PPSLattice.corollary_4_30", "child": "PPSLattice_PPS_PayloadHiding", "via": ["statement"]}
 {"parent": "PPSLattice.corollary_4_30", "child": "PPSLattice_PPS_PkUniform", "via": ["statement"]}
-{"parent": "PPSLattice.fig_compiler_size_polynomial", "child": "PPSLattice_FigCompilerValid", "via": ["statement"]}
-{"parent": "PPSLattice.fig_dynamic_part_compiler", "child": "PPSLattice_FigParts", "via": ["statement"]}
-{"parent": "PPSLattice.fig_part_compiler_join", "child": "PPSLattice_FigParts", "via": ["statement"]}
+{"parent": "PPSLattice.fig_compiler_size_polynomial", "child": "PPSLattice_FigCompilerValid", "via": ["solution", "statement"]}
+{"parent": "PPSLattice.fig_dynamic_part_compiler", "child": "PPSLattice_FigParts", "via": ["solution", "statement"]}
+{"parent": "PPSLattice.fig_part_compiler_join", "child": "PPSLattice_FigParts", "via": ["solution", "statement"]}
 {"parent": "PPSLattice.fig_static_part_compiler", "child": "PPSLattice_FigParts", "via": ["statement"]}
-{"parent": "PPSLattice.homomorphic_evaluation", "child": "PPSLattice_HomEval_Efficient", "via": ["statement"]}
-{"parent": "PPSLattice.homomorphic_evaluation", "child": "PPSLattice_HomEval_Valid", "via": ["statement"]}
+{"parent": "PPSLattice.homomorphic_evaluation", "child": "PPSLattice_HomEval_Efficient", "via": ["solution", "statement"]}
+{"parent": "PPSLattice.homomorphic_evaluation", "child": "PPSLattice_HomEval_Valid", "via": ["solution", "statement"]}
 {"parent": "PPSLattice.lemma_3_2", "child": "PPSLattice_dGauss", "via": ["statement"]}
 {"parent": "PPSLattice.lemma_3_3", "child": "NoisyOWMPC_Negligible", "via": ["solution", "statement"]}
 {"parent": "PPSLattice.lemma_3_3", "child": "PPSLattice_SD", "via": ["solution", "statement"]}

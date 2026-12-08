@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_25.Thm_MindUpload_RetentionCrossing_delayedRetentionGapScaling
 -- name    : MindUpload.RetentionCrossing.delayedRetentionGapScaling
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-08T01:10:56.633543+00:00
 -- url     : https://prove2.me/theorems/d825e1c4-6733-5782-bab2-5dba5ea040c2

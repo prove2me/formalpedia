@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for TwoChoicesSuffice.KOut.main_theorem
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @diandian
 -- created : 2026-12-08T14:06:20.207287+00:00
 -- url     : https://prove2.me/submissions/ee30809b-4f73-401e-b734-2559ebf5f6a6
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_64.hex_d3.Def_TwoChoicesSuffice_KOut_Sampling

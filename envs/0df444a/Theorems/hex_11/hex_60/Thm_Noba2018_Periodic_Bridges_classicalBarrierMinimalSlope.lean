@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_60.Thm_Noba2018_Periodic_Bridges_classicalBarrierMinimalSlope
 -- name    : Noba2018.Periodic.Bridges.classicalBarrierMinimalSlope
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T19:45:43.215987+00:00
 -- url     : https://prove2.me/theorems/1160887b-4dcf-5823-86dd-51416f81cfdf

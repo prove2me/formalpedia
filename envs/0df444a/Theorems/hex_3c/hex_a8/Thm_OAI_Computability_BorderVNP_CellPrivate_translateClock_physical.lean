@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a8.Thm_OAI_Computability_BorderVNP_CellPrivate_translateClock_physical
 -- name    : OAI.Computability.BorderVNP.CellPrivate.translateClock_physical
--- status  : Open
+-- status  : Proved
 -- author  : @plainreed
 -- created : 2026-12-08T17:01:28.956593+00:00
 -- url     : https://prove2.me/theorems/3ca8d667-2fb7-5577-8a6d-38d28d690a37

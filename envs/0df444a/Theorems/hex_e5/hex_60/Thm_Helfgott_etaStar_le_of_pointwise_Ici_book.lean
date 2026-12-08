@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_60.Thm_Helfgott_etaStar_le_of_pointwise_Ici_book
 -- name    : Helfgott.etaStar_le_of_pointwise_Ici_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T16:20:12.167477+00:00
 -- url     : https://prove2.me/theorems/e56029d1-2f87-574b-801c-46eba104323c

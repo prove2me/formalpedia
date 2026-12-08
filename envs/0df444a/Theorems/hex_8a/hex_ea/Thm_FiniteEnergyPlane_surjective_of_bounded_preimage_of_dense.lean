@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ea.Thm_FiniteEnergyPlane_surjective_of_bounded_preimage_of_dense
 -- name    : FiniteEnergyPlane.surjective_of_bounded_preimage_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-08T17:58:23.172744+00:00
 -- url     : https://prove2.me/theorems/8aea6a7c-a804-5a5f-b9f1-2e47979128f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_90.Thm_Noba2018_Periodic_Bridges_exponentialSquareTail
 -- name    : Noba2018.Periodic.Bridges.exponentialSquareTail
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T18:53:30.192241+00:00
 -- url     : https://prove2.me/theorems/6f907ed5-307d-55fb-b8c4-21be903511fd

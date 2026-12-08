@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_00.Thm_MindUpload_BurstRobust_robustBinaryIdentificationAfterBurst
 -- name    : MindUpload.BurstRobust.robustBinaryIdentificationAfterBurst
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-08T04:41:50.270256+00:00
 -- url     : https://prove2.me/theorems/0e0090f0-0f75-5ad8-a14b-3e908c189abb

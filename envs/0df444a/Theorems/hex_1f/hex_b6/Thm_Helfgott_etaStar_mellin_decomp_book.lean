@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b6.Thm_Helfgott_etaStar_mellin_decomp_book
 -- name    : Helfgott.etaStar_mellin_decomp_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T16:14:47.649495+00:00
 -- url     : https://prove2.me/theorems/1fb65fa2-c489-5b06-bbe8-e35776afe998

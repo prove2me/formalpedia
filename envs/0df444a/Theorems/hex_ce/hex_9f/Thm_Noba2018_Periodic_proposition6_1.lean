@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9f.Thm_Noba2018_Periodic_proposition6_1
 -- name    : Noba2018.Periodic.proposition6_1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:47:26.972087+00:00
 -- url     : https://prove2.me/theorems/ce9f622e-2686-5163-bee4-0b1acabca790

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e4.Thm_OAI_Computability_BorderVNP_Diagonal_exists_machineBudget_with_private
 -- name    : OAI.Computability.BorderVNP.Diagonal.exists_machineBudget_with_private
--- status  : Open
+-- status  : Proved
 -- author  : @plainreed
 -- created : 2026-12-08T17:01:47.546035+00:00
 -- url     : https://prove2.me/theorems/21e44612-648b-5ed2-acf4-82e67977eaa7

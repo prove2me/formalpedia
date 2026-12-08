@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_d1.Thm_FiniteEnergyPlane_Lp_ae_eq_of_tendsto_of_ae_tendsto
 -- name    : FiniteEnergyPlane.Lp_ae_eq_of_tendsto_of_ae_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-08T18:00:03.935216+00:00
 -- url     : https://prove2.me/theorems/3fd13335-b012-5fc6-982e-9e4969fd7feb

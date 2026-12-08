@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_8c.Thm_PPSLattice_fig_dynamic_part_compiler
 -- name    : PPSLattice.fig_dynamic_part_compiler
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:41:32.689596+00:00
 -- url     : https://prove2.me/theorems/ce8c8398-2d54-4d67-bb3b-4b1677e0069b

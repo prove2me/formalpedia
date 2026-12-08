@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c4.Thm_Noba2018_Periodic_Bridges_exponentialSquareModulus
 -- name    : Noba2018.Periodic.Bridges.exponentialSquareModulus
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T18:53:55.773196+00:00
 -- url     : https://prove2.me/theorems/bbc4d6e7-8ad6-5f0e-b4fa-e20efb07d0b5

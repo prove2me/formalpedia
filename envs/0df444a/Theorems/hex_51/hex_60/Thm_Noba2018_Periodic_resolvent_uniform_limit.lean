@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_60.Thm_Noba2018_Periodic_resolvent_uniform_limit
 -- name    : Noba2018.Periodic.resolvent_uniform_limit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:51:14.108059+00:00
 -- url     : https://prove2.me/theorems/5160c8aa-2aeb-553a-9d41-bb4e9d742103

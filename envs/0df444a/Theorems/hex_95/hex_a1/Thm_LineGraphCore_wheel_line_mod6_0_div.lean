@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a1.Thm_LineGraphCore_wheel_line_mod6_0_div
 -- name    : LineGraphCore.wheel_line_mod6_0_div
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T19:38:55.528586+00:00
 -- url     : https://prove2.me/theorems/95a1adce-f592-58ed-84de-20f05ae3f82b

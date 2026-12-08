@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_62.Thm_FiniteEnergyPlane_contDiffAt_chartDbarPoint
 -- name    : FiniteEnergyPlane.contDiffAt_chartDbarPoint
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-08T18:00:21.300984+00:00
 -- url     : https://prove2.me/theorems/2f62bbcf-cd2c-56ab-8353-512c30a5632c

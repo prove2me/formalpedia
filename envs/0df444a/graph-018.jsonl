@@ -55554,8 +55554,8 @@
 {"parent": "KedlayaUmans.FrobeniusLift.eq_6_1", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["statement"]}
 {"parent": "KedlayaUmans.FrobeniusLift.eq_6_2", "child": "KedlayaUmans_FrobeniusLift_LiftProject", "via": ["statement"]}
 {"parent": "KedlayaUmans.FrobeniusLift.eq_6_2", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["statement"]}
-{"parent": "KedlayaUmans.FrobeniusLift.eta_properties", "child": "KedlayaUmans_FrobeniusLift_LiftProject", "via": ["statement"]}
-{"parent": "KedlayaUmans.FrobeniusLift.eta_properties", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["statement"]}
+{"parent": "KedlayaUmans.FrobeniusLift.eta_properties", "child": "KedlayaUmans_FrobeniusLift_LiftProject", "via": ["solution", "statement"]}
+{"parent": "KedlayaUmans.FrobeniusLift.eta_properties", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["solution", "statement"]}
 {"parent": "KedlayaUmans.FrobeniusLift.frobenius_congruence", "child": "KedlayaUmans_FrobeniusLift_LiftProject", "via": ["statement"]}
 {"parent": "KedlayaUmans.FrobeniusLift.frobenius_congruence", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["statement"]}
 {"parent": "KedlayaUmans.FrobeniusLift.lemma_6_1", "child": "KedlayaUmans_FrobeniusLift_LiftProject", "via": ["solution", "statement"]}

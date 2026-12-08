@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_9b.Thm_OAI_Computability_BorderVNP_Diagonal_JointSchedule_eventually_located_frozen_routing
 -- name    : OAI.Computability.BorderVNP.Diagonal.JointSchedule.eventually_located_frozen_routing
--- status  : Open
+-- status  : Proved
 -- author  : @plainreed
 -- created : 2026-12-08T19:43:52.092476+00:00
 -- url     : https://prove2.me/theorems/5c9bb6d7-ab1a-5daa-8a08-a56368fb2c41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_96.Thm_Noba2018_Periodic_analytic_domain
 -- name    : Noba2018.Periodic.analytic_domain
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:49:22.201764+00:00
 -- url     : https://prove2.me/theorems/9396e8e7-a2f5-58e1-8d7b-1d140e9bea1c

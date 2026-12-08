@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_54.Thm_MindUpload_DecisionAudit_exactBinaryDisagreementLedger
 -- name    : MindUpload.DecisionAudit.exactBinaryDisagreementLedger
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-06T06:31:42.748494+00:00
 -- url     : https://prove2.me/theorems/375444a9-2895-5c46-87af-c50e37d5e45c

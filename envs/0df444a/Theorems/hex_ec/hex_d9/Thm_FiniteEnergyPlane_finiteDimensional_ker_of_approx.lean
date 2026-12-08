@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d9.Thm_FiniteEnergyPlane_finiteDimensional_ker_of_approx
 -- name    : FiniteEnergyPlane.finiteDimensional_ker_of_approx
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-08T17:58:23.093974+00:00
 -- url     : https://prove2.me/theorems/ecd9dc82-0eb4-5a53-be0a-3e885cb50247

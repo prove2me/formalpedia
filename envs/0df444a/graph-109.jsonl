@@ -34503,7 +34503,7 @@
 {"parent": "PositivityTheory.RL.Up.atL_tprod", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_RLLieH", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RL.Up.atL_tprod", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_RLLines", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RL.Up.atL_tprod", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_RLFock", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.verification_finite_horizon", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.verification_finite_horizon", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.FWT.kset_uj", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksChar", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.FWT.kset_uj", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspidalL2Subspace", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.FWT.kset_uj", "child": "Formalism_LocalToGlobal_IndefiniteReal_ExistsChosenExtremalVector", "via": ["solution", "statement"]}
@@ -94308,7 +94308,7 @@
 {"parent": "GlobalTheory.T.isAbelianScheme_of_abelian_thickenings", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsAbelianSchemeOfAbelianThickenings", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isAbelianScheme_of_abelian_thickenings", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
 {"parent": "OAI.Computability.VPVNP.CompressorRecords.ScheduledShrink.tail_rate", "child": "OAIQ684E037", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.h_identity", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.h_identity", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_OrthogonalNormSquareSum", "child": "Formalism_LocalToGlobal_Columns_FiniteSumNonzeroLargeDepth", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_OrthogonalNormSquareSum", "child": "Formalism_LocalToGlobal_Columns_CoefModB", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_OrthogonalNormSquareSum", "child": "Formalism_LocalRingCardinality_DataCoeff", "via": ["statement"]}

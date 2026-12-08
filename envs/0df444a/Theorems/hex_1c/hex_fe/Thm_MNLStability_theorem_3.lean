@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_fe.Thm_MNLStability_theorem_3
 -- name    : MNLStability.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T13:32:16.317979+00:00
 -- url     : https://prove2.me/theorems/1cfe95c0-7e6a-42c0-b9d3-db5261179d19

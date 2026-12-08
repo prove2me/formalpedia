@@ -14672,7 +14672,7 @@
 {"parent": "Formalism.IndefR.Cx.isoL_of", "child": "Formalism_LocalToGlobal_IndefiniteReal_CxToPkgFamIn", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.Cx.isoL_of", "child": "Formalism_LocalToGlobal_IndefiniteReal_CutTuples2", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.Cx.isoL_of", "child": "Formalism_LocalToGlobal_Divisibility_ProjLemmas", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.profile_regular_domain", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.profile_regular_domain", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k0893", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.Tors.exhaust_of_labels", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefTwistPull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.Tors.exhaust_of_labels", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ProductOfSectionsExpandsToConvolution", "via": ["solution", "statement"]}
@@ -29867,7 +29867,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.h_mem_Sset", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TriangleInequalityAtPlace", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.h_mem_Sset", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TheoremPIntegralOfPlaces", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.h_mem_Sset", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutRegFF", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.lemma5_2", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.lemma5_2", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ParamLabel.Labels.ne_of", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LabelsCharOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ParamLabel.Labels.ne_of", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarishChandraInducedTypeCharEqProductListStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ParamLabel.Labels.ne_of", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NatDegreeDivisorsProdDistinctMonicIrreducibleStatement", "via": ["solution", "statement"]}
@@ -85668,7 +85668,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FibreSectionNowhereZeroOfGenerates", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ScaledBaseChangeFibreSectionCalculusStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FibreSectionNowhereZeroOfGenerates", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsLocalGeneratorStableBaseChangeStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FibreSectionNowhereZeroOfGenerates", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFibreSectionPowMulBaseChangeAwayStatement", "via": ["statement"]}
-{"parent": "Noba2018.Periodic.lemma4_2", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.lemma4_2", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GradLine.continuous_eT", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_ExistsStandardIndModule", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GradLine.continuous_eT", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_LineFacts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GradLine.continuous_eT", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_MemUnitaryGroupIffMulConjTranspose", "via": ["solution", "statement"]}

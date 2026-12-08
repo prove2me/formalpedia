@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_56.Thm_Noba2018_Periodic_classical_candidate_generator
 -- name    : Noba2018.Periodic.classical_candidate_generator
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:50:10.088937+00:00
 -- url     : https://prove2.me/theorems/615602fc-f9ef-51cb-b837-b9a28938f376

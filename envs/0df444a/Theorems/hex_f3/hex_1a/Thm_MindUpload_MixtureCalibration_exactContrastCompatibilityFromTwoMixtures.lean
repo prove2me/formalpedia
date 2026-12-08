@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1a.Thm_MindUpload_MixtureCalibration_exactContrastCompatibilityFromTwoMixtures
 -- name    : MindUpload.MixtureCalibration.exactContrastCompatibilityFromTwoMixtures
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-08T18:37:27.328411+00:00
 -- url     : https://prove2.me/theorems/f31a0969-8a09-56d2-b0f9-6a6248fe7e7d

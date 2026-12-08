@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_cf.Thm_Noba2018_Periodic_lemma4_1
 -- name    : Noba2018.Periodic.lemma4_1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:43:39.053088+00:00
 -- url     : https://prove2.me/theorems/a9cf2b2a-a43d-5bcb-9210-b4afefb640f7

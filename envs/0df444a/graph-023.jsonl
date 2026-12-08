@@ -445,21 +445,21 @@
 {"parent": "MNLStability.scale_no_purchase", "child": "MNLStability_expX", "via": ["solution", "statement"]}
 {"parent": "MNLStability.scale_no_purchase", "child": "MNLStability_prob", "via": ["solution"]}
 {"parent": "MNLStability.scale_no_purchase", "child": "MNLStability_scaleProd", "via": ["solution", "statement"]}
-{"parent": "MNLStability.theorem_1", "child": "MNLStability_Inst", "via": ["statement"]}
-{"parent": "MNLStability.theorem_1", "child": "MNLStability_IsLaw", "via": ["statement"]}
-{"parent": "MNLStability.theorem_1", "child": "MNLStability_expX", "via": ["statement"]}
-{"parent": "MNLStability.theorem_1", "child": "MNLStability_opt", "via": ["statement"]}
-{"parent": "MNLStability.theorem_1", "child": "MNLStability_ptas", "via": ["statement"]}
+{"parent": "MNLStability.theorem_1", "child": "MNLStability_Inst", "via": ["solution", "statement"]}
+{"parent": "MNLStability.theorem_1", "child": "MNLStability_IsLaw", "via": ["solution", "statement"]}
+{"parent": "MNLStability.theorem_1", "child": "MNLStability_expX", "via": ["solution", "statement"]}
+{"parent": "MNLStability.theorem_1", "child": "MNLStability_opt", "via": ["solution", "statement"]}
+{"parent": "MNLStability.theorem_1", "child": "MNLStability_ptas", "via": ["solution", "statement"]}
 {"parent": "MNLStability.theorem_2", "child": "MNLStability_IsLaw", "via": ["solution", "statement"]}
 {"parent": "MNLStability.theorem_2", "child": "MNLStability_IsUpSetOff", "via": ["solution"]}
 {"parent": "MNLStability.theorem_2", "child": "MNLStability_choiceRatio", "via": ["solution"]}
 {"parent": "MNLStability.theorem_2", "child": "MNLStability_expX", "via": ["solution", "statement"]}
 {"parent": "MNLStability.theorem_2", "child": "MNLStability_prob", "via": ["solution"]}
 {"parent": "MNLStability.theorem_2", "child": "MNLStability_scaleProd", "via": ["solution", "statement"]}
-{"parent": "MNLStability.theorem_3", "child": "MNLStability_IsLaw", "via": ["statement"]}
-{"parent": "MNLStability.theorem_3", "child": "MNLStability_IsPriceOrder", "via": ["statement"]}
-{"parent": "MNLStability.theorem_3", "child": "MNLStability_IsUniversal", "via": ["statement"]}
-{"parent": "MNLStability.theorem_3", "child": "MNLStability_family", "via": ["statement"]}
+{"parent": "MNLStability.theorem_3", "child": "MNLStability_IsLaw", "via": ["solution", "statement"]}
+{"parent": "MNLStability.theorem_3", "child": "MNLStability_IsPriceOrder", "via": ["solution", "statement"]}
+{"parent": "MNLStability.theorem_3", "child": "MNLStability_IsUniversal", "via": ["solution", "statement"]}
+{"parent": "MNLStability.theorem_3", "child": "MNLStability_family", "via": ["solution", "statement"]}
 {"parent": "MNLStability_Gval", "child": "MNLStability_Weights", "via": ["statement"]}
 {"parent": "MNLStability_Inst", "child": "MNLStability_IsLaw", "via": ["statement"]}
 {"parent": "MNLStability_Inst", "child": "MNLStability_Weights", "via": ["statement"]}
@@ -53737,16 +53737,16 @@
 {"parent": "MetricMinTest.Supplement.theorem_B", "child": "MetricMinTest_certWorkload", "via": ["statement"]}
 {"parent": "MetricMinTest.Supplement.theorem_B", "child": "MetricMinTest_geomMetric", "via": ["statement"]}
 {"parent": "MetricMinTest.Supplement.theorem_B", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_C", "child": "MetricMinTest_Bstar", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_C", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_C", "child": "MetricMinTest_IsRCover", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_C", "child": "MetricMinTest_Supplement_Cstar", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_C", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_C", "child": "MetricMinTest_regionRatio", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_C_1", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_C_1", "child": "MetricMinTest_IsRCover", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_C_1", "child": "MetricMinTest_Supplement_twoPhase", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_C_1", "child": "MetricMinTest_Tester_IsValid", "via": ["statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_C", "child": "MetricMinTest_Bstar", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_C", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_C", "child": "MetricMinTest_IsRCover", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_C", "child": "MetricMinTest_Supplement_Cstar", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_C", "child": "MetricMinTest_infoWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_C", "child": "MetricMinTest_regionRatio", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_C_1", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_C_1", "child": "MetricMinTest_IsRCover", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_C_1", "child": "MetricMinTest_Supplement_twoPhase", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_C_1", "child": "MetricMinTest_Tester_IsValid", "via": ["solution", "statement"]}
 {"parent": "MetricMinTest.Supplement.theorem_D", "child": "MetricMinTest_Bstar", "via": ["statement"]}
 {"parent": "MetricMinTest.Supplement.theorem_D", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
 {"parent": "MetricMinTest.Supplement.theorem_D", "child": "MetricMinTest_certWorkload", "via": ["statement"]}

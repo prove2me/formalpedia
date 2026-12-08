@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_23.Thm_Noba2018_Periodic_classical_value
 -- name    : Noba2018.Periodic.classical_value
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:43:26.460632+00:00
 -- url     : https://prove2.me/theorems/8423f980-c86a-51f1-a51a-51a03b1c5364

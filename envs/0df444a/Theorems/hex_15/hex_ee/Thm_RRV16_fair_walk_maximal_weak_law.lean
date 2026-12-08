@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ee.Thm_RRV16_fair_walk_maximal_weak_law
 -- name    : RRV16.fair_walk_maximal_weak_law
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-08T19:45:11.334159+00:00
 -- url     : https://prove2.me/theorems/15ee7632-662f-50a2-ae63-3b199feb89a1

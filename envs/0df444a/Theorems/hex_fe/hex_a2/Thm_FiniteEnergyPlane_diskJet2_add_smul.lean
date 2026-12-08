@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a2.Thm_FiniteEnergyPlane_diskJet2_add_smul
 -- name    : FiniteEnergyPlane.diskJet2_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-08T17:59:23.566711+00:00
 -- url     : https://prove2.me/theorems/fea221ab-9541-595d-8a19-36f17770cc8c

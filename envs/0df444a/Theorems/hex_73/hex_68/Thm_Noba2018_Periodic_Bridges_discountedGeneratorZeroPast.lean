@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_68.Thm_Noba2018_Periodic_Bridges_discountedGeneratorZeroPast
 -- name    : Noba2018.Periodic.Bridges.discountedGeneratorZeroPast
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T19:32:36.181767+00:00
 -- url     : https://prove2.me/theorems/7368b00b-9441-57e5-92a4-2c22728d7aca

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Noba2018.Periodic.main_results
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-08T17:37:15.413794+00:00
 -- url     : https://prove2.me/submissions/e4d8cd51-325a-4bd7-bb6d-1ee5523bb706
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_a0.hex_ee.Thm_Noba2018_Periodic_clock_properties
 import Theorems.hex_bd.hex_1d.Thm_Noba2018_Periodic_barrier_construction

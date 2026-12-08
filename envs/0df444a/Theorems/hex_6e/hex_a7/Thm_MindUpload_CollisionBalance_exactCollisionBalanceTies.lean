@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a7.Thm_MindUpload_CollisionBalance_exactCollisionBalanceTies
 -- name    : MindUpload.CollisionBalance.exactCollisionBalanceTies
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-06T20:47:33.198046+00:00
 -- url     : https://prove2.me/theorems/6ea7dd55-5663-594d-aeb0-51a282573d9e

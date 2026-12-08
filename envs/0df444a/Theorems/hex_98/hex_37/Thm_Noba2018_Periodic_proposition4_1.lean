@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_37.Thm_Noba2018_Periodic_proposition4_1
 -- name    : Noba2018.Periodic.proposition4_1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:44:37.76738+00:00
 -- url     : https://prove2.me/theorems/9837d4ba-ff8e-5fbd-b2a9-06e1661bbf21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_57.Thm_TwoChoicesSuffice_KOut_theorem_12
 -- name    : TwoChoicesSuffice.KOut.theorem_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:35:21.702454+00:00
 -- url     : https://prove2.me/theorems/4d57c70e-89dd-4730-b51e-1b0226cc29d6

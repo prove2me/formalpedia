@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6e.Thm_LineGraphCore_wheel_line_odd_non3_div
 -- name    : LineGraphCore.wheel_line_odd_non3_div
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T19:38:47.728754+00:00
 -- url     : https://prove2.me/theorems/5c6eec0e-2286-5a93-9d38-0f5991ec6973

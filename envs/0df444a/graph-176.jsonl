@@ -57747,7 +57747,7 @@
 {"parent": "GlobalTheory.CoverHol.maj_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_CuspidalDecayHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverHol.maj_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_CompactEntryBounds", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k4753", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch10.Draft.result_10_3_weakened", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}
+{"parent": "Kyprianou.Ch10.Draft.result_10_3_weakened", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k4245", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.RS.ReadingModuleProducts.prodT_sum", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_ReadMod", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.RS.ReadingModuleProducts.prodT_sum", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LocalSeparation_PReadModOf", "via": ["solution", "statement"]}

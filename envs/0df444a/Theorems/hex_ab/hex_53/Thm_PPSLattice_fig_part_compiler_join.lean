@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_53.Thm_PPSLattice_fig_part_compiler_join
 -- name    : PPSLattice.fig_part_compiler_join
--- status  : Open
+-- status  : Disproved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:43:17.782943+00:00
 -- url     : https://prove2.me/theorems/ab53d964-f1a4-4fd4-9a2b-77d471ae8f1d

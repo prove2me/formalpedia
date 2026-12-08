@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_82.Thm_FiniteEnergyPlane_diskJet1_congr_of_eqOn
 -- name    : FiniteEnergyPlane.diskJet1_congr_of_eqOn
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-08T17:59:29.5109+00:00
 -- url     : https://prove2.me/theorems/4e829ebf-93dc-564a-b776-0735bfd2b9db

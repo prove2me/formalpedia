@@ -54629,8 +54629,8 @@
 {"parent": "DriftVarCtrl.FixedLB.lemma_10", "child": "DriftVarCtrl_FixedLB_Model", "via": ["statement"]}
 {"parent": "DriftVarCtrl.FixedLB.lemma_10", "child": "DriftVarCtrl_FixedLB_TwoInterval", "via": ["statement"]}
 {"parent": "DriftVarCtrl.FixedLB.lemma_12_analytic", "child": "DriftVarCtrl_FixedLB_Model", "via": ["solution", "statement"]}
-{"parent": "DriftVarCtrl.FixedLB.lemma_22", "child": "DriftVarCtrl_FixedLB_Constants", "via": ["statement"]}
-{"parent": "DriftVarCtrl.FixedLB.lemma_22", "child": "DriftVarCtrl_FixedLB_Model", "via": ["statement"]}
+{"parent": "DriftVarCtrl.FixedLB.lemma_22", "child": "DriftVarCtrl_FixedLB_Constants", "via": ["solution", "statement"]}
+{"parent": "DriftVarCtrl.FixedLB.lemma_22", "child": "DriftVarCtrl_FixedLB_Model", "via": ["solution", "statement"]}
 {"parent": "DriftVarCtrl.FixedLB.lemma_4", "child": "DriftVarCtrl_FixedLB_Constants", "via": ["statement"]}
 {"parent": "DriftVarCtrl.FixedLB.lemma_4", "child": "DriftVarCtrl_FixedLB_Model", "via": ["statement"]}
 {"parent": "DriftVarCtrl.FixedLB.lemma_4", "child": "DriftVarCtrl_FixedLB_TwoInterval", "via": ["statement"]}

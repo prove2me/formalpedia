@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_b1.Thm_AgnGaussTomo_lemma_2_8
 -- name    : AgnGaussTomo.lemma_2_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T20:22:35.494456+00:00
 -- url     : https://prove2.me/theorems/bdb1e9a3-ae7f-42a6-b263-af32ba991b1c

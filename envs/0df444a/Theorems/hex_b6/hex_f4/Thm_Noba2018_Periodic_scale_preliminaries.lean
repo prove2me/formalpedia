@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f4.Thm_Noba2018_Periodic_scale_preliminaries
 -- name    : Noba2018.Periodic.scale_preliminaries
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:42:22.117269+00:00
 -- url     : https://prove2.me/theorems/b6f42a99-60f4-5a6a-86a6-0dee291fd378

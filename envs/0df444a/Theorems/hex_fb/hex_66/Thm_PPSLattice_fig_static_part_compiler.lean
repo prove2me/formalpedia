@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_66.Thm_PPSLattice_fig_static_part_compiler
 -- name    : PPSLattice.fig_static_part_compiler
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:38:17.139907+00:00
 -- url     : https://prove2.me/theorems/fb66f427-b270-4518-996a-dc34c3300291

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_77.Thm_AgnGaussTomo_lemma_3_16
 -- name    : AgnGaussTomo.lemma_3_16
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T20:25:53.728207+00:00
 -- url     : https://prove2.me/theorems/2577d4f2-893e-41f4-b76a-d30777085044

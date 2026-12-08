@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_56.Thm_MindUpload_RecallMixture_sharpThirdRecallBounds
 -- name    : MindUpload.RecallMixture.sharpThirdRecallBounds
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-06T08:34:06.832726+00:00
 -- url     : https://prove2.me/theorems/7e56e124-ee27-5aba-8a4a-ec5c99fbaccf

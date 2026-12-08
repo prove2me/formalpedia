@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_21.Thm_MindUpload_PairedTallies_exactFiberOfConnectedPairTallies
 -- name    : MindUpload.PairedTallies.exactFiberOfConnectedPairTallies
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-07T22:33:52.272769+00:00
 -- url     : https://prove2.me/theorems/c9210114-6452-53ba-b41b-9cea4e2f17ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_27.Thm_MindUpload_DriftBands_exactAdditiveEffectInterval
 -- name    : MindUpload.DriftBands.exactAdditiveEffectInterval
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-08T03:06:07.546851+00:00
 -- url     : https://prove2.me/theorems/0327ec67-4704-52a7-afd8-4c673be8d491

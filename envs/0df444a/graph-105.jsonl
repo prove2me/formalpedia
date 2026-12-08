@@ -29013,7 +29013,7 @@
 {"parent": "GlobalTheory.RealIndexBound.j_injective", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ThetaSeriesTies", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealIndexBound.j_injective", "child": "Development_AbelianVarietyTheory_Counterexamples_RotationExamples_ExistsCharNotOnto", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealIndexBound.j_injective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NotOntoOfCharAlone", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.zero_classical_barrier_limit", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.zero_classical_barrier_limit", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.Pb.basis_b", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InverseLimitCohomologyComparison", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.Pb.basis_b", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CapOAffine", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.Pb.basis_b", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ScalarMultiplicationShiftsFiltration", "via": ["solution", "statement"]}
@@ -35913,7 +35913,7 @@
 {"parent": "PositivityTheory.ThKG.Tow.Levi.exists_levi", "child": "Development_WeilBound_ThetaLifts_EigenvalueEndgame_PlaneRemovalConfiguration", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.Tow.Levi.exists_levi", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_EqPlaceIdemOfIsPrimeIdem", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.Tow.Levi.exists_levi", "child": "Development_WeilBound_ThetaLifts_TowerModels_LeviAd", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.analytic_domain", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.analytic_domain", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.Cons.dGamSize_record", "child": "Formalism_LocalToGlobal_Divisibility_DivisibilityConstruction_RBLam", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.Cons.dGamSize_record", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.Cons.dGamSize_record", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["solution", "statement"]}
@@ -41091,7 +41091,7 @@
 {"parent": "GlobalTheory.T.seriesIdempotent_mul_of_maps_to_parabolicInduction", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SeriesIdempotentMulOfMapsToParabolicInduction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.seriesIdempotent_mul_of_maps_to_parabolicInduction", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_MemChainVecsDet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.seriesIdempotent_mul_of_maps_to_parabolicInduction", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SeriesIdempotentMulOfMapsToParabolicInductionStatement", "via": ["solution", "statement"]}
-{"parent": "Noba2018.Periodic.classical_value", "child": "Noba2018_Periodic_Model", "via": ["statement"]}
+{"parent": "Noba2018.Periodic.classical_value", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeRowsGenus.cycSplitAt_of", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_RowsOneGenusOfCyclic", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeRowsGenus.cycSplitAt_of", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_RowsOneGenusOfLocalDiscriminant", "via": ["solution", "statement"]}
 {"parent": "StandardFirstTheta.GlobalTheory.CompanionTheory.StdFstTheta.stdFst_shift", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqZeroOrEqOfPlaceIdem", "via": ["solution", "statement"]}

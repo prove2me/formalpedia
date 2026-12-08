@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9c.Thm_MetricMinTest_Supplement_theorem_C
 -- name    : MetricMinTest.Supplement.theorem_C
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T02:40:05.509656+00:00
 -- url     : https://prove2.me/theorems/419c804e-5356-4c6d-b591-fe3bc7f6cc3f

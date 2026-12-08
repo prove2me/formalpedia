@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ce.Thm_MindUpload_Paired_sharpPairedContrastAfterAttrition
 -- name    : MindUpload.Paired.sharpPairedContrastAfterAttrition
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-05T12:34:31.862862+00:00
 -- url     : https://prove2.me/theorems/84ce2510-2e22-510d-ac60-a23fc7488e46

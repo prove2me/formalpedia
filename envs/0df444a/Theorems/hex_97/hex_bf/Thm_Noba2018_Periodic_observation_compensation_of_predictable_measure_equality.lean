@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_bf.Thm_Noba2018_Periodic_observation_compensation_of_predictable_measure_equality
 -- name    : Noba2018.Periodic.observation_compensation_of_predictable_measure_equality
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T19:34:45.03274+00:00
 -- url     : https://prove2.me/theorems/97bfa345-71cb-5a9e-8ba3-2a00192ad6a3

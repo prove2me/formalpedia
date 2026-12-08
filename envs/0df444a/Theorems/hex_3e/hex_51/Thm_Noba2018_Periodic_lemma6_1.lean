@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_51.Thm_Noba2018_Periodic_lemma6_1
 -- name    : Noba2018.Periodic.lemma6_1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:47:03.449583+00:00
 -- url     : https://prove2.me/theorems/3e510eb6-3faa-53c2-b461-a6552907370f

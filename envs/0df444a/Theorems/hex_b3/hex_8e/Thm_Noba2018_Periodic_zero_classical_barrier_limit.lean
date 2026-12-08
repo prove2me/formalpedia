@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_8e.Thm_Noba2018_Periodic_zero_classical_barrier_limit
 -- name    : Noba2018.Periodic.zero_classical_barrier_limit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:51:26.624401+00:00
 -- url     : https://prove2.me/theorems/b38e68d7-c2e5-5ce7-9dce-f708f0f079b2

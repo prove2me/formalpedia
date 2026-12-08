@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d7.Thm_MindUpload_ScanBridging_optimalGapBridgesUnderPassCap
 -- name    : MindUpload.ScanBridging.optimalGapBridgesUnderPassCap
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-08T10:35:23.188787+00:00
 -- url     : https://prove2.me/theorems/e2d70147-0793-5019-978d-510265461f99

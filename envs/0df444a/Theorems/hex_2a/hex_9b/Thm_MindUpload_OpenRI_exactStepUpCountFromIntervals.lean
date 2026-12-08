@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_9b.Thm_MindUpload_OpenRI_exactStepUpCountFromIntervals
 -- name    : MindUpload.OpenRI.exactStepUpCountFromIntervals
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-06T02:44:35.689799+00:00
 -- url     : https://prove2.me/theorems/2a9be9ad-0463-52bd-8d79-46e69fa78799

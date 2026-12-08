@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5d.Thm_MindUpload_CalibrationAudit_exactAffineTripletTolerance
 -- name    : MindUpload.CalibrationAudit.exactAffineTripletTolerance
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-06T14:54:11.928084+00:00
 -- url     : https://prove2.me/theorems/245d7975-b1ab-5a62-9b4d-77a392321a15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_88.Thm_FiniteEnergyPlane_chartDbarPoint_eq_dbarJ
 -- name    : FiniteEnergyPlane.chartDbarPoint_eq_dbarJ
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-08T18:00:23.414479+00:00
 -- url     : https://prove2.me/theorems/9d88e534-6797-5306-a6b4-fd8b86fd4446

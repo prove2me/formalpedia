@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_44.Thm_NesterovRCD_Accelerated_eq_5_2
 -- name    : NesterovRCD.Accelerated.eq_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T15:13:56.607023+00:00
 -- url     : https://prove2.me/theorems/1a44b472-afa4-4776-ad88-120c94120bbd

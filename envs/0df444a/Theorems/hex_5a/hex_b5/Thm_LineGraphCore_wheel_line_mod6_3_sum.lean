@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b5.Thm_LineGraphCore_wheel_line_mod6_3_sum
 -- name    : LineGraphCore.wheel_line_mod6_3_sum
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T19:38:40.31259+00:00
 -- url     : https://prove2.me/theorems/5ab579ee-3210-59ac-a596-52c67125d847

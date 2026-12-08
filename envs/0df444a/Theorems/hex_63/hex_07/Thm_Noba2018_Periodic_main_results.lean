@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_07.Thm_Noba2018_Periodic_main_results
 -- name    : Noba2018.Periodic.main_results
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:52:27.346723+00:00
 -- url     : https://prove2.me/theorems/63070ebd-8635-5057-a781-959ff2020396

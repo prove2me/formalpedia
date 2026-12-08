@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f7.Thm_Kyprianou_Ch10_Draft_result_10_3_weakened
 -- name    : Kyprianou.Ch10.Draft.result_10_3_weakened
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-12-06T06:50:47.040643+00:00
 -- url     : https://prove2.me/theorems/6ff717d2-7fb8-5329-998b-51b01cb3b971

@@ -70359,22 +70359,22 @@
 {"parent": "TwoChoicesSuffice.KOut.lemma_11", "child": "TwoChoicesSuffice_KOut_Leaders", "via": ["solution", "statement"]}
 {"parent": "TwoChoicesSuffice.KOut.lemma_11", "child": "TwoChoicesSuffice_KOut_Potentials", "via": ["solution", "statement"]}
 {"parent": "TwoChoicesSuffice.KOut.lemma_11", "child": "TwoChoicesSuffice_KOut_Sampling", "via": ["solution", "statement"]}
-{"parent": "TwoChoicesSuffice.KOut.lemma_13", "child": "TwoChoicesSuffice_KOut_Coloring", "via": ["statement"]}
-{"parent": "TwoChoicesSuffice.KOut.lemma_13", "child": "TwoChoicesSuffice_KOut_Leaders", "via": ["statement"]}
-{"parent": "TwoChoicesSuffice.KOut.lemma_13", "child": "TwoChoicesSuffice_KOut_Marked", "via": ["statement"]}
-{"parent": "TwoChoicesSuffice.KOut.lemma_13", "child": "TwoChoicesSuffice_KOut_Potentials", "via": ["statement"]}
-{"parent": "TwoChoicesSuffice.KOut.lemma_13", "child": "TwoChoicesSuffice_KOut_Sampling", "via": ["statement"]}
+{"parent": "TwoChoicesSuffice.KOut.lemma_13", "child": "TwoChoicesSuffice_KOut_Coloring", "via": ["solution", "statement"]}
+{"parent": "TwoChoicesSuffice.KOut.lemma_13", "child": "TwoChoicesSuffice_KOut_Leaders", "via": ["solution", "statement"]}
+{"parent": "TwoChoicesSuffice.KOut.lemma_13", "child": "TwoChoicesSuffice_KOut_Marked", "via": ["solution", "statement"]}
+{"parent": "TwoChoicesSuffice.KOut.lemma_13", "child": "TwoChoicesSuffice_KOut_Potentials", "via": ["solution", "statement"]}
+{"parent": "TwoChoicesSuffice.KOut.lemma_13", "child": "TwoChoicesSuffice_KOut_Sampling", "via": ["solution", "statement"]}
 {"parent": "TwoChoicesSuffice.KOut.lemma_14", "child": "TwoChoicesSuffice_KOut_Coloring", "via": ["solution", "statement"]}
 {"parent": "TwoChoicesSuffice.KOut.lemma_14", "child": "TwoChoicesSuffice_KOut_Sampling", "via": ["solution", "statement"]}
-{"parent": "TwoChoicesSuffice.KOut.lemma_15", "child": "TwoChoicesSuffice_KOut_Coloring", "via": ["statement"]}
-{"parent": "TwoChoicesSuffice.KOut.lemma_15", "child": "TwoChoicesSuffice_KOut_Leaders", "via": ["statement"]}
-{"parent": "TwoChoicesSuffice.KOut.lemma_15", "child": "TwoChoicesSuffice_KOut_Marked", "via": ["statement"]}
-{"parent": "TwoChoicesSuffice.KOut.lemma_15", "child": "TwoChoicesSuffice_KOut_Potentials", "via": ["statement"]}
-{"parent": "TwoChoicesSuffice.KOut.lemma_15", "child": "TwoChoicesSuffice_KOut_Sampling", "via": ["statement"]}
-{"parent": "TwoChoicesSuffice.KOut.lemma_16", "child": "TwoChoicesSuffice_KOut_Coloring", "via": ["statement"]}
-{"parent": "TwoChoicesSuffice.KOut.lemma_16", "child": "TwoChoicesSuffice_KOut_Leaders", "via": ["statement"]}
-{"parent": "TwoChoicesSuffice.KOut.lemma_16", "child": "TwoChoicesSuffice_KOut_Marked", "via": ["statement"]}
-{"parent": "TwoChoicesSuffice.KOut.lemma_16", "child": "TwoChoicesSuffice_KOut_Sampling", "via": ["statement"]}
+{"parent": "TwoChoicesSuffice.KOut.lemma_15", "child": "TwoChoicesSuffice_KOut_Coloring", "via": ["solution", "statement"]}
+{"parent": "TwoChoicesSuffice.KOut.lemma_15", "child": "TwoChoicesSuffice_KOut_Leaders", "via": ["solution", "statement"]}
+{"parent": "TwoChoicesSuffice.KOut.lemma_15", "child": "TwoChoicesSuffice_KOut_Marked", "via": ["solution", "statement"]}
+{"parent": "TwoChoicesSuffice.KOut.lemma_15", "child": "TwoChoicesSuffice_KOut_Potentials", "via": ["solution", "statement"]}
+{"parent": "TwoChoicesSuffice.KOut.lemma_15", "child": "TwoChoicesSuffice_KOut_Sampling", "via": ["solution", "statement"]}
+{"parent": "TwoChoicesSuffice.KOut.lemma_16", "child": "TwoChoicesSuffice_KOut_Coloring", "via": ["solution", "statement"]}
+{"parent": "TwoChoicesSuffice.KOut.lemma_16", "child": "TwoChoicesSuffice_KOut_Leaders", "via": ["solution", "statement"]}
+{"parent": "TwoChoicesSuffice.KOut.lemma_16", "child": "TwoChoicesSuffice_KOut_Marked", "via": ["solution", "statement"]}
+{"parent": "TwoChoicesSuffice.KOut.lemma_16", "child": "TwoChoicesSuffice_KOut_Sampling", "via": ["solution", "statement"]}
 {"parent": "TwoChoicesSuffice.KOut.lemma_2", "child": "TwoChoicesSuffice_KOut_Potentials", "via": ["solution", "statement"]}
 {"parent": "TwoChoicesSuffice.KOut.lemma_2", "child": "TwoChoicesSuffice_KOut_Sampling", "via": ["solution", "statement"]}
 {"parent": "TwoChoicesSuffice.KOut.lemma_6", "child": "TwoChoicesSuffice_KOut_Leaders", "via": ["solution", "statement"]}

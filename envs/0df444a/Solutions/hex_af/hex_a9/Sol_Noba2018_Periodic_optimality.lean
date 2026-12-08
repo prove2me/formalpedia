@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Noba2018.Periodic.optimality
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-08T17:46:53.696385+00:00
 -- url     : https://prove2.me/submissions/16ffb4b8-039f-4a94-a8cc-fe9d12a48210
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_98.hex_37.Thm_Noba2018_Periodic_proposition4_1
 import Theorems.hex_bd.hex_1d.Thm_Noba2018_Periodic_barrier_construction

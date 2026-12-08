@@ -79181,8 +79181,8 @@
 {"parent": "PrivLearn.MaskedParity.eq_7", "child": "PrivLearn_MaskedParity_Oracle", "via": ["solution", "statement"]}
 {"parent": "PrivLearn.MaskedParity.good_event", "child": "PrivLearn_MaskedParity_Model", "via": ["statement"]}
 {"parent": "PrivLearn.MaskedParity.good_event", "child": "PrivLearn_MaskedParity_Oracle", "via": ["statement"]}
-{"parent": "PrivLearn.MaskedParity.oracle_valid", "child": "PrivLearn_MaskedParity_Model", "via": ["statement"]}
-{"parent": "PrivLearn.MaskedParity.oracle_valid", "child": "PrivLearn_MaskedParity_Oracle", "via": ["statement"]}
+{"parent": "PrivLearn.MaskedParity.oracle_valid", "child": "PrivLearn_MaskedParity_Model", "via": ["solution", "statement"]}
+{"parent": "PrivLearn.MaskedParity.oracle_valid", "child": "PrivLearn_MaskedParity_Oracle", "via": ["solution", "statement"]}
 {"parent": "PrivLearn.MaskedParity.orthogonality", "child": "PrivLearn_MaskedParity_Model", "via": ["solution", "statement"]}
 {"parent": "PrivLearn.MaskedParity.orthogonality", "child": "PrivLearn_MaskedParity_Oracle", "via": ["solution", "statement"]}
 {"parent": "PrivLearn.MaskedParity.proposition_5_18", "child": "PrivLearn_MaskedParity_AMP", "via": ["statement"]}

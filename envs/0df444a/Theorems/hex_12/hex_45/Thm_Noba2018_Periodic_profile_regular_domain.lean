@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_45.Thm_Noba2018_Periodic_profile_regular_domain
 -- name    : Noba2018.Periodic.profile_regular_domain
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:49:44.070916+00:00
 -- url     : https://prove2.me/theorems/124545e3-e429-5dc6-8b12-e02ed3f6f479

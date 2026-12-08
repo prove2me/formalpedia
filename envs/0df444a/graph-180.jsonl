@@ -88592,8 +88592,6 @@
 {"parent": "GlobalTheory.BKGal.JumpConst.eq_of_pow_eq", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoeffDeRhamPlusActionConstantsGaloisComm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKGal.JumpConst.eq_of_pow_eq", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ZAEqAlgebraMapPt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKGal.JumpConst.eq_of_pow_eq", "child": "Development_AbelianVarietyTheory_CrystallinePeriods_RingBasics", "via": ["solution", "statement"]}
-{"parent": "PIT.permanent_exponential_circuits", "child": "PIT_Circuits", "via": ["statement"]}
-{"parent": "PIT.permanent_exponential_circuits", "child": "PIT_Permanent", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.HermSd.trace_sigma", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.HermSd.trace_sigma", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ExistsUnipotentInvariantCompactlySupportedWeightStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.HermSd.trace_sigma", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SelfdualMeasureTransportEquivStatement", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e6.Thm_PPSLattice_fig_compiler_size_polynomial
 -- name    : PPSLattice.fig_compiler_size_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:49:06.857256+00:00
 -- url     : https://prove2.me/theorems/8ee6a6e2-ace3-4be9-8579-ee8749950236

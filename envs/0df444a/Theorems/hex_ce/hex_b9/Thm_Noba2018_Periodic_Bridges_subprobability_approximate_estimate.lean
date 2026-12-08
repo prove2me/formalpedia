@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_b9.Thm_Noba2018_Periodic_Bridges_subprobability_approximate_estimate
 -- name    : Noba2018.Periodic.Bridges.subprobability_approximate_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T18:54:51.43238+00:00
 -- url     : https://prove2.me/theorems/ceb98af3-a624-52d0-9d9f-cdbc77e16bca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d5.Thm_FiniteEnergyPlane_memLp_iteratedFDeriv_diskMeasure
 -- name    : FiniteEnergyPlane.memLp_iteratedFDeriv_diskMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-08T17:58:53.486838+00:00
 -- url     : https://prove2.me/theorems/a0d5c6fc-625c-551c-a696-e722c983ab46
