@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_82.Thm_GlobalTheory_LocTwist_actO_up
 -- name    : GlobalTheory.LocTwist.actO_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:29:25.991372+00:00
 -- url     : https://prove2.me/theorems/0482e431-bc5c-5676-8c3f-0798f9541487

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_19.Thm_GlobalTheory_UnitTransl_trunc_zero
 -- name    : GlobalTheory.UnitTransl.trunc_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:09:05.863723+00:00
 -- url     : https://prove2.me/theorems/8f194fe8-1230-5602-bdc0-b8b38093c18c

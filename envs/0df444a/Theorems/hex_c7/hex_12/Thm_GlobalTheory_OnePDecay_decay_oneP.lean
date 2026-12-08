@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_12.Thm_GlobalTheory_OnePDecay_decay_oneP
 -- name    : GlobalTheory.OnePDecay.decay_oneP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:12:26.526073+00:00
 -- url     : https://prove2.me/theorems/c712c8fc-5c68-5e91-a51f-ee3bfe79595d

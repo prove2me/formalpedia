@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_39.Thm_GlobalTheory_ConjRowCuspGap_gapGe_of_gapHyp
 -- name    : GlobalTheory.ConjRowCuspGap.gapGe_of_gapHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:44:09.033309+00:00
 -- url     : https://prove2.me/theorems/ea395347-ef5d-568e-9e12-2a75283bc80a

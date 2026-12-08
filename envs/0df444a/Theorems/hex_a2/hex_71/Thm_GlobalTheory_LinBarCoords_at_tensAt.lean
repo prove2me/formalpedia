@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_71.Thm_GlobalTheory_LinBarCoords_at_tensAt
 -- name    : GlobalTheory.LinBarCoords.at_tensAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:19:12.083025+00:00
 -- url     : https://prove2.me/theorems/a27179f2-675b-52aa-b16d-e17b619c715c

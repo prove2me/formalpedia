@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_2d.Thm_LowRankShifts_MatPoly_lemma_3_2
 -- name    : LowRankShifts.MatPoly.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:56:39.35528+00:00
 -- url     : https://prove2.me/theorems/6f2df1d0-1aae-4b1d-b827-6ee89b02a7b8

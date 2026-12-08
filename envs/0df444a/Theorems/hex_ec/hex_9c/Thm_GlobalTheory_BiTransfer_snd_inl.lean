@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9c.Thm_GlobalTheory_BiTransfer_snd_inl
 -- name    : GlobalTheory.BiTransfer.snd_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:05:33.484771+00:00
 -- url     : https://prove2.me/theorems/ec9cfdc7-2fda-56bb-ab8a-67611f4325de

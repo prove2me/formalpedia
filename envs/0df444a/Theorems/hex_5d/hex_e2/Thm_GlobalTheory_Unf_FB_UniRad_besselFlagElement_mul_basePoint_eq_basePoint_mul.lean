@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e2.Thm_GlobalTheory_Unf_FB_UniRad_besselFlagElement_mul_basePoint_eq_basePoint_mul
 -- name    : GlobalTheory.Unf.FB.UniRad.besselFlagElement_mul_basePoint_eq_basePoint_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:16:21.909314+00:00
 -- url     : https://prove2.me/theorems/5de2dab5-ddd9-569e-babf-cf78985276e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_5a.Thm_GlobalTheory_GlEmbed_phi_supp
 -- name    : GlobalTheory.GlEmbed.phi_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:00:33.533846+00:00
 -- url     : https://prove2.me/theorems/0c5a6b6e-b1f8-53c7-a5de-1cf12161f7f9

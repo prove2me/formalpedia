@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_72.Thm_GlobalTheory_LocSympl_down_up
 -- name    : GlobalTheory.LocSympl.down_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:29:11.003629+00:00
 -- url     : https://prove2.me/theorems/b072f1a4-bc04-5032-af8f-d65a23832de3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_34.Thm_GlobalTheory_HeckeSplitGen_FinF_isSplitIdem_of_delta
 -- name    : GlobalTheory.HeckeSplitGen.FinF.isSplitIdem_of_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:09:00.383909+00:00
 -- url     : https://prove2.me/theorems/9734cd50-d959-5ed4-ad09-c297273376ff

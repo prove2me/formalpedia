@@ -98498,12 +98498,12 @@
 {"parent": "GlobalTheory.ArchSchB.lagSetB_coisotropic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HTensVmvLeft", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchSchB.lagSetB_coisotropic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SymplecticPairingAdaptedFormulaStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchSchB.lagSetB_coisotropic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AtVecMulVecRight", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompHt.IsHTFrame.exists_frBor", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LowerTriIsUnitDet", "via": ["statement"]}
-{"parent": "GlobalTheory.CompHt.IsHTFrame.exists_frBor", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLocalRingTrivSqZeroExt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompHt.IsHTFrame.exists_frBor", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLatBasisHtLatIffSpanEq", "via": ["statement"]}
+{"parent": "GlobalTheory.CompHt.IsHTFrame.exists_frBor", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LowerTriIsUnitDet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompHt.IsHTFrame.exists_frBor", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLocalRingTrivSqZeroExt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompHt.IsHTFrame.exists_frBor", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLatBasisHtLatIffSpanEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompHt.IsHTFrame.exists_frBor", "child": "GlobalTheory.CompHt.IsHTChange.exists_frBor", "via": ["statement"]}
-{"parent": "GlobalTheory.CompHt.IsHTFrame.exists_frBor", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DiagNeZeroOfLinearIndependent", "via": ["statement"]}
-{"parent": "GlobalTheory.CompHt.IsHTFrame.exists_frBor", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumBLieMemHtLatIffOfPointOver", "via": ["statement"]}
+{"parent": "GlobalTheory.CompHt.IsHTFrame.exists_frBor", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DiagNeZeroOfLinearIndependent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompHt.IsHTFrame.exists_frBor", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumBLieMemHtLatIffOfPointOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FormsGlue.glue_core", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_HodgeSurjectivity_RelativeLiftCosieves_TopRes", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FormsGlue.glue_core", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_HodgeSurjectivity_RelativeLiftCosieves_ZarAbs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FormsGlue.glue_core", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_GrCechFin", "via": ["solution", "statement"]}

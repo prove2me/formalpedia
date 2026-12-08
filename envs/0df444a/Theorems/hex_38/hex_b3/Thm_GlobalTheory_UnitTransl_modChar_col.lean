@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_b3.Thm_GlobalTheory_UnitTransl_modChar_col
 -- name    : GlobalTheory.UnitTransl.modChar_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:08:48.76797+00:00
 -- url     : https://prove2.me/theorems/38b341de-321a-5ea9-accf-1b66aaea46b7

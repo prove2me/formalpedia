@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7d.Thm_GlobalTheory_AscFin_CoreSelfDual_form_eq
 -- name    : GlobalTheory.AscFin.CoreSelfDual.form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:00:39.100367+00:00
 -- url     : https://prove2.me/theorems/2d7d51f7-c617-5c99-a70a-c7a2f14b485d

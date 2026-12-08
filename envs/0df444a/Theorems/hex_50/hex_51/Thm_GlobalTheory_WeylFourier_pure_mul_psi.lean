@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_51.Thm_GlobalTheory_WeylFourier_pure_mul_psi
 -- name    : GlobalTheory.WeylFourier.pure_mul_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:55:02.297512+00:00
 -- url     : https://prove2.me/theorems/5051ccd9-029b-576d-b558-1ab87b2f8300

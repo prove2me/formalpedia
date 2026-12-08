@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_20.Thm_GlobalTheory_T_exists_small_compact_level_symplecticCharacter_trivial
 -- name    : GlobalTheory.T.exists_small_compact_level_symplecticCharacter_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:07:11.171862+00:00
 -- url     : https://prove2.me/theorems/5f20d88f-849d-50c3-970a-74b92b561dd0

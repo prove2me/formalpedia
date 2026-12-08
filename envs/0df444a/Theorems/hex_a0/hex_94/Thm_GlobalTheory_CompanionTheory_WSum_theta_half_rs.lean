@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_94.Thm_GlobalTheory_CompanionTheory_WSum_theta_half_rs
 -- name    : GlobalTheory.CompanionTheory.WSum.theta_half_rs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:18:50.039901+00:00
 -- url     : https://prove2.me/theorems/a094a000-ef90-511e-9218-f7c630c7e67c

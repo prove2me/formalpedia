@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_1c.Thm_P2M_GlobalTheory_LocMod_TransLaw_zCol_e__f3a38d63b1ca
 -- name    : P2M_GlobalTheory_LocMod_TransLaw_zCol_e__f3a38d63b1ca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:53:43.541296+00:00
 -- url     : https://prove2.me/theorems/111c7783-67de-5c20-b5bb-65837bf045e1

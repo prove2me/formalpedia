@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_71.Thm_GlobalTheory_LatExchPf_AA_eq
 -- name    : GlobalTheory.LatExchPf.AA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:09:17.000908+00:00
 -- url     : https://prove2.me/theorems/c771656f-bbc3-5eca-b494-68238e6c4cb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b2.Thm_GlobalTheory_T_orthDecSumLattice_selfDual
 -- name    : GlobalTheory.T.orthDecSumLattice_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:21:02.761492+00:00
 -- url     : https://prove2.me/theorems/64b2ac11-5010-5b89-8994-7bc4533690e9

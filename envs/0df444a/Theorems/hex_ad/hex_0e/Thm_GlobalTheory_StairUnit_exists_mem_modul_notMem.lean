@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_0e.Thm_GlobalTheory_StairUnit_exists_mem_modul_notMem
 -- name    : GlobalTheory.StairUnit.exists_mem_modul_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:04:44.62985+00:00
 -- url     : https://prove2.me/theorems/ad0e9bc6-156f-5fdf-a8e3-aa2fdafef651

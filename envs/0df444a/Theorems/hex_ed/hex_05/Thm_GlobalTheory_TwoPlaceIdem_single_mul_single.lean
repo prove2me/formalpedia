@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_05.Thm_GlobalTheory_TwoPlaceIdem_single_mul_single
 -- name    : GlobalTheory.TwoPlaceIdem.single_mul_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:35:22.398789+00:00
 -- url     : https://prove2.me/theorems/ed0529c2-fbaf-567d-94df-d7cd6c3bd8f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_28.Thm_GlobalTheory_NormRatio_SphCoset_unitBlock_mem
 -- name    : GlobalTheory.NormRatio.SphCoset.unitBlock_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:33:16.383528+00:00
 -- url     : https://prove2.me/theorems/a3289d96-579d-509a-9102-30da26d8941d

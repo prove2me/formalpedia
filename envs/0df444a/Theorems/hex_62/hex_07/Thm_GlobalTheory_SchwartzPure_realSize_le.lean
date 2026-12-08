@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_07.Thm_GlobalTheory_SchwartzPure_realSize_le
 -- name    : GlobalTheory.SchwartzPure.realSize_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:04:02.27392+00:00
 -- url     : https://prove2.me/theorems/6207145a-1e06-505a-8a0f-f2010d8ff995

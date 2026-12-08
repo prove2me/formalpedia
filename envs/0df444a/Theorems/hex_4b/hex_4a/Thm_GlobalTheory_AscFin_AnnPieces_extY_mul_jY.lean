@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4a.Thm_GlobalTheory_AscFin_AnnPieces_extY_mul_jY
 -- name    : GlobalTheory.AscFin.AnnPieces.extY_mul_jY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:59:06.861174+00:00
 -- url     : https://prove2.me/theorems/4b4a6b21-2c84-593f-9c88-8f314f3012e5

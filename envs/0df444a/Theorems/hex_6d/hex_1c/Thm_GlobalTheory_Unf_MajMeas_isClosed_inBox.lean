@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_1c.Thm_GlobalTheory_Unf_MajMeas_isClosed_inBox
 -- name    : GlobalTheory.Unf.MajMeas.isClosed_inBox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:10:47.478463+00:00
 -- url     : https://prove2.me/theorems/6d1c5bfc-f964-5ad3-8fb5-cc3e5ec73e78

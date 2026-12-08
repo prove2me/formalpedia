@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_75.Thm_GlobalTheory_PoinCount_finE_rat
 -- name    : GlobalTheory.PoinCount.finE_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:02:18.364113+00:00
 -- url     : https://prove2.me/theorems/be75ba8e-ca9d-5634-86fe-48a5b6fad859

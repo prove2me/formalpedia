@@ -1,0 +1,58 @@
+-- Prove2me | solution 1 for GlobalTheory.FixedUnitNorm.compAt_cA
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-08T00:25:31.198327+00:00
+-- url     : https://prove2.me/submissions/227a33ab-e17e-4d79-b740-621ff1f90cbb
+
+import Mathlib
+import Definitions.hex_1e.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WittCoreEmbeddingPreservesSupportedUnitarySubgro
+import Definitions.hex_70.hex_52.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PlaceIdempotentActsOnSupportedAndOff
+import Definitions.hex_20.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_EqIdOfIsUnramifiedAt
+import Definitions.hex_9d.hex_b7.Def_Development_AbelianVarietyTheory_Definitions_Foundations_HermitianSpaceBaseLatticeEqFrameLattice
+import Definitions.hex_aa.hex_df.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_FiniteResidueFieldAdicCompletionIntegers
+import Definitions.hex_e3.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SigV
+import Definitions.hex_3d.hex_b7.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LocalIntegersTensorCoordsPrimeToDiscriminantStatement
+import Definitions.hex_e5.hex_d7.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CompletionTensorRelativeBasisCoordsUniqueStatement
+import Definitions.hex_33.hex_79.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsEqAdicCompletionIntegersStatement
+import Definitions.hex_0c.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsIntegralAdeleAtPlaceWithComponentStatement
+import Definitions.hex_19.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdeleComponentAtFinitePlaceIntegralMemLocalTensoStatement
+import Definitions.hex_58.hex_06.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsIntegerOfRelativeTraceNormIntegralStatement
+import Definitions.hex_c5.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNormOfConjFixedUnitTamePlace
+import Theorems.hex_9f.hex_9b.Thm_Formalism_DivisionValues_FinitelyNonzeroLinear_Fnl_zero
+import Theorems.hex_24.hex_60.Thm_Formalism_L2_Col_IntAt_add
+import Theorems.hex_ec.hex_bf.Thm_Formalism_L2_Pj_IsEval_zero
+import Theorems.hex_72.hex_44.Thm_GlobalTheory_AdelicU_IsModerate_add
+import Theorems.hex_29.hex_10.Thm_GlobalTheory_AdelicU_ModerateGrowth_add
+import Theorems.hex_a4.hex_48.Thm_GlobalTheory_Grow_IsQuotIntL1_add
+import Theorems.hex_49.hex_5d.Thm_GlobalTheory_Grow_IsQuotIntL1_zero
+import Theorems.hex_61.hex_dd.Thm_GlobalTheory_Grow_ModGrowthExp_add
+import Theorems.hex_e3.hex_a4.Thm_GlobalTheory_Grow_ModGrowth_add
+import Theorems.hex_0c.hex_49.Thm_GlobalTheory_Grow_RapidDec_add
+import Theorems.hex_72.hex_cc.Thm_GlobalTheory_Grow_RapidDec_zero
+import Theorems.hex_a8.hex_5e.Thm_GlobalTheory_LFun_Bounded_add
+import Theorems.hex_ab.hex_6d.Thm_Reformulated_AutPerF_Bst_induction_on
+import Theorems.hex_61.hex_9b.Thm_UpperTheory_MU_add
+import Theorems.hex_f4.hex_2f.Thm_UpperTheory_MU_zero
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR.Datum Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.FinPl GlobalTheory.MixPer GlobalTheory.MixModel GlobalTheory.IwaPlace
+open IsDedekindDomain NumberField GlobalTheory.FixedUnitNorm
+open scoped TensorProduct
+open GlobalTheory GlobalTheory.FixedUnitNorm
+set_option synthInstance.maxHeartbeats 200000
+namespace GlobalTheory.FixedUnitNorm
+theorem _root_.solution (D : D7) (v : Pl D) (a : AE D) : compAt D v (cA D a) = sigV D v (compAt D v a) := by
+  induction a using TensorProduct.induction_on with
+  | zero => rw [RingHom.map_zero, RingHom.map_zero, map_zero]
+  | add x y hx hy => rw [RingHom.map_add, RingHom.map_add, RingHom.map_add, map_add, hx, hy]
+  | tmul a m => rfl
+end GlobalTheory.FixedUnitNorm

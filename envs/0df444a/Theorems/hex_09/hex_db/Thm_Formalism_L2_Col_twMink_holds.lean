@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_db.Thm_Formalism_L2_Col_twMink_holds
 -- name    : Formalism.L2.Col.twMink_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:11:10.642124+00:00
 -- url     : https://prove2.me/theorems/09db362a-0806-5186-84e0-6b9e599face3

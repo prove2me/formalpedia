@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_87.Thm_GlobalTheory_Core_Mi_FinFrame_fmat_iota
 -- name    : GlobalTheory.Core.Mi.FinFrame.fmat_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:14:02.155645+00:00
 -- url     : https://prove2.me/theorems/a487f8b1-6ae8-588d-bcb1-b95d39c4e5fd

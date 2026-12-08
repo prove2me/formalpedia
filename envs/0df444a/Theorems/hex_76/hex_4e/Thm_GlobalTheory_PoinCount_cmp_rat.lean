@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4e.Thm_GlobalTheory_PoinCount_cmp_rat
 -- name    : GlobalTheory.PoinCount.cmp_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:02:58.107608+00:00
 -- url     : https://prove2.me/theorems/764ec37f-5252-504f-9eca-8e21e79ce885

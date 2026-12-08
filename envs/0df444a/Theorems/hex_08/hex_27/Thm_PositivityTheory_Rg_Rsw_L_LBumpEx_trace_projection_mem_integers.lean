@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_27.Thm_PositivityTheory_Rg_Rsw_L_LBumpEx_trace_projection_mem_integers
 -- name    : PositivityTheory.Rg.Rsw.L.LBumpEx.trace_projection_mem_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:36:21.277632+00:00
 -- url     : https://prove2.me/theorems/0827525d-9e42-5b11-b4d2-df2a36551905

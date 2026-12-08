@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_65.Thm_GlobalTheory_MixPer_Decomp_mem_jacGrp_iff
 -- name    : GlobalTheory.MixPer.Decomp.mem_jacGrp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:49:38.595868+00:00
 -- url     : https://prove2.me/theorems/1d652ca2-3adb-5e88-91b2-db41e51dd881

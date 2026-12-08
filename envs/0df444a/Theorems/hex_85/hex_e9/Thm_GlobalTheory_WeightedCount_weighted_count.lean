@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e9.Thm_GlobalTheory_WeightedCount_weighted_count
 -- name    : GlobalTheory.WeightedCount.weighted_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:51:19.236933+00:00
 -- url     : https://prove2.me/theorems/85e9faec-4e43-5210-a259-d731e6ee70e2

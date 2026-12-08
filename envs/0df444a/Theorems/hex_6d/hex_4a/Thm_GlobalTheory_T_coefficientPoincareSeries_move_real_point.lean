@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_4a.Thm_GlobalTheory_T_coefficientPoincareSeries_move_real_point
 -- name    : GlobalTheory.T.coefficientPoincareSeries_move_real_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:55:13.735598+00:00
 -- url     : https://prove2.me/theorems/6d4a9038-ad98-5d26-bd41-bce253a27393

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_15.Thm_GlobalTheory_TransvLast_exists_transv_simpleSum_last
 -- name    : GlobalTheory.TransvLast.exists_transv_simpleSum_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:09:59.950458+00:00
 -- url     : https://prove2.me/theorems/b1150fbf-dad0-509f-bc75-95049e2f6c93

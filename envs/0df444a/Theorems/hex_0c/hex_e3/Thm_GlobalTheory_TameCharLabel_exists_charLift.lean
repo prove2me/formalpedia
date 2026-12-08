@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e3.Thm_GlobalTheory_TameCharLabel_exists_charLift
 -- name    : GlobalTheory.TameCharLabel.exists_charLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:56:02.024969+00:00
 -- url     : https://prove2.me/theorems/0ce3cc10-6969-5fc2-ac44-538d59a92220

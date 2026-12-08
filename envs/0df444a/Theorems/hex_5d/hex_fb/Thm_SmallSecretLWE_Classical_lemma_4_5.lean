@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_fb.Thm_SmallSecretLWE_Classical_lemma_4_5
 -- name    : SmallSecretLWE.Classical.lemma_4_5
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:28:02.331537+00:00
 -- url     : https://prove2.me/theorems/5dfb8870-c7d2-43ec-996e-65bff05cd8d4

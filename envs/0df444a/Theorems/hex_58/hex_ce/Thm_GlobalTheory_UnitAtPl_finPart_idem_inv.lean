@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ce.Thm_GlobalTheory_UnitAtPl_finPart_idem_inv
 -- name    : GlobalTheory.UnitAtPl.finPart_idem_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:13:50.459789+00:00
 -- url     : https://prove2.me/theorems/58cec346-2810-5a10-98ca-319cc6de2bca

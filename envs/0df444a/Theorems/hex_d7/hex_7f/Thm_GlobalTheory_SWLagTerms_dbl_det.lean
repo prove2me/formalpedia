@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_7f.Thm_GlobalTheory_SWLagTerms_dbl_det
 -- name    : GlobalTheory.SWLagTerms.dbl_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:06:35.689483+00:00
 -- url     : https://prove2.me/theorems/d77f504e-a0c6-5492-bd14-8d5196b29898

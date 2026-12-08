@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_44.Thm_GlobalTheory_AscFin_CoreSelfDual_mulVec_col_eq_zero
 -- name    : GlobalTheory.AscFin.CoreSelfDual.mulVec_col_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:00:41.782806+00:00
 -- url     : https://prove2.me/theorems/8944f4a9-fa5d-5366-b848-e59cca5a1f91

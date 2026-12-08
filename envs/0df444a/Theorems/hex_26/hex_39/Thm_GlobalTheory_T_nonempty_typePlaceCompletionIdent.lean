@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_39.Thm_GlobalTheory_T_nonempty_typePlaceCompletionIdent
 -- name    : GlobalTheory.T.nonempty_typePlaceCompletionIdent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:44:10.342072+00:00
 -- url     : https://prove2.me/theorems/2639cc3a-a745-5d02-b2f5-832c79ff7a1c

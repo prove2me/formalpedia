@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_d2.Thm_GlobalTheory_ThK_DescB_GenGrowth_exists_hom_move
 -- name    : GlobalTheory.ThK.DescB.GenGrowth.exists_hom_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:31:18.115136+00:00
 -- url     : https://prove2.me/theorems/c0d25eab-a53a-55cc-b44f-4fc19926511a

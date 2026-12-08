@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_cd.Thm_PositivityTheory_Rg_BcB_F_FA_Sl_finFn_eq
 -- name    : PositivityTheory.Rg.BcB.F.FA.Sl.finFn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:41:32.398221+00:00
 -- url     : https://prove2.me/theorems/fccd38db-d44a-54b6-ad74-b01af9023842

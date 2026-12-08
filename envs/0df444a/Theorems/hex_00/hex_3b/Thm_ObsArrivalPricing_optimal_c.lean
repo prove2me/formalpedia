@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_3b.Thm_ObsArrivalPricing_optimal_c
 -- name    : ObsArrivalPricing.optimal_c
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T12:42:59.576784+00:00
 -- url     : https://prove2.me/theorems/003b6750-409c-4737-ab19-cd57caaccab3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_0c.Thm_GlobalTheory_KStabBridge_e_mul_of_supp
 -- name    : GlobalTheory.KStabBridge.e_mul_of_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:14:03.15561+00:00
 -- url     : https://prove2.me/theorems/130c40b3-cfae-50e0-97ea-aca12597ee9f

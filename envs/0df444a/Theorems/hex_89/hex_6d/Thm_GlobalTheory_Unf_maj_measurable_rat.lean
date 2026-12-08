@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_6d.Thm_GlobalTheory_Unf_maj_measurable_rat
 -- name    : GlobalTheory.Unf.maj_measurable_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:09:44.802251+00:00
 -- url     : https://prove2.me/theorems/896dbc57-7d80-545a-9bd0-d0ccb256de67

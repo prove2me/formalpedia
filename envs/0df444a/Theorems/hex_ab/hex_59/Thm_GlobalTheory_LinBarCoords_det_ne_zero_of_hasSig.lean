@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_59.Thm_GlobalTheory_LinBarCoords_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.LinBarCoords.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:19:57.670479+00:00
 -- url     : https://prove2.me/theorems/ab592f1b-61db-56d9-a1b3-02e6670c1846

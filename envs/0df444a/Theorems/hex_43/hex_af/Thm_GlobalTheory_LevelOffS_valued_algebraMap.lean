@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_af.Thm_GlobalTheory_LevelOffS_valued_algebraMap
 -- name    : GlobalTheory.LevelOffS.valued_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:59:12.505363+00:00
 -- url     : https://prove2.me/theorems/43afb289-55b8-5e0a-9a41-45f43e177e7a

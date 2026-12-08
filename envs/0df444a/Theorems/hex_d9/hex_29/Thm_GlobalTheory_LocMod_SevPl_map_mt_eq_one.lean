@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_29.Thm_GlobalTheory_LocMod_SevPl_map_mt_eq_one
 -- name    : GlobalTheory.LocMod.SevPl.map_mt_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:18:51.805029+00:00
 -- url     : https://prove2.me/theorems/d929e343-93d1-5906-9a86-ea420c38a2da

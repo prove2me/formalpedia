@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_59.Thm_GlobalTheory_LocFlag_wP_wJ
 -- name    : GlobalTheory.LocFlag.wP_wJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:57:33.692254+00:00
 -- url     : https://prove2.me/theorems/125953ac-a381-5dbd-ab83-a005cbc27c32

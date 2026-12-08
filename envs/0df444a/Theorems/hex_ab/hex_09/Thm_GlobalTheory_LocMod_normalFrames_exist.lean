@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_09.Thm_GlobalTheory_LocMod_normalFrames_exist
 -- name    : GlobalTheory.LocMod.normalFrames_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:55:53.903476+00:00
 -- url     : https://prove2.me/theorems/ab09d306-8f09-51a2-bec9-8bcfb8dcd26e

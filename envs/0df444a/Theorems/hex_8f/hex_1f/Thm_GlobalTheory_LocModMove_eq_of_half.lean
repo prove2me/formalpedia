@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1f.Thm_GlobalTheory_LocModMove_eq_of_half
 -- name    : GlobalTheory.LocModMove.eq_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:19:25.609426+00:00
 -- url     : https://prove2.me/theorems/8f1f83c4-8790-5984-8229-0b1dc6515613

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_71.Thm_GlobalTheory_CompanionTheory_CutOff_etaOf_ne
 -- name    : GlobalTheory.CompanionTheory.CutOff.etaOf_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:24:25.101675+00:00
 -- url     : https://prove2.me/theorems/3e719ee9-ed22-55d2-8db9-c4705bb4993b

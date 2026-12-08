@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a4.Thm_GlobalTheory_PlaceProducts_mulVec_loc
 -- name    : GlobalTheory.PlaceProducts.mulVec_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:15:52.637282+00:00
 -- url     : https://prove2.me/theorems/cda46464-7f17-5b30-8228-2d10380ae9a5

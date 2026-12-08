@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_aa.Thm_GlobalTheory_FinPl_RamUnit_rep_apply
 -- name    : GlobalTheory.FinPl.RamUnit.rep_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:11:57.392864+00:00
 -- url     : https://prove2.me/theorems/25aa84f2-e715-5e15-9e21-0e4f08327500

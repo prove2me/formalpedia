@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_2f.Thm_P2M_GlobalTheory_CjNeg_theta_negS__31c5f5246e3b
 -- name    : P2M_GlobalTheory_CjNeg_theta_negS__31c5f5246e3b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T20:56:00.640438+00:00
 -- url     : https://prove2.me/theorems/222f5632-3e97-5708-9bc0-2c40da641b39

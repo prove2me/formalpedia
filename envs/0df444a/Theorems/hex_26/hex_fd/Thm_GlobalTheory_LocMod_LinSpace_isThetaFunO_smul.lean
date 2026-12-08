@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_fd.Thm_GlobalTheory_LocMod_LinSpace_isThetaFunO_smul
 -- name    : GlobalTheory.LocMod.LinSpace.isThetaFunO_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:19:27.609933+00:00
 -- url     : https://prove2.me/theorems/26fdc927-72d4-5a58-af36-41108993749c

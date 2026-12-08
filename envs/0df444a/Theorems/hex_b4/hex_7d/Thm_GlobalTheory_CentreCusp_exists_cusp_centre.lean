@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7d.Thm_GlobalTheory_CentreCusp_exists_cusp_centre
 -- name    : GlobalTheory.CentreCusp.exists_cusp_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:11:19.391018+00:00
 -- url     : https://prove2.me/theorems/b47d38d3-1ef8-582b-a754-bed4bc5f56ed

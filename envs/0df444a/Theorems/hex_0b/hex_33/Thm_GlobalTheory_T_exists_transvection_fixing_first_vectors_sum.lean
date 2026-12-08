@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_33.Thm_GlobalTheory_T_exists_transvection_fixing_first_vectors_sum
 -- name    : GlobalTheory.T.exists_transvection_fixing_first_vectors_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:25:54.615169+00:00
 -- url     : https://prove2.me/theorems/0b332e30-81ab-50df-b7f3-af346a5fba06

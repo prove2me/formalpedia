@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_2a.Thm_GlobalTheory_SepRows_goodRows
 -- name    : GlobalTheory.SepRows.goodRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:19:27.077729+00:00
 -- url     : https://prove2.me/theorems/332af1ec-3bac-5750-9140-ca839aa57390

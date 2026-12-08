@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f8.Thm_GlobalTheory_GodementSectionReduction_exists_decomp
 -- name    : GlobalTheory.GodementSectionReduction.exists_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:58:57.777554+00:00
 -- url     : https://prove2.me/theorems/dff81628-1166-5a35-b8de-4f3f67079a1d

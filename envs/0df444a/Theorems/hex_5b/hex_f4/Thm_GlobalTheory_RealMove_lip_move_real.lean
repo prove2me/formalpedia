@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f4.Thm_GlobalTheory_RealMove_lip_move_real
 -- name    : GlobalTheory.RealMove.lip_move_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:10:36.781329+00:00
 -- url     : https://prove2.me/theorems/5bf480d4-71d9-5379-8151-716cc7bc6bb2

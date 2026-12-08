@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_c6.Thm_GlobalTheory_SWLink_mulz
 -- name    : GlobalTheory.SWLink.mulz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:02:35.455914+00:00
 -- url     : https://prove2.me/theorems/5fc62fff-6621-5806-83c2-b5a60f3c1363

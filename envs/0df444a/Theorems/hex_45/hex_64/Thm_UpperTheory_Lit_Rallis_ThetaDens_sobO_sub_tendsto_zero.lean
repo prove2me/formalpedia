@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_64.Thm_UpperTheory_Lit_Rallis_ThetaDens_sobO_sub_tendsto_zero
 -- name    : UpperTheory.Lit.Rallis.ThetaDens.sobO_sub_tendsto_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:52:13.161827+00:00
 -- url     : https://prove2.me/theorems/4564d950-0730-5953-a25a-1ebc6a2332e6

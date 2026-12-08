@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_db.Thm_GlobalTheory_HeisPure_evFin_int
 -- name    : GlobalTheory.HeisPure.evFin_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:22:15.844413+00:00
 -- url     : https://prove2.me/theorems/9ddbb84d-f0a3-509e-8779-48545703e2d5

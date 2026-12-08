@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_cb.Thm_GlobalTheory_FinPl_DblInh_exists_pairDat
 -- name    : GlobalTheory.FinPl.DblInh.exists_pairDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:43:41.458686+00:00
 -- url     : https://prove2.me/theorems/7dcbc1c8-ab5e-5ec2-b99e-a24368d82d93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d2.Thm_GlobalTheory_FockMoment_scaleEquiv_apply
 -- name    : GlobalTheory.FockMoment.scaleEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:31:17.840372+00:00
 -- url     : https://prove2.me/theorems/0cd2762c-6421-5f41-9d09-3b44be599496

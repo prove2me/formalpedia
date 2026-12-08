@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_c2.Thm_Formalism_MainNotions_TestSideCounting_Hten_flW
 -- name    : Formalism.MainNotions.TestSideCounting.Hten_flW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:18:34.211517+00:00
 -- url     : https://prove2.me/theorems/9ec26c08-d32e-5d6e-8e97-6338b8d89c7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b0.Thm_GlobalTheory_T_exists_nat_mul_splitHalf_latticeCoordinates_integral
 -- name    : GlobalTheory.T.exists_nat_mul_splitHalf_latticeCoordinates_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:38:33.294567+00:00
 -- url     : https://prove2.me/theorems/14b0e43d-7765-59b2-aa04-c307b7137bbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a8.Thm_GlobalTheory_Twist_RatLatO_rat_mul_mem_latO
 -- name    : GlobalTheory.Twist.RatLatO.rat_mul_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:56:13.507648+00:00
 -- url     : https://prove2.me/theorems/83a8157f-0aa2-52be-bc53-7129b8d2150c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_cc.Thm_GlobalTheory_SliceModelT_isThetaFunO_sliceT_left
 -- name    : GlobalTheory.SliceModelT.isThetaFunO_sliceT_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:19:19.78272+00:00
 -- url     : https://prove2.me/theorems/32cc50c8-58aa-58f5-9659-0190dc8770a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_1a.Thm_GlobalTheory_LocFlag_comp_vanish
 -- name    : GlobalTheory.LocFlag.comp_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:55:24.784255+00:00
 -- url     : https://prove2.me/theorems/e81a826b-3acb-5e92-9c41-75f0471863af

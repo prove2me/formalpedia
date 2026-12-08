@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_43.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_fockR_Lin
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.fockR_Lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:49:13.700092+00:00
 -- url     : https://prove2.me/theorems/ae43ea41-39f2-5f0c-80fb-25ac9045db24

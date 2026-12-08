@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_71.Thm_GlobalTheory_AscFinInhab_coordH_symm_zero
 -- name    : GlobalTheory.AscFinInhab.coordH_symm_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:59:15.348994+00:00
 -- url     : https://prove2.me/theorems/6f71dd45-24a2-5f6d-a8ad-20dcb9e76fd6

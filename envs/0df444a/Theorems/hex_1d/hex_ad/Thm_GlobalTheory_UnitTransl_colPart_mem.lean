@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ad.Thm_GlobalTheory_UnitTransl_colPart_mem
 -- name    : GlobalTheory.UnitTransl.colPart_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:08:59.342509+00:00
 -- url     : https://prove2.me/theorems/1dad50c7-4c0e-5358-8c09-d43a01f2ab24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_0b.Thm_CollectiveDFS_mixing_lemma
 -- name    : CollectiveDFS.mixing_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T16:01:14.929635+00:00
 -- url     : https://prove2.me/theorems/690b6a65-5f63-4c6e-9d82-6b6399d23b8c

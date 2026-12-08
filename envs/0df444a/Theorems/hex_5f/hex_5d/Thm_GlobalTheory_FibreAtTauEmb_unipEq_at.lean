@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_5d.Thm_GlobalTheory_FibreAtTauEmb_unipEq_at
 -- name    : GlobalTheory.FibreAtTauEmb.unipEq_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:48:31.317977+00:00
 -- url     : https://prove2.me/theorems/5f5d82d4-8ee2-5ee3-b9f6-2a18e60af0c7

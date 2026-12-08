@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b4.Thm_GlobalTheory_FlatUnip_suppAt_levi
 -- name    : GlobalTheory.FlatUnip.suppAt_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:30:47.240803+00:00
 -- url     : https://prove2.me/theorems/90b4387f-0056-5761-9ba3-275b49185779

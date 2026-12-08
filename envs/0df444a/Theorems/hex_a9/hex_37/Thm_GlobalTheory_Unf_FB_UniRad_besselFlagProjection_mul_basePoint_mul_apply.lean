@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_37.Thm_GlobalTheory_Unf_FB_UniRad_besselFlagProjection_mul_basePoint_mul_apply
 -- name    : GlobalTheory.Unf.FB.UniRad.besselFlagProjection_mul_basePoint_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:16:58.463788+00:00
 -- url     : https://prove2.me/theorems/a937940f-f308-5c5d-8d3d-8622b9f2ccc5

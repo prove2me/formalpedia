@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ab.Thm_GlobalTheory_FinPl_CosetPairing_fpair_charInd_cosetInd
 -- name    : GlobalTheory.FinPl.CosetPairing.fpair_charInd_cosetInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:40:13.529768+00:00
 -- url     : https://prove2.me/theorems/5bab1564-192f-5dee-8f65-c58d77671227

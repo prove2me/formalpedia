@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e5.Thm_GlobalTheory_AdSpan_ReVec_L_norm
 -- name    : GlobalTheory.AdSpan.ReVec.L_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:13:30.184389+00:00
 -- url     : https://prove2.me/theorems/0ae58373-fe47-5eb9-aeb3-352671ae5635

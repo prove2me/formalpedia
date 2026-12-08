@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_51.Thm_GlobalTheory_CjNeg_theta_heis_neg
 -- name    : GlobalTheory.CjNeg.theta_heis_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T20:56:04.841928+00:00
 -- url     : https://prove2.me/theorems/03512be7-2270-55fd-b329-d9ad04255343

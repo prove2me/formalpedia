@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_de.Thm_GlobalTheory_FinPl_decompAt
 -- name    : GlobalTheory.FinPl.decompAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:42:45.095293+00:00
 -- url     : https://prove2.me/theorems/72de9724-e529-5332-8bb7-84a6d0df421a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_05.Thm_Formalism_L2_Col_rec_frm_stab_inj
 -- name    : Formalism.L2.Col.rec_frm_stab_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:10:41.417867+00:00
 -- url     : https://prove2.me/theorems/de05f550-3067-5adf-b095-c5c9c22c3bc5

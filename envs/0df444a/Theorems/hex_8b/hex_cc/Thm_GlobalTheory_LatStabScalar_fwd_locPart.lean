@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_cc.Thm_GlobalTheory_LatStabScalar_fwd_locPart
 -- name    : GlobalTheory.LatStabScalar.fwd_locPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:37:28.174835+00:00
 -- url     : https://prove2.me/theorems/8bccde54-34e7-5c71-adee-6126056dc17e

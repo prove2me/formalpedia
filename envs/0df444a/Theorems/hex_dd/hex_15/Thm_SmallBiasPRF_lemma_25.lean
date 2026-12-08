@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_15.Thm_SmallBiasPRF_lemma_25
 -- name    : SmallBiasPRF.lemma_25
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T09:12:26.992369+00:00
 -- url     : https://prove2.me/theorems/dd15b152-9fb5-44bc-b99f-b2165a0f31da

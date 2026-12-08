@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_0d.Thm_Formalism_L2_Col_recChain_nonempty
 -- name    : Formalism.L2.Col.recChain_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:11:43.102202+00:00
 -- url     : https://prove2.me/theorems/180d533e-4aea-5500-b9a2-d28558ab7de6

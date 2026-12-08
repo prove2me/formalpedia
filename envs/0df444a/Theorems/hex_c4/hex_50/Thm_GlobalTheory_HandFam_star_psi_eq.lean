@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_50.Thm_GlobalTheory_HandFam_star_psi_eq
 -- name    : GlobalTheory.HandFam.star_psi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:01:07.03721+00:00
 -- url     : https://prove2.me/theorems/c450df57-fb00-57da-bf45-6782b3e30484

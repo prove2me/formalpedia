@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ed.Thm_GlobalTheory_SeeSaw_Model_reOm_theta
 -- name    : GlobalTheory.SeeSaw.Model.reOm_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:46:49.025514+00:00
 -- url     : https://prove2.me/theorems/92ed4789-f19d-54a4-ad43-a1976d4b9292

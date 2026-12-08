@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_fe.Thm_P2M_GlobalTheory_SiegelTypings_family_iff__6a09828e822b
 -- name    : P2M_GlobalTheory_SiegelTypings_family_iff__6a09828e822b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:52:35.76865+00:00
 -- url     : https://prove2.me/theorems/d4fec64e-d79c-54aa-9c66-4202230e167a

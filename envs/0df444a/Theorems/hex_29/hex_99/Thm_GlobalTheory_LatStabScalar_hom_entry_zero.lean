@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_99.Thm_GlobalTheory_LatStabScalar_hom_entry_zero
 -- name    : GlobalTheory.LatStabScalar.hom_entry_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:37:00.036071+00:00
 -- url     : https://prove2.me/theorems/29994c7c-15b2-5707-a93a-49b3516a2c07

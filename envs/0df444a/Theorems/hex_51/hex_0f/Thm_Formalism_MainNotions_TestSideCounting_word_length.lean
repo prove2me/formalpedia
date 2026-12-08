@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_0f.Thm_Formalism_MainNotions_TestSideCounting_word_length
 -- name    : Formalism.MainNotions.TestSideCounting.word_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:17:38.977419+00:00
 -- url     : https://prove2.me/theorems/510f4d81-2f0c-5ffd-bea9-683c1688cf30

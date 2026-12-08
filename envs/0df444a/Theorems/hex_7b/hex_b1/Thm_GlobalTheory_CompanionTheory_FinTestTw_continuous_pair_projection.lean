@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b1.Thm_GlobalTheory_CompanionTheory_FinTestTw_continuous_pair_projection
 -- name    : GlobalTheory.CompanionTheory.FinTestTw.continuous_pair_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:43:21.887886+00:00
 -- url     : https://prove2.me/theorems/7bb1cc18-6f28-51a3-a445-32a2f1253627

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_1b.Thm_GlobalTheory_LiftFrameMod_exists_idem_over
 -- name    : GlobalTheory.LiftFrameMod.exists_idem_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:39:48.68395+00:00
 -- url     : https://prove2.me/theorems/fa1be4d0-e767-58e6-81bf-773df44fe90c

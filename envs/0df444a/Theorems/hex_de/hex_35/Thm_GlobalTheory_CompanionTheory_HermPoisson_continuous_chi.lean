@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_35.Thm_GlobalTheory_CompanionTheory_HermPoisson_continuous_chi
 -- name    : GlobalTheory.CompanionTheory.HermPoisson.continuous_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:49:54.272059+00:00
 -- url     : https://prove2.me/theorems/de35e763-0336-5bb4-b393-d31694edb0b3

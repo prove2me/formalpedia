@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c1.Thm_GlobalTheory_LocOm_exists_common_integral_multiplier
 -- name    : GlobalTheory.LocOm.exists_common_integral_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:31:25.391944+00:00
 -- url     : https://prove2.me/theorems/b1c13339-e825-5fdc-88d2-b4c2fa312e57

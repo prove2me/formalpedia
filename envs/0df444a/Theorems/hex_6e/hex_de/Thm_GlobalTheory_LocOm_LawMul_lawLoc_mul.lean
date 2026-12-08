@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_de.Thm_GlobalTheory_LocOm_LawMul_lawLoc_mul
 -- name    : GlobalTheory.LocOm.LawMul.lawLoc_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:32:50.498513+00:00
 -- url     : https://prove2.me/theorems/6eded44c-1d23-5939-a470-a1241ea72386

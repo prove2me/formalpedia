@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ed.Thm_GlobalTheory_CompanionTheory_ThTot_polyV_eq
 -- name    : GlobalTheory.CompanionTheory.ThTot.polyV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:03:42.409479+00:00
 -- url     : https://prove2.me/theorems/28ed2ecb-a2ff-5a76-b13a-54a9fc5b3a5f

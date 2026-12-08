@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_68.Thm_SmallBiasPRF_Supplement_theorem_6
 -- name    : SmallBiasPRF.Supplement.theorem_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T03:06:25.024697+00:00
 -- url     : https://prove2.me/theorems/d668a8dc-c947-4898-bddc-7abbcaf17285

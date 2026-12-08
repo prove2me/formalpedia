@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b6.Thm_GlobalTheory_AnnihMat_hO_single
 -- name    : GlobalTheory.AnnihMat.hO_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:25:54.867396+00:00
 -- url     : https://prove2.me/theorems/9bb65052-8614-5ad3-9df8-bd674f21add1

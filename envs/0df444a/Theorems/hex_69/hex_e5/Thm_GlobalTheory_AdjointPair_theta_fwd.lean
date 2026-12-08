@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e5.Thm_GlobalTheory_AdjointPair_theta_fwd
 -- name    : GlobalTheory.AdjointPair.theta_fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T20:59:04.186662+00:00
 -- url     : https://prove2.me/theorems/69e5747c-724d-5508-b784-10f98d3619ae

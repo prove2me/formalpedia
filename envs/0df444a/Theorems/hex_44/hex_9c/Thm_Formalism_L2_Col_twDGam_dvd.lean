@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9c.Thm_Formalism_L2_Col_twDGam_dvd
 -- name    : Formalism.L2.Col.twDGam_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:11:28.581578+00:00
 -- url     : https://prove2.me/theorems/449cb0b5-a63d-5bf0-822e-18035c598dee

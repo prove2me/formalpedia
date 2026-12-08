@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c5.Thm_GlobalTheory_T_siegelTorusElement_real_components_of_frame
 -- name    : GlobalTheory.T.siegelTorusElement_real_components_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:29:00.327492+00:00
 -- url     : https://prove2.me/theorems/26c53769-6fd3-50e5-b32f-245009cdc0af

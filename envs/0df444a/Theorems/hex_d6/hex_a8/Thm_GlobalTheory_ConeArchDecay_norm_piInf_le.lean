@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_a8.Thm_GlobalTheory_ConeArchDecay_norm_piInf_le
 -- name    : GlobalTheory.ConeArchDecay.norm_piInf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:57:58.580255+00:00
 -- url     : https://prove2.me/theorems/d6a845f0-e4f5-58c9-88d0-4b809b945f5b

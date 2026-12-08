@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_10.Thm_GlobalTheory_KStabBridge_mem_latHat_iff_lift
 -- name    : GlobalTheory.KStabBridge.mem_latHat_iff_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:12:52.463811+00:00
 -- url     : https://prove2.me/theorems/4310e8a9-0761-5484-b675-e9ee3f55aadc

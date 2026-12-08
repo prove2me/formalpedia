@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ca.Thm_GlobalTheory_HeisTaylor_der_rem
 -- name    : GlobalTheory.HeisTaylor.der_rem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:06:01.837483+00:00
 -- url     : https://prove2.me/theorems/afca7658-74ee-5d2d-8cfb-ddf1f7a61d47

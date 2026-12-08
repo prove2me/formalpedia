@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_09.Thm_GlobalTheory_KFinDecay_decayAt_of_kFin
 -- name    : GlobalTheory.KFinDecay.decayAt_of_kFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:08:11.615987+00:00
 -- url     : https://prove2.me/theorems/fc09c4c7-63bc-5f92-aa93-9bb98a914eb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ef.Thm_PositivityTheory_Rg_Rsw_L_LBumpEx_exists_nat_mul_mem
 -- name    : PositivityTheory.Rg.Rsw.L.LBumpEx.exists_nat_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:35:55.62269+00:00
 -- url     : https://prove2.me/theorems/76ef9b2e-3b12-53a9-b3af-147984845418

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_39.Thm_GlobalTheory_FlatTransLaw_bes_Y_ne
 -- name    : GlobalTheory.FlatTransLaw.bes_Y_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:57:40.295992+00:00
 -- url     : https://prove2.me/theorems/ab395979-810a-578f-957f-c2a6720c9d9c

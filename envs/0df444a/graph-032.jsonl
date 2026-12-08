@@ -67805,13 +67805,13 @@
 {"parent": "ObliviousRSP_modifiedBobState", "child": "ObliviousRSP_maxEnt", "via": ["statement"]}
 {"parent": "ObliviousRSP_modifiedBobState", "child": "WildeQIT_partialTrace", "via": ["statement"]}
 {"parent": "ObliviousRSP_povmElement", "child": "ObliviousRSP_maxEnt", "via": ["statement"]}
-{"parent": "ObsArrivalPricing.buyer_problem_solvable", "child": "ObsArrivalPricing_Model", "via": ["statement"]}
-{"parent": "ObsArrivalPricing.lemma_1", "child": "ObsArrivalPricing_Model", "via": ["statement"]}
-{"parent": "ObsArrivalPricing.lemma_2", "child": "ObsArrivalPricing_PeriodicPolicy", "via": ["statement"]}
-{"parent": "ObsArrivalPricing.lemma_3", "child": "ObsArrivalPricing_PeriodicPolicy", "via": ["statement"]}
-{"parent": "ObsArrivalPricing.optimal_c", "child": "ObsArrivalPricing_Model", "via": ["statement"]}
-{"parent": "ObsArrivalPricing.phat_feasible", "child": "ObsArrivalPricing_PeriodicPolicy", "via": ["statement"]}
-{"parent": "ObsArrivalPricing.proposition_3", "child": "ObsArrivalPricing_PeriodicPolicy", "via": ["statement"]}
+{"parent": "ObsArrivalPricing.buyer_problem_solvable", "child": "ObsArrivalPricing_Model", "via": ["solution", "statement"]}
+{"parent": "ObsArrivalPricing.lemma_1", "child": "ObsArrivalPricing_Model", "via": ["solution", "statement"]}
+{"parent": "ObsArrivalPricing.lemma_2", "child": "ObsArrivalPricing_PeriodicPolicy", "via": ["solution", "statement"]}
+{"parent": "ObsArrivalPricing.lemma_3", "child": "ObsArrivalPricing_PeriodicPolicy", "via": ["solution", "statement"]}
+{"parent": "ObsArrivalPricing.optimal_c", "child": "ObsArrivalPricing_Model", "via": ["solution", "statement"]}
+{"parent": "ObsArrivalPricing.phat_feasible", "child": "ObsArrivalPricing_PeriodicPolicy", "via": ["solution", "statement"]}
+{"parent": "ObsArrivalPricing.proposition_3", "child": "ObsArrivalPricing_PeriodicPolicy", "via": ["solution", "statement"]}
 {"parent": "ObsArrivalPricing.theorem_1", "child": "ObsArrivalPricing_Model", "via": ["statement"]}
 {"parent": "ObsArrivalPricing_Model", "child": "ValuePersPricing_Deviation_Model", "via": ["statement"]}
 {"parent": "ObsArrivalPricing_PeriodicPolicy", "child": "ObsArrivalPricing_Model", "via": ["statement"]}
@@ -79555,12 +79555,12 @@
 {"parent": "OptTwoSrcExt.corollary_3_32", "child": "LowErrExt_indepPair", "via": ["statement"]}
 {"parent": "OptTwoSrcExt.corollary_3_32", "child": "OptTwoSrcExt_fourier", "via": ["statement"]}
 {"parent": "OptTwoSrcExt.corollary_3_32", "child": "OptTwoSrcExt_rank2", "via": ["statement"]}
-{"parent": "OptTwoSrcExt.corollary_4_4", "child": "FuzzyExtractors_Hamming_Basic", "via": ["statement"]}
-{"parent": "OptTwoSrcExt.corollary_4_4", "child": "LowErrExt_indepPair", "via": ["statement"]}
-{"parent": "OptTwoSrcExt.corollary_4_6", "child": "LowErrExt_IsTwoSourceExtractor", "via": ["statement"]}
-{"parent": "OptTwoSrcExt.lemma_2_11", "child": "FuzzyExtractors_Hamming_Basic", "via": ["statement"]}
-{"parent": "OptTwoSrcExt.lemma_2_11", "child": "LowErrExt_indepPair", "via": ["statement"]}
-{"parent": "OptTwoSrcExt.lemma_2_11", "child": "OptTwoSrcExt_fourier", "via": ["statement"]}
+{"parent": "OptTwoSrcExt.corollary_4_4", "child": "FuzzyExtractors_Hamming_Basic", "via": ["solution", "statement"]}
+{"parent": "OptTwoSrcExt.corollary_4_4", "child": "LowErrExt_indepPair", "via": ["solution", "statement"]}
+{"parent": "OptTwoSrcExt.corollary_4_6", "child": "LowErrExt_IsTwoSourceExtractor", "via": ["solution", "statement"]}
+{"parent": "OptTwoSrcExt.lemma_2_11", "child": "FuzzyExtractors_Hamming_Basic", "via": ["solution", "statement"]}
+{"parent": "OptTwoSrcExt.lemma_2_11", "child": "LowErrExt_indepPair", "via": ["solution", "statement"]}
+{"parent": "OptTwoSrcExt.lemma_2_11", "child": "OptTwoSrcExt_fourier", "via": ["solution", "statement"]}
 {"parent": "OptTwoSrcExt.lemma_2_23", "child": "FuzzyExtractors_Hamming_Basic", "via": ["statement"]}
 {"parent": "OptTwoSrcExt.lemma_2_23", "child": "LowErrExt_IsPolyTime", "via": ["statement"]}
 {"parent": "OptTwoSrcExt.lemma_4_1", "child": "FuzzyExtractors_Hamming_Basic", "via": ["statement"]}

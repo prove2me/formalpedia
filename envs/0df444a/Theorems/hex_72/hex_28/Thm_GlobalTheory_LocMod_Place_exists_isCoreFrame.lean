@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_28.Thm_GlobalTheory_LocMod_Place_exists_isCoreFrame
 -- name    : GlobalTheory.LocMod.Place.exists_isCoreFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:55:57.667059+00:00
 -- url     : https://prove2.me/theorems/72282155-1339-5dde-aaed-ec8286147a1e

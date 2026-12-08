@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b6.Thm_GlobalTheory_UnitaryEmbeddingGroup_mem_rational_of_embedding_rational
 -- name    : GlobalTheory.UnitaryEmbeddingGroup.mem_rational_of_embedding_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:16:59.214059+00:00
 -- url     : https://prove2.me/theorems/0eb607c7-1d54-5d8f-a86f-3c72cb2f2b2f

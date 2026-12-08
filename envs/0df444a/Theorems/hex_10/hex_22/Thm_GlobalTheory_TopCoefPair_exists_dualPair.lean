@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_22.Thm_GlobalTheory_TopCoefPair_exists_dualPair
 -- name    : GlobalTheory.TopCoefPair.exists_dualPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:12:03.434476+00:00
 -- url     : https://prove2.me/theorems/102262e0-2ed2-5fab-863e-239d4b003e35

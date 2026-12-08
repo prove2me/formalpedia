@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_49.Thm_GlobalTheory_T_typePrimePlace_mem_or_conj_genusTypePlaceSet
 -- name    : GlobalTheory.T.typePrimePlace_mem_or_conj_genusTypePlaceSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:20:45.06449+00:00
 -- url     : https://prove2.me/theorems/44490c4c-3942-5a16-a0bd-55730121de45

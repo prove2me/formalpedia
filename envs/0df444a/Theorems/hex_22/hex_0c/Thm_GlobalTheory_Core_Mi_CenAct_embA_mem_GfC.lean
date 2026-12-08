@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_0c.Thm_GlobalTheory_Core_Mi_CenAct_embA_mem_GfC
 -- name    : GlobalTheory.Core.Mi.CenAct.embA_mem_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:38:40.36255+00:00
 -- url     : https://prove2.me/theorems/220cf3d9-0e1a-53b2-901b-d26d6475f314

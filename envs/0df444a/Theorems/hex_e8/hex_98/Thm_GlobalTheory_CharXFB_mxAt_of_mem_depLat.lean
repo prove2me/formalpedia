@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_98.Thm_GlobalTheory_CharXFB_mxAt_of_mem_depLat
 -- name    : GlobalTheory.CharXFB.mxAt_of_mem_depLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:58:03.658653+00:00
 -- url     : https://prove2.me/theorems/e898f493-0044-5683-87ea-3021408201db

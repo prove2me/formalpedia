@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_58.Thm_GlobalTheory_IwSplitFrame_iwasawa_span_split
 -- name    : GlobalTheory.IwSplitFrame.iwasawa_span_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:08:07.12848+00:00
 -- url     : https://prove2.me/theorems/8a582d51-9d7e-5f37-ac22-3ead4bc7f303

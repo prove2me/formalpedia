@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_7c.Thm_GlobalTheory_Unf_FB_ratV_mulVec_rat
 -- name    : GlobalTheory.Unf.FB.ratV_mulVec_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:11:38.455728+00:00
 -- url     : https://prove2.me/theorems/5a7c0a55-841d-5601-af71-6be7b70f0dc0

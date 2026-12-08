@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_79.Thm_GlobalTheory_HeckeSplitGen_tendsto_mkEF
 -- name    : GlobalTheory.HeckeSplitGen.tendsto_mkEF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:36:01.340631+00:00
 -- url     : https://prove2.me/theorems/43797001-2bb3-5b76-a868-849e274dc0be

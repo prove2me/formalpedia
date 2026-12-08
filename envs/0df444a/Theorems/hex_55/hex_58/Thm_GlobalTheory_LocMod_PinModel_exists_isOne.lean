@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_58.Thm_GlobalTheory_LocMod_PinModel_exists_isOne
 -- name    : GlobalTheory.LocMod.PinModel.exists_isOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:28:58.980304+00:00
 -- url     : https://prove2.me/theorems/555864d5-1c08-5768-80e9-1d355649ad7b

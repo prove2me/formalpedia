@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_af.Thm_GlobalTheory_FixedUnitNorm_Coords_mem_intV_coords
 -- name    : GlobalTheory.FixedUnitNorm.Coords.mem_intV_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:19:01.481509+00:00
 -- url     : https://prove2.me/theorems/f8afae76-bed3-526b-9934-c4d42083bb0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_4c.Thm_GlobalTheory_FinPl_Frame_isLat_of_isLatMoved
 -- name    : GlobalTheory.FinPl.Frame.isLat_of_isLatMoved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:37:48.113024+00:00
 -- url     : https://prove2.me/theorems/154cfbe4-f0b3-5bb4-8b89-97d4df61c21d

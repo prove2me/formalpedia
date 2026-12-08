@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ac.Thm_OptTwoSrcExt_lemma_3_30
 -- name    : OptTwoSrcExt.lemma_3_30
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T20:25:06.012642+00:00
 -- url     : https://prove2.me/theorems/3bac5f47-51fb-4740-8ded-c8d341023eb2

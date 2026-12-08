@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_69.Thm_GlobalTheory_Unf_FB_besselBasePointLeftInverse_mul_snocMatrix
 -- name    : GlobalTheory.Unf.FB.besselBasePointLeftInverse_mul_snocMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:19:16.123615+00:00
 -- url     : https://prove2.me/theorems/f16927fa-9418-5007-9651-fee3c9e0cc04

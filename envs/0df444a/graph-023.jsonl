@@ -16543,9 +16543,9 @@
 {"parent": "MaskingHardness.Supplement.theorem_6_6", "child": "MaskingHardness_Supplement_IsMonotoneMixingFidelity", "via": ["statement"]}
 {"parent": "MaskingHardness.Supplement.theorem_6_7", "child": "MaskingHardness_IsDist", "via": ["statement"]}
 {"parent": "MaskingHardness.Supplement.theorem_6_7", "child": "MaskingHardness_Supplement_signVal", "via": ["statement"]}
-{"parent": "MaskingHardness.lemma_A_1", "child": "MaskingHardness_IsConvConcConj", "via": ["statement"]}
-{"parent": "MaskingHardness.lemma_A_1", "child": "MaskingHardness_centered", "via": ["statement"]}
-{"parent": "MaskingHardness.lemma_A_1", "child": "MaskingHardness_shiftH", "via": ["statement"]}
+{"parent": "MaskingHardness.lemma_A_1", "child": "MaskingHardness_IsConvConcConj", "via": ["solution", "statement"]}
+{"parent": "MaskingHardness.lemma_A_1", "child": "MaskingHardness_centered", "via": ["solution", "statement"]}
+{"parent": "MaskingHardness.lemma_A_1", "child": "MaskingHardness_shiftH", "via": ["solution", "statement"]}
 {"parent": "MaskingHardness.lemma_A_2", "child": "MaskingHardness_IsConvConcConjWith", "via": ["statement"]}
 {"parent": "MaskingHardness.lemma_A_2", "child": "MaskingHardness_IsDist", "via": ["statement"]}
 {"parent": "MaskingHardness.lemma_A_2", "child": "MaskingHardness_constraintR", "via": ["statement"]}

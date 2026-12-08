@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_6e.Thm_GlobalTheory_AscFin_AnnPieces_symplO_extX_left
 -- name    : GlobalTheory.AscFin.AnnPieces.symplO_extX_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:05:05.160995+00:00
 -- url     : https://prove2.me/theorems/206e3eef-76dc-5be0-a9a6-3b5ec1363d5f

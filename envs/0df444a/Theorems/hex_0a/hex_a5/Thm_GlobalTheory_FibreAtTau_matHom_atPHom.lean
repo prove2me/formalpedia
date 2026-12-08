@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a5.Thm_GlobalTheory_FibreAtTau_matHom_atPHom
 -- name    : GlobalTheory.FibreAtTau.matHom_atPHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:41:49.736906+00:00
 -- url     : https://prove2.me/theorems/0aa5626e-05a6-5825-b8c8-e60717f9fb81

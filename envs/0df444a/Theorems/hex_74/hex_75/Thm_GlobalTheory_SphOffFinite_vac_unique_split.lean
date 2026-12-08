@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_75.Thm_GlobalTheory_SphOffFinite_vac_unique_split
 -- name    : GlobalTheory.SphOffFinite.vac_unique_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:59:52.619028+00:00
 -- url     : https://prove2.me/theorems/747522b2-d77c-5df6-9acc-d33b3fa2c20b

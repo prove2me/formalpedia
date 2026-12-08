@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_80.Thm_GlobalTheory_Unf_MajInt_summable_nine_pow_mul_inv_sq_succ
 -- name    : GlobalTheory.Unf.MajInt.summable_nine_pow_mul_inv_sq_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:02:06.852474+00:00
 -- url     : https://prove2.me/theorems/70802e00-c820-5343-8e96-7b831822dd06

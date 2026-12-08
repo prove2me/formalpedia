@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ee.Thm_GlobalTheory_FlatUnip_heisO_zero
 -- name    : GlobalTheory.FlatUnip.heisO_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:30:49.507893+00:00
 -- url     : https://prove2.me/theorems/84ee24c6-563f-503f-8ff7-4a8e46bbf280

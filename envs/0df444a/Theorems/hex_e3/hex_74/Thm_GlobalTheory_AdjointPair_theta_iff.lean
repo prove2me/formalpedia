@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_74.Thm_GlobalTheory_AdjointPair_theta_iff
 -- name    : GlobalTheory.AdjointPair.theta_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:00:25.483678+00:00
 -- url     : https://prove2.me/theorems/e3744a9a-97a4-56ca-b472-e32a743a1fdd

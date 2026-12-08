@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_21.Thm_GlobalTheory_TwInputs_Move_scale_fwd
 -- name    : GlobalTheory.TwInputs.Move.scale_fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:02:09.740959+00:00
 -- url     : https://prove2.me/theorems/b121072e-56ee-56c5-afe5-366289f1dbb4

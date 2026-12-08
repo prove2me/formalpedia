@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_08.Thm_GlobalTheory_T_finite_z_span_integral_representation
 -- name    : GlobalTheory.T.finite_z_span_integral_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:48:28.980795+00:00
 -- url     : https://prove2.me/theorems/890888f8-6698-5faf-8a81-25f08d72dc2c

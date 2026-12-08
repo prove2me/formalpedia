@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_84.Thm_GlobalTheory_LocMod_Witness_exists_isLoc
 -- name    : GlobalTheory.LocMod.Witness.exists_isLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:28:49.104194+00:00
 -- url     : https://prove2.me/theorems/5b848732-b224-5c16-a4fa-2989b9a54641

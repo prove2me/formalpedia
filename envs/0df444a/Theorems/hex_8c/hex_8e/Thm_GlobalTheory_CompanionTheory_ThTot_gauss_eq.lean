@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_8e.Thm_GlobalTheory_CompanionTheory_ThTot_gauss_eq
 -- name    : GlobalTheory.CompanionTheory.ThTot.gauss_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:05:13.217235+00:00
 -- url     : https://prove2.me/theorems/8c8eb743-5847-5270-a3b2-da581f7721a3

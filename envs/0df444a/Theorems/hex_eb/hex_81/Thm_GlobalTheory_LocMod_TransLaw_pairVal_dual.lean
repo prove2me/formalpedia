@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_81.Thm_GlobalTheory_LocMod_TransLaw_pairVal_dual
 -- name    : GlobalTheory.LocMod.TransLaw.pairVal_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:56:20.296765+00:00
 -- url     : https://prove2.me/theorems/eb81707a-f5c4-5c5c-8bd3-23cb1e942301

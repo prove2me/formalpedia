@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_98.Thm_GlobalTheory_CompanionTheory_FourierN_continuous_sym
 -- name    : GlobalTheory.CompanionTheory.FourierN.continuous_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:25:34.43594+00:00
 -- url     : https://prove2.me/theorems/2c981f83-a788-51b5-ae97-c351189e7c29

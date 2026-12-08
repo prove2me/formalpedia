@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_cb.Thm_GlobalTheory_SWLagSame_gram_conjT
 -- name    : GlobalTheory.SWLagSame.gram_conjT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:12:32.457637+00:00
 -- url     : https://prove2.me/theorems/e8cb7e22-0ea5-5408-8e56-9187c4cd5c20

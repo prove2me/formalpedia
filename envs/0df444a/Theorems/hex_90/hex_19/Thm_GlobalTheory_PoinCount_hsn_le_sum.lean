@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_19.Thm_GlobalTheory_PoinCount_hsn_le_sum
 -- name    : GlobalTheory.PoinCount.hsn_le_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:02:24.048568+00:00
 -- url     : https://prove2.me/theorems/9019ccbc-2f11-53fe-a8b4-b5c0c52e44a0

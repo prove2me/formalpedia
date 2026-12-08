@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ab.Thm_HybridXorLift_one_query_eq_parallel_one_slot
 -- name    : HybridXorLift.one_query_eq_parallel_one_slot
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T12:17:03.205834+00:00
 -- url     : https://prove2.me/theorems/15ab9880-661c-4419-a81e-235da866e2e2

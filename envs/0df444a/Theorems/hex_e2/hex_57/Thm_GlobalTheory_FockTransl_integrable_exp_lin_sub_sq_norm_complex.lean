@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_57.Thm_GlobalTheory_FockTransl_integrable_exp_lin_sub_sq_norm_complex
 -- name    : GlobalTheory.FockTransl.integrable_exp_lin_sub_sq_norm_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:30:59.889619+00:00
 -- url     : https://prove2.me/theorems/e25781b8-0066-5991-9cd4-0a1fb5dcbc2c

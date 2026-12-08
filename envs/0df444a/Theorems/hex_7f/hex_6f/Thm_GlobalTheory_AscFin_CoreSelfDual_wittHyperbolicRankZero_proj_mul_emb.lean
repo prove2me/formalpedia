@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_6f.Thm_GlobalTheory_AscFin_CoreSelfDual_wittHyperbolicRankZero_proj_mul_emb
 -- name    : GlobalTheory.AscFin.CoreSelfDual.wittHyperbolicRankZero_proj_mul_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:04:48.708226+00:00
 -- url     : https://prove2.me/theorems/7f6f8965-2e87-5f81-881a-6e189f260f85

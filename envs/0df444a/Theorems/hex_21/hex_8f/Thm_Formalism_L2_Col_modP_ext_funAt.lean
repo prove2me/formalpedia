@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_8f.Thm_Formalism_L2_Col_modP_ext_funAt
 -- name    : Formalism.L2.Col.modP.ext_funAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:10:51.125055+00:00
 -- url     : https://prove2.me/theorems/218ffbaa-5ad1-5caf-9b13-21880a1b916a

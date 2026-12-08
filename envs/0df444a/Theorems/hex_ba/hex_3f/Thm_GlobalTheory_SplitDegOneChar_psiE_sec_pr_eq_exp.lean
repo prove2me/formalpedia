@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_3f.Thm_GlobalTheory_SplitDegOneChar_psiE_sec_pr_eq_exp
 -- name    : GlobalTheory.SplitDegOneChar.psiE_sec_pr_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:18:57.923635+00:00
 -- url     : https://prove2.me/theorems/ba3f8467-0969-5fd9-b610-e1ae103bf639

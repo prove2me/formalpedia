@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_04.Thm_ConstOverheadCompile_Main_Supplement_remark_8
 -- name    : ConstOverheadCompile.Main.Supplement.remark_8
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-06T20:40:45.790233+00:00
 -- url     : https://prove2.me/theorems/6c04ff47-b9d3-5225-8a38-7c01655448ab

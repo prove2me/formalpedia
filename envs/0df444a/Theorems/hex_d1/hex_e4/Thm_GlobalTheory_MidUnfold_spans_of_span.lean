@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e4.Thm_GlobalTheory_MidUnfold_spans_of_span
 -- name    : GlobalTheory.MidUnfold.spans_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:31:26.01195+00:00
 -- url     : https://prove2.me/theorems/d1e4253f-71f3-5c40-b0f0-39ef5f5172e1

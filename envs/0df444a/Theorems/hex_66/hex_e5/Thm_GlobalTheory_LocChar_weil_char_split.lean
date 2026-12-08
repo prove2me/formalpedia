@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e5.Thm_GlobalTheory_LocChar_weil_char_split
 -- name    : GlobalTheory.LocChar.weil_char_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:57:26.762842+00:00
 -- url     : https://prove2.me/theorems/66e514ec-a837-552a-9dc1-59db758a6e9a

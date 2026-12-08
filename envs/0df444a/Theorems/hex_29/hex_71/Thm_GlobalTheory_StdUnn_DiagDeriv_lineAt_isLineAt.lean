@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_71.Thm_GlobalTheory_StdUnn_DiagDeriv_lineAt_isLineAt
 -- name    : GlobalTheory.StdUnn.DiagDeriv.lineAt_isLineAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:10:56.005464+00:00
 -- url     : https://prove2.me/theorems/29718ebb-4bc9-5838-a5fb-6ae2ad74e8a2

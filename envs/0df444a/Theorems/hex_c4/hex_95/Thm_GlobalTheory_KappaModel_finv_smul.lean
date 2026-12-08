@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_95.Thm_GlobalTheory_KappaModel_finv_smul
 -- name    : GlobalTheory.KappaModel.finv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:18:47.155026+00:00
 -- url     : https://prove2.me/theorems/c49514be-642f-5cd2-a9b3-7f234217bc64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_de.Thm_GlobalTheory_HtWittLow_exists_minor_ne_zero
 -- name    : GlobalTheory.HtWittLow.exists_minor_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:59:14.922904+00:00
 -- url     : https://prove2.me/theorems/ebdeb126-6914-515c-9ad1-8888a1c4bef4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_5a.Thm_GlobalTheory_AscFin_CoreSelfDual_wittCoreProjection_adjoint_coreEmbedding
 -- name    : GlobalTheory.AscFin.CoreSelfDual.wittCoreProjection_adjoint_coreEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:58:28.169602+00:00
 -- url     : https://prove2.me/theorems/fd5a99bf-6334-5b97-a5d5-0df939ab25da

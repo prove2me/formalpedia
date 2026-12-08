@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_c8.Thm_Formalism_L2_Col_rec_free0
 -- name    : Formalism.L2.Col.rec_free0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:10:59.044903+00:00
 -- url     : https://prove2.me/theorems/1cc88d00-8ae2-5041-b9cd-f20504b82530

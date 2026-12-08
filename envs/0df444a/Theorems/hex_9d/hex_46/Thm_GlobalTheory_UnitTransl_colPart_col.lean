@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_46.Thm_GlobalTheory_UnitTransl_colPart_col
 -- name    : GlobalTheory.UnitTransl.colPart_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:08:40.540238+00:00
 -- url     : https://prove2.me/theorems/9d46e77b-4fe8-5871-8da3-31e7b64d036f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e7.Thm_GlobalTheory_CompanionTheory_Chain_Frames_psiN_mul
 -- name    : GlobalTheory.CompanionTheory.Chain.Frames.psiN_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:38:50.166805+00:00
 -- url     : https://prove2.me/theorems/ffe7d177-a633-582a-bebf-2695c98bc1d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_74.Thm_GlobalTheory_IwaDecomp_exists_nat_wittCoreInclusion_integral_at_place
 -- name    : GlobalTheory.IwaDecomp.exists_nat_wittCoreInclusion_integral_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:14:26.486549+00:00
 -- url     : https://prove2.me/theorems/b1743d8b-ac9d-58bf-97ec-209f5a817693

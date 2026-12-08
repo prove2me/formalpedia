@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_bd.Thm_Formalism_L2_Col_modP_map_mk
 -- name    : Formalism.L2.Col.modP.map_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:11:26.974764+00:00
 -- url     : https://prove2.me/theorems/f6bd2524-b195-50dc-b8f4-4545165760d5

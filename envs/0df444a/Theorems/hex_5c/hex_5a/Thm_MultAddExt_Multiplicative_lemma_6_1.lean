@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_5a.Thm_MultAddExt_Multiplicative_lemma_6_1
 -- name    : MultAddExt.Multiplicative.lemma_6_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T01:47:24.257732+00:00
 -- url     : https://prove2.me/theorems/5c5a8a64-ef7e-408a-b5db-3a1d093ad544

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e0.Thm_GlobalTheory_T_decayWeight_oneParamTranslate_le_const_mul
 -- name    : GlobalTheory.T.decayWeight_oneParamTranslate_le_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:33:38.041998+00:00
 -- url     : https://prove2.me/theorems/2de03ceb-bba8-57c6-818e-531e29f5c35b

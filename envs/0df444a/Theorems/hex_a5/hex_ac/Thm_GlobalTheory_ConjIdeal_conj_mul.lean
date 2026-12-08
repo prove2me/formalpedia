@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ac.Thm_GlobalTheory_ConjIdeal_conj_mul
 -- name    : GlobalTheory.ConjIdeal.conj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:56:34.81446+00:00
 -- url     : https://prove2.me/theorems/a5ac6c85-96ee-5fef-bef7-1312b7ff009d

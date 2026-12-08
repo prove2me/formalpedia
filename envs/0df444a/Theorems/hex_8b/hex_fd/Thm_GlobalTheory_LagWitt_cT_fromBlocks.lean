@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_fd.Thm_GlobalTheory_LagWitt_cT_fromBlocks
 -- name    : GlobalTheory.LagWitt.cT_fromBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:07:09.558626+00:00
 -- url     : https://prove2.me/theorems/8bfd4f4e-356a-5ab0-8bea-62e17dd54e27

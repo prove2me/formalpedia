@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_8b.Thm_GlobalTheory_FockRealNeg_isCartanInv_neg_one
 -- name    : GlobalTheory.FockRealNeg.isCartanInv_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:02:29.696511+00:00
 -- url     : https://prove2.me/theorems/818b0b1a-41dc-5cd6-83a1-3a7f88e85556

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_2b.Thm_PositivityTheory_Rg_Sw_Glob_GenFinLocHf_uni_comp
 -- name    : PositivityTheory.Rg.Sw.Glob.GenFinLocHf.uni_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:35:53.635135+00:00
 -- url     : https://prove2.me/theorems/262b0d96-e7d9-5bcf-bbe0-6dd0cb707aa6

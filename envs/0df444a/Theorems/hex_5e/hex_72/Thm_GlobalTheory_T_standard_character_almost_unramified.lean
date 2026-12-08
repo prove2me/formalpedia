@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_72.Thm_GlobalTheory_T_standard_character_almost_unramified
 -- name    : GlobalTheory.T.standard_character_almost_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:20:56.975254+00:00
 -- url     : https://prove2.me/theorems/5e72b7a0-ed7c-59d4-98af-591137b74a33

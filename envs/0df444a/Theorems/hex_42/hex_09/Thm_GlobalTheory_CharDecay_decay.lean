@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_09.Thm_GlobalTheory_CharDecay_decay
 -- name    : GlobalTheory.CharDecay.decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:10:00.339028+00:00
 -- url     : https://prove2.me/theorems/4209b43b-9e27-5a5a-9cb8-b2bb98c294c1

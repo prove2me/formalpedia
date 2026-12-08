@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b3.Thm_GlobalTheory_DefPt_OrbitGeo_slope_eig
 -- name    : GlobalTheory.DefPt.OrbitGeo.slope_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:34:40.797816+00:00
 -- url     : https://prove2.me/theorems/57b31687-e213-5732-b16e-4c969b73613b

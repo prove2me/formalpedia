@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a6.Thm_GlobalTheory_SeeSaw_Model_reOm_weil
 -- name    : GlobalTheory.SeeSaw.Model.reOm_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:47:56.650492+00:00
 -- url     : https://prove2.me/theorems/8da6244f-e6f9-545a-9b84-776309a55133

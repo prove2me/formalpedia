@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_4e.Thm_GlobalTheory_CompanionTheory_WhitFree_Coefs_mem_intH_iff
 -- name    : GlobalTheory.CompanionTheory.WhitFree.Coefs.mem_intH_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:32:24.119456+00:00
 -- url     : https://prove2.me/theorems/3f4edb63-3fa7-5f17-a53d-4f2d3fcb8979

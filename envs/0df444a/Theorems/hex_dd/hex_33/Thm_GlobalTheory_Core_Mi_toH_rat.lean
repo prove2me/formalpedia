@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_33.Thm_GlobalTheory_Core_Mi_toH_rat
 -- name    : GlobalTheory.Core.Mi.toH_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:09:40.809284+00:00
 -- url     : https://prove2.me/theorems/dd3328dc-75fe-5e88-966c-efe1d46dff84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_1f.Thm_Formalism_MainNotions_TestSideCounting_nd_mul
 -- name    : Formalism.MainNotions.TestSideCounting.nd_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:17:39.204826+00:00
 -- url     : https://prove2.me/theorems/9f1fc0e2-6f12-5f92-b5f0-e84854fc6e49

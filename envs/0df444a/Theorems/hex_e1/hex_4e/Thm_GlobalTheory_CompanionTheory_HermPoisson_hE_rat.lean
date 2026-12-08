@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_4e.Thm_GlobalTheory_CompanionTheory_HermPoisson_hE_rat
 -- name    : GlobalTheory.CompanionTheory.HermPoisson.hE_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:50:10.355022+00:00
 -- url     : https://prove2.me/theorems/e14e6104-6a8b-5f6c-ad55-75b8ab51150f

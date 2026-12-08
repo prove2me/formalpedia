@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ed.Thm_GlobalTheory_BiTransfer_continuous_dagger
 -- name    : GlobalTheory.BiTransfer.continuous_dagger
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:03:58.193698+00:00
 -- url     : https://prove2.me/theorems/b0edb13a-3c2e-57b7-bd3d-c1fac6db8239

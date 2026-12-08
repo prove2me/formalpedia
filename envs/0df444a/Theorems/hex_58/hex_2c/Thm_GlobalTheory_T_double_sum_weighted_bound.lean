@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_2c.Thm_GlobalTheory_T_double_sum_weighted_bound
 -- name    : GlobalTheory.T.double_sum_weighted_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:28:50.94112+00:00
 -- url     : https://prove2.me/theorems/582cc15b-b21b-549e-be76-6d4f77c7bee2

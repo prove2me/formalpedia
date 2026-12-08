@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_91.Thm_GlobalTheory_CompanionTheory_HermPoisson_ann_gen
 -- name    : GlobalTheory.CompanionTheory.HermPoisson.ann_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:49:52.525086+00:00
 -- url     : https://prove2.me/theorems/db9189b3-be70-59c0-b85b-cbaab538d2f0

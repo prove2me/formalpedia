@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d8.Thm_GlobalTheory_SWLagTerms_exists_left_inv_fromRows
 -- name    : GlobalTheory.SWLagTerms.exists_left_inv_fromRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:07:25.824489+00:00
 -- url     : https://prove2.me/theorems/ecd88f48-ee3c-5098-9c8e-cde8eee7e8fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_86.Thm_PositivityTheory_AdelicQuotientData_CuspDecayShortRow_invT_split
 -- name    : PositivityTheory.AdelicQuotientData.CuspDecayShortRow.invT_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:47:40.417935+00:00
 -- url     : https://prove2.me/theorems/e88679ee-11c8-5a4f-a26b-ac9183a68cac

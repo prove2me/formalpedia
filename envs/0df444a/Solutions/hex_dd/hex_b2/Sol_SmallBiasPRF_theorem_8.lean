@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SmallBiasPRF.theorem_8
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-12-07T22:21:23.601987+00:00
 -- url     : https://prove2.me/submissions/1d4bd1e6-311a-41d5-aef5-2b77c28f9f21
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_23.hex_79.Def_SmallBiasPRF_GeneratesBiasedSpace

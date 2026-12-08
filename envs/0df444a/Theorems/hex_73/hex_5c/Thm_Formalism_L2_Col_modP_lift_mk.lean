@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_5c.Thm_Formalism_L2_Col_modP_lift_mk
 -- name    : Formalism.L2.Col.modP.lift_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:10:28.479453+00:00
 -- url     : https://prove2.me/theorems/735c64de-2284-5a27-bfd8-b573a910548c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3d.Thm_GlobalTheory_Unf_FB_exists_rationalOrbit_point_eq_besselBasePoint
 -- name    : GlobalTheory.Unf.FB.exists_rationalOrbit_point_eq_besselBasePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:14:41.629985+00:00
 -- url     : https://prove2.me/theorems/d03df915-1ace-5a13-b567-2a3dfd79c281

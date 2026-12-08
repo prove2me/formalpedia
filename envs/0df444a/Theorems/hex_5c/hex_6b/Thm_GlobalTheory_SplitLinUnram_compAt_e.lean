@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6b.Thm_GlobalTheory_SplitLinUnram_compAt_e
 -- name    : GlobalTheory.SplitLinUnram.compAt_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:34:39.279516+00:00
 -- url     : https://prove2.me/theorems/5c6b0a29-5311-5a57-9d49-70a354e34e93

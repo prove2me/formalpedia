@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_55.Thm_GlobalTheory_Core_Rk_HdNc_hd_nc
 -- name    : GlobalTheory.Core.Rk.HdNc.hd_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:05:04.942625+00:00
 -- url     : https://prove2.me/theorems/cc553258-ae74-556a-b45f-0b284007c6a3

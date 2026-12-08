@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_5e.Thm_GlobalTheory_LocFrame_embA_locGL
 -- name    : GlobalTheory.LocFrame.embA_locGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T20:52:28.124487+00:00
 -- url     : https://prove2.me/theorems/3f5e655f-5b24-533f-95d0-61a3da1f4425

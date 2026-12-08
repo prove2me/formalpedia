@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b5.Thm_GlobalTheory_Core_Mi_RealMat_embA_cols
 -- name    : GlobalTheory.Core.Mi.RealMat.embA_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:08:48.937289+00:00
 -- url     : https://prove2.me/theorems/52b5c869-ad5b-50d5-9bec-1e71ce7fc1ed

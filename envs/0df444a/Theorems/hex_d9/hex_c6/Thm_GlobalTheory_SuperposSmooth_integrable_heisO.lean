@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c6.Thm_GlobalTheory_SuperposSmooth_integrable_heisO
 -- name    : GlobalTheory.SuperposSmooth.integrable_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:45:59.786095+00:00
 -- url     : https://prove2.me/theorems/d9c6879e-5fca-5065-a37d-388a4f677b1e

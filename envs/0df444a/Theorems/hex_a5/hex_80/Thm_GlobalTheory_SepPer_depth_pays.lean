@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_80.Thm_GlobalTheory_SepPer_depth_pays
 -- name    : GlobalTheory.SepPer.depth_pays
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:07:15.283499+00:00
 -- url     : https://prove2.me/theorems/a58042f8-414b-5daf-80b7-7a5acc253de8

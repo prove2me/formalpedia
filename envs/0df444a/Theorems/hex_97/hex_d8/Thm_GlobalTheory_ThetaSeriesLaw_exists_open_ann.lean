@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d8.Thm_GlobalTheory_ThetaSeriesLaw_exists_open_ann
 -- name    : GlobalTheory.ThetaSeriesLaw.exists_open_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:11:15.209298+00:00
 -- url     : https://prove2.me/theorems/97d8fb0d-59b0-50f3-b268-8d0470596f9e

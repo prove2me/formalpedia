@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_24.Thm_GlobalTheory_GlEmbed_phi_mul
 -- name    : GlobalTheory.GlEmbed.phi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:00:13.981323+00:00
 -- url     : https://prove2.me/theorems/6e249cdb-48e9-5a8e-99d9-be3d2944ee9f

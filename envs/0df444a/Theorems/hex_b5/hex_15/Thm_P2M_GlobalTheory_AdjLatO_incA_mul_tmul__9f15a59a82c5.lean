@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_15.Thm_P2M_GlobalTheory_AdjLatO_incA_mul_tmul__9f15a59a82c5
 -- name    : P2M_GlobalTheory_AdjLatO_incA_mul_tmul__9f15a59a82c5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:04:23.521548+00:00
 -- url     : https://prove2.me/theorems/b515e63e-07c6-5d03-a9dc-48172229f0bb

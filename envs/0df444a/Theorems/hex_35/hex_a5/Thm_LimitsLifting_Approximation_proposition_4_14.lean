@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a5.Thm_LimitsLifting_Approximation_proposition_4_14
 -- name    : LimitsLifting.Approximation.proposition_4_14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:38:56.05501+00:00
 -- url     : https://prove2.me/theorems/35a57107-9b99-4b79-af08-e291c10a0992

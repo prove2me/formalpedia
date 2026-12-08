@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e5.Thm_GlobalTheory_ThK_ConeInfDerivMeas_stronglyMeasurable_iteratedFDeriv_coneInfInt
 -- name    : GlobalTheory.ThK.ConeInfDerivMeas.stronglyMeasurable_iteratedFDeriv_coneInfInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:20:03.643474+00:00
 -- url     : https://prove2.me/theorems/7ce5bee5-c211-529b-a7c7-bedeab374f39

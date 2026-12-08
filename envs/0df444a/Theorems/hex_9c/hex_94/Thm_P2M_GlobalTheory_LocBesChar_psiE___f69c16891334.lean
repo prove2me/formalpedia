@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_94.Thm_P2M_GlobalTheory_LocBesChar_psiE___f69c16891334
 -- name    : P2M_GlobalTheory_LocBesChar_psiE___f69c16891334
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:54:12.633939+00:00
 -- url     : https://prove2.me/theorems/9c945013-66c9-5050-a51b-fb9d7d865f0f

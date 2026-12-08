@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2a.Thm_GlobalTheory_SobUnif_unif_model
 -- name    : GlobalTheory.SobUnif.unif_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:06:45.560202+00:00
 -- url     : https://prove2.me/theorems/642ae6db-9a96-5e2b-8998-02b659a975ae

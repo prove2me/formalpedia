@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_5e.Thm_GlobalTheory_IwaIdeals_mul_mem_intAt_of_intRing
 -- name    : GlobalTheory.IwaIdeals.mul_mem_intAt_of_intRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:31:16.484483+00:00
 -- url     : https://prove2.me/theorems/7e5eb163-c23c-5298-ad4d-b14e55de64c9

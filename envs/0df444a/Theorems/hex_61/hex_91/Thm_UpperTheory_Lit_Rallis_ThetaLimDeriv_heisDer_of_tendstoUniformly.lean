@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_91.Thm_UpperTheory_Lit_Rallis_ThetaLimDeriv_heisDer_of_tendstoUniformly
 -- name    : UpperTheory.Lit.Rallis.ThetaLimDeriv.heisDer_of_tendstoUniformly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:53:12.069954+00:00
 -- url     : https://prove2.me/theorems/61915759-d242-5889-8615-53637437245e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a2.Thm_GlobalTheory_T_exists_continuousRep_intertwinerImage_models
 -- name    : GlobalTheory.T.exists_continuousRep_intertwinerImage_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:25:00.168053+00:00
 -- url     : https://prove2.me/theorems/7fa20d0e-3ad8-52b3-ab28-f5ed1e7b319a

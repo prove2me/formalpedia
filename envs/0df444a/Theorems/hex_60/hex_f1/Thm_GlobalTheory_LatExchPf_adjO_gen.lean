@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f1.Thm_GlobalTheory_LatExchPf_adjO_gen
 -- name    : GlobalTheory.LatExchPf.adjO_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:09:27.144588+00:00
 -- url     : https://prove2.me/theorems/60f13705-ce23-5f1e-9561-23c73747d518

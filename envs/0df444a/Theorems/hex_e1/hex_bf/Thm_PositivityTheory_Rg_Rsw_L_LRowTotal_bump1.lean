@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_bf.Thm_PositivityTheory_Rg_Rsw_L_LRowTotal_bump1
 -- name    : PositivityTheory.Rg.Rsw.L.LRowTotal.bump1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:02:33.711854+00:00
 -- url     : https://prove2.me/theorems/e1bf30e8-19f0-58a9-b0aa-0ff2d7253745

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_48.Thm_GlobalTheory_BiTransfer_fstH_apply
 -- name    : GlobalTheory.BiTransfer.fstH_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:05:38.973259+00:00
 -- url     : https://prove2.me/theorems/99485ec5-61dd-52d7-a75d-516e222fb90d

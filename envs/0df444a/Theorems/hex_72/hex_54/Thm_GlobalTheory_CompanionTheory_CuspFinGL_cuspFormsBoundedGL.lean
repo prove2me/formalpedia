@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_54.Thm_GlobalTheory_CompanionTheory_CuspFinGL_cuspFormsBoundedGL
 -- name    : GlobalTheory.CompanionTheory.CuspFinGL.cuspFormsBoundedGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:23:06.708176+00:00
 -- url     : https://prove2.me/theorems/72545b04-3064-5123-af2e-1adef61f630a

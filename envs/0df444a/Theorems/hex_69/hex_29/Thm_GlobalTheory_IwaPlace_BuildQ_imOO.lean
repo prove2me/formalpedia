@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_29.Thm_GlobalTheory_IwaPlace_BuildQ_imOO
 -- name    : GlobalTheory.IwaPlace.BuildQ.imOO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:17:20.172282+00:00
 -- url     : https://prove2.me/theorems/6929ea4c-39a9-5c1b-857a-695423841452

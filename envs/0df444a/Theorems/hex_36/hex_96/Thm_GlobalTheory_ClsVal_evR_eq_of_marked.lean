@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_96.Thm_GlobalTheory_ClsVal_evR_eq_of_marked
 -- name    : GlobalTheory.ClsVal.evR_eq_of_marked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:33:40.406494+00:00
 -- url     : https://prove2.me/theorems/3696a0a5-200e-5d98-b950-7cf38f12d30a

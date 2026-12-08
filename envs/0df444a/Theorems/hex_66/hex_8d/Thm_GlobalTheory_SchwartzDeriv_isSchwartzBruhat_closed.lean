@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_8d.Thm_GlobalTheory_SchwartzDeriv_isSchwartzBruhat_closed
 -- name    : GlobalTheory.SchwartzDeriv.isSchwartzBruhat_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:11:17.533987+00:00
 -- url     : https://prove2.me/theorems/668de9ba-d0ab-5ff1-b300-53d922d59cd2

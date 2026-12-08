@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1b.Thm_GlobalTheory_HalfScalarHat_tmul_split
 -- name    : GlobalTheory.HalfScalarHat.tmul_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:02:47.417028+00:00
 -- url     : https://prove2.me/theorems/641b7b99-7558-546d-845a-3a3768d32c87

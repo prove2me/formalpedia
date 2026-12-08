@@ -43121,7 +43121,7 @@
 {"parent": "GlobalTheory.ThetaLineSmoothF.exists_log", "child": "GlobalTheory.WeilVacMove.exists_log", "via": ["statement"]}
 {"parent": "GlobalTheory.T.levelZeroForm_eq_bigCell_integral_topDensity_compact", "child": "Formalism_HermitianCurvature_HerGenC", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.levelZeroForm_eq_bigCell_integral_topDensity_compact", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelZeroFormEqBigCellIntegralTopDensityCompact", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.levelZeroForm_eq_bigCell_integral_topDensity_compact", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["statement"]}
+{"parent": "GlobalTheory.T.levelZeroForm_eq_bigCell_integral_topDensity_compact", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.levelZeroForm_eq_bigCell_integral_topDensity_compact", "child": "Development_AbelianVarietyTheory_Definitions_Jets_ImportsAlt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.levelZeroForm_eq_bigCell_integral_topDensity_compact", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelZeroFormEqBigCellIntegralTopDensityCompactStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k1672", "child": "GoldbachSieve", "via": ["solution", "statement"]}

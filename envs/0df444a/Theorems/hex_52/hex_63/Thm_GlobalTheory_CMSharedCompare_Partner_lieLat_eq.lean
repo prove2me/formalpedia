@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_63.Thm_GlobalTheory_CMSharedCompare_Partner_lieLat_eq
 -- name    : GlobalTheory.CMSharedCompare.Partner.lieLat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:08:10.913429+00:00
 -- url     : https://prove2.me/theorems/526353c0-2de7-535a-81a4-704cd3ee62e3

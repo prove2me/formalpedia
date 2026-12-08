@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4c.Thm_GlobalTheory_AscFin_CondCut_idAt_sup
 -- name    : GlobalTheory.AscFin.CondCut.idAt_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:01:52.561857+00:00
 -- url     : https://prove2.me/theorems/fc4c203a-b63a-5cec-81f6-5787c2951af6

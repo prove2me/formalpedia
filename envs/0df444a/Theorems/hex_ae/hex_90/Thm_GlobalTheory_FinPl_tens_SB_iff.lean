@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_90.Thm_GlobalTheory_FinPl_tens_SB_iff
 -- name    : GlobalTheory.FinPl.tens_SB_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:43:53.047926+00:00
 -- url     : https://prove2.me/theorems/ae901ad2-dc61-51c1-8360-bb9eeab0d8e0

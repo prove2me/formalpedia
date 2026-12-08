@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_2e.Thm_GlobalTheory_KapVac_kap_surj
 -- name    : GlobalTheory.KapVac.kap_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:59:04.152644+00:00
 -- url     : https://prove2.me/theorems/692ecba4-3d5f-56e8-9130-ccf50b578033

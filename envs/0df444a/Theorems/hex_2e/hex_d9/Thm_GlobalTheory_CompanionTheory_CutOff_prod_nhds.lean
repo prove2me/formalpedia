@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d9.Thm_GlobalTheory_CompanionTheory_CutOff_prod_nhds
 -- name    : GlobalTheory.CompanionTheory.CutOff.prod_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:24:39.148335+00:00
 -- url     : https://prove2.me/theorems/2ed94edb-a7ef-50bb-9509-a9fa341321ee

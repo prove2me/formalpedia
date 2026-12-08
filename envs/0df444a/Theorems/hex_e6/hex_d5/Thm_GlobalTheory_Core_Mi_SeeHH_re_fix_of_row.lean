@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d5.Thm_GlobalTheory_Core_Mi_SeeHH_re_fix_of_row
 -- name    : GlobalTheory.Core.Mi.SeeHH.re_fix_of_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:51:28.367529+00:00
 -- url     : https://prove2.me/theorems/e6d52b46-f903-5962-8dba-622c5d64ff2d

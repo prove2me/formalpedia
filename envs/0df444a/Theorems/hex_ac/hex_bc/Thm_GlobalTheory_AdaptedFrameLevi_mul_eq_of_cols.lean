@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_bc.Thm_GlobalTheory_AdaptedFrameLevi_mul_eq_of_cols
 -- name    : GlobalTheory.AdaptedFrameLevi.mul_eq_of_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:27:03.546003+00:00
 -- url     : https://prove2.me/theorems/acbcb899-f3cd-5fd9-afdf-364081153811

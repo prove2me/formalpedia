@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_9b.Thm_GlobalTheory_T_basic_models_of_functoriality
 -- name    : GlobalTheory.T.basic_models_of_functoriality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:45:14.023164+00:00
 -- url     : https://prove2.me/theorems/2f9b3869-cd96-5180-88e1-e9d51bdacec1

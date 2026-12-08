@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ec.Thm_SensLabelCover_DH_theorem_3_2
 -- name    : SensLabelCover.DH.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T16:35:27.378521+00:00
 -- url     : https://prove2.me/theorems/81ec0e86-07f5-4620-a46b-b294571d5374

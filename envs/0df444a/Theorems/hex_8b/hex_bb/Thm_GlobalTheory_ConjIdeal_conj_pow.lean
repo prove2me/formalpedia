@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_bb.Thm_GlobalTheory_ConjIdeal_conj_pow
 -- name    : GlobalTheory.ConjIdeal.conj_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:55:06.675357+00:00
 -- url     : https://prove2.me/theorems/8bbb9661-39e1-58af-826f-3c14eea1210d

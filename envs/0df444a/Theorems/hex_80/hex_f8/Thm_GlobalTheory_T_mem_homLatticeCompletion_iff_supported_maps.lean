@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_f8.Thm_GlobalTheory_T_mem_homLatticeCompletion_iff_supported_maps
 -- name    : GlobalTheory.T.mem_homLatticeCompletion_iff_supported_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:12:07.320103+00:00
 -- url     : https://prove2.me/theorems/80f87b50-2183-5435-b63f-c7a2919f6c18

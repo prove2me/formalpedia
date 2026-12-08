@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b0.Thm_PositivityTheory_Rg_BcB_CG_PAut_logSize_mul_infGL
 -- name    : PositivityTheory.Rg.BcB.CG.PAut.logSize_mul_infGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:48:23.927577+00:00
 -- url     : https://prove2.me/theorems/24b03510-4b29-50b3-830c-3bca4c2bf67a

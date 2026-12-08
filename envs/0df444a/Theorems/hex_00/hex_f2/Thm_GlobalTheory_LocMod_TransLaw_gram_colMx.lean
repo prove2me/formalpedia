@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f2.Thm_GlobalTheory_LocMod_TransLaw_gram_colMx
 -- name    : GlobalTheory.LocMod.TransLaw.gram_colMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:53:41.613079+00:00
 -- url     : https://prove2.me/theorems/00f244d9-854d-5b39-b63b-63d753f2fa82

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_4f.Thm_P2M_GlobalTheory_LocSympl_conj___mul___c77c9f1d869d
 -- name    : P2M_GlobalTheory_LocSympl_conj___mul___c77c9f1d869d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:55:54.164194+00:00
 -- url     : https://prove2.me/theorems/f64fc1a8-7ea0-50bd-9037-b379a886c722

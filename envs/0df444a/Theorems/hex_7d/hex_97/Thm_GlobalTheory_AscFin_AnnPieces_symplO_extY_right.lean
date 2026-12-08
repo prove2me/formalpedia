@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_97.Thm_GlobalTheory_AscFin_AnnPieces_symplO_extY_right
 -- name    : GlobalTheory.AscFin.AnnPieces.symplO_extY_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:05:17.574596+00:00
 -- url     : https://prove2.me/theorems/7d973bc2-b135-54f4-b7d4-13701774fddd

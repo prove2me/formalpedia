@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_89.Thm_GlobalTheory_PlaceProducts_latV_iff
 -- name    : GlobalTheory.PlaceProducts.latV_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:15:56.543947+00:00
 -- url     : https://prove2.me/theorems/dd8953b4-d787-53ff-b5f2-ca3283eb182e

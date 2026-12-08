@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_64.Thm_GlobalTheory_LevRestrict_finE_mem_congLev
 -- name    : GlobalTheory.LevRestrict.finE_mem_congLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:09:37.110623+00:00
 -- url     : https://prove2.me/theorems/0164a052-276b-5974-9498-ff3392b7bf6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c0.Thm_P2M_GlobalTheory_WittCoreLat_i__mulVec_mem_626427cad436
 -- name    : P2M_GlobalTheory_WittCoreLat_i__mulVec_mem_626427cad436
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:56:53.620672+00:00
 -- url     : https://prove2.me/theorems/9ac02861-4f31-5d0f-bfe3-ffb8dc95b9c5

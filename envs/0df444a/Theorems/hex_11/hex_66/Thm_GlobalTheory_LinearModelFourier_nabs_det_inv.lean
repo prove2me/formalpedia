@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_66.Thm_GlobalTheory_LinearModelFourier_nabs_det_inv
 -- name    : GlobalTheory.LinearModelFourier.nabs_det_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:03:42.544711+00:00
 -- url     : https://prove2.me/theorems/116600a3-b16c-56ff-996d-e70896e6f978

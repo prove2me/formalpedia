@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_cc.Thm_GlobalTheory_Unf_FB_gramSkew_x0Rat
 -- name    : GlobalTheory.Unf.FB.gramSkew_x0Rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:13:49.74341+00:00
 -- url     : https://prove2.me/theorems/94cccccd-3d09-5541-92fb-82480847b6cf

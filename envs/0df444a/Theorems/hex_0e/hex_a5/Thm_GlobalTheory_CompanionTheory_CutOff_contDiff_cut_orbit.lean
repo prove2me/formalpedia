@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a5.Thm_GlobalTheory_CompanionTheory_CutOff_contDiff_cut_orbit
 -- name    : GlobalTheory.CompanionTheory.CutOff.contDiff_cut_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:21:56.702578+00:00
 -- url     : https://prove2.me/theorems/0ea5b436-6442-5a91-a034-2898830b6cab

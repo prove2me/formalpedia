@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_46.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_la_tw_invT
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.la_tw_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:23:39.661605+00:00
 -- url     : https://prove2.me/theorems/5d463dab-ed1d-5a41-b40a-5e41fca1e0a7

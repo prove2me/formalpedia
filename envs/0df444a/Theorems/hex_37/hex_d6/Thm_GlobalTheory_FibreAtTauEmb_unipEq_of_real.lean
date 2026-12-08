@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d6.Thm_GlobalTheory_FibreAtTauEmb_unipEq_of_real
 -- name    : GlobalTheory.FibreAtTauEmb.unipEq_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:47:01.75968+00:00
 -- url     : https://prove2.me/theorems/37d65595-0fcd-50b6-a1b0-0d4fe3d94c72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ad.Thm_GlobalTheory_SplitSBProd_exists_nat_pow_tendsto_zero
 -- name    : GlobalTheory.SplitSBProd.exists_nat_pow_tendsto_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:26:34.582656+00:00
 -- url     : https://prove2.me/theorems/09ade9fb-df4b-598b-9494-4317b23c340b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7f.Thm_PositivityTheory_CW_casselman_wallach_admissible
 -- name    : PositivityTheory.CW.casselman_wallach_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:19:52.406472+00:00
 -- url     : https://prove2.me/theorems/fa7f8d4a-ec9e-5a59-b614-c5909e912f95

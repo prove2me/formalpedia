@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_49.Thm_GlobalTheory_CompanionTheory_HermPoisson_chi_rat
 -- name    : GlobalTheory.CompanionTheory.HermPoisson.chi_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:49:54.967479+00:00
 -- url     : https://prove2.me/theorems/91494195-d5b9-595c-95fd-c711868730b4

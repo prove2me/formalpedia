@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b0.Thm_GlobalTheory_LocGrp_pair_zero
 -- name    : GlobalTheory.LocGrp.pair_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:51:59.421681+00:00
 -- url     : https://prove2.me/theorems/8db08f7f-d3c0-5563-a6d9-a9943b39ea33

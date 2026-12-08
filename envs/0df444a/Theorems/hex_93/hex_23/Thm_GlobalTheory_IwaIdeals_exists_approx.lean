@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_23.Thm_GlobalTheory_IwaIdeals_exists_approx
 -- name    : GlobalTheory.IwaIdeals.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:31:01.243886+00:00
 -- url     : https://prove2.me/theorems/9323272f-a74d-5a2f-b50a-86f98b5f3e28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_3a.Thm_GlobalTheory_ThetaDensCauchy_word_mem
 -- name    : GlobalTheory.ThetaDensCauchy.word_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:27:21.409333+00:00
 -- url     : https://prove2.me/theorems/3c3a8c7a-0870-5a01-baa2-b20c45ac79fb

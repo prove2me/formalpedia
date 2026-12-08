@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_40.Thm_GlobalTheory_T_exists_realComponent_frame_hom_unitaryDiag
 -- name    : GlobalTheory.T.exists_realComponent_frame_hom_unitaryDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:23:23.982121+00:00
 -- url     : https://prove2.me/theorems/0b40fad7-e9bb-54a8-8321-460cd812b218

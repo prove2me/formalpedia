@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_57.Thm_GlobalTheory_FinPl_LatIndHalf_mul_mem_latV
 -- name    : GlobalTheory.FinPl.LatIndHalf.mul_mem_latV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:05:50.291556+00:00
 -- url     : https://prove2.me/theorems/91571bb5-9a99-5ead-8e9c-855999137f44

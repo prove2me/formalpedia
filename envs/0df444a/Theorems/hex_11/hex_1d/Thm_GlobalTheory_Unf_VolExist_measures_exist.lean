@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_1d.Thm_GlobalTheory_Unf_VolExist_measures_exist
 -- name    : GlobalTheory.Unf.VolExist.measures_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:57:40.895157+00:00
 -- url     : https://prove2.me/theorems/111d2d23-3ff5-5788-8061-1de6a743c486

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b5.Thm_GlobalTheory_SliceLine_isHalf_slice
 -- name    : GlobalTheory.SliceLine.isHalf_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:29:23.320451+00:00
 -- url     : https://prove2.me/theorems/a8b53cc7-6a9a-512e-b700-393d1864c515

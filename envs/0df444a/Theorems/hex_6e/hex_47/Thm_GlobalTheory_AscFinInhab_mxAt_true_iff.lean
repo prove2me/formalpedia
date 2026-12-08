@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_47.Thm_GlobalTheory_AscFinInhab_mxAt_true_iff
 -- name    : GlobalTheory.AscFinInhab.mxAt_true_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:58:59.503462+00:00
 -- url     : https://prove2.me/theorems/6e474185-35ff-54e5-81e1-7dce6be2cbcb

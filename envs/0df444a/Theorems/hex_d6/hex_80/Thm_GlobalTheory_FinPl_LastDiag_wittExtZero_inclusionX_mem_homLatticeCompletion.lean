@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_80.Thm_GlobalTheory_FinPl_LastDiag_wittExtZero_inclusionX_mem_homLatticeCompletion
 -- name    : GlobalTheory.FinPl.LastDiag.wittExtZero_inclusionX_mem_homLatticeCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:46:35.116222+00:00
 -- url     : https://prove2.me/theorems/d6807012-9374-58dc-884b-74d7d06ccbf8

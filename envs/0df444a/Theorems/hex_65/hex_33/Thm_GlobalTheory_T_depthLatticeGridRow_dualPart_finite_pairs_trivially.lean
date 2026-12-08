@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_33.Thm_GlobalTheory_T_depthLatticeGridRow_dualPart_finite_pairs_trivially
 -- name    : GlobalTheory.T.depthLatticeGridRow_dualPart_finite_pairs_trivially
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:30:25.493277+00:00
 -- url     : https://prove2.me/theorems/65337f38-4472-5c05-9fe7-28cbb25e8e19

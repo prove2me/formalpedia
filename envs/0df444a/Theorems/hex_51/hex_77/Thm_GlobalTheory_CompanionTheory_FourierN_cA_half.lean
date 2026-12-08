@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_77.Thm_GlobalTheory_CompanionTheory_FourierN_cA_half
 -- name    : GlobalTheory.CompanionTheory.FourierN.cA_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:21:39.7942+00:00
 -- url     : https://prove2.me/theorems/51778d2f-bb32-56fc-b004-69f921971d67

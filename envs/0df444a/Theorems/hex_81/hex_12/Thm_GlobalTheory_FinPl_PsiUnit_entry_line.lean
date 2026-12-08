@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_12.Thm_GlobalTheory_FinPl_PsiUnit_entry_line
 -- name    : GlobalTheory.FinPl.PsiUnit.entry_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:42:20.756595+00:00
 -- url     : https://prove2.me/theorems/81128ec8-afba-52f2-a469-436563605049

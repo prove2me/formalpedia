@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_26.Thm_GlobalTheory_Core_SBesFlagTie_castGA_self
 -- name    : GlobalTheory.Core.SBesFlagTie.castGA_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:13:12.674027+00:00
 -- url     : https://prove2.me/theorems/4c26d3e3-4f60-54e1-9c33-3f1141b9435d

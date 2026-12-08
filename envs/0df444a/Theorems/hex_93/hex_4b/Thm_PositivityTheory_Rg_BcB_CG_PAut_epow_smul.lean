@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4b.Thm_PositivityTheory_Rg_BcB_CG_PAut_epow_smul
 -- name    : PositivityTheory.Rg.BcB.CG.PAut.epow_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:47:18.345968+00:00
 -- url     : https://prove2.me/theorems/934b9daf-8703-53dc-ae87-47ac2e13858a

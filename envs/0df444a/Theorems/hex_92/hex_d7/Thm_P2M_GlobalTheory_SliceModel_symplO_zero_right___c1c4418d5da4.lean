@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d7.Thm_P2M_GlobalTheory_SliceModel_symplO_zero_right___c1c4418d5da4
 -- name    : P2M_GlobalTheory_SliceModel_symplO_zero_right___c1c4418d5da4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:21:44.457159+00:00
 -- url     : https://prove2.me/theorems/92d7b546-d9bb-5a8c-bd9c-1cd2841f4b53

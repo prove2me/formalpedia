@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_13.Thm_GlobalTheory_FinPl_RamUnit_sum_pet_FFStar
 -- name    : GlobalTheory.FinPl.RamUnit.sum_pet_FFStar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:13:26.534277+00:00
 -- url     : https://prove2.me/theorems/ef136d47-97cc-5bbd-bce4-ee74b7a3eaaf

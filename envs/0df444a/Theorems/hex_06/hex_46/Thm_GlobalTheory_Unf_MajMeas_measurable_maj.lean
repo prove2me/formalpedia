@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_46.Thm_GlobalTheory_Unf_MajMeas_measurable_maj
 -- name    : GlobalTheory.Unf.MajMeas.measurable_maj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:10:53.249872+00:00
 -- url     : https://prove2.me/theorems/0646fa27-7684-55b4-9fcb-f6a7374211a6

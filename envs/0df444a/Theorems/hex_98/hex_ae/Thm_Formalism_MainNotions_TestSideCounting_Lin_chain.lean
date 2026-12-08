@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ae.Thm_Formalism_MainNotions_TestSideCounting_Lin_chain
 -- name    : Formalism.MainNotions.TestSideCounting.Lin_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:51:43.857737+00:00
 -- url     : https://prove2.me/theorems/98aec876-7057-5c58-a3b7-9f272ee70d5f

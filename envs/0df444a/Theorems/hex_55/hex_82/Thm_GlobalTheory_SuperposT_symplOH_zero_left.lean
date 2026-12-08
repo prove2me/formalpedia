@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_82.Thm_GlobalTheory_SuperposT_symplOH_zero_left
 -- name    : GlobalTheory.SuperposT.symplOH_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:23:29.207855+00:00
 -- url     : https://prove2.me/theorems/558285b8-e866-54a4-b91b-e5e12c8abe4e

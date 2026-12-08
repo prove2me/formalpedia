@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2a.Thm_GlobalTheory_CompanionTheory_SobComplete_smoothVec_complete
 -- name    : GlobalTheory.CompanionTheory.SobComplete.smoothVec_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:23:28.656107+00:00
 -- url     : https://prove2.me/theorems/0c2a3901-e0d4-5b6b-8689-1ba2a0f7e49b

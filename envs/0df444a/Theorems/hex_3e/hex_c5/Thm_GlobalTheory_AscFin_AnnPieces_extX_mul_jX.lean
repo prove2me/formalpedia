@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c5.Thm_GlobalTheory_AscFin_AnnPieces_extX_mul_jX
 -- name    : GlobalTheory.AscFin.AnnPieces.extX_mul_jX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:59:03.727326+00:00
 -- url     : https://prove2.me/theorems/3ec5c77c-f319-52a9-98fa-d44245895166

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_9c.Thm_Formalism_L2_Col_stStab_dvd_minkM
 -- name    : Formalism.L2.Col.stStab_dvd_minkM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:10:45.473768+00:00
 -- url     : https://prove2.me/theorems/249c8485-12dd-5e55-89c8-77f64055c731

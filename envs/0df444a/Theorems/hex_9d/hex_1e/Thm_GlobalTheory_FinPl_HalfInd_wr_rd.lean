@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_1e.Thm_GlobalTheory_FinPl_HalfInd_wr_rd
 -- name    : GlobalTheory.FinPl.HalfInd.wr_rd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:38:06.868868+00:00
 -- url     : https://prove2.me/theorems/9d1e4eb0-b07f-5668-9104-00dbb53b6dbf

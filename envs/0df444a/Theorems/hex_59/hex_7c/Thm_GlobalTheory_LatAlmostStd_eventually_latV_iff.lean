@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7c.Thm_GlobalTheory_LatAlmostStd_eventually_latV_iff
 -- name    : GlobalTheory.LatAlmostStd.eventually_latV_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:09:34.262259+00:00
 -- url     : https://prove2.me/theorems/597ceddc-982f-546a-aa47-508756f0037a

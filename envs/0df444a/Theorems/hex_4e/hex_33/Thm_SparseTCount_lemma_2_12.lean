@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_33.Thm_SparseTCount_lemma_2_12
 -- name    : SparseTCount.lemma_2_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:28:52.692506+00:00
 -- url     : https://prove2.me/theorems/4e337414-a9ef-5798-8517-549241d0958e

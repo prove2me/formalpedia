@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_9e.Thm_GlobalTheory_PackGlob_pack_of_loc
 -- name    : GlobalTheory.PackGlob.pack_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:40:42.471482+00:00
 -- url     : https://prove2.me/theorems/dc9e84d2-c08e-5c34-b031-72179a56465e

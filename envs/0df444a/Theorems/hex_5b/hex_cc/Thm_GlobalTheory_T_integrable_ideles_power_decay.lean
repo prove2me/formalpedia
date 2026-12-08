@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_cc.Thm_GlobalTheory_T_integrable_ideles_power_decay
 -- name    : GlobalTheory.T.integrable_ideles_power_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:53:08.326313+00:00
 -- url     : https://prove2.me/theorems/5bcc5b27-8ad9-57ef-95ad-664d7709119b

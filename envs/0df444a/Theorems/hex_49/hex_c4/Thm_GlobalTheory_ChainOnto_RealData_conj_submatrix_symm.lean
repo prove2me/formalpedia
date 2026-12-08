@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c4.Thm_GlobalTheory_ChainOnto_RealData_conj_submatrix_symm
 -- name    : GlobalTheory.ChainOnto.RealData.conj_submatrix_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:30:48.026808+00:00
 -- url     : https://prove2.me/theorems/49c451a0-9811-53a3-b5b6-5a6f28844332

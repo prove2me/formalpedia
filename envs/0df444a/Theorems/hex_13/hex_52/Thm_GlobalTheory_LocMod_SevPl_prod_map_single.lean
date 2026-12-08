@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_52.Thm_GlobalTheory_LocMod_SevPl_prod_map_single
 -- name    : GlobalTheory.LocMod.SevPl.prod_map_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:19:03.559071+00:00
 -- url     : https://prove2.me/theorems/1352f3a5-06a1-5a05-a8fc-285aebf01041

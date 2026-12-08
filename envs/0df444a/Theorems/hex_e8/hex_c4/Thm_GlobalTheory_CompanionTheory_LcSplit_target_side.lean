@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c4.Thm_GlobalTheory_CompanionTheory_LcSplit_target_side
 -- name    : GlobalTheory.CompanionTheory.LcSplit.target_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:06:46.540565+00:00
 -- url     : https://prove2.me/theorems/e8c47407-4713-54e0-b2a3-614ea9060f5d

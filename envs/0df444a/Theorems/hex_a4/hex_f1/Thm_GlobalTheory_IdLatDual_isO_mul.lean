@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f1.Thm_GlobalTheory_IdLatDual_isO_mul
 -- name    : GlobalTheory.IdLatDual.isO_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:59:45.512711+00:00
 -- url     : https://prove2.me/theorems/a4f19238-b924-5e84-8602-6f63fdfc4e98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_e3.Thm_GlobalTheory_SWLink_zmul
 -- name    : GlobalTheory.SWLink.zmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:02:59.541337+00:00
 -- url     : https://prove2.me/theorems/27e34a8d-7b8d-54b7-bf0a-3897cc7e6a95

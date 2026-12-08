@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_5b.Thm_GlobalTheory_SchwartzAInt_integrable_of_mem
 -- name    : GlobalTheory.SchwartzAInt.integrable_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:02:24.772498+00:00
 -- url     : https://prove2.me/theorems/3c5b05dc-7f86-5ee5-ad83-e045a0a9711a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_10.Thm_GlobalTheory_CompanionTheory_EulerV_isRestrGroup
 -- name    : GlobalTheory.CompanionTheory.EulerV.isRestrGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:14:24.711858+00:00
 -- url     : https://prove2.me/theorems/0d109dea-82c9-5a2d-ae61-00dd23012f6a

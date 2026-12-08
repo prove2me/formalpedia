@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_fa.Thm_GlobalTheory_SlabFinVol_covol_unitSlab_lt_top
 -- name    : GlobalTheory.SlabFinVol.covol_unitSlab_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:56:42.128985+00:00
 -- url     : https://prove2.me/theorems/fffafbb0-fbfd-5e56-a325-546f3645d9c5

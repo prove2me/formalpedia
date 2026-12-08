@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_70.Thm_GlobalTheory_LocModMove_half_iff
 -- name    : GlobalTheory.LocModMove.half_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:19:18.661602+00:00
 -- url     : https://prove2.me/theorems/0770cd5b-8194-5f17-bc8e-bb66b36657d0

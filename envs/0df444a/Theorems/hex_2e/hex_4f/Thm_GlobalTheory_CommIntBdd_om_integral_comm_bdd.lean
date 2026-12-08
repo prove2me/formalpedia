@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_4f.Thm_GlobalTheory_CommIntBdd_om_integral_comm_bdd
 -- name    : GlobalTheory.CommIntBdd.om_integral_comm_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:31:02.953136+00:00
 -- url     : https://prove2.me/theorems/2e4f571c-892c-5748-8f31-a26ad1be5ef8

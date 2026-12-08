@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_78.Thm_GlobalTheory_SWLagSame_keeps_iff_common
 -- name    : GlobalTheory.SWLagSame.keeps_iff_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:12:13.658261+00:00
 -- url     : https://prove2.me/theorems/5178a989-5539-58a6-a869-13c6c867218d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a7.Thm_GlobalTheory_T_dependent_frame_first_column_relation
 -- name    : GlobalTheory.T.dependent_frame_first_column_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:23:10.385613+00:00
 -- url     : https://prove2.me/theorems/afa7f612-a02b-51d5-804b-f7984f398cd2

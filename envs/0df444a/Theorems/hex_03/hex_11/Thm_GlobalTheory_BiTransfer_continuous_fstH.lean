@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_11.Thm_GlobalTheory_BiTransfer_continuous_fstH
 -- name    : GlobalTheory.BiTransfer.continuous_fstH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:05:25.312511+00:00
 -- url     : https://prove2.me/theorems/03112ff6-a072-5cab-844b-2ddaf5f71c1d

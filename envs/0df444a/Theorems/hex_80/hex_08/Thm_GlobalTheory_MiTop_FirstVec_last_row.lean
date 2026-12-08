@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_08.Thm_GlobalTheory_MiTop_FirstVec_last_row
 -- name    : GlobalTheory.MiTop.FirstVec.last_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:54:57.385543+00:00
 -- url     : https://prove2.me/theorems/8008ece3-6a1e-5f45-967e-561f6c7b552f

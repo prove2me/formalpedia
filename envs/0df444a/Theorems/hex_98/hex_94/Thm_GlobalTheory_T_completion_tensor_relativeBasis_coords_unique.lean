@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_94.Thm_GlobalTheory_T_completion_tensor_relativeBasis_coords_unique
 -- name    : GlobalTheory.T.completion_tensor_relativeBasis_coords_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:34:53.529924+00:00
 -- url     : https://prove2.me/theorems/98944251-8fa6-593d-9c01-649a59de5fb6

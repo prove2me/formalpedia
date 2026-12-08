@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d3.Thm_GlobalTheory_BiTransfer_join_symm
 -- name    : GlobalTheory.BiTransfer.join_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:03:59.219483+00:00
 -- url     : https://prove2.me/theorems/3ed3e411-cba2-536a-97fc-9511acedac5e

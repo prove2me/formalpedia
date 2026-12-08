@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_02.Thm_GlobalTheory_CompanionTheory_IwJac_DCoset_conj_apply
 -- name    : GlobalTheory.CompanionTheory.IwJac.DCoset.conj_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:33:33.600379+00:00
 -- url     : https://prove2.me/theorems/a3028605-8610-5439-b028-5215e5fed8c0

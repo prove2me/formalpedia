@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_23.Thm_GlobalTheory_FlatTransLaw_jac_Y
 -- name    : GlobalTheory.FlatTransLaw.jac_Y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:57:36.885006+00:00
 -- url     : https://prove2.me/theorems/a023c5ee-8964-5fd1-8a3c-806ebb40bfc9

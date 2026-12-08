@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f6.Thm_GlobalTheory_T_reF_norm_one_of_norm_one_covolOne
 -- name    : GlobalTheory.T.reF_norm_one_of_norm_one_covolOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:43:07.702032+00:00
 -- url     : https://prove2.me/theorems/d5f6e7b1-9ceb-5ff0-a5cc-6f34bf4127c8

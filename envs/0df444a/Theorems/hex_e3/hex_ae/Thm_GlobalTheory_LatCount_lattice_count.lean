@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ae.Thm_GlobalTheory_LatCount_lattice_count
 -- name    : GlobalTheory.LatCount.lattice_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:25:13.706479+00:00
 -- url     : https://prove2.me/theorems/e3aef234-5ac2-5610-8297-b5dd6d146001

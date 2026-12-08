@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5b.Thm_GlobalTheory_FinPlaceDense_exists_prod
 -- name    : GlobalTheory.FinPlaceDense.exists_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:25:15.655736+00:00
 -- url     : https://prove2.me/theorems/e55bd800-1f62-5c31-8d0b-94534b64bd65

@@ -37710,7 +37710,7 @@
 {"parent": "GlobalTheory.SUCovol.covolume_realSU", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_ContinuousOnRmul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SUCovol.covolume_realSU", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CovolumeRealSpecialUnitaryEqFlagDomainMass", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SUCovol.covolume_realSU", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfB", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SUCovol.covolume_realSU", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["statement"]}
+{"parent": "GlobalTheory.SUCovol.covolume_realSU", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SUCovol.covolume_realSU", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__TamagawaSpecialUnitary_320f37a25cd91d38", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SUCovol.covolume_realSU", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHaarSpecialUnitaryLyingOverFlagDomainStatement", "via": ["solution", "statement"]}
 {"parent": "Formalism_SharpRestriction_GrowthBounds_MonomialFactorials_RestrictedBoundsWeakenFromNineToEight", "child": "Formalism_SharpRestriction_GrowthBounds_MonomialFactorials_RestrictedBoundsWeakenFromEightToSeven", "via": ["statement"]}
@@ -52625,7 +52625,7 @@
 {"parent": "AesGcmPlain.E128.out_block_pf", "child": "PlnF000", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.Rd_eq_abs", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRec", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.Rd_eq_abs", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRecP", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.Rd_eq_abs", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.Rd_eq_abs", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k1135", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k3540", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k2349", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -87358,7 +87358,7 @@
 {"parent": "GlobalTheory.T.covolume_realSpecialUnitary_eq_flagDomain_mass", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.covolume_realSpecialUnitary_eq_flagDomain_mass", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CovolumeRealSpecialUnitaryEqFlagDomainMassStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.covolume_realSpecialUnitary_eq_flagDomain_mass", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CovolumeRealSpecialUnitaryEqFlagDomainMass", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.covolume_realSpecialUnitary_eq_flagDomain_mass", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["statement"]}
+{"parent": "GlobalTheory.T.covolume_realSpecialUnitary_eq_flagDomain_mass", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.covolume_realSpecialUnitary_eq_flagDomain_mass", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__TamagawaSpecialUnitary_320f37a25cd91d38", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k4450", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "AesGcmKdw.Casc5Seg.out_v6_dd", "child": "AesGcmDebianAll_Spec", "via": ["solution", "statement"]}

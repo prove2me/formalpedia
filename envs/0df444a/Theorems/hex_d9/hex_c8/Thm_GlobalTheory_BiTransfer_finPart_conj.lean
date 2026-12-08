@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c8.Thm_GlobalTheory_BiTransfer_finPart_conj
 -- name    : GlobalTheory.BiTransfer.finPart_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:04:00.778745+00:00
 -- url     : https://prove2.me/theorems/d9c8a51c-3638-5eda-ad3d-2c381cb8c149

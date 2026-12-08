@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f7.Thm_GlobalTheory_ConjSlot_intersection_update_fsHerm_neg_one
 -- name    : GlobalTheory.ConjSlot.intersection_update_fsHerm_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:39:56.292948+00:00
 -- url     : https://prove2.me/theorems/86f73ea7-990e-5587-9e95-34e8fe4641ed

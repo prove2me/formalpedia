@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_61.Thm_GlobalTheory_CompanionTheory_WhitFree_Coefs_mem_gramNear_iff
 -- name    : GlobalTheory.CompanionTheory.WhitFree.Coefs.mem_gramNear_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:31:45.548596+00:00
 -- url     : https://prove2.me/theorems/c161a58a-147c-566e-b8f0-81ae149318fe

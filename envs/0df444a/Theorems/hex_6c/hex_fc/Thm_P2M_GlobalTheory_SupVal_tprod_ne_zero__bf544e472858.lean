@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_fc.Thm_P2M_GlobalTheory_SupVal_tprod_ne_zero__bf544e472858
 -- name    : P2M_GlobalTheory_SupVal_tprod_ne_zero__bf544e472858
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:04:37.327375+00:00
 -- url     : https://prove2.me/theorems/6cfcc705-0e2b-5948-8fae-29717c380d32

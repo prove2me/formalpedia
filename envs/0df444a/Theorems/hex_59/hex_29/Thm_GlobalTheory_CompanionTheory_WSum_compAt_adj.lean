@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_29.Thm_GlobalTheory_CompanionTheory_WSum_compAt_adj
 -- name    : GlobalTheory.CompanionTheory.WSum.compAt_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:17:29.236166+00:00
 -- url     : https://prove2.me/theorems/59292b81-6794-586c-a67d-b8606533cf62

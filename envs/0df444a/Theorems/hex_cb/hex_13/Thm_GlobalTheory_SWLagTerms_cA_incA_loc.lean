@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_13.Thm_GlobalTheory_SWLagTerms_cA_incA_loc
 -- name    : GlobalTheory.SWLagTerms.cA_incA_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:08:12.063884+00:00
 -- url     : https://prove2.me/theorems/cb13231d-e906-552b-9739-0d8187fd06ac

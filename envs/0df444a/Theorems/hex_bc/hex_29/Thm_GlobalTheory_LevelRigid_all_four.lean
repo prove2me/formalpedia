@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_29.Thm_GlobalTheory_LevelRigid_all_four
 -- name    : GlobalTheory.LevelRigid.all_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:16:29.576383+00:00
 -- url     : https://prove2.me/theorems/bc292dbf-2472-5dba-a118-c1789ccf4334

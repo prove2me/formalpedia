@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b4.Thm_GlobalTheory_CompanionTheory_FourierN_sym_add
 -- name    : GlobalTheory.CompanionTheory.FourierN.sym_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:19:06.807721+00:00
 -- url     : https://prove2.me/theorems/47b4a349-68d3-571d-adf3-e4320466832b

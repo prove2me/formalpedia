@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4e.Thm_GlobalTheory_CompanionTheory_WSum_psi_halfTr_rs
 -- name    : GlobalTheory.CompanionTheory.WSum.psi_halfTr_rs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:18:21.723113+00:00
 -- url     : https://prove2.me/theorems/6f4e7870-b270-53be-a9dc-0b451915a796

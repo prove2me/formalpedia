@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_be.Thm_GlobalTheory_T_setIntegral_preimage_eq_zero_of_fourier_eq_zero
 -- name    : GlobalTheory.T.setIntegral_preimage_eq_zero_of_fourier_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:31:25.941659+00:00
 -- url     : https://prove2.me/theorems/40bef300-56ab-5c33-9dde-44db74165ebe

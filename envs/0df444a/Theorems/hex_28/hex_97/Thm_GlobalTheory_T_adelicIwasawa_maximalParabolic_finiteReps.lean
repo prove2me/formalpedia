@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_97.Thm_GlobalTheory_T_adelicIwasawa_maximalParabolic_finiteReps
 -- name    : GlobalTheory.T.adelicIwasawa_maximalParabolic_finiteReps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:20:57.45048+00:00
 -- url     : https://prove2.me/theorems/28977835-03c7-526d-9177-f8d07227c75a

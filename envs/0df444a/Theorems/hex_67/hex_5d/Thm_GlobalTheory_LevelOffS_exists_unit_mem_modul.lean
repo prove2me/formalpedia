@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_5d.Thm_GlobalTheory_LevelOffS_exists_unit_mem_modul
 -- name    : GlobalTheory.LevelOffS.exists_unit_mem_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:59:46.692195+00:00
 -- url     : https://prove2.me/theorems/675da58a-ffb2-5307-bd20-f85c14cc664a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_0f.Thm_GlobalTheory_SplitCharCond_pr_trace
 -- name    : GlobalTheory.SplitCharCond.pr_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:05:22.197422+00:00
 -- url     : https://prove2.me/theorems/480f1305-4126-5fb4-9fbb-e80fca417d22

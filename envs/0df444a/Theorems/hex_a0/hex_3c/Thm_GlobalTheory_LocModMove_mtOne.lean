@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_3c.Thm_GlobalTheory_LocModMove_mtOne
 -- name    : GlobalTheory.LocModMove.mtOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:27:08.628616+00:00
 -- url     : https://prove2.me/theorems/a03c2b65-6ca2-5d59-8505-e3fc062eeed5

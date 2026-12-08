@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_02.Thm_GlobalTheory_FlatUnip_one_map
 -- name    : GlobalTheory.FlatUnip.one_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:30:10.216638+00:00
 -- url     : https://prove2.me/theorems/3802d243-d077-53fe-9040-c4ba58c072a3

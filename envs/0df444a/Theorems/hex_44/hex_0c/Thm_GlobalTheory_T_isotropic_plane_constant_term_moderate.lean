@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_0c.Thm_GlobalTheory_T_isotropic_plane_constant_term_moderate
 -- name    : GlobalTheory.T.isotropic_plane_constant_term_moderate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:23:19.558536+00:00
 -- url     : https://prove2.me/theorems/440c7a0a-efae-509d-b569-cfaa4aa16935

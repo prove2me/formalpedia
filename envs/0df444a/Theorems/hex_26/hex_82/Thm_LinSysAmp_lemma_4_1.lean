@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_82.Thm_LinSysAmp_lemma_4_1
 -- name    : LinSysAmp.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T15:57:47.638572+00:00
 -- url     : https://prove2.me/theorems/2682a413-7782-45e8-bf6f-9db2abc232b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c9.Thm_GlobalTheory_FixedUnitNorm_exists_intAt_compAt_eq
 -- name    : GlobalTheory.FixedUnitNorm.exists_intAt_compAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:33:54.494891+00:00
 -- url     : https://prove2.me/theorems/a4c9ef41-bd84-5944-af11-7514e36507a4

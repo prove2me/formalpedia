@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a7.Thm_GlobalTheory_MixPer_Decomp_flag_unipotent_mul_embedded_anisotropic_unique
 -- name    : GlobalTheory.MixPer.Decomp.flag_unipotent_mul_embedded_anisotropic_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T20:49:36.61999+00:00
 -- url     : https://prove2.me/theorems/a1a75267-1496-526d-ad71-1f196c54eb56

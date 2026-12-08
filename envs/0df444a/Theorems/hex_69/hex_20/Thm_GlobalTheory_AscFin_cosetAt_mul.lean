@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_20.Thm_GlobalTheory_AscFin_cosetAt_mul
 -- name    : GlobalTheory.AscFin.cosetAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:29:40.752699+00:00
 -- url     : https://prove2.me/theorems/69201f84-7d93-5a7f-9368-29b74b08e361

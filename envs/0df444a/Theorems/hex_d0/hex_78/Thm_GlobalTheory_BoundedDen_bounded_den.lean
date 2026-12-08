@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_78.Thm_GlobalTheory_BoundedDen_bounded_den
 -- name    : GlobalTheory.BoundedDen.bounded_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:38:28.361319+00:00
 -- url     : https://prove2.me/theorems/d0788dca-de0f-5eeb-8fe9-70fd70689b04

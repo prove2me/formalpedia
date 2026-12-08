@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_33.Thm_GlobalTheory_RatLat_dual_gens
 -- name    : GlobalTheory.RatLat.dual_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:58:13.579053+00:00
 -- url     : https://prove2.me/theorems/c833c277-6688-5883-bc8c-6382353ff38f

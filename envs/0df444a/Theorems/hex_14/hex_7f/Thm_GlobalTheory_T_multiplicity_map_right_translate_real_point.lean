@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_7f.Thm_GlobalTheory_T_multiplicity_map_right_translate_real_point
 -- name    : GlobalTheory.T.multiplicity_map_right_translate_real_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:55:28.144483+00:00
 -- url     : https://prove2.me/theorems/147f6812-a2a0-554c-831f-b60b99bb2d37

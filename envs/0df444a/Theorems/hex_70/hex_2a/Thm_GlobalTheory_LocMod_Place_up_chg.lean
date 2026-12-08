@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_2a.Thm_GlobalTheory_LocMod_Place_up_chg
 -- name    : GlobalTheory.LocMod.Place.up_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:28:36.907693+00:00
 -- url     : https://prove2.me/theorems/702a3dfc-889a-5bc7-8b39-a3ea2b6f03d9

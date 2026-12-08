@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_12.Thm_GlobalTheory_CompanionTheory_WhitFree_Coefs_hermMap_sub_gramH
 -- name    : GlobalTheory.CompanionTheory.WhitFree.Coefs.hermMap_sub_gramH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:32:46.784828+00:00
 -- url     : https://prove2.me/theorems/4112fb9e-c0e0-5e20-bebc-4aa6795918ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_57.Thm_GlobalTheory_CompanionTheory_WSum_Sep_theta_incA
 -- name    : GlobalTheory.CompanionTheory.WSum.Sep.theta_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:26:47.38149+00:00
 -- url     : https://prove2.me/theorems/cc57bafd-aebe-5657-8eef-8589d1feaf73

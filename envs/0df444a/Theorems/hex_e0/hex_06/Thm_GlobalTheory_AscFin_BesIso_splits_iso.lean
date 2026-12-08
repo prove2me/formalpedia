@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_06.Thm_GlobalTheory_AscFin_BesIso_splits_iso
 -- name    : GlobalTheory.AscFin.BesIso.splits_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:54:42.797486+00:00
 -- url     : https://prove2.me/theorems/e00633f6-4242-58a7-871c-8185d21f0cd4

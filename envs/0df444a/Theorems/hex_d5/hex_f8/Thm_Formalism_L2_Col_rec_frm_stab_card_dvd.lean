@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f8.Thm_Formalism_L2_Col_rec_frm_stab_card_dvd
 -- name    : Formalism.L2.Col.rec_frm_stab_card_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:11:24.737899+00:00
 -- url     : https://prove2.me/theorems/d5f81f19-70ca-556f-a2c8-2c90f45eefc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ed.Thm_GlobalTheory_T_exists_haar_covolume_one_skewHermitian_adelic
 -- name    : GlobalTheory.T.exists_haar_covolume_one_skewHermitian_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:26:52.52554+00:00
 -- url     : https://prove2.me/theorems/a1ed95a9-0d98-59bd-9429-3bb36a55229a

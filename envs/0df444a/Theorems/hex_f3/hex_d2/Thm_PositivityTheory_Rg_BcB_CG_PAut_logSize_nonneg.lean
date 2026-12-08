@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d2.Thm_PositivityTheory_Rg_BcB_CG_PAut_logSize_nonneg
 -- name    : PositivityTheory.Rg.BcB.CG.PAut.logSize_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:48:38.764276+00:00
 -- url     : https://prove2.me/theorems/f3d2cad6-7ff6-5c73-8973-5edd0242fc16

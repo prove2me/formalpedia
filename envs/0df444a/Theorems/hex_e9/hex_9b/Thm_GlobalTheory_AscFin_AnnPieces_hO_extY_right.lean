@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9b.Thm_GlobalTheory_AscFin_AnnPieces_hO_extY_right
 -- name    : GlobalTheory.AscFin.AnnPieces.hO_extY_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:05:08.60668+00:00
 -- url     : https://prove2.me/theorems/e99b464d-b026-5ff6-aacc-c1fcd9a299d9

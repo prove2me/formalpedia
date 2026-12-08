@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_64.Thm_P2M_GlobalTheory_AscFinInhab_upSum_one__a080cffef443
 -- name    : P2M_GlobalTheory_AscFinInhab_upSum_one__a080cffef443
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:59:18.937481+00:00
 -- url     : https://prove2.me/theorems/6864dd2c-3035-575a-89d6-847b11150141

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_32.Thm_GlobalTheory_LevelOffS_coe_ne_zero_of_nmem
 -- name    : GlobalTheory.LevelOffS.coe_ne_zero_of_nmem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:59:44.159717+00:00
 -- url     : https://prove2.me/theorems/c53218b9-0ff3-5003-acac-14c4eb4a33af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ee.Thm_GlobalTheory_T_exists_goodReduction_model_cmPeriod_fibre
 -- name    : GlobalTheory.T.exists_goodReduction_model_cmPeriod_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:45:27.576688+00:00
 -- url     : https://prove2.me/theorems/7eee61ae-bd28-5fa4-a3b3-ed32e931b42d

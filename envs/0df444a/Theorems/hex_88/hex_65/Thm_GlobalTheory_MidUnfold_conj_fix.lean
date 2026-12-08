@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_65.Thm_GlobalTheory_MidUnfold_conj_fix
 -- name    : GlobalTheory.MidUnfold.conj_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:30:24.101791+00:00
 -- url     : https://prove2.me/theorems/88656d45-3fae-56d9-9253-655267c0f4eb

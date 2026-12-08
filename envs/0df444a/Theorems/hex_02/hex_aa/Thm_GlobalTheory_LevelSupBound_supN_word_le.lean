@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_aa.Thm_GlobalTheory_LevelSupBound_supN_word_le
 -- name    : GlobalTheory.LevelSupBound.supN_word_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:25:54.461274+00:00
 -- url     : https://prove2.me/theorems/02aac8bd-1249-5b46-8ab7-c3ab02b50f9b

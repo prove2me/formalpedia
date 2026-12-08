@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_39.Thm_GlobalTheory_SplitTypeCompl_exists_padic_equiv
 -- name    : GlobalTheory.SplitTypeCompl.exists_padic_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:46:28.245721+00:00
 -- url     : https://prove2.me/theorems/d439beef-af32-5e83-888b-2111b13d0b78

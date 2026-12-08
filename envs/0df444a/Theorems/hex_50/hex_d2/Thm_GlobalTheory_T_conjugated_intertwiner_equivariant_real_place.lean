@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d2.Thm_GlobalTheory_T_conjugated_intertwiner_equivariant_real_place
 -- name    : GlobalTheory.T.conjugated_intertwiner_equivariant_real_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:50:54.219795+00:00
 -- url     : https://prove2.me/theorems/50d2972d-b3ce-50e0-b58e-950897c7bdac

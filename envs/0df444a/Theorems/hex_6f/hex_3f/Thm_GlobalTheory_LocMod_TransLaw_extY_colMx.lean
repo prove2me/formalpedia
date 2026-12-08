@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_3f.Thm_GlobalTheory_LocMod_TransLaw_extY_colMx
 -- name    : GlobalTheory.LocMod.TransLaw.extY_colMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:54:31.553167+00:00
 -- url     : https://prove2.me/theorems/6f3f86d0-3b18-591f-b069-5e6f42371e87

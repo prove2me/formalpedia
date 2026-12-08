@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6a.Thm_GlobalTheory_SWLagTerms_LagrangianFrames_adj_form
 -- name    : GlobalTheory.SWLagTerms.LagrangianFrames.adj_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:09:16.073481+00:00
 -- url     : https://prove2.me/theorems/e46a8959-09f6-5bbf-ba43-0179106d8b06

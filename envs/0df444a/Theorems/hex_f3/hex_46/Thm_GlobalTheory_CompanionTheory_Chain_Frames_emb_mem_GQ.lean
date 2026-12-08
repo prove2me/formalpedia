@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_46.Thm_GlobalTheory_CompanionTheory_Chain_Frames_emb_mem_GQ
 -- name    : GlobalTheory.CompanionTheory.Chain.Frames.emb_mem_GQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:39:40.022573+00:00
 -- url     : https://prove2.me/theorems/f346d588-0635-54d0-b49b-adb6da080be6

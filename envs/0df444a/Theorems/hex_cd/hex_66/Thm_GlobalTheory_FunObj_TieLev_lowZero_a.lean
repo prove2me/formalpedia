@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_66.Thm_GlobalTheory_FunObj_TieLev_lowZero_a
 -- name    : GlobalTheory.FunObj.TieLev.lowZero_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:21:41.935485+00:00
 -- url     : https://prove2.me/theorems/cd66dbf9-ed67-5553-a824-b0d228066212

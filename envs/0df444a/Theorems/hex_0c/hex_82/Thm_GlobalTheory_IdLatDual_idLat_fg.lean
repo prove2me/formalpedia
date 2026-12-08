@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_82.Thm_GlobalTheory_IdLatDual_idLat_fg
 -- name    : GlobalTheory.IdLatDual.idLat_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:59:04.560544+00:00
 -- url     : https://prove2.me/theorems/0c8227ec-31be-57c3-adb1-b9d6ef63f19a

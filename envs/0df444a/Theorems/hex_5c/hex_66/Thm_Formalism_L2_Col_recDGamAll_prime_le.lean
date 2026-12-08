@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_66.Thm_Formalism_L2_Col_recDGamAll_prime_le
 -- name    : Formalism.L2.Col.recDGamAll_prime_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:10:31.412362+00:00
 -- url     : https://prove2.me/theorems/5c666905-f9df-5fa8-ae3d-33754e3bddb6

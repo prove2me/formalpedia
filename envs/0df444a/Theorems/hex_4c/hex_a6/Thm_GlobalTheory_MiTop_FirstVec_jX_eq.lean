@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a6.Thm_GlobalTheory_MiTop_FirstVec_jX_eq
 -- name    : GlobalTheory.MiTop.FirstVec.jX_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:54:46.483192+00:00
 -- url     : https://prove2.me/theorems/4ca65992-d299-5ecd-acb2-c2f37a5e2d74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_26.Thm_GlobalTheory_T_splitPlace_determinants_wittLeviFactor
 -- name    : GlobalTheory.T.splitPlace_determinants_wittLeviFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:40:15.895153+00:00
 -- url     : https://prove2.me/theorems/3c26c68f-8bb3-5d2a-bff2-c0711ce1a737

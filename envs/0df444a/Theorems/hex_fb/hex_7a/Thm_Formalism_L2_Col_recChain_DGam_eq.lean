@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_7a.Thm_Formalism_L2_Col_recChain_DGam_eq
 -- name    : Formalism.L2.Col.recChain_DGam_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:10:37.146538+00:00
 -- url     : https://prove2.me/theorems/fb7acc90-c57b-5c37-8648-2a05a140461b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_11.Thm_GlobalTheory_GrpConj_exists_conj_equiv
 -- name    : GlobalTheory.GrpConj.exists_conj_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:17:43.207876+00:00
 -- url     : https://prove2.me/theorems/d8114255-c648-52b4-a0ce-fc62251b073f

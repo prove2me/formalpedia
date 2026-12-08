@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0a.Thm_GlobalTheory_CompanionTheory_Chain_Frames_eq_one_of_emb_mem
 -- name    : GlobalTheory.CompanionTheory.Chain.Frames.eq_one_of_emb_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:38:01.906242+00:00
 -- url     : https://prove2.me/theorems/bb0a094d-4e07-5fa0-a359-7878bc613366

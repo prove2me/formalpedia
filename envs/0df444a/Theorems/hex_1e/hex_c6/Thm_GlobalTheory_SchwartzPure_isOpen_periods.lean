@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c6.Thm_GlobalTheory_SchwartzPure_isOpen_periods
 -- name    : GlobalTheory.SchwartzPure.isOpen_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:02:51.673452+00:00
 -- url     : https://prove2.me/theorems/1ec64972-40f3-5f6a-895f-695148e547e4

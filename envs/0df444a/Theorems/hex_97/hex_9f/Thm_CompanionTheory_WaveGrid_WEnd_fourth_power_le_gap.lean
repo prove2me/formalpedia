@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9f.Thm_CompanionTheory_WaveGrid_WEnd_fourth_power_le_gap
 -- name    : CompanionTheory.WaveGrid.WEnd.fourth_power_le_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:02:32.400911+00:00
 -- url     : https://prove2.me/theorems/979f5efd-c04f-5056-9baa-36a366cf2f54

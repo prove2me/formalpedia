@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ba.Thm_GlobalTheory_Core_Rk_ZcComm_isCarried_gelf
 -- name    : GlobalTheory.Core.Rk.ZcComm.isCarried_gelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:04:35.805485+00:00
 -- url     : https://prove2.me/theorems/6dba8b9c-24b7-5428-92ce-6870afb35492

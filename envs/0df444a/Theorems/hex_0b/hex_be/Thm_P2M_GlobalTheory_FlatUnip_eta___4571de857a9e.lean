@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_be.Thm_P2M_GlobalTheory_FlatUnip_eta___4571de857a9e
 -- name    : P2M_GlobalTheory_FlatUnip_eta___4571de857a9e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:30:43.834705+00:00
 -- url     : https://prove2.me/theorems/0bbefc95-51b6-50fb-8223-44787fdf2d04

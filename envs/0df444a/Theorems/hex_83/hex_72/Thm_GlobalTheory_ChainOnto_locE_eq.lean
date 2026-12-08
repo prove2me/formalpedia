@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_72.Thm_GlobalTheory_ChainOnto_locE_eq
 -- name    : GlobalTheory.ChainOnto.locE_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:32:08.08798+00:00
 -- url     : https://prove2.me/theorems/8372f1e7-8009-55ca-9630-744c87d634fa

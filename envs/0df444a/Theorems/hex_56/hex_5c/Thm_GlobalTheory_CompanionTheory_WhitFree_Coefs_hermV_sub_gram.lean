@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_5c.Thm_GlobalTheory_CompanionTheory_WhitFree_Coefs_hermV_sub_gram
 -- name    : GlobalTheory.CompanionTheory.WhitFree.Coefs.hermV_sub_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:31:46.586173+00:00
 -- url     : https://prove2.me/theorems/565cd574-fb55-53b6-8f46-e94a677c3d2e

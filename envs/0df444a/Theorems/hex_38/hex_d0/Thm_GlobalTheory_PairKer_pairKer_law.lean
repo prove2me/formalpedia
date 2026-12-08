@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d0.Thm_GlobalTheory_PairKer_pairKer_law
 -- name    : GlobalTheory.PairKer.pairKer_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:32:59.17849+00:00
 -- url     : https://prove2.me/theorems/38d07378-9f25-5529-a9d9-a792ce7a750e

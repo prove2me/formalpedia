@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_5e.Thm_GlobalTheory_HeisDisj_heisO_smul_add_smul
 -- name    : GlobalTheory.HeisDisj.heisO_smul_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:04:32.995843+00:00
 -- url     : https://prove2.me/theorems/3f5ed449-74d5-57d1-95ca-83aac19460b3

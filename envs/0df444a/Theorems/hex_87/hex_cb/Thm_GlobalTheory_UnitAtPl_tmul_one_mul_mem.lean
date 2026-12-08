@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_cb.Thm_GlobalTheory_UnitAtPl_tmul_one_mul_mem
 -- name    : GlobalTheory.UnitAtPl.tmul_one_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:14:14.019153+00:00
 -- url     : https://prove2.me/theorems/87cb901c-683d-53ed-bba4-8e644b272832

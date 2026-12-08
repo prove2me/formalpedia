@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f5.Thm_GlobalTheory_FinPlaceDense_tendsto_idemS_mul
 -- name    : GlobalTheory.FinPlaceDense.tendsto_idemS_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:24:46.337611+00:00
 -- url     : https://prove2.me/theorems/7cf59635-930d-59c9-8147-892d3eb4db56

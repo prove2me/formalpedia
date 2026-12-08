@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_09.Thm_Formalism_L2_SG_Pf_fibreCountingData_liftQ_map
 -- name    : Formalism.L2.SG.Pf.fibreCountingData.liftQ_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:06:55.342789+00:00
 -- url     : https://prove2.me/theorems/e3096c0e-bb90-5489-ab54-9dd735513817

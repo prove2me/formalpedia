@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_4c.Thm_GlobalTheory_LocOm_linearFormula_inv_cancel
 -- name    : GlobalTheory.LocOm.linearFormula_inv_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:31:09.452248+00:00
 -- url     : https://prove2.me/theorems/784c0588-ffca-5c56-ab81-593cb5661a94

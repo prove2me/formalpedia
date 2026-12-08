@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_50.Thm_GlobalTheory_IwaIdeals_exists_nat_intRing
 -- name    : GlobalTheory.IwaIdeals.exists_nat_intRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:31:28.604479+00:00
 -- url     : https://prove2.me/theorems/35506182-d3ec-5889-b08d-56556f2d63ba

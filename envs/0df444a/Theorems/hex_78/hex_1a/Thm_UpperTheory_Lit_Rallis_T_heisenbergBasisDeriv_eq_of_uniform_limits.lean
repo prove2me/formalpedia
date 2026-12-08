@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_1a.Thm_UpperTheory_Lit_Rallis_T_heisenbergBasisDeriv_eq_of_uniform_limits
 -- name    : UpperTheory.Lit.Rallis.T.heisenbergBasisDeriv_eq_of_uniform_limits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:51:41.424923+00:00
 -- url     : https://prove2.me/theorems/781a0c34-478c-5080-826f-b1938c24757d

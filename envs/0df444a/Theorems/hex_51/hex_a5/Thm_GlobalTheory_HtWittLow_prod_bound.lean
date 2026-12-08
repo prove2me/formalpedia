@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_a5.Thm_GlobalTheory_HtWittLow_prod_bound
 -- name    : GlobalTheory.HtWittLow.prod_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:59:19.714359+00:00
 -- url     : https://prove2.me/theorems/51a54849-9136-5913-be91-1a08b980f74b

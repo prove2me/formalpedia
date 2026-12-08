@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_5f.Thm_GlobalTheory_Core_Mi_SeeReal_realSplit_of_idE
 -- name    : GlobalTheory.Core.Mi.SeeReal.realSplit_of_idE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:04:13.713584+00:00
 -- url     : https://prove2.me/theorems/1e5f8b45-50a1-5a39-acbf-a44fa17d3f42

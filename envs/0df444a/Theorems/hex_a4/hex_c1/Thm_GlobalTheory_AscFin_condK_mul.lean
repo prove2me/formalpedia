@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c1.Thm_GlobalTheory_AscFin_condK_mul
 -- name    : GlobalTheory.AscFin.condK_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:30:08.463072+00:00
 -- url     : https://prove2.me/theorems/a4c11670-5701-51ee-845b-c0394f49dc34

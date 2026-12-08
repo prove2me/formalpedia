@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ef.Thm_GlobalTheory_FinPl_CosetSB_cosetInd_mem_SB
 -- name    : GlobalTheory.FinPl.CosetSB.cosetInd_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:10:00.69848+00:00
 -- url     : https://prove2.me/theorems/72ef3f53-91a6-560a-8039-e6feb3247a59

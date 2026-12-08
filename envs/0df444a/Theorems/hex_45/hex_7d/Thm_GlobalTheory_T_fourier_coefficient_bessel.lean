@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_7d.Thm_GlobalTheory_T_fourier_coefficient_bessel
 -- name    : GlobalTheory.T.fourier_coefficient_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:27:47.225437+00:00
 -- url     : https://prove2.me/theorems/457dbe0b-6569-556f-a222-82d90045088a

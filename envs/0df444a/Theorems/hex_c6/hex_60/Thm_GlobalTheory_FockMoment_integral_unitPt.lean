@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_60.Thm_GlobalTheory_FockMoment_integral_unitPt
 -- name    : GlobalTheory.FockMoment.integral_unitPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:30:01.156234+00:00
 -- url     : https://prove2.me/theorems/c66054db-5894-5106-aaa0-f019275851ea

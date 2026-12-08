@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ee.Thm_GlobalTheory_SWLagTerms_resR_lagr
 -- name    : GlobalTheory.SWLagTerms.resR_lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:08:19.335662+00:00
 -- url     : https://prove2.me/theorems/53ee3df9-b98d-5882-aaeb-0dbe1647068d

@@ -6869,9 +6869,9 @@
 {"parent": "QFairEx.theorem_4_5", "child": "QFairEx_IsCPInstrument", "via": ["solution", "statement"]}
 {"parent": "QFairEx.theorem_4_5", "child": "QFairEx_bb84", "via": ["solution", "statement"]}
 {"parent": "QFairEx.theorem_4_5", "child": "QFairEx_winProb", "via": ["solution", "statement"]}
-{"parent": "QFairEx.theorem_4_7", "child": "QFairEx_SupportedOn", "via": ["statement"]}
-{"parent": "QFairEx.theorem_4_7", "child": "QFairEx_bb84", "via": ["statement"]}
-{"parent": "QFairEx.theorem_4_7", "child": "QFairEx_clonedPOVM", "via": ["statement"]}
+{"parent": "QFairEx.theorem_4_7", "child": "QFairEx_SupportedOn", "via": ["solution", "statement"]}
+{"parent": "QFairEx.theorem_4_7", "child": "QFairEx_bb84", "via": ["solution", "statement"]}
+{"parent": "QFairEx.theorem_4_7", "child": "QFairEx_clonedPOVM", "via": ["solution", "statement"]}
 {"parent": "QFairEx.theorem_4_8", "child": "QFairEx_PerfectlySecure", "via": ["statement"]}
 {"parent": "QFairEx.theorem_4_8", "child": "QFairEx_Protocol", "via": ["statement"]}
 {"parent": "QFairEx.theorem_4_8", "child": "QFairEx_Protocol_IsValid", "via": ["statement"]}
@@ -7466,14 +7466,14 @@
 {"parent": "QLocalCert.lemma_27", "child": "QLocalCert_TreeEQ", "via": ["statement"]}
 {"parent": "QLocalCert.lemma_28", "child": "QLocalCert_DQMA1", "via": ["statement"]}
 {"parent": "QLocalCert.lemma_28", "child": "QLocalCert_TreeEQ", "via": ["statement"]}
-{"parent": "QLocalCert.lemma_8", "child": "QLocalCert_swapOp", "via": ["statement"]}
-{"parent": "QLocalCert.lemma_8", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "QLocalCert.lemma_8", "child": "WildeQIT_traceDist", "via": ["statement"]}
-{"parent": "QLocalCert.lemma_8", "child": "WildeQIT_traceNorm", "via": ["statement"]}
+{"parent": "QLocalCert.lemma_8", "child": "QLocalCert_swapOp", "via": ["solution", "statement"]}
+{"parent": "QLocalCert.lemma_8", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "QLocalCert.lemma_8", "child": "WildeQIT_traceDist", "via": ["solution", "statement"]}
+{"parent": "QLocalCert.lemma_8", "child": "WildeQIT_traceNorm", "via": ["solution", "statement"]}
 {"parent": "QLocalCert.lemma_9", "child": "QLocalCert_rep1Effect", "via": ["statement"]}
 {"parent": "QLocalCert.lemma_9", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "QLocalCert.quantum_fingerprints", "child": "QLocalCert_piKron", "via": ["statement"]}
-{"parent": "QLocalCert.runLengths_bijOn", "child": "QLocalCert_runLengths", "via": ["statement"]}
+{"parent": "QLocalCert.runLengths_bijOn", "child": "QLocalCert_runLengths", "via": ["solution", "statement"]}
 {"parent": "QLocalCert.theorem_1", "child": "QLocalCert_DMA", "via": ["statement"]}
 {"parent": "QLocalCert.theorem_1", "child": "QLocalCert_DQMA1", "via": ["statement"]}
 {"parent": "QLocalCert.theorem_1", "child": "QLocalCert_TreeEQ", "via": ["statement"]}
@@ -19947,8 +19947,8 @@
 {"parent": "QPVEntanglement.lemma_3", "child": "QPVEntanglement_flaggedState", "via": ["statement"]}
 {"parent": "QPVEntanglement.lemma_3", "child": "QPVEntanglement_gSafe", "via": ["statement"]}
 {"parent": "QPVEntanglement.lemma_3", "child": "QPVEntanglement_pairMarginal", "via": ["statement"]}
-{"parent": "QPVEntanglement.lemma_4", "child": "QPVEntanglement_bb84TestProb", "via": ["statement"]}
-{"parent": "QPVEntanglement.lemma_4", "child": "QPVEntanglement_flaggedState", "via": ["statement"]}
+{"parent": "QPVEntanglement.lemma_4", "child": "QPVEntanglement_bb84TestProb", "via": ["solution", "statement"]}
+{"parent": "QPVEntanglement.lemma_4", "child": "QPVEntanglement_flaggedState", "via": ["solution", "statement"]}
 {"parent": "QPVEntanglement.lemma_5", "child": "QPVEntanglement_flaggedState", "via": ["statement"]}
 {"parent": "QPVEntanglement.lemma_5", "child": "QPVEntanglement_gSafe", "via": ["statement"]}
 {"parent": "QPVEntanglement.lemma_5", "child": "QPVEntanglement_pairMarginal", "via": ["statement"]}

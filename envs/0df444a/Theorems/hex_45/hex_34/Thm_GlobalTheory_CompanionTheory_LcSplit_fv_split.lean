@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_34.Thm_GlobalTheory_CompanionTheory_LcSplit_fv_split
 -- name    : GlobalTheory.CompanionTheory.LcSplit.fv_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:06:12.587995+00:00
 -- url     : https://prove2.me/theorems/4534b08f-b776-59b4-b9e9-567be642f186

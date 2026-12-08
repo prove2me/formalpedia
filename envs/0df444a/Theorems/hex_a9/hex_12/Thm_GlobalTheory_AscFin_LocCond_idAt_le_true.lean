@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_12.Thm_GlobalTheory_AscFin_LocCond_idAt_le_true
 -- name    : GlobalTheory.AscFin.LocCond.idAt_le_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:04:59.309485+00:00
 -- url     : https://prove2.me/theorems/a9128565-7c3f-5982-be69-76c586037b08

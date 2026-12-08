@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_51.Thm_GlobalTheory_HeckeSplitAll_Fin_mem_grpH_of_good
 -- name    : GlobalTheory.HeckeSplitAll.Fin.mem_grpH_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:12:36.162571+00:00
 -- url     : https://prove2.me/theorems/1851b03f-2a60-55f7-8adf-f5a5024968f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b6.Thm_GlobalTheory_AscFin_inK_mul
 -- name    : GlobalTheory.AscFin.inK_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:29:10.780475+00:00
 -- url     : https://prove2.me/theorems/1eb6d494-f118-517e-a212-0724f26360a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_13.Thm_GlobalTheory_T_infinitePart_eq_zero_of_isHalf_idempotentSum
 -- name    : GlobalTheory.T.infinitePart_eq_zero_of_isHalf_idempotentSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:28:53.799837+00:00
 -- url     : https://prove2.me/theorems/0c13c8ae-3ec0-5265-96c5-2646a62fb657

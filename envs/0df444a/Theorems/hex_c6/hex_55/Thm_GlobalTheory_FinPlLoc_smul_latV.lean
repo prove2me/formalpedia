@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_55.Thm_GlobalTheory_FinPlLoc_smul_latV
 -- name    : GlobalTheory.FinPlLoc.smul_latV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:01:11.954283+00:00
 -- url     : https://prove2.me/theorems/c6555bfe-1084-5b80-a7a0-38239dbd3ebc

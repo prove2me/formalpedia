@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_59.Thm_GlobalTheory_PoinConj_poin_conj
 -- name    : GlobalTheory.PoinConj.poin_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:26:22.7466+00:00
 -- url     : https://prove2.me/theorems/19595d93-1d1d-505b-a1c5-a1140706fa15

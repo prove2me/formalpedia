@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3f.Thm_GlobalTheory_SphOffFinite_vac_fixed_off_finite
 -- name    : GlobalTheory.SphOffFinite.vac_fixed_off_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:58:45.540538+00:00
 -- url     : https://prove2.me/theorems/933f85cf-9d42-58de-a109-22f03a933789

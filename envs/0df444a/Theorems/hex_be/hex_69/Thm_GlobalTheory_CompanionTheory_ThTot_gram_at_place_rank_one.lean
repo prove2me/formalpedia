@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_69.Thm_GlobalTheory_CompanionTheory_ThTot_gram_at_place_rank_one
 -- name    : GlobalTheory.CompanionTheory.ThTot.gram_at_place_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:03:42.268799+00:00
 -- url     : https://prove2.me/theorems/be699ce0-6335-5f59-b88c-6bef5d0379ad

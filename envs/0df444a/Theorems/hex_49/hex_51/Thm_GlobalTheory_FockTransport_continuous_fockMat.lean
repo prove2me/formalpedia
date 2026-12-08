@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_51.Thm_GlobalTheory_FockTransport_continuous_fockMat
 -- name    : GlobalTheory.FockTransport.continuous_fockMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:28:09.307475+00:00
 -- url     : https://prove2.me/theorems/4951f34f-b9b6-5667-b4f6-cb65eb06ce65

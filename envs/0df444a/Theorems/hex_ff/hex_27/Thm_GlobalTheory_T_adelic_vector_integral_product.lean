@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_27.Thm_GlobalTheory_T_adelic_vector_integral_product
 -- name    : GlobalTheory.T.adelic_vector_integral_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:49:55.206236+00:00
 -- url     : https://prove2.me/theorems/ff276f33-81e7-5bdd-808f-9fb883727808

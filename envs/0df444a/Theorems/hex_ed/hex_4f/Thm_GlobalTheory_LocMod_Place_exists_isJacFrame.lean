@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_4f.Thm_GlobalTheory_LocMod_Place_exists_isJacFrame
 -- name    : GlobalTheory.LocMod.Place.exists_isJacFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:55:33.500179+00:00
 -- url     : https://prove2.me/theorems/ed4f4c6d-4049-545f-b509-a3e5a70fca8a

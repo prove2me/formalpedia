@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c4.Thm_GlobalTheory_T_thetaFunction_products_slices_orthogonalDecomposition
 -- name    : GlobalTheory.T.thetaFunction_products_slices_orthogonalDecomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:09:24.065209+00:00
 -- url     : https://prove2.me/theorems/8cc43a6c-2990-5548-8177-94b7630b6093

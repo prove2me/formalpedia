@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8b.Thm_GlobalTheory_SWLagTerms_frameOf_submatrix
 -- name    : GlobalTheory.SWLagTerms.frameOf_submatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:06:16.44148+00:00
 -- url     : https://prove2.me/theorems/9e8bd669-b669-5417-8d1c-0f82cfd67c70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_81.Thm_GlobalTheory_LocGrp_suppAt_mul
 -- name    : GlobalTheory.LocGrp.suppAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:54:28.324905+00:00
 -- url     : https://prove2.me/theorems/9081d496-2169-5f4a-b930-bd0e8f08e488

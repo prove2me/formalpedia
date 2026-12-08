@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0e.Thm_GlobalTheory_AnnihMat_annihilator_inBox_full
 -- name    : GlobalTheory.AnnihMat.annihilator_inBox_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:24:51.926769+00:00
 -- url     : https://prove2.me/theorems/a20e828e-019b-5405-aa4b-52947d5eb5c6

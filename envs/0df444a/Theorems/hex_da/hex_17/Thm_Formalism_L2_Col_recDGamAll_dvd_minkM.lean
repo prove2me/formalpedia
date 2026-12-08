@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_17.Thm_Formalism_L2_Col_recDGamAll_dvd_minkM
 -- name    : Formalism.L2.Col.recDGamAll_dvd_minkM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:12:00.103327+00:00
 -- url     : https://prove2.me/theorems/da177168-2120-5f4b-8669-de2e47d8be83

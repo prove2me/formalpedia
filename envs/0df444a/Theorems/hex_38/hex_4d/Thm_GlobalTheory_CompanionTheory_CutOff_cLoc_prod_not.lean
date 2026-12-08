@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_4d.Thm_GlobalTheory_CompanionTheory_CutOff_cLoc_prod_not
 -- name    : GlobalTheory.CompanionTheory.CutOff.cLoc_prod_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:18:45.976252+00:00
 -- url     : https://prove2.me/theorems/384d0fda-e1b6-57ce-a606-4514638a1028

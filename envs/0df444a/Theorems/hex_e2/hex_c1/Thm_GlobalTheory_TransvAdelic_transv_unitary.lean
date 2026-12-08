@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c1.Thm_GlobalTheory_TransvAdelic_transv_unitary
 -- name    : GlobalTheory.TransvAdelic.transv_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:14:34.149258+00:00
 -- url     : https://prove2.me/theorems/e2c1cc9c-481d-55af-9093-81e037d472f9

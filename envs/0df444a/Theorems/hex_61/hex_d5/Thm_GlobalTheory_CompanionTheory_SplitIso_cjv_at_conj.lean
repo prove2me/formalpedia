@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d5.Thm_GlobalTheory_CompanionTheory_SplitIso_cjv_at_conj
 -- name    : GlobalTheory.CompanionTheory.SplitIso.cjv_at_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:39:02.14953+00:00
 -- url     : https://prove2.me/theorems/61d5f401-7d9a-5480-9d5a-039cb3274cee

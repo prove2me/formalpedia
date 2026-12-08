@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_48.Thm_GlobalTheory_ChainOnto_one_add_idem_mul_eq
 -- name    : GlobalTheory.ChainOnto.one_add_idem_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:31:15.133884+00:00
 -- url     : https://prove2.me/theorems/4048a6f4-f9fd-5501-a4dc-cac8a3393fa8

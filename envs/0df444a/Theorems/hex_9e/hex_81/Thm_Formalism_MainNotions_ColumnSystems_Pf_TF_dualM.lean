@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_81.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_dualM
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.dualM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:24:09.670227+00:00
 -- url     : https://prove2.me/theorems/9e8135e6-52a4-5700-80f0-bbb6f7861b96

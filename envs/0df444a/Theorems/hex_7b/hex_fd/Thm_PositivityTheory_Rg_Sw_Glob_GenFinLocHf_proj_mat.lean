@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_fd.Thm_PositivityTheory_Rg_Sw_Glob_GenFinLocHf_proj_mat
 -- name    : PositivityTheory.Rg.Sw.Glob.GenFinLocHf.proj_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:40:10.522637+00:00
 -- url     : https://prove2.me/theorems/7bfdc121-45ef-5a2a-b8e8-93b25303d0de

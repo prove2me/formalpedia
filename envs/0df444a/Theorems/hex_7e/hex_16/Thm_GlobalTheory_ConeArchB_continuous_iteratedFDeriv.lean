@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_16.Thm_GlobalTheory_ConeArchB_continuous_iteratedFDeriv
 -- name    : GlobalTheory.ConeArchB.continuous_iteratedFDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:21:30.982998+00:00
 -- url     : https://prove2.me/theorems/7e16a6e3-98fe-593d-835a-ec27a2a8e14f

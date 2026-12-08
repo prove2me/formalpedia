@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f6.Thm_GlobalTheory_LinkKappa_kappa_props
 -- name    : GlobalTheory.LinkKappa.kappa_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T20:56:25.535073+00:00
 -- url     : https://prove2.me/theorems/7ef63c20-e217-5f36-bcbd-78b394efc405

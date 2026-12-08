@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_be.Thm_GlobalTheory_UnitaryEmbeddingOpenLevel_lat_eq
 -- name    : GlobalTheory.UnitaryEmbeddingOpenLevel.lat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:45:04.512511+00:00
 -- url     : https://prove2.me/theorems/cfbeb237-2752-5647-9e48-162216accaa8

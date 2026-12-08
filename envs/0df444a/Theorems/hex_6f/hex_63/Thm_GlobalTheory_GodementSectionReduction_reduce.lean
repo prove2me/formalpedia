@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_63.Thm_GlobalTheory_GodementSectionReduction_reduce
 -- name    : GlobalTheory.GodementSectionReduction.reduce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:58:58.631697+00:00
 -- url     : https://prove2.me/theorems/6f63265b-c79f-5655-b43e-801339486db7

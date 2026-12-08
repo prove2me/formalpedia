@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_98.Thm_GlobalTheory_SWLagSame_hAdj_eq
 -- name    : GlobalTheory.SWLagSame.hAdj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:11:27.875466+00:00
 -- url     : https://prove2.me/theorems/e398803f-8ecb-573f-8fc0-3b394e278b2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_a7.Thm_GlobalTheory_CoverConj_cover
 -- name    : GlobalTheory.CoverConj.cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:46:21.077195+00:00
 -- url     : https://prove2.me/theorems/f5a7dbf0-49b3-53f4-ab5c-8afc7969fae5

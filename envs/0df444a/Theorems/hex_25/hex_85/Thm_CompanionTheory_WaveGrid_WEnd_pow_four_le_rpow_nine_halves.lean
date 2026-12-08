@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_85.Thm_CompanionTheory_WaveGrid_WEnd_pow_four_le_rpow_nine_halves
 -- name    : CompanionTheory.WaveGrid.WEnd.pow_four_le_rpow_nine_halves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:03:36.787359+00:00
 -- url     : https://prove2.me/theorems/25859c2e-27cc-514c-8bca-bb0f1c23a098

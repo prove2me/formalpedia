@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d8.Thm_P2M_GlobalTheory_LeviChar_detPow_pos__043ae510f853
 -- name    : P2M_GlobalTheory_LeviChar_detPow_pos__043ae510f853
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:23:31.956485+00:00
 -- url     : https://prove2.me/theorems/69d81be8-14fc-5df8-9011-0ae34835c5a8

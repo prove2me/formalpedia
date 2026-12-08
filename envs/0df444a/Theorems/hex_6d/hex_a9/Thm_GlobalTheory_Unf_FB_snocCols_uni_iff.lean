@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a9.Thm_GlobalTheory_Unf_FB_snocCols_uni_iff
 -- name    : GlobalTheory.Unf.FB.snocCols_uni_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:11:57.125086+00:00
 -- url     : https://prove2.me/theorems/6da9e25a-baf3-593d-a6a0-f7a56ffcbe09

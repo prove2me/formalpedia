@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_cc.Thm_GlobalTheory_ThK_DescB_GenGrowth_exists_proj
 -- name    : GlobalTheory.ThK.DescB.GenGrowth.exists_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:32:20.024214+00:00
 -- url     : https://prove2.me/theorems/16cccef5-4eb4-5d76-a1c0-73f36313a883

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_9a.Thm_GlobalTheory_NormRatio_SphCoset_smul_finPt
 -- name    : GlobalTheory.NormRatio.SphCoset.smul_finPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:30:38.672918+00:00
 -- url     : https://prove2.me/theorems/b29ab687-d676-5f9b-babd-a7d0b7668381

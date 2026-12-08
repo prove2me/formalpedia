@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_58.Thm_GlobalTheory_AscFin_LineZero_rat_mul_mem_latO_neg
 -- name    : GlobalTheory.AscFin.LineZero.rat_mul_mem_latO_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:20:15.583226+00:00
 -- url     : https://prove2.me/theorems/7b58c89c-92e1-5290-bfac-3b4898b8d2d4

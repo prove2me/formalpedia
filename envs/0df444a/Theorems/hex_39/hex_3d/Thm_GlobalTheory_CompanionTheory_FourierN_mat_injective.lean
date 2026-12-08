@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_3d.Thm_GlobalTheory_CompanionTheory_FourierN_mat_injective
 -- name    : GlobalTheory.CompanionTheory.FourierN.mat_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:26:52.402998+00:00
 -- url     : https://prove2.me/theorems/393dabc1-040a-5610-b007-705017ef7ca0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_9d.Thm_GlobalTheory_SWLagTerms_LagrangianFrames_row_rel
 -- name    : GlobalTheory.SWLagTerms.LagrangianFrames.row_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:09:24.269199+00:00
 -- url     : https://prove2.me/theorems/9b9dd0f9-4327-5ca3-997c-a7c7138cba2f

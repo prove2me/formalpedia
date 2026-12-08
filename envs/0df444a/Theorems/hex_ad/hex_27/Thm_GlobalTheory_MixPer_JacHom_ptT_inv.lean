@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_27.Thm_GlobalTheory_MixPer_JacHom_ptT_inv
 -- name    : GlobalTheory.MixPer.JacHom.ptT_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:49:43.282752+00:00
 -- url     : https://prove2.me/theorems/ad274d02-0d64-54bd-a786-8b6f996e0f6f

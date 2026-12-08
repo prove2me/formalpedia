@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ff.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_HHLe_iff
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.HHLe_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:24:09.536934+00:00
 -- url     : https://prove2.me/theorems/4aff889c-8d4e-5293-9bab-8242d42a216e

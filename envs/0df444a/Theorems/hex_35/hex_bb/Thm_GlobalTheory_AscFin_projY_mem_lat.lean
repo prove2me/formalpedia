@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_bb.Thm_GlobalTheory_AscFin_projY_mem_lat
 -- name    : GlobalTheory.AscFin.projY_mem_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:57:44.686362+00:00
 -- url     : https://prove2.me/theorems/35bb1394-d0b3-5356-967a-170610818e1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e0.Thm_GlobalTheory_ThK_DescB_GenGrowth_isRealLine_block
 -- name    : GlobalTheory.ThK.DescB.GenGrowth.isRealLine_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:31:28.428017+00:00
 -- url     : https://prove2.me/theorems/c5e0e31e-7e46-5b40-b823-09dc2b06086a

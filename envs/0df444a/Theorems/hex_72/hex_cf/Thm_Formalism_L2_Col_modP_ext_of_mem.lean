@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_cf.Thm_Formalism_L2_Col_modP_ext_of_mem
 -- name    : Formalism.L2.Col.modP.ext_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:10:48.931379+00:00
 -- url     : https://prove2.me/theorems/72cfe6a0-9dcd-5ce9-9ae7-e79b0909afcb

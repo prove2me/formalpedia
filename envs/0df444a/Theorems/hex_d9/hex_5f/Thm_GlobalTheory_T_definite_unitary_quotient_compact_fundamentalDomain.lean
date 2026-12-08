@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_5f.Thm_GlobalTheory_T_definite_unitary_quotient_compact_fundamentalDomain
 -- name    : GlobalTheory.T.definite_unitary_quotient_compact_fundamentalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:49:33.477478+00:00
 -- url     : https://prove2.me/theorems/d95fedec-44e0-5b60-9abc-fb7ff0e17d15

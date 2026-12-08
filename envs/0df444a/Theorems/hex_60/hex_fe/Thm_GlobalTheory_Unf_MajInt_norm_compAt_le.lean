@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fe.Thm_GlobalTheory_Unf_MajInt_norm_compAt_le
 -- name    : GlobalTheory.Unf.MajInt.norm_compAt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:02:25.463557+00:00
 -- url     : https://prove2.me/theorems/60fed35f-a1b6-5f76-b907-e13b4a75b244

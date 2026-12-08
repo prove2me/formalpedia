@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d1.Thm_Formalism_MainNotions_TestSideCounting_int_pair
 -- name    : Formalism.MainNotions.TestSideCounting.int_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:18:06.156659+00:00
 -- url     : https://prove2.me/theorems/05d1fe89-b5b4-5b01-9346-c5141c6199e0

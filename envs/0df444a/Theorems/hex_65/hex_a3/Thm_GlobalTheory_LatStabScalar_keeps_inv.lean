@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a3.Thm_GlobalTheory_LatStabScalar_keeps_inv
 -- name    : GlobalTheory.LatStabScalar.keeps_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:34:38.904115+00:00
 -- url     : https://prove2.me/theorems/65a39a7c-25d3-5b9a-be30-7a2e13c58afa

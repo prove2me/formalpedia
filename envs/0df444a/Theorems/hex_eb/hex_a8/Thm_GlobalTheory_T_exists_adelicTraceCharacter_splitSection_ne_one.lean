@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a8.Thm_GlobalTheory_T_exists_adelicTraceCharacter_splitSection_ne_one
 -- name    : GlobalTheory.T.exists_adelicTraceCharacter_splitSection_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:32:11.226245+00:00
 -- url     : https://prove2.me/theorems/eba82b0c-e15f-553f-8eb7-6efe7da781ab

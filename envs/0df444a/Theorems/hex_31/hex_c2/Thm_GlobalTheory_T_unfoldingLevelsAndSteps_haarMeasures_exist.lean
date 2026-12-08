@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c2.Thm_GlobalTheory_T_unfoldingLevelsAndSteps_haarMeasures_exist
 -- name    : GlobalTheory.T.unfoldingLevelsAndSteps_haarMeasures_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:10:18.8097+00:00
 -- url     : https://prove2.me/theorems/31c26676-3329-5fc4-9ce9-455167b7db6f

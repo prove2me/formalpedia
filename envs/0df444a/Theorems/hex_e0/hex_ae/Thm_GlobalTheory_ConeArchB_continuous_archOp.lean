@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ae.Thm_GlobalTheory_ConeArchB_continuous_archOp
 -- name    : GlobalTheory.ConeArchB.continuous_archOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:25:46.25448+00:00
 -- url     : https://prove2.me/theorems/e0ae7ae8-ced1-5bbb-94d8-b0ce4cb7ed55

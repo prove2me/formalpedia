@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ee.Thm_GlobalTheory_Unf_FB_UniRad_besselAnisotropicEmbedding_fixes_basePoint
 -- name    : GlobalTheory.Unf.FB.UniRad.besselAnisotropicEmbedding_fixes_basePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:17:06.685732+00:00
 -- url     : https://prove2.me/theorems/e3ee95f6-251f-5c45-813e-9ef0eda01801

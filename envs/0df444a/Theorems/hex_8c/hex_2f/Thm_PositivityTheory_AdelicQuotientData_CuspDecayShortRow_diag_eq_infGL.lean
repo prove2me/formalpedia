@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_2f.Thm_PositivityTheory_AdelicQuotientData_CuspDecayShortRow_diag_eq_infGL
 -- name    : PositivityTheory.AdelicQuotientData.CuspDecayShortRow.diag_eq_infGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:49:43.46149+00:00
 -- url     : https://prove2.me/theorems/8c2f3cce-4ead-5d7e-9fa2-ed8208e2d8fe

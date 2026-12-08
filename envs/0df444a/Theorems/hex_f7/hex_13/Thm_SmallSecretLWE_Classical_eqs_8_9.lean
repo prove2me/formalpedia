@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_13.Thm_SmallSecretLWE_Classical_eqs_8_9
 -- name    : SmallSecretLWE.Classical.eqs_8_9
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:28:01.449867+00:00
 -- url     : https://prove2.me/theorems/f7131a21-f165-468a-b2ce-7c9ace342ea6

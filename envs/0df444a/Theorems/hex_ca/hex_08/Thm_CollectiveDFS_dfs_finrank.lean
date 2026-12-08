@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_08.Thm_CollectiveDFS_dfs_finrank
 -- name    : CollectiveDFS.dfs_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T16:07:10.24349+00:00
 -- url     : https://prove2.me/theorems/ca081d01-d2ce-46db-bcd0-b4ca48a406c2

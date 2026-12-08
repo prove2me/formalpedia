@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c2.Thm_GlobalTheory_LocSympl_hO_up_up
 -- name    : GlobalTheory.LocSympl.hO_up_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:58:46.833654+00:00
 -- url     : https://prove2.me/theorems/5bc2291a-528d-5b53-b3cf-3bcb22a2d0a1

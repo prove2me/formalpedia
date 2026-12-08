@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d8.Thm_GlobalTheory_FockTransl_fw_pos
 -- name    : GlobalTheory.FockTransl.fw_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:57:46.51228+00:00
 -- url     : https://prove2.me/theorems/21d88ec0-75eb-5587-acb9-be469b867524

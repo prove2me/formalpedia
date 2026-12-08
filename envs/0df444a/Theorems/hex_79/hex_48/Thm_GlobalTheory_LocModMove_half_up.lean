@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_48.Thm_GlobalTheory_LocModMove_half_up
 -- name    : GlobalTheory.LocModMove.half_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:27:00.246266+00:00
 -- url     : https://prove2.me/theorems/7948f035-c170-5bc8-804d-1eca602948ea

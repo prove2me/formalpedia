@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_28.Thm_GlobalTheory_AscFin_CondK_cond
 -- name    : GlobalTheory.AscFin.CondK.cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:30:00.249197+00:00
 -- url     : https://prove2.me/theorems/8628de5b-4d05-5675-b735-7de717eaa637

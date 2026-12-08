@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_7b.Thm_GlobalTheory_CompanionTheory_EulerV_pv_thP
 -- name    : GlobalTheory.CompanionTheory.EulerV.pv_thP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:12:31.145718+00:00
 -- url     : https://prove2.me/theorems/7a7b0cd7-639f-533c-a417-9a249cc9bee9

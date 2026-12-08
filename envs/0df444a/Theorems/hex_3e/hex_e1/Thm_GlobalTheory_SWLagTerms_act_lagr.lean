@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e1.Thm_GlobalTheory_SWLagTerms_act_lagr
 -- name    : GlobalTheory.SWLagTerms.act_lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:08:05.184521+00:00
 -- url     : https://prove2.me/theorems/3ee1ad29-176e-55f1-a156-7cb1c0a0bbb9

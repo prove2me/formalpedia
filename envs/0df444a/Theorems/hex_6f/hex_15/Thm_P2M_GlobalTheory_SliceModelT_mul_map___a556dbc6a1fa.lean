@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_15.Thm_P2M_GlobalTheory_SliceModelT_mul_map___a556dbc6a1fa
 -- name    : P2M_GlobalTheory_SliceModelT_mul_map___a556dbc6a1fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:18:22.844827+00:00
 -- url     : https://prove2.me/theorems/6f155fef-b3d7-5ea3-be27-762b6eb1eb6c

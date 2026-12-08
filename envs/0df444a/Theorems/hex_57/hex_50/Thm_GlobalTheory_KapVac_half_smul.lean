@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_50.Thm_GlobalTheory_KapVac_half_smul
 -- name    : GlobalTheory.KapVac.half_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:05:16.692408+00:00
 -- url     : https://prove2.me/theorems/57509649-c6f4-5897-b1d5-5c58395e1b00

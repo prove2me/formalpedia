@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_47.Thm_GlobalTheory_T_conjugateIntertwiner_values_isCuspFun
 -- name    : GlobalTheory.T.conjugateIntertwiner_values_isCuspFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:45:32.640005+00:00
 -- url     : https://prove2.me/theorems/a2475e8b-a717-5006-8576-785fa89ea179

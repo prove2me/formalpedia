@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b4.Thm_Formalism_L2_Col_GSD_Ev_evAt_apply
 -- name    : Formalism.L2.Col.GSD.Ev.evAt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:11:05.043872+00:00
 -- url     : https://prove2.me/theorems/f6b4b6e2-6c71-5d10-a70f-c809c439ab0b

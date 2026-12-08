@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_91.Thm_GlobalTheory_Unf_FlagSub_col_of_mem_Nfix
 -- name    : GlobalTheory.Unf.FlagSub.col_of_mem_Nfix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:09:53.339857+00:00
 -- url     : https://prove2.me/theorems/df917253-bce2-53a7-9629-a40e29b6809b

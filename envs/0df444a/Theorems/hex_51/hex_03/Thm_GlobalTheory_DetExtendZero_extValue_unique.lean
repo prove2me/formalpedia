@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_03.Thm_GlobalTheory_DetExtendZero_extValue_unique
 -- name    : GlobalTheory.DetExtendZero.extValue_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:34:37.471861+00:00
 -- url     : https://prove2.me/theorems/5103a12a-cdb9-5cbd-8b02-e112ab65000e

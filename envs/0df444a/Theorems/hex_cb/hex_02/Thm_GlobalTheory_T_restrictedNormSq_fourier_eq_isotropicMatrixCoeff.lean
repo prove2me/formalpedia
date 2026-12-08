@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_02.Thm_GlobalTheory_T_restrictedNormSq_fourier_eq_isotropicMatrixCoeff
 -- name    : GlobalTheory.T.restrictedNormSq_fourier_eq_isotropicMatrixCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:38:15.760858+00:00
 -- url     : https://prove2.me/theorems/cb022072-4bd4-51e6-92aa-6e0022555edb

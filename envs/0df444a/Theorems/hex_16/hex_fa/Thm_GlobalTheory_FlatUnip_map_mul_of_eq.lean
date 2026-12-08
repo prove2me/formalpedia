@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_fa.Thm_GlobalTheory_FlatUnip_map_mul_of_eq
 -- name    : GlobalTheory.FlatUnip.map_mul_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:32:13.878863+00:00
 -- url     : https://prove2.me/theorems/16fab97b-632f-50cf-a479-beeae3295785

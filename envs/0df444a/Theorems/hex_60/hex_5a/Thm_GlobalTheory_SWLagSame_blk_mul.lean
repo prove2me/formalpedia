@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_5a.Thm_GlobalTheory_SWLagSame_blk_mul
 -- name    : GlobalTheory.SWLagSame.blk_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:12:29.266288+00:00
 -- url     : https://prove2.me/theorems/605a3e39-db31-5ed6-89b9-561c87462751

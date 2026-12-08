@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d9.Thm_GlobalTheory_ThetaEigen_heisO_smul_comm
 -- name    : GlobalTheory.ThetaEigen.heisO_smul_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:26:32.092274+00:00
 -- url     : https://prove2.me/theorems/28d92f74-bc09-59b7-94ba-6a0bbd6b88c5

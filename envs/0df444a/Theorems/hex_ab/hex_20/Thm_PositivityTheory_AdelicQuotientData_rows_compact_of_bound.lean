@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_20.Thm_PositivityTheory_AdelicQuotientData_rows_compact_of_bound
 -- name    : PositivityTheory.AdelicQuotientData.rows_compact_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:04:23.502826+00:00
 -- url     : https://prove2.me/theorems/ab2045ab-02a7-5de4-92b5-64be156e1b23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_35.Thm_GlobalTheory_SchwartzPure_realSize_zero
 -- name    : GlobalTheory.SchwartzPure.realSize_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:02:57.938964+00:00
 -- url     : https://prove2.me/theorems/d1354de7-99f5-5c04-b920-589d7caa92cc

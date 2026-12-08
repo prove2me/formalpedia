@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d9.Thm_Formalism_MainNotions_TestSideCounting_exists_thK
 -- name    : Formalism.MainNotions.TestSideCounting.exists_thK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:18:29.094761+00:00
 -- url     : https://prove2.me/theorems/25d9f2e7-7f66-5ffb-9825-8eeb74496d80

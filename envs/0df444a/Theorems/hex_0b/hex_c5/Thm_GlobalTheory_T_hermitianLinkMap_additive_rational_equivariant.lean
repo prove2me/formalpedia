@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c5.Thm_GlobalTheory_T_hermitianLinkMap_additive_rational_equivariant
 -- name    : GlobalTheory.T.hermitianLinkMap_additive_rational_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:08:18.194467+00:00
 -- url     : https://prove2.me/theorems/0bc5a8bd-0eac-5daa-8d1b-9dfdbb2f43ab

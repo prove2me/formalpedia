@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e8.Thm_GlobalTheory_NormRatio_SphCoset_heisO_sum
 -- name    : GlobalTheory.NormRatio.SphCoset.heisO_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:32:15.572224+00:00
 -- url     : https://prove2.me/theorems/55e8322d-14d3-5815-ba24-ff4d21c2b23e

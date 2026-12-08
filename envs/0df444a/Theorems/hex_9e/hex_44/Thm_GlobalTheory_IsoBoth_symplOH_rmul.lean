@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_44.Thm_GlobalTheory_IsoBoth_symplOH_rmul
 -- name    : GlobalTheory.IsoBoth.symplOH_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:22:45.545635+00:00
 -- url     : https://prove2.me/theorems/9e4485c0-8f7a-5289-886f-bbccfb9771ff

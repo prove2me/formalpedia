@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_05.Thm_GlobalTheory_T_heisenbergOperator_thetaFunctional_mixedSourceModel
 -- name    : GlobalTheory.T.heisenbergOperator_thetaFunctional_mixedSourceModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:09:27.340197+00:00
 -- url     : https://prove2.me/theorems/d30584a8-9a84-5923-a643-13f5cf942dad

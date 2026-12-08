@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_dc.Thm_GlobalTheory_Unf_HaarCoord_continuous_shift
 -- name    : GlobalTheory.Unf.HaarCoord.continuous_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:13:31.286091+00:00
 -- url     : https://prove2.me/theorems/90dcd93b-8f31-5dab-a115-0ca532187adb

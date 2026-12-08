@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7b.Thm_GlobalTheory_CompanionTheory_SiegelND_isSchwartzBruhat_tupOf_of_mem_schwartzA
 -- name    : GlobalTheory.CompanionTheory.SiegelND.isSchwartzBruhat_tupOf_of_mem_schwartzA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:31:59.162227+00:00
 -- url     : https://prove2.me/theorems/d27bcf31-2485-5064-b0bd-c023218c3898

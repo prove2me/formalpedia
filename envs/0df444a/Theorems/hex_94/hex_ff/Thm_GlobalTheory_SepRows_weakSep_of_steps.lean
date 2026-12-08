@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ff.Thm_GlobalTheory_SepRows_weakSep_of_steps
 -- name    : GlobalTheory.SepRows.weakSep_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:25:36.169975+00:00
 -- url     : https://prove2.me/theorems/94ff9ec6-dd1a-58cd-aa33-55c394241da6

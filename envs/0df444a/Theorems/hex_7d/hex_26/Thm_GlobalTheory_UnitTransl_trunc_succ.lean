@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_26.Thm_GlobalTheory_UnitTransl_trunc_succ
 -- name    : GlobalTheory.UnitTransl.trunc_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:08:56.982487+00:00
 -- url     : https://prove2.me/theorems/7d2630c0-9590-536d-a156-61a86dbac4a8

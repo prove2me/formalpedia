@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_8d.Thm_GlobalTheory_CompanionTheory_FourierN_halfTr_zero
 -- name    : GlobalTheory.CompanionTheory.FourierN.halfTr_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:23:30.696528+00:00
 -- url     : https://prove2.me/theorems/578d7b97-0f7f-57ba-aa5d-9725d368c0cd

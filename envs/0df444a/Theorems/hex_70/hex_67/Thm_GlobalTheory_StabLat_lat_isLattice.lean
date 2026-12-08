@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_67.Thm_GlobalTheory_StabLat_lat_isLattice
 -- name    : GlobalTheory.StabLat.lat_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T20:54:27.615905+00:00
 -- url     : https://prove2.me/theorems/706770bd-fbcb-5565-b109-fb9889a6e12e

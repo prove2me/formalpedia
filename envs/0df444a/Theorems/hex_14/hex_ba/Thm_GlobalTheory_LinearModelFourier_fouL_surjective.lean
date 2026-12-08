@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ba.Thm_GlobalTheory_LinearModelFourier_fouL_surjective
 -- name    : GlobalTheory.LinearModelFourier.fouL_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:03:59.985975+00:00
 -- url     : https://prove2.me/theorems/14ba6d60-0c05-54a7-a354-2e330ec2ea3e

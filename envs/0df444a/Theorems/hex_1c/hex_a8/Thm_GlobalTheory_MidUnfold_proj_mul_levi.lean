@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a8.Thm_GlobalTheory_MidUnfold_proj_mul_levi
 -- name    : GlobalTheory.MidUnfold.proj_mul_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:31:03.669239+00:00
 -- url     : https://prove2.me/theorems/1ca8e05e-17d6-561c-82f8-06a92b736000

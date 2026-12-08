@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a0.Thm_GlobalTheory_InertIwasawaIso_exists_frame
 -- name    : GlobalTheory.InertIwasawaIso.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:09:06.111203+00:00
 -- url     : https://prove2.me/theorems/05a0c27c-2cee-588e-9923-0d36ec1d8782

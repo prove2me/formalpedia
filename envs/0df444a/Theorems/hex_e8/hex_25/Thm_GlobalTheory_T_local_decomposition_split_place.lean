@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_25.Thm_GlobalTheory_T_local_decomposition_split_place
 -- name    : GlobalTheory.T.local_decomposition_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:26:28.300602+00:00
 -- url     : https://prove2.me/theorems/e8255333-87a7-5df0-946c-7e591030db7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_52.Thm_GlobalTheory_LocMod_LastRow_fourier_inversion_const
 -- name    : GlobalTheory.LocMod.LastRow.fourier_inversion_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:26:02.42797+00:00
 -- url     : https://prove2.me/theorems/b652a67c-d927-5b3f-a3ba-edaf8f6ab6fa

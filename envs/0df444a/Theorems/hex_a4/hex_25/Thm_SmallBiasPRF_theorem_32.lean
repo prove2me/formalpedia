@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_25.Thm_SmallBiasPRF_theorem_32
 -- name    : SmallBiasPRF.theorem_32
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T09:11:40.800618+00:00
 -- url     : https://prove2.me/theorems/a425d37f-0955-4240-a6fe-651dffa9305a

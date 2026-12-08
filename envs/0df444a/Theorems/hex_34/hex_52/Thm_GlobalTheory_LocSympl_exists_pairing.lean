@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_52.Thm_GlobalTheory_LocSympl_exists_pairing
 -- name    : GlobalTheory.LocSympl.exists_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:56:01.153676+00:00
 -- url     : https://prove2.me/theorems/3452f3a1-2faa-5235-a8cc-bc5040fbc62c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_3e.Thm_GlobalTheory_WeilSrc_om0_ext0_eq_om_emb0_of_isWeilDatumO
 -- name    : GlobalTheory.WeilSrc.om0_ext0_eq_om_emb0_of_isWeilDatumO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T20:56:18.403427+00:00
 -- url     : https://prove2.me/theorems/893ebe66-a039-564c-9047-07c5bc7b31b9

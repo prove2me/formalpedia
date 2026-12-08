@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_53.Thm_GlobalTheory_CompanionTheory_Chain_Frames_isEmbHom_emb
 -- name    : GlobalTheory.CompanionTheory.Chain.Frames.isEmbHom_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:40:35.20118+00:00
 -- url     : https://prove2.me/theorems/1e53f975-a5e4-5368-a203-36f2a23d18af

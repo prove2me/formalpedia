@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_64.Thm_GlobalTheory_AscFin_ProjTgt_rat_mul_mem_depLat
 -- name    : GlobalTheory.AscFin.ProjTgt.rat_mul_mem_depLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:57:03.907204+00:00
 -- url     : https://prove2.me/theorems/ac640c27-9b7f-52bd-b213-9755fd22c62d

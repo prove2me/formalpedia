@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_20.Thm_Formalism_L2_Col_recPer_lower_emb
 -- name    : Formalism.L2.Col.recPer_lower_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:11:02.767576+00:00
 -- url     : https://prove2.me/theorems/fd202339-9d29-52db-8d19-99eae038f9c7

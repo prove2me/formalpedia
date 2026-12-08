@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a3.Thm_GlobalTheory_SWLagTerms_LagrangianFrames_blocks_rel
 -- name    : GlobalTheory.SWLagTerms.LagrangianFrames.blocks_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:09:18.184254+00:00
 -- url     : https://prove2.me/theorems/b3a3cb7f-b6b7-5091-98e0-f2b50d7838f4

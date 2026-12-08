@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_44.Thm_GlobalTheory_ThetaEigen_addChar_ne_zero
 -- name    : GlobalTheory.ThetaEigen.addChar_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:25:48.229533+00:00
 -- url     : https://prove2.me/theorems/ce44a100-a11e-5336-8958-aa7568e0308f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_42.Thm_GlobalTheory_LevelOffS_mem_GfC_of_grpAt
 -- name    : GlobalTheory.LevelOffS.mem_GfC_of_grpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:59:47.862779+00:00
 -- url     : https://prove2.me/theorems/b9422014-f804-554a-af06-b40027287436

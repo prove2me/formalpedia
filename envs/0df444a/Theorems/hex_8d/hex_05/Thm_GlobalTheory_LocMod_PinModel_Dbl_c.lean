@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_05.Thm_GlobalTheory_LocMod_PinModel_Dbl_c
 -- name    : GlobalTheory.LocMod.PinModel.Dbl_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:26:32.815841+00:00
 -- url     : https://prove2.me/theorems/8d059993-35b8-57cf-bee5-75ee5a8eafbd

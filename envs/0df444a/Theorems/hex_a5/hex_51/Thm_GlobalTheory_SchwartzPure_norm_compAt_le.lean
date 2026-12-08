@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_51.Thm_GlobalTheory_SchwartzPure_norm_compAt_le
 -- name    : GlobalTheory.SchwartzPure.norm_compAt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:03:36.618013+00:00
 -- url     : https://prove2.me/theorems/a551a1d7-1d30-53d9-8303-9cd436e9053a

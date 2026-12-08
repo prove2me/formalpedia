@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0c.Thm_GlobalTheory_FibreAtTau_cmp_frame_hom
 -- name    : GlobalTheory.FibreAtTau.cmp_frame_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:41:08.163228+00:00
 -- url     : https://prove2.me/theorems/c30c9c01-c2b9-5de9-8703-c2a516d5326b

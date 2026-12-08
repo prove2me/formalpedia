@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_02.Thm_Formalism_L2_Col_GSD_Ev_extend_eq_ip
 -- name    : Formalism.L2.Col.GSD.Ev.extend_eq_ip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:10:29.54534+00:00
 -- url     : https://prove2.me/theorems/190231e9-36a7-523e-a49a-5005aad40dfe

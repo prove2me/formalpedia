@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_bc.Thm_GlobalTheory_CompanionTheory_Chain_Frames_besDat_alt
 -- name    : GlobalTheory.CompanionTheory.Chain.Frames.besDat_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:38:32.50004+00:00
 -- url     : https://prove2.me/theorems/e6bc0f87-9e5e-51aa-8785-0ef2bd1e8e18

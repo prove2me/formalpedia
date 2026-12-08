@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_40.Thm_GlobalTheory_CompanionTheory_SplitIso_cjv_at
 -- name    : GlobalTheory.CompanionTheory.SplitIso.cjv_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:39:01.783482+00:00
 -- url     : https://prove2.me/theorems/bc40019d-39a3-5f0e-9b86-8c4d6f46e1fd

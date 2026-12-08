@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a6.Thm_GlobalTheory_CompanionTheory_CutOff_contDiffOn_tauM
 -- name    : GlobalTheory.CompanionTheory.CutOff.contDiffOn_tauM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:19:45.482611+00:00
 -- url     : https://prove2.me/theorems/e8a6d7bc-bcbd-5be3-a3e2-6b0bcd9fe22b

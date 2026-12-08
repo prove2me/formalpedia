@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_94.Thm_GlobalTheory_ZH_ClosureExample_exists_clos_ext_tMap
 -- name    : GlobalTheory.ZH.ClosureExample.exists_clos_ext_tMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:03:51.322391+00:00
 -- url     : https://prove2.me/theorems/6c945047-fc37-5b0f-8141-525154f5392d

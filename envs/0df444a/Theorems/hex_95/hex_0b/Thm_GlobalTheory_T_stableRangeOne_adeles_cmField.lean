@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_0b.Thm_GlobalTheory_T_stableRangeOne_adeles_cmField
 -- name    : GlobalTheory.T.stableRangeOne_adeles_cmField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:04:33.895279+00:00
 -- url     : https://prove2.me/theorems/950badaa-0c64-5dbf-8785-836424fef3e4

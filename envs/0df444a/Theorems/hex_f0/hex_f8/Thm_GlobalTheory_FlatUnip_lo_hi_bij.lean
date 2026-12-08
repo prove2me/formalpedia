@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f8.Thm_GlobalTheory_FlatUnip_lo_hi_bij
 -- name    : GlobalTheory.FlatUnip.lo_hi_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:31:05.065694+00:00
 -- url     : https://prove2.me/theorems/f0f8573b-45d5-5bdf-91cc-9c562148ec4d

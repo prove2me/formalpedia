@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_88.Thm_GlobalTheory_ThetaSplitApprox_exists_approx
 -- name    : GlobalTheory.ThetaSplitApprox.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:32:15.451502+00:00
 -- url     : https://prove2.me/theorems/1c882a5e-284e-55e5-82e7-93e187d2e73a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_1c.Thm_GlobalTheory_CovolGL_pFin_ratGL
 -- name    : GlobalTheory.CovolGL.pFin_ratGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:19:09.569492+00:00
 -- url     : https://prove2.me/theorems/b91c7830-169a-5ee1-ac08-3e986d866809

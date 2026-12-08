@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a4.Thm_GlobalTheory_CompanionTheory_UnifAlpha_exists_evSpan_deriv
 -- name    : GlobalTheory.CompanionTheory.UnifAlpha.exists_evSpan_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:06:48.939961+00:00
 -- url     : https://prove2.me/theorems/54a4a9ce-57e3-5b98-b719-e6ea28db81b6

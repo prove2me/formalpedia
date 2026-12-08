@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ef.Thm_GlobalTheory_T_sFinite_covolume_one_matrix_unitriangular_measures
 -- name    : GlobalTheory.T.sFinite_covolume_one_matrix_unitriangular_measures
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:28:24.023716+00:00
 -- url     : https://prove2.me/theorems/a7eff3ac-cfc8-5c76-9403-6121bef13db2

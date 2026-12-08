@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_51.Thm_GlobalTheory_FockConjNeg_dRho_cj_neg
 -- name    : GlobalTheory.FockConjNeg.dRho_cj_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:45:23.575112+00:00
 -- url     : https://prove2.me/theorems/be517d7a-9ef9-58b9-a76d-65a484141db6

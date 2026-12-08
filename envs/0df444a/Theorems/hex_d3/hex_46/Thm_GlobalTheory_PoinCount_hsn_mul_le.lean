@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_46.Thm_GlobalTheory_PoinCount_hsn_mul_le
 -- name    : GlobalTheory.PoinCount.hsn_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:02:32.889605+00:00
 -- url     : https://prove2.me/theorems/d3460282-e30c-5d8f-8e54-1332b13c1f2d

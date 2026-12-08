@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_3b.Thm_GlobalTheory_FinPl_SplitPt_sec_mem_idAt
 -- name    : GlobalTheory.FinPl.SplitPt.sec_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:38:02.137474+00:00
 -- url     : https://prove2.me/theorems/8c3ba5f4-5e59-5da9-a615-5918939fb32b

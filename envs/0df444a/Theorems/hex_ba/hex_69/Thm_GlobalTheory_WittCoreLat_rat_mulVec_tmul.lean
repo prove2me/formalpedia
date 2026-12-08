@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_69.Thm_GlobalTheory_WittCoreLat_rat_mulVec_tmul
 -- name    : GlobalTheory.WittCoreLat.rat_mulVec_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:58:37.147414+00:00
 -- url     : https://prove2.me/theorems/ba6913ac-8b4a-543d-a6e3-a93b8c25bc24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b9.Thm_GlobalTheory_IwaIdeals_intAt_add
 -- name    : GlobalTheory.IwaIdeals.intAt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:29:52.846654+00:00
 -- url     : https://prove2.me/theorems/eab93534-8e10-5ea9-8ae7-b0a72c90938b

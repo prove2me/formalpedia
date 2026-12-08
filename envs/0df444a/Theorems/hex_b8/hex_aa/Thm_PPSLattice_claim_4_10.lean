@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_aa.Thm_PPSLattice_claim_4_10
 -- name    : PPSLattice.claim_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-09T22:35:40.188283+00:00
 -- url     : https://prove2.me/theorems/b8aad849-7de4-4256-9e19-ea4ab275b671

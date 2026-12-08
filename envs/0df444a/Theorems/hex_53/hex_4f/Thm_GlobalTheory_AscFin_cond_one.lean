@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_4f.Thm_GlobalTheory_AscFin_cond_one
 -- name    : GlobalTheory.AscFin.cond_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:01:44.972519+00:00
 -- url     : https://prove2.me/theorems/534f6d10-4b56-539a-a06c-f219b2be8a8b

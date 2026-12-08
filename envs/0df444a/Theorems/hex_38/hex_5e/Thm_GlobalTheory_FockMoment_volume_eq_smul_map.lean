@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_5e.Thm_GlobalTheory_FockMoment_volume_eq_smul_map
 -- name    : GlobalTheory.FockMoment.volume_eq_smul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:31:09.016531+00:00
 -- url     : https://prove2.me/theorems/385e15d4-3994-5088-8ebc-196f15172ec1

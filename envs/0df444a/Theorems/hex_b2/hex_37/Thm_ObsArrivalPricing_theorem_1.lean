@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_37.Thm_ObsArrivalPricing_theorem_1
 -- name    : ObsArrivalPricing.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T12:42:54.814059+00:00
 -- url     : https://prove2.me/theorems/b2375299-d603-476e-adfd-eb4581d3fb0e

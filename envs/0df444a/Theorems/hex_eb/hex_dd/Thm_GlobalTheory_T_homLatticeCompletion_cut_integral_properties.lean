@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_dd.Thm_GlobalTheory_T_homLatticeCompletion_cut_integral_properties
 -- name    : GlobalTheory.T.homLatticeCompletion_cut_integral_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:24:19.334472+00:00
 -- url     : https://prove2.me/theorems/ebddc85d-293e-5d99-8559-11db22f6208e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b9.Thm_GlobalTheory_FinPl_LatIndHalf_e_mul_sec
 -- name    : GlobalTheory.FinPl.LatIndHalf.e_mul_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:05:51.157505+00:00
 -- url     : https://prove2.me/theorems/7bb98857-ea55-5407-b3eb-5eea46065fc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ba.Thm_GlobalTheory_KappaRowChar_kappa_wRow_char
 -- name    : GlobalTheory.KappaRowChar.kappa_wRow_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:45:42.885945+00:00
 -- url     : https://prove2.me/theorems/edba8777-7b32-5abf-89f8-e82073131496

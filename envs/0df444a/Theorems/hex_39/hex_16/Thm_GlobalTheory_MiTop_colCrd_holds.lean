@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_16.Thm_GlobalTheory_MiTop_colCrd_holds
 -- name    : GlobalTheory.MiTop.colCrd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:11:53.231322+00:00
 -- url     : https://prove2.me/theorems/3916d382-9fce-5370-acd6-cdc11a34be82

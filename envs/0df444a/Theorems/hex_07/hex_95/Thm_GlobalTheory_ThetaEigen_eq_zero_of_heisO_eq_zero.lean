@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_95.Thm_GlobalTheory_ThetaEigen_eq_zero_of_heisO_eq_zero
 -- name    : GlobalTheory.ThetaEigen.eq_zero_of_heisO_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:24:39.738106+00:00
 -- url     : https://prove2.me/theorems/0795b24a-b575-5ad1-b98d-4843035ff14d

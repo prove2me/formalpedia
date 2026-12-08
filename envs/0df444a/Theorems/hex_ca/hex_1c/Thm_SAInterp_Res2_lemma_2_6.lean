@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_1c.Thm_SAInterp_Res2_lemma_2_6
 -- name    : SAInterp.Res2.lemma_2_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:37:42.296752+00:00
 -- url     : https://prove2.me/theorems/ca1cbc88-e698-4852-989c-b92820a8aa93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_15.Thm_GlobalTheory_ThK_ConeInfDerivMeas_continuous_iteratedFDeriv_apply
 -- name    : GlobalTheory.ThK.ConeInfDerivMeas.continuous_iteratedFDeriv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:19:32.325907+00:00
 -- url     : https://prove2.me/theorems/261587ba-45a1-5498-92ec-2c217606a4a2

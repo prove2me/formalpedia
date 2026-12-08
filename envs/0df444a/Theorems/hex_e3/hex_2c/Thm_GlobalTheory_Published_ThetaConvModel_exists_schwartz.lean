@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_2c.Thm_GlobalTheory_Published_ThetaConvModel_exists_schwartz
 -- name    : GlobalTheory.Published.ThetaConvModel.exists_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:32:59.458563+00:00
 -- url     : https://prove2.me/theorems/e32c1256-811d-5ad6-8d28-1aff739757dc

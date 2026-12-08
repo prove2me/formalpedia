@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_38.Thm_GlobalTheory_ConjRowCont_conjMap_sobCont
 -- name    : GlobalTheory.ConjRowCont.conjMap_sobCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:51:11.632018+00:00
 -- url     : https://prove2.me/theorems/86383713-729d-5e7c-99f0-21c4d943e954

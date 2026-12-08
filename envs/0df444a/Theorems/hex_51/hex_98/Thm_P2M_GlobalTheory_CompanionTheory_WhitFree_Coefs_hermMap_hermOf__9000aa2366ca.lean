@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_98.Thm_P2M_GlobalTheory_CompanionTheory_WhitFree_Coefs_hermMap_hermOf__9000aa2366ca
 -- name    : P2M_GlobalTheory_CompanionTheory_WhitFree_Coefs_hermMap_hermOf__9000aa2366ca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:31:44.808569+00:00
 -- url     : https://prove2.me/theorems/5198ef0b-dc07-571e-a36e-122645e6949b

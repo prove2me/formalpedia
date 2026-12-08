@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_83.Thm_GlobalTheory_SplitCharCond_datum_int
 -- name    : GlobalTheory.SplitCharCond.datum_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:07:04.492098+00:00
 -- url     : https://prove2.me/theorems/9a834de8-e8d0-5e94-aa77-91c2e6aae2f1

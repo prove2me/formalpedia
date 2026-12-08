@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_13.Thm_GlobalTheory_HtWittLow_eventually_nFin_le_one
 -- name    : GlobalTheory.HtWittLow.eventually_nFin_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:00:25.709477+00:00
 -- url     : https://prove2.me/theorems/a213f519-8fb4-57c8-9b1e-5e01f5d6b742

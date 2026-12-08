@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_51.Thm_GlobalTheory_CharXFB_hA_smul_right
 -- name    : GlobalTheory.CharXFB.hA_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:31:09.60984+00:00
 -- url     : https://prove2.me/theorems/ac51fd5b-3f87-5d05-8610-cf4608d7845e

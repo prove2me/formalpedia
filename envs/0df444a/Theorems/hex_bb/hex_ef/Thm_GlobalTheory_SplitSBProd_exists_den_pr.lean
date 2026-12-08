@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ef.Thm_GlobalTheory_SplitSBProd_exists_den_pr
 -- name    : GlobalTheory.SplitSBProd.exists_den_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:28:26.706002+00:00
 -- url     : https://prove2.me/theorems/bbef9636-70ef-5d6c-b65f-94c4cebd8d32

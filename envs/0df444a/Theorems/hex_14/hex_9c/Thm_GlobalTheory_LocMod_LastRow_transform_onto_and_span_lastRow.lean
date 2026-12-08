@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_9c.Thm_GlobalTheory_LocMod_LastRow_transform_onto_and_span_lastRow
 -- name    : GlobalTheory.LocMod.LastRow.transform_onto_and_span_lastRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:17:41.243397+00:00
 -- url     : https://prove2.me/theorems/149c0df6-4add-5fb4-bfcd-a2d73133cf6c

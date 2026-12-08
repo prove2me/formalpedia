@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_20.Thm_GlobalTheory_T_mem_wittStabilizer_of_keeps_isotropic_real_places
 -- name    : GlobalTheory.T.mem_wittStabilizer_of_keeps_isotropic_real_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:03:34.847772+00:00
 -- url     : https://prove2.me/theorems/1520175e-98a3-5243-a1a1-5481980a16dd

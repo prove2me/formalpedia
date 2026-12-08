@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f0.Thm_GlobalTheory_Unf_realParam_size_bounds
 -- name    : GlobalTheory.Unf.realParam_size_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:10:15.0418+00:00
 -- url     : https://prove2.me/theorems/14f0ed0f-bd55-5179-a24c-87c0a90e2d52

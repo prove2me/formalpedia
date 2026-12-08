@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_58.Thm_GlobalTheory_Core_Rk_SchPeriod_theta_eq_sum_sch
 -- name    : GlobalTheory.Core.Rk.SchPeriod.theta_eq_sum_sch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:11:19.835424+00:00
 -- url     : https://prove2.me/theorems/af581bf5-1898-5a57-8cd2-ff1b0159894c

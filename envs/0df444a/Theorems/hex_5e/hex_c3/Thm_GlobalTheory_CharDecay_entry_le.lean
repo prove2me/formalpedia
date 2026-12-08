@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c3.Thm_GlobalTheory_CharDecay_entry_le
 -- name    : GlobalTheory.CharDecay.entry_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:09:37.427852+00:00
 -- url     : https://prove2.me/theorems/5ec30912-da58-5d59-90e9-4a60b00846a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_43.Thm_P2M_GlobalTheory_LocMod_TransLaw_jac___inr_77edacaeec13
 -- name    : P2M_GlobalTheory_LocMod_TransLaw_jac___inr_77edacaeec13
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:56:01.912174+00:00
 -- url     : https://prove2.me/theorems/98432d53-f91e-5d5f-bb9f-b853177aa99a

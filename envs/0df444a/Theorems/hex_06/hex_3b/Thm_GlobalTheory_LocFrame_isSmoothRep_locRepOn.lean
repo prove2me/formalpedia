@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3b.Thm_GlobalTheory_LocFrame_isSmoothRep_locRepOn
 -- name    : GlobalTheory.LocFrame.isSmoothRep_locRepOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:50:45.604353+00:00
 -- url     : https://prove2.me/theorems/063b9f36-69df-5829-93df-26fa3a272664

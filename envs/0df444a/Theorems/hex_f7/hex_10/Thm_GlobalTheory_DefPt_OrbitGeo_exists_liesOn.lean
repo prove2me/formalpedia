@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_10.Thm_GlobalTheory_DefPt_OrbitGeo_exists_liesOn
 -- name    : GlobalTheory.DefPt.OrbitGeo.exists_liesOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:33:09.085633+00:00
 -- url     : https://prove2.me/theorems/f710c8fe-e278-558e-9b2b-030d51936d94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_37.Thm_GlobalTheory_Core_Mi_RealMat_gramQ_isUnit
 -- name    : GlobalTheory.Core.Mi.RealMat.gramQ_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:08:07.732036+00:00
 -- url     : https://prove2.me/theorems/9737386c-e258-52e7-8a3d-be8e5cf95f04

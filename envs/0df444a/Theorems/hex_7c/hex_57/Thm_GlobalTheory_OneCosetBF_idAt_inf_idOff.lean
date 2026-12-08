@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_57.Thm_GlobalTheory_OneCosetBF_idAt_inf_idOff
 -- name    : GlobalTheory.OneCosetBF.idAt_inf_idOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:58:22.836784+00:00
 -- url     : https://prove2.me/theorems/7c57138f-5c43-5fdf-8cff-e2122f565f50

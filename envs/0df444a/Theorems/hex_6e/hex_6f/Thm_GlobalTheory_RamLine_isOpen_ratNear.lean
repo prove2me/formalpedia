@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_6f.Thm_GlobalTheory_RamLine_isOpen_ratNear
 -- name    : GlobalTheory.RamLine.isOpen_ratNear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:00:04.494353+00:00
 -- url     : https://prove2.me/theorems/6e6f2c43-f311-50d2-a97a-918d5baa3ee5

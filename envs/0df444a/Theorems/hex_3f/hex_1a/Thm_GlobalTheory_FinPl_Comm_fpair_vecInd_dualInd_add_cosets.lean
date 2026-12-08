@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_1a.Thm_GlobalTheory_FinPl_Comm_fpair_vecInd_dualInd_add_cosets
 -- name    : GlobalTheory.FinPl.Comm.fpair_vecInd_dualInd_add_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:44:33.944415+00:00
 -- url     : https://prove2.me/theorems/3f1a2c3c-ef33-521b-9752-f75f9c66c3ef

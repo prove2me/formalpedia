@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_14.Thm_GlobalTheory_LocSympl_up_down
 -- name    : GlobalTheory.LocSympl.up_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:29:42.738016+00:00
 -- url     : https://prove2.me/theorems/8a14ceb9-4382-58d4-a591-35bee3e15721

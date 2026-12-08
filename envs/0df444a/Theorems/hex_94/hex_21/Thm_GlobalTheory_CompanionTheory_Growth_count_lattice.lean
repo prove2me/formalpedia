@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_21.Thm_GlobalTheory_CompanionTheory_Growth_count_lattice
 -- name    : GlobalTheory.CompanionTheory.Growth.count_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:23:22.403688+00:00
 -- url     : https://prove2.me/theorems/9421ea3a-46ab-5390-b4b6-fc3f6272e134

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f7.Thm_Formalism_L2_GlobalTheoryTheory_index_span_smul
 -- name    : Formalism.L2.GlobalTheoryTheory.index_span_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:07:09.188574+00:00
 -- url     : https://prove2.me/theorems/04f7f5c2-7463-53cb-8091-9636c4c49538

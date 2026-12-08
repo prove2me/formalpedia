@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_51.Thm_PositivityTheory_Rg_Rs_SliceClasses_ctn_smul
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.ctn_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:46:46.855229+00:00
 -- url     : https://prove2.me/theorems/3f5188c0-0dda-5ae9-8820-574b5566643d

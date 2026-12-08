@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_68.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_AmpleVanish_proof_4327f33cfa3b
 -- name    : P2M_GroundTheory_Heights__Heights_Kleiman_AmpleVanish_proof_4327f33cfa3b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:05:52.20963+00:00
 -- url     : https://prove2.me/theorems/5c68e514-8979-57cb-a24f-d40b8bbef22f

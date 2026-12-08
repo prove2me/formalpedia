@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_4b.Thm_GlobalTheory_LocMod_FrameChange_chg_add
 -- name    : GlobalTheory.LocMod.FrameChange.chg_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:28:43.126562+00:00
 -- url     : https://prove2.me/theorems/444b5689-7b2c-5a77-8cf4-0a91852b71d5

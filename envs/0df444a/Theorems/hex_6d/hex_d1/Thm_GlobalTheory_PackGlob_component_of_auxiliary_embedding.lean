@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d1.Thm_GlobalTheory_PackGlob_component_of_auxiliary_embedding
 -- name    : GlobalTheory.PackGlob.component_of_auxiliary_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:43:21.168805+00:00
 -- url     : https://prove2.me/theorems/6dd1f684-839b-5451-90a5-5b4cdc713985

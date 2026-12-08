@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_41.Thm_GlobalTheory_RatLat_coord_int
 -- name    : GlobalTheory.RatLat.coord_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:57:34.843531+00:00
 -- url     : https://prove2.me/theorems/af414ca3-3d72-5286-8241-74f226439ca5

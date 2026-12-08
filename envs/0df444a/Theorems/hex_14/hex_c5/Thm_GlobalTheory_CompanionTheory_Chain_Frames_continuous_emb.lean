@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c5.Thm_GlobalTheory_CompanionTheory_Chain_Frames_continuous_emb
 -- name    : GlobalTheory.CompanionTheory.Chain.Frames.continuous_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:40:00.16057+00:00
 -- url     : https://prove2.me/theorems/14c5ab6c-218a-50e7-855d-91e0b6115b50

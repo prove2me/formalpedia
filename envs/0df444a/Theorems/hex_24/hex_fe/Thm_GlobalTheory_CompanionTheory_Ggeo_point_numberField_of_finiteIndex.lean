@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_fe.Thm_GlobalTheory_CompanionTheory_Ggeo_point_numberField_of_finiteIndex
 -- name    : GlobalTheory.CompanionTheory.Ggeo.point_numberField_of_finiteIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:13:48.332884+00:00
 -- url     : https://prove2.me/theorems/24fe25ce-07fc-5bb7-9557-572b7547fd9e

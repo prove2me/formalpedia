@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_01.Thm_UpperTheory_Lit_Bur_Gap_b_add_le_e
 -- name    : UpperTheory.Lit.Bur.Gap.b_add_le_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:38:24.677532+00:00
 -- url     : https://prove2.me/theorems/ad019bad-4c28-55af-9fe3-aa2b2c2699f6

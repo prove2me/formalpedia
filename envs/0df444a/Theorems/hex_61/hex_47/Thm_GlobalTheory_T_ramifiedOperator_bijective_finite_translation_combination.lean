@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_47.Thm_GlobalTheory_T_ramifiedOperator_bijective_finite_translation_combination
 -- name    : GlobalTheory.T.ramifiedOperator_bijective_finite_translation_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:44:56.942883+00:00
 -- url     : https://prove2.me/theorems/61470f45-6f8a-59a7-bf5e-3a8650883243

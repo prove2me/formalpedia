@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_bd.Thm_GlobalTheory_AdjLatO_genT_add
 -- name    : GlobalTheory.AdjLatO.genT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:05:07.234636+00:00
 -- url     : https://prove2.me/theorems/0bbdc592-36ba-5ba9-8c86-653c01f8d2b8

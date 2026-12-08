@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_fa.Thm_Formalism_L2_SG_Pf_fibreCountingData_JD_Psi_surjective
 -- name    : Formalism.L2.SG.Pf.fibreCountingData.JD.Psi_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:36:52.114433+00:00
 -- url     : https://prove2.me/theorems/dafac0f7-a203-5afa-993a-d070239f5f91

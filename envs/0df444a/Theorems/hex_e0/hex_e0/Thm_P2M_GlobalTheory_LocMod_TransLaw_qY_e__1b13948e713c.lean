@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e0.Thm_P2M_GlobalTheory_LocMod_TransLaw_qY_e__1b13948e713c
 -- name    : P2M_GlobalTheory_LocMod_TransLaw_qY_e__1b13948e713c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:55:48.659547+00:00
 -- url     : https://prove2.me/theorems/e0e06566-2075-54b2-b223-01a689631bdf

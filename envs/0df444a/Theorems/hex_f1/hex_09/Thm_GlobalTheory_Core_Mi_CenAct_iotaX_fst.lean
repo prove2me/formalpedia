@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_09.Thm_GlobalTheory_Core_Mi_CenAct_iotaX_fst
 -- name    : GlobalTheory.Core.Mi.CenAct.iotaX_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:39:09.222084+00:00
 -- url     : https://prove2.me/theorems/f1097ec5-ad02-59d9-b689-4277c0d9ff90

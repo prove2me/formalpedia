@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_11.Thm_GlobalTheory_AscFinInhab_bInf_repr_infPart
 -- name    : GlobalTheory.AscFinInhab.bInf_repr_infPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:01:36.309531+00:00
 -- url     : https://prove2.me/theorems/9111c56f-adfc-54da-82f1-cc959ac3daab

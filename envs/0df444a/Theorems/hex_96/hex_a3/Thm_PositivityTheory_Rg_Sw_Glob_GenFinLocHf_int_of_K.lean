@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a3.Thm_PositivityTheory_Rg_Sw_Glob_GenFinLocHf_int_of_K
 -- name    : PositivityTheory.Rg.Sw.Glob.GenFinLocHf.int_of_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:37:49.263506+00:00
 -- url     : https://prove2.me/theorems/96a35638-82de-509c-a2ab-007835ffa908

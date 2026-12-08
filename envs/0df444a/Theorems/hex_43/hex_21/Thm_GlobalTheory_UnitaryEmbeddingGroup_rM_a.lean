@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_21.Thm_GlobalTheory_UnitaryEmbeddingGroup_rM_a
 -- name    : GlobalTheory.UnitaryEmbeddingGroup.rM_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:16:58.182675+00:00
 -- url     : https://prove2.me/theorems/43218680-9873-5431-8626-c1be600c5a13

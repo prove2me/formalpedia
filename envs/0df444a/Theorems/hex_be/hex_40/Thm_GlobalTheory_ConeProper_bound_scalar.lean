@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_40.Thm_GlobalTheory_ConeProper_bound_scalar
 -- name    : GlobalTheory.ConeProper.bound_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:54:02.63373+00:00
 -- url     : https://prove2.me/theorems/be409842-1113-5cf0-b911-f17787a37730

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_71.Thm_P2M_GlobalTheory_SliceModel___iA_0990297d7755
 -- name    : P2M_GlobalTheory_SliceModel___iA_0990297d7755
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:21:19.848779+00:00
 -- url     : https://prove2.me/theorems/7b714603-cf80-5039-b896-a313daa71d63

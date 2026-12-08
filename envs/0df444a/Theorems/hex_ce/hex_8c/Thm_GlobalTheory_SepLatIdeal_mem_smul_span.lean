@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_8c.Thm_GlobalTheory_SepLatIdeal_mem_smul_span
 -- name    : GlobalTheory.SepLatIdeal.mem_smul_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:08:25.047559+00:00
 -- url     : https://prove2.me/theorems/ce8c8e4f-7eb6-5652-90ac-dc5f1caefe61

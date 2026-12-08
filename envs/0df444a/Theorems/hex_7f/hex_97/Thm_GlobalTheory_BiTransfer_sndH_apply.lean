@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_97.Thm_GlobalTheory_BiTransfer_sndH_apply
 -- name    : GlobalTheory.BiTransfer.sndH_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:03:58.727386+00:00
 -- url     : https://prove2.me/theorems/7f97276b-fb5d-5c0b-8ecc-5db070fb1d0b

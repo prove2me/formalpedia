@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6a.Thm_GlobalTheory_KapVac_split_conj
 -- name    : GlobalTheory.KapVac.split_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:01:39.83324+00:00
 -- url     : https://prove2.me/theorems/6d6a6e16-9b85-5099-bba8-2098e8b5191c

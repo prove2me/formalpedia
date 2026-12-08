@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ad.Thm_GlobalTheory_LocReduction_lattice_facts
 -- name    : GlobalTheory.LocReduction.lattice_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:31:16.472374+00:00
 -- url     : https://prove2.me/theorems/e1ad3705-130f-5a78-bb0e-d52a7cb65f64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_1d.Thm_GlobalTheory_SchASpan_mem_span_pure
 -- name    : GlobalTheory.SchASpan.mem_span_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:21:23.193915+00:00
 -- url     : https://prove2.me/theorems/6b1d5994-28be-5f92-ad8d-b3b369944066

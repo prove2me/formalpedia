@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_24.Thm_GlobalTheory_SWLagTerms_cT_mul_mul_apply
 -- name    : GlobalTheory.SWLagTerms.cT_mul_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:07:23.824349+00:00
 -- url     : https://prove2.me/theorems/ac240561-ae8b-5955-b638-e289ac434ec8

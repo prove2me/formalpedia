@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ac.Thm_GlobalTheory_LocMod_PinModel_nonempty_frame
 -- name    : GlobalTheory.LocMod.PinModel.nonempty_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:29:09.853485+00:00
 -- url     : https://prove2.me/theorems/8fac2c68-2557-5830-977c-b11a85ead940

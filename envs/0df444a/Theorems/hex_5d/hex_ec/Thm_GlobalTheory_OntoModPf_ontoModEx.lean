@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ec.Thm_GlobalTheory_OntoModPf_ontoModEx
 -- name    : GlobalTheory.OntoModPf.ontoModEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:13:30.86983+00:00
 -- url     : https://prove2.me/theorems/5dec800e-3e32-5575-9094-f9f6054fca48

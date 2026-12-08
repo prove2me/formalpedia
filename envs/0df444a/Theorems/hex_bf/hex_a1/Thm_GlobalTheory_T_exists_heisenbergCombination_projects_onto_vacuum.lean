@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a1.Thm_GlobalTheory_T_exists_heisenbergCombination_projects_onto_vacuum
 -- name    : GlobalTheory.T.exists_heisenbergCombination_projects_onto_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:18:05.379335+00:00
 -- url     : https://prove2.me/theorems/bfa1de93-4ce0-5ded-b087-90cba2dcb68a

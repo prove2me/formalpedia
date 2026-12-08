@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_64.Thm_GlobalTheory_GLGen_diag_mem_of_prod
 -- name    : GlobalTheory.GLGen.diag_mem_of_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:56:46.422346+00:00
 -- url     : https://prove2.me/theorems/3764904c-b108-5829-abdd-47a0e0ef9588

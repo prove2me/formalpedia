@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_93.Thm_GlobalTheory_DefPt_OrbitGeo_mem_eigLat
 -- name    : GlobalTheory.DefPt.OrbitGeo.mem_eigLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:32:14.513295+00:00
 -- url     : https://prove2.me/theorems/7c93f005-e70d-5e5c-b40d-a5fd971ff559

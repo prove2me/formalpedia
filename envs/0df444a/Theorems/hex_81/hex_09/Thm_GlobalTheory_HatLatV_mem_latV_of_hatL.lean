@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_09.Thm_GlobalTheory_HatLatV_mem_latV_of_hatL
 -- name    : GlobalTheory.HatLatV.mem_latV_of_hatL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:22:05.141119+00:00
 -- url     : https://prove2.me/theorems/8109a9fb-d247-5d9a-a2dc-4672331f432b

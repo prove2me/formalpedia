@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b9.Thm_P2M_GlobalTheory_LeviChar_continuous_detPow__9330a5e2bf30
 -- name    : P2M_GlobalTheory_LeviChar_continuous_detPow__9330a5e2bf30
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:13:52.384412+00:00
 -- url     : https://prove2.me/theorems/b6b93aac-3d37-5f82-b5fd-98650412cd28

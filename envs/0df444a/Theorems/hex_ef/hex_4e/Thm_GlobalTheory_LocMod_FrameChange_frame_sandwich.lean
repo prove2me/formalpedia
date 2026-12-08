@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_4e.Thm_GlobalTheory_LocMod_FrameChange_frame_sandwich
 -- name    : GlobalTheory.LocMod.FrameChange.frame_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:27:46.144294+00:00
 -- url     : https://prove2.me/theorems/ef4edfb3-e30d-5e79-b3ac-b974ad672f97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_25.Thm_GlobalTheory_AscFin_CongrOrbit_rowFix_sub_one_mem
 -- name    : GlobalTheory.AscFin.CongrOrbit.rowFix_sub_one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:05:39.396813+00:00
 -- url     : https://prove2.me/theorems/a0258e2b-845d-5664-abb4-6ab523594d1f

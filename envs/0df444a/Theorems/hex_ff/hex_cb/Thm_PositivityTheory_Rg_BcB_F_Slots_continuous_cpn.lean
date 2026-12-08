@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_cb.Thm_PositivityTheory_Rg_BcB_F_Slots_continuous_cpn
 -- name    : PositivityTheory.Rg.BcB.F.Slots.continuous_cpn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:40:42.083803+00:00
 -- url     : https://prove2.me/theorems/ffcb3a5b-cb12-5fa7-aa5d-9bb5d3934628

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_02.Thm_GlobalTheory_SplitTraceForm_splitTrace
 -- name    : GlobalTheory.SplitTraceForm.splitTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:22:28.243811+00:00
 -- url     : https://prove2.me/theorems/f7024a39-877c-5ee1-b013-589c35789859

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ff.Thm_P2M_GlobalTheory_AdSpan_ReVec_pi_eq_stdL__e154becd98d1
 -- name    : P2M_GlobalTheory_AdSpan_ReVec_pi_eq_stdL__e154becd98d1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:12:59.527284+00:00
 -- url     : https://prove2.me/theorems/1fff374b-6fc4-5936-bbef-42abb62a685d

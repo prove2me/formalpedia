@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4c.Thm_GlobalTheory_FiniteCharNontrivial_core
 -- name    : GlobalTheory.FiniteCharNontrivial.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:44:43.152645+00:00
 -- url     : https://prove2.me/theorems/744cbe22-987f-5878-ae8f-3f9f471f55ae

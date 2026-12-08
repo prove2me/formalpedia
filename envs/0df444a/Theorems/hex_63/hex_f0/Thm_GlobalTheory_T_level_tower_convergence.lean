@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f0.Thm_GlobalTheory_T_level_tower_convergence
 -- name    : GlobalTheory.T.level_tower_convergence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:54:05.799077+00:00
 -- url     : https://prove2.me/theorems/63f0bdfc-2d18-5979-b9bc-7006794e7a31

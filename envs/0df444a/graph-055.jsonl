@@ -80558,8 +80558,8 @@
 {"parent": "Formalism.L2.SG.Pf.Meas.sA_apply", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Meas.sA_apply", "child": "Formalism_LocalToGlobal_IndefiniteReal_LevelTypeEquivalence_NumFieldHosCountable", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.Rd_le_of_mu", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRec", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.Rd_le_of_mu", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.Rd_le_of_mu", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.Rd_le_of_mu", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.Rd_le_of_mu", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.Rd_le_of_mu", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRecP", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneFunctional.RowWeights.half_le", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsGanGrossPrasadRowWeights", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneFunctional.RowWeights.half_le", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_NonemptyInvFunEquiv", "via": ["solution", "statement"]}

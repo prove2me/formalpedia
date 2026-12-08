@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0d.Thm_GlobalTheory_PackLip_hasDerivAt_coef
 -- name    : GlobalTheory.PackLip.hasDerivAt_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:29:28.563164+00:00
 -- url     : https://prove2.me/theorems/bb0d230d-d94a-52f7-bbf7-4e196c201539

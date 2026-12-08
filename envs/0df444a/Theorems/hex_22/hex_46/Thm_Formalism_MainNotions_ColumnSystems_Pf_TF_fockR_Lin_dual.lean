@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_46.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_fockR_Lin_dual
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.fockR_Lin_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:49:15.757865+00:00
 -- url     : https://prove2.me/theorems/22469aec-d488-58cc-af0a-b9787be89018

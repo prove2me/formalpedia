@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f1.Thm_GlobalTheory_LinBarCoords_liftM_fst
 -- name    : GlobalTheory.LinBarCoords.liftM_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:19:55.36491+00:00
 -- url     : https://prove2.me/theorems/dff1ddd7-fb07-5e32-b143-b53ac88bf524

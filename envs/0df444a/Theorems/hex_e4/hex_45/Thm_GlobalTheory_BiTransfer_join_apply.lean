@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_45.Thm_GlobalTheory_BiTransfer_join_apply
 -- name    : GlobalTheory.BiTransfer.join_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:03:52.726497+00:00
 -- url     : https://prove2.me/theorems/e445b8b9-f78e-5b91-9e1a-bec08080a52f

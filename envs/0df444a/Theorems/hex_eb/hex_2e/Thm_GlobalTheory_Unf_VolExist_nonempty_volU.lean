@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_2e.Thm_GlobalTheory_Unf_VolExist_nonempty_volU
 -- name    : GlobalTheory.Unf.VolExist.nonempty_volU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:57:46.012679+00:00
 -- url     : https://prove2.me/theorems/eb2e9573-3c92-5281-b9c3-ce4e4f0e908a

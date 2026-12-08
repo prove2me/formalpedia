@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e6.Thm_Formalism_L2_Col_periodC_eq_ipCl
 -- name    : Formalism.L2.Col.periodC_eq_ipCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:12:05.643193+00:00
 -- url     : https://prove2.me/theorems/1de6856f-7a58-5412-9e70-d5053d3e1c9c

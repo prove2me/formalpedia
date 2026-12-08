@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_9d.Thm_GlobalTheory_SymplBound_symplAt_pick
 -- name    : GlobalTheory.SymplBound.symplAt_pick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:18:24.387529+00:00
 -- url     : https://prove2.me/theorems/4d9d4add-9f48-55a5-a151-5d6743d4dfaa

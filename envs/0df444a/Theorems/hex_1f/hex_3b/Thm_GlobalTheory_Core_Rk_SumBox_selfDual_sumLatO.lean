@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3b.Thm_GlobalTheory_Core_Rk_SumBox_selfDual_sumLatO
 -- name    : GlobalTheory.Core.Rk.SumBox.selfDual_sumLatO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:00:30.977489+00:00
 -- url     : https://prove2.me/theorems/1f3bf40c-740d-5bac-9e27-c08550dba792

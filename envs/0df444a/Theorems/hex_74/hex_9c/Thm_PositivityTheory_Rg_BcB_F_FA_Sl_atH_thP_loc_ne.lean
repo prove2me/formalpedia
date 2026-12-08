@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_9c.Thm_PositivityTheory_Rg_BcB_F_FA_Sl_atH_thP_loc_ne
 -- name    : PositivityTheory.Rg.BcB.F.FA.Sl.atH_thP_loc_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:39:25.788076+00:00
 -- url     : https://prove2.me/theorems/749c88ea-7793-5d3f-ac72-7a3c1b93429c

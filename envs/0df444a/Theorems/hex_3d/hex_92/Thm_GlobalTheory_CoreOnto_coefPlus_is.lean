@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_92.Thm_GlobalTheory_CoreOnto_coefPlus_is
 -- name    : GlobalTheory.CoreOnto.coefPlus_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:02:27.397786+00:00
 -- url     : https://prove2.me/theorems/3d92bb0b-55fb-5e10-ac40-f7c4eb491efc

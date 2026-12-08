@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ac.Thm_GlobalTheory_InertIwasawaIso_glue_mul_rect
 -- name    : GlobalTheory.InertIwasawaIso.glue_mul_rect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:08:47.281907+00:00
 -- url     : https://prove2.me/theorems/cbac1f09-f35d-5f21-b96c-120f64ca88a7

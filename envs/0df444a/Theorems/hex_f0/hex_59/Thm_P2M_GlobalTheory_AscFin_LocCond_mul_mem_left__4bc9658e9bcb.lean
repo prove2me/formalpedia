@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_59.Thm_P2M_GlobalTheory_AscFin_LocCond_mul_mem_left__4bc9658e9bcb
 -- name    : P2M_GlobalTheory_AscFin_LocCond_mul_mem_left__4bc9658e9bcb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:04:52.21627+00:00
 -- url     : https://prove2.me/theorems/f059f1bf-e05a-5fbb-ba2e-f974afabd975

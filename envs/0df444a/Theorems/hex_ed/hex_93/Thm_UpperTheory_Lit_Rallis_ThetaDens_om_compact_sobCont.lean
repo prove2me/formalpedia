@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_93.Thm_UpperTheory_Lit_Rallis_ThetaDens_om_compact_sobCont
 -- name    : UpperTheory.Lit.Rallis.ThetaDens.om_compact_sobCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:53:24.075963+00:00
 -- url     : https://prove2.me/theorems/ed93cd99-f271-52b2-80a7-e26c2a70d56b

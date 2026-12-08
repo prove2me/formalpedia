@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_5f.Thm_GlobalTheory_HeisTaylor_tendsto_word_heisO
 -- name    : GlobalTheory.HeisTaylor.tendsto_word_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:05:29.653987+00:00
 -- url     : https://prove2.me/theorems/0f5fed09-0e81-5a6f-b13c-49f6f560a115

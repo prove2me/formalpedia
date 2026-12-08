@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_54.Thm_GlobalTheory_VacFix_eventually_locOp_rho_indicator
 -- name    : GlobalTheory.VacFix.eventually_locOp_rho_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:25:51.840018+00:00
 -- url     : https://prove2.me/theorems/ab548c78-5bb2-572e-8081-eb82042d6448

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_95.Thm_GlobalTheory_Unf_FlagSub_Nfix_le
 -- name    : GlobalTheory.Unf.FlagSub.Nfix_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:09:35.490296+00:00
 -- url     : https://prove2.me/theorems/b6953745-9d4d-569a-a068-ec0e0830911e

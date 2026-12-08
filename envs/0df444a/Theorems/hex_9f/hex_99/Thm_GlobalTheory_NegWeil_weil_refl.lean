@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_99.Thm_GlobalTheory_NegWeil_weil_refl
 -- name    : GlobalTheory.NegWeil.weil_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:20:25.849723+00:00
 -- url     : https://prove2.me/theorems/9f99a449-d65a-5695-ad26-3a4c768870c4

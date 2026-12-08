@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6a.Thm_PositivityTheory_AdelicQuotientData_RowsCompactSum_sum_le
 -- name    : PositivityTheory.AdelicQuotientData.RowsCompactSum.sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:04:58.334184+00:00
 -- url     : https://prove2.me/theorems/456afe91-6199-5bfa-a37f-89ff97e1afc0

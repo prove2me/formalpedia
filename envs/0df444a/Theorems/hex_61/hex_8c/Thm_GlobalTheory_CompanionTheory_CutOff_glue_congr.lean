@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_8c.Thm_GlobalTheory_CompanionTheory_CutOff_glue_congr
 -- name    : GlobalTheory.CompanionTheory.CutOff.glue_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:25:38.410207+00:00
 -- url     : https://prove2.me/theorems/618c5b0b-0a22-5c1d-b57f-84a8351f1f7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6b.Thm_GlobalTheory_T_modulus_inf_conj_le_span_typePrimes_product
 -- name    : GlobalTheory.T.modulus_inf_conj_le_span_typePrimes_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:33:56.80334+00:00
 -- url     : https://prove2.me/theorems/726ba90e-6e64-5c76-bd86-c3b6c412c2d2

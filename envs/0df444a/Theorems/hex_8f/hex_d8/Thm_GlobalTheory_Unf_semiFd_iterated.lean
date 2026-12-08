@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d8.Thm_GlobalTheory_Unf_semiFd_iterated
 -- name    : GlobalTheory.Unf.semiFd_iterated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:05:44.882128+00:00
 -- url     : https://prove2.me/theorems/8fd8e83d-8505-52f6-96a2-e0e1b7c7c1e9

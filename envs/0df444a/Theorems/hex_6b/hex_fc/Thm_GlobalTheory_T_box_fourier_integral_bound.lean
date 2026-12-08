@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_fc.Thm_GlobalTheory_T_box_fourier_integral_bound
 -- name    : GlobalTheory.T.box_fourier_integral_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:39:14.993839+00:00
 -- url     : https://prove2.me/theorems/6bfc8473-782d-5599-abcd-20f210743cc3

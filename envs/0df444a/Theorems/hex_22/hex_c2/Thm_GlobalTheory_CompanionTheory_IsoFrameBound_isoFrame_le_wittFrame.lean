@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c2.Thm_GlobalTheory_CompanionTheory_IsoFrameBound_isoFrame_le_wittFrame
 -- name    : GlobalTheory.CompanionTheory.IsoFrameBound.isoFrame_le_wittFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:35:14.836486+00:00
 -- url     : https://prove2.me/theorems/22c2b38f-9236-5080-81d3-60983b51d431

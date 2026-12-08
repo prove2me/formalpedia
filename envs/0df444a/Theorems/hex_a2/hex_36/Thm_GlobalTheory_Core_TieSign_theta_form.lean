@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_36.Thm_GlobalTheory_Core_TieSign_theta_form
 -- name    : GlobalTheory.Core.TieSign.theta_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:30:56.7724+00:00
 -- url     : https://prove2.me/theorems/a2365040-96de-5938-8d4e-d16838fb911d

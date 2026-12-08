@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_96.Thm_GlobalTheory_HeckeSplitGen_continuous_mkEF
 -- name    : GlobalTheory.HeckeSplitGen.continuous_mkEF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:36:06.349567+00:00
 -- url     : https://prove2.me/theorems/3d96f7e0-7f0f-5f2e-ac5d-5c4a77760d86

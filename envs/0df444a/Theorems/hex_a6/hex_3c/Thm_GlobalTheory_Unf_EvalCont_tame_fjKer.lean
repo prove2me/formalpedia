@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_3c.Thm_GlobalTheory_Unf_EvalCont_tame_fjKer
 -- name    : GlobalTheory.Unf.EvalCont.tame_fjKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:57:58.327611+00:00
 -- url     : https://prove2.me/theorems/a63cf13d-175e-52b1-a7f6-ff158d095192

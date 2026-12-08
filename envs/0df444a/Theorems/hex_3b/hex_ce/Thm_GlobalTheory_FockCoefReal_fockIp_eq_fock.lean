@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ce.Thm_GlobalTheory_FockCoefReal_fockIp_eq_fock
 -- name    : GlobalTheory.FockCoefReal.fockIp_eq_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:27:56.718478+00:00
 -- url     : https://prove2.me/theorems/3bce145f-9f57-5e9b-b68c-a93ab687dc01

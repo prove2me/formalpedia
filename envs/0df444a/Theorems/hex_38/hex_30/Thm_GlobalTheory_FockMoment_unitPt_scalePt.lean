@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_30.Thm_GlobalTheory_FockMoment_unitPt_scalePt
 -- name    : GlobalTheory.FockMoment.unitPt_scalePt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:30:38.308502+00:00
 -- url     : https://prove2.me/theorems/38300d13-67cb-533a-a183-b0d8403e9482

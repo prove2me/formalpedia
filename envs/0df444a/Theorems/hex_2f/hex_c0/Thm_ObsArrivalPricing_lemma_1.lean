@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c0.Thm_ObsArrivalPricing_lemma_1
 -- name    : ObsArrivalPricing.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T12:42:56.608699+00:00
 -- url     : https://prove2.me/theorems/2fc0288f-b8e3-476b-8c00-a412c934dd2b

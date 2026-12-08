@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_69.Thm_GlobalTheory_TameCharLabel_eq_unitOf
 -- name    : GlobalTheory.TameCharLabel.eq_unitOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:54:50.547626+00:00
 -- url     : https://prove2.me/theorems/97695690-aab3-59a5-93be-a27f0abffa18

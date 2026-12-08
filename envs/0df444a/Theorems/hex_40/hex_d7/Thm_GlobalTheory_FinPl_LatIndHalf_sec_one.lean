@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d7.Thm_GlobalTheory_FinPl_LatIndHalf_sec_one
 -- name    : GlobalTheory.FinPl.LatIndHalf.sec_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:05:37.55756+00:00
 -- url     : https://prove2.me/theorems/40d76d5d-b0e6-5905-be7e-11f88c8e6e4c

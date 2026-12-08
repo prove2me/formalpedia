@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_0a.Thm_GlobalTheory_GlEmbed_hY
 -- name    : GlobalTheory.GlEmbed.hY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:00:03.70173+00:00
 -- url     : https://prove2.me/theorems/200a047f-b464-5097-8766-4c4e3a2cd3e8

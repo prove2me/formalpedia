@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_da.Thm_GlobalTheory_PlaceSupp_tensCast_tmul_one
 -- name    : GlobalTheory.PlaceSupp.tensCast_tmul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:03:57.490581+00:00
 -- url     : https://prove2.me/theorems/24dacf0b-fe8f-5ae2-8c75-f994d0c51197

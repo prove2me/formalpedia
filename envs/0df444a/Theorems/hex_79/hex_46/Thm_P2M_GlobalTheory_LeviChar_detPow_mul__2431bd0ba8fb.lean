@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_46.Thm_P2M_GlobalTheory_LeviChar_detPow_mul__2431bd0ba8fb
 -- name    : P2M_GlobalTheory_LeviChar_detPow_mul__2431bd0ba8fb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:14:58.254477+00:00
 -- url     : https://prove2.me/theorems/7946f36c-6326-593f-974b-b93a769b8b26

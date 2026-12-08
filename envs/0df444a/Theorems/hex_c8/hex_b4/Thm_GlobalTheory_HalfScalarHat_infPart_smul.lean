@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b4.Thm_GlobalTheory_HalfScalarHat_infPart_smul
 -- name    : GlobalTheory.HalfScalarHat.infPart_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:04:43.543486+00:00
 -- url     : https://prove2.me/theorems/c8b48ef7-47e0-5199-be69-67186cd872bb

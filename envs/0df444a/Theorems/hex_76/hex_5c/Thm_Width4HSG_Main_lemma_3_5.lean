@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_5c.Thm_Width4HSG_Main_lemma_3_5
 -- name    : Width4HSG.Main.lemma_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T22:18:09.428861+00:00
 -- url     : https://prove2.me/theorems/765cc23a-e4b1-4947-a2eb-317d4f9513d6

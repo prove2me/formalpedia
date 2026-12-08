@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_71.Thm_GlobalTheory_Core_Mi_FinFrame_tauF_eq
 -- name    : GlobalTheory.Core.Mi.FinFrame.tauF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:13:21.328676+00:00
 -- url     : https://prove2.me/theorems/0a7171c9-793d-55ed-8d38-827540f9aced

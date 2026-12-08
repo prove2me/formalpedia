@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4f.Thm_GlobalTheory_LocGrp_suppAt_emb
 -- name    : GlobalTheory.LocGrp.suppAt_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:54:29.34112+00:00
 -- url     : https://prove2.me/theorems/ba4ffc61-556a-53c1-9cad-91e66ee74807

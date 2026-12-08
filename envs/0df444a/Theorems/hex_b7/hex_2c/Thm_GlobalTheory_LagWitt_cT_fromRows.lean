@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2c.Thm_GlobalTheory_LagWitt_cT_fromRows
 -- name    : GlobalTheory.LagWitt.cT_fromRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:06:44.774348+00:00
 -- url     : https://prove2.me/theorems/b72c7306-9d98-5e6d-b10b-facb274ed01e

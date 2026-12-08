@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_5f.Thm_GlobalTheory_FockTransport_continuous_cf
 -- name    : GlobalTheory.FockTransport.continuous_cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:29:13.727006+00:00
 -- url     : https://prove2.me/theorems/3c5f7be7-fa81-58fb-8afa-180b86f6e74f

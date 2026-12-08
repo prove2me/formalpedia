@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e4.Thm_GlobalTheory_VacFix_schr_indicator
 -- name    : GlobalTheory.VacFix.schr_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:25:50.574561+00:00
 -- url     : https://prove2.me/theorems/88e47422-e17a-535c-ac20-0807951eaba8

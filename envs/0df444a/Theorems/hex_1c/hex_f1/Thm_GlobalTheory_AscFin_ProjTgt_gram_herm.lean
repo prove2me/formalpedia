@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f1.Thm_GlobalTheory_AscFin_ProjTgt_gram_herm
 -- name    : GlobalTheory.AscFin.ProjTgt.gram_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:04:02.99371+00:00
 -- url     : https://prove2.me/theorems/1cf1999d-8878-5ce4-9944-914b1e5c81b1

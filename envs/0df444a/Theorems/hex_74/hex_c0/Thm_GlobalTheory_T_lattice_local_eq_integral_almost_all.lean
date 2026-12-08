@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c0.Thm_GlobalTheory_T_lattice_local_eq_integral_almost_all
 -- name    : GlobalTheory.T.lattice_local_eq_integral_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:31:17.444951+00:00
 -- url     : https://prove2.me/theorems/74c0fb27-72e6-5f8b-ba07-3fba13a943a2

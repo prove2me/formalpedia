@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_97.Thm_GlobalTheory_Core_Mi_PinModel_exists_transport_adelic_correction
 -- name    : GlobalTheory.Core.Mi.PinModel.exists_transport_adelic_correction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:38:58.394295+00:00
 -- url     : https://prove2.me/theorems/92976cbe-488e-559d-afb9-d1297079d77a

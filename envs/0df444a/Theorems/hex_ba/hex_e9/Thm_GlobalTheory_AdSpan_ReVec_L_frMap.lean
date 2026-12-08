@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e9.Thm_GlobalTheory_AdSpan_ReVec_L_frMap
 -- name    : GlobalTheory.AdSpan.ReVec.L_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:13:33.309162+00:00
 -- url     : https://prove2.me/theorems/bae91a94-dd32-57bd-8d7f-790fedb6f763

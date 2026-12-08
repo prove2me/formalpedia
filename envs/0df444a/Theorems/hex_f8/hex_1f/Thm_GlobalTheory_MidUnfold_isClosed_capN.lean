@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_1f.Thm_GlobalTheory_MidUnfold_isClosed_capN
 -- name    : GlobalTheory.MidUnfold.isClosed_capN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:30:31.793981+00:00
 -- url     : https://prove2.me/theorems/f81f7613-c7a2-5c56-b8f8-0e48e75e056b

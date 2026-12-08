@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_81.Thm_GlobalTheory_FlatTransLaw_besselNormalFrame_lineVectorColumn
 -- name    : GlobalTheory.FlatTransLaw.besselNormalFrame_lineVectorColumn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:58:24.971487+00:00
 -- url     : https://prove2.me/theorems/cf8165e4-5a17-5310-a8d7-0910daaf1cd2

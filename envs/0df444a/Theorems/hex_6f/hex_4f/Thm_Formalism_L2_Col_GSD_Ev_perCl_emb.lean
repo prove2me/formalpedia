@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4f.Thm_Formalism_L2_Col_GSD_Ev_perCl_emb
 -- name    : Formalism.L2.Col.GSD.Ev.perCl_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:11:25.861435+00:00
 -- url     : https://prove2.me/theorems/6f4f4a72-173c-5fe9-a2b6-670462d63159

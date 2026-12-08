@@ -658,22 +658,22 @@
 {"parent": "GlobalTheory.UnifPullGuards.unifBaseChange_holds", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnifPullGuards.unifBaseChange_holds", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_SelfTorusExtensionCoordValuesEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnifPullGuards.unifBaseChange_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifBaseChangeSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ExistsIsoPairOfEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_HomBaseChangeBijectiveOfLeNilradical", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissiblePadicIntMaximalIdeal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IsAbelianSchemeAndExtendOfGenericHoms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ClosedFibreSplitOfArcDataFiniteExtension", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_HomExtSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TorusPointWithCharactersIffPullDegStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsMonHomOfMul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsCompleteDVRResidueGaloisAutomorphismsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.split_of_galois", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsSplitTorusExtensionDescentGaloisInvariantStatement", "via": ["solution", "statement"]}
@@ -3437,33 +3437,33 @@
 {"parent": "Formalism.FourierDecayAlt.Final.all_first_weight", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FixedPointsGramVector", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.Final.all_first_weight", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LeftTypeAction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "Development_AbelianVarietyTheory_Statements_SemistableTorsion_SemistableFin", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_WeightLeAddOfTorsionPairingStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_FrobeniusCountsIntegralTorsionSpecialFibreStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TorsionPointsPolarisedAbelianVarietyGaloisStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_FirstCohomologyVanishesSpecOfIsLocalRing", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsSemiAbelianOfProperGenericTorusExtensionSpeciaStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_GrpSchemePointsModelOverFieldStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_OfDerivationFnOn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_PlOrdSomeOfAssociated", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsMaxUnramifiedFrobeniusTameStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsNeronNeutralComponentFiniteLevelStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_PotentialSemistableOfRationalLTorsion", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_GaloisActionTorsionPairingTameFixedPointsStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SS.isSemiAbelian_of_rational_torsion", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.OpenFamily.span_of_secCoord", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SectionCoordinateVectorExistsLocallyStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.OpenFamily.span_of_secCoord", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.OpenFamily.span_of_secCoord", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_NonemptyThetaFamilyOverOpenClosure", "via": ["solution", "statement"]}
@@ -86512,8 +86512,8 @@
 {"parent": "GlobalTheory.LevelActAnyField.actLaws_of_action_mod", "child": "Formalism_LocalRingCardinality_DataExtra", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelActAnyField.actLaws_of_action_mod", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FrMoveTransfer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelActAnyField.actLaws_of_action_mod", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CongruenceLatticeFractionalMultipleAgree", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LevelActAnyField.actLaws_of_action_mod", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelActAnyField.actLaws_of_action_mod", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
+{"parent": "GlobalTheory.LevelActAnyField.actLaws_of_action_mod", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelActAnyField.actLaws_of_action_mod", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelActAnyField.actLaws_of_action_mod", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LevelCoefficientCompatibility", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelActAnyField.actLaws_of_action_mod", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_AdelicUnitaryLatticeRationalTranslateInvariance", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelActAnyField.actLaws_of_action_mod", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LevelMoveModuliUniqueUniversalTriple", "via": ["solution", "statement"]}

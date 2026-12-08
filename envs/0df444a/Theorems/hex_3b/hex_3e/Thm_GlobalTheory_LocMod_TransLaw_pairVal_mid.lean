@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_3e.Thm_GlobalTheory_LocMod_TransLaw_pairVal_mid
 -- name    : GlobalTheory.LocMod.TransLaw.pairVal_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:54:32.146071+00:00
 -- url     : https://prove2.me/theorems/3b3e7df7-41bd-5a63-ab4a-64dbe01d1601

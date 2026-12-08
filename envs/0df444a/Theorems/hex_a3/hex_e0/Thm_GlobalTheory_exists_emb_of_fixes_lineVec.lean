@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e0.Thm_GlobalTheory_exists_emb_of_fixes_lineVec
 -- name    : GlobalTheory.exists_emb_of_fixes_lineVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:18:41.477542+00:00
 -- url     : https://prove2.me/theorems/a3e0b1cf-64ff-5596-9297-6976bc358f5f

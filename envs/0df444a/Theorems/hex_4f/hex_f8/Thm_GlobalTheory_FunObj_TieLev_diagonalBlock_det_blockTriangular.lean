@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f8.Thm_GlobalTheory_FunObj_TieLev_diagonalBlock_det_blockTriangular
 -- name    : GlobalTheory.FunObj.TieLev.diagonalBlock_det_blockTriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:21:15.299618+00:00
 -- url     : https://prove2.me/theorems/4ff8dd39-7238-5e04-96aa-4bc3206f22a1

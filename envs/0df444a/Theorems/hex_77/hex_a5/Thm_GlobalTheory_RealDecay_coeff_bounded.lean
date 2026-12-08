@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a5.Thm_GlobalTheory_RealDecay_coeff_bounded
 -- name    : GlobalTheory.RealDecay.coeff_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:02:19.926096+00:00
 -- url     : https://prove2.me/theorems/77a51fe1-81e1-5b0a-a70f-2640d8c81019

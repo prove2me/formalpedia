@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b5.Thm_CompanionTheory_WaveGrid_Tied_cube_le_gap
 -- name    : CompanionTheory.WaveGrid.Tied.cube_le_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:11:59.659036+00:00
 -- url     : https://prove2.me/theorems/66b50828-73ae-58ad-9752-7f6da927770c

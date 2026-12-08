@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9d.Thm_P2M_GlobalTheory_LocMod_BoxModel_symplO_add_left__cf7ffa7afdfb
 -- name    : P2M_GlobalTheory_LocMod_BoxModel_symplO_add_left__cf7ffa7afdfb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:26:52.957723+00:00
 -- url     : https://prove2.me/theorems/7b9d3946-1feb-586b-a239-f6342bb72ffc

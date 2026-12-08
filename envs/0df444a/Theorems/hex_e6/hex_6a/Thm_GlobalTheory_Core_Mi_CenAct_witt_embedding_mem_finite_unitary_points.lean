@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_6a.Thm_GlobalTheory_Core_Mi_CenAct_witt_embedding_mem_finite_unitary_points
 -- name    : GlobalTheory.Core.Mi.CenAct.witt_embedding_mem_finite_unitary_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:39:07.656994+00:00
 -- url     : https://prove2.me/theorems/e66a363e-53a1-5db6-b5ca-6ef73f6c8141

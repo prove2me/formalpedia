@@ -1,0 +1,52 @@
+-- Prove2me | Definitions.hex_32.hex_35.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsRowLevelTranslatedEvaluationOfConjRow
+-- name    : Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsRowLevelTranslatedEvaluationOfConjRow
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-08T01:31:21.628034+00:00
+-- url     : https://prove2.me/theorems/3235ab18-02e3-58b0-8d65-36da69f467ef
+-- title:
+--   Exists Row Level Translated Evaluation Of Conj Row
+-- statement:
+--   Definitions and structural lemmas for Exists Row Level Translated Evaluation Of Conj Row, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsRowLevelTranslatedEvaluationOfConjRow.lean
+
+import Definitions.hex_4d.hex_49.Def_Development_AbelianVarietyTheory_Statements_CuspFrameWeights_DiscreteSpectrumKFiniteDecomposition
+import Definitions.hex_d7.hex_51.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63
+import Definitions.hex_40.hex_b9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DiscreteSeriesUpqUniqueOfClassification_2cc76c1c64bb9e36
+import Definitions.hex_c0.hex_d3.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ConcreteLevelAdelicSubset
+import Definitions.hex_ce.hex_78.Def_Formalism_LocalToGlobal_IndefiniteReal_SquareIntegrableTransfer
+import Definitions.hex_11.hex_0f.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_EvalTOnto
+import Definitions.hex_8d.hex_06.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_EvalTOntoRep
+import Definitions.hex_3d.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_PiCongrLeftUpdate
+import Definitions.hex_41.hex_8f.Def_Formalism_LocalToGlobal_IndefiniteReal_ZeroPartEigenvalueConvention
+import Definitions.hex_95.hex_3d.Def_Formalism_LocalToGlobal_IndefiniteReal_RationalEmbedding
+import Definitions.hex_a3.hex_19.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowLevelMatch
+import Definitions.hex_ff.hex_f8.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_EvalTPh
+import Definitions.hex_84.hex_85.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsContinuousRepIntertwinerImageModelsStatement
+import Definitions.hex_c6.hex_13.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConjugateEvaluationMapSmoothAutomorphicValuesStatement
+import Definitions.hex_6c.hex_07.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConjugateEvaluationIntertwinerCuspidalValuesStatement
+import Definitions.hex_36.hex_83.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConjugatedIntertwinerEvaluationHasRowLevelStatement
+import Definitions.hex_66.hex_09.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConjugatedIntertwinerEquivariantRealPlaceStatement
+import Definitions.hex_5c.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConjIntertwinerMapSobolevContinuousEachSlotStatement
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.MainNotions.S Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.L2.Theta Formalism.IndefR.Mult Formalism.IndefR.Links Formalism.IndefR.Lev Formalism.IndefR.AutomorphicEvaluation Formalism.L2.DIV Formalism.L2.SG.RowDict Formalism.L2.SG.RowsJoinPinned Formalism.L2.SG.RowLevelMatch Formalism.L2.SG.HidaSetting Formalism.L2.SG.PoincareInHH.PoincareSetting Formalism.L2.SG.ConcreteSettingExists MeasureTheory NumberField IsDedekindDomain GlobalTheory.Mem GlobalTheory.Mem.SRe
+open scoped InnerProductSpace
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open Classical
+noncomputable section
+namespace GlobalTheory.Mem.SRe
+end GlobalTheory.Mem.SRe
+end
+
+

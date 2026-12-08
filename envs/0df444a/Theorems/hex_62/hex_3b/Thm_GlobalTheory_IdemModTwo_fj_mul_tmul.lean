@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_3b.Thm_GlobalTheory_IdemModTwo_fj_mul_tmul
 -- name    : GlobalTheory.IdemModTwo.fj_mul_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:07:45.164072+00:00
 -- url     : https://prove2.me/theorems/623be6a2-de1e-590c-a62c-daf05dbec84b

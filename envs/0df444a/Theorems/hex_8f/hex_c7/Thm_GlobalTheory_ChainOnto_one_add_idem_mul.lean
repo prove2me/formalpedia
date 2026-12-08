@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c7.Thm_GlobalTheory_ChainOnto_one_add_idem_mul
 -- name    : GlobalTheory.ChainOnto.one_add_idem_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:30:48.040717+00:00
 -- url     : https://prove2.me/theorems/8fc7327d-3b3c-549b-b910-21d493c99ace

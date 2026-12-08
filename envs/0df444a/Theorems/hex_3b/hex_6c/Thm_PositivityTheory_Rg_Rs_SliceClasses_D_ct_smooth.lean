@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6c.Thm_PositivityTheory_Rg_Rs_SliceClasses_D_ct_smooth
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.D_ct_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:46:30.42906+00:00
 -- url     : https://prove2.me/theorems/3b6c3a33-6c0f-5565-83ec-f3c9f3315863

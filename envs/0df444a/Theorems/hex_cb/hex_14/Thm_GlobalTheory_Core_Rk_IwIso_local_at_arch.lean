@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_14.Thm_GlobalTheory_Core_Rk_IwIso_local_at_arch
 -- name    : GlobalTheory.Core.Rk.IwIso.local_at_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:19:12.343351+00:00
 -- url     : https://prove2.me/theorems/cb14157d-d0a0-5404-82c1-55b9cd8fb691

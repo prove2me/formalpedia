@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3d.Thm_GlobalTheory_FunObj_TieLev_topL_a
 -- name    : GlobalTheory.FunObj.TieLev.topL_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:27:13.102507+00:00
 -- url     : https://prove2.me/theorems/933d3690-5330-513c-8302-fcedcd9b6303

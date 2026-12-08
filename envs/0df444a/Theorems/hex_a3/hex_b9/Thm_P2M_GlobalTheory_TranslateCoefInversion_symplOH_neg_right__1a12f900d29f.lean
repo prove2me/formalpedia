@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b9.Thm_P2M_GlobalTheory_TranslateCoefInversion_symplOH_neg_right__1a12f900d29f
 -- name    : P2M_GlobalTheory_TranslateCoefInversion_symplOH_neg_right__1a12f900d29f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:04:19.335021+00:00
 -- url     : https://prove2.me/theorems/a3b9b0b2-d7d5-5d17-9472-d47f26d49c99

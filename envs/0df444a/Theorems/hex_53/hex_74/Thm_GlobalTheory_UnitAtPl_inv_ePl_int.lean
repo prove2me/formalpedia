@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_74.Thm_GlobalTheory_UnitAtPl_inv_ePl_int
 -- name    : GlobalTheory.UnitAtPl.inv_ePl_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:12:29.432776+00:00
 -- url     : https://prove2.me/theorems/5374bd89-2381-5292-8f22-a04fe6699912

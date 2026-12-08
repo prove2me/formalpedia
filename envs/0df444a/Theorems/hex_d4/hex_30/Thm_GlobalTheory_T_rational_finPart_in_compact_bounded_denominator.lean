@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_30.Thm_GlobalTheory_T_rational_finPart_in_compact_bounded_denominator
 -- name    : GlobalTheory.T.rational_finPart_in_compact_bounded_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:08:40.077034+00:00
 -- url     : https://prove2.me/theorems/d4304456-54e6-5b0f-bea3-a00ebafdbc69

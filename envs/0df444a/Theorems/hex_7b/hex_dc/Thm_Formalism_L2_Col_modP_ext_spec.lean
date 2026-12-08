@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_dc.Thm_Formalism_L2_Col_modP_ext_spec
 -- name    : Formalism.L2.Col.modP.ext_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:11:04.445716+00:00
 -- url     : https://prove2.me/theorems/7bdce66e-7553-5eb2-94ad-6fc783454415

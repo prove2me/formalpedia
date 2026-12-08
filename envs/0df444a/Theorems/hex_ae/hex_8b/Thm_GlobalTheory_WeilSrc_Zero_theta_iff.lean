@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8b.Thm_GlobalTheory_WeilSrc_Zero_theta_iff
 -- name    : GlobalTheory.WeilSrc.Zero.theta_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:57:57.848581+00:00
 -- url     : https://prove2.me/theorems/ae8bac8c-54ac-5c2b-8acb-d20c89371452

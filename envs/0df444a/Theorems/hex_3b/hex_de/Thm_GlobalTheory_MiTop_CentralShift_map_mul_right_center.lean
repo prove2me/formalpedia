@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_de.Thm_GlobalTheory_MiTop_CentralShift_map_mul_right_center
 -- name    : GlobalTheory.MiTop.CentralShift.map_mul_right_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:13:23.386989+00:00
 -- url     : https://prove2.me/theorems/3bdea9a9-bb9a-5aaf-bdf3-bccd80604f95

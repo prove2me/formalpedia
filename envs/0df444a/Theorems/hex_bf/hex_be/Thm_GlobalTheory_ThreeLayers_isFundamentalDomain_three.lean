@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_be.Thm_GlobalTheory_ThreeLayers_isFundamentalDomain_three
 -- name    : GlobalTheory.ThreeLayers.isFundamentalDomain_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:03:51.744485+00:00
 -- url     : https://prove2.me/theorems/bfbe5022-e66b-50de-9d8f-8746637ff2e5

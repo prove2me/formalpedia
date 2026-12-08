@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_18.Thm_GlobalTheory_Core_Mi_exists_GQ_of_unitary0
 -- name    : GlobalTheory.Core.Mi.exists_GQ_of_unitary0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:12:52.965853+00:00
 -- url     : https://prove2.me/theorems/111891c3-4a49-5e00-b632-48eb75b1baf8

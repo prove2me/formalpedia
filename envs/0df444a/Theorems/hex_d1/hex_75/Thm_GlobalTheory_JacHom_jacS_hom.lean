@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_75.Thm_GlobalTheory_JacHom_jacS_hom
 -- name    : GlobalTheory.JacHom.jacS_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T20:50:52.891649+00:00
 -- url     : https://prove2.me/theorems/d1752b24-154f-59ef-8ae3-86cea82ceb25

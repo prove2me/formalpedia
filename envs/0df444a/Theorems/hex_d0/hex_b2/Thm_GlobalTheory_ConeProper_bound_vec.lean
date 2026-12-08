@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b2.Thm_GlobalTheory_ConeProper_bound_vec
 -- name    : GlobalTheory.ConeProper.bound_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:53:30.020404+00:00
 -- url     : https://prove2.me/theorems/d0b2a64a-2943-5839-943d-0827e7a3c334

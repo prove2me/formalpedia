@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c4.Thm_GlobalTheory_CompanionTheory_CutOff_boxL_isCompact
 -- name    : GlobalTheory.CompanionTheory.CutOff.boxL_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:18:27.40993+00:00
 -- url     : https://prove2.me/theorems/cfc4ea75-b71c-5ac1-a8c5-84a43baf476d

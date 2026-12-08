@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9a.Thm_GlobalTheory_EmbHeight_exists_normInf_aff_le
 -- name    : GlobalTheory.EmbHeight.exists_normInf_aff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:56:55.807492+00:00
 -- url     : https://prove2.me/theorems/049ac8ec-f8a2-586d-b824-fe3772e3d94d

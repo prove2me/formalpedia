@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_f8.Thm_GlobalTheory_ConjSmooth_cj_mem_sm
 -- name    : GlobalTheory.ConjSmooth.cj_mem_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:28:11.146076+00:00
 -- url     : https://prove2.me/theorems/35f8b483-44d5-5ef3-99f5-0dd9899250c6

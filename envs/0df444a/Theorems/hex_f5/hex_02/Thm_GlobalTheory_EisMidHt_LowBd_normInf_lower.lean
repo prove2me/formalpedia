@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_02.Thm_GlobalTheory_EisMidHt_LowBd_normInf_lower
 -- name    : GlobalTheory.EisMidHt.LowBd.normInf_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:08:02.983153+00:00
 -- url     : https://prove2.me/theorems/f502f045-95fd-50c3-a1f8-cc672181bf57

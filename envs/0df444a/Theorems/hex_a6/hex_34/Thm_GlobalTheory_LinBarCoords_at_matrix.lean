@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_34.Thm_GlobalTheory_LinBarCoords_at_matrix
 -- name    : GlobalTheory.LinBarCoords.at_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:19:30.380685+00:00
 -- url     : https://prove2.me/theorems/a63445c0-cb58-5c9b-bc38-2f4951205363

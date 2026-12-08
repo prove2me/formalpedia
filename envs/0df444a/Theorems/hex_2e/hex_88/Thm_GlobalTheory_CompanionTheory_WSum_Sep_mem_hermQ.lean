@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_88.Thm_GlobalTheory_CompanionTheory_WSum_Sep_mem_hermQ
 -- name    : GlobalTheory.CompanionTheory.WSum.Sep.mem_hermQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:19:34.355659+00:00
 -- url     : https://prove2.me/theorems/2e889703-38c9-5feb-96f5-21c81579114a

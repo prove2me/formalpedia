@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_07.Thm_GlobalTheory_Core_SBesFlagTie_unip_pi
 -- name    : GlobalTheory.Core.SBesFlagTie.unip_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:11:32.860915+00:00
 -- url     : https://prove2.me/theorems/a2070d90-d1a8-50be-9f05-58c1b427d593

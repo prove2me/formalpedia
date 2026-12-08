@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b9.Thm_P2M_GlobalTheory_LocMod_BoxModel_isThetaFunO_zero__89b73eb237ae
 -- name    : P2M_GlobalTheory_LocMod_BoxModel_isThetaFunO_zero__89b73eb237ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:21:38.058833+00:00
 -- url     : https://prove2.me/theorems/deb98597-118d-5025-9cdd-f002c81d1e83

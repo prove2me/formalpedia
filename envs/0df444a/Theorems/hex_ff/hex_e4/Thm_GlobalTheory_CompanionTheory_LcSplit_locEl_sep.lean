@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e4.Thm_GlobalTheory_CompanionTheory_LcSplit_locEl_sep
 -- name    : GlobalTheory.CompanionTheory.LcSplit.locEl_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:06:54.265533+00:00
 -- url     : https://prove2.me/theorems/ffe438ec-80eb-5603-869e-08dad433ad3b

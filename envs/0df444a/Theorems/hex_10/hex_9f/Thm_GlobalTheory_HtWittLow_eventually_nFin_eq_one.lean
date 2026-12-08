@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9f.Thm_GlobalTheory_HtWittLow_eventually_nFin_eq_one
 -- name    : GlobalTheory.HtWittLow.eventually_nFin_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:59:01.951574+00:00
 -- url     : https://prove2.me/theorems/109ff872-7e4d-5b9c-90f4-2224b6ec5c7a

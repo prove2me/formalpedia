@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_59.Thm_GlobalTheory_MidUnfold_unip_eq_sup
 -- name    : GlobalTheory.MidUnfold.unip_eq_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:28:52.578056+00:00
 -- url     : https://prove2.me/theorems/5459366d-f3bd-5c04-96a6-8e37a5bfc853

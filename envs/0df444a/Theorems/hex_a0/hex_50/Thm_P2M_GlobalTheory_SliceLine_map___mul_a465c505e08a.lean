@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_50.Thm_P2M_GlobalTheory_SliceLine_map___mul_a465c505e08a
 -- name    : P2M_GlobalTheory_SliceLine_map___mul_a465c505e08a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:28:17.144153+00:00
 -- url     : https://prove2.me/theorems/a0508542-c44c-5d7c-85f2-a4967bd4c427

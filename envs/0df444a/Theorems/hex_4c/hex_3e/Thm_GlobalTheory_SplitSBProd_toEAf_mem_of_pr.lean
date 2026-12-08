@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_3e.Thm_GlobalTheory_SplitSBProd_toEAf_mem_of_pr
 -- name    : GlobalTheory.SplitSBProd.toEAf_mem_of_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:28:47.068095+00:00
 -- url     : https://prove2.me/theorems/4c3e91b9-8875-50c6-aea7-a47d724e40c1

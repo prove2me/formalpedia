@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_17.Thm_P2M_GlobalTheory_SliceLine_symplO_zero_right__a6d5f477a02a
 -- name    : P2M_GlobalTheory_SliceLine_symplO_zero_right__a6d5f477a02a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:29:42.362243+00:00
 -- url     : https://prove2.me/theorems/c5173083-c7d6-5bc5-a073-14494d386c57

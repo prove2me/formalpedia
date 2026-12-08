@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_01.Thm_GlobalTheory_ThreeLayers_null_last
 -- name    : GlobalTheory.ThreeLayers.null_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:02:08.080076+00:00
 -- url     : https://prove2.me/theorems/8c019ad4-8c0a-5fca-ace5-c1453bb0b1dc

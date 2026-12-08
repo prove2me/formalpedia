@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_78.Thm_GlobalTheory_CompanionTheory_EulerV_exists_Kf_lift
 -- name    : GlobalTheory.CompanionTheory.EulerV.exists_Kf_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:14:49.450872+00:00
 -- url     : https://prove2.me/theorems/b378ca5b-e2ff-5aba-9aee-346fd83e0e55

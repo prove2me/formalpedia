@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_49.Thm_GlobalTheory_TrueCx_domPt_lact
 -- name    : GlobalTheory.TrueCx.domPt_lact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:31:55.385097+00:00
 -- url     : https://prove2.me/theorems/f9494ac5-1166-56be-aa33-5f2f5f630ccf

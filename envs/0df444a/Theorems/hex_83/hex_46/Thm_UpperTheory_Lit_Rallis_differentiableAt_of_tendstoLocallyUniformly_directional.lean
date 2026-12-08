@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_46.Thm_UpperTheory_Lit_Rallis_differentiableAt_of_tendstoLocallyUniformly_directional
 -- name    : UpperTheory.Lit.Rallis.differentiableAt_of_tendstoLocallyUniformly_directional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:53:05.593189+00:00
 -- url     : https://prove2.me/theorems/8346a73c-44ba-5a47-93e6-f8e0e657be81

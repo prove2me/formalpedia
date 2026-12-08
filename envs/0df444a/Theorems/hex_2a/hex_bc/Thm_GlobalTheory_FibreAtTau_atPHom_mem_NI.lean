@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_bc.Thm_GlobalTheory_FibreAtTau_atPHom_mem_NI
 -- name    : GlobalTheory.FibreAtTau.atPHom_mem_NI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:45:07.695576+00:00
 -- url     : https://prove2.me/theorems/2abcf2d4-8932-5452-9563-c5d4479676b3

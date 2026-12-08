@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_51.Thm_GlobalTheory_LocOm_LawMul_om_smul
 -- name    : GlobalTheory.LocOm.LawMul.om_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:31:53.030529+00:00
 -- url     : https://prove2.me/theorems/a951c592-da68-52c6-bc40-7747473918b0

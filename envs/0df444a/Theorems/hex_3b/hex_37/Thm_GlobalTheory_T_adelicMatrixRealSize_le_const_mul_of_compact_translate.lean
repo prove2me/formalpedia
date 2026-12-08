@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_37.Thm_GlobalTheory_T_adelicMatrixRealSize_le_const_mul_of_compact_translate
 -- name    : GlobalTheory.T.adelicMatrixRealSize_le_const_mul_of_compact_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:02:25.657097+00:00
 -- url     : https://prove2.me/theorems/3b37459c-1cfa-5e6a-ae40-959ba2c505ac

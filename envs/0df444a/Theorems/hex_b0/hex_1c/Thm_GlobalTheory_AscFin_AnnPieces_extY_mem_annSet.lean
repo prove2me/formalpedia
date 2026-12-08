@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_1c.Thm_GlobalTheory_AscFin_AnnPieces_extY_mem_annSet
 -- name    : GlobalTheory.AscFin.AnnPieces.extY_mem_annSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:59:06.445972+00:00
 -- url     : https://prove2.me/theorems/b01c70e7-438e-5025-ad0f-f797c356bb74

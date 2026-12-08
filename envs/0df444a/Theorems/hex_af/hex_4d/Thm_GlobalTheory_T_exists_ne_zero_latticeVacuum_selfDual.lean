@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4d.Thm_GlobalTheory_T_exists_ne_zero_latticeVacuum_selfDual
 -- name    : GlobalTheory.T.exists_ne_zero_latticeVacuum_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:19:18.814795+00:00
 -- url     : https://prove2.me/theorems/af4dfe00-5acf-5cc4-b2dc-24ffce0086d4

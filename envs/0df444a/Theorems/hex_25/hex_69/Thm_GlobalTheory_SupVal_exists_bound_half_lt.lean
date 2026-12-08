@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_69.Thm_GlobalTheory_SupVal_exists_bound_half_lt
 -- name    : GlobalTheory.SupVal.exists_bound_half_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:06:54.236711+00:00
 -- url     : https://prove2.me/theorems/25696af1-3921-5951-8360-2f8da61e92a1

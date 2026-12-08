@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_72.Thm_GlobalTheory_MiTop_CentralShift_lift_postOn
 -- name    : GlobalTheory.MiTop.CentralShift.lift_postOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:14:15.769654+00:00
 -- url     : https://prove2.me/theorems/8872adb0-6c29-5c3a-869a-59c2bfa85522

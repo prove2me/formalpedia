@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_cb.Thm_GlobalTheory_CompanionTheory_CutOff_lastRowM_map
 -- name    : GlobalTheory.CompanionTheory.CutOff.lastRowM_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:25:40.88308+00:00
 -- url     : https://prove2.me/theorems/e0cbb928-721b-5072-ba2f-11137beb3bc0

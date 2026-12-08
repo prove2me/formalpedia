@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f5.Thm_GlobalTheory_ThK_CuspTransfer_isConstAlong_zero_of_isInd
 -- name    : GlobalTheory.ThK.CuspTransfer.isConstAlong_zero_of_isInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:13:23.086644+00:00
 -- url     : https://prove2.me/theorems/7df569a9-bdaf-5cf6-b196-0e3636bffdca

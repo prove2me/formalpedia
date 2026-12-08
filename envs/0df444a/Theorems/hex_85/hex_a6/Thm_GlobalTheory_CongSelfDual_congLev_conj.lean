@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a6.Thm_GlobalTheory_CongSelfDual_congLev_conj
 -- name    : GlobalTheory.CongSelfDual.congLev_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:11:28.439961+00:00
 -- url     : https://prove2.me/theorems/85a67990-53e7-51a8-9efc-5bd4cf87f206

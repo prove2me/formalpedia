@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c8.Thm_GlobalTheory_FinPl_VacFlat_flat_vac
 -- name    : GlobalTheory.FinPl.VacFlat.flat_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:16:44.876468+00:00
 -- url     : https://prove2.me/theorems/43c86aeb-4503-52d5-bbde-d2137281cfb6

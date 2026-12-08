@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_51.Thm_GlobalTheory_LinBarCoords_det_map_isUnit
 -- name    : GlobalTheory.LinBarCoords.det_map_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:19:53.85566+00:00
 -- url     : https://prove2.me/theorems/ae51babf-0bc8-5236-8b7b-a1c7e27920ae

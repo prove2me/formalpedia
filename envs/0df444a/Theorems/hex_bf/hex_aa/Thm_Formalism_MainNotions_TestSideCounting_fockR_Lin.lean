@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_aa.Thm_Formalism_MainNotions_TestSideCounting_fockR_Lin
 -- name    : Formalism.MainNotions.TestSideCounting.fockR_Lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:50:29.577541+00:00
 -- url     : https://prove2.me/theorems/bfaa7b8e-950c-53e9-99bb-5139ccacf6b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_63.Thm_GlobalTheory_MidUnfold_leviW_apply
 -- name    : GlobalTheory.MidUnfold.leviW_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:29:16.891916+00:00
 -- url     : https://prove2.me/theorems/5063919a-c2da-5968-ae14-59814b82f4c5

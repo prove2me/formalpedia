@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_42.Thm_GlobalTheory_SepPer_KFinPer_isMultMap_bound
 -- name    : GlobalTheory.SepPer.KFinPer.isMultMap_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:24:06.598487+00:00
 -- url     : https://prove2.me/theorems/0c42fd19-2684-5cf5-8512-df3e8ad93526

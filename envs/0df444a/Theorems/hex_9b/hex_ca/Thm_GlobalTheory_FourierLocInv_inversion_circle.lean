@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ca.Thm_GlobalTheory_FourierLocInv_inversion_circle
 -- name    : GlobalTheory.FourierLocInv.inversion_circle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:30:59.575133+00:00
 -- url     : https://prove2.me/theorems/9bca9196-28d1-5ba8-9e96-01368d55d080

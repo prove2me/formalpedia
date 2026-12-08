@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_80.Thm_GlobalTheory_BiTransfer_continuous_inlH
 -- name    : GlobalTheory.BiTransfer.continuous_inlH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:05:10.111945+00:00
 -- url     : https://prove2.me/theorems/b980a943-2e49-54b3-8e87-efb0d1129b6b

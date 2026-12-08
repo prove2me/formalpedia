@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_11.Thm_GlobalTheory_SuperposT_psi_neg_mul
 -- name    : GlobalTheory.SuperposT.psi_neg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:23:07.590789+00:00
 -- url     : https://prove2.me/theorems/1711ba4f-9fe0-5b03-b2aa-6edb56a5332a

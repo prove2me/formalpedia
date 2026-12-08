@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_98.Thm_GlobalTheory_T_standard_character_conductor_almost_all
 -- name    : GlobalTheory.T.standard_character_conductor_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:28:42.453402+00:00
 -- url     : https://prove2.me/theorems/6698b386-4f4f-5b22-b727-103f32fe65a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_6e.Thm_GlobalTheory_T_sum_productWeights_le_of_separated_geometricMean
 -- name    : GlobalTheory.T.sum_productWeights_le_of_separated_geometricMean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:29:43.884036+00:00
 -- url     : https://prove2.me/theorems/b96ec81a-d0f5-5519-986b-ad4642094d28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ed.Thm_GlobalTheory_BumpMix_poinX_coords
 -- name    : GlobalTheory.BumpMix.poinX_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:58:37.349724+00:00
 -- url     : https://prove2.me/theorems/caedac8d-bd40-5c34-9498-86b46ce6490c

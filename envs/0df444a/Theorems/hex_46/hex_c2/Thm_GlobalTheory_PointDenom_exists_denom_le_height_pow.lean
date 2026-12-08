@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c2.Thm_GlobalTheory_PointDenom_exists_denom_le_height_pow
 -- name    : GlobalTheory.PointDenom.exists_denom_le_height_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:11:45.923508+00:00
 -- url     : https://prove2.me/theorems/46c2df6b-64b0-5a07-bde9-1667a58bea77

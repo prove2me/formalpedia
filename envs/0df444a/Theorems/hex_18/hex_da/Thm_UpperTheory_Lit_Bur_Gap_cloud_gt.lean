@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_da.Thm_UpperTheory_Lit_Bur_Gap_cloud_gt
 -- name    : UpperTheory.Lit.Bur.Gap.cloud_gt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:37:34.390518+00:00
 -- url     : https://prove2.me/theorems/18da8532-4e18-5443-b7d3-c106f40c800b

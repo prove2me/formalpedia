@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d1.Thm_GlobalTheory_LocMod_Witness_exists_jac
 -- name    : GlobalTheory.LocMod.Witness.exists_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:26:24.169839+00:00
 -- url     : https://prove2.me/theorems/47d111c0-6975-52fb-a79e-e7ae418603c4

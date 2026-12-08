@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_27.Thm_GlobalTheory_BoxSlice_main
 -- name    : GlobalTheory.BoxSlice.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:57:54.179465+00:00
 -- url     : https://prove2.me/theorems/c027bce6-3bc7-51a7-bc27-b2715add1666

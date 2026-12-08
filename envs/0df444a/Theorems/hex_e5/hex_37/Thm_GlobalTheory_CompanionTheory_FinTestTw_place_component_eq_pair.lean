@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_37.Thm_GlobalTheory_CompanionTheory_FinTestTw_place_component_eq_pair
 -- name    : GlobalTheory.CompanionTheory.FinTestTw.place_component_eq_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:42:53.396468+00:00
 -- url     : https://prove2.me/theorems/e5374db3-0b1c-513e-adcd-0d8effeffd0d

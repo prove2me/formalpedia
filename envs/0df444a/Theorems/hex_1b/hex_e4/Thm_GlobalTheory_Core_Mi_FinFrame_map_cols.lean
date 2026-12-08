@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_e4.Thm_GlobalTheory_Core_Mi_FinFrame_map_cols
 -- name    : GlobalTheory.Core.Mi.FinFrame.map_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:13:20.420324+00:00
 -- url     : https://prove2.me/theorems/1be4b775-e26c-517c-9ea2-399f898a17a8

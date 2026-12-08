@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_30.Thm_GlobalTheory_AscFin_CoreSelfDual_isSelfDualC_comap
 -- name    : GlobalTheory.AscFin.CoreSelfDual.isSelfDualC_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:58:30.693037+00:00
 -- url     : https://prove2.me/theorems/c0301143-edea-52df-89e2-ef44468dddcf

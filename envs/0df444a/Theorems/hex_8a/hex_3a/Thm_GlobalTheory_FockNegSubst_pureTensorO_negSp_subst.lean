@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_3a.Thm_GlobalTheory_FockNegSubst_pureTensorO_negSp_subst
 -- name    : GlobalTheory.FockNegSubst.pureTensorO_negSp_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:12:51.633035+00:00
 -- url     : https://prove2.me/theorems/8a3aae8e-39f3-52b3-955d-8044d0d1764b

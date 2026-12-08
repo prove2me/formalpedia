@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_22.Thm_Formalism_L2_Col_recChain_K_emb
 -- name    : Formalism.L2.Col.recChain_K_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:11:11.057041+00:00
 -- url     : https://prove2.me/theorems/c1221f8f-49dd-5b9b-9cc2-5aac5855b64c

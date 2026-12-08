@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_51.Thm_GlobalTheory_CompanionTheory_FourierN_trace_adj
 -- name    : GlobalTheory.CompanionTheory.FourierN.trace_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:21:05.309023+00:00
 -- url     : https://prove2.me/theorems/f6513f5e-584c-5d3d-bf9d-c3cfecabe932

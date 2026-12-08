@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ef.Thm_GlobalTheory_Core_TieSign_fin_char
 -- name    : GlobalTheory.Core.TieSign.fin_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:30:00.818403+00:00
 -- url     : https://prove2.me/theorems/1defbaa1-2150-56cf-8f48-c3c385436dca

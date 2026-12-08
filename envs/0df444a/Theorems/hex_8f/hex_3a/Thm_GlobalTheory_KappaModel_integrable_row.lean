@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3a.Thm_GlobalTheory_KappaModel_integrable_row
 -- name    : GlobalTheory.KappaModel.integrable_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:18:24.277517+00:00
 -- url     : https://prove2.me/theorems/8f3abd99-95d0-52d5-b09f-6160d6ac5956

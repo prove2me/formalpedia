@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_82.Thm_GlobalTheory_T_modelIdentification_respects_real_and_finite
 -- name    : GlobalTheory.T.modelIdentification_respects_real_and_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:24:36.059487+00:00
 -- url     : https://prove2.me/theorems/5b823244-8c97-5e47-9846-9e123d63ad56

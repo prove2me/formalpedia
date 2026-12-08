@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c6.Thm_GlobalTheory_SWLink_levi_pair
 -- name    : GlobalTheory.SWLink.levi_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:03:20.426217+00:00
 -- url     : https://prove2.me/theorems/cac64437-443f-5bb6-bc16-2d6a4fdc5dc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_06.Thm_GlobalTheory_ChainOnto_RealData_sortedFrame_cart
 -- name    : GlobalTheory.ChainOnto.RealData.sortedFrame_cart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:29:35.063877+00:00
 -- url     : https://prove2.me/theorems/bb0640e5-325d-5891-8ca5-b02ee6d17eae

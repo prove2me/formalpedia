@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_86.Thm_GlobalTheory_T_exists_integralAdele_prescribed_residues_and_conj
 -- name    : GlobalTheory.T.exists_integralAdele_prescribed_residues_and_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:13:35.368681+00:00
 -- url     : https://prove2.me/theorems/c386149b-fb27-5f11-a1d6-b188b5a81611

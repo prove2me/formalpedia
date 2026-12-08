@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_fc.Thm_GlobalTheory_LocMod_LevBack_blkOf_zPos
 -- name    : GlobalTheory.LocMod.LevBack.blkOf_zPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:20:18.11551+00:00
 -- url     : https://prove2.me/theorems/67fc40ac-58fe-5075-814a-dbd2071b9717

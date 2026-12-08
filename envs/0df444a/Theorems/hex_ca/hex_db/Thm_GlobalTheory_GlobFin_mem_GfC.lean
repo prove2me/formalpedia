@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_db.Thm_GlobalTheory_GlobFin_mem_GfC
 -- name    : GlobalTheory.GlobFin.mem_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:34:03.5971+00:00
 -- url     : https://prove2.me/theorems/cadb71ed-e07b-55d1-8ad6-cb7c76d98402

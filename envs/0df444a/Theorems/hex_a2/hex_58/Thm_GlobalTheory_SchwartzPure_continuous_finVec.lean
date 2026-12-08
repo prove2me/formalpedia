@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_58.Thm_GlobalTheory_SchwartzPure_continuous_finVec
 -- name    : GlobalTheory.SchwartzPure.continuous_finVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:03:43.640592+00:00
 -- url     : https://prove2.me/theorems/a25864f8-bab3-50dd-a856-20c7a7d0258f

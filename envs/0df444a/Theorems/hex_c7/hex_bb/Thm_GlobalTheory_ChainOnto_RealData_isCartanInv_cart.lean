@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_bb.Thm_GlobalTheory_ChainOnto_RealData_isCartanInv_cart
 -- name    : GlobalTheory.ChainOnto.RealData.isCartanInv_cart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:30:46.704469+00:00
 -- url     : https://prove2.me/theorems/c7bb1066-bb8f-5c27-b252-afaeb12ab660

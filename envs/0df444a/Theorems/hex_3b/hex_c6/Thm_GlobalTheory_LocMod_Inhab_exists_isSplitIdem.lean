@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c6.Thm_GlobalTheory_LocMod_Inhab_exists_isSplitIdem
 -- name    : GlobalTheory.LocMod.Inhab.exists_isSplitIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:56:38.388552+00:00
 -- url     : https://prove2.me/theorems/3bc6acd2-eb50-5141-86b2-3434b968e4bf

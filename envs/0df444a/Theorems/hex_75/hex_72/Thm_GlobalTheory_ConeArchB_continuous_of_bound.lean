@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_72.Thm_GlobalTheory_ConeArchB_continuous_of_bound
 -- name    : GlobalTheory.ConeArchB.continuous_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:28:02.038898+00:00
 -- url     : https://prove2.me/theorems/7572a70b-c47e-5969-9655-3e756b3bbad4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d5.Thm_GlobalTheory_T_poincareSeries_compactSupport_thetaLaw
 -- name    : GlobalTheory.T.poincareSeries_compactSupport_thetaLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:10:56.58574+00:00
 -- url     : https://prove2.me/theorems/78d5c212-2308-5417-9583-5ffc7bb6f07f

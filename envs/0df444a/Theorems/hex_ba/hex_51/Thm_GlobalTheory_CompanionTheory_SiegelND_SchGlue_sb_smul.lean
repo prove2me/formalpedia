@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_51.Thm_GlobalTheory_CompanionTheory_SiegelND_SchGlue_sb_smul
 -- name    : GlobalTheory.CompanionTheory.SiegelND.SchGlue.sb_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:33:27.33873+00:00
 -- url     : https://prove2.me/theorems/ba51c73f-7430-58cb-b197-80a4f495bdff

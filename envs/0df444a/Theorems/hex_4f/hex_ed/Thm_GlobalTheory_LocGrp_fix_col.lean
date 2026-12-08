@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ed.Thm_GlobalTheory_LocGrp_fix_col
 -- name    : GlobalTheory.LocGrp.fix_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:53:54.832022+00:00
 -- url     : https://prove2.me/theorems/4fed0048-6e91-5817-b814-74ad3d99d4d8

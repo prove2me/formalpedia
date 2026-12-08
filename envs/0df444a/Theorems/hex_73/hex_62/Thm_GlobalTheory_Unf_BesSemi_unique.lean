@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_62.Thm_GlobalTheory_Unf_BesSemi_unique
 -- name    : GlobalTheory.Unf.BesSemi.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:22:56.552629+00:00
 -- url     : https://prove2.me/theorems/7362acb7-9611-52a0-9c9f-62f4a5d28425

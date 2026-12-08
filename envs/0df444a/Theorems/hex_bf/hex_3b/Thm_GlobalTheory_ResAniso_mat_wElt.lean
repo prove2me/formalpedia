@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_3b.Thm_GlobalTheory_ResAniso_mat_wElt
 -- name    : GlobalTheory.ResAniso.mat_wElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:25:44.688972+00:00
 -- url     : https://prove2.me/theorems/bf3ba554-08b4-537a-be1e-b4c434488d0f

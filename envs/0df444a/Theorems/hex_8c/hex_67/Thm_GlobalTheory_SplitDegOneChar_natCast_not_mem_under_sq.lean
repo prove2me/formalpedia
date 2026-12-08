@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_67.Thm_GlobalTheory_SplitDegOneChar_natCast_not_mem_under_sq
 -- name    : GlobalTheory.SplitDegOneChar.natCast_not_mem_under_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:19:10.684283+00:00
 -- url     : https://prove2.me/theorems/8c67af34-c1a6-5982-b2c4-dc69e9da389b

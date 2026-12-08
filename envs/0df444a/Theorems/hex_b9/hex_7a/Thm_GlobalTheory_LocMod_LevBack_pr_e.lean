@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_7a.Thm_GlobalTheory_LocMod_LevBack_pr_e
 -- name    : GlobalTheory.LocMod.LevBack.pr_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:19:24.397746+00:00
 -- url     : https://prove2.me/theorems/b97afc03-4829-5f1d-9d92-cff2fc1749a0

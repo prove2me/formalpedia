@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_db.Thm_GlobalTheory_NegWeil_det_mul_conj
 -- name    : GlobalTheory.NegWeil.det_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:19:06.040929+00:00
 -- url     : https://prove2.me/theorems/9adbad3d-6f56-532a-a4f8-cca39015838d

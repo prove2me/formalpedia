@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_2c.Thm_GlobalTheory_WeylFourier_ft_schr
 -- name    : GlobalTheory.WeylFourier.ft_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:55:06.6415+00:00
 -- url     : https://prove2.me/theorems/da2cfdef-0ef5-5051-932f-02f7c73b9c0c

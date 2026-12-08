@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e6.Thm_GlobalTheory_T_fourierPairing_pairCharIndicator_dualLatticeIndicator_zero
 -- name    : GlobalTheory.T.fourierPairing_pairCharIndicator_dualLatticeIndicator_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:12:45.704483+00:00
 -- url     : https://prove2.me/theorems/2ce63e01-731d-5f17-9632-78cecb301100

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_4a.Thm_GlobalTheory_FlatCM_TorsGen_exists_linear_pow_eq
 -- name    : GlobalTheory.FlatCM.TorsGen.exists_linear_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:04:13.472919+00:00
 -- url     : https://prove2.me/theorems/634acefc-cdd7-5159-88d5-b0ca7ea0c1cf

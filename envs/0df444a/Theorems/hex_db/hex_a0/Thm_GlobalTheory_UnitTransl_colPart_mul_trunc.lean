@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a0.Thm_GlobalTheory_UnitTransl_colPart_mul_trunc
 -- name    : GlobalTheory.UnitTransl.colPart_mul_trunc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:09:20.54112+00:00
 -- url     : https://prove2.me/theorems/dba02039-1411-54b6-8e7d-976f5378d238

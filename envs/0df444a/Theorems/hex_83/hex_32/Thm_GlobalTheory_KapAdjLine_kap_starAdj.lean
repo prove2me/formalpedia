@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_32.Thm_GlobalTheory_KapAdjLine_kap_starAdj
 -- name    : GlobalTheory.KapAdjLine.kap_starAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:55:48.380099+00:00
 -- url     : https://prove2.me/theorems/8332e6bb-1383-5cd6-9eb1-faac20dfee09

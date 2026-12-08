@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f8.Thm_GlobalTheory_T_mem_latticeCompletionAtPlaces_of_finPart_mem_hatLattice
 -- name    : GlobalTheory.T.mem_latticeCompletionAtPlaces_of_finPart_mem_hatLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:46:41.298123+00:00
 -- url     : https://prove2.me/theorems/fef8e501-4aaa-5252-9677-342bcca1046e

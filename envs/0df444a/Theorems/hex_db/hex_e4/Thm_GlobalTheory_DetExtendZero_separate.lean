@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e4.Thm_GlobalTheory_DetExtendZero_separate
 -- name    : GlobalTheory.DetExtendZero.separate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:30:36.075358+00:00
 -- url     : https://prove2.me/theorems/dbe44566-9b46-5b5b-bcc6-6a2ac59fa463

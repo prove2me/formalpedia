@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_7a.Thm_GlobalTheory_Unf_LastSteps_lastLaw
 -- name    : GlobalTheory.Unf.LastSteps.lastLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:11:37.953477+00:00
 -- url     : https://prove2.me/theorems/697a0a9d-016d-5b4a-9eed-d8c08e2c9f5d

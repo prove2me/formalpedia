@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_35.Thm_GlobalTheory_LatSandwich_orthogonalSumAuxiliaryVectors_projection_mem_lattice
 -- name    : GlobalTheory.LatSandwich.orthogonalSumAuxiliaryVectors_projection_mem_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:04:15.31656+00:00
 -- url     : https://prove2.me/theorems/7735c8df-4e67-5a9d-be59-a862867cb0f0

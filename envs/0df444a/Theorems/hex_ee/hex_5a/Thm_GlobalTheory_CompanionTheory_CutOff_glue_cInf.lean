@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_5a.Thm_GlobalTheory_CompanionTheory_CutOff_glue_cInf
 -- name    : GlobalTheory.CompanionTheory.CutOff.glue_cInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:25:31.561854+00:00
 -- url     : https://prove2.me/theorems/ee5aa548-2523-5693-b874-c5c20e12a229

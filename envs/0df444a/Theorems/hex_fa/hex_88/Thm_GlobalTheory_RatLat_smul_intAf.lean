@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_88.Thm_GlobalTheory_RatLat_smul_intAf
 -- name    : GlobalTheory.RatLat.smul_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:56:44.316688+00:00
 -- url     : https://prove2.me/theorems/fa882869-55e1-50f7-8fa7-c505900f2a46

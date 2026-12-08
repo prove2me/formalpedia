@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_0e.Thm_GlobalTheory_AdSpan_ReVec_L_theta
 -- name    : GlobalTheory.AdSpan.ReVec.L_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:13:42.624338+00:00
 -- url     : https://prove2.me/theorems/b10e3823-e52e-5081-9451-1c4e7ebbec07

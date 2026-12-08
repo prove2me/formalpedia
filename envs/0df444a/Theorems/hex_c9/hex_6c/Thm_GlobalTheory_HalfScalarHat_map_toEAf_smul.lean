@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_6c.Thm_GlobalTheory_HalfScalarHat_map_toEAf_smul
 -- name    : GlobalTheory.HalfScalarHat.map_toEAf_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:02:14.854154+00:00
 -- url     : https://prove2.me/theorems/c96cb80d-d5f0-5a20-a747-8ca77936d71f

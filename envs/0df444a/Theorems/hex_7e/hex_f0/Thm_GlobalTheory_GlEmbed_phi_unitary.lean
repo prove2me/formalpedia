@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f0.Thm_GlobalTheory_GlEmbed_phi_unitary
 -- name    : GlobalTheory.GlEmbed.phi_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:00:30.581756+00:00
 -- url     : https://prove2.me/theorems/7ef0fbb1-77c7-5343-9e9e-40cc763ad1d0

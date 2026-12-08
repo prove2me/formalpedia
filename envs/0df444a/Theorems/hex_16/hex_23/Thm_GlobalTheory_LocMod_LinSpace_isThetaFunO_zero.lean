@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_23.Thm_GlobalTheory_LocMod_LinSpace_isThetaFunO_zero
 -- name    : GlobalTheory.LocMod.LinSpace.isThetaFunO_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:19:09.540635+00:00
 -- url     : https://prove2.me/theorems/16233953-42fb-54dc-85fd-ea28e8334bf2

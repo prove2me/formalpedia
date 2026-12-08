@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f7.Thm_P2M_GlobalTheory_LocMod_BoxModel_incA_mul___112ab315192d
 -- name    : P2M_GlobalTheory_LocMod_BoxModel_incA_mul___112ab315192d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:25:11.987751+00:00
 -- url     : https://prove2.me/theorems/60f75a16-28e5-5e57-8868-d1142883fced

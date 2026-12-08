@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_2d.Thm_GlobalTheory_T_one_le_norm_rational_translate
 -- name    : GlobalTheory.T.one_le_norm_rational_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:33:23.363628+00:00
 -- url     : https://prove2.me/theorems/152d9ec2-8cf1-5397-89b4-51aa7c8491b4

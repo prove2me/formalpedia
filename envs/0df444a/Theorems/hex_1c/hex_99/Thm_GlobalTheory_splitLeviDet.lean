@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_99.Thm_GlobalTheory_splitLeviDet
 -- name    : GlobalTheory.splitLeviDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:15:54.740721+00:00
 -- url     : https://prove2.me/theorems/1c99a6e5-d9f9-5b06-9287-db16071abaca

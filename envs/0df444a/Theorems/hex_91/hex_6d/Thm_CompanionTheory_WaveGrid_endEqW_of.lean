@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_6d.Thm_CompanionTheory_WaveGrid_endEqW_of
 -- name    : CompanionTheory.WaveGrid.endEqW_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:11:18.972642+00:00
 -- url     : https://prove2.me/theorems/916d8adc-e8fb-5a92-a207-04d63d11c6c2

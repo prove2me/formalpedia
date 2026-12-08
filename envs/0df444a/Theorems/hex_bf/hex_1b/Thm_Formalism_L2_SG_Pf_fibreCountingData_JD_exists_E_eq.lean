@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1b.Thm_Formalism_L2_SG_Pf_fibreCountingData_JD_exists_E_eq
 -- name    : Formalism.L2.SG.Pf.fibreCountingData.JD.exists_E_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:36:09.155072+00:00
 -- url     : https://prove2.me/theorems/bf1bc9cf-516f-5c91-8f07-37fbbcf6981f

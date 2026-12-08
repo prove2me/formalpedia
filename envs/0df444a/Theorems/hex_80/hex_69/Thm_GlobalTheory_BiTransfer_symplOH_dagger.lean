@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_69.Thm_GlobalTheory_BiTransfer_symplOH_dagger
 -- name    : GlobalTheory.BiTransfer.symplOH_dagger
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:03:59.922513+00:00
 -- url     : https://prove2.me/theorems/8069c880-aefd-5f7c-8282-b7583c0e1806

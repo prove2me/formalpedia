@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_11.Thm_GlobalTheory_T_gridDepth_pays_every_loss
 -- name    : GlobalTheory.T.gridDepth_pays_every_loss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:26:53.997502+00:00
 -- url     : https://prove2.me/theorems/7711c80a-79c6-52c4-aa75-16d947eb17e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_85.Thm_GlobalTheory_CompanionTheory_WhitFree_Coefs_sfinite_herm
 -- name    : GlobalTheory.CompanionTheory.WhitFree.Coefs.sfinite_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:32:25.425008+00:00
 -- url     : https://prove2.me/theorems/fb85e1e9-a7a2-5d01-8c27-af7cd5b046cb

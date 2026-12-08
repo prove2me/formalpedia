@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_4c.Thm_GlobalTheory_HalfScalarHat_toEAf_pair
 -- name    : GlobalTheory.HalfScalarHat.toEAf_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:02:39.067838+00:00
 -- url     : https://prove2.me/theorems/b24cdadc-6074-5a92-b393-96be75219568

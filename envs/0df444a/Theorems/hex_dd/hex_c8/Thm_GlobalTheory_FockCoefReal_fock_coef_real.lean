@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c8.Thm_GlobalTheory_FockCoefReal_fock_coef_real
 -- name    : GlobalTheory.FockCoefReal.fock_coef_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:28:12.270641+00:00
 -- url     : https://prove2.me/theorems/ddc8da43-18bc-5f6e-8c78-98a8a8e2baff

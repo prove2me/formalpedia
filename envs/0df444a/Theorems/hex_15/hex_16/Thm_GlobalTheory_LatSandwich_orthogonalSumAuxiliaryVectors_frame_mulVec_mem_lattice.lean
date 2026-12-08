@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_16.Thm_GlobalTheory_LatSandwich_orthogonalSumAuxiliaryVectors_frame_mulVec_mem_lattice
 -- name    : GlobalTheory.LatSandwich.orthogonalSumAuxiliaryVectors_frame_mulVec_mem_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:58:43.658203+00:00
 -- url     : https://prove2.me/theorems/15165282-4570-5b81-8b59-9b18e447cc8f

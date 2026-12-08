@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_1e.Thm_GlobalTheory_T_localIntegers_tensor_coords_prime_to_discriminant
 -- name    : GlobalTheory.T.localIntegers_tensor_coords_prime_to_discriminant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:43:28.010158+00:00
 -- url     : https://prove2.me/theorems/a11e3aee-d585-5253-b734-3d09ee413670

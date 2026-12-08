@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_eb.Thm_GlobalTheory_ConstStageFlag_constTerm_stage
 -- name    : GlobalTheory.ConstStageFlag.constTerm_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:33:26.194881+00:00
 -- url     : https://prove2.me/theorems/2bebfd3b-c44b-51ea-b62d-2c29f8e941f6

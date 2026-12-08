@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d3.Thm_GlobalTheory_ThK_DescB_GenGrowth_one_mem_kInf
 -- name    : GlobalTheory.ThK.DescB.GenGrowth.one_mem_kInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:31:18.855204+00:00
 -- url     : https://prove2.me/theorems/a1d370c7-5fca-501b-8137-3783a5072f28

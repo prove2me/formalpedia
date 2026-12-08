@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_1d.Thm_GlobalTheory_AdjLatO_genT_mem_of_mem_span
 -- name    : GlobalTheory.AdjLatO.genT_mem_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:58:21.412576+00:00
 -- url     : https://prove2.me/theorems/0d1d5ce3-23c8-5f3b-865f-4e4de5d15d6b

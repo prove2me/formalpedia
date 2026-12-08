@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0c.Thm_GlobalTheory_Core_Rk_SW_Model_nsAt_one
 -- name    : GlobalTheory.Core.Rk.SW.Model.nsAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:33:32.974624+00:00
 -- url     : https://prove2.me/theorems/040c5f95-1d42-568e-9ac1-a219467e02d2

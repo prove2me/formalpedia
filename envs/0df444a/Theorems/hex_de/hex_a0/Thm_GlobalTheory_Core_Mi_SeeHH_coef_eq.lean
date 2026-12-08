@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a0.Thm_GlobalTheory_Core_Mi_SeeHH_coef_eq
 -- name    : GlobalTheory.Core.Mi.SeeHH.coef_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:48:47.812803+00:00
 -- url     : https://prove2.me/theorems/dea0944e-7955-5ea5-97cf-1318358c0f7d

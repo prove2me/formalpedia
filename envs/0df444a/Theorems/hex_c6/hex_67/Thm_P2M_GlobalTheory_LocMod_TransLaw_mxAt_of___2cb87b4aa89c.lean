@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_67.Thm_P2M_GlobalTheory_LocMod_TransLaw_mxAt_of___2cb87b4aa89c
 -- name    : P2M_GlobalTheory_LocMod_TransLaw_mxAt_of___2cb87b4aa89c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:53:43.597336+00:00
 -- url     : https://prove2.me/theorems/c667d4b0-e949-508e-88a6-355d66aceb1c

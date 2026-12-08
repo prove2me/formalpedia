@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a4.Thm_GlobalTheory_CompanionTheory_SuppFinTw_exists_cover
 -- name    : GlobalTheory.CompanionTheory.SuppFinTw.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:40:43.24548+00:00
 -- url     : https://prove2.me/theorems/62a45379-6683-5854-b487-d855afb38872

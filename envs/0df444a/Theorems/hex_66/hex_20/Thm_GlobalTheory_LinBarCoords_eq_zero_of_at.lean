@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_20.Thm_GlobalTheory_LinBarCoords_eq_zero_of_at
 -- name    : GlobalTheory.LinBarCoords.eq_zero_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:19:47.580175+00:00
 -- url     : https://prove2.me/theorems/6620775c-dc73-53a3-a119-58b58c16e245

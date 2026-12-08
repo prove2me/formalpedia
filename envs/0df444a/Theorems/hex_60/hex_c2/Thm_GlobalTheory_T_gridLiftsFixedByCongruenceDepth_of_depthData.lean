@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c2.Thm_GlobalTheory_T_gridLiftsFixedByCongruenceDepth_of_depthData
 -- name    : GlobalTheory.T.gridLiftsFixedByCongruenceDepth_of_depthData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:17:39.415825+00:00
 -- url     : https://prove2.me/theorems/60c27439-35c7-54c1-8962-2d1f89de7705

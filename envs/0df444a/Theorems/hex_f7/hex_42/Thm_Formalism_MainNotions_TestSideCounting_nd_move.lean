@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_42.Thm_Formalism_MainNotions_TestSideCounting_nd_move
 -- name    : Formalism.MainNotions.TestSideCounting.nd_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:17:38.795846+00:00
 -- url     : https://prove2.me/theorems/f7421ec1-dc41-523b-bc51-ef09d7b1a648

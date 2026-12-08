@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_44.Thm_GlobalTheory_EmbHeight_exists_heightGL_aff_le
 -- name    : GlobalTheory.EmbHeight.exists_heightGL_aff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:56:19.695816+00:00
 -- url     : https://prove2.me/theorems/f0443b56-40fb-57bb-9ebe-2b8ebe462506

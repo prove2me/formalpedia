@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_60.Thm_GlobalTheory_SchwartzCoord_injective_realCoord
 -- name    : GlobalTheory.SchwartzCoord.injective_realCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:31:13.193587+00:00
 -- url     : https://prove2.me/theorems/b3606db8-7908-53dc-b010-ac9e52597af3

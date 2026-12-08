@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_18.Thm_GlobalTheory_ThK_DescB_GenGrowth_gram_rel
 -- name    : GlobalTheory.ThK.DescB.GenGrowth.gram_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:30:01.123304+00:00
 -- url     : https://prove2.me/theorems/c6186396-3298-5870-87f1-c2bbea08a245

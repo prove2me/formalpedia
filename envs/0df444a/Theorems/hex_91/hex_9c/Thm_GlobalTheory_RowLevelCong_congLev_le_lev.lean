@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_9c.Thm_GlobalTheory_RowLevelCong_congLev_le_lev
 -- name    : GlobalTheory.RowLevelCong.congLev_le_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:40:43.2897+00:00
 -- url     : https://prove2.me/theorems/919c6bba-35a4-5277-9399-b80b79844d76

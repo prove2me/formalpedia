@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a5.Thm_GlobalTheory_NegWeil_chi_det
 -- name    : GlobalTheory.NegWeil.chi_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:19:55.63625+00:00
 -- url     : https://prove2.me/theorems/54a52566-7eb1-5f71-9e41-b545de59dc59

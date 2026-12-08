@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_db.Thm_GlobalTheory_Unf_MajInt_infPart_incInf
 -- name    : GlobalTheory.Unf.MajInt.infPart_incInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:02:12.326477+00:00
 -- url     : https://prove2.me/theorems/c9db6a3d-6d0b-5b35-93a5-b7b4dfc8099f

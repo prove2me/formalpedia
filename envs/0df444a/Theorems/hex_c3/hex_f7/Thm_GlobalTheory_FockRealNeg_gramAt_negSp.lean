@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f7.Thm_GlobalTheory_FockRealNeg_gramAt_negSp
 -- name    : GlobalTheory.FockRealNeg.gramAt_negSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:03:20.304983+00:00
 -- url     : https://prove2.me/theorems/c3f76e4d-4879-5ae9-9fe6-9619a462c3e7

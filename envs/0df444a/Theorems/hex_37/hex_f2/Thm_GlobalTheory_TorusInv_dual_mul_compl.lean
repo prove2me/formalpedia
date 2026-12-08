@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f2.Thm_GlobalTheory_TorusInv_dual_mul_compl
 -- name    : GlobalTheory.TorusInv.dual_mul_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:01:28.555964+00:00
 -- url     : https://prove2.me/theorems/37f2c2f7-224f-5a62-8f35-a0db333c463d

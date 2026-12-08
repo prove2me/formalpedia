@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6a.Thm_GlobalTheory_LatSandwich_rat_mul_tmul_mul
 -- name    : GlobalTheory.LatSandwich.rat_mul_tmul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:59:03.214564+00:00
 -- url     : https://prove2.me/theorems/3b6a2d77-65d3-587f-b0af-a26dc9d39e5d

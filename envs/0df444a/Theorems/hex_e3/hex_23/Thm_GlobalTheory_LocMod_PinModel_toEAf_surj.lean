@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_23.Thm_GlobalTheory_LocMod_PinModel_toEAf_surj
 -- name    : GlobalTheory.LocMod.PinModel.toEAf_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:27:52.86367+00:00
 -- url     : https://prove2.me/theorems/e323bf40-69a0-5580-a562-8f5962e8ef44

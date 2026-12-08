@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_7c.Thm_GlobalTheory_LatPairInt_term_eq
 -- name    : GlobalTheory.LatPairInt.term_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:00:11.363581+00:00
 -- url     : https://prove2.me/theorems/427cb6c2-d78a-5985-93c5-9b6992ee9005

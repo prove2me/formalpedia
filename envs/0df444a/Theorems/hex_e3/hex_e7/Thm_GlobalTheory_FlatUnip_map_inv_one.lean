@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e7.Thm_GlobalTheory_FlatUnip_map_inv_one
 -- name    : GlobalTheory.FlatUnip.map_inv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:30:10.776333+00:00
 -- url     : https://prove2.me/theorems/e3e7a4f6-0e4a-5815-aa57-2e18349640e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_8a.Thm_GlobalTheory_T_exists_transvection_fixing_isotropic_last_sum
 -- name    : GlobalTheory.T.exists_transvection_fixing_isotropic_last_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:29:22.16395+00:00
 -- url     : https://prove2.me/theorems/6d8ac9fb-ad26-5838-be29-a10bedef0b3c

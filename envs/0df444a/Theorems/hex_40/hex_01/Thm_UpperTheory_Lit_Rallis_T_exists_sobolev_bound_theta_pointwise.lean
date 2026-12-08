@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_01.Thm_UpperTheory_Lit_Rallis_T_exists_sobolev_bound_theta_pointwise
 -- name    : UpperTheory.Lit.Rallis.T.exists_sobolev_bound_theta_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:51:53.849725+00:00
 -- url     : https://prove2.me/theorems/4001d7bf-8681-584a-8b99-c093656b6884

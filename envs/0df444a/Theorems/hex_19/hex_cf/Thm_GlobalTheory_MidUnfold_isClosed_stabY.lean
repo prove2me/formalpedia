@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_cf.Thm_GlobalTheory_MidUnfold_isClosed_stabY
 -- name    : GlobalTheory.MidUnfold.isClosed_stabY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:27:55.382579+00:00
 -- url     : https://prove2.me/theorems/19cf8086-9db0-5197-934b-719b45e0e938

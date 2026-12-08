@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_83.Thm_GlobalTheory_MidUnfold_leviW_rat_iff
 -- name    : GlobalTheory.MidUnfold.leviW_rat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:27:57.151508+00:00
 -- url     : https://prove2.me/theorems/1083e4ab-e39f-5d96-81bc-173e6a853729

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_85.Thm_GlobalTheory_HaarFinVol_isHaarMeasure_nuGL
 -- name    : GlobalTheory.HaarFinVol.isHaarMeasure_nuGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T20:54:17.512196+00:00
 -- url     : https://prove2.me/theorems/d0852cfb-8e86-5e84-aa30-9d28104044ad

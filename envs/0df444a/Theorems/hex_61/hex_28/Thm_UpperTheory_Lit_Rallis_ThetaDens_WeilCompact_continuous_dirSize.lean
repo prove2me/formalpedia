@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_28.Thm_UpperTheory_Lit_Rallis_ThetaDens_WeilCompact_continuous_dirSize
 -- name    : UpperTheory.Lit.Rallis.ThetaDens.WeilCompact.continuous_dirSize
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:51:42.271903+00:00
 -- url     : https://prove2.me/theorems/6128572b-b475-5d82-a09d-9b04e0167591

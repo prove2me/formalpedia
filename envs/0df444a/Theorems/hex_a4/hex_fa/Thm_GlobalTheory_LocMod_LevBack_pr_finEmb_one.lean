@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_fa.Thm_GlobalTheory_LocMod_LevBack_pr_finEmb_one
 -- name    : GlobalTheory.LocMod.LevBack.pr_finEmb_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:20:04.162078+00:00
 -- url     : https://prove2.me/theorems/a4fa7da7-1e67-5d00-af27-438049565f2c

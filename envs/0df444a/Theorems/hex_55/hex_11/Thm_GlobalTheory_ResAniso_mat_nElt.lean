@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_11.Thm_GlobalTheory_ResAniso_mat_nElt
 -- name    : GlobalTheory.ResAniso.mat_nElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:27:20.69534+00:00
 -- url     : https://prove2.me/theorems/5511b29a-c339-5a04-a4cc-5bc4aacd8040

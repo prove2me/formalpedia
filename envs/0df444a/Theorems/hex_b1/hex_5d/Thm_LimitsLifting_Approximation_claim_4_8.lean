@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_5d.Thm_LimitsLifting_Approximation_claim_4_8
 -- name    : LimitsLifting.Approximation.claim_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:38:57.650339+00:00
 -- url     : https://prove2.me/theorems/b15db6e7-00d1-4f17-ba66-b341f15fc9dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_76.Thm_GlobalTheory_CompanionTheory_WSum_tempered_trace
 -- name    : GlobalTheory.CompanionTheory.WSum.tempered_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:17:31.144485+00:00
 -- url     : https://prove2.me/theorems/b176d2c7-b6a2-5070-ba02-0609c06f8b4c

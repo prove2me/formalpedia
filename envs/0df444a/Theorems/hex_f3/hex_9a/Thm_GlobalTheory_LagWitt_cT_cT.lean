@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9a.Thm_GlobalTheory_LagWitt_cT_cT
 -- name    : GlobalTheory.LagWitt.cT_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:06:25.090196+00:00
 -- url     : https://prove2.me/theorems/f39a0748-66a0-5de3-bef1-35f925294056

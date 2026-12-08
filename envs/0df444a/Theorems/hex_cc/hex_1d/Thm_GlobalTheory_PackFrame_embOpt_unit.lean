@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_1d.Thm_GlobalTheory_PackFrame_embOpt_unit
 -- name    : GlobalTheory.PackFrame.embOpt_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:46:26.560805+00:00
 -- url     : https://prove2.me/theorems/cc1d8bb5-96e3-5a56-8e90-7c90187a2eb9

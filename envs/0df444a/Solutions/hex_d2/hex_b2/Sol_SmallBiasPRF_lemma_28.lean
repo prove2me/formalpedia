@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SmallBiasPRF.lemma_28
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-12-07T22:38:05.992693+00:00
 -- url     : https://prove2.me/submissions/4d579097-56c0-4646-ae69-9ad008e03c9a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_56.hex_21.Def_SmallBiasPRF_HasMinRelDist

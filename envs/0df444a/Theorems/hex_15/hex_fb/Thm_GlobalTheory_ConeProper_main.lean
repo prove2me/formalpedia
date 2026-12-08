@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_fb.Thm_GlobalTheory_ConeProper_main
 -- name    : GlobalTheory.ConeProper.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:53:38.44325+00:00
 -- url     : https://prove2.me/theorems/15fb6a4b-ad8f-52f4-89be-3837ebd7156b

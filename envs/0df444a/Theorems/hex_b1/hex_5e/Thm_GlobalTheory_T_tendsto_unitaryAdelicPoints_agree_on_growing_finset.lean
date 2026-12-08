@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_5e.Thm_GlobalTheory_T_tendsto_unitaryAdelicPoints_agree_on_growing_finset
 -- name    : GlobalTheory.T.tendsto_unitaryAdelicPoints_agree_on_growing_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:19:00.229363+00:00
 -- url     : https://prove2.me/theorems/b15efede-415f-5cbb-a169-86bce4f436b3

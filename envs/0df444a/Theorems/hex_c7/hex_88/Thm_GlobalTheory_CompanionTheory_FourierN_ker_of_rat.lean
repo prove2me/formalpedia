@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_88.Thm_GlobalTheory_CompanionTheory_FourierN_ker_of_rat
 -- name    : GlobalTheory.CompanionTheory.FourierN.ker_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:23:41.685581+00:00
 -- url     : https://prove2.me/theorems/c78854e6-9ae6-5a04-82b3-b834d5e159a5

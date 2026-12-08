@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f7.Thm_GlobalTheory_FlatTransLaw_col_coord_ne
 -- name    : GlobalTheory.FlatTransLaw.col_coord_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:58:12.680732+00:00
 -- url     : https://prove2.me/theorems/30f7fece-92a8-5cd6-a296-f9af481c0660

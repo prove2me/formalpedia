@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_9d.Thm_GlobalTheory_BiTransfer_dagger_rat
 -- name    : GlobalTheory.BiTransfer.dagger_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:05:21.052482+00:00
 -- url     : https://prove2.me/theorems/fb9d4e20-b912-5cc6-9480-6f78a58e44e6

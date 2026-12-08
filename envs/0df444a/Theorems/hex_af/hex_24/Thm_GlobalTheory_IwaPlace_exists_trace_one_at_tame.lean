@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_24.Thm_GlobalTheory_IwaPlace_exists_trace_one_at_tame
 -- name    : GlobalTheory.IwaPlace.exists_trace_one_at_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:27:20.165038+00:00
 -- url     : https://prove2.me/theorems/af245035-dc9c-5de1-bd7d-0e92d322ef1e

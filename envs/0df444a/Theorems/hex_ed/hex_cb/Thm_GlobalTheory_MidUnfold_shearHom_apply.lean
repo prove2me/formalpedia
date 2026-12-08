@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_cb.Thm_GlobalTheory_MidUnfold_shearHom_apply
 -- name    : GlobalTheory.MidUnfold.shearHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:30:01.37114+00:00
 -- url     : https://prove2.me/theorems/edcb4bf7-9f99-5886-af76-7191c1300c26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_32.Thm_GlobalTheory_T_heisenbergOperator_disjointSupport_smul_add
 -- name    : GlobalTheory.T.heisenbergOperator_disjointSupport_smul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:26:10.578451+00:00
 -- url     : https://prove2.me/theorems/5e3251a6-a69d-5232-953c-064126b8f9d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_85.Thm_GlobalTheory_LiftFrameMod_isUnit_mix
 -- name    : GlobalTheory.LiftFrameMod.isUnit_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:40:02.844983+00:00
 -- url     : https://prove2.me/theorems/9b85b69b-b83e-51e7-b6b1-2e45b75716e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c5.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_LatCmp_half_trace_tmul
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.LatCmp.half_trace_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:29:07.072602+00:00
 -- url     : https://prove2.me/theorems/c9c5c3a9-1be8-5b29-aaf7-23423529e469

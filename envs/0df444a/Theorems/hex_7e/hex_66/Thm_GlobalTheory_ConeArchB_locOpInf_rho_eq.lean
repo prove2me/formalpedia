@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_66.Thm_GlobalTheory_ConeArchB_locOpInf_rho_eq
 -- name    : GlobalTheory.ConeArchB.locOpInf_rho_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:28:28.324479+00:00
 -- url     : https://prove2.me/theorems/7e663e9f-3804-597e-bc1e-c99cddae180c

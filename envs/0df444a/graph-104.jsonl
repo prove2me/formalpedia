@@ -55014,7 +55014,7 @@
 {"parent": "GlobalTheory.T.nonempty_levelQuot_of_level_dvd", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_NonemptyLevelQuot", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonempty_levelQuot_of_level_dvd", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonempty_levelQuot_of_level_dvd", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.nonempty_levelQuot_of_level_dvd", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.T.nonempty_levelQuot_of_level_dvd", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Cnt.densVal_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DensProdValOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Cnt.densVal_of", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Cnt.densVal_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CountingFormula_ResCharLeAbsNorm", "via": ["solution", "statement"]}
@@ -94275,13 +94275,13 @@
 {"parent": "GlobalTheory.PeriodFormCompare.main", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_BetaAtClosedPoint", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PeriodFormCompare.main", "child": "Formalism_LocalToGlobal_ProjectiveLattices_BetaAtSymm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PeriodFormCompare.main", "child": "GlobalTheory.PsiCoordLocal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.T.model_dominated_of_map_to_baseModel", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.model_dominated_of_map_to_baseModel", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.model_dominated_of_map_to_baseModel", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_AuxiliaryInertOddPrime", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.model_dominated_of_map_to_baseModel", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.model_dominated_of_map_to_baseModel", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.model_dominated_of_map_to_baseModel", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Splits", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.model_dominated_of_map_to_baseModel", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.model_dominated_of_map_to_baseModel", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.model_dominated_of_map_to_baseModel", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.model_dominated_of_map_to_baseModel", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.model_dominated_of_map_to_baseModel", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.model_dominated_of_map_to_baseModel", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.model_dominated_of_map_to_baseModel", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModelDominatedOfMapToBaseModelStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.model_dominated_of_map_to_baseModel", "child": "Development_AbelianVarietyTheory_Statements_HeckeInFamilies_GenericMemChart", "via": ["solution", "statement"]}

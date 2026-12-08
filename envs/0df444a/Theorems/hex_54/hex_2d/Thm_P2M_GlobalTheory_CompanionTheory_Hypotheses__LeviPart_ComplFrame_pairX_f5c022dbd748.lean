@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_2d.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_ComplFrame_pairX_f5c022dbd748
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_ComplFrame_pairX_f5c022dbd748
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:13:14.532121+00:00
 -- url     : https://prove2.me/theorems/542de1a2-950f-52c1-b24e-cdb1da5d535f

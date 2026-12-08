@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_14.Thm_GlobalTheory_SWLagSame_gram_det_unit
 -- name    : GlobalTheory.SWLagSame.gram_det_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:11:32.742356+00:00
 -- url     : https://prove2.me/theorems/b414dc36-8deb-53df-8473-0edc14d801d3

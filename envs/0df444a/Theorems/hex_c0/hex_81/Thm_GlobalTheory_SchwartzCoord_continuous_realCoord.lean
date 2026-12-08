@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_81.Thm_GlobalTheory_SchwartzCoord_continuous_realCoord
 -- name    : GlobalTheory.SchwartzCoord.continuous_realCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:32:12.75686+00:00
 -- url     : https://prove2.me/theorems/c08182de-8397-5e4d-8659-e014f2e65c90

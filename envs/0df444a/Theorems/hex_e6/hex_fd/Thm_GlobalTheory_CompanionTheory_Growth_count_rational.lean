@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fd.Thm_GlobalTheory_CompanionTheory_Growth_count_rational
 -- name    : GlobalTheory.CompanionTheory.Growth.count_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:23:06.488471+00:00
 -- url     : https://prove2.me/theorems/e6fdbfab-b1cd-51ca-980e-ffb14febb50c

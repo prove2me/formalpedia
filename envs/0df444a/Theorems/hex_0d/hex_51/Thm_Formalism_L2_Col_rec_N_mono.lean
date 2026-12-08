@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_51.Thm_Formalism_L2_Col_rec_N_mono
 -- name    : Formalism.L2.Col.rec_N_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:11:44.288099+00:00
 -- url     : https://prove2.me/theorems/0d51aed4-6c60-5fc3-9d2d-43bd4d0f1d09

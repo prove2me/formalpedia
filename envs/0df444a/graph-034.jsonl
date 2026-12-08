@@ -91942,10 +91942,10 @@
 {"parent": "PPSLattice.bgg_hom_eval_v2_efficient", "child": "PPSLattice_HomEval_Efficient", "via": ["statement"]}
 {"parent": "PPSLattice.bgg_hom_eval_v2_valid", "child": "PPSLattice_BGGHomEvalV2", "via": ["solution", "statement"]}
 {"parent": "PPSLattice.bgg_hom_eval_v2_valid", "child": "PPSLattice_HomEval_Valid", "via": ["solution", "statement"]}
-{"parent": "PPSLattice.claim_4_10", "child": "PPSLattice_circDepth", "via": ["statement"]}
-{"parent": "PPSLattice.claim_4_10", "child": "PPSLattice_circSize", "via": ["statement"]}
-{"parent": "PPSLattice.claim_4_10", "child": "PPSLattice_encvec", "via": ["statement"]}
-{"parent": "PPSLattice.claim_4_10", "child": "PPSLattice_memCircuit", "via": ["statement"]}
+{"parent": "PPSLattice.claim_4_10", "child": "PPSLattice_circDepth", "via": ["solution", "statement"]}
+{"parent": "PPSLattice.claim_4_10", "child": "PPSLattice_circSize", "via": ["solution", "statement"]}
+{"parent": "PPSLattice.claim_4_10", "child": "PPSLattice_encvec", "via": ["solution", "statement"]}
+{"parent": "PPSLattice.claim_4_10", "child": "PPSLattice_memCircuit", "via": ["solution", "statement"]}
 {"parent": "PPSLattice.claim_4_11", "child": "PPSLattice.fig_compiler_size_polynomial", "via": ["solution"]}
 {"parent": "PPSLattice.claim_4_11", "child": "PPSLattice.fig_dynamic_part_compiler", "via": ["solution"]}
 {"parent": "PPSLattice.claim_4_11", "child": "PPSLattice.fig_part_compiler_join", "via": ["solution"]}
@@ -91993,9 +91993,9 @@
 {"parent": "PPSLattice.homomorphic_evaluation", "child": "PPSLattice_HomEval_Efficient", "via": ["statement"]}
 {"parent": "PPSLattice.homomorphic_evaluation", "child": "PPSLattice_HomEval_Valid", "via": ["statement"]}
 {"parent": "PPSLattice.lemma_3_2", "child": "PPSLattice_dGauss", "via": ["statement"]}
-{"parent": "PPSLattice.lemma_3_3", "child": "NoisyOWMPC_Negligible", "via": ["statement"]}
-{"parent": "PPSLattice.lemma_3_3", "child": "PPSLattice_SD", "via": ["statement"]}
-{"parent": "PPSLattice.lemma_3_3", "child": "PPSLattice_unifInt", "via": ["statement"]}
+{"parent": "PPSLattice.lemma_3_3", "child": "NoisyOWMPC_Negligible", "via": ["solution", "statement"]}
+{"parent": "PPSLattice.lemma_3_3", "child": "PPSLattice_SD", "via": ["solution", "statement"]}
+{"parent": "PPSLattice.lemma_3_3", "child": "PPSLattice_unifInt", "via": ["solution", "statement"]}
 {"parent": "PPSLattice.lwe_regime_implies_owf", "child": "PPSLattice.lwe_regime_one_way_candidate", "via": ["solution"]}
 {"parent": "PPSLattice.lwe_regime_implies_owf", "child": "PPSLattice.owf_negligible_of_lwe_bound", "via": ["solution"]}
 {"parent": "PPSLattice.lwe_regime_implies_owf", "child": "PPSLattice_LWEHard", "via": ["solution", "statement"]}
@@ -92299,9 +92299,9 @@
 {"parent": "PQNormIPM1352_Main_Prog", "child": "PQNormIPM1352_Main_MatrixClasses", "via": ["statement"]}
 {"parent": "PRUMicrocrypt.lemma_3_1", "child": "PRUMicrocrypt_recorderHat", "via": ["statement"]}
 {"parent": "PRUMicrocrypt.lemma_6_2", "child": "PRUMicrocrypt_sensitivity", "via": ["statement"]}
-{"parent": "PRUMicrocrypt.lemma_6_3", "child": "PRUMicrocrypt_sensitivity", "via": ["statement"]}
-{"parent": "PRUMicrocrypt.lemma_6_6", "child": "PRUMicrocrypt_sensitivity", "via": ["statement"]}
-{"parent": "PRUMicrocrypt.lemma_H_1", "child": "PRUMicrocrypt_QueryAlg", "via": ["statement"]}
+{"parent": "PRUMicrocrypt.lemma_6_3", "child": "PRUMicrocrypt_sensitivity", "via": ["solution", "statement"]}
+{"parent": "PRUMicrocrypt.lemma_6_6", "child": "PRUMicrocrypt_sensitivity", "via": ["solution", "statement"]}
+{"parent": "PRUMicrocrypt.lemma_H_1", "child": "PRUMicrocrypt_QueryAlg", "via": ["solution", "statement"]}
 {"parent": "PRUMicrocrypt.lemma_J_1", "child": "PRUMicrocrypt_sensitivity", "via": ["statement"]}
 {"parent": "PRUMicrocrypt.lemma_J_2", "child": "PRUMicrocrypt_sensitivity", "via": ["statement"]}
 {"parent": "PRUMicrocrypt.theorem_4_1", "child": "PRUMicrocrypt_QueryAlg", "via": ["statement"]}

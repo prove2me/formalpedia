@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b9.Thm_GlobalTheory_FinPl_SplitPt_resS_off
 -- name    : GlobalTheory.FinPl.SplitPt.resS_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:30:39.293467+00:00
 -- url     : https://prove2.me/theorems/e6b9a010-df72-52ec-9292-01006dd0ba58

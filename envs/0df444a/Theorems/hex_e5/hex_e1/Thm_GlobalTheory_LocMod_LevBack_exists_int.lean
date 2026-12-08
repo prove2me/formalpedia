@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e1.Thm_GlobalTheory_LocMod_LevBack_exists_int
 -- name    : GlobalTheory.LocMod.LevBack.exists_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:19:49.506678+00:00
 -- url     : https://prove2.me/theorems/e5e1e027-1336-5e2b-9a95-fb3a98732185

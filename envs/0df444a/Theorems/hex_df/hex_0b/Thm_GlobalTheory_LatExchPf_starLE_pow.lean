@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_0b.Thm_GlobalTheory_LatExchPf_starLE_pow
 -- name    : GlobalTheory.LatExchPf.starLE_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:09:03.802142+00:00
 -- url     : https://prove2.me/theorems/df0b7207-4db6-5217-99a6-8d4390e60cae

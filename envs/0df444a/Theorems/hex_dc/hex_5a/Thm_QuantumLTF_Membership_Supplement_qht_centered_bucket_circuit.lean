@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_5a.Thm_QuantumLTF_Membership_Supplement_qht_centered_bucket_circuit
 -- name    : QuantumLTF.Membership.Supplement.qht_centered_bucket_circuit
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-07T19:41:07.440088+00:00
 -- url     : https://prove2.me/theorems/dc5a2650-4f41-57d9-ae87-fbcead255ff5

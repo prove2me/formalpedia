@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_04.Thm_GlobalTheory_T_exists_unitaryEmbedding_preimage_of_fixes_anisotropicLine
 -- name    : GlobalTheory.T.exists_unitaryEmbedding_preimage_of_fixes_anisotropicLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:42:39.913795+00:00
 -- url     : https://prove2.me/theorems/fc04d23d-1e6b-5174-b242-7c387fb79c43

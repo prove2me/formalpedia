@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c3.Thm_GlobalTheory_Core_Rk_IwIso_iso_arch
 -- name    : GlobalTheory.Core.Rk.IwIso.iso_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:21:36.399019+00:00
 -- url     : https://prove2.me/theorems/ecc35f9e-ec0c-5e5d-b39b-9bf54b9fd465

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f3.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_XiH_apply
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.XiH_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:24:00.965824+00:00
 -- url     : https://prove2.me/theorems/45f3f0d2-15bd-5231-a4f0-1b486c69bd8d

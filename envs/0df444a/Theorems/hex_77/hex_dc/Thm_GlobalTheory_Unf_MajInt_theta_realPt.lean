@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_dc.Thm_GlobalTheory_Unf_MajInt_theta_realPt
 -- name    : GlobalTheory.Unf.MajInt.theta_realPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:02:22.294221+00:00
 -- url     : https://prove2.me/theorems/77dcd11c-1f62-5b22-b47a-48d412e5b787

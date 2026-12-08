@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a8.Thm_LinSysAmp_proposition_4_8_figure3
 -- name    : LinSysAmp.proposition_4_8_figure3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T16:01:07.403857+00:00
 -- url     : https://prove2.me/theorems/20a82843-3149-407e-8ee5-1b37974add09

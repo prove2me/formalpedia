@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_24.Thm_GlobalTheory_T_quotient_measure_semidirect_closed_subgroup
 -- name    : GlobalTheory.T.quotient_measure_semidirect_closed_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:10:49.639159+00:00
 -- url     : https://prove2.me/theorems/fb2494e0-0266-54e5-b5c8-575eabf72b5b

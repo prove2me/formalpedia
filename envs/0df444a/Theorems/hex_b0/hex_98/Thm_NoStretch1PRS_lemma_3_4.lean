@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_98.Thm_NoStretch1PRS_lemma_3_4
 -- name    : NoStretch1PRS.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T04:05:32.696394+00:00
 -- url     : https://prove2.me/theorems/b098f1fd-11d9-453b-a38a-d1a229e22d1f

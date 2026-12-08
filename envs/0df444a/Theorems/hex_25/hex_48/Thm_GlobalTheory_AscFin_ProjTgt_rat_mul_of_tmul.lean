@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_48.Thm_GlobalTheory_AscFin_ProjTgt_rat_mul_of_tmul
 -- name    : GlobalTheory.AscFin.ProjTgt.rat_mul_of_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:59:15.252894+00:00
 -- url     : https://prove2.me/theorems/25483039-e351-58ef-ae5d-8010e60704ec

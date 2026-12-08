@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_2f.Thm_GlobalTheory_CompanionTheory_EulerV_mem_prod_iff
 -- name    : GlobalTheory.CompanionTheory.EulerV.mem_prod_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:15:16.747474+00:00
 -- url     : https://prove2.me/theorems/9f2f6981-0f33-5cd7-bb44-32da1fc94f01

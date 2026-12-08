@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_3b.Thm_GlobalTheory_LocMod_LevBack_conj_back
 -- name    : GlobalTheory.LocMod.LevBack.conj_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:20:53.6882+00:00
 -- url     : https://prove2.me/theorems/eb3bc67d-40c0-56f7-999e-688645e82bac

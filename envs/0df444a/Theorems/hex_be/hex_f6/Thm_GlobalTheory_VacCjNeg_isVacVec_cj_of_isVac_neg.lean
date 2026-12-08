@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f6.Thm_GlobalTheory_VacCjNeg_isVacVec_cj_of_isVac_neg
 -- name    : GlobalTheory.VacCjNeg.isVacVec_cj_of_isVac_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:41:42.24439+00:00
 -- url     : https://prove2.me/theorems/bef69c04-3fdb-58d1-be06-a9282d3621ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_88.Thm_GlobalTheory_AscFinInhab_finPart_tmul
 -- name    : GlobalTheory.AscFinInhab.finPart_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:59:19.368358+00:00
 -- url     : https://prove2.me/theorems/ef88a9b8-e623-5fcd-a4f1-415a0a10e75a

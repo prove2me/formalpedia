@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_15.Thm_GlobalTheory_Core_SBesFlagTie_transport
 -- name    : GlobalTheory.Core.SBesFlagTie.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:12:04.909962+00:00
 -- url     : https://prove2.me/theorems/2f15b942-8997-51ad-b85a-58357cb31e02

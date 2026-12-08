@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1b.Thm_GlobalTheory_AscFin_CongrOrbit_quot_mapMatrix_eq_one_iff
 -- name    : GlobalTheory.AscFin.CongrOrbit.quot_mapMatrix_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:59:14.491802+00:00
 -- url     : https://prove2.me/theorems/f91b8a75-9083-54c3-8878-ad8f46b34ec6

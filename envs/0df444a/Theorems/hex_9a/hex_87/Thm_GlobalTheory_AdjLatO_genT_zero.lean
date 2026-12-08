@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_87.Thm_GlobalTheory_AdjLatO_genT_zero
 -- name    : GlobalTheory.AdjLatO.genT_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:05:17.038201+00:00
 -- url     : https://prove2.me/theorems/9a87b0f6-a605-5efd-8f1c-2167583dff40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_fc.Thm_GlobalTheory_Unf_Inhab_nonempty_volU
 -- name    : GlobalTheory.Unf.Inhab.nonempty_volU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:52:40.206596+00:00
 -- url     : https://prove2.me/theorems/21fc8864-d0f5-5dd9-9d21-500b37548f3c

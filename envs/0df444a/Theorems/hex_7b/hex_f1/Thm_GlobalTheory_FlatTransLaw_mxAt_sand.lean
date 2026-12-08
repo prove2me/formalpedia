@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f1.Thm_GlobalTheory_FlatTransLaw_mxAt_sand
 -- name    : GlobalTheory.FlatTransLaw.mxAt_sand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:58:39.426878+00:00
 -- url     : https://prove2.me/theorems/7bf17f60-2a51-549c-a1d1-16594f97051b

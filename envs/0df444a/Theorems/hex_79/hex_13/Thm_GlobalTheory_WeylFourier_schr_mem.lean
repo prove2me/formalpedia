@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_13.Thm_GlobalTheory_WeylFourier_schr_mem
 -- name    : GlobalTheory.WeylFourier.schr_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:55:08.45331+00:00
 -- url     : https://prove2.me/theorems/791387ea-1b3d-5aaa-b851-051afbee5c7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ad.Thm_GlobalTheory_T_splitPlace_stdChar_continuous_nontrivial
 -- name    : GlobalTheory.T.splitPlace_stdChar_continuous_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:04:37.335485+00:00
 -- url     : https://prove2.me/theorems/28ad053b-6aa5-54db-8965-2151cb9000f7

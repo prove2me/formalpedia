@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6f.Thm_GlobalTheory_KStabBridge_exists_lift_latV
 -- name    : GlobalTheory.KStabBridge.exists_lift_latV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:14:10.625513+00:00
 -- url     : https://prove2.me/theorems/0c6f6405-a05d-5fb9-91d0-2d7ed3ff14a8

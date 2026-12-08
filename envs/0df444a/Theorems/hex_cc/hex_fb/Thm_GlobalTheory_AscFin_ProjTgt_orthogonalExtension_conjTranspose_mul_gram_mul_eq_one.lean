@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_fb.Thm_GlobalTheory_AscFin_ProjTgt_orthogonalExtension_conjTranspose_mul_gram_mul_eq_one
 -- name    : GlobalTheory.AscFin.ProjTgt.orthogonalExtension_conjTranspose_mul_gram_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:57:21.088571+00:00
 -- url     : https://prove2.me/theorems/ccfb1513-6036-555a-acd0-9d5b527255aa

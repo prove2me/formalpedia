@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a2.Thm_GlobalTheory_SemiUnfold_unfold_cosets
 -- name    : GlobalTheory.SemiUnfold.unfold_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:50:59.267833+00:00
 -- url     : https://prove2.me/theorems/9ea2da25-ba6e-5d7a-9a17-bc589a407b68

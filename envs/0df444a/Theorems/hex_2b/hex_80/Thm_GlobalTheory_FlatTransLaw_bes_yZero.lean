@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_80.Thm_GlobalTheory_FlatTransLaw_bes_yZero
 -- name    : GlobalTheory.FlatTransLaw.bes_yZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:58:24.606554+00:00
 -- url     : https://prove2.me/theorems/2b8089f0-001c-543a-ae0e-3a55cb5e379d

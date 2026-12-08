@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a5.Thm_GlobalTheory_LocSympl_psi_sympl_up
 -- name    : GlobalTheory.LocSympl.psi_sympl_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:57:58.094679+00:00
 -- url     : https://prove2.me/theorems/75a5c095-c430-5130-8879-2c28d934fcad

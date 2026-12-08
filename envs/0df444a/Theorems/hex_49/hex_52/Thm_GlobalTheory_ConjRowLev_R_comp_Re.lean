@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_52.Thm_GlobalTheory_ConjRowLev_R_comp_Re
 -- name    : GlobalTheory.ConjRowLev.R_comp_Re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:46:13.435989+00:00
 -- url     : https://prove2.me/theorems/49527802-2aa1-5ffd-aa65-a794ac2f9836

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e8.Thm_GlobalTheory_Unf_LastSteps_triple
 -- name    : GlobalTheory.Unf.LastSteps.triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:13:21.127328+00:00
 -- url     : https://prove2.me/theorems/80e8be0c-6b6d-586f-87c2-b2f67c87504d

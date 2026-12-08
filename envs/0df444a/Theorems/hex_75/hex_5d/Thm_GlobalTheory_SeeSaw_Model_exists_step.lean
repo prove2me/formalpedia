@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_5d.Thm_GlobalTheory_SeeSaw_Model_exists_step
 -- name    : GlobalTheory.SeeSaw.Model.exists_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:48:13.961603+00:00
 -- url     : https://prove2.me/theorems/755dbd80-68ca-5589-a436-660ec8341c87

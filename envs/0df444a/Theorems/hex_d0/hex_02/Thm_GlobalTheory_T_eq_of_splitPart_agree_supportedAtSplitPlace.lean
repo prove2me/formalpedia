@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_02.Thm_GlobalTheory_T_eq_of_splitPart_agree_supportedAtSplitPlace
 -- name    : GlobalTheory.T.eq_of_splitPart_agree_supportedAtSplitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:20:43.154604+00:00
 -- url     : https://prove2.me/theorems/d002c6e3-adf3-58be-9f9f-6a20a3f01427

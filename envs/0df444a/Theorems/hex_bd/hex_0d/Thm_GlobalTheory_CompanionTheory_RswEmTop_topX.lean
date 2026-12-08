@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0d.Thm_GlobalTheory_CompanionTheory_RswEmTop_topX
 -- name    : GlobalTheory.CompanionTheory.RswEmTop.topX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:29:35.223617+00:00
 -- url     : https://prove2.me/theorems/bd0d3ac9-c8a0-5172-b615-183287b2cda7

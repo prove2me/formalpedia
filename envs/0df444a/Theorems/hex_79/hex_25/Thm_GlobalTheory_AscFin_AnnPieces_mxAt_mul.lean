@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_25.Thm_GlobalTheory_AscFin_AnnPieces_mxAt_mul
 -- name    : GlobalTheory.AscFin.AnnPieces.mxAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:58:57.106008+00:00
 -- url     : https://prove2.me/theorems/7925ca52-5390-5f39-8d84-891d1f5fbb58

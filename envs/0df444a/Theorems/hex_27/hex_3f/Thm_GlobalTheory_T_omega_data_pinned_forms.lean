@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3f.Thm_GlobalTheory_T_omega_data_pinned_forms
 -- name    : GlobalTheory.T.omega_data_pinned_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:31.996407+00:00
 -- url     : https://prove2.me/theorems/273f07f8-38dc-5ae5-93c7-5f396bc7413c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_90.Thm_GlobalTheory_FockTransport_unitMap_fr
 -- name    : GlobalTheory.FockTransport.unitMap_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:30:16.573789+00:00
 -- url     : https://prove2.me/theorems/469028a5-7dcb-5bf1-9c74-52c49ad6e712

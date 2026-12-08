@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_68.Thm_GlobalTheory_Core_Mi_CenAct_orth_emb_mem_GfC
 -- name    : GlobalTheory.Core.Mi.CenAct.orth_emb_mem_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:37:11.069639+00:00
 -- url     : https://prove2.me/theorems/33686ca0-d29f-547c-9ee8-4fe74e25fa77

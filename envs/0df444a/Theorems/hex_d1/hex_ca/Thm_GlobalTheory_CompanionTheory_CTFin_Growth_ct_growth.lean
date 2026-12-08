@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ca.Thm_GlobalTheory_CompanionTheory_CTFin_Growth_ct_growth
 -- name    : GlobalTheory.CompanionTheory.CTFin.Growth.ct_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:19:12.926243+00:00
 -- url     : https://prove2.me/theorems/d1cafb81-2acf-572f-ab3c-97ed272ced8e

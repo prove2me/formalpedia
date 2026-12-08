@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f6.Thm_GlobalTheory_TailFix_idem_eq_idemS
 -- name    : GlobalTheory.TailFix.idem_eq_idemS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:54:34.214051+00:00
 -- url     : https://prove2.me/theorems/06f64e1b-6d7e-5e48-97ca-d3efa6ca2fc0

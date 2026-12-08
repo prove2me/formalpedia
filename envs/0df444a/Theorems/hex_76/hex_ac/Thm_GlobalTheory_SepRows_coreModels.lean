@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ac.Thm_GlobalTheory_SepRows_coreModels
 -- name    : GlobalTheory.SepRows.coreModels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:19:19.33574+00:00
 -- url     : https://prove2.me/theorems/76acc75c-c91f-54ab-8562-d7868abefe8d

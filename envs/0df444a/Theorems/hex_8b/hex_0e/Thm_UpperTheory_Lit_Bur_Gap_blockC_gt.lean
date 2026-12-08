@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_0e.Thm_UpperTheory_Lit_Bur_Gap_blockC_gt
 -- name    : UpperTheory.Lit.Bur.Gap.blockC_gt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:38:25.181146+00:00
 -- url     : https://prove2.me/theorems/8b0e8a20-b697-5877-a2cd-f576fb39a863

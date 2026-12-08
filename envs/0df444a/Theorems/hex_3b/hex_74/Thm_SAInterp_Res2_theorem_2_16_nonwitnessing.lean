@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_74.Thm_SAInterp_Res2_theorem_2_16_nonwitnessing
 -- name    : SAInterp.Res2.theorem_2_16_nonwitnessing
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:38:47.606461+00:00
 -- url     : https://prove2.me/theorems/3b746486-cb04-4e04-8841-b43cb9286936

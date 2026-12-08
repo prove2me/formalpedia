@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a6.Thm_GlobalTheory_PoinCount_one_le_prod_tauE
 -- name    : GlobalTheory.PoinCount.one_le_prod_tauE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:02:53.015303+00:00
 -- url     : https://prove2.me/theorems/37a6c62a-816d-51e1-a85f-316586e40e77

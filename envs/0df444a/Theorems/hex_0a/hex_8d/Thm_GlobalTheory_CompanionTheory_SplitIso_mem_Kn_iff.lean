@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_8d.Thm_GlobalTheory_CompanionTheory_SplitIso_mem_Kn_iff
 -- name    : GlobalTheory.CompanionTheory.SplitIso.mem_Kn_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:39:04.547483+00:00
 -- url     : https://prove2.me/theorems/0a8dea91-d529-529a-9055-78bb900914ac

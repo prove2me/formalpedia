@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_54.Thm_GlobalTheory_MatCoefLevel_matCoef_level
 -- name    : GlobalTheory.MatCoefLevel.matCoef_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:17:38.846346+00:00
 -- url     : https://prove2.me/theorems/a654e955-2761-553c-ba86-d04af02380a7

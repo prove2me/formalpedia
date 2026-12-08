@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_22.Thm_GlobalTheory_LevelOffS_smul_vec_apply
 -- name    : GlobalTheory.LevelOffS.smul_vec_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:04:07.693656+00:00
 -- url     : https://prove2.me/theorems/d822327a-b479-53b9-9d9e-c05908393fb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_70.Thm_GlobalTheory_FinPl_SplitPt_resS_eq_zero_of_mem
 -- name    : GlobalTheory.FinPl.SplitPt.resS_eq_zero_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:30:24.427605+00:00
 -- url     : https://prove2.me/theorems/637046e2-1404-5d02-8c6a-08e674e640b5

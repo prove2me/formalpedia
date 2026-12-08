@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_83.Thm_GlobalTheory_Core_TieSign_thetaV_hN
 -- name    : GlobalTheory.Core.TieSign.thetaV_hN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:30:01.24521+00:00
 -- url     : https://prove2.me/theorems/2283f7a8-e79b-517d-9b24-d9a147f9e558

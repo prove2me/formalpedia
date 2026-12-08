@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_16.Thm_GlobalTheory_Unf_Model_jac_link
 -- name    : GlobalTheory.Unf.Model.jac_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T20:57:04.529724+00:00
 -- url     : https://prove2.me/theorems/5d16c41a-5e3d-5c71-bde5-9913706919f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_a6.Thm_GlobalTheory_FinPl_SplitChar_cont_ne_one
 -- name    : GlobalTheory.FinPl.SplitChar.cont_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:33:29.980473+00:00
 -- url     : https://prove2.me/theorems/cfa62bc9-2667-5589-91b2-3a4c594e8319

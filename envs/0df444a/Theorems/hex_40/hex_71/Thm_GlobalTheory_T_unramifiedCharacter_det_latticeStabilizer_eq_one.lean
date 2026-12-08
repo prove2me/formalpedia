@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_71.Thm_GlobalTheory_T_unramifiedCharacter_det_latticeStabilizer_eq_one
 -- name    : GlobalTheory.T.unramifiedCharacter_det_latticeStabilizer_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:21:49.717722+00:00
 -- url     : https://prove2.me/theorems/407136a1-28e4-5be1-ba57-18538cb2574d

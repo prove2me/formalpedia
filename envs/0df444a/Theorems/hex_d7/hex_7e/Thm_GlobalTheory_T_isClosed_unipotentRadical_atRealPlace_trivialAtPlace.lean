@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_7e.Thm_GlobalTheory_T_isClosed_unipotentRadical_atRealPlace_trivialAtPlace
 -- name    : GlobalTheory.T.isClosed_unipotentRadical_atRealPlace_trivialAtPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:20:55.225906+00:00
 -- url     : https://prove2.me/theorems/d77ebe68-ee2a-54ba-91aa-6f866755f3b5

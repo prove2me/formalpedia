@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_59.Thm_GlobalTheory_KappaRowChar_pr_trace
 -- name    : GlobalTheory.KappaRowChar.pr_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:45:13.684321+00:00
 -- url     : https://prove2.me/theorems/b659e089-9949-5712-b9fc-efb1f060dc50

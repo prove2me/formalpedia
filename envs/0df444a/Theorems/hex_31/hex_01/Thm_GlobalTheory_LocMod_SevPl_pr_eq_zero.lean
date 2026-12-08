@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_01.Thm_GlobalTheory_LocMod_SevPl_pr_eq_zero
 -- name    : GlobalTheory.LocMod.SevPl.pr_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:26:21.797341+00:00
 -- url     : https://prove2.me/theorems/31017b33-d6b8-588f-848c-4dab7f288bd7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_55.Thm_GlobalTheory_AdelicLimit_tendsto_of_agree
 -- name    : GlobalTheory.AdelicLimit.tendsto_of_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:02:31.099023+00:00
 -- url     : https://prove2.me/theorems/c155b732-e033-52c9-8b75-b795b867dea7

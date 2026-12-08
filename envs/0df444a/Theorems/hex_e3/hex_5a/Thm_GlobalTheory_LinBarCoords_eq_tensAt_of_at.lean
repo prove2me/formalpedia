@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_5a.Thm_GlobalTheory_LinBarCoords_eq_tensAt_of_at
 -- name    : GlobalTheory.LinBarCoords.eq_tensAt_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:19:45.846436+00:00
 -- url     : https://prove2.me/theorems/e35a6002-4a96-5818-913f-cc8680123852

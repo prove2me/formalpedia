@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_61.Thm_GlobalTheory_ArchFourier_fourier_twice_sInf
 -- name    : GlobalTheory.ArchFourier.fourier_twice_sInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:21:22.566647+00:00
 -- url     : https://prove2.me/theorems/3161e742-209e-54d3-9415-022e70c5b869

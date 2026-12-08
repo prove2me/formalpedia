@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_52.Thm_GlobalTheory_FlatTransLaw_bes_Y
 -- name    : GlobalTheory.FlatTransLaw.bes_Y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:57:10.329067+00:00
 -- url     : https://prove2.me/theorems/e0528e7c-a5bc-5ce9-bfa1-971fb6a71c22

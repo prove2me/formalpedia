@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e0.Thm_GlobalTheory_TwoPlaceIdem_exists_idem_half
 -- name    : GlobalTheory.TwoPlaceIdem.exists_idem_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:36:32.993724+00:00
 -- url     : https://prove2.me/theorems/26e00e55-c804-529f-b567-1bb376382d37

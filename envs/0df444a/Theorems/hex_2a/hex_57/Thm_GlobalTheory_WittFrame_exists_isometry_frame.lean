@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_57.Thm_GlobalTheory_WittFrame_exists_isometry_frame
 -- name    : GlobalTheory.WittFrame.exists_isometry_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:07:27.856276+00:00
 -- url     : https://prove2.me/theorems/2a579afb-f886-5cf8-b862-1993fa59d383

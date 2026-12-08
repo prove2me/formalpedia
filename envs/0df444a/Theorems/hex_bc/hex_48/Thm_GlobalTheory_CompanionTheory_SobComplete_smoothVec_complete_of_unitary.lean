@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_48.Thm_GlobalTheory_CompanionTheory_SobComplete_smoothVec_complete_of_unitary
 -- name    : GlobalTheory.CompanionTheory.SobComplete.smoothVec_complete_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:24:38.152734+00:00
 -- url     : https://prove2.me/theorems/bc48ccd2-4e60-5a70-bf8e-43794d622542

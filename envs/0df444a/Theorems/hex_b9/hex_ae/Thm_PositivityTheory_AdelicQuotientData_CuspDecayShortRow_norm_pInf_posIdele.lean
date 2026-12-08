@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ae.Thm_PositivityTheory_AdelicQuotientData_CuspDecayShortRow_norm_pInf_posIdele
 -- name    : PositivityTheory.AdelicQuotientData.CuspDecayShortRow.norm_pInf_posIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:49:22.249488+00:00
 -- url     : https://prove2.me/theorems/b9ae797d-d8de-5d8a-8bdd-37a1fa60efa8

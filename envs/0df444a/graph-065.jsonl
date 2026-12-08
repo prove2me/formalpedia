@@ -59921,11 +59921,11 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_PeriodDatumSignCharactersMemEvalImage", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_CoeffDvdOfAevalAddSqZero", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_PeriodDatumSignCharactersMemEvalImage", "child": "GlobalTheory.pSerFrob_of_invariance", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_PeriodDatumSignCharactersMemEvalImage", "child": "GlobalTheory.evImg_isLat_subring", "via": ["statement"]}
-{"parent": "Formalism.L2.G.Model.flatHH", "child": "Formalism.MainNotions.G.LatticeSystems.lb_D_det", "via": ["statement"]}
+{"parent": "Formalism.L2.G.Model.flatHH", "child": "Formalism.MainNotions.G.LatticeSystems.lb_D_det", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.flatHH", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_LetterWtAnti", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.flatHH", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_LaTwTranspose", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.G.Model.flatHH", "child": "Formalism.MainNotions.G.LatticeSystems.la_indep", "via": ["statement"]}
-{"parent": "Formalism.L2.G.Model.flatHH", "child": "Formalism.MainNotions.G.LatticeSystems.H0_eq_twisted_nabla", "via": ["statement"]}
+{"parent": "Formalism.L2.G.Model.flatHH", "child": "Formalism.MainNotions.G.LatticeSystems.la_indep", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.G.Model.flatHH", "child": "Formalism.MainNotions.G.LatticeSystems.H0_eq_twisted_nabla", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.flatHH", "child": "Formalism.MainNotions.G.LatticeSystems.la_tw_det", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.flatHH", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_EdgePlane", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.flatHH", "child": "Formalism_SharpRestriction_GrowthBounds_ColumnSystems", "via": ["solution", "statement"]}

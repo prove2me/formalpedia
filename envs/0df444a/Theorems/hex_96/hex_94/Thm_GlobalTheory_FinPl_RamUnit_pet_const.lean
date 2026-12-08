@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_94.Thm_GlobalTheory_FinPl_RamUnit_pet_const
 -- name    : GlobalTheory.FinPl.RamUnit.pet_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:11:48.641517+00:00
 -- url     : https://prove2.me/theorems/9694f297-5058-57e8-935d-a879cb2ec190

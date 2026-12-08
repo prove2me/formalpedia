@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f1.Thm_GlobalTheory_LocSympl_pi_hO_up
 -- name    : GlobalTheory.LocSympl.pi_hO_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:58:14.282695+00:00
 -- url     : https://prove2.me/theorems/a7f14256-bdc7-5c72-b094-e003f9a6b070

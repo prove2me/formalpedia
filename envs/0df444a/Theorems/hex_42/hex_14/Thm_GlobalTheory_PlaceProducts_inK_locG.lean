@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_14.Thm_GlobalTheory_PlaceProducts_inK_locG
 -- name    : GlobalTheory.PlaceProducts.inK_locG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:15:31.598499+00:00
 -- url     : https://prove2.me/theorems/4214fe59-6ed9-5133-9084-c7830bbf1fe0

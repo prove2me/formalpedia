@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_09.Thm_GlobalTheory_BiTransfer_fin_dagger
 -- name    : GlobalTheory.BiTransfer.fin_dagger
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:04:00.008857+00:00
 -- url     : https://prove2.me/theorems/4109c5ff-173e-5c71-bb93-795cf6ba5b81

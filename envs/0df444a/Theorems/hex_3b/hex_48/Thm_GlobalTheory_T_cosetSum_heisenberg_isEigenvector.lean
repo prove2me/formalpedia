@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_48.Thm_GlobalTheory_T_cosetSum_heisenberg_isEigenvector
 -- name    : GlobalTheory.T.cosetSum_heisenberg_isEigenvector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:30:19.676946+00:00
 -- url     : https://prove2.me/theorems/3b48bff6-9b56-529e-8205-57fc637f5fae

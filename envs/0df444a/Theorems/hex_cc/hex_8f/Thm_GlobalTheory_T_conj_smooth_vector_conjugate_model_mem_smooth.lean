@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8f.Thm_GlobalTheory_T_conj_smooth_vector_conjugate_model_mem_smooth
 -- name    : GlobalTheory.T.conj_smooth_vector_conjugate_model_mem_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:52:53.799659+00:00
 -- url     : https://prove2.me/theorems/cc8f4129-4570-5e6d-b3da-9e1c821997e2

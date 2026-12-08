@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1a.Thm_CompanionTheory_WaveGrid_WEnd_mul_le_gapY
 -- name    : CompanionTheory.WaveGrid.WEnd.mul_le_gapY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:03:08.125705+00:00
 -- url     : https://prove2.me/theorems/bf1abdc2-4b45-5c9d-93fc-52178eefcd9c

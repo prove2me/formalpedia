@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_6a.Thm_GlobalTheory_LocMod_TransLaw_zCol_zCol
 -- name    : GlobalTheory.LocMod.TransLaw.zCol_zCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:55:32.867968+00:00
 -- url     : https://prove2.me/theorems/8f6a580d-054d-5aeb-b76f-724cd53856fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b2.Thm_GlobalTheory_IdLatDual_hp_smul_right
 -- name    : GlobalTheory.IdLatDual.hp_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:59:32.180174+00:00
 -- url     : https://prove2.me/theorems/6db207ed-fc9e-5813-bf0a-8b2c282d3412

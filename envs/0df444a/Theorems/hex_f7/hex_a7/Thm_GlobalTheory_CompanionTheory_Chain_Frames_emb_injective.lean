@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a7.Thm_GlobalTheory_CompanionTheory_Chain_Frames_emb_injective
 -- name    : GlobalTheory.CompanionTheory.Chain.Frames.emb_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:41:27.371219+00:00
 -- url     : https://prove2.me/theorems/f7a76643-f136-5688-b34f-b8da4e277f9e

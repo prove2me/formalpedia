@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_6d.Thm_GlobalTheory_BiTransfer_fst_inr
 -- name    : GlobalTheory.BiTransfer.fst_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:05:57.4085+00:00
 -- url     : https://prove2.me/theorems/766d7e50-93b2-5bb1-9411-4523792595eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_60.Thm_P2M_GlobalTheory_SliceLine_rat_map___318e0cb0104e
 -- name    : P2M_GlobalTheory_SliceLine_rat_map___318e0cb0104e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:29:14.265482+00:00
 -- url     : https://prove2.me/theorems/51602137-2384-58d3-8709-39e4b3f2770e

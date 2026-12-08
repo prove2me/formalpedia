@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_bc.Thm_GlobalTheory_IdLatDual_isO_zero
 -- name    : GlobalTheory.IdLatDual.isO_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:59:05.359967+00:00
 -- url     : https://prove2.me/theorems/9fbcb6b2-690f-50d4-99f3-5588706cf898

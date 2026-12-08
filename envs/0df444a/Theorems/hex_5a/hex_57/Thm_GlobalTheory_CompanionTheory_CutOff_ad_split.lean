@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_57.Thm_GlobalTheory_CompanionTheory_CutOff_ad_split
 -- name    : GlobalTheory.CompanionTheory.CutOff.ad_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:18:15.199869+00:00
 -- url     : https://prove2.me/theorems/5a57e7bc-34a4-5011-a16c-815daa64f818

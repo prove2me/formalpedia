@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_eb.Thm_GlobalTheory_T_wittMixedCoords_conj_hermitianAdjoint
 -- name    : GlobalTheory.T.wittMixedCoords_conj_hermitianAdjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:09:50.490115+00:00
 -- url     : https://prove2.me/theorems/d7eb29c8-67e4-52c6-b614-a7ab54458470

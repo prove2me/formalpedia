@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_3e.Thm_GlobalTheory_CompanionTheory_WhitFree_Coefs_hermV_entries
 -- name    : GlobalTheory.CompanionTheory.WhitFree.Coefs.hermV_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:33:02.197177+00:00
 -- url     : https://prove2.me/theorems/ef3e95ea-9c2b-5d4f-a1ea-eefe59d63d0e

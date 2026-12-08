@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_03.Thm_GlobalTheory_KappaRowChar_wRow_half
 -- name    : GlobalTheory.KappaRowChar.wRow_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:45:12.952481+00:00
 -- url     : https://prove2.me/theorems/e1037249-bd98-5f40-8b58-b3851d422ec6

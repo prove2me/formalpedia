@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_2c.Thm_QTimeLock_corollary_5_2
 -- name    : QTimeLock.corollary_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:10:04.649877+00:00
 -- url     : https://prove2.me/theorems/162cad36-34f6-5033-9044-92a7461128fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_fa.Thm_GlobalTheory_LocMod_Place_isModel_linear
 -- name    : GlobalTheory.LocMod.Place.isModel_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:18:22.866388+00:00
 -- url     : https://prove2.me/theorems/1afa53b3-a259-55ed-93aa-4ce66ef55f10

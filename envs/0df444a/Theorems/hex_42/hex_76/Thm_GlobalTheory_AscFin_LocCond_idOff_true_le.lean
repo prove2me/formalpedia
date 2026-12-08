@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_76.Thm_GlobalTheory_AscFin_LocCond_idOff_true_le
 -- name    : GlobalTheory.AscFin.LocCond.idOff_true_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:03:51.283917+00:00
 -- url     : https://prove2.me/theorems/42766a26-35aa-5a82-a0b2-6495ff3ca902

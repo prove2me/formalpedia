@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_88.Thm_GlobalTheory_T_exists_integer_sub_conj_notMem_self_conjugate_place
 -- name    : GlobalTheory.T.exists_integer_sub_conj_notMem_self_conjugate_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:09:41.902891+00:00
 -- url     : https://prove2.me/theorems/3788d922-88f7-5512-8d09-642643bffdc5

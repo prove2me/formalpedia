@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f9.Thm_GlobalTheory_LocMod_Witness_lat_open
 -- name    : GlobalTheory.LocMod.Witness.lat_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:26:24.717237+00:00
 -- url     : https://prove2.me/theorems/65f9be50-1345-5880-ade4-e9b7040a86a7

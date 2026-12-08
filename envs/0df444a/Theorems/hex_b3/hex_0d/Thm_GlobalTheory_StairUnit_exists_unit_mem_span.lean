@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_0d.Thm_GlobalTheory_StairUnit_exists_unit_mem_span
 -- name    : GlobalTheory.StairUnit.exists_unit_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:00:58.576113+00:00
 -- url     : https://prove2.me/theorems/b30d911f-a9d0-5315-9802-fe4b91b872b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_92.Thm_GlobalTheory_SepPer_MajDom_one_le_nrm
 -- name    : GlobalTheory.SepPer.MajDom.one_le_nrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:12:06.831848+00:00
 -- url     : https://prove2.me/theorems/c99279ef-7ba9-5564-8b6e-aecfb2c8451a

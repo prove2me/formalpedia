@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b5.Thm_GlobalTheory_CompanionTheory_EulerV_isOpen_Kf
 -- name    : GlobalTheory.CompanionTheory.EulerV.isOpen_Kf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:12:33.854606+00:00
 -- url     : https://prove2.me/theorems/b3b54bcc-4850-57ef-997f-7160e8cc391d

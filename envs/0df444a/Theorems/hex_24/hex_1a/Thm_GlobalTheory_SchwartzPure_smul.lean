@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1a.Thm_GlobalTheory_SchwartzPure_smul
 -- name    : GlobalTheory.SchwartzPure.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:04:31.595504+00:00
 -- url     : https://prove2.me/theorems/241a2168-4cb3-519e-84f6-95cffb86e696

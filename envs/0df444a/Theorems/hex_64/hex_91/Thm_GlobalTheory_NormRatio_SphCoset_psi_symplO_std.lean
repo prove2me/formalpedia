@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_91.Thm_GlobalTheory_NormRatio_SphCoset_psi_symplO_std
 -- name    : GlobalTheory.NormRatio.SphCoset.psi_symplO_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:29:46.431749+00:00
 -- url     : https://prove2.me/theorems/6491469b-9422-5a32-be7d-480d7ba2898c

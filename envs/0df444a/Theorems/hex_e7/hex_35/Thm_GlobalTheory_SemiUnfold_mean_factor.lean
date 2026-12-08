@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_35.Thm_GlobalTheory_SemiUnfold_mean_factor
 -- name    : GlobalTheory.SemiUnfold.mean_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:51:03.716659+00:00
 -- url     : https://prove2.me/theorems/e735ebb9-9dd4-56f0-9a4d-56f835e18f21

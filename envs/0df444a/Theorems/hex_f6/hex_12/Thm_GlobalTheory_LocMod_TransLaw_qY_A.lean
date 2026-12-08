@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_12.Thm_GlobalTheory_LocMod_TransLaw_qY_A
 -- name    : GlobalTheory.LocMod.TransLaw.qY_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:54:37.858955+00:00
 -- url     : https://prove2.me/theorems/f6122195-4e8a-5bbb-b10f-91f35803dd08

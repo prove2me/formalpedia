@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_21.Thm_GlobalTheory_Unf_HaarCoord_measurable_shift
 -- name    : GlobalTheory.Unf.HaarCoord.measurable_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:13:57.111254+00:00
 -- url     : https://prove2.me/theorems/63219a2c-767f-5fb8-a4d1-da50766b288f

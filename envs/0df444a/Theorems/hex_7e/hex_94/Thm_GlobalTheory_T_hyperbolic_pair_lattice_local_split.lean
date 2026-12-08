@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_94.Thm_GlobalTheory_T_hyperbolic_pair_lattice_local_split
 -- name    : GlobalTheory.T.hyperbolic_pair_lattice_local_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:02:25.512097+00:00
 -- url     : https://prove2.me/theorems/7e947305-0d94-5ef8-af1c-bbc40fbc6203

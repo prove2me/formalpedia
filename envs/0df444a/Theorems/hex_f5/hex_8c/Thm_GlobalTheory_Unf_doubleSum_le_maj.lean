@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8c.Thm_GlobalTheory_Unf_doubleSum_le_maj
 -- name    : GlobalTheory.Unf.doubleSum_le_maj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:08:17.560048+00:00
 -- url     : https://prove2.me/theorems/f58cc205-2575-5d75-9190-a5323c967882

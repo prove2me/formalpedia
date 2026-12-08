@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_70.Thm_GlobalTheory_LatPair_Det_isUnram_det_latStab
 -- name    : GlobalTheory.LatPair.Det.isUnram_det_latStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:04:34.707755+00:00
 -- url     : https://prove2.me/theorems/a4708232-bc0d-5ad1-89f4-e2ad1d844945

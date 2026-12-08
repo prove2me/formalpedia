@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c6.Thm_GlobalTheory_GLGen_pair_mem_elem
 -- name    : GlobalTheory.GLGen.pair_mem_elem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:55:37.692628+00:00
 -- url     : https://prove2.me/theorems/3cc6a24a-d10c-598f-9fb6-6088e234b2f4

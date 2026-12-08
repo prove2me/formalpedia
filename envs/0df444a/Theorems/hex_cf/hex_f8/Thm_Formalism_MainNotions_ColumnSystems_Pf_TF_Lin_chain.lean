@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f8.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_Lin_chain
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.Lin_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:50:26.246996+00:00
 -- url     : https://prove2.me/theorems/cff83014-ca62-5956-b03a-744373412189

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_97.Thm_P2M_GlobalTheory_LocMod_BoxModel_hO_add_left__3dd106fea224
 -- name    : P2M_GlobalTheory_LocMod_BoxModel_hO_add_left__3dd106fea224
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:19:35.107099+00:00
 -- url     : https://prove2.me/theorems/9597a7d1-f218-5860-9339-9d4724767325

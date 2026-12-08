@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_30.Thm_GlobalTheory_Asc_HeisL_symplOH_x0L
 -- name    : GlobalTheory.Asc.HeisL.symplOH_x0L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:58:59.765486+00:00
 -- url     : https://prove2.me/theorems/00307ae3-347d-5f69-b4b2-80f4aaf59725

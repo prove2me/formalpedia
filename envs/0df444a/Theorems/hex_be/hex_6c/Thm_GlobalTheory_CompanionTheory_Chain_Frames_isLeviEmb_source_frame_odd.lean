@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_6c.Thm_GlobalTheory_CompanionTheory_Chain_Frames_isLeviEmb_source_frame_odd
 -- name    : GlobalTheory.CompanionTheory.Chain.Frames.isLeviEmb_source_frame_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:40:16.398145+00:00
 -- url     : https://prove2.me/theorems/be6cd10d-165e-551a-8e96-fa8d63586954

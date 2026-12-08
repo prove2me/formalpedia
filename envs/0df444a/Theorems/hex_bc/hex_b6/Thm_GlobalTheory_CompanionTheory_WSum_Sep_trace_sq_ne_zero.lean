@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b6.Thm_GlobalTheory_CompanionTheory_WSum_Sep_trace_sq_ne_zero
 -- name    : GlobalTheory.CompanionTheory.WSum.Sep.trace_sq_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:20:44.298405+00:00
 -- url     : https://prove2.me/theorems/bcb633a8-2621-51db-9e04-137eec14e210

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5c.Thm_P2M_GlobalTheory_FlatUnip_psiE___732a5c673a4b
 -- name    : P2M_GlobalTheory_FlatUnip_psiE___732a5c673a4b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:31:38.578955+00:00
 -- url     : https://prove2.me/theorems/9b5c3e3d-8dd2-59d7-8fe8-3b5102b7c509

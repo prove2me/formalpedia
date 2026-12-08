@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_b2.Thm_SmallBiasPRF_lemma_28
 -- name    : SmallBiasPRF.lemma_28
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T09:12:35.251214+00:00
 -- url     : https://prove2.me/theorems/d2b2579c-8198-447b-b47d-d092bdff6e79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d0.Thm_GlobalTheory_CosetDisint_integral_eq_of_lintegral_eq
 -- name    : GlobalTheory.CosetDisint.integral_eq_of_lintegral_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:19:12.859591+00:00
 -- url     : https://prove2.me/theorems/40d08040-e62e-5912-8c7b-433192e91153

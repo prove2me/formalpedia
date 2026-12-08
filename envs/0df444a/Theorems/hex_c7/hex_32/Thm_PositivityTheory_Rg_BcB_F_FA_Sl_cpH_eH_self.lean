@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_32.Thm_PositivityTheory_Rg_BcB_F_FA_Sl_cpH_eH_self
 -- name    : PositivityTheory.Rg.BcB.F.FA.Sl.cpH_eH_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:39:26.928037+00:00
 -- url     : https://prove2.me/theorems/c732317e-58a5-5e56-bb6d-b1807ff903e3

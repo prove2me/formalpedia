@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_76.Thm_GlobalTheory_FockTransport_jm_mul_single_mul_jm
 -- name    : GlobalTheory.FockTransport.jm_mul_single_mul_jm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:28:09.742943+00:00
 -- url     : https://prove2.me/theorems/17766155-f592-5087-a525-42edf1a404f4

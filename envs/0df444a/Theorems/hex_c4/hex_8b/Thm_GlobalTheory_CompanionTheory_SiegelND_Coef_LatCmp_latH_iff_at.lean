@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_8b.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_LatCmp_latH_iff_at
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.LatCmp.latH_iff_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:29:24.965504+00:00
 -- url     : https://prove2.me/theorems/c48b4abe-574c-55d1-b95d-7d5d0e357a4d

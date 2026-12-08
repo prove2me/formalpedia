@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_12.Thm_GlobalTheory_ThK_DescB_GenGrowth_exp_block
 -- name    : GlobalTheory.ThK.DescB.GenGrowth.exp_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:30:49.181074+00:00
 -- url     : https://prove2.me/theorems/f71213d4-1f7f-57e6-9ccd-42906b6d917d

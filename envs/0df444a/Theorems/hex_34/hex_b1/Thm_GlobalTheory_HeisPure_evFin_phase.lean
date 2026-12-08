@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b1.Thm_GlobalTheory_HeisPure_evFin_phase
 -- name    : GlobalTheory.HeisPure.evFin_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:21:38.957045+00:00
 -- url     : https://prove2.me/theorems/34b1216e-96b1-5c95-8c96-7158958751ae

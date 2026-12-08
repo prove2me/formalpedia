@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_42.Thm_GlobalTheory_SliceModel_qA_iB_k
 -- name    : GlobalTheory.SliceModel.qA_iB_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:21:08.764477+00:00
 -- url     : https://prove2.me/theorems/69426d53-63cd-57f8-8d02-2f8655e9872d

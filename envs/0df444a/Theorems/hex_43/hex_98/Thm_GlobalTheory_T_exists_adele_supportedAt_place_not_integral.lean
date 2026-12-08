@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_98.Thm_GlobalTheory_T_exists_adele_supportedAt_place_not_integral
 -- name    : GlobalTheory.T.exists_adele_supportedAt_place_not_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:35:01.393252+00:00
 -- url     : https://prove2.me/theorems/4398b485-6c12-56f5-a098-697f050d343f

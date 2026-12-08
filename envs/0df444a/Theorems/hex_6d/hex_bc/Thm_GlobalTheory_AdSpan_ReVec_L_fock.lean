@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_bc.Thm_GlobalTheory_AdSpan_ReVec_L_fock
 -- name    : GlobalTheory.AdSpan.ReVec.L_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:13:22.313233+00:00
 -- url     : https://prove2.me/theorems/6dbc056e-397a-5b34-aca4-5380243e4bd4

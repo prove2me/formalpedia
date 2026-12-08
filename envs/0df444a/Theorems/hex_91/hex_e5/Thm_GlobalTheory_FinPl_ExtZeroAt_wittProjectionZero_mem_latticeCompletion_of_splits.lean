@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e5.Thm_GlobalTheory_FinPl_ExtZeroAt_wittProjectionZero_mem_latticeCompletion_of_splits
 -- name    : GlobalTheory.FinPl.ExtZeroAt.wittProjectionZero_mem_latticeCompletion_of_splits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:42:52.121589+00:00
 -- url     : https://prove2.me/theorems/91e5f527-41a6-5991-a226-98887960ea34

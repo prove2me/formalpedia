@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_7c.Thm_GlobalTheory_T_snocColumns_moved_by_upperUnitriangular_iff
 -- name    : GlobalTheory.T.snocColumns_moved_by_upperUnitriangular_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:41:37.995945+00:00
 -- url     : https://prove2.me/theorems/347cb823-ccb4-516c-8c58-1975adccc84e

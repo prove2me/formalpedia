@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_08.Thm_GlobalTheory_Unf_FB_ThLawsL_zEll_rat
 -- name    : GlobalTheory.Unf.FB.ThLawsL.zEll_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:00:30.634609+00:00
 -- url     : https://prove2.me/theorems/31088540-292c-5bb6-9dec-ec8125991460

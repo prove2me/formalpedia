@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_1d.Thm_GlobalTheory_FinPl_CoreProj_wittCoreProjection_mem_lattice_of_splits
 -- name    : GlobalTheory.FinPl.CoreProj.wittCoreProjection_mem_lattice_of_splits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:54:47.658468+00:00
 -- url     : https://prove2.me/theorems/771de9dd-bae3-5cd5-928c-38147fdeade6

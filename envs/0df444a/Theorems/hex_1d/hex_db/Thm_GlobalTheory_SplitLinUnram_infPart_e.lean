@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_db.Thm_GlobalTheory_SplitLinUnram_infPart_e
 -- name    : GlobalTheory.SplitLinUnram.infPart_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:33:16.302103+00:00
 -- url     : https://prove2.me/theorems/1ddb92dc-6834-5d55-ae30-1829124d8f47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_df.Thm_GlobalTheory_SepRows_WeakSepPf_exists_reach_of_span
 -- name    : GlobalTheory.SepRows.WeakSepPf.exists_reach_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:26:00.577514+00:00
 -- url     : https://prove2.me/theorems/cadf3c37-3ee9-5a64-810f-c1284ad6b87e

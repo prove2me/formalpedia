@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_fe.Thm_GlobalTheory_CompanionTheory_MuC_hermS_facts
 -- name    : GlobalTheory.CompanionTheory.MuC.hermS_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:05:40.698283+00:00
 -- url     : https://prove2.me/theorems/a1fec8f9-47b9-5247-ae87-36f6716e8fcd

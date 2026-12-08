@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_52.Thm_GlobalTheory_ThreeLayers_null_first
 -- name    : GlobalTheory.ThreeLayers.null_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:02:01.784081+00:00
 -- url     : https://prove2.me/theorems/e75237d8-895b-5d2c-a2d8-2e1345015bff

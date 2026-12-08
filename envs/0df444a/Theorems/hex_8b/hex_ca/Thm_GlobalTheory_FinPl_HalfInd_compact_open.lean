@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ca.Thm_GlobalTheory_FinPl_HalfInd_compact_open
 -- name    : GlobalTheory.FinPl.HalfInd.compact_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:37:21.103799+00:00
 -- url     : https://prove2.me/theorems/8bcad789-a855-5efa-869e-b979010b4783

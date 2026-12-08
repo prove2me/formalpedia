@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ab.Thm_GlobalTheory_CompanionTheory_LcSplit_level_pick
 -- name    : GlobalTheory.CompanionTheory.LcSplit.level_pick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:08:28.158704+00:00
 -- url     : https://prove2.me/theorems/18aba54a-8d38-5493-8f54-d12ab6da9f24

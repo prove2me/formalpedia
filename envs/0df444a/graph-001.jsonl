@@ -71201,7 +71201,7 @@
 {"parent": "BKAR.Forest.ActiveBranchData.branchIntegralAux_eq_sum_orderedSimplexIntegralAux_mixedPartialList_standardInterp", "child": "BKAR.orderedSimplexIntegralAux_congr", "via": ["solution"]}
 {"parent": "BKAR.Forest.ActiveBranchData.branchIntegralAux_eq_sum_orderedSimplexIntegralAux_mixedPartialList_standardInterp", "child": "BKAR_OrderedRecursion", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.ActiveBranchData.branchIntegralAux_eq_sum_orderedSimplexIntegralAux_mixedPartialList_standardInterp", "child": "BKAR_OrderedRemainder", "via": ["solution", "statement"]}
-{"parent": "BKAR.Forest.ActiveBranchData.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR.Forest.OrderedGrowth.branchIntegral_eq_branchIntegralAux_one", "via": ["statement"]}
+{"parent": "BKAR.Forest.ActiveBranchData.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR.Forest.OrderedGrowth.branchIntegral_eq_branchIntegralAux_one", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.ActiveBranchData.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR_OrderedRecursion", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.ActiveBranchData.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR_OrderedRemainder", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.ActiveBranchData.branchIntegral_eq_sum_integrals_tail_partialDeriv", "child": "BKAR.Forest.ActiveBranchData.branchIntegralAux_eq_sum_integrals_tail_partialDeriv", "via": ["solution"]}
@@ -71396,8 +71396,8 @@
 {"parent": "BKAR.Forest.ActiveTerminalBranchData.branchIntegral_empty_eq_sum_support_edges_filter_tail_branchIntegralAux", "child": "BKAR.OrderedSimplexParams.tail", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.ActiveTerminalBranchData.branchIntegral_empty_eq_sum_support_edges_filter_tail_branchIntegralAux", "child": "BKAR_CubePartition_Support_Contribution", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.ActiveTerminalBranchData.branchIntegral_empty_eq_sum_support_edges_filter_tail_branchIntegralAux", "child": "BKAR_CubePartition_Support_Growth", "via": ["solution", "statement"]}
-{"parent": "BKAR.Forest.ActiveTerminalBranchData.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR.Forest.ActiveBranchData.branchIntegral_eq_branchIntegralAux_one", "via": ["statement"]}
-{"parent": "BKAR.Forest.ActiveTerminalBranchData.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR.Forest.OrderedGrowth.branchIntegral_eq_branchIntegralAux_one", "via": ["statement"]}
+{"parent": "BKAR.Forest.ActiveTerminalBranchData.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR.Forest.ActiveBranchData.branchIntegral_eq_branchIntegralAux_one", "via": ["solution", "statement"]}
+{"parent": "BKAR.Forest.ActiveTerminalBranchData.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR.Forest.OrderedGrowth.branchIntegral_eq_branchIntegralAux_one", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.ActiveTerminalBranchData.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR_OrderedRemainder", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.ActiveTerminalBranchData.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR_OrderedTerminalGrowth", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.ActiveTerminalBranchData.extension_activeEdges_eq_empty_of_tail_order_eq_nil", "child": "BKAR.Forest.TerminalGrowth.terminal_eq_initial_of_order_eq_nil", "via": ["solution"]}
@@ -72407,8 +72407,8 @@
 {"parent": "BKAR.Forest.TerminalGrowth.branchIntegral_emptyStart_eq_orderedSimplexIntegral_mixedPartialList_standardInterp", "child": "BKAR.Forest.TerminalGrowth.branchIntegral_eq_orderedSimplexIntegral_mixedPartialList_standardInterp", "via": ["solution"]}
 {"parent": "BKAR.Forest.TerminalGrowth.branchIntegral_emptyStart_eq_orderedSimplexIntegral_mixedPartialList_standardInterp", "child": "BKAR_OrderedRemainder", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.TerminalGrowth.branchIntegral_emptyStart_eq_orderedSimplexIntegral_mixedPartialList_standardInterp", "child": "BKAR_OrderedTerminalGrowth", "via": ["solution", "statement"]}
-{"parent": "BKAR.Forest.TerminalGrowth.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR.Forest.ActiveBranchData.branchIntegral_eq_branchIntegralAux_one", "via": ["statement"]}
-{"parent": "BKAR.Forest.TerminalGrowth.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR.Forest.OrderedGrowth.branchIntegral_eq_branchIntegralAux_one", "via": ["statement"]}
+{"parent": "BKAR.Forest.TerminalGrowth.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR.Forest.ActiveBranchData.branchIntegral_eq_branchIntegralAux_one", "via": ["solution", "statement"]}
+{"parent": "BKAR.Forest.TerminalGrowth.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR.Forest.OrderedGrowth.branchIntegral_eq_branchIntegralAux_one", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.TerminalGrowth.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR_OrderedRemainder", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.TerminalGrowth.branchIntegral_eq_branchIntegralAux_one", "child": "BKAR_OrderedTerminalGrowth", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.TerminalGrowth.branchIntegral_eq_orderedSimplexIntegral_mixedPartialList_interpWithFill", "child": "BKAR.EdgePath.IsSimplePath.reverse", "via": ["solution", "statement"]}

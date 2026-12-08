@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_61.Thm_GlobalTheory_HtWittLow_exists_local_bounds
 -- name    : GlobalTheory.HtWittLow.exists_local_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:59:12.032727+00:00
 -- url     : https://prove2.me/theorems/4b61d20e-0df5-5abb-b7cd-320b7417630c

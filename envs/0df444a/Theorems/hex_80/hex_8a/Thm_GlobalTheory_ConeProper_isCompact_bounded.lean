@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8a.Thm_GlobalTheory_ConeProper_isCompact_bounded
 -- name    : GlobalTheory.ConeProper.isCompact_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:53:41.549354+00:00
 -- url     : https://prove2.me/theorems/808a4b47-6bd0-572f-becc-6b24c7cb2442

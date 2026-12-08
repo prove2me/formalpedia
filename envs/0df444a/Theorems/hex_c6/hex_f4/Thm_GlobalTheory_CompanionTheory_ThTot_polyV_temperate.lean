@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f4.Thm_GlobalTheory_CompanionTheory_ThTot_polyV_temperate
 -- name    : GlobalTheory.CompanionTheory.ThTot.polyV_temperate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:01:41.961292+00:00
 -- url     : https://prove2.me/theorems/c6f45114-14bf-5852-a79c-027fcebc6a24

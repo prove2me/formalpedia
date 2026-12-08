@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ee.Thm_GlobalTheory_SliceLine_heis_slice
 -- name    : GlobalTheory.SliceLine.heis_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:29:21.167115+00:00
 -- url     : https://prove2.me/theorems/deee071f-9c0e-5c67-9ded-ebd37b0101c7

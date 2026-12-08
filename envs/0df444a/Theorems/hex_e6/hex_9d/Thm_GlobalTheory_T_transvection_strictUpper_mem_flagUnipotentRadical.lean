@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_9d.Thm_GlobalTheory_T_transvection_strictUpper_mem_flagUnipotentRadical
 -- name    : GlobalTheory.T.transvection_strictUpper_mem_flagUnipotentRadical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:32:07.397815+00:00
 -- url     : https://prove2.me/theorems/e69de214-5503-5158-a220-a2dc0432d77e

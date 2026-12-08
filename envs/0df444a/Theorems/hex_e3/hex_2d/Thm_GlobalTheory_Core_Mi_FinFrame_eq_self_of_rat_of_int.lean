@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_2d.Thm_GlobalTheory_Core_Mi_FinFrame_eq_self_of_rat_of_int
 -- name    : GlobalTheory.Core.Mi.FinFrame.eq_self_of_rat_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:14:02.163656+00:00
 -- url     : https://prove2.me/theorems/e32d1914-f3a3-58e0-bca4-935db9b0fb48

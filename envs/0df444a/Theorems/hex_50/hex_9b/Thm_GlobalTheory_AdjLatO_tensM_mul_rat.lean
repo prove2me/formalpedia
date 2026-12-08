@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_9b.Thm_GlobalTheory_AdjLatO_tensM_mul_rat
 -- name    : GlobalTheory.AdjLatO.tensM_mul_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:04:55.38524+00:00
 -- url     : https://prove2.me/theorems/509bc3e1-144b-52ed-9475-706214977184

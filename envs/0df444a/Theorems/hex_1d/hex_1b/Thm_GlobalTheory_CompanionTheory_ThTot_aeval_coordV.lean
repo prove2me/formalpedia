@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_1b.Thm_GlobalTheory_CompanionTheory_ThTot_aeval_coordV
 -- name    : GlobalTheory.CompanionTheory.ThTot.aeval_coordV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:04:35.693353+00:00
 -- url     : https://prove2.me/theorems/1d1b0e6a-ac37-5e6f-a3c8-4f38150859a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_9f.Thm_ObsArrivalPricing_phat_feasible
 -- name    : ObsArrivalPricing.phat_feasible
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T12:43:44.270102+00:00
 -- url     : https://prove2.me/theorems/539f6ab0-9bc5-40fe-836c-2cd35246c81e

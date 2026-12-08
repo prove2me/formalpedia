@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c4.Thm_GlobalTheory_T_unitaryAdelicTrivialAtPlacesSubgroup_antitone
 -- name    : GlobalTheory.T.unitaryAdelicTrivialAtPlacesSubgroup_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:11:05.387057+00:00
 -- url     : https://prove2.me/theorems/46c410a9-7570-590d-b8bc-0da6ff646072

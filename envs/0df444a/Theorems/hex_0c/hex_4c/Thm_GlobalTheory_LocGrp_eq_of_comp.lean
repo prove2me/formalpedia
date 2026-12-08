@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_4c.Thm_GlobalTheory_LocGrp_eq_of_comp
 -- name    : GlobalTheory.LocGrp.eq_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:54:30.176792+00:00
 -- url     : https://prove2.me/theorems/0c4c508b-e07a-5377-8577-5659ca441e77

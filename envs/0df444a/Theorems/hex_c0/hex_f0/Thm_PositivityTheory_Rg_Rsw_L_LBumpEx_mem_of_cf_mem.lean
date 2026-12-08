@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f0.Thm_PositivityTheory_Rg_Rsw_L_LBumpEx_mem_of_cf_mem
 -- name    : PositivityTheory.Rg.Rsw.L.LBumpEx.mem_of_cf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:35:48.311809+00:00
 -- url     : https://prove2.me/theorems/c0f0f6b9-298d-5955-a0d7-49c8a4e080ec

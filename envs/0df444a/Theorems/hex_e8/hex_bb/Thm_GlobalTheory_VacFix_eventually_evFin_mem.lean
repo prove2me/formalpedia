@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_bb.Thm_GlobalTheory_VacFix_eventually_evFin_mem
 -- name    : GlobalTheory.VacFix.eventually_evFin_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:25:53.731067+00:00
 -- url     : https://prove2.me/theorems/e8bb1974-3d59-597e-8780-cf970aa73d76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_23.Thm_GlobalTheory_FockTransport_sg_mul_self
 -- name    : GlobalTheory.FockTransport.sg_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:29:01.342483+00:00
 -- url     : https://prove2.me/theorems/21236956-6089-5d74-aea4-4af37e346340

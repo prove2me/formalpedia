@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_44.Thm_GlobalTheory_LabPin_principalCongruence_fixed_vector_rational_local_field
 -- name    : GlobalTheory.LabPin.principalCongruence_fixed_vector_rational_local_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:12:17.521239+00:00
 -- url     : https://prove2.me/theorems/6944c7a1-6f7a-57c3-aed1-dfe68756b304

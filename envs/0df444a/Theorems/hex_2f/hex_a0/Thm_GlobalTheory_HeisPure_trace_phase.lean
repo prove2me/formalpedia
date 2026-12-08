@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a0.Thm_GlobalTheory_HeisPure_trace_phase
 -- name    : GlobalTheory.HeisPure.trace_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:21:57.89927+00:00
 -- url     : https://prove2.me/theorems/2fa0f879-f20c-51c8-b854-cd5c39984da2

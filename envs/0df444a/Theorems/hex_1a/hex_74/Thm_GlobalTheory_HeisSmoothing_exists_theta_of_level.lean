@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_74.Thm_GlobalTheory_HeisSmoothing_exists_theta_of_level
 -- name    : GlobalTheory.HeisSmoothing.exists_theta_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:40:48.139743+00:00
 -- url     : https://prove2.me/theorems/1a74d0c8-eee9-5408-af92-b7c3d6ee6c6e

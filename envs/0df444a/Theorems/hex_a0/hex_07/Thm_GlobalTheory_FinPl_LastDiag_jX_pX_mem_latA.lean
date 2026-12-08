@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_07.Thm_GlobalTheory_FinPl_LastDiag_jX_pX_mem_latA
 -- name    : GlobalTheory.FinPl.LastDiag.jX_pX_mem_latA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:46:25.714752+00:00
 -- url     : https://prove2.me/theorems/a007ea93-5e80-5a50-826f-6d718bbf9055

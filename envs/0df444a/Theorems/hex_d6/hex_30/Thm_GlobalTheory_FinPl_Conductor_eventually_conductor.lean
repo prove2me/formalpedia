@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_30.Thm_GlobalTheory_FinPl_Conductor_eventually_conductor
 -- name    : GlobalTheory.FinPl.Conductor.eventually_conductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:08:00.669235+00:00
 -- url     : https://prove2.me/theorems/d630b671-d9b5-575a-989e-6bfc3d403410

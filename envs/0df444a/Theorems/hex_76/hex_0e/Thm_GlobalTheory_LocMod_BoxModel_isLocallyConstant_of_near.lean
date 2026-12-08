@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_0e.Thm_GlobalTheory_LocMod_BoxModel_isLocallyConstant_of_near
 -- name    : GlobalTheory.LocMod.BoxModel.isLocallyConstant_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:20:55.269677+00:00
 -- url     : https://prove2.me/theorems/760e78bf-bf23-5053-9b3f-3270e4f78a59

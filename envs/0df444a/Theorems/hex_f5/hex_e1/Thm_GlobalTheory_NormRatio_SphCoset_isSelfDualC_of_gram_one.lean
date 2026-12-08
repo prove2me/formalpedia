@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e1.Thm_GlobalTheory_NormRatio_SphCoset_isSelfDualC_of_gram_one
 -- name    : GlobalTheory.NormRatio.SphCoset.isSelfDualC_of_gram_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:30:21.778571+00:00
 -- url     : https://prove2.me/theorems/f5e1a689-6183-50fd-8fa8-dfe92544d9d5

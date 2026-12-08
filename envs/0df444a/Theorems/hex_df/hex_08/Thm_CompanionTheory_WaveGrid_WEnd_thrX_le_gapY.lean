@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_08.Thm_CompanionTheory_WaveGrid_WEnd_thrX_le_gapY
 -- name    : CompanionTheory.WaveGrid.WEnd.thrX_le_gapY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:03:00.384334+00:00
 -- url     : https://prove2.me/theorems/df086d08-2bf6-530b-9f42-b8b5d23cbe75

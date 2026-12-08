@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_8e.Thm_GlobalTheory_AdjLatO_xi0_inv_smul_starAdj
 -- name    : GlobalTheory.AdjLatO.xi0_inv_smul_starAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:00:36.395281+00:00
 -- url     : https://prove2.me/theorems/2c8e3554-a788-5b8d-b3c8-fc794233f2bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_af.Thm_GlobalTheory_SiegelTypings_familyObj_iff
 -- name    : GlobalTheory.SiegelTypings.familyObj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:54:01.131062+00:00
 -- url     : https://prove2.me/theorems/2aafafe1-e05d-531a-9177-d5b64174f9c0

@@ -91347,11 +91347,11 @@
 {"parent": "WhittleGittins.Retirement.theorem1_index_rule", "child": "WhittleGittins_Retirement_BanditProcess", "via": ["solution", "statement"]}
 {"parent": "WhittleGittins_Retirement_Supplement_SuperBanditProcess", "child": "WhittleGittins_Retirement_BanditProcess", "via": ["statement"]}
 {"parent": "Width4HSG.Main.lemma_10_2", "child": "Width4HSG_Main_Splice", "via": ["statement"]}
-{"parent": "Width4HSG.Main.lemma_3_5", "child": "Width4HSG_Main_SmallBias", "via": ["statement"]}
+{"parent": "Width4HSG.Main.lemma_3_5", "child": "Width4HSG_Main_SmallBias", "via": ["solution", "statement"]}
 {"parent": "Width4HSG.Main.lemma_4_2", "child": "Width4HSG_Main_EdgeProgram", "via": ["statement"]}
 {"parent": "Width4HSG.Main.lemma_4_3", "child": "Width4HSG_Main_EdgeProgram", "via": ["statement"]}
 {"parent": "Width4HSG.Main.lemma_4_3", "child": "Width4HSG_Main_Splice", "via": ["statement"]}
-{"parent": "Width4HSG.Main.lemma_6_3", "child": "Width4HSG_Main_LocalRepair", "via": ["statement"]}
+{"parent": "Width4HSG.Main.lemma_6_3", "child": "Width4HSG_Main_LocalRepair", "via": ["solution", "statement"]}
 {"parent": "Width4HSG.Main.theorem_2_3", "child": "Width4HSG_Main_Checkpoints", "via": ["statement"]}
 {"parent": "Width4HSG.Main.theorem_2_3", "child": "Width4HSG_Main_SmallBias", "via": ["statement"]}
 {"parent": "Width4HSG_Main_Checkpoints", "child": "Width4HSG_Main_LiveProgram", "via": ["statement"]}

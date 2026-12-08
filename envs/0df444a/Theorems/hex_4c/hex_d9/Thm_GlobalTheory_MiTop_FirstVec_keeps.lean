@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d9.Thm_GlobalTheory_MiTop_FirstVec_keeps
 -- name    : GlobalTheory.MiTop.FirstVec.keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:54:09.420291+00:00
 -- url     : https://prove2.me/theorems/4cd94b71-82bd-5cb2-a6ba-a09096ef76e9

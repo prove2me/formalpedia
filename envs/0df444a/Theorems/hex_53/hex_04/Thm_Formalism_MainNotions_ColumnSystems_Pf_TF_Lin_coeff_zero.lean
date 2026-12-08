@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_04.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_Lin_coeff_zero
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.Lin_coeff_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:49:13.187462+00:00
 -- url     : https://prove2.me/theorems/53040eae-ddb9-5a3a-a25c-7d074dd9d578

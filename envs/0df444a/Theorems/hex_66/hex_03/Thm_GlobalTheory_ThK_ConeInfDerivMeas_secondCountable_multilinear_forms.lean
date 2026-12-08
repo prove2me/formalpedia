@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_03.Thm_GlobalTheory_ThK_ConeInfDerivMeas_secondCountable_multilinear_forms
 -- name    : GlobalTheory.ThK.ConeInfDerivMeas.secondCountable_multilinear_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:19:43.853719+00:00
 -- url     : https://prove2.me/theorems/660306ba-58d9-5fba-884c-5d969e109e2d

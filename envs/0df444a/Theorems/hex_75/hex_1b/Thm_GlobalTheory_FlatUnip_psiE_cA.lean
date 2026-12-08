@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1b.Thm_GlobalTheory_FlatUnip_psiE_cA
 -- name    : GlobalTheory.FlatUnip.psiE_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:30:13.714901+00:00
 -- url     : https://prove2.me/theorems/751bc306-f1d5-55ce-8231-11f02fedd12f

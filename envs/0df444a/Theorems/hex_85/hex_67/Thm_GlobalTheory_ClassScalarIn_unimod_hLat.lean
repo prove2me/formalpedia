@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_67.Thm_GlobalTheory_ClassScalarIn_unimod_hLat
 -- name    : GlobalTheory.ClassScalarIn.unimod_hLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:24:01.202528+00:00
 -- url     : https://prove2.me/theorems/856717d9-85fb-52dc-9bd9-f780c60911b4

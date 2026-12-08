@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c8.Thm_GlobalTheory_MidUnfold_mem_capN
 -- name    : GlobalTheory.MidUnfold.mem_capN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:29:01.374586+00:00
 -- url     : https://prove2.me/theorems/32c89883-788d-5680-bf9d-07578d919cf1

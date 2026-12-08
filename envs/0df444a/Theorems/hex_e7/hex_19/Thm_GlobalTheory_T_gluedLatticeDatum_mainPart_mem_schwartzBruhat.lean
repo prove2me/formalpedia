@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_19.Thm_GlobalTheory_T_gluedLatticeDatum_mainPart_mem_schwartzBruhat
 -- name    : GlobalTheory.T.gluedLatticeDatum_mainPart_mem_schwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:13:04.310672+00:00
 -- url     : https://prove2.me/theorems/e7191097-62be-5f4c-8c53-3abb10c61c07

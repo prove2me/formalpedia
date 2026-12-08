@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_3b.Thm_GlobalTheory_AscFin_ProjTgt_rat_mul_mem_hatMx
 -- name    : GlobalTheory.AscFin.ProjTgt.rat_mul_mem_hatMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:04:22.218497+00:00
 -- url     : https://prove2.me/theorems/a53b8a9b-84cb-5b8c-a69b-b3084b22313d

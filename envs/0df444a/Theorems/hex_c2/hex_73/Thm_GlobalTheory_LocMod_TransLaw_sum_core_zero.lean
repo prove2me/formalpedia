@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_73.Thm_GlobalTheory_LocMod_TransLaw_sum_core_zero
 -- name    : GlobalTheory.LocMod.TransLaw.sum_core_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:55:00.421873+00:00
 -- url     : https://prove2.me/theorems/c27395d7-75d4-54fc-82f0-61efbb89eee3

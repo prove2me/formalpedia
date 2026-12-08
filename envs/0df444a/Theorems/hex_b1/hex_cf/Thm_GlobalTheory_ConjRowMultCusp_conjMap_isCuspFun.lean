@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_cf.Thm_GlobalTheory_ConjRowMultCusp_conjMap_isCuspFun
 -- name    : GlobalTheory.ConjRowMultCusp.conjMap_isCuspFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:19:24.541761+00:00
 -- url     : https://prove2.me/theorems/b1cff06d-88e6-5b4c-865a-b9fca00d8056

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_53.Thm_GlobalTheory_LocMod_LinSpace_isThetaFunO_add
 -- name    : GlobalTheory.LocMod.LinSpace.isThetaFunO_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:19:21.231403+00:00
 -- url     : https://prove2.me/theorems/6e537d91-478b-527a-a9f1-be72a95ff09c

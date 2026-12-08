@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_f7.Thm_GlobalTheory_AscFin_LineZero_exists_vacG_lineLat_zero
 -- name    : GlobalTheory.AscFin.LineZero.exists_vacG_lineLat_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:20:44.385559+00:00
 -- url     : https://prove2.me/theorems/51f71c29-85b8-56b8-aff5-80a143e19de6

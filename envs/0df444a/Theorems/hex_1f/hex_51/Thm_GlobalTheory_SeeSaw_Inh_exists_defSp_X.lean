@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_51.Thm_GlobalTheory_SeeSaw_Inh_exists_defSp_X
 -- name    : GlobalTheory.SeeSaw.Inh.exists_defSp_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:15:49.523508+00:00
 -- url     : https://prove2.me/theorems/1f51e6d5-4e1e-590b-8b0b-0d9510593b05

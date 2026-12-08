@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_91.Thm_GlobalTheory_IwaPlace_DualIso_smul_mem_of_isSDAt
 -- name    : GlobalTheory.IwaPlace.DualIso.smul_mem_of_isSDAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:18:34.562911+00:00
 -- url     : https://prove2.me/theorems/2a91c007-c31b-5a58-bb7f-1063ba882bee

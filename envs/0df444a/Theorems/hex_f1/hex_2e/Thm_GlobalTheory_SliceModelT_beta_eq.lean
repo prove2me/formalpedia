@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_2e.Thm_GlobalTheory_SliceModelT_beta_eq
 -- name    : GlobalTheory.SliceModelT.beta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:20:35.968638+00:00
 -- url     : https://prove2.me/theorems/f12e321c-b1f1-572d-a223-028c3b409c44

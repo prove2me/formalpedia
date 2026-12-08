@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_25.Thm_GlobalTheory_PsiUnrAlmostAll_main
 -- name    : GlobalTheory.PsiUnrAlmostAll.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:58:22.932396+00:00
 -- url     : https://prove2.me/theorems/b725fdb1-c3b8-53cf-9d1c-158a19c1a5d3

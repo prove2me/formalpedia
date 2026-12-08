@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_8f.Thm_GlobalTheory_LocOm_nabs_pos_of_unit
 -- name    : GlobalTheory.LocOm.nabs_pos_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:31:25.604151+00:00
 -- url     : https://prove2.me/theorems/dd8f66ee-d031-5e30-b569-eb2680cef190

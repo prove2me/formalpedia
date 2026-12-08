@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_af.Thm_PositivityTheory_Rg_Rsw_L_LRowTotal_real_eq
 -- name    : PositivityTheory.Rg.Rsw.L.LRowTotal.real_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:02:25.402063+00:00
 -- url     : https://prove2.me/theorems/78aff83f-cc37-545f-979e-35a9aeace7b5

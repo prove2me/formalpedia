@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e1.Thm_GlobalTheory_Unf_FlagSub_centre_cocompact
 -- name    : GlobalTheory.Unf.FlagSub.centre_cocompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:09:00.300033+00:00
 -- url     : https://prove2.me/theorems/26e142a6-7fad-5f6e-9d27-b4b60cd43004

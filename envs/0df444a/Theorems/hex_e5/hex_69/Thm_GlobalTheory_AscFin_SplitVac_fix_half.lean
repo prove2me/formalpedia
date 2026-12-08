@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_69.Thm_GlobalTheory_AscFin_SplitVac_fix_half
 -- name    : GlobalTheory.AscFin.SplitVac.fix_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:54:54.16381+00:00
 -- url     : https://prove2.me/theorems/e5693677-7eb4-5236-8f76-86186e52a352

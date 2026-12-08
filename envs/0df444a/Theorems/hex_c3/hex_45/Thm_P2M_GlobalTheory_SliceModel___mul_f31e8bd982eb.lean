@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_45.Thm_P2M_GlobalTheory_SliceModel___mul_f31e8bd982eb
 -- name    : P2M_GlobalTheory_SliceModel___mul_f31e8bd982eb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:22:10.976473+00:00
 -- url     : https://prove2.me/theorems/c34573c2-cf5c-54c2-a9ce-c645944b4d2a

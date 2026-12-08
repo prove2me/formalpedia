@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4f.Thm_GlobalTheory_T_annihilator_adelic_lattice_compact
 -- name    : GlobalTheory.T.annihilator_adelic_lattice_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:44:59.795478+00:00
 -- url     : https://prove2.me/theorems/ff4f7300-44bf-5908-8d8c-214ca9fef051

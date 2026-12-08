@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d3.Thm_GlobalTheory_T_besselDoubleStepUnfolding_of_unfoldings_and_link
 -- name    : GlobalTheory.T.besselDoubleStepUnfolding_of_unfoldings_and_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:51:19.233995+00:00
 -- url     : https://prove2.me/theorems/fad30018-219d-5038-8e00-74954bf50f27

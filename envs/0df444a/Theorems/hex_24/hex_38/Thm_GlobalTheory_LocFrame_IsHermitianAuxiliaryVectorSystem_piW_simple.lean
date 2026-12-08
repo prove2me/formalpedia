@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_38.Thm_GlobalTheory_LocFrame_IsHermitianAuxiliaryVectorSystem_piW_simple
 -- name    : GlobalTheory.LocFrame.IsHermitianAuxiliaryVectorSystem.piW_simple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T20:52:27.123343+00:00
 -- url     : https://prove2.me/theorems/2438db44-02e7-550e-88a5-442c13e8a3ed

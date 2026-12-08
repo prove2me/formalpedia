@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_70.Thm_CollectiveDFS_base_three
 -- name    : CollectiveDFS.base_three
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T16:09:05.301807+00:00
 -- url     : https://prove2.me/theorems/f6703b09-9747-4bc0-aa9b-2cc758c7c816

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_43.Thm_GlobalTheory_SliceLine_frame_card
 -- name    : GlobalTheory.SliceLine.frame_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:29:22.308417+00:00
 -- url     : https://prove2.me/theorems/9f43d847-1afa-5a9a-b608-e2e41e9f0050

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d1.Thm_GlobalTheory_KapVac_half_adj
 -- name    : GlobalTheory.KapVac.half_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:01:26.527804+00:00
 -- url     : https://prove2.me/theorems/2fd17c9f-2ebf-501b-835d-f39fad43f963

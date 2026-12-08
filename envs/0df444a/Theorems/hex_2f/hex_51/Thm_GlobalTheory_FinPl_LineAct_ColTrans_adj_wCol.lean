@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_51.Thm_GlobalTheory_FinPl_LineAct_ColTrans_adj_wCol
 -- name    : GlobalTheory.FinPl.LineAct.ColTrans.adj_wCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:47:03.241666+00:00
 -- url     : https://prove2.me/theorems/2f51c7ea-6a83-5941-af18-d6240c67a1d6

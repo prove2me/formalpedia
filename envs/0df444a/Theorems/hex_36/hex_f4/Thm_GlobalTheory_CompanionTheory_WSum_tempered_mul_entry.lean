@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f4.Thm_GlobalTheory_CompanionTheory_WSum_tempered_mul_entry
 -- name    : GlobalTheory.CompanionTheory.WSum.tempered_mul_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:17:26.890985+00:00
 -- url     : https://prove2.me/theorems/36f49656-206a-50cc-91e5-c1d30a4f50ab

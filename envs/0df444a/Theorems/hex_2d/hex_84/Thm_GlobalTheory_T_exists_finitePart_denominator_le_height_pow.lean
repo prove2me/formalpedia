@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_84.Thm_GlobalTheory_T_exists_finitePart_denominator_le_height_pow
 -- name    : GlobalTheory.T.exists_finitePart_denominator_le_height_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:32:46.594669+00:00
 -- url     : https://prove2.me/theorems/2d84358f-82f5-5e5f-929c-942f717f60fd

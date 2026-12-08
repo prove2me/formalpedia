@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_cc.Thm_GlobalTheory_Core_Mi_exists_isDec_finM
 -- name    : GlobalTheory.Core.Mi.exists_isDec_finM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:11:58.278575+00:00
 -- url     : https://prove2.me/theorems/0acc0365-b1b8-5dac-b688-833092dfc26b

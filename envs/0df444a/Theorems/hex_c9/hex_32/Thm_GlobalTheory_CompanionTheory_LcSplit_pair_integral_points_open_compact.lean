@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_32.Thm_GlobalTheory_CompanionTheory_LcSplit_pair_integral_points_open_compact
 -- name    : GlobalTheory.CompanionTheory.LcSplit.pair_integral_points_open_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:06:21.090605+00:00
 -- url     : https://prove2.me/theorems/c93294f0-7aaa-5505-81c6-d0474ced9540

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_91.Thm_GlobalTheory_FinPl_latO_algebra
 -- name    : GlobalTheory.FinPl.latO_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:07:18.201907+00:00
 -- url     : https://prove2.me/theorems/dc912398-a4c8-5223-bbf3-11e9e50fceda

@@ -58646,29 +58646,29 @@
 {"parent": "GlobalTheory.GO.ChRoot.lam_root", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IntAtNatCast", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIdempotentComponentOfGroupElementStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIdempotentComponentOfGroupElement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIdempotentComponentOfGroupElementStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConstMemBddAut", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "GlobalTheory.AmpleSpan.EmbedsBy.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "GlobalTheory.AmpleSpan.EmbedsBy.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Statements_SemistableTorsion_UTorsSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_UniformisedModelTorsionPointsGroupPairingStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_UniformisedModelValuationDataStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "GlobalTheory.MulPull.HasGen.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "GlobalTheory.MulPull.HasGen.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SymmetricLiftNormalisedPullbackThetaSmulStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_IsThetaPtOverMove", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SemistableReduction__SemistableReductionSt_184d2c70c106979e", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_FamMod", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsIntegralBasisCombinationOfIntegralFamily", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "GlobalTheory.SecRingIso.IsQuot.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "GlobalTheory.SecRingIso.IsQuot.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsFibreSectionLinearCombIffExpansionSumStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_FibreSectionLinearCombExistsUniqueThetaActionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBC", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_AllDV", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ExistsRosatiGen", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PeriodicValuation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsNormPull", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "GlobalTheory.TorusCoord.IsPointOf.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "GlobalTheory.TorusCoord.IsPointOf.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ValuationNonnegIffSpanMultiplicationTranslatesStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "GlobalTheory.MulSplit.IsG.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "GlobalTheory.MulSplit.IsG.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LeviTensor.evMap_equivariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContractsTensorProductChain", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LeviTensor.evMap_equivariant", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_SegmentRepresentation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LeviTensor.evMap_equivariant", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_ZelevinskyJacquet_FineJacquetModules_SegDefs", "via": ["solution", "statement"]}

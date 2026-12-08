@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_07.Thm_GlobalTheory_LocMod_SevPl_cP_cP
 -- name    : GlobalTheory.LocMod.SevPl.cP_cP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:19:06.131499+00:00
 -- url     : https://prove2.me/theorems/d30781ca-3290-5672-8e75-aadb8e67dad0

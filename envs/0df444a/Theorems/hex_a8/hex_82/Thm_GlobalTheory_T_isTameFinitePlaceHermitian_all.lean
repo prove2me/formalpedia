@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_82.Thm_GlobalTheory_T_isTameFinitePlaceHermitian_all
 -- name    : GlobalTheory.T.isTameFinitePlaceHermitian_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:06:05.829469+00:00
 -- url     : https://prove2.me/theorems/a882b84d-d430-5b8b-92f2-a2962bcb9fd0

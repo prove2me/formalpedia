@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_de.Thm_GlobalTheory_ConeArchB_continuous_of_weak
 -- name    : GlobalTheory.ConeArchB.continuous_of_weak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:27:22.873081+00:00
 -- url     : https://prove2.me/theorems/a5de6001-fbb6-5adc-9eb4-96dfb8984691

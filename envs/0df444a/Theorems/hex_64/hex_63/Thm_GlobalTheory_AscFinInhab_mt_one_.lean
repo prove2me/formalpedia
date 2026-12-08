@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_63.Thm_GlobalTheory_AscFinInhab_mt_one_
 -- name    : GlobalTheory.AscFinInhab.mt_one_
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:01:20.412018+00:00
 -- url     : https://prove2.me/theorems/64635993-0d28-56f8-a9ec-d6cc9add92fc

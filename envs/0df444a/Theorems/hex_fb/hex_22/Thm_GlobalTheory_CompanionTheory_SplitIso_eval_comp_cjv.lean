@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_22.Thm_GlobalTheory_CompanionTheory_SplitIso_eval_comp_cjv
 -- name    : GlobalTheory.CompanionTheory.SplitIso.eval_comp_cjv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:38:59.493485+00:00
 -- url     : https://prove2.me/theorems/fb220b51-5fda-572d-83bb-881d20d7cbca

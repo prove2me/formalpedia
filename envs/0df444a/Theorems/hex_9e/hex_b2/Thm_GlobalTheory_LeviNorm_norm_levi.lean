@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b2.Thm_GlobalTheory_LeviNorm_norm_levi
 -- name    : GlobalTheory.LeviNorm.norm_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:12:22.859615+00:00
 -- url     : https://prove2.me/theorems/9eb2e420-6e69-5e97-9394-8d9c8176b8c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_e5.Thm_GlobalTheory_ConeArchDecay_exists_one_add_le
 -- name    : GlobalTheory.ConeArchDecay.exists_one_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:57:12.362144+00:00
 -- url     : https://prove2.me/theorems/dee5b0f2-8d49-533e-98dd-6d21439903d1

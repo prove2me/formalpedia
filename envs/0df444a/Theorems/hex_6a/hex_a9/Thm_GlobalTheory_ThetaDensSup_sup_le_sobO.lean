@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a9.Thm_GlobalTheory_ThetaDensSup_sup_le_sobO
 -- name    : GlobalTheory.ThetaDensSup.sup_le_sobO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:56:23.671639+00:00
 -- url     : https://prove2.me/theorems/6aa9df4d-c0f2-5b0f-8a97-063f8d6a82c8

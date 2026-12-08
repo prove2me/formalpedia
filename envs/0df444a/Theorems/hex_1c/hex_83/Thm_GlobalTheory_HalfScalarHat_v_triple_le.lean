@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_83.Thm_GlobalTheory_HalfScalarHat_v_triple_le
 -- name    : GlobalTheory.HalfScalarHat.v_triple_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:02:26.314594+00:00
 -- url     : https://prove2.me/theorems/1c83724f-5cee-5998-97c3-559fb479dffe

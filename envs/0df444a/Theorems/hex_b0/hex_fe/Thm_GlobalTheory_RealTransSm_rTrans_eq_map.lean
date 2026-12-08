@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_fe.Thm_GlobalTheory_RealTransSm_rTrans_eq_map
 -- name    : GlobalTheory.RealTransSm.rTrans_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:04:59.384479+00:00
 -- url     : https://prove2.me/theorems/b0fe2be3-27a1-5a8e-88a2-0d55c92ada13

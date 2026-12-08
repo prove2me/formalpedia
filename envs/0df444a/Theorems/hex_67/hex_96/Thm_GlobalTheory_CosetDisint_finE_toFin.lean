@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_96.Thm_GlobalTheory_CosetDisint_finE_toFin
 -- name    : GlobalTheory.CosetDisint.finE_toFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:19:39.790584+00:00
 -- url     : https://prove2.me/theorems/6796df84-b3f4-524e-a58f-d99e66aadba5

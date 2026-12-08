@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a0.Thm_GlobalTheory_ThK_CuspTransfer_setIntegral_eq_zero_of_semi
 -- name    : GlobalTheory.ThK.CuspTransfer.setIntegral_eq_zero_of_semi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:10:43.501375+00:00
 -- url     : https://prove2.me/theorems/75a0f57f-8294-5467-95b1-4188372566f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3f.Thm_GlobalTheory_LocMod_Witness_exists_unitary_supportedAt_place_of_mul_eq_idem
 -- name    : GlobalTheory.LocMod.Witness.exists_unitary_supportedAt_place_of_mul_eq_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:26:45.700067+00:00
 -- url     : https://prove2.me/theorems/063f7f12-24b9-5681-813e-7f82891474e8

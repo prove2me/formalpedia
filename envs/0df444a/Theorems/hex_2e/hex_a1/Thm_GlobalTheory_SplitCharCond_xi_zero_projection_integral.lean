@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a1.Thm_GlobalTheory_SplitCharCond_xi_zero_projection_integral
 -- name    : GlobalTheory.SplitCharCond.xi_zero_projection_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:05:20.566166+00:00
 -- url     : https://prove2.me/theorems/2ea18464-4714-5255-a514-1044d282e69c

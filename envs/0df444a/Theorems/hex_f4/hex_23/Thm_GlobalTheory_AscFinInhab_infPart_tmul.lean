@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_23.Thm_GlobalTheory_AscFinInhab_infPart_tmul
 -- name    : GlobalTheory.AscFinInhab.infPart_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:59:17.675808+00:00
 -- url     : https://prove2.me/theorems/f423e624-7f95-5bd8-bf81-43c9470eb6ff

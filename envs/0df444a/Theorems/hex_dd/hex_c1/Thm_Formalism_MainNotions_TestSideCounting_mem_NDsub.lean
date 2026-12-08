@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c1.Thm_Formalism_MainNotions_TestSideCounting_mem_NDsub
 -- name    : Formalism.MainNotions.TestSideCounting.mem_NDsub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:17:38.090256+00:00
 -- url     : https://prove2.me/theorems/ddc12efd-1b24-547f-926d-1320ee4c7c66

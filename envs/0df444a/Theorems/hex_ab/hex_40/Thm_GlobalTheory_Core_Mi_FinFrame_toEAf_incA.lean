@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_40.Thm_GlobalTheory_Core_Mi_FinFrame_toEAf_incA
 -- name    : GlobalTheory.Core.Mi.FinFrame.toEAf_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:13:26.739533+00:00
 -- url     : https://prove2.me/theorems/ab4039c6-85c6-54ee-9779-3ea61da7dec6

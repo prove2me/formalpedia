@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5f.Thm_GlobalTheory_T_principalCongruence_mem_latticeCongruenceLevel
 -- name    : GlobalTheory.T.principalCongruence_mem_latticeCongruenceLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:29:06.814864+00:00
 -- url     : https://prove2.me/theorems/5a5f8ef0-9c2d-512f-8b45-c43d13b25e15

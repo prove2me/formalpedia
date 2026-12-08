@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_20.Thm_PositivityTheory_Rg_Sw_Glob_GenFinLocHf_locSub
 -- name    : PositivityTheory.Rg.Sw.Glob.GenFinLocHf.locSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:39:49.892379+00:00
 -- url     : https://prove2.me/theorems/8a20832e-5c6c-5c0e-9fae-4b0b5673562f

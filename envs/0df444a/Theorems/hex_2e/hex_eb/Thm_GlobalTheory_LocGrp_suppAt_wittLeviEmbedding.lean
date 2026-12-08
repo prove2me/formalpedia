@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_eb.Thm_GlobalTheory_LocGrp_suppAt_wittLeviEmbedding
 -- name    : GlobalTheory.LocGrp.suppAt_wittLeviEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:53:17.057331+00:00
 -- url     : https://prove2.me/theorems/2eebcc6c-5678-5d7f-a24b-e823ebf05bdf

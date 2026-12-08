@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ae.Thm_Formalism_L2_Col_recChain_Kmap_ofKer
 -- name    : Formalism.L2.Col.recChain_Kmap_ofKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:10:43.783501+00:00
 -- url     : https://prove2.me/theorems/9cae7c22-45dc-5e91-9dea-7fa8aa9aeaca

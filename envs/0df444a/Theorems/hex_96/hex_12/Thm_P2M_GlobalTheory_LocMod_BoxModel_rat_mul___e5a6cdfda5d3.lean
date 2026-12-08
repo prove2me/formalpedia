@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_12.Thm_P2M_GlobalTheory_LocMod_BoxModel_rat_mul___e5a6cdfda5d3
 -- name    : P2M_GlobalTheory_LocMod_BoxModel_rat_mul___e5a6cdfda5d3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:26:28.040818+00:00
 -- url     : https://prove2.me/theorems/96129e2d-0f45-5e2c-8bd3-691b6cf9b30f

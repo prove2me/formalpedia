@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ad.Thm_GlobalTheory_MidUnfold_stab_mul_shear
 -- name    : GlobalTheory.MidUnfold.stab_mul_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:30:00.046012+00:00
 -- url     : https://prove2.me/theorems/aead6d37-e83f-53d7-9746-e5e2575f1316

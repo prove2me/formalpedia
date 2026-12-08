@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b2.Thm_GlobalTheory_Unf_RealMove_realSize_le_of_isCompact
 -- name    : GlobalTheory.Unf.RealMove.realSize_le_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:34:01.696805+00:00
 -- url     : https://prove2.me/theorems/edb21199-f652-5b9f-a22d-a606b540d120

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e7.Thm_GlobalTheory_T_x0_mem_ratMx_and_exists_rat_leftInverse
 -- name    : GlobalTheory.T.x0_mem_ratMx_and_exists_rat_leftInverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:43:06.236307+00:00
 -- url     : https://prove2.me/theorems/d8e76f51-18aa-5ae6-88f8-170a4ceb4f51

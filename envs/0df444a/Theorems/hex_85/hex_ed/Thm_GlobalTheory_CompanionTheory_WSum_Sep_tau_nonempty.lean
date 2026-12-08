@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ed.Thm_GlobalTheory_CompanionTheory_WSum_Sep_tau_nonempty
 -- name    : GlobalTheory.CompanionTheory.WSum.Sep.tau_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:26:25.210498+00:00
 -- url     : https://prove2.me/theorems/85ed8a46-19c4-5b0a-af03-c23b39ef792f

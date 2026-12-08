@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b6.Thm_GlobalTheory_FunObj_TieLev_mem_iter_gen
 -- name    : GlobalTheory.FunObj.TieLev.mem_iter_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:20:19.439195+00:00
 -- url     : https://prove2.me/theorems/07b64b91-4b57-581b-928a-da4f60e5d33a

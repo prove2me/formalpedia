@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_5a.Thm_GlobalTheory_CondBound_annihilator_finPart_compact
 -- name    : GlobalTheory.CondBound.annihilator_finPart_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:07:15.640777+00:00
 -- url     : https://prove2.me/theorems/3d5a3a50-1169-552f-ab78-909eed2920df

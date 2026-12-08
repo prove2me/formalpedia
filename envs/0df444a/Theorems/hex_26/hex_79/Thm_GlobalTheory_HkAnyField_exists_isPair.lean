@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_79.Thm_GlobalTheory_HkAnyField_exists_isPair
 -- name    : GlobalTheory.HkAnyField.exists_isPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:57:12.645389+00:00
 -- url     : https://prove2.me/theorems/2679d5c8-4fa7-5b71-9d4b-c53e759c28aa

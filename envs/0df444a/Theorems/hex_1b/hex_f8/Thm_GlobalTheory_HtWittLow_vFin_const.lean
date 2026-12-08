@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_f8.Thm_GlobalTheory_HtWittLow_vFin_const
 -- name    : GlobalTheory.HtWittLow.vFin_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:00:28.093484+00:00
 -- url     : https://prove2.me/theorems/1bf8824e-043d-5062-90bf-7595b21086a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3e.Thm_GlobalTheory_T_exists_adapted_witt_basis
 -- name    : GlobalTheory.T.exists_adapted_witt_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:01:27.445532+00:00
 -- url     : https://prove2.me/theorems/ad3e0d4c-d86f-57a4-80fe-fc7d6473d8cf

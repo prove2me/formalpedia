@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_44.Thm_GlobalTheory_T_period_integrable_bounded_by_product_of_norms
 -- name    : GlobalTheory.T.period_integrable_bounded_by_product_of_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:02:08.86311+00:00
 -- url     : https://prove2.me/theorems/57441af0-459a-5f4a-a3b8-ef7b8ac703e3

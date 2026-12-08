@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a1.Thm_GlobalTheory_T_skewHermitian_tracePairing_standardCharacter_perfect
 -- name    : GlobalTheory.T.skewHermitian_tracePairing_standardCharacter_perfect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:12:25.173026+00:00
 -- url     : https://prove2.me/theorems/c0a1afd2-460d-52cd-befb-351d633cb38a

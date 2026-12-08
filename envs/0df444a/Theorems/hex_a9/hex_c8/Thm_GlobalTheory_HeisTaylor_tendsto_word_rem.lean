@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c8.Thm_GlobalTheory_HeisTaylor_tendsto_word_rem
 -- name    : GlobalTheory.HeisTaylor.tendsto_word_rem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:07:45.613327+00:00
 -- url     : https://prove2.me/theorems/a9c81503-d725-5e2e-9303-66dbef1e2f05

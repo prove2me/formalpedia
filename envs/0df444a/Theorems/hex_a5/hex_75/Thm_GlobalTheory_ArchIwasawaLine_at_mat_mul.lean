@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_75.Thm_GlobalTheory_ArchIwasawaLine_at_mat_mul
 -- name    : GlobalTheory.ArchIwasawaLine.at_mat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:51:12.012032+00:00
 -- url     : https://prove2.me/theorems/a5754ab4-94ec-5bbf-8c66-66618b7b8368

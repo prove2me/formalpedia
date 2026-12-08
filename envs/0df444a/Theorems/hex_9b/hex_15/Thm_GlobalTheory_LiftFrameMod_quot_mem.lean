@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_15.Thm_GlobalTheory_LiftFrameMod_quot_mem
 -- name    : GlobalTheory.LiftFrameMod.quot_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:37:44.502473+00:00
 -- url     : https://prove2.me/theorems/9b1565ff-fb0d-56db-b87e-bbe6398e199b

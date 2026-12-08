@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_34.Thm_Formalism_L2_Col_twDGam_pos
 -- name    : Formalism.L2.Col.twDGam_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:10:52.271404+00:00
 -- url     : https://prove2.me/theorems/88348e11-95e1-52d9-bd40-aba970bf3ff5

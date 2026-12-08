@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c2.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_LatCmp_coord_sig
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.LatCmp.coord_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:27:29.012147+00:00
 -- url     : https://prove2.me/theorems/a0c22b34-d17d-5900-a6bf-20ca7a349103

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7c.Thm_GlobalTheory_ThreeLayers_null_mid
 -- name    : GlobalTheory.ThreeLayers.null_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:03:42.985123+00:00
 -- url     : https://prove2.me/theorems/fe7cf60b-e4a1-5476-b70f-a804c624fc0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_93.Thm_GlobalTheory_T_exists_continuous_leftInvariant_rep_conjugateTensor
 -- name    : GlobalTheory.T.exists_continuous_leftInvariant_rep_conjugateTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:53:36.869157+00:00
 -- url     : https://prove2.me/theorems/b393c245-e302-51d4-ae75-ed9448ebce43

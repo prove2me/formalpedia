@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d1.Thm_GlobalTheory_InertIwasawaIso_tensNU_mul_inclR
 -- name    : GlobalTheory.InertIwasawaIso.tensNU_mul_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:08:32.299491+00:00
 -- url     : https://prove2.me/theorems/80d10819-a2d0-5787-a478-25c084e206c9

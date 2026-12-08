@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_37.Thm_GlobalTheory_Unf_FB_UniRad_exists_flag
 -- name    : GlobalTheory.Unf.FB.UniRad.exists_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:14:47.344073+00:00
 -- url     : https://prove2.me/theorems/723760d3-2187-55d2-b20e-b25cdcada57d

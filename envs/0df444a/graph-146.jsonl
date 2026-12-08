@@ -6480,7 +6480,7 @@
 {"parent": "GlobalTheory.T.branchingPairing_integral_upToExponents", "child": "Formalism_SharpRestriction_Divisibility_PrimeDegreeVariant", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.branchingPairing_integral_upToExponents", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueIsFunForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.branchingPairing_integral_upToExponents", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_InfClassAt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.branchingPairing_integral_upToExponents", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
+{"parent": "GlobalTheory.T.branchingPairing_integral_upToExponents", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.branchingPairing_integral_upToExponents", "child": "Formalism_PieriBlockIdeals_StatementLA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.branchingPairing_integral_upToExponents", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BranchingPairingIntegralUpToExponentsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowReal.genPer_row_add", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DefPerEqGenPer", "via": ["solution", "statement"]}
@@ -14678,7 +14678,7 @@
 {"parent": "GlobalTheory.KFinAvg.exists_isHaarKH", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsIsHaarProbabilityMaxCompactHermitian", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.BpCpt.NFId.nfTopId_of_lim", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutERCapAdjAsm", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.BpCpt.NFId.nfTopId_of_lim", "child": "CompanionTheory_AutomorphicTheory_CompactTopologicalForms_JacobiFieldSquareIntegrable", "via": ["solution", "statement"]}
-{"parent": "CompanionTheory.BpCpt.NFId.nfTopId_of_lim", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["statement"]}
+{"parent": "CompanionTheory.BpCpt.NFId.nfTopId_of_lim", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.BpCpt.NFId.nfTopId_of_lim", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_BetaCutoffLimit", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.BpCpt.NFId.nfTopId_of_lim", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutFpmDecay", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.BpCpt.NFId.nfTopId_of_lim", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutERAsm", "via": ["solution", "statement"]}
@@ -19840,19 +19840,19 @@
 {"parent": "GlobalTheory.SkewIndex.mem_YYl_skew_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndexStandardInfSkewThetaLatticeEqAbsNormPow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SkewIndex.mem_YYl_skew_iff", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_PtHomInjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SkewIndex.mem_YYl_skew_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CosetVecEq", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism.FourierDecayAlt.P.Qx2.Good.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism.FourierDecayAlt.P.Qx2.Good.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Development_AbelianVarietyTheory_PublishedTheorems_BesselIntegrals_BesselXiIntegrable", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["statement"]}
+{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism_HermitianCurvature_StatementU", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism_HermitianCurvature_LetterProductDoubleDegreeCount", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "GlobalTheory.HCXi.LeOne.base", "via": ["statement"]}
+{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "GlobalTheory.HCXi.LeOne.base", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_EnergyBoundPolynomialWeightPowCapelliEigenStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism.FourierDecayAlt.P.NFx1.TC.CD.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism.FourierDecayAlt.P.Qx6.HatData.Good.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism.FourierDecayAlt.P.NFx1.TC.CD.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism.FourierDecayAlt.P.Qx6.HatData.Good.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_EnergyBoundPolynomialWeightPowCapelliEigen", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism.FourierDecayAlt.P.EtaleIntegralityFacts.DB.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism.FourierDecayAlt.P.WirtingerOperators.ZOp.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism.FourierDecayAlt.P.EtaleIntegralityFacts.DB.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism.FourierDecayAlt.P.WirtingerOperators.ZOp.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen", "child": "Formalism_HermitianCurvature_StatementTBB", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VolRatioUnfold.tsum_coords", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_IsFibreMeasureFamilyMapHomeomorphStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VolRatioUnfold.tsum_coords", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsSchwartzBruhatIndicatorLocalLatticeCompletionStatement", "via": ["solution", "statement"]}
@@ -26809,7 +26809,7 @@
 {"parent": "GlobalTheory.T.pow_generator_eq_const_mul_vacuum_theta", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PowGeneratorEqConstMulVacuumThetaStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.pow_generator_eq_const_mul_vacuum_theta", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.pow_generator_eq_const_mul_vacuum_theta", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.pow_generator_eq_const_mul_vacuum_theta", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "GlobalTheory.T.pow_generator_eq_const_mul_vacuum_theta", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.pow_generator_eq_const_mul_vacuum_theta", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PowGeneratorEqConstMulVacuumTheta", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KSplitInd.gdet_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndicatorIntMMemSB", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KSplitInd.gdet_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntertwiningMapIntoInducedLeft", "via": ["solution", "statement"]}
@@ -28230,7 +28230,7 @@
 {"parent": "GlobalTheory.OneMapRef.exists_const_ortho", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsConstOrtho", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.exists_const_ortho", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_SupAtUnit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.exists_const_ortho", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsLevelTranslateJetNeZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OneMapRef.exists_const_ortho", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "GlobalTheory.OneMapRef.exists_const_ortho", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.exists_const_ortho", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_InputExistsOfMemberExists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.exists_const_ortho", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PowGeneratorEqConstMulVacuumTheta", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KZ.ES.Exact.lev_mono", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_DiagMod", "via": ["solution", "statement"]}
@@ -28620,20 +28620,20 @@
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.RhvRPf.pbOp_loc", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_IsAdmissibleSplittingCharPairMulTwist", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.RhvRPf.pbOp_loc", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDSRhvR", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.RhvRPf.pbOp_loc", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDSRhR", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism.FourierDecayAlt.P.Qx2.Good.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism.FourierDecayAlt.P.Qx2.Good.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Development_AbelianVarietyTheory_PublishedTheorems_BesselIntegrals_BesselXiIntegrable", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["statement"]}
+{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism_HermitianCurvature_StatementU", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism_HermitianCurvature_LetterProductDoubleDegreeCount", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "GlobalTheory.HCXi.LeOne.base", "via": ["statement"]}
-{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism.FourierDecayAlt.P.NFx1.TC.CD.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism.FourierDecayAlt.P.Qx6.HatData.Good.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "GlobalTheory.HCXi.LeOne.base", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism.FourierDecayAlt.P.NFx1.TC.CD.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism.FourierDecayAlt.P.Qx6.HatData.Good.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelZeroFormLeNormCOfEigenSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_EnergyBoundPolynomialWeightPowCapelliEigen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CapelliEigenfunctionPowSmulCompPolyFamilyEigenSuStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism.FourierDecayAlt.P.EtaleIntegralityFacts.DB.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism.FourierDecayAlt.P.WirtingerOperators.ZOp.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism.FourierDecayAlt.P.EtaleIntegralityFacts.DB.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism.FourierDecayAlt.P.WirtingerOperators.ZOp.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.energy_bound_gfPow_smul_comp_polyOp", "child": "Formalism_HermitianCurvature_StatementTBB", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutBP.nPt_append_one", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGermLow", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutBP.nPt_append_one", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_IntegralBoundOfParts", "via": ["solution", "statement"]}
@@ -35751,14 +35751,14 @@
 {"parent": "FunctorialResolution.Blowup.IsBlowupAlongIdealSheaf.of_isPullback_of_flat", "child": "Development_ResolutionOfSingularities_Foundations_Schemes_IdealSheafData", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Theta_IsoFrames_Chart_framePair_add_iso_5b8d6d8cafb8", "child": "GroundTheory_HeightsAndTheta_Theta_EisensteinZeta_AdicFrames_FramePairAddRight", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Theta_IsoFrames_Chart_framePair_add_iso_5b8d6d8cafb8", "child": "GroundTheory_HeightsAndTheta_Theta_EisensteinZeta_AdicFrames_IsHermitianForExH", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ExportSeries.HarmLattice.coefLatFn_fg", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
+{"parent": "GlobalTheory.ExportSeries.HarmLattice.coefLatFn_fg", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExportSeries.HarmLattice.coefLatFn_fg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HarmonicPolynomialEqZeroOfFunctionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExportSeries.HarmLattice.coefLatFn_fg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FockHarmonicValueSpaceMapEqDualWeylModuleFunctioStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExportSeries.HarmLattice.coefLatFn_fg", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousCoeffBlockAct", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExportSeries.HarmLattice.coefLatFn_fg", "child": "Formalism_LocalToGlobal_Columns_CoefModAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExportSeries.HarmLattice.coefLatFn_fg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FockHarmonicLatticeFgAndSpansValueSpace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExportSeries.HarmLattice.coefLatFn_fg", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AdmissibleEmptyOfGood", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ExportSeries.HarmLattice.coefLatFn_fg", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
+{"parent": "GlobalTheory.ExportSeries.HarmLattice.coefLatFn_fg", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.spectral_operator_A", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDSALoc", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.spectral_operator_A", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDSOpADone", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.spectral_operator_A", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDSAGrp", "via": ["solution", "statement"]}
@@ -62370,14 +62370,14 @@
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarBwdBetaS", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarOmLocPf", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarBwdBetaS", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarGlob", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarBwdBetaS", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarBwdBetaK", "via": ["statement"]}
-{"parent": "GlobalTheory.ExportSeries.HarmLattice.span_coefLatFn", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
+{"parent": "GlobalTheory.ExportSeries.HarmLattice.span_coefLatFn", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExportSeries.HarmLattice.span_coefLatFn", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HarmonicPolynomialEqZeroOfFunctionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExportSeries.HarmLattice.span_coefLatFn", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FockHarmonicValueSpaceMapEqDualWeylModuleFunctioStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExportSeries.HarmLattice.span_coefLatFn", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousCoeffBlockAct", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExportSeries.HarmLattice.span_coefLatFn", "child": "Formalism_LocalToGlobal_Columns_CoefModAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExportSeries.HarmLattice.span_coefLatFn", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FockHarmonicLatticeFgAndSpansValueSpace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExportSeries.HarmLattice.span_coefLatFn", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AdmissibleEmptyOfGood", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ExportSeries.HarmLattice.span_coefLatFn", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
+{"parent": "GlobalTheory.ExportSeries.HarmLattice.span_coefLatFn", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TransvConst.heisO_rat", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsIntegralSplitIdempotentOverTwo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TransvConst.heisO_rat", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousMovPair", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TransvConst.heisO_rat", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StandardAdelicCharacterLocalComponentNeOne", "via": ["solution", "statement"]}
@@ -66470,54 +66470,54 @@
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.opProp1_of_poly", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_RegularisedPairingViaPhase", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.opProp1_of_poly", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_NormDiagonalEntryDilationGeneratorLeOne", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.opProp1_of_poly", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDSOpR", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesFifth", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.IsRigFrame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.RepUniq.Same.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.IsRigFrame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.RepUniq.Same.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.TUniq.GeoGood.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ZM.TMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.AddLaw.Proportional.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.LocalQuad.HermClass.Congr.symm", "via": ["statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.TUniq.GeoGood.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.AddLaw.Proportional.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.LocalQuad.HermClass.Congr.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesFifthStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_fifth", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_ContinuousAtMN", "child": "Formalism.IndefR.Eqv.continuous_glueA", "via": ["statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_ContinuousAtMN", "child": "Formalism.IndefR.Eqv.eq_thetaC", "via": ["statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_ContinuousAtMN", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_FourierZeroN", "via": ["statement"]}

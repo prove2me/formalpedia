@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_68.Thm_Formalism_L2_Col_recClsLat_lattice
 -- name    : Formalism.L2.Col.recClsLat_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:11:18.318265+00:00
 -- url     : https://prove2.me/theorems/3268dc2c-b778-5bfb-9e84-88ffa1a6cbbb

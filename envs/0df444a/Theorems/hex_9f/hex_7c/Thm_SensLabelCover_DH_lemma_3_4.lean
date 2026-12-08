@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_7c.Thm_SensLabelCover_DH_lemma_3_4
 -- name    : SensLabelCover.DH.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T16:35:35.555212+00:00
 -- url     : https://prove2.me/theorems/9f7cab7d-77ea-4cdc-9a65-5c2dbc610eb5

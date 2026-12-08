@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_30.Thm_GlobalTheory_T_placeIdempotent_acts_on_supportedAndOff
 -- name    : GlobalTheory.T.placeIdempotent_acts_on_supportedAndOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:28:40.135497+00:00
 -- url     : https://prove2.me/theorems/a830b14e-b3b2-52cd-84d8-37a322526213

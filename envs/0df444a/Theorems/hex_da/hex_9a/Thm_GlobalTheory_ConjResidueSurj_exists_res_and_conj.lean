@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_9a.Thm_GlobalTheory_ConjResidueSurj_exists_res_and_conj
 -- name    : GlobalTheory.ConjResidueSurj.exists_res_and_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:39:14.68354+00:00
 -- url     : https://prove2.me/theorems/da9ad0f3-cf68-5e57-9c62-2422660bcdf5

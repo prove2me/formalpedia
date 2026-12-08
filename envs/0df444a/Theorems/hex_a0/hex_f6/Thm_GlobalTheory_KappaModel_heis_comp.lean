@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f6.Thm_GlobalTheory_KappaModel_heis_comp
 -- name    : GlobalTheory.KappaModel.heis_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:17:39.658173+00:00
 -- url     : https://prove2.me/theorems/a0f67835-6563-5ff2-b536-07c02d30a5e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_94.Thm_GlobalTheory_SliceModelT_resT_symm_left
 -- name    : GlobalTheory.SliceModelT.resT_symm_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:26:39.463237+00:00
 -- url     : https://prove2.me/theorems/7c94c1d3-78d8-5ed0-946a-808419c85c03

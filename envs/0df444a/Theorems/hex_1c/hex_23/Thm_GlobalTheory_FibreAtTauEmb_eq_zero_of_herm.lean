@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_23.Thm_GlobalTheory_FibreAtTauEmb_eq_zero_of_herm
 -- name    : GlobalTheory.FibreAtTauEmb.eq_zero_of_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:47:18.419588+00:00
 -- url     : https://prove2.me/theorems/1c2312d4-efe6-5b99-98ee-41e60e764c33

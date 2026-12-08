@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_95.Thm_GlobalTheory_FinPl_DiagInt_diag_int
 -- name    : GlobalTheory.FinPl.DiagInt.diag_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:19:05.25918+00:00
 -- url     : https://prove2.me/theorems/8195b6e3-f748-5e60-bbac-57e221e13736

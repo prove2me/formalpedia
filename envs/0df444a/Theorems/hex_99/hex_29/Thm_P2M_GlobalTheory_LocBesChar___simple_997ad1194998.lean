@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_29.Thm_P2M_GlobalTheory_LocBesChar___simple_997ad1194998
 -- name    : P2M_GlobalTheory_LocBesChar___simple_997ad1194998
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:52:19.81157+00:00
 -- url     : https://prove2.me/theorems/99293241-a003-530f-b485-57dd4d67887b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e1.Thm_GlobalTheory_CompanionTheory_WSum_integrable_schwartzA_haar
 -- name    : GlobalTheory.CompanionTheory.WSum.integrable_schwartzA_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:18:36.24154+00:00
 -- url     : https://prove2.me/theorems/19e197a8-5d9b-5b0f-b2f8-3016e8b65104

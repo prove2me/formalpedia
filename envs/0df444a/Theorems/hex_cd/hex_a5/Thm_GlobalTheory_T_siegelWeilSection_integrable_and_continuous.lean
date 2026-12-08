@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a5.Thm_GlobalTheory_T_siegelWeilSection_integrable_and_continuous
 -- name    : GlobalTheory.T.siegelWeilSection_integrable_and_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:31:21.562837+00:00
 -- url     : https://prove2.me/theorems/cda590bf-5722-587c-bd4c-dbee7ed12728

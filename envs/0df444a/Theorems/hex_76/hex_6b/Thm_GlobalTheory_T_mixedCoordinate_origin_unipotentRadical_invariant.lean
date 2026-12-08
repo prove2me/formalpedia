@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_6b.Thm_GlobalTheory_T_mixedCoordinate_origin_unipotentRadical_invariant
 -- name    : GlobalTheory.T.mixedCoordinate_origin_unipotentRadical_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:22:07.027642+00:00
 -- url     : https://prove2.me/theorems/766b2a28-3a67-5350-95cd-15f86f75dc72

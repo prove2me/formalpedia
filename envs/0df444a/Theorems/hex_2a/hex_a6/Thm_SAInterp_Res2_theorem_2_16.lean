@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_a6.Thm_SAInterp_Res2_theorem_2_16
 -- name    : SAInterp.Res2.theorem_2_16
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:38:37.266553+00:00
 -- url     : https://prove2.me/theorems/2aa6fa1d-2b29-482a-886a-02432dc2cf99

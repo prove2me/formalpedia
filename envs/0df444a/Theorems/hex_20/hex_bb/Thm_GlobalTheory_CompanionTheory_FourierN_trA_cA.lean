@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_bb.Thm_GlobalTheory_CompanionTheory_FourierN_trA_cA
 -- name    : GlobalTheory.CompanionTheory.FourierN.trA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:25:44.262821+00:00
 -- url     : https://prove2.me/theorems/20bb2713-3e54-5a54-88e7-e735fd7e03c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8d.Thm_PositivityTheory_Rg_Rsw_L_LWMaj_sobK_smul
 -- name    : PositivityTheory.Rg.Rsw.L.LWMaj.sobK_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:29:03.280662+00:00
 -- url     : https://prove2.me/theorems/fd8d6fa4-3aae-5040-aa30-a45df8d86c10

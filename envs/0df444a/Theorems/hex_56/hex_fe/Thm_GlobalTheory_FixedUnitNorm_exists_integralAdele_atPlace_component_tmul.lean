@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_fe.Thm_GlobalTheory_FixedUnitNorm_exists_integralAdele_atPlace_component_tmul
 -- name    : GlobalTheory.FixedUnitNorm.exists_integralAdele_atPlace_component_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:35:14.29968+00:00
 -- url     : https://prove2.me/theorems/56fec66a-a50a-55d8-814a-ea91dbf67cb9

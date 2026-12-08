@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f0.Thm_GlobalTheory_ConjRowRep_exists_contRep
 -- name    : GlobalTheory.ConjRowRep.exists_contRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:25:34.407703+00:00
 -- url     : https://prove2.me/theorems/17f0ab3e-7903-54d9-82c7-fc4ae9c108a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f1.Thm_GlobalTheory_AdSpan_ReVec_L_frame
 -- name    : GlobalTheory.AdSpan.ReVec.L_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:13:14.58348+00:00
 -- url     : https://prove2.me/theorems/edf119d0-fbbc-535d-9ff9-0713bbc4423b

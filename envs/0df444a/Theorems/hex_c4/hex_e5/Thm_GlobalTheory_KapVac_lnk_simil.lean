@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e5.Thm_GlobalTheory_KapVac_lnk_simil
 -- name    : GlobalTheory.KapVac.lnk_simil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:58:50.944614+00:00
 -- url     : https://prove2.me/theorems/c4e5bf61-7f31-50a8-9272-4a07a4f98ae5

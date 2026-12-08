@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_4d.Thm_GlobalTheory_SWLagSame_toBlocks_mul_parts
 -- name    : GlobalTheory.SWLagSame.toBlocks_mul_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:13:23.236021+00:00
 -- url     : https://prove2.me/theorems/1d4d9e23-526d-54d3-bfbc-7f3566268c04

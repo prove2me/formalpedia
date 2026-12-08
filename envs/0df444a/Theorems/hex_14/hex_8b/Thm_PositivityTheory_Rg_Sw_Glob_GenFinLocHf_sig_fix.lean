@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_8b.Thm_PositivityTheory_Rg_Sw_Glob_GenFinLocHf_sig_fix
 -- name    : PositivityTheory.Rg.Sw.Glob.GenFinLocHf.sig_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:38:56.587162+00:00
 -- url     : https://prove2.me/theorems/148b44fa-dcc5-5811-a303-631b98c018c0

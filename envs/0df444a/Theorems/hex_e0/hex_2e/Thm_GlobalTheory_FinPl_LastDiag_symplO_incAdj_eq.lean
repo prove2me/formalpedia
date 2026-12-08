@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_2e.Thm_GlobalTheory_FinPl_LastDiag_symplO_incAdj_eq
 -- name    : GlobalTheory.FinPl.LastDiag.symplO_incAdj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:45:37.452569+00:00
 -- url     : https://prove2.me/theorems/e02e82e0-b0f0-5752-ac9e-2e7549871600

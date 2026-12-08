@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_7a.Thm_PositivityTheory_Rg_Rsw_L_LWMaj_sobK_sum_le
 -- name    : PositivityTheory.Rg.Rsw.L.LWMaj.sobK_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:27:54.72149+00:00
 -- url     : https://prove2.me/theorems/ad7afc2b-9e25-5155-aa7a-5c645465baa7

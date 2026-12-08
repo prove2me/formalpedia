@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d5.Thm_GlobalTheory_SplitCharCond_hasConductor_one
 -- name    : GlobalTheory.SplitCharCond.hasConductor_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:05:10.187083+00:00
 -- url     : https://prove2.me/theorems/d7d57c96-9725-5dbf-a399-12c5150fa8f7

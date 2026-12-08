@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b1.Thm_GlobalTheory_T_weighted_integral_tuple_lattice_count_bound
 -- name    : GlobalTheory.T.weighted_integral_tuple_lattice_count_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:19:30.548489+00:00
 -- url     : https://prove2.me/theorems/51b16560-462d-5c00-ac8e-e34291ffa46d

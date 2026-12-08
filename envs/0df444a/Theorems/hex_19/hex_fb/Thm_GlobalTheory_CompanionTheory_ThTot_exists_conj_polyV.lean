@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_fb.Thm_GlobalTheory_CompanionTheory_ThTot_exists_conj_polyV
 -- name    : GlobalTheory.CompanionTheory.ThTot.exists_conj_polyV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:01:44.873466+00:00
 -- url     : https://prove2.me/theorems/19fb65d8-55bb-511d-9efe-2b091f1808a5

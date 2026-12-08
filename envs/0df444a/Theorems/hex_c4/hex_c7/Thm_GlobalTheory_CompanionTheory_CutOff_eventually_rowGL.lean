@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c7.Thm_GlobalTheory_CompanionTheory_CutOff_eventually_rowGL
 -- name    : GlobalTheory.CompanionTheory.CutOff.eventually_rowGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:17:50.359942+00:00
 -- url     : https://prove2.me/theorems/c4c75819-c56a-5118-b1fe-cd6bea2d3162

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_86.Thm_GlobalTheory_CompanionTheory_FourierN_blk4_map_alt
 -- name    : GlobalTheory.CompanionTheory.FourierN.blk4_map_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:26:44.057101+00:00
 -- url     : https://prove2.me/theorems/5686ac0b-ea90-5320-a6b4-9b1fcf33776b

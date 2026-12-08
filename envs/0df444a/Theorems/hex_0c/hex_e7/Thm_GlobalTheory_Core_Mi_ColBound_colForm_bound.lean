@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e7.Thm_GlobalTheory_Core_Mi_ColBound_colForm_bound
 -- name    : GlobalTheory.Core.Mi.ColBound.colForm_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:25:21.064009+00:00
 -- url     : https://prove2.me/theorems/0ce7f2ba-3e30-548c-9b31-4efe8af20f1b

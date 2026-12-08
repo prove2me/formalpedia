@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_86.Thm_GlobalTheory_FinPl_LatMem_mem_latO_iff
 -- name    : GlobalTheory.FinPl.LatMem.mem_latO_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:00:16.150258+00:00
 -- url     : https://prove2.me/theorems/2a868107-a271-5e9f-ac0d-e0e741cf5281

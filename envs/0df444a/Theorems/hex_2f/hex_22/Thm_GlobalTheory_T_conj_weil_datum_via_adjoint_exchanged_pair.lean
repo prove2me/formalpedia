@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_22.Thm_GlobalTheory_T_conj_weil_datum_via_adjoint_exchanged_pair
 -- name    : GlobalTheory.T.conj_weil_datum_via_adjoint_exchanged_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:14:38.468543+00:00
 -- url     : https://prove2.me/theorems/2f224dc6-38d9-59bd-b0d8-f90db2faa05e

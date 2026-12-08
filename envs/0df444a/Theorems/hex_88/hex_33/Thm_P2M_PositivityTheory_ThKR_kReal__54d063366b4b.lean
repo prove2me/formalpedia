@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_33.Thm_P2M_PositivityTheory_ThKR_kReal__54d063366b4b
 -- name    : P2M_PositivityTheory_ThKR_kReal__54d063366b4b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T14:32:11.891054+00:00
 -- url     : https://prove2.me/theorems/88335350-1772-5640-b9e1-3ed4959b1a2e

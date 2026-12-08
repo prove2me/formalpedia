@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_51.Thm_GlobalTheory_FockTransl_integrable_exp_lin_sub_gq
 -- name    : GlobalTheory.FockTransl.integrable_exp_lin_sub_gq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:31:27.577983+00:00
 -- url     : https://prove2.me/theorems/df514484-fc27-5125-bb69-a921242b17b5

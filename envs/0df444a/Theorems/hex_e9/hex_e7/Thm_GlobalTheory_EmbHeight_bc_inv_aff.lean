@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e7.Thm_GlobalTheory_EmbHeight_bc_inv_aff
 -- name    : GlobalTheory.EmbHeight.bc_inv_aff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:57:06.207659+00:00
 -- url     : https://prove2.me/theorems/e9e71c30-265a-56dc-9783-dfcb9e3cd58a

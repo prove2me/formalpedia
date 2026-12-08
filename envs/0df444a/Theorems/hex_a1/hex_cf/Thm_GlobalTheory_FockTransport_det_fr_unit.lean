@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_cf.Thm_GlobalTheory_FockTransport_det_fr_unit
 -- name    : GlobalTheory.FockTransport.det_fr_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:29:53.939599+00:00
 -- url     : https://prove2.me/theorems/a1cf95b6-da3a-5ecb-a484-e5e5832bf5dc

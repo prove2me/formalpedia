@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_73.Thm_P2M_GlobalTheory_LocMod_LinSpace_heisO_smul__2a1fdac362ab
 -- name    : P2M_GlobalTheory_LocMod_LinSpace_heisO_smul__2a1fdac362ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:18:31.97892+00:00
 -- url     : https://prove2.me/theorems/f1732b82-cbc3-5111-a659-c973e515febe

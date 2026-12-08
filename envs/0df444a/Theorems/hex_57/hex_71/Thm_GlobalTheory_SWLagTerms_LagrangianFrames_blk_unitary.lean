@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_71.Thm_GlobalTheory_SWLagTerms_LagrangianFrames_blk_unitary
 -- name    : GlobalTheory.SWLagTerms.LagrangianFrames.blk_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:09:08.963137+00:00
 -- url     : https://prove2.me/theorems/5771f71a-2231-589f-822d-e076132199c6

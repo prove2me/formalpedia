@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_70.Thm_GlobalTheory_T_adelicSchwartz_eq_pureTensor_of_finite_slices
 -- name    : GlobalTheory.T.adelicSchwartz_eq_pureTensor_of_finite_slices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:45:43.20246+00:00
 -- url     : https://prove2.me/theorems/d270a33e-0f08-5056-8728-0947a52ffaae

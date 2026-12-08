@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_cf.Thm_GlobalTheory_FinPl_ExtZeroAt_wittCoreInclusion_mem_latticeCompletionAtPlace
 -- name    : GlobalTheory.FinPl.ExtZeroAt.wittCoreInclusion_mem_latticeCompletionAtPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:10:05.85268+00:00
 -- url     : https://prove2.me/theorems/31cf50c4-c09b-5ca9-aade-ff22dcf3bf7e

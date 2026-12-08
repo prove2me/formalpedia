@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_3d.Thm_GlobalTheory_Eis_coeffAt_neg_one_zeta_of_eisCoeffAt
 -- name    : GlobalTheory.Eis.coeffAt_neg_one_zeta_of_eisCoeffAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T20:55:22.482312+00:00
 -- url     : https://prove2.me/theorems/263d629f-5542-53bc-af6b-91eca3ef5070

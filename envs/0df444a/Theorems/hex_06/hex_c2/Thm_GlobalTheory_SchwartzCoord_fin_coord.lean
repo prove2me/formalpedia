@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c2.Thm_GlobalTheory_SchwartzCoord_fin_coord
 -- name    : GlobalTheory.SchwartzCoord.fin_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:33:01.688427+00:00
 -- url     : https://prove2.me/theorems/06c2cf05-2def-5d6c-ab9c-f1a97c5b77f0

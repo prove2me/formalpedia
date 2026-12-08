@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_e9.Thm_GlobalTheory_FinPl_sb_facts
 -- name    : GlobalTheory.FinPl.sb_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:40:04.41298+00:00
 -- url     : https://prove2.me/theorems/fbe9b283-4cb2-5e6e-9f2a-d099752f5c69

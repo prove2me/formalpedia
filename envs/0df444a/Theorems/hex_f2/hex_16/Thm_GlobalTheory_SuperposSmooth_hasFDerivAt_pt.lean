@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_16.Thm_GlobalTheory_SuperposSmooth_hasFDerivAt_pt
 -- name    : GlobalTheory.SuperposSmooth.hasFDerivAt_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:47:44.469293+00:00
 -- url     : https://prove2.me/theorems/f216e57d-b835-524a-9011-314f001b5f41

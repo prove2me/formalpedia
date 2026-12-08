@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_49.Thm_GlobalTheory_FinPl_NotIntAt_exists_not_intAt
 -- name    : GlobalTheory.FinPl.NotIntAt.exists_not_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:12:36.684399+00:00
 -- url     : https://prove2.me/theorems/3f49a562-b454-5bc8-9395-e74990df02c6

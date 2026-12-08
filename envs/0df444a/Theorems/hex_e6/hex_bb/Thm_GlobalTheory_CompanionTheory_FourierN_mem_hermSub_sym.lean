@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_bb.Thm_GlobalTheory_CompanionTheory_FourierN_mem_hermSub_sym
 -- name    : GlobalTheory.CompanionTheory.FourierN.mem_hermSub_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:23:03.28814+00:00
 -- url     : https://prove2.me/theorems/e6bb94cb-f9af-5416-bb51-1eb95bcfd181

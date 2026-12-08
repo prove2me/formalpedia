@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_bd.Thm_GlobalTheory_T_coreChain_realParameters_correspond
 -- name    : GlobalTheory.T.coreChain_realParameters_correspond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:36:29.774482+00:00
 -- url     : https://prove2.me/theorems/3cbdda48-e6a1-53ea-8f50-6b40bb2b791c

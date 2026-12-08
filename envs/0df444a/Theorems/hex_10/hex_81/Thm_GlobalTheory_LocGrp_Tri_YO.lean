@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_81.Thm_GlobalTheory_LocGrp_Tri_YO
 -- name    : GlobalTheory.LocGrp.Tri.YO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:54:54.842477+00:00
 -- url     : https://prove2.me/theorems/1081fb2e-a486-52cb-b1e1-76efeecc03e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d2.Thm_GlobalTheory_LocGrp_Tri_OO
 -- name    : GlobalTheory.LocGrp.Tri.OO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:54:56.480556+00:00
 -- url     : https://prove2.me/theorems/fcd2b7e1-b814-5858-8349-f5b98fe39f6c

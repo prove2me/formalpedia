@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f2.Thm_GlobalTheory_AscFin_AnnPieces_hO_zero_left
 -- name    : GlobalTheory.AscFin.AnnPieces.hO_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:01:27.025671+00:00
 -- url     : https://prove2.me/theorems/bcf2b2ed-ac23-5b68-afa1-32ffbc09c166

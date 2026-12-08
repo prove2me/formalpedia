@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_47.Thm_GlobalTheory_Core_Mi_sobolev_unif_bound
 -- name    : GlobalTheory.Core.Mi.sobolev_unif_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:05:15.868224+00:00
 -- url     : https://prove2.me/theorems/04476e6c-8430-51f4-a17b-809fa43936c0

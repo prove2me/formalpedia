@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a1.Thm_CompanionTheory_WaveGrid_WEnd_bp_max
 -- name    : CompanionTheory.WaveGrid.WEnd.bp_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:02:46.664003+00:00
 -- url     : https://prove2.me/theorems/8ea11462-2807-560a-8839-fac464394c1e

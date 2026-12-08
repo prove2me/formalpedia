@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_05.Thm_GlobalTheory_CompanionTheory_CutOff_glue_rt
 -- name    : GlobalTheory.CompanionTheory.CutOff.glue_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:24:34.61645+00:00
 -- url     : https://prove2.me/theorems/5d05c316-0140-5a4c-8e22-e680857ba434

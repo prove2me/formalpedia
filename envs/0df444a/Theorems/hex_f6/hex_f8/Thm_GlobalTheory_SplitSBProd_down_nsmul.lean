@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f8.Thm_GlobalTheory_SplitSBProd_down_nsmul
 -- name    : GlobalTheory.SplitSBProd.down_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:29:33.929654+00:00
 -- url     : https://prove2.me/theorems/f6f8957b-7153-5272-ad51-4bbf3c9140ff

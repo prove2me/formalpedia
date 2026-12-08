@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_75.Thm_GlobalTheory_LatStabScalar_detIdl_locPart
 -- name    : GlobalTheory.LatStabScalar.detIdl_locPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:37:22.767503+00:00
 -- url     : https://prove2.me/theorems/e27500c3-8c9f-5bec-831b-745c25bf31bc

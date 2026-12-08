@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e6.Thm_GlobalTheory_TransvMid_exists_mid
 -- name    : GlobalTheory.TransvMid.exists_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:06:42.740304+00:00
 -- url     : https://prove2.me/theorems/bde64e37-9438-58ab-950e-065506919ab5

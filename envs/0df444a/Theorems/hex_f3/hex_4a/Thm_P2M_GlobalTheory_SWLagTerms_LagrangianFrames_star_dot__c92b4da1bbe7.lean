@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_4a.Thm_P2M_GlobalTheory_SWLagTerms_LagrangianFrames_star_dot__c92b4da1bbe7
 -- name    : P2M_GlobalTheory_SWLagTerms_LagrangianFrames_star_dot__c92b4da1bbe7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:09:22.57349+00:00
 -- url     : https://prove2.me/theorems/f34ae3a2-229f-56a0-b32f-1a7072e20f14

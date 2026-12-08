@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d6.Thm_GlobalTheory_T_lattices_agree_almost_everywhere
 -- name    : GlobalTheory.T.lattices_agree_almost_everywhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:27:14.096625+00:00
 -- url     : https://prove2.me/theorems/a8d60ed1-969b-5ec8-93ff-c122bf24ee5f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d1.Thm_GlobalTheory_LatCount_tsum_int_le
 -- name    : GlobalTheory.LatCount.tsum_int_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:24:17.643061+00:00
 -- url     : https://prove2.me/theorems/6bd1b2a6-65e6-5caa-b756-96a509c2f3ca

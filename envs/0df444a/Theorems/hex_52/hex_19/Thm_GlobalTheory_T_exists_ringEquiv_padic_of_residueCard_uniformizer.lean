@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_19.Thm_GlobalTheory_T_exists_ringEquiv_padic_of_residueCard_uniformizer
 -- name    : GlobalTheory.T.exists_ringEquiv_padic_of_residueCard_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:18:20.272045+00:00
 -- url     : https://prove2.me/theorems/5219ae53-0ce0-5f71-b414-63f6c86fa535

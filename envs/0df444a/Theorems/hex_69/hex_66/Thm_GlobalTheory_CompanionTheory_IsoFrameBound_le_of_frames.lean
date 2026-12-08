@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_66.Thm_GlobalTheory_CompanionTheory_IsoFrameBound_le_of_frames
 -- name    : GlobalTheory.CompanionTheory.IsoFrameBound.le_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:33:53.762196+00:00
 -- url     : https://prove2.me/theorems/6966b5cf-0544-540b-9a20-b37283f69b08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d1.Thm_GlobalTheory_T_isPolynomialFockThetaVector_orthogonalBoxProduct
 -- name    : GlobalTheory.T.isPolynomialFockThetaVector_orthogonalBoxProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:15:46.152458+00:00
 -- url     : https://prove2.me/theorems/06d1def1-6443-5a41-9b89-650b31bb0433

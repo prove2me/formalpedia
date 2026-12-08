@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d1.Thm_GlobalTheory_FinPl_TamePlaces_tame
 -- name    : GlobalTheory.FinPl.TamePlaces.tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:37:22.742586+00:00
 -- url     : https://prove2.me/theorems/add13436-833f-5dc5-bc7a-203b48833705

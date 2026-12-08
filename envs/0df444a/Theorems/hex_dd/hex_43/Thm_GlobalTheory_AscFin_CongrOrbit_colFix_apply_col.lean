@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_43.Thm_GlobalTheory_AscFin_CongrOrbit_colFix_apply_col
 -- name    : GlobalTheory.AscFin.CongrOrbit.colFix_apply_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:59:49.153566+00:00
 -- url     : https://prove2.me/theorems/dd4325b1-a92d-5ec3-a0a4-e29af31bacb9

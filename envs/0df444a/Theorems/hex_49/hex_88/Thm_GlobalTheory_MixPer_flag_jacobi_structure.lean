@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_88.Thm_GlobalTheory_MixPer_flag_jacobi_structure
 -- name    : GlobalTheory.MixPer.flag_jacobi_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:49:39.302383+00:00
 -- url     : https://prove2.me/theorems/4988c271-7eda-559a-8dc8-0216b7b39d82

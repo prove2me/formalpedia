@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_18.Thm_GlobalTheory_Unf_StCheck_link_centre
 -- name    : GlobalTheory.Unf.StCheck.link_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:58:30.784485+00:00
 -- url     : https://prove2.me/theorems/0518399a-35fa-5985-b330-eb05a19ce9e1

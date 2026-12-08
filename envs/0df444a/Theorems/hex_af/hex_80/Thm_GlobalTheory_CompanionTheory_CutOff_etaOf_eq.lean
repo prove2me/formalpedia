@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_80.Thm_GlobalTheory_CompanionTheory_CutOff_etaOf_eq
 -- name    : GlobalTheory.CompanionTheory.CutOff.etaOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:17:49.080855+00:00
 -- url     : https://prove2.me/theorems/af8018a3-c2bd-5adf-86d3-5821d612421e

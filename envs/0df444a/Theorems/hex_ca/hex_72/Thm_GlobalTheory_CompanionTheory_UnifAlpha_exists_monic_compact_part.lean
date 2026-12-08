@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_72.Thm_GlobalTheory_CompanionTheory_UnifAlpha_exists_monic_compact_part
 -- name    : GlobalTheory.CompanionTheory.UnifAlpha.exists_monic_compact_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:05:48.505279+00:00
 -- url     : https://prove2.me/theorems/ca7247c8-c976-5390-b48d-6ad41c3fd08c

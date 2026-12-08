@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_02.Thm_GlobalTheory_AdaptedFrameLevi_exists_isLevi_of_adaptedFrame
 -- name    : GlobalTheory.AdaptedFrameLevi.exists_isLevi_of_adaptedFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:27:27.323469+00:00
 -- url     : https://prove2.me/theorems/66021eda-af99-5b26-89b1-70769ea9431b

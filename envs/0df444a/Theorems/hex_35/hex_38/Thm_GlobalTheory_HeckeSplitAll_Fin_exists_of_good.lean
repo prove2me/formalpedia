@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_38.Thm_GlobalTheory_HeckeSplitAll_Fin_exists_of_good
 -- name    : GlobalTheory.HeckeSplitAll.Fin.exists_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:12:34.726304+00:00
 -- url     : https://prove2.me/theorems/3538b4e9-b7fc-538c-a825-e4e1fa4942bb

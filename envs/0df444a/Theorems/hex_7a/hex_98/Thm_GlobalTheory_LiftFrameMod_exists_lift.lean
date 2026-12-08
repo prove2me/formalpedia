@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_98.Thm_GlobalTheory_LiftFrameMod_exists_lift
 -- name    : GlobalTheory.LiftFrameMod.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:40:01.030721+00:00
 -- url     : https://prove2.me/theorems/7a98092d-5702-5bba-824e-d0de3c063a21

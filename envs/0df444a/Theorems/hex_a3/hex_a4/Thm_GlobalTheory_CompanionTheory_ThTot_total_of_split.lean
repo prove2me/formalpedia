@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a4.Thm_GlobalTheory_CompanionTheory_ThTot_total_of_split
 -- name    : GlobalTheory.CompanionTheory.ThTot.total_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:01:54.870218+00:00
 -- url     : https://prove2.me/theorems/a3a4ac8e-9f41-5e52-961f-c39549948c84

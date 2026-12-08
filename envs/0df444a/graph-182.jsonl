@@ -56483,11 +56483,11 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Fl.LocR.natCast_mem_comap", "child": "GlobalTheory.DiffVanish.comap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Fl.LocR.natCast_mem_comap", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_GramDeterminantLogDifferentStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Fl.LocR.natCast_mem_comap", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_SesqSesquilinearSkewHermitianStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_nonzero_dominant_section_each_component", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_nonzero_dominant_section_each_component", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_nonzero_dominant_section_each_component", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_nonzero_dominant_section_each_component", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsNonzeroDominantSectionEachComponentStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_nonzero_dominant_section_each_component", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsNonzeroDominantSectionEachComponent", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_nonzero_dominant_section_each_component", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_nonzero_dominant_section_each_component", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_nonzero_dominant_section_each_component", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_nonzero_dominant_section_each_component", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsNonzeroDominantSectionEachComponentStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_nonzero_dominant_section_each_component", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsNonzeroDominantSectionEachComponent", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k0531", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KSp.weyl_cell_relation", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_UnipVal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KSp.weyl_cell_relation", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BicharacterFourierTransformMemSchwartzBruhatStatement", "via": ["solution", "statement"]}
@@ -70911,11 +70911,11 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdaptedMixedModelVanishing", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaTransformRationalTranslateQuasiInvariant", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdaptedMixedModelVanishing", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdaptedMixedModelVanishing", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfThetaSumsTranslatesVanishStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.tv_approx_tendsto_L2_cutoff", "child": "Formalism_HermitianCurvature_HerGenC", "via": ["statement"]}
-{"parent": "GlobalTheory.T.tv_approx_tendsto_L2_cutoff", "child": "Development_AbelianVarietyTheory_Definitions_Jets_ImportsAlt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.tv_approx_tendsto_L2_cutoff", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_TvApproxTendstoL2CutoffStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.tv_approx_tendsto_L2_cutoff", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_TvApproxTendstoL2Cutoff", "via": ["statement"]}
-{"parent": "GlobalTheory.T.tv_approx_tendsto_L2_cutoff", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["statement"]}
+{"parent": "GlobalTheory.T.tv_approx_tendsto_L2_cutoff", "child": "Formalism_HermitianCurvature_HerGenC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.tv_approx_tendsto_L2_cutoff", "child": "Development_AbelianVarietyTheory_Definitions_Jets_ImportsAlt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.tv_approx_tendsto_L2_cutoff", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_TvApproxTendstoL2CutoffStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.tv_approx_tendsto_L2_cutoff", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_TvApproxTendstoL2Cutoff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.tv_approx_tendsto_L2_cutoff", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["solution", "statement"]}
 {"parent": "Ad3.GA.majorantEstimates.real_bound", "child": "GroundTheory_AutomorphicForms_ReductionFinite", "via": ["solution", "statement"]}
 {"parent": "Ad3.GA.majorantEstimates.real_bound", "child": "GroundTheory_GlobalFields_TateThesis_AdelePoissonUniform", "via": ["solution", "statement"]}
 {"parent": "Ad3.GA.majorantEstimates.real_bound", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdelicNormRatVectorBoundStatement", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c2.Thm_GlobalTheory_SWLink_IsTrans_right
 -- name    : GlobalTheory.SWLink.IsTrans.right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:02:53.653459+00:00
 -- url     : https://prove2.me/theorems/f7c25b76-4d57-5d35-887c-25b34fa6707c

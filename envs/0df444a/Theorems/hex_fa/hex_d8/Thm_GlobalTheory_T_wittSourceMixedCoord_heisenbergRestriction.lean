@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d8.Thm_GlobalTheory_T_wittSourceMixedCoord_heisenbergRestriction
 -- name    : GlobalTheory.T.wittSourceMixedCoord_heisenbergRestriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:15:24.793254+00:00
 -- url     : https://prove2.me/theorems/fad87816-d6e1-5084-bdd8-b9e34c3dd283

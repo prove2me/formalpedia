@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_89.Thm_GlobalTheory_T_exists_common_heisenbergLevel_weilTransform_compact
 -- name    : GlobalTheory.T.exists_common_heisenbergLevel_weilTransform_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:20:15.498483+00:00
 -- url     : https://prove2.me/theorems/1189c800-03b3-56d9-9f5e-31dcc66c4de1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_5a.Thm_GlobalTheory_AscFin_CongrOrbit_rowFix_apply_col
 -- name    : GlobalTheory.AscFin.CongrOrbit.rowFix_apply_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:05:10.139006+00:00
 -- url     : https://prove2.me/theorems/365afd7a-2ee5-5017-8603-a6a12f5b7e45

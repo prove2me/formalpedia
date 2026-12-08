@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b7.Thm_GlobalTheory_FockCoefReal_l2_self_eq_setIntegral_norm_sq
 -- name    : GlobalTheory.FockCoefReal.l2_self_eq_setIntegral_norm_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:28:08.072314+00:00
 -- url     : https://prove2.me/theorems/c8b76e9f-ba95-5b33-bd90-6ca558f21172

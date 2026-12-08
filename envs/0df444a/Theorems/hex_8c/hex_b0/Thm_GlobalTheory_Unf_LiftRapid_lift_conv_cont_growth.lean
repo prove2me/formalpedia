@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b0.Thm_GlobalTheory_Unf_LiftRapid_lift_conv_cont_growth
 -- name    : GlobalTheory.Unf.LiftRapid.lift_conv_cont_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:01:41.951978+00:00
 -- url     : https://prove2.me/theorems/8cb088e2-6031-57bc-a2a3-8879499038fe

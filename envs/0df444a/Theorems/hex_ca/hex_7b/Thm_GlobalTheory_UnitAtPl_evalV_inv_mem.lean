@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_7b.Thm_GlobalTheory_UnitAtPl_evalV_inv_mem
 -- name    : GlobalTheory.UnitAtPl.evalV_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:20:39.741073+00:00
 -- url     : https://prove2.me/theorems/ca7b139b-33be-546d-a86d-7924c26c445c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_0f.Thm_GlobalTheory_NegWeil_theta_refl
 -- name    : GlobalTheory.NegWeil.theta_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:20:27.278325+00:00
 -- url     : https://prove2.me/theorems/fc0f7ccd-9c6e-5459-876f-a996a1a4c165

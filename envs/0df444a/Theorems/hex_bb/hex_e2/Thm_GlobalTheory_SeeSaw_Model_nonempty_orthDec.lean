@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e2.Thm_GlobalTheory_SeeSaw_Model_nonempty_orthDec
 -- name    : GlobalTheory.SeeSaw.Model.nonempty_orthDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:47:40.407281+00:00
 -- url     : https://prove2.me/theorems/bbe25dde-75cb-5a79-9ba7-6857543b720a

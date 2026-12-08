@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a6.Thm_GlobalTheory_CompanionTheory_WSum_tempered_quadForm
 -- name    : GlobalTheory.CompanionTheory.WSum.tempered_quadForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:17:28.614948+00:00
 -- url     : https://prove2.me/theorems/02a6727a-fa29-570a-a7f4-301741243920

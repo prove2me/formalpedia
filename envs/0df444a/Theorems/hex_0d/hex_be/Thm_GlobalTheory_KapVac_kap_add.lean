@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_be.Thm_GlobalTheory_KapVac_kap_add
 -- name    : GlobalTheory.KapVac.kap_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:00:45.373318+00:00
 -- url     : https://prove2.me/theorems/0dbeea98-0c99-5a6b-a7d6-b245422ce5c2

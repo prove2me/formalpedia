@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_95.Thm_GlobalTheory_CompanionTheory_WSum_compAt_rat
 -- name    : GlobalTheory.CompanionTheory.WSum.compAt_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:17:27.514932+00:00
 -- url     : https://prove2.me/theorems/9495f7cd-aa54-5680-af2f-7f90c974bca9

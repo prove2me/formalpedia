@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7b.Thm_GlobalTheory_IdLatDual_isO_add
 -- name    : GlobalTheory.IdLatDual.isO_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:03:42.970174+00:00
 -- url     : https://prove2.me/theorems/ab7bdb1c-bd46-5287-bd16-7850053bdec1

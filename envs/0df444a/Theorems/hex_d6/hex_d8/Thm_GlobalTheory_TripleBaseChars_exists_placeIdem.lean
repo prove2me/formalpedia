@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d8.Thm_GlobalTheory_TripleBaseChars_exists_placeIdem
 -- name    : GlobalTheory.TripleBaseChars.exists_placeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:18:44.464167+00:00
 -- url     : https://prove2.me/theorems/d6d8e5e2-9c97-5dd3-b95f-cda220c99b97

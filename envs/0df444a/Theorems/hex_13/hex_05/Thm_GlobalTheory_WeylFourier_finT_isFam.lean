@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_05.Thm_GlobalTheory_WeylFourier_finT_isFam
 -- name    : GlobalTheory.WeylFourier.finT_isFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:56:10.568192+00:00
 -- url     : https://prove2.me/theorems/13056fc4-5bbe-5590-9de6-1d707b8d8de7

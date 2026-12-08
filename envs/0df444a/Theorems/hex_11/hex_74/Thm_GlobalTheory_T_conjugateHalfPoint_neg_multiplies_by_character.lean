@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_74.Thm_GlobalTheory_T_conjugateHalfPoint_neg_multiplies_by_character
 -- name    : GlobalTheory.T.conjugateHalfPoint_neg_multiplies_by_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:13:36.857578+00:00
 -- url     : https://prove2.me/theorems/117489bc-638a-5432-b37d-1565bfb7205c

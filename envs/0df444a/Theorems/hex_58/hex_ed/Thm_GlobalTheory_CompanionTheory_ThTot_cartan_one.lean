@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ed.Thm_GlobalTheory_CompanionTheory_ThTot_cartan_one
 -- name    : GlobalTheory.CompanionTheory.ThTot.cartan_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:59:41.79252+00:00
 -- url     : https://prove2.me/theorems/58ed9675-abc3-5c14-9b9d-ed30fab8b1fd

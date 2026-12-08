@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f1.Thm_GlobalTheory_LatSandwich_sandwich_entry
 -- name    : GlobalTheory.LatSandwich.sandwich_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:58:36.018973+00:00
 -- url     : https://prove2.me/theorems/3cf1859b-24f8-5ef0-9608-568643f5bc02

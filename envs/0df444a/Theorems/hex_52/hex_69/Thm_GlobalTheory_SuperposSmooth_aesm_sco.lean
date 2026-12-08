@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_69.Thm_GlobalTheory_SuperposSmooth_aesm_sco
 -- name    : GlobalTheory.SuperposSmooth.aesm_sco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:47:22.017235+00:00
 -- url     : https://prove2.me/theorems/5269a5f9-47d4-5641-8d9d-1a335c7dbbd1

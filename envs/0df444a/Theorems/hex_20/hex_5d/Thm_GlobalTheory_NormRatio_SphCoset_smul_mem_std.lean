@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_5d.Thm_GlobalTheory_NormRatio_SphCoset_smul_mem_std
 -- name    : GlobalTheory.NormRatio.SphCoset.smul_mem_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:30:44.964057+00:00
 -- url     : https://prove2.me/theorems/205d1c71-92d0-57fb-b5c1-aef643a24f27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e6.Thm_P2M_GlobalTheory_LeviChar_detPow_one__d7d34b19dcbf
 -- name    : P2M_GlobalTheory_LeviChar_detPow_one__d7d34b19dcbf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:13:38.973341+00:00
 -- url     : https://prove2.me/theorems/40e63ba1-0043-5662-8560-74220f1ab78c

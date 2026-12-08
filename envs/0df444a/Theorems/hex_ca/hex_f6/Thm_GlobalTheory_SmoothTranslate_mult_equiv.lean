@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f6.Thm_GlobalTheory_SmoothTranslate_mult_equiv
 -- name    : GlobalTheory.SmoothTranslate.mult_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:02:18.715605+00:00
 -- url     : https://prove2.me/theorems/caf61af9-2c57-57e3-9915-1e38d44b2366

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_59.Thm_GlobalTheory_IwaDecomp_selfDual_split
 -- name    : GlobalTheory.IwaDecomp.selfDual_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:14:36.931392+00:00
 -- url     : https://prove2.me/theorems/f459cd84-223a-52ac-8dd6-094da6adf2c0

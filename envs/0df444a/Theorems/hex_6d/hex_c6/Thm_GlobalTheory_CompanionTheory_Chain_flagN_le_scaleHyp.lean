@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_c6.Thm_GlobalTheory_CompanionTheory_Chain_flagN_le_scaleHyp
 -- name    : GlobalTheory.CompanionTheory.Chain.flagN_le_scaleHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:39:04.780253+00:00
 -- url     : https://prove2.me/theorems/6dc62de5-2b00-5349-b36c-24e3f83856c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_fe.Thm_GlobalTheory_KapVac_half_mul_right
 -- name    : GlobalTheory.KapVac.half_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:00:40.013594+00:00
 -- url     : https://prove2.me/theorems/e2feea13-b84a-5f09-8034-6d5c828630ec

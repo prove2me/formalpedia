@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f7.Thm_UpperTheory_Lit_Rallis_T_thetaSobolevSeminorm_sub_tendsto_zero_of_words_unif
 -- name    : UpperTheory.Lit.Rallis.T.thetaSobolevSeminorm_sub_tendsto_zero_of_words_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:49:55.216044+00:00
 -- url     : https://prove2.me/theorems/00f7bed6-6339-5510-bde1-9e3297a9b8f2

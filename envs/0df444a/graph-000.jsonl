@@ -12369,10 +12369,10 @@
 {"parent": "AcceptSubcube.Supplement.theorem_7_9", "child": "AcceptSubcube_cost", "via": ["statement"]}
 {"parent": "AcceptSubcube.Supplement.theorem_7_9", "child": "CookPvsNP_defs", "via": ["statement"]}
 {"parent": "AcceptSubcube.lemma_2_2", "child": "AcceptSubcube_subcubeDim", "via": ["solution", "statement"]}
-{"parent": "AcceptSubcube.lemma_2_4", "child": "AcceptSubcube_GInst", "via": ["statement"]}
-{"parent": "AcceptSubcube.lemma_2_4", "child": "AcceptSubcube_cost", "via": ["statement"]}
-{"parent": "AcceptSubcube.lemma_2_4", "child": "AcceptSubcube_star", "via": ["statement"]}
-{"parent": "AcceptSubcube.lemma_2_4", "child": "AcceptSubcube_subcubeDim", "via": ["statement"]}
+{"parent": "AcceptSubcube.lemma_2_4", "child": "AcceptSubcube_GInst", "via": ["solution", "statement"]}
+{"parent": "AcceptSubcube.lemma_2_4", "child": "AcceptSubcube_cost", "via": ["solution", "statement"]}
+{"parent": "AcceptSubcube.lemma_2_4", "child": "AcceptSubcube_star", "via": ["solution", "statement"]}
+{"parent": "AcceptSubcube.lemma_2_4", "child": "AcceptSubcube_subcubeDim", "via": ["solution", "statement"]}
 {"parent": "AcceptSubcube.lemma_3_1", "child": "AcceptSubcube_FK", "via": ["statement"]}
 {"parent": "AcceptSubcube.lemma_3_1", "child": "AcceptSubcube_GInst", "via": ["statement"]}
 {"parent": "AcceptSubcube.lemma_3_1", "child": "AcceptSubcube_coinFrac", "via": ["statement"]}

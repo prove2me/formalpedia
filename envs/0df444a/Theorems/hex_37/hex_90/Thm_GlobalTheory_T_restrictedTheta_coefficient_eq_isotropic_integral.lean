@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_90.Thm_GlobalTheory_T_restrictedTheta_coefficient_eq_isotropic_integral
 -- name    : GlobalTheory.T.restrictedTheta_coefficient_eq_isotropic_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:19:53.437509+00:00
 -- url     : https://prove2.me/theorems/37902f95-8458-5980-9e81-23f1f6c77a32

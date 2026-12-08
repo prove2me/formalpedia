@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_87.Thm_GlobalTheory_T_unipotentRadical_atRealPlace_commute_inf_trivial
 -- name    : GlobalTheory.T.unipotentRadical_atRealPlace_commute_inf_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:23:28.972361+00:00
 -- url     : https://prove2.me/theorems/9b8751e8-599d-5e53-89fc-7f45920344ef

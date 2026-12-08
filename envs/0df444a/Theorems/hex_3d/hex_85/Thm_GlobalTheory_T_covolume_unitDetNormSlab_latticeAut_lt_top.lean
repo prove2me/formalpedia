@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_85.Thm_GlobalTheory_T_covolume_unitDetNormSlab_latticeAut_lt_top
 -- name    : GlobalTheory.T.covolume_unitDetNormSlab_latticeAut_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:05:59.399485+00:00
 -- url     : https://prove2.me/theorems/3d856286-6c97-59b8-8e2a-6dc0562adf55

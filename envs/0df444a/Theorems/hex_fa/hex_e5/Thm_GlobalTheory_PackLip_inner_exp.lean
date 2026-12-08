@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e5.Thm_GlobalTheory_PackLip_inner_exp
 -- name    : GlobalTheory.PackLip.inner_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:29:38.393709+00:00
 -- url     : https://prove2.me/theorems/fae5b481-804e-5484-a582-2c6ef95e3000

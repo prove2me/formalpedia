@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3a.Thm_GlobalTheory_CompanionTheory_FourierN_discrete_ratHerm
 -- name    : GlobalTheory.CompanionTheory.FourierN.discrete_ratHerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:25:08.952999+00:00
 -- url     : https://prove2.me/theorems/253a1691-637f-5194-b870-4e710236ad60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e1.Thm_GlobalTheory_T_besselDoubleStep_linear_in_secondDatum
 -- name    : GlobalTheory.T.besselDoubleStep_linear_in_secondDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:13:02.82224+00:00
 -- url     : https://prove2.me/theorems/e7e1a1f4-6f0c-5c6e-8c66-f1f74e682d13

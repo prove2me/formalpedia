@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7e.Thm_Formalism_L2_Col_rhoTC_sum_emb
 -- name    : Formalism.L2.Col.rhoTC_sum_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:11:47.288135+00:00
 -- url     : https://prove2.me/theorems/807e1c27-c486-5ff6-95d5-4ed148093a42

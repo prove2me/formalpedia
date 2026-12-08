@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_64.Thm_GlobalTheory_NormRatio_SphCoset_mem_span
 -- name    : GlobalTheory.NormRatio.SphCoset.mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:33:17.14126+00:00
 -- url     : https://prove2.me/theorems/de64a300-950f-59bb-b7f9-18ce6b6d3ada

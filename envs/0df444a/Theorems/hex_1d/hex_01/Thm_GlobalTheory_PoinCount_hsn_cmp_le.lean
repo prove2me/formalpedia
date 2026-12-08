@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_01.Thm_GlobalTheory_PoinCount_hsn_cmp_le
 -- name    : GlobalTheory.PoinCount.hsn_cmp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:03:12.22886+00:00
 -- url     : https://prove2.me/theorems/1d01a7b1-7f86-5fa3-aa1f-8fc4386643db

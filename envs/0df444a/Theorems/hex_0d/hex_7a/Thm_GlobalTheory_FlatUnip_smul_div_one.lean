@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7a.Thm_GlobalTheory_FlatUnip_smul_div_one
 -- name    : GlobalTheory.FlatUnip.smul_div_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:30:38.626709+00:00
 -- url     : https://prove2.me/theorems/0d7a5883-7f00-5fab-8c63-2939c5046899

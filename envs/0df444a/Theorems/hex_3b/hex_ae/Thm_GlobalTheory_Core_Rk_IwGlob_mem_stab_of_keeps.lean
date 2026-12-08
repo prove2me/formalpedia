@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ae.Thm_GlobalTheory_Core_Rk_IwGlob_mem_stab_of_keeps
 -- name    : GlobalTheory.Core.Rk.IwGlob.mem_stab_of_keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T20:55:02.12663+00:00
 -- url     : https://prove2.me/theorems/3bae9ebf-096c-59e6-adf6-c13e5a1fddb4

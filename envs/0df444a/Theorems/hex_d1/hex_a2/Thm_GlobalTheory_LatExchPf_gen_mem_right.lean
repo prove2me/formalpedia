@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a2.Thm_GlobalTheory_LatExchPf_gen_mem_right
 -- name    : GlobalTheory.LatExchPf.gen_mem_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:08:31.105334+00:00
 -- url     : https://prove2.me/theorems/d1a282e4-84f0-5d3d-8326-0697b4939d8c

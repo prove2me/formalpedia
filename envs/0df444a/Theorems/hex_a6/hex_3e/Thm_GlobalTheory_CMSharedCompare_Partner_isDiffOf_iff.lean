@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_3e.Thm_GlobalTheory_CMSharedCompare_Partner_isDiffOf_iff
 -- name    : GlobalTheory.CMSharedCompare.Partner.isDiffOf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:07:18.842214+00:00
 -- url     : https://prove2.me/theorems/a63e0385-184b-56bf-8164-31aca79bf6fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_08.Thm_GlobalTheory_MiTop_botHyp_match
 -- name    : GlobalTheory.MiTop.botHyp_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:23:28.349749+00:00
 -- url     : https://prove2.me/theorems/b008653e-9ce1-54b4-8bee-4e4926350f8a

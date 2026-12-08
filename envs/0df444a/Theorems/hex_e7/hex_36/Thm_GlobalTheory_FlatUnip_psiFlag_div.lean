@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_36.Thm_GlobalTheory_FlatUnip_psiFlag_div
 -- name    : GlobalTheory.FlatUnip.psiFlag_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:31:03.703665+00:00
 -- url     : https://prove2.me/theorems/e73640f0-95e7-5d39-bb6c-362afed41ae9

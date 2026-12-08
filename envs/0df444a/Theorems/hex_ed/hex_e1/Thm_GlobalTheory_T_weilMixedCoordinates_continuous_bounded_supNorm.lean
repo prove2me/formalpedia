@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e1.Thm_GlobalTheory_T_weilMixedCoordinates_continuous_bounded_supNorm
 -- name    : GlobalTheory.T.weilMixedCoordinates_continuous_bounded_supNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:28:13.349548+00:00
 -- url     : https://prove2.me/theorems/ede15a8f-2c9b-5192-a5ae-1d158b4de5e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_3d.Thm_GlobalTheory_HtWittLow_minor_unip
 -- name    : GlobalTheory.HtWittLow.minor_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:04:42.293327+00:00
 -- url     : https://prove2.me/theorems/093dfac3-3c38-552a-ae41-ffcd351f27da

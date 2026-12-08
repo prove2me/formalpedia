@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_05.Thm_GlobalTheory_CosDualStep_core_step
 -- name    : GlobalTheory.CosDualStep.core_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:33:38.54409+00:00
 -- url     : https://prove2.me/theorems/b9050ab0-e90a-59bd-bbeb-c9eaf7046d7f

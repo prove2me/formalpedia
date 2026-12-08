@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_25.Thm_GlobalTheory_WeilSrc_Zero_isWeilDatumO_pull
 -- name    : GlobalTheory.WeilSrc.Zero.isWeilDatumO_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T20:57:13.932033+00:00
 -- url     : https://prove2.me/theorems/b12573be-4f8b-5ef5-9198-be858742e61c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_13.Thm_GlobalTheory_Unf_doubleStep_of_laws
 -- name    : GlobalTheory.Unf.doubleStep_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:24:23.448206+00:00
 -- url     : https://prove2.me/theorems/67132ed1-bcc6-5c81-a642-f797ecb30d4d

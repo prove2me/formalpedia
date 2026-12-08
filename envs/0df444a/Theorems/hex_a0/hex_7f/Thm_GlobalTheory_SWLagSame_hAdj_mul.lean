@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_7f.Thm_GlobalTheory_SWLagSame_hAdj_mul
 -- name    : GlobalTheory.SWLagSame.hAdj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:13:11.39815+00:00
 -- url     : https://prove2.me/theorems/a07ff5f7-6922-5bc9-9372-94ae6aa68288

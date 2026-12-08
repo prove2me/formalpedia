@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b6.Thm_P2M_GlobalTheory_LocMod_BoxModel_isThetaFunO_smul__d35cb0aa2b1e
 -- name    : P2M_GlobalTheory_LocMod_BoxModel_isThetaFunO_smul__d35cb0aa2b1e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:22:35.186104+00:00
 -- url     : https://prove2.me/theorems/9fb6b735-cde7-5216-a143-287926c3cb13

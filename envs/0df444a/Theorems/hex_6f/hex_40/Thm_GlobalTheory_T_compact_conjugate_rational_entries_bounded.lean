@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_40.Thm_GlobalTheory_T_compact_conjugate_rational_entries_bounded
 -- name    : GlobalTheory.T.compact_conjugate_rational_entries_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:49:19.092634+00:00
 -- url     : https://prove2.me/theorems/6f40d232-a298-5e89-9552-e61d927974fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_2f.Thm_GlobalTheory_AscFin_CondCut_idOff_sub
 -- name    : GlobalTheory.AscFin.CondCut.idOff_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:59:10.826058+00:00
 -- url     : https://prove2.me/theorems/712fbe3d-d802-540e-91d4-f2ca5c275359

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_39.Thm_GlobalTheory_ChainOnto_locE_mul_inv
 -- name    : GlobalTheory.ChainOnto.locE_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:32:28.949014+00:00
 -- url     : https://prove2.me/theorems/6539f1b2-c3bd-59c8-8abf-8fb273b32ad3

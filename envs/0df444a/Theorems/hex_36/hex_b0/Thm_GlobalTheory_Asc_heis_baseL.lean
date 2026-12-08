@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b0.Thm_GlobalTheory_Asc_heis_baseL
 -- name    : GlobalTheory.Asc.heis_baseL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:58:51.204014+00:00
 -- url     : https://prove2.me/theorems/36b0a0ff-8876-5cc5-8361-a91d1b73a25a

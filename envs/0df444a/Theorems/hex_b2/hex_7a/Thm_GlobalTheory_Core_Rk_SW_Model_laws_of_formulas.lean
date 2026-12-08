@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_7a.Thm_GlobalTheory_Core_Rk_SW_Model_laws_of_formulas
 -- name    : GlobalTheory.Core.Rk.SW.Model.laws_of_formulas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:34:33.285504+00:00
 -- url     : https://prove2.me/theorems/b27a2f22-fb6c-50a2-aa61-06105aaf523a

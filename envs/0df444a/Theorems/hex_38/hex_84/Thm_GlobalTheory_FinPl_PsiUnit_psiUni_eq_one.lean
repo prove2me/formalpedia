@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_84.Thm_GlobalTheory_FinPl_PsiUnit_psiUni_eq_one
 -- name    : GlobalTheory.FinPl.PsiUnit.psiUni_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:42:03.94805+00:00
 -- url     : https://prove2.me/theorems/38847754-40d4-5291-97a4-c12e87b840d4

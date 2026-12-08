@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_48.Thm_Formalism_L2_Col_DecoSet_upL_mem
 -- name    : Formalism.L2.Col.DecoSet.upL_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:11:23.810093+00:00
 -- url     : https://prove2.me/theorems/de48f41d-9817-59db-9d33-6d6187af0958

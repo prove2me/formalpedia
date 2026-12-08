@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_55.Thm_GlobalTheory_CosRatApprox_infPart_idemSum_mul
 -- name    : GlobalTheory.CosRatApprox.infPart_idemSum_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:01:28.014526+00:00
 -- url     : https://prove2.me/theorems/a2557364-41cb-5944-9115-e1002ed6eb94

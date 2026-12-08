@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d3.Thm_GlobalTheory_KappaModel_exists_frame_col
 -- name    : GlobalTheory.KappaModel.exists_frame_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:19:03.330193+00:00
 -- url     : https://prove2.me/theorems/6ed3d890-d464-56a2-bb97-a1e15d0104d1

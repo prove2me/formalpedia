@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_46.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_ComplFrame_pairY_d726a882b033
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_ComplFrame_pairY_d726a882b033
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:12:00.151879+00:00
 -- url     : https://prove2.me/theorems/9846e4f2-b665-58d5-aa6f-e73b04ac8d8d

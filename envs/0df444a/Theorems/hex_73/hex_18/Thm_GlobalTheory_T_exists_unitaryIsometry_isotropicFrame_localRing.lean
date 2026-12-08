@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_18.Thm_GlobalTheory_T_exists_unitaryIsometry_isotropicFrame_localRing
 -- name    : GlobalTheory.T.exists_unitaryIsometry_isotropicFrame_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:23:26.59847+00:00
 -- url     : https://prove2.me/theorems/73187ff6-506b-5aac-a7f9-e8e68669a43b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_43.Thm_GlobalTheory_FinPlLoc_part_lat
 -- name    : GlobalTheory.FinPlLoc.part_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:00:06.938177+00:00
 -- url     : https://prove2.me/theorems/fb435708-69c4-5494-95b9-36a614166ebc

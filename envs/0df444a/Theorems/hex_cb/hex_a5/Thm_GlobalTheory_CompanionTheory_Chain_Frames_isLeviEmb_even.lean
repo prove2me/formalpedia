@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a5.Thm_GlobalTheory_CompanionTheory_Chain_Frames_isLeviEmb_even
 -- name    : GlobalTheory.CompanionTheory.Chain.Frames.isLeviEmb_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:40:02.314624+00:00
 -- url     : https://prove2.me/theorems/cba52ec8-de9d-5ee7-9b6e-5f2a6464d383

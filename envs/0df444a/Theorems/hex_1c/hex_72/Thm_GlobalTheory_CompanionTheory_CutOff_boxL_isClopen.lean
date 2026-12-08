@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_72.Thm_GlobalTheory_CompanionTheory_CutOff_boxL_isClopen
 -- name    : GlobalTheory.CompanionTheory.CutOff.boxL_isClopen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:25:52.16848+00:00
 -- url     : https://prove2.me/theorems/1c725a2e-ebb3-52bf-b427-67560ab50b94

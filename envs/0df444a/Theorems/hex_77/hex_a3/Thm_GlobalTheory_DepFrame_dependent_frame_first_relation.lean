@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a3.Thm_GlobalTheory_DepFrame_dependent_frame_first_relation
 -- name    : GlobalTheory.DepFrame.dependent_frame_first_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:04:35.090514+00:00
 -- url     : https://prove2.me/theorems/77a322d2-0fc1-56b9-b921-ddb3a284fb7d

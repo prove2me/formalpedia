@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_5f.Thm_GlobalTheory_FinPl_LastDiag_fix_char
 -- name    : GlobalTheory.FinPl.LastDiag.fix_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:46:40.250976+00:00
 -- url     : https://prove2.me/theorems/b85fd78b-b142-5ebe-8227-f5cfd255533f

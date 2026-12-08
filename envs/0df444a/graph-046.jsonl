@@ -44167,15 +44167,15 @@
 {"parent": "SAG_LargeStep_lyapunov", "child": "SAGA_Convex_finiteSum", "via": ["statement"]}
 {"parent": "SAG_LargeStep_setting", "child": "SAGA_Convex_finiteSum", "via": ["statement"]}
 {"parent": "SAG_SmallStep_lyapunov", "child": "SAG_SmallStep_blockForm", "via": ["statement"]}
-{"parent": "SAInterp.Res2.lemma_2_6", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["statement"]}
-{"parent": "SAInterp.Res2.lemma_2_6", "child": "SAInterp_Res2_SherAdams", "via": ["statement"]}
+{"parent": "SAInterp.Res2.lemma_2_6", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["solution", "statement"]}
+{"parent": "SAInterp.Res2.lemma_2_6", "child": "SAInterp_Res2_SherAdams", "via": ["solution", "statement"]}
 {"parent": "SAInterp.Res2.lemma_7_1", "child": "SAInterp_Res2_CPLS", "via": ["statement"]}
 {"parent": "SAInterp.Res2.lemma_7_1", "child": "SAInterp_Res2_CPLSDist", "via": ["statement"]}
 {"parent": "SAInterp.Res2.lemma_7_1", "child": "SAInterp_Res2_Indicator", "via": ["statement"]}
 {"parent": "SAInterp.Res2.lemma_7_2", "child": "SAInterp_Res2_CPLS", "via": ["statement"]}
 {"parent": "SAInterp.Res2.lemma_7_2", "child": "SAInterp_Res2_CPLSDist", "via": ["statement"]}
 {"parent": "SAInterp.Res2.lemma_7_2", "child": "SAInterp_Res2_Indicator", "via": ["statement"]}
-{"parent": "SAInterp.Res2.lemma_7_6", "child": "SAInterp_Res2_CPLSDist", "via": ["statement"]}
+{"parent": "SAInterp.Res2.lemma_7_6", "child": "SAInterp_Res2_CPLSDist", "via": ["solution", "statement"]}
 {"parent": "SAInterp.Res2.lemma_7_7", "child": "SAInterp_Res2_CPLS", "via": ["statement"]}
 {"parent": "SAInterp.Res2.lemma_7_7", "child": "SAInterp_Res2_CPLSDist", "via": ["statement"]}
 {"parent": "SAInterp.Res2.lemma_7_7", "child": "SAInterp_Res2_Indicator", "via": ["statement"]}
@@ -44185,12 +44185,12 @@
 {"parent": "SAInterp.Res2.theorem_1_1", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["statement"]}
 {"parent": "SAInterp.Res2.theorem_1_1", "child": "SAInterp_Res2_ResK", "via": ["statement"]}
 {"parent": "SAInterp.Res2.theorem_1_1", "child": "SAInterp_Res2_SherAdams", "via": ["statement"]}
-{"parent": "SAInterp.Res2.theorem_2_16", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["statement"]}
-{"parent": "SAInterp.Res2.theorem_2_16", "child": "SAInterp_Res2_Indicator", "via": ["statement"]}
-{"parent": "SAInterp.Res2.theorem_2_16", "child": "SAInterp_Res2_SherAdams", "via": ["statement"]}
-{"parent": "SAInterp.Res2.theorem_2_16_nonwitnessing", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["statement"]}
-{"parent": "SAInterp.Res2.theorem_2_16_nonwitnessing", "child": "SAInterp_Res2_Indicator", "via": ["statement"]}
-{"parent": "SAInterp.Res2.theorem_2_16_nonwitnessing", "child": "SAInterp_Res2_SherAdams", "via": ["statement"]}
+{"parent": "SAInterp.Res2.theorem_2_16", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["solution", "statement"]}
+{"parent": "SAInterp.Res2.theorem_2_16", "child": "SAInterp_Res2_Indicator", "via": ["solution", "statement"]}
+{"parent": "SAInterp.Res2.theorem_2_16", "child": "SAInterp_Res2_SherAdams", "via": ["solution", "statement"]}
+{"parent": "SAInterp.Res2.theorem_2_16_nonwitnessing", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["solution", "statement"]}
+{"parent": "SAInterp.Res2.theorem_2_16_nonwitnessing", "child": "SAInterp_Res2_Indicator", "via": ["solution", "statement"]}
+{"parent": "SAInterp.Res2.theorem_2_16_nonwitnessing", "child": "SAInterp_Res2_SherAdams", "via": ["solution", "statement"]}
 {"parent": "SAInterp.Res2.theorem_3_1", "child": "SAInterp_Res2_Interp", "via": ["solution", "statement"]}
 {"parent": "SAInterp.Res2.theorem_6_2", "child": "SAInterp_Res2_CPLS", "via": ["statement"]}
 {"parent": "SAInterp.Res2.theorem_6_2", "child": "SAInterp_Res2_CPLSDist", "via": ["statement"]}
@@ -71484,15 +71484,15 @@
 {"parent": "SennottDP_SEN_Criteria", "child": "SennottDP_SEN_MDC", "via": ["statement"]}
 {"parent": "SennottDP_SEN_MDC", "child": "SennottDP_Discounted_MDC", "via": ["statement"]}
 {"parent": "SensLabelCover.DH.lemma_2_3", "child": "SensLabelCover_DH_TwoCSP", "via": ["statement"]}
-{"parent": "SensLabelCover.DH.lemma_3_3", "child": "SensLabelCover_DH_Sensitivity", "via": ["statement"]}
-{"parent": "SensLabelCover.DH.lemma_3_4", "child": "SensLabelCover_DH_Sensitivity", "via": ["statement"]}
-{"parent": "SensLabelCover.DH.lemma_3_5", "child": "SensLabelCover_DH_ThresholdSelection", "via": ["statement"]}
+{"parent": "SensLabelCover.DH.lemma_3_3", "child": "SensLabelCover_DH_Sensitivity", "via": ["solution", "statement"]}
+{"parent": "SensLabelCover.DH.lemma_3_4", "child": "SensLabelCover_DH_Sensitivity", "via": ["solution", "statement"]}
+{"parent": "SensLabelCover.DH.lemma_3_5", "child": "SensLabelCover_DH_ThresholdSelection", "via": ["solution", "statement"]}
 {"parent": "SensLabelCover.DH.lemma_4_3", "child": "SensLabelCover_DH_DegreeReduction", "via": ["statement"]}
 {"parent": "SensLabelCover.DH.lemma_5_2", "child": "SensLabelCover_DH_AlphabetReduction", "via": ["statement"]}
 {"parent": "SensLabelCover.DH.lemma_5_3", "child": "SensLabelCover_DH_AlphabetReduction", "via": ["statement"]}
 {"parent": "SensLabelCover.DH.proposition_8_1", "child": "SensLabelCover_DH_LowDegreeTest", "via": ["statement"]}
 {"parent": "SensLabelCover.DH.theorem_11_1", "child": "SensLabelCover_DH_LabelCover", "via": ["statement"]}
-{"parent": "SensLabelCover.DH.theorem_3_2", "child": "SensLabelCover_DH_Sensitivity", "via": ["statement"]}
+{"parent": "SensLabelCover.DH.theorem_3_2", "child": "SensLabelCover_DH_Sensitivity", "via": ["solution", "statement"]}
 {"parent": "SensLabelCover_DH_AlphabetReduction", "child": "SensLabelCover_DH_DegreeReduction", "via": ["statement"]}
 {"parent": "SensLabelCover_DH_DegreeReduction", "child": "SensLabelCover_DH_LabelCover", "via": ["statement"]}
 {"parent": "SensLabelCover_DH_DegreeReduction", "child": "SmallBiasPRF_IsSpectralExpander", "via": ["statement"]}

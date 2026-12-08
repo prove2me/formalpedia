@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_1f.Thm_GlobalTheory_LocFrame_emb_localGL
 -- name    : GlobalTheory.LocFrame.emb_localGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T20:52:31.236797+00:00
 -- url     : https://prove2.me/theorems/051fe907-3f77-5f83-a6ab-e5fe731743ea

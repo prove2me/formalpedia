@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_89.Thm_SmallBiasPRF_lemma_31
 -- name    : SmallBiasPRF.lemma_31
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T09:13:03.930198+00:00
 -- url     : https://prove2.me/theorems/5489f4bf-4ba3-4ebf-88ce-cd046a956b3e

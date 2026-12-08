@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c5.Thm_GlobalTheory_FlatTransLaw_psi_xi
 -- name    : GlobalTheory.FlatTransLaw.psi_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:58:37.896452+00:00
 -- url     : https://prove2.me/theorems/a6c57dc4-bd42-5d14-bfd7-65351c92d109

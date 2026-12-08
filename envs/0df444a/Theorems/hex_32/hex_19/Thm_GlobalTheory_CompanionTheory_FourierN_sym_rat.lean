@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_19.Thm_GlobalTheory_CompanionTheory_FourierN_sym_rat
 -- name    : GlobalTheory.CompanionTheory.FourierN.sym_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:25:00.461301+00:00
 -- url     : https://prove2.me/theorems/3219308a-4ee8-5f52-95aa-9e41f2d572d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_7b.Thm_GlobalTheory_FinPl_RdBound_exists_nat_mul_rd_mem
 -- name    : GlobalTheory.FinPl.RdBound.exists_nat_mul_rd_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:15:26.385499+00:00
 -- url     : https://prove2.me/theorems/ad7b191d-1fe4-534d-a1bc-584bf13b0a3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_5d.Thm_GlobalTheory_CompanionTheory_CutOff_glue_cLoc_not
 -- name    : GlobalTheory.CompanionTheory.CutOff.glue_cLoc_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:25:46.499746+00:00
 -- url     : https://prove2.me/theorems/035df150-c7e9-553b-9477-efdd73e2bf2b

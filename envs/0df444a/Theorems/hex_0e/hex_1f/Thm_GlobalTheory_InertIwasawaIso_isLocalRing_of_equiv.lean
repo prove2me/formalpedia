@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_1f.Thm_GlobalTheory_InertIwasawaIso_isLocalRing_of_equiv
 -- name    : GlobalTheory.InertIwasawaIso.isLocalRing_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:08:41.354416+00:00
 -- url     : https://prove2.me/theorems/0e1fb468-974f-5e4e-84c7-40b35b06bd37

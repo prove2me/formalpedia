@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_bb.Thm_GlobalTheory_LinBarCoords_piW_tensAt
 -- name    : GlobalTheory.LinBarCoords.piW_tensAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:19:22.224292+00:00
 -- url     : https://prove2.me/theorems/a2bb3054-a713-5e9e-8dd9-cc92482de974

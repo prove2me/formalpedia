@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a4.Thm_GlobalTheory_ConeProper_omega_unitary
 -- name    : GlobalTheory.ConeProper.omega_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:52:27.75194+00:00
 -- url     : https://prove2.me/theorems/7ca494e4-0f2a-57ab-87bb-4798d813a094

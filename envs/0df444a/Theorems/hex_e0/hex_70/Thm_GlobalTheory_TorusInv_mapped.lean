@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_70.Thm_GlobalTheory_TorusInv_mapped
 -- name    : GlobalTheory.TorusInv.mapped
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:03:43.10348+00:00
 -- url     : https://prove2.me/theorems/e07059ab-8c78-590b-9330-6d71aae0f77f

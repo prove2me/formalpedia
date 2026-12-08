@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_cd.Thm_UpperTheory_Lit_Rallis_T_differentiableAt_limit_of_directional_derivs_converge
 -- name    : UpperTheory.Lit.Rallis.T.differentiableAt_limit_of_directional_derivs_converge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:51:21.964922+00:00
 -- url     : https://prove2.me/theorems/98cd87bc-cafd-5ffa-ae28-081f5c6ef052

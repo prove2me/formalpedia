@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_1e.Thm_GlobalTheory_T_measurable_level_indicator_coefficient_test_function
 -- name    : GlobalTheory.T.measurable_level_indicator_coefficient_test_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:04:14.419675+00:00
 -- url     : https://prove2.me/theorems/b51eecf0-4b00-5899-899b-6e56075b3544

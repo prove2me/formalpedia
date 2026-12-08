@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_fa.Thm_GlobalTheory_FinPl_HalfInd_isHalf_wr
 -- name    : GlobalTheory.FinPl.HalfInd.isHalf_wr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:36:40.946992+00:00
 -- url     : https://prove2.me/theorems/bbfad1ae-ee66-553b-8af3-c110a7b97b6d

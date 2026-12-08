@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3f.Thm_GlobalTheory_T_archimedean_iwasawa_majorant_frame
 -- name    : GlobalTheory.T.archimedean_iwasawa_majorant_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:20:33.89682+00:00
 -- url     : https://prove2.me/theorems/d03ff6ed-3fe7-5838-9203-d7ecf3035b16

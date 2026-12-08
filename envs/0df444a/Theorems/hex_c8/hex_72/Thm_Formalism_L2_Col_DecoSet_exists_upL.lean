@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_72.Thm_Formalism_L2_Col_DecoSet_exists_upL
 -- name    : Formalism.L2.Col.DecoSet.exists_upL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:10:57.346161+00:00
 -- url     : https://prove2.me/theorems/c872c452-a000-515d-8b35-c4880e1af23c

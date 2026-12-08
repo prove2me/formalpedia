@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_76.Thm_GlobalTheory_T_conjIntertwiner_pointValue_sobolevContinuous
 -- name    : GlobalTheory.T.conjIntertwiner_pointValue_sobolevContinuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:51:42.454867+00:00
 -- url     : https://prove2.me/theorems/e076f852-e9f0-50a9-bc7e-f5a356704911

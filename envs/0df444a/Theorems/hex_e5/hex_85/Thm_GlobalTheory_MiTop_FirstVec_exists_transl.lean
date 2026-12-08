@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_85.Thm_GlobalTheory_MiTop_FirstVec_exists_transl
 -- name    : GlobalTheory.MiTop.FirstVec.exists_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T20:53:37.484889+00:00
 -- url     : https://prove2.me/theorems/e585e850-da51-5ccc-ab72-246f38d0482f

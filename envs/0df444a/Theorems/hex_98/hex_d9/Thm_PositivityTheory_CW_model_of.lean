@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d9.Thm_PositivityTheory_CW_model_of
 -- name    : PositivityTheory.CW.model_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:19:25.514346+00:00
 -- url     : https://prove2.me/theorems/98d928f2-d40f-5d2e-8220-6c223fdb2dff

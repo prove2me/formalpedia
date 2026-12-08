@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_56.Thm_GlobalTheory_WMove_main
 -- name    : GlobalTheory.WMove.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:37:09.766359+00:00
 -- url     : https://prove2.me/theorems/9f5688bf-3c68-53b8-94b5-82a7b1a37081

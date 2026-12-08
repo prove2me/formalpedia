@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_04.Thm_GlobalTheory_StairUnit_mem_span_of_mem_mul
 -- name    : GlobalTheory.StairUnit.mem_span_of_mem_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:02:23.887171+00:00
 -- url     : https://prove2.me/theorems/c3048377-77b5-5c8f-a925-ac6f7a92e346

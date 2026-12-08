@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_59.Thm_GlobalTheory_UnitaryEmbeddingGroup_decomp
 -- name    : GlobalTheory.UnitaryEmbeddingGroup.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:16:52.544062+00:00
 -- url     : https://prove2.me/theorems/f859a0a0-39b8-553b-ad4e-8558d1e01de6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b3.Thm_GlobalTheory_BiTransfer_continuous_sndH
 -- name    : GlobalTheory.BiTransfer.continuous_sndH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:05:44.860847+00:00
 -- url     : https://prove2.me/theorems/25b3ca23-ae9a-5dd8-a367-a168c9ca9729

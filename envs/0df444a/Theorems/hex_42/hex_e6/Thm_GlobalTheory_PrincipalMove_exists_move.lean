@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e6.Thm_GlobalTheory_PrincipalMove_exists_move
 -- name    : GlobalTheory.PrincipalMove.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:00:24.884831+00:00
 -- url     : https://prove2.me/theorems/42e6a495-de03-52c4-9436-79877ecf9eb4

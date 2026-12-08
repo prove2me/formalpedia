@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_2d.Thm_QPVEntanglement_lemma_4
 -- name    : QPVEntanglement.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-11T08:36:01.826342+00:00
 -- url     : https://prove2.me/theorems/b92d0a75-9e2d-4491-afc5-9d267109f94a

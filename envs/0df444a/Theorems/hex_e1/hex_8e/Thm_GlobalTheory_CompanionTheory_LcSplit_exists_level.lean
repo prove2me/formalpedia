@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_8e.Thm_GlobalTheory_CompanionTheory_LcSplit_exists_level
 -- name    : GlobalTheory.CompanionTheory.LcSplit.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:08:13.980939+00:00
 -- url     : https://prove2.me/theorems/e18edba1-dbbc-5b28-bb69-e7acc2ade4e1

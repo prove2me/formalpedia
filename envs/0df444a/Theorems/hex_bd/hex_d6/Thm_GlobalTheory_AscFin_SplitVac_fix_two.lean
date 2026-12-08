@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d6.Thm_GlobalTheory_AscFin_SplitVac_fix_two
 -- name    : GlobalTheory.AscFin.SplitVac.fix_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:55:46.704325+00:00
 -- url     : https://prove2.me/theorems/bdd6d2c8-04d2-54bb-8476-0fc191635191

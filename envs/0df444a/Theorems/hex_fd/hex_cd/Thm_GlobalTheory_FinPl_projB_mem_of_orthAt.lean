@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_cd.Thm_GlobalTheory_FinPl_projB_mem_of_orthAt
 -- name    : GlobalTheory.FinPl.projB_mem_of_orthAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:58:14.795248+00:00
 -- url     : https://prove2.me/theorems/fdcd647f-dd04-5521-952e-2469a2390c12

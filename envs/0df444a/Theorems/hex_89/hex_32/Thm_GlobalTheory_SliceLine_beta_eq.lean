@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_32.Thm_GlobalTheory_SliceLine_beta_eq
 -- name    : GlobalTheory.SliceLine.beta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:29:06.876109+00:00
 -- url     : https://prove2.me/theorems/8932c67f-9fab-5348-b880-0fbdabba1b44

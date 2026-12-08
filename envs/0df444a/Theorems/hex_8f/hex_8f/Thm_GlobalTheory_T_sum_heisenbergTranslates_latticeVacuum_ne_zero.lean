@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_8f.Thm_GlobalTheory_T_sum_heisenbergTranslates_latticeVacuum_ne_zero
 -- name    : GlobalTheory.T.sum_heisenbergTranslates_latticeVacuum_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:32:59.484561+00:00
 -- url     : https://prove2.me/theorems/8f8fb5b4-6f6d-5907-b6a5-67a6bd8d0c69

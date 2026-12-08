@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f4.Thm_GlobalTheory_T_movedSeesawTriple_thetaIntegral_eq_scaled
 -- name    : GlobalTheory.T.movedSeesawTriple_thetaIntegral_eq_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:26:44.38971+00:00
 -- url     : https://prove2.me/theorems/7ff4cf4c-f38c-5eac-921c-102f2bcb98bc

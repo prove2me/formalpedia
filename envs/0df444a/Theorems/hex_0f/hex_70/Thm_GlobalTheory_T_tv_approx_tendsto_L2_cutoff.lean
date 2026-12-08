@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_70.Thm_GlobalTheory_T_tv_approx_tendsto_L2_cutoff
 -- name    : GlobalTheory.T.tv_approx_tendsto_L2_cutoff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:15:33.696115+00:00
 -- url     : https://prove2.me/theorems/0f70b00b-0932-515f-b98b-6d9406fcc60c

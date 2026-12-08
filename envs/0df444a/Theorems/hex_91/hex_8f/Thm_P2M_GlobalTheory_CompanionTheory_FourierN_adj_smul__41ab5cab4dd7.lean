@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_8f.Thm_P2M_GlobalTheory_CompanionTheory_FourierN_adj_smul__41ab5cab4dd7
 -- name    : P2M_GlobalTheory_CompanionTheory_FourierN_adj_smul__41ab5cab4dd7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:25:40.85881+00:00
 -- url     : https://prove2.me/theorems/918fdba0-f758-5244-8f5e-fe68db1070a1

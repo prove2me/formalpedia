@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c8.Thm_GlobalTheory_CompanionTheory_FourierN_pr_add_left
 -- name    : GlobalTheory.CompanionTheory.FourierN.pr_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:20:43.18963+00:00
 -- url     : https://prove2.me/theorems/1dc80e0d-da9d-5d13-b073-cc4f433ac066

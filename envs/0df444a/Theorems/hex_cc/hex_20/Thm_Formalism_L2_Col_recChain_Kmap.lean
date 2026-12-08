@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_20.Thm_Formalism_L2_Col_recChain_Kmap
 -- name    : Formalism.L2.Col.recChain_Kmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:10:59.188826+00:00
 -- url     : https://prove2.me/theorems/cc2030d6-7e4f-5eb2-8777-4fe121c7d94d

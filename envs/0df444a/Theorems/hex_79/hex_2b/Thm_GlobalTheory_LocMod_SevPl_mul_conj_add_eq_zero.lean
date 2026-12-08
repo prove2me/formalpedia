@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_2b.Thm_GlobalTheory_LocMod_SevPl_mul_conj_add_eq_zero
 -- name    : GlobalTheory.LocMod.SevPl.mul_conj_add_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:19:09.378505+00:00
 -- url     : https://prove2.me/theorems/792b11a9-518b-5d3d-983b-eac79e7feb8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e0.Thm_OptTwoSrcExt_lemma_2_11
 -- name    : OptTwoSrcExt.lemma_2_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T20:26:25.309095+00:00
 -- url     : https://prove2.me/theorems/46e02c48-38e2-4a2d-83df-dee04ae343e8

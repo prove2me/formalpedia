@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e2.Thm_GlobalTheory_FinPl_RdInt_exists_nat_mul_mem
 -- name    : GlobalTheory.FinPl.RdInt.exists_nat_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:09:02.093837+00:00
 -- url     : https://prove2.me/theorems/8be2a051-a8ba-5f6a-9574-2962976cb37d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_97.Thm_GlobalTheory_HtWittLow_exists_rat_minor
 -- name    : GlobalTheory.HtWittLow.exists_rat_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:59:18.17574+00:00
 -- url     : https://prove2.me/theorems/4f9703fd-a448-5fe0-8812-9644bcd6914b

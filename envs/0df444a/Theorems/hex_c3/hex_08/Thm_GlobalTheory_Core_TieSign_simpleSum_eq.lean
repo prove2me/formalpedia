@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_08.Thm_GlobalTheory_Core_TieSign_simpleSum_eq
 -- name    : GlobalTheory.Core.TieSign.simpleSum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:28:02.080163+00:00
 -- url     : https://prove2.me/theorems/c30897e7-13a1-523e-97d3-b17c1247fefb

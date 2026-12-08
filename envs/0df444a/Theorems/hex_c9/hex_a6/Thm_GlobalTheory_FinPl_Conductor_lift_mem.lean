@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a6.Thm_GlobalTheory_FinPl_Conductor_lift_mem
 -- name    : GlobalTheory.FinPl.Conductor.lift_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:08:00.418701+00:00
 -- url     : https://prove2.me/theorems/c9a6878f-7503-5990-adde-cbacfff50aec

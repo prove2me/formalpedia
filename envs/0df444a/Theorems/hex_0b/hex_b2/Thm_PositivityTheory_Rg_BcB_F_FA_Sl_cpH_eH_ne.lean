@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b2.Thm_PositivityTheory_Rg_BcB_F_FA_Sl_cpH_eH_ne
 -- name    : PositivityTheory.Rg.BcB.F.FA.Sl.cpH_eH_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:40:05.176623+00:00
 -- url     : https://prove2.me/theorems/0bb2c6a0-30a0-5056-924a-2d13e8df8312

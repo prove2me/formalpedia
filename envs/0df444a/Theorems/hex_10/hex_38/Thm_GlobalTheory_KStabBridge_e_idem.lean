@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_38.Thm_GlobalTheory_KStabBridge_e_idem
 -- name    : GlobalTheory.KStabBridge.e_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:12:01.065332+00:00
 -- url     : https://prove2.me/theorems/10386bc4-ee84-58a3-9f82-3e10f0015cfd

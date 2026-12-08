@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a4.Thm_GlobalTheory_HeisMixSource_heis_mixS
 -- name    : GlobalTheory.HeisMixSource.heis_mixS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:41:25.390536+00:00
 -- url     : https://prove2.me/theorems/18a4a37c-9572-57de-988f-ee6b989268df

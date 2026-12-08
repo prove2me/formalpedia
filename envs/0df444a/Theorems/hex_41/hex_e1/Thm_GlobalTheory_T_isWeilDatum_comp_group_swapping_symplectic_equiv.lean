@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e1.Thm_GlobalTheory_T_isWeilDatum_comp_group_swapping_symplectic_equiv
 -- name    : GlobalTheory.T.isWeilDatum_comp_group_swapping_symplectic_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:22:41.838521+00:00
 -- url     : https://prove2.me/theorems/41e14711-fbf7-50f3-aceb-5bcfb633671d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_bc.Thm_GlobalTheory_ConjSlot_isConjPl_conjPl_lev
 -- name    : GlobalTheory.ConjSlot.isConjPl_conjPl_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:39:00.602218+00:00
 -- url     : https://prove2.me/theorems/9bbc2b5f-5677-50dc-9bd1-62cfb6e41fb6

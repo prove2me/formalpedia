@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_a0.Thm_GlobalTheory_Asc_annVac
 -- name    : GlobalTheory.Asc.annVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:52:22.279833+00:00
 -- url     : https://prove2.me/theorems/d2a0ff65-645b-50b7-9b4e-d700db5e4181

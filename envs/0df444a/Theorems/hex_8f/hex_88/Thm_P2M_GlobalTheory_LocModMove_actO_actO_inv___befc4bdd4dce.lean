@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_88.Thm_P2M_GlobalTheory_LocModMove_actO_actO_inv___befc4bdd4dce
 -- name    : P2M_GlobalTheory_LocModMove_actO_actO_inv___befc4bdd4dce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:24:36.89054+00:00
 -- url     : https://prove2.me/theorems/8f88c581-f93e-5120-ad49-18b89cb084eb

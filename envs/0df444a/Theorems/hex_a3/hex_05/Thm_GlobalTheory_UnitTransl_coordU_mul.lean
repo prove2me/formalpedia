@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_05.Thm_GlobalTheory_UnitTransl_coordU_mul
 -- name    : GlobalTheory.UnitTransl.coordU_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:09:08.807526+00:00
 -- url     : https://prove2.me/theorems/a305ea0a-fe5f-58f8-9b98-615a0ba51781

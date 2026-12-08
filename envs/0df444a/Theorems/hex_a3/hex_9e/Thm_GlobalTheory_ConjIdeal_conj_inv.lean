@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_9e.Thm_GlobalTheory_ConjIdeal_conj_inv
 -- name    : GlobalTheory.ConjIdeal.conj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:56:44.629173+00:00
 -- url     : https://prove2.me/theorems/a39e2e5d-822f-5bbb-ba3c-4747ab321370

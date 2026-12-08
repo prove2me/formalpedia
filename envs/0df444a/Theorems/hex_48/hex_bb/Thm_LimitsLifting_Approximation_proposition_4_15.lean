@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_bb.Thm_LimitsLifting_Approximation_proposition_4_15
 -- name    : LimitsLifting.Approximation.proposition_4_15
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:39:00.048233+00:00
 -- url     : https://prove2.me/theorems/48bb576d-3a2c-43c9-a631-5ce313f36b12

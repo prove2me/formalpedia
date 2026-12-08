@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_5c.Thm_GlobalTheory_RatLat_extV_gen
 -- name    : GlobalTheory.RatLat.extV_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:56:12.214484+00:00
 -- url     : https://prove2.me/theorems/515cf66c-b57d-5a35-9ee2-73d39418ac83

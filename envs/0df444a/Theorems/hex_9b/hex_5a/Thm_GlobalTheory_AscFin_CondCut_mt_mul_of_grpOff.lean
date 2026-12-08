@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5a.Thm_GlobalTheory_AscFin_CondCut_mt_mul_of_grpOff
 -- name    : GlobalTheory.AscFin.CondCut.mt_mul_of_grpOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:01:56.380706+00:00
 -- url     : https://prove2.me/theorems/9b5a2076-4e4b-5f47-a428-4f9225aa80eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ea.Thm_GlobalTheory_LocGrp_suppAt_of_sandwich
 -- name    : GlobalTheory.LocGrp.suppAt_of_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:52:53.878674+00:00
 -- url     : https://prove2.me/theorems/67ea6167-38e3-59a1-ac9d-95c44d08b7f9

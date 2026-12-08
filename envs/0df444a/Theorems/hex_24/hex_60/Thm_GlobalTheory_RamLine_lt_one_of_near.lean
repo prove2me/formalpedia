@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_60.Thm_GlobalTheory_RamLine_lt_one_of_near
 -- name    : GlobalTheory.RamLine.lt_one_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:59:05.605045+00:00
 -- url     : https://prove2.me/theorems/246062ea-b83e-5796-9b20-039f73695013

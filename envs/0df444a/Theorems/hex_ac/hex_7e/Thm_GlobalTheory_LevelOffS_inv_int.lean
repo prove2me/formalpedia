@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_7e.Thm_GlobalTheory_LevelOffS_inv_int
 -- name    : GlobalTheory.LevelOffS.inv_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:00:10.200114+00:00
 -- url     : https://prove2.me/theorems/ac7ee79f-a6fd-595c-9ac3-dad2bff635f0

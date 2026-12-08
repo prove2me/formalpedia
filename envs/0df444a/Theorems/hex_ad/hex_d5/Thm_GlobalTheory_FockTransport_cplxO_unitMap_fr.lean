@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d5.Thm_GlobalTheory_FockTransport_cplxO_unitMap_fr
 -- name    : GlobalTheory.FockTransport.cplxO_unitMap_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:28:12.651885+00:00
 -- url     : https://prove2.me/theorems/add523e9-54ec-5e96-abdc-2e789130a4f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0e.Thm_GlobalTheory_Core_Mi_CenAct_toH_snd_comm
 -- name    : GlobalTheory.Core.Mi.CenAct.toH_snd_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:38:00.076764+00:00
 -- url     : https://prove2.me/theorems/c80e1dea-e716-5c0a-b2a1-ada055969df5

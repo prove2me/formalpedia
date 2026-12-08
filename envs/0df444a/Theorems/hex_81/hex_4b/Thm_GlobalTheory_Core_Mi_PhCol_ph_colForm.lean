@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4b.Thm_GlobalTheory_Core_Mi_PhCol_ph_colForm
 -- name    : GlobalTheory.Core.Mi.PhCol.ph_colForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:06:45.518854+00:00
 -- url     : https://prove2.me/theorems/814b0155-898a-5f23-a845-7b3f73e9633e

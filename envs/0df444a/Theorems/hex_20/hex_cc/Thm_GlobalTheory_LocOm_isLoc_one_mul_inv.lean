@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_cc.Thm_GlobalTheory_LocOm_isLoc_one_mul_inv
 -- name    : GlobalTheory.LocOm.isLoc_one_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:30:59.699434+00:00
 -- url     : https://prove2.me/theorems/20cc9615-733f-591a-a080-c0a2f8921e53

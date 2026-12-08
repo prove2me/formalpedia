@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b3.Thm_GlobalTheory_Core_Mi_Shift_setIntegral_mul_right
 -- name    : GlobalTheory.Core.Mi.Shift.setIntegral_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:18:17.901313+00:00
 -- url     : https://prove2.me/theorems/34b366d2-a0d8-562f-8332-982652100ed5

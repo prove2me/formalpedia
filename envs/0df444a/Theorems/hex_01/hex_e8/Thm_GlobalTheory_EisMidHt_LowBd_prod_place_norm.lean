@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e8.Thm_GlobalTheory_EisMidHt_LowBd_prod_place_norm
 -- name    : GlobalTheory.EisMidHt.LowBd.prod_place_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:08:35.466474+00:00
 -- url     : https://prove2.me/theorems/01e8f712-a6f8-50c3-bd08-e4749faa9e80

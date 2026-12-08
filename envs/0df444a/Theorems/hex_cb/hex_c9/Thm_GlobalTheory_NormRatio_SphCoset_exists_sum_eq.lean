@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c9.Thm_GlobalTheory_NormRatio_SphCoset_exists_sum_eq
 -- name    : GlobalTheory.NormRatio.SphCoset.exists_sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:29:19.753834+00:00
 -- url     : https://prove2.me/theorems/cbc9409b-f41f-5cb0-85a8-77203070a7dd

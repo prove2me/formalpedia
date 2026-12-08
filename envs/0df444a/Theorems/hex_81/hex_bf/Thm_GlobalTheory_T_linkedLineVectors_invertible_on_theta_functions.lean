@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_bf.Thm_GlobalTheory_T_linkedLineVectors_invertible_on_theta_functions
 -- name    : GlobalTheory.T.linkedLineVectors_invertible_on_theta_functions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:30:45.494761+00:00
 -- url     : https://prove2.me/theorems/81bf11da-c5f0-5183-9449-6bfd250384ed

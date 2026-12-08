@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_15.Thm_P2M_GlobalTheory_SliceModel___e_793ca1eb952a
 -- name    : P2M_GlobalTheory_SliceModel___e_793ca1eb952a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:25:13.524806+00:00
 -- url     : https://prove2.me/theorems/e21586ec-b7e5-5b88-ba4c-2e9e2020947a

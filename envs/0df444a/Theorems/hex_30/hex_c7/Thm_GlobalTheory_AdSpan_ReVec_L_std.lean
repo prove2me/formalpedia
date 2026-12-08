@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c7.Thm_GlobalTheory_AdSpan_ReVec_L_std
 -- name    : GlobalTheory.AdSpan.ReVec.L_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:13:22.304036+00:00
 -- url     : https://prove2.me/theorems/30c7363b-25aa-5924-8f9c-c59063e2cdb6

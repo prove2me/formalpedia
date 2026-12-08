@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_32.Thm_Formalism_L2_Col_rec_mem_Mram_iff
 -- name    : Formalism.L2.Col.rec_mem_Mram_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:10:38.130428+00:00
 -- url     : https://prove2.me/theorems/8f32ba99-9fa1-55b9-9e86-b509c20a3822

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_3c.Thm_GlobalTheory_UnitTransl_trunc_top
 -- name    : GlobalTheory.UnitTransl.trunc_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:08:53.986885+00:00
 -- url     : https://prove2.me/theorems/ff3cf956-ff1e-56a1-aa8f-c97826d2421a

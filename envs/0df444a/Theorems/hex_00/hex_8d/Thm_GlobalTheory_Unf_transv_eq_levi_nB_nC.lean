@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_8d.Thm_GlobalTheory_Unf_transv_eq_levi_nB_nC
 -- name    : GlobalTheory.Unf.transv_eq_levi_nB_nC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T20:59:29.363909+00:00
 -- url     : https://prove2.me/theorems/008d7216-6895-576c-a829-7dbdf9351fd0

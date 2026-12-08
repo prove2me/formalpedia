@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2d.Thm_QTimeLock_footnote_5
 -- name    : QTimeLock.footnote_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:11:27.917798+00:00
 -- url     : https://prove2.me/theorems/732d2b27-b910-53b3-b01a-3267e1b1194b

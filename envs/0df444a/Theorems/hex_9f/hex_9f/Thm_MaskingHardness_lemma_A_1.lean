@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_9f.Thm_MaskingHardness_lemma_A_1
 -- name    : MaskingHardness.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-09T02:50:47.337903+00:00
 -- url     : https://prove2.me/theorems/9f9f3109-86d5-4fec-939b-203c8da5ea93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ef.Thm_GlobalTheory_FinPl_Model_isLat_std
 -- name    : GlobalTheory.FinPl.Model.isLat_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:09:16.81678+00:00
 -- url     : https://prove2.me/theorems/71ef4d11-d062-5fbd-ae86-ccfb3a6e7208

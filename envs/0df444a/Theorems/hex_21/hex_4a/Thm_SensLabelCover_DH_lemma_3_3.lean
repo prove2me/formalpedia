@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4a.Thm_SensLabelCover_DH_lemma_3_3
 -- name    : SensLabelCover.DH.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T16:35:23.011751+00:00
 -- url     : https://prove2.me/theorems/214aa7e2-d11a-4347-adea-43e24d33578a

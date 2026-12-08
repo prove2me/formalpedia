@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_8f.Thm_GlobalTheory_TranslateCoefInversion_chi_neg_neg
 -- name    : GlobalTheory.TranslateCoefInversion.chi_neg_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:02:28.666925+00:00
 -- url     : https://prove2.me/theorems/9c8fd626-ef62-57d9-bc69-52b8185786eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_62.Thm_GlobalTheory_HeckeSplitGen_exists_mem_grpHF
 -- name    : GlobalTheory.HeckeSplitGen.exists_mem_grpHF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:37:26.576183+00:00
 -- url     : https://prove2.me/theorems/ea625e36-b4bd-5ad8-b772-6312d1d40e6d

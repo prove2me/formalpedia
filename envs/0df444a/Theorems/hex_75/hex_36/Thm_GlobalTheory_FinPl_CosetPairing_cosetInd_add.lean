@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_36.Thm_GlobalTheory_FinPl_CosetPairing_cosetInd_add
 -- name    : GlobalTheory.FinPl.CosetPairing.cosetInd_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:41:41.39867+00:00
 -- url     : https://prove2.me/theorems/7536ca27-207d-5235-bf87-4ad03932a600

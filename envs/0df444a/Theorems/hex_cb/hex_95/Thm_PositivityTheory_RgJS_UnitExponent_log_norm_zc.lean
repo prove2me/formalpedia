@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_95.Thm_PositivityTheory_RgJS_UnitExponent_log_norm_zc
 -- name    : PositivityTheory.RgJS.UnitExponent.log_norm_zc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:48:52.896774+00:00
 -- url     : https://prove2.me/theorems/cb95a4f8-e1e1-5297-9624-1cf090d2c48c

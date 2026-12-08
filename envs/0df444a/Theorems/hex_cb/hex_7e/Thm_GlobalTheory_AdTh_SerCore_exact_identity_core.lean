@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_7e.Thm_GlobalTheory_AdTh_SerCore_exact_identity_core
 -- name    : GlobalTheory.AdTh.SerCore.exact_identity_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:18:04.637624+00:00
 -- url     : https://prove2.me/theorems/cb7ea4e6-7d6e-58a5-b049-272d26e3948f

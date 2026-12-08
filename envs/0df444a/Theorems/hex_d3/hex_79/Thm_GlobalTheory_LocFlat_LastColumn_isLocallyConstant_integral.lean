@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_79.Thm_GlobalTheory_LocFlat_LastColumn_isLocallyConstant_integral
 -- name    : GlobalTheory.LocFlat.LastColumn.isLocallyConstant_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:17:41.63781+00:00
 -- url     : https://prove2.me/theorems/d3791a2f-83dd-5ccd-8edc-df138b2a925a

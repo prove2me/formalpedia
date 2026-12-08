@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_21.Thm_PositivityTheory_Rg_BcB_F_Slots_F_mem
 -- name    : PositivityTheory.Rg.BcB.F.Slots.F_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:38:03.712045+00:00
 -- url     : https://prove2.me/theorems/0f2174ac-c730-5954-9795-883e18ed809a

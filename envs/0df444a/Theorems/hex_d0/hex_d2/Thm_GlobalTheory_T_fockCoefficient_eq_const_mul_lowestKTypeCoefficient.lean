@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d2.Thm_GlobalTheory_T_fockCoefficient_eq_const_mul_lowestKTypeCoefficient
 -- name    : GlobalTheory.T.fockCoefficient_eq_const_mul_lowestKTypeCoefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:52:00.21484+00:00
 -- url     : https://prove2.me/theorems/d0d23d34-50f9-51a6-81a4-141b921f6619

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f2.Thm_PositivityTheory_CW_sobBdOn_sub
 -- name    : PositivityTheory.CW.sobBdOn_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:19:16.017516+00:00
 -- url     : https://prove2.me/theorems/67f25b2c-eaf8-5dc9-b589-5b5ca3ccb7b9

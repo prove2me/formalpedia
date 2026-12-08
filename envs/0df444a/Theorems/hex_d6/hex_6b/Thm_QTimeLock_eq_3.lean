@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_6b.Thm_QTimeLock_eq_3
 -- name    : QTimeLock.eq_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:12:07.589739+00:00
 -- url     : https://prove2.me/theorems/d66b9119-4ce7-5a56-a3bd-11884a707e25

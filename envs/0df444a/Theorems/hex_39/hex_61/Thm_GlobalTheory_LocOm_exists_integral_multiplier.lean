@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_61.Thm_GlobalTheory_LocOm_exists_integral_multiplier
 -- name    : GlobalTheory.LocOm.exists_integral_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:31:07.571055+00:00
 -- url     : https://prove2.me/theorems/3961a93d-4eb0-5b93-9ff0-2a32f65529d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_eb.Thm_GlobalTheory_T_realTranslation_cuspFormMaps_eq_smooth_linear_map
 -- name    : GlobalTheory.T.realTranslation_cuspFormMaps_eq_smooth_linear_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:23:20.970994+00:00
 -- url     : https://prove2.me/theorems/f0eb4530-3cfd-5dee-9d92-32c71a2d80e6

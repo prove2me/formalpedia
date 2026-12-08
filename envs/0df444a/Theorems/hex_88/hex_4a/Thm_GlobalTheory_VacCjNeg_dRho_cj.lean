@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_4a.Thm_GlobalTheory_VacCjNeg_dRho_cj
 -- name    : GlobalTheory.VacCjNeg.dRho_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:41:37.831805+00:00
 -- url     : https://prove2.me/theorems/884ae6f3-a204-5aa4-87e5-50f798cf7dbe

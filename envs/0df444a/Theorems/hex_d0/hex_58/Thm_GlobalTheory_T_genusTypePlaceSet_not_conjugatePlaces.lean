@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_58.Thm_GlobalTheory_T_genusTypePlaceSet_not_conjugatePlaces
 -- name    : GlobalTheory.T.genusTypePlaceSet_not_conjugatePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:13:52.256313+00:00
 -- url     : https://prove2.me/theorems/d05857ed-acb5-5b2a-af16-30e4c7ad49d8

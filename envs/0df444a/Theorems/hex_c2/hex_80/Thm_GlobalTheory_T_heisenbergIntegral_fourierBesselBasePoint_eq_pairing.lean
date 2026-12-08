@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_80.Thm_GlobalTheory_T_heisenbergIntegral_fourierBesselBasePoint_eq_pairing
 -- name    : GlobalTheory.T.heisenbergIntegral_fourierBesselBasePoint_eq_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:48:28.404157+00:00
 -- url     : https://prove2.me/theorems/c2804e6e-441b-5758-82c8-e09d4f0ec6ca

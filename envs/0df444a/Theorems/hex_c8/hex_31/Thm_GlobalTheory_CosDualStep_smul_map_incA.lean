@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_31.Thm_GlobalTheory_CosDualStep_smul_map_incA
 -- name    : GlobalTheory.CosDualStep.smul_map_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:33:53.207154+00:00
 -- url     : https://prove2.me/theorems/c831ef56-044e-5ab4-8446-b50a4c0bbd22

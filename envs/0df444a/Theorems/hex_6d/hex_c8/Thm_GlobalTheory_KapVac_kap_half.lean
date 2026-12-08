@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_c8.Thm_GlobalTheory_KapVac_kap_half
 -- name    : GlobalTheory.KapVac.kap_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:04:18.048664+00:00
 -- url     : https://prove2.me/theorems/6dc8a6e3-fa8d-5404-8513-1c2586cfd743

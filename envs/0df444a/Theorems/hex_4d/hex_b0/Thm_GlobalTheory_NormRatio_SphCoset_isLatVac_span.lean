@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b0.Thm_GlobalTheory_NormRatio_SphCoset_isLatVac_span
 -- name    : GlobalTheory.NormRatio.SphCoset.isLatVac_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:32:19.367198+00:00
 -- url     : https://prove2.me/theorems/4db0c810-35bb-5506-b409-09a2d820f5f5

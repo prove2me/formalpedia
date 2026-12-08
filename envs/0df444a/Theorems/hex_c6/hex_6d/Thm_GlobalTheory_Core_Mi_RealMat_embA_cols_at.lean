@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6d.Thm_GlobalTheory_Core_Mi_RealMat_embA_cols_at
 -- name    : GlobalTheory.Core.Mi.RealMat.embA_cols_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:09:14.176633+00:00
 -- url     : https://prove2.me/theorems/c66d05c8-8244-59d3-b118-d8d97a3d78fa

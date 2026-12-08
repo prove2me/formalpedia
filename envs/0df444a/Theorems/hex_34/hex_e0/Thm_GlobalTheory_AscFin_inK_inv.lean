@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e0.Thm_GlobalTheory_AscFin_inK_inv
 -- name    : GlobalTheory.AscFin.inK_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:29:19.927204+00:00
 -- url     : https://prove2.me/theorems/34e083ae-43ef-5e5d-856b-8b0d44e83f40

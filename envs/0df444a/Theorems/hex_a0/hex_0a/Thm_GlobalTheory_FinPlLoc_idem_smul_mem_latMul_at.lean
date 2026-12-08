@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_0a.Thm_GlobalTheory_FinPlLoc_idem_smul_mem_latMul_at
 -- name    : GlobalTheory.FinPlLoc.idem_smul_mem_latMul_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:58:37.758145+00:00
 -- url     : https://prove2.me/theorems/a00ae4fb-fc0b-50f4-9852-ad6043e4bfb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_7c.Thm_GlobalTheory_LocGrp_mem_flagN
 -- name    : GlobalTheory.LocGrp.mem_flagN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:52:51.442564+00:00
 -- url     : https://prove2.me/theorems/de7c0ca5-0e0c-5e75-8087-b46721b67114

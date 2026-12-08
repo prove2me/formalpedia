@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_80.Thm_GlobalTheory_FinPl_Model_mem_grpAt_iff
 -- name    : GlobalTheory.FinPl.Model.mem_grpAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:08:23.939914+00:00
 -- url     : https://prove2.me/theorems/2680c0ab-9fb0-5e43-8eb4-f30a0a70d00a

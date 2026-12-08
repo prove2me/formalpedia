@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ae.Thm_CompanionTheory_WaveGrid_WEnd_cube_le_gap
 -- name    : CompanionTheory.WaveGrid.WEnd.cube_le_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:03:21.776962+00:00
 -- url     : https://prove2.me/theorems/2aaed027-fa9a-5249-8a01-f2f2b90e7857

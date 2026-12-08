@@ -1,0 +1,69 @@
+-- Prove2me | solution 2 for GlobalTheory.thetaPtDetermines_and_endDeterminedOnTorsion
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-08T00:01:06.364225+00:00
+-- url     : https://prove2.me/submissions/875cdfec-06a7-430b-8b13-9b58138162c1
+
+import Mathlib
+import Definitions.hex_11.hex_5f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion
+import Definitions.hex_58.hex_d6.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer
+import Definitions.hex_e0.hex_1e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV
+import Definitions.hex_ba.hex_ca.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt
+import Definitions.hex_71.hex_89.Def_Development_AbelianVarietyTheory_Statements_TorsionEndomorphisms_EndDeterminedOnTorsion
+import Definitions.hex_e2.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllSixAbelianSchemeLawsHoldStatement
+import Definitions.hex_96.hex_fa.Def_Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_RingKrullDimQuotientLeOne
+import Definitions.hex_c8.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_RingKrullDimOfEtaleMvPolynomial
+import Definitions.hex_68.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_ExistsBasisOfIsField
+import Definitions.hex_12.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_IsIntegralOfIsAbelianSchemeField
+import Definitions.hex_6c.hex_51.Def_Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_ExistsMulMemAdjoinOfMemPowRange
+import Definitions.hex_4c.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_ExistsMulPullSec
+import Definitions.hex_20.hex_db.Def_Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_ThetaPointDeterminesPolarisedLevel
+import Definitions.hex_8e.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_EqOfAgreeOnTorsion
+import Definitions.hex_ba.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_ExistsSectionRing
+import Definitions.hex_20.hex_11.Def_Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_AppLESurjective
+import Definitions.hex_2a.hex_25.Def_Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_CardZerosOnTorsionCosetLe
+import Definitions.hex_e3.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaPointDeterminesAndEndDeterminedTorsion
+import Theorems.hex_9c.hex_d8.Thm_GlobalTheory_AbLaw_FromCube_mulPull
+import Theorems.hex_4a.hex_61.Thm_GlobalTheory_PowSec_exists_basis_sections
+import Theorems.hex_fb.hex_d4.Thm_GlobalTheory_SectionRing_exists_sectionRing
+import Theorems.hex_9e.hex_19.Thm_GlobalTheory_SmoothDim_ringKrullDim_affineOpen
+import Theorems.hex_91.hex_03.Thm_GlobalTheory_VeryAmplePow_ample
+import Theorems.hex_f9.hex_1e.Thm_GlobalTheory_allSixLaws
+import Theorems.hex_39.hex_c1.Thm_GlobalTheory_card_zeros_on_torsion_coset_le
+import Theorems.hex_b0.hex_bb.Thm_GlobalTheory_endDeterminedOnTorsion
+import Theorems.hex_12.hex_0c.Thm_GlobalTheory_exists_mulPull_sec
+import Theorems.hex_02.hex_90.Thm_GlobalTheory_graded_bezout_bound
+import Theorems.hex_c3.hex_86.Thm_GlobalTheory_isIntegral_adjoin_of_mul_pow_mem
+import Theorems.hex_9d.hex_28.Thm_GlobalTheory_polAV_isIntegral_of_isAlgClosed
+import Theorems.hex_c4.hex_49.Thm_GlobalTheory_thetaPt_determines
+import Theorems.hex_14.hex_4f.Thm_GlobalTheory_veryAmple_lbPow
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory
+namespace GlobalTheory
+namespace _root_.GlobalTheory
+theorem _root_.solution :
+    _root_.GlobalTheory.ThetaPtDeterminesSt ∧ _root_.GlobalTheory.EndDeterminedOnTorsionSt := by
+  have hL := _root_.GlobalTheory.allSixLaws
+  refine ⟨_root_.GlobalTheory.thetaPt_determines hL.1,
+    _root_.GlobalTheory.endDeterminedOnTorsion hL.1 ?_⟩
+  exact _root_.GlobalTheory.card_zeros_on_torsion_coset_le hL.1.mulN
+    (fun K _ X _ p L hL => _root_.GlobalTheory.SectionRing.exists_sectionRing K X p L hL)
+    (_root_.GlobalTheory.PowSec.exists_basis_sections hL.1.globalSectionsRank)
+    (_root_.GlobalTheory.veryAmple_lbPow hL.1.ample)
+    (_root_.GlobalTheory.exists_mulPull_sec hL.1.mulPull)
+    (fun K _ X p g hp U hU hne => _root_.GlobalTheory.SmoothDim.ringKrullDim_affineOpen K X p g hp U hU hne)
+    _root_.GlobalTheory.polAV_isIntegral_of_isAlgClosed
+    (fun K T _ _ _ _ 𝒜 _ m x hx hne d s hs hpow => _root_.GlobalTheory.isIntegral_adjoin_of_mul_pow_mem K T 𝒜 m x hx hne d s hs hpow)
+    _root_.GlobalTheory.graded_bezout_bound
+end _root_.GlobalTheory
+end GlobalTheory

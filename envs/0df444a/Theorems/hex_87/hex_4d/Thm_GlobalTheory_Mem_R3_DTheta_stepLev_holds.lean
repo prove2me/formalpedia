@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_4d.Thm_GlobalTheory_Mem_R3_DTheta_stepLev_holds
 -- name    : GlobalTheory.Mem.R3.DTheta.stepLev_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:53:24.022488+00:00
 -- url     : https://prove2.me/theorems/874decdf-28e8-5fcd-891d-3db7c7a2be1b

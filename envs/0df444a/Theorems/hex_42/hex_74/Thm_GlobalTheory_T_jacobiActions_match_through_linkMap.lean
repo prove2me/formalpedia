@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_74.Thm_GlobalTheory_T_jacobiActions_match_through_linkMap
 -- name    : GlobalTheory.T.jacobiActions_match_through_linkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:06:02.370104+00:00
 -- url     : https://prove2.me/theorems/42748a57-a275-52f5-ab95-82e421358220

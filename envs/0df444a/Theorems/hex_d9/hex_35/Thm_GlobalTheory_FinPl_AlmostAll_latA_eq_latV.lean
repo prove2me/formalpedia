@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_35.Thm_GlobalTheory_FinPl_AlmostAll_latA_eq_latV
 -- name    : GlobalTheory.FinPl.AlmostAll.latA_eq_latV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:09:18.296555+00:00
 -- url     : https://prove2.me/theorems/d9353613-a7e0-5407-a39e-6a726730f6d6

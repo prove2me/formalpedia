@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_79.Thm_GlobalTheory_OneCosetBF_one_quot_apply
 -- name    : GlobalTheory.OneCosetBF.one_quot_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:00:54.431624+00:00
 -- url     : https://prove2.me/theorems/7d79f709-4f90-5962-b8be-0be3caab95e9

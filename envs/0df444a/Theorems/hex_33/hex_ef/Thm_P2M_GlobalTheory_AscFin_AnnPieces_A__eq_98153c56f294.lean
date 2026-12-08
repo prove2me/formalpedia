@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ef.Thm_P2M_GlobalTheory_AscFin_AnnPieces_A__eq_98153c56f294
 -- name    : P2M_GlobalTheory_AscFin_AnnPieces_A__eq_98153c56f294
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:01:17.272303+00:00
 -- url     : https://prove2.me/theorems/33efa728-eac4-5e16-b3cc-3ab65e2f4fdc

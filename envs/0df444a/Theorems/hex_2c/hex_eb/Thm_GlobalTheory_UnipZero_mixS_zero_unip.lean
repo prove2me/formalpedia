@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_eb.Thm_GlobalTheory_UnipZero_mixS_zero_unip
 -- name    : GlobalTheory.UnipZero.mixS_zero_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:39:16.967772+00:00
 -- url     : https://prove2.me/theorems/2ceb7bb4-7caa-594e-8781-15fcc9927d7c

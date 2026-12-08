@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f8.Thm_GlobalTheory_AdjointPair_heis_dagger
 -- name    : GlobalTheory.AdjointPair.heis_dagger
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:59:12.654575+00:00
 -- url     : https://prove2.me/theorems/01f859d3-14d9-5551-a7a1-3710707b4dab

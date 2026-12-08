@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c7.Thm_GlobalTheory_CompanionTheory_FourierN_halfTr_add
 -- name    : GlobalTheory.CompanionTheory.FourierN.halfTr_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:26:34.444678+00:00
 -- url     : https://prove2.me/theorems/66c717b1-93ed-5de8-bece-a266d76de9be

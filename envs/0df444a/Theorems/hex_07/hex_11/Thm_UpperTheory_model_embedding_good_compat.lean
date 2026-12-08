@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_11.Thm_UpperTheory_model_embedding_good_compat
 -- name    : UpperTheory.model_embedding_good_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:58:42.589808+00:00
 -- url     : https://prove2.me/theorems/07113660-a79e-5182-a760-67c2492adbd4

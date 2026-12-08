@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_04.Thm_GlobalTheory_MidUnfold_shear_mem
 -- name    : GlobalTheory.MidUnfold.shear_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:30:20.939086+00:00
 -- url     : https://prove2.me/theorems/f50453f8-7256-5462-b93f-0bab9c8d3d69

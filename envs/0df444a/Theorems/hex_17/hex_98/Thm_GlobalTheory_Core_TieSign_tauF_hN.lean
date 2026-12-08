@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_98.Thm_GlobalTheory_Core_TieSign_tauF_hN
 -- name    : GlobalTheory.Core.TieSign.tauF_hN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:30:03.437274+00:00
 -- url     : https://prove2.me/theorems/1798329d-2681-5531-a940-18e7af4f82d7

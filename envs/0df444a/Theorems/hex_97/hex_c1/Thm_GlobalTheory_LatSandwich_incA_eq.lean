@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c1.Thm_GlobalTheory_LatSandwich_incA_eq
 -- name    : GlobalTheory.LatSandwich.incA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:59:09.87563+00:00
 -- url     : https://prove2.me/theorems/97c1c774-b9af-5267-a0c9-0f52531c29f2

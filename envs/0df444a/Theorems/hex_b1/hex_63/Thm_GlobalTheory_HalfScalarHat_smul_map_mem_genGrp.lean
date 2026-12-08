@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_63.Thm_GlobalTheory_HalfScalarHat_smul_map_mem_genGrp
 -- name    : GlobalTheory.HalfScalarHat.smul_map_mem_genGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:02:27.074086+00:00
 -- url     : https://prove2.me/theorems/b16362a6-defb-580c-9e27-6391757077d3

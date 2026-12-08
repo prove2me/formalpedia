@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_42.Thm_GlobalTheory_Core_Rk_IwIso_local_decomp
 -- name    : GlobalTheory.Core.Rk.IwIso.local_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:19:26.288738+00:00
 -- url     : https://prove2.me/theorems/a442f99d-8261-5d4e-b9f7-31a1bdf903d0

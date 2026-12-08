@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ba.Thm_GlobalTheory_KFinDecay_coef_sigma_le
 -- name    : GlobalTheory.KFinDecay.coef_sigma_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:09:18.138496+00:00
 -- url     : https://prove2.me/theorems/02ba976a-f897-583b-8072-1cf5ef157e1c

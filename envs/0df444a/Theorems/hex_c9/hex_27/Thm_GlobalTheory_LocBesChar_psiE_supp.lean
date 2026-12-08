@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_27.Thm_GlobalTheory_LocBesChar_psiE_supp
 -- name    : GlobalTheory.LocBesChar.psiE_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:55:27.247743+00:00
 -- url     : https://prove2.me/theorems/c927f02e-eec7-5a0a-be6f-2a58913949cc

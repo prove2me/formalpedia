@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_1f.Thm_PositivityTheory_Rg_Rsw_L_LBumpEx_U_isOpen
 -- name    : PositivityTheory.Rg.Rsw.L.LBumpEx.U_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:05:28.575825+00:00
 -- url     : https://prove2.me/theorems/311f1147-26ec-513b-87f4-d2cfda4840c2

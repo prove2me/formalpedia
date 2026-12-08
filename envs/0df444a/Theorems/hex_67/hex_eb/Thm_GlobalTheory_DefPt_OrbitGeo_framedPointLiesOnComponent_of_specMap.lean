@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_eb.Thm_GlobalTheory_DefPt_OrbitGeo_framedPointLiesOnComponent_of_specMap
 -- name    : GlobalTheory.DefPt.OrbitGeo.framedPointLiesOnComponent_of_specMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:31:43.840997+00:00
 -- url     : https://prove2.me/theorems/67eb455d-1c2f-50c6-83ca-c3fda02f6f22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_48.Thm_GlobalTheory_LagWitt_cT_fromCols
 -- name    : GlobalTheory.LagWitt.cT_fromCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:07:02.633489+00:00
 -- url     : https://prove2.me/theorems/3048e3ca-b58f-5a50-8c44-267a7b8262ce

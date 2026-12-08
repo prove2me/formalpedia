@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e8.Thm_GlobalTheory_PackLoc_mco_frame
 -- name    : GlobalTheory.PackLoc.mco_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:29:26.872483+00:00
 -- url     : https://prove2.me/theorems/8ae86a68-fabf-529c-8c74-d30d81458e40

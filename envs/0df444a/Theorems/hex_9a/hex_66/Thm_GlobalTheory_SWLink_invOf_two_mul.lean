@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_66.Thm_GlobalTheory_SWLink_invOf_two_mul
 -- name    : GlobalTheory.SWLink.invOf_two_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:03:19.616457+00:00
 -- url     : https://prove2.me/theorems/9a6614c9-de7d-58c8-9176-11bb2e7c26fb

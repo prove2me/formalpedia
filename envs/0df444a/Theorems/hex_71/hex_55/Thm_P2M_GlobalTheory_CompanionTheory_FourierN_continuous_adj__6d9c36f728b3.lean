@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_55.Thm_P2M_GlobalTheory_CompanionTheory_FourierN_continuous_adj__6d9c36f728b3
 -- name    : P2M_GlobalTheory_CompanionTheory_FourierN_continuous_adj__6d9c36f728b3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:26:25.740261+00:00
 -- url     : https://prove2.me/theorems/7155931e-91b4-564b-89fe-145b5903f6d6

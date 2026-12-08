@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_46.Thm_PositivityTheory_Rg_Rsw_L_LBumpEx_intMat_isCompact
 -- name    : PositivityTheory.Rg.Rsw.L.LBumpEx.intMat_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:05:35.610024+00:00
 -- url     : https://prove2.me/theorems/bd466eaf-e9d7-5644-9fad-40a792fd02d5

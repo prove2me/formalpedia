@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8b.Thm_GlobalTheory_AscFin_isSelfDualC_span_of_norm
 -- name    : GlobalTheory.AscFin.isSelfDualC_span_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:58:32.3633+00:00
 -- url     : https://prove2.me/theorems/2a8b5248-9404-5073-8fd1-57e7b57be5a9

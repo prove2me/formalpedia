@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_89.Thm_GlobalTheory_SWLink_mat_inv_weyl
 -- name    : GlobalTheory.SWLink.mat_inv_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:04:08.73183+00:00
 -- url     : https://prove2.me/theorems/6789e085-87eb-5580-ab27-2487efa1ec76

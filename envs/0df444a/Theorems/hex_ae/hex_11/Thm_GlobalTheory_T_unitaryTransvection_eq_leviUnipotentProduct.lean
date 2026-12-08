@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_11.Thm_GlobalTheory_T_unitaryTransvection_eq_leviUnipotentProduct
 -- name    : GlobalTheory.T.unitaryTransvection_eq_leviUnipotentProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:19:14.675143+00:00
 -- url     : https://prove2.me/theorems/ae118138-49d9-582d-abe3-04a090ff0de2

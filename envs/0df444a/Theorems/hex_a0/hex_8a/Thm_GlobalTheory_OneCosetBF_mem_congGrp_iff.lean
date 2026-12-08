@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_8a.Thm_GlobalTheory_OneCosetBF_mem_congGrp_iff
 -- name    : GlobalTheory.OneCosetBF.mem_congGrp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:58:15.704215+00:00
 -- url     : https://prove2.me/theorems/a08a99c8-04ec-500d-9c78-80cbfb019c04

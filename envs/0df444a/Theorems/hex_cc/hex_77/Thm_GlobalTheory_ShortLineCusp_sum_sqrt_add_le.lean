@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_77.Thm_GlobalTheory_ShortLineCusp_sum_sqrt_add_le
 -- name    : GlobalTheory.ShortLineCusp.sum_sqrt_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:03:04.762668+00:00
 -- url     : https://prove2.me/theorems/cc77812c-c51c-5e33-a7ff-7833ad8bee19

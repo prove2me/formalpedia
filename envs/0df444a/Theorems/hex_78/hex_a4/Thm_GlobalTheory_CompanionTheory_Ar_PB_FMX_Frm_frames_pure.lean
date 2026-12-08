@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a4.Thm_GlobalTheory_CompanionTheory_Ar_PB_FMX_Frm_frames_pure
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.FMX.Frm.frames_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:35:26.804472+00:00
 -- url     : https://prove2.me/theorems/78a473e1-00c6-52f7-bcae-b1333a4f9f6a

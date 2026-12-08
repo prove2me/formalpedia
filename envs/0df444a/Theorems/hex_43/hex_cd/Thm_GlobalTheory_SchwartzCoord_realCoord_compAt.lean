@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_cd.Thm_GlobalTheory_SchwartzCoord_realCoord_compAt
 -- name    : GlobalTheory.SchwartzCoord.realCoord_compAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:31:40.188972+00:00
 -- url     : https://prove2.me/theorems/43cd46e5-6e4e-5a18-a3f5-041794f09059

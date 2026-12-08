@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_bd.Thm_GlobalTheory_PlaceSupp_rTensor_eq_zero
 -- name    : GlobalTheory.PlaceSupp.rTensor_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:04:09.103982+00:00
 -- url     : https://prove2.me/theorems/75bd0cff-7bcc-5299-9a73-b2b83cd08a1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_2e.Thm_GlobalTheory_CompanionTheory_CuspFinGL_cuspRapidDecaySiegelGL
 -- name    : GlobalTheory.CompanionTheory.CuspFinGL.cuspRapidDecaySiegelGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:22:03.256613+00:00
 -- url     : https://prove2.me/theorems/bf2e8166-1140-5f88-a11a-ab147fde2de4

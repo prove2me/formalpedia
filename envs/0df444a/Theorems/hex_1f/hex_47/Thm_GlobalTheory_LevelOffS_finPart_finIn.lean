@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_47.Thm_GlobalTheory_LevelOffS_finPart_finIn
 -- name    : GlobalTheory.LevelOffS.finPart_finIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:00:05.820597+00:00
 -- url     : https://prove2.me/theorems/1f472567-fa42-5e50-bec8-fc47e23d6881

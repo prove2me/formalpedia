@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4c.Thm_UpperTheory_Lit_Rallis_ThetaDensSup_sup_le_sobO
 -- name    : UpperTheory.Lit.Rallis.ThetaDensSup.sup_le_sobO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:53:29.002495+00:00
 -- url     : https://prove2.me/theorems/c64c314d-ddb0-5761-a229-79a361a3deb8

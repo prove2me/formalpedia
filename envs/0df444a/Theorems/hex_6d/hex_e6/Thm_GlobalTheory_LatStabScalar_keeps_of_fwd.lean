@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e6.Thm_GlobalTheory_LatStabScalar_keeps_of_fwd
 -- name    : GlobalTheory.LatStabScalar.keeps_of_fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:38:04.247471+00:00
 -- url     : https://prove2.me/theorems/6de6ff12-908b-5219-b04b-c068f54f83d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_fa.Thm_GlobalTheory_AscFin_ProjTgt_besselDatum_auxiliaryVector_orthogonal_image
 -- name    : GlobalTheory.AscFin.ProjTgt.besselDatum_auxiliaryVector_orthogonal_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:57:19.033036+00:00
 -- url     : https://prove2.me/theorems/ebfa5f25-69bc-5c1a-9e50-3818119aa90f

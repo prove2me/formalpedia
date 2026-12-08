@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_63.Thm_GlobalTheory_LocBesChar_scal_hi
 -- name    : GlobalTheory.LocBesChar.scal_hi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:55:23.73351+00:00
 -- url     : https://prove2.me/theorems/9a639d65-2582-5bf8-ac4e-400994d920a7

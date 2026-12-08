@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_19.Thm_GlobalTheory_RealBoxMeasure_lintegral_levelSet_eq_pi
 -- name    : GlobalTheory.RealBoxMeasure.lintegral_levelSet_eq_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:25:36.524159+00:00
 -- url     : https://prove2.me/theorems/8e1965fc-67eb-5126-b086-274c1697775d

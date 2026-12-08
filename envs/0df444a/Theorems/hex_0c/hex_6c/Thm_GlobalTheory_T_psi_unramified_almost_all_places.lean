@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6c.Thm_GlobalTheory_T_psi_unramified_almost_all_places
 -- name    : GlobalTheory.T.psi_unramified_almost_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:31:10.029504+00:00
 -- url     : https://prove2.me/theorems/0c6cd1b3-a43a-5011-8d17-29c6a7d3aebd

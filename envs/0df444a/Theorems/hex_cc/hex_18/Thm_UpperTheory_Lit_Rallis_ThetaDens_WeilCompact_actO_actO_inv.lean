@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_18.Thm_UpperTheory_Lit_Rallis_ThetaDens_WeilCompact_actO_actO_inv
 -- name    : UpperTheory.Lit.Rallis.ThetaDens.WeilCompact.actO_actO_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:53:11.454934+00:00
 -- url     : https://prove2.me/theorems/cc18d3c9-81a7-58be-93e8-b55d7d46717f

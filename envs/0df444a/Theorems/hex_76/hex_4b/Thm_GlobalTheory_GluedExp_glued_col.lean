@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4b.Thm_GlobalTheory_GluedExp_glued_col
 -- name    : GlobalTheory.GluedExp.glued_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:07:38.051367+00:00
 -- url     : https://prove2.me/theorems/764b4f60-58f7-5595-88b8-8e993eb473e0

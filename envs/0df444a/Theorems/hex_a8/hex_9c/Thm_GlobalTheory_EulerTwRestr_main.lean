@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_9c.Thm_GlobalTheory_EulerTwRestr_main
 -- name    : GlobalTheory.EulerTwRestr.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:00:20.273424+00:00
 -- url     : https://prove2.me/theorems/a89c9a24-72fa-5410-896e-7c88f803ad54

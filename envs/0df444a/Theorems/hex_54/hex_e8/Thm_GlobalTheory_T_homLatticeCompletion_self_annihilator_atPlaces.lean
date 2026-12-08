@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e8.Thm_GlobalTheory_T_homLatticeCompletion_self_annihilator_atPlaces
 -- name    : GlobalTheory.T.homLatticeCompletion_self_annihilator_atPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:20:38.608289+00:00
 -- url     : https://prove2.me/theorems/54e8ac48-eb04-59d1-b7f4-f89044a5e9bf

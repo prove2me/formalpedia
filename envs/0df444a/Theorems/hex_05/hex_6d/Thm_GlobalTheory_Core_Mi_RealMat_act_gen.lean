@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_6d.Thm_GlobalTheory_Core_Mi_RealMat_act_gen
 -- name    : GlobalTheory.Core.Mi.RealMat.act_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:07:07.167928+00:00
 -- url     : https://prove2.me/theorems/056dac1d-2f31-5c6b-9771-f0209b157b50

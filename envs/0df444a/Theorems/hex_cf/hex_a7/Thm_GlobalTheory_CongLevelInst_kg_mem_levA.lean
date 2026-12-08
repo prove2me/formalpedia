@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_a7.Thm_GlobalTheory_CongLevelInst_kg_mem_levA
 -- name    : GlobalTheory.CongLevelInst.kg_mem_levA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:08:24.341489+00:00
 -- url     : https://prove2.me/theorems/cfa7e378-4803-5298-bbdc-9b1de7496226

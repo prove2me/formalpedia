@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_56.Thm_GlobalTheory_SupFull_exists_unf
 -- name    : GlobalTheory.SupFull.exists_unf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:46:08.522858+00:00
 -- url     : https://prove2.me/theorems/e4560b61-9e7f-5add-a3eb-c803457972ac

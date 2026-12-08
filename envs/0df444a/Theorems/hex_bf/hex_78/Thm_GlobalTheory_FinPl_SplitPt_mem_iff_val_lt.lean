@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_78.Thm_GlobalTheory_FinPl_SplitPt_mem_iff_val_lt
 -- name    : GlobalTheory.FinPl.SplitPt.mem_iff_val_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:28:17.064886+00:00
 -- url     : https://prove2.me/theorems/bf78d93d-8409-56e4-8b65-6027ba7f02e5

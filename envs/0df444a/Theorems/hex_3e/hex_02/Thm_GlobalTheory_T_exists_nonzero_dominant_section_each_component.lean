@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_02.Thm_GlobalTheory_T_exists_nonzero_dominant_section_each_component
 -- name    : GlobalTheory.T.exists_nonzero_dominant_section_each_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:54:39.718825+00:00
 -- url     : https://prove2.me/theorems/3e02f647-775b-53b0-a606-efb28d3c779f

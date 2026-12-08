@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e9.Thm_GlobalTheory_RealMove_oneP_eq_brg
 -- name    : GlobalTheory.RealMove.oneP_eq_brg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:10:21.825696+00:00
 -- url     : https://prove2.me/theorems/b7e9f402-6c83-5a1a-89f7-64df918dbbda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_9b.Thm_GlobalTheory_T_translated_matrix_coefficient_in_adapted_frame
 -- name    : GlobalTheory.T.translated_matrix_coefficient_in_adapted_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:54:47.163384+00:00
 -- url     : https://prove2.me/theorems/139baff4-6b3e-5227-9292-a5b473fb93cf

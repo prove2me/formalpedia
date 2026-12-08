@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_55.Thm_GlobalTheory_CompanionTheory_Chain_conj_mem_flagN
 -- name    : GlobalTheory.CompanionTheory.Chain.conj_mem_flagN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:41:29.920793+00:00
 -- url     : https://prove2.me/theorems/125591d4-c57f-5df3-aa86-9ca93dedb4e6

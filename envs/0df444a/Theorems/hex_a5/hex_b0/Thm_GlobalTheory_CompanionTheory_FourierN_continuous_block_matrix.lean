@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b0.Thm_GlobalTheory_CompanionTheory_FourierN_continuous_block_matrix
 -- name    : GlobalTheory.CompanionTheory.FourierN.continuous_block_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:26:16.258109+00:00
 -- url     : https://prove2.me/theorems/a5b02392-ec03-58d2-81f2-b3fd86edfeb9

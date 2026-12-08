@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_7e.Thm_Formalism_L2_Col_recDGam_dvd_minkM
 -- name    : Formalism.L2.Col.recDGam_dvd_minkM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:11:34.441181+00:00
 -- url     : https://prove2.me/theorems/bc7ef9d0-2e20-59d0-afc0-99f17fd925a4

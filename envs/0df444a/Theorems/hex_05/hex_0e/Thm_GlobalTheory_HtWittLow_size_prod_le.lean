@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_0e.Thm_GlobalTheory_HtWittLow_size_prod_le
 -- name    : GlobalTheory.HtWittLow.size_prod_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:01:21.883017+00:00
 -- url     : https://prove2.me/theorems/050ea75d-541d-5614-97cc-376051cdf690

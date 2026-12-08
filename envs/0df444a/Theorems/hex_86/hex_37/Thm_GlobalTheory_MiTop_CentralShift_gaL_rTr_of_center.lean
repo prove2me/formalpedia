@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_37.Thm_GlobalTheory_MiTop_CentralShift_gaL_rTr_of_center
 -- name    : GlobalTheory.MiTop.CentralShift.gaL_rTr_of_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:21:23.338433+00:00
 -- url     : https://prove2.me/theorems/8637d19b-0cd1-5b6a-b033-e53a5dde3b6d

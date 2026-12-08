@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1e.Thm_GlobalTheory_OneCosetBF_idAt_mono
 -- name    : GlobalTheory.OneCosetBF.idAt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:58:21.828341+00:00
 -- url     : https://prove2.me/theorems/491efe65-e8a4-5a9a-9a43-e280295dc345

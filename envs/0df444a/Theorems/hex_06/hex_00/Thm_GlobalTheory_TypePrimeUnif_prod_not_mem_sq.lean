@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_00.Thm_GlobalTheory_TypePrimeUnif_prod_not_mem_sq
 -- name    : GlobalTheory.TypePrimeUnif.prod_not_mem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:38:43.054527+00:00
 -- url     : https://prove2.me/theorems/060055cf-9398-52fc-9be8-3067137eed7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f7.Thm_GlobalTheory_T_stdChar_annihilator_openSubgroup_finPart_compact
 -- name    : GlobalTheory.T.stdChar_annihilator_openSubgroup_finPart_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:23:44.220528+00:00
 -- url     : https://prove2.me/theorems/3ff79dec-0081-5800-97d3-65ace4e6ca74

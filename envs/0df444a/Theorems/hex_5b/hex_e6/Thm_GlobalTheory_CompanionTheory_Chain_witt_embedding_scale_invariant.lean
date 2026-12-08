@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e6.Thm_GlobalTheory_CompanionTheory_Chain_witt_embedding_scale_invariant
 -- name    : GlobalTheory.CompanionTheory.Chain.witt_embedding_scale_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:37:44.743315+00:00
 -- url     : https://prove2.me/theorems/5be6281f-fbcb-5269-b263-a0bb7168a3fd

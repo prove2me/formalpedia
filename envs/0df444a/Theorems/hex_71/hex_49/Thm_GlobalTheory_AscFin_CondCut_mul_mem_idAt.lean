@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_49.Thm_GlobalTheory_AscFin_CondCut_mul_mem_idAt
 -- name    : GlobalTheory.AscFin.CondCut.mul_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:02:03.17773+00:00
 -- url     : https://prove2.me/theorems/71496717-220d-5708-9324-c31be3a239e9

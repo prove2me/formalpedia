@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_87.Thm_GlobalTheory_CompanionTheory_CutOff_continuous_etaOf
 -- name    : GlobalTheory.CompanionTheory.CutOff.continuous_etaOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:17:48.698927+00:00
 -- url     : https://prove2.me/theorems/6c877f36-3fb4-537c-a180-b0712308e79c

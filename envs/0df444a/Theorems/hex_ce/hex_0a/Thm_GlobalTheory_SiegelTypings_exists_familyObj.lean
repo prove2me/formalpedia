@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_0a.Thm_GlobalTheory_SiegelTypings_exists_familyObj
 -- name    : GlobalTheory.SiegelTypings.exists_familyObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:53:52.076947+00:00
 -- url     : https://prove2.me/theorems/ce0a2849-a767-54cb-9408-49533dca8882

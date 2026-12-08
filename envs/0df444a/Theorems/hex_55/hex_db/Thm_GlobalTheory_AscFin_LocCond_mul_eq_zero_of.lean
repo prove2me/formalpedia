@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_db.Thm_GlobalTheory_AscFin_LocCond_mul_eq_zero_of
 -- name    : GlobalTheory.AscFin.LocCond.mul_eq_zero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:58:39.632656+00:00
 -- url     : https://prove2.me/theorems/55db73f0-8057-58a0-a65f-b4cabfda5db4

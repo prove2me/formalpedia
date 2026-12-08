@@ -22570,8 +22570,8 @@
 {"parent": "SmallBiasPRF.lemma_17", "child": "SmallBiasPRF_Lambda", "via": ["solution", "statement"]}
 {"parent": "SmallBiasPRF.lemma_18", "child": "SmallBiasPRF_Lambda", "via": ["solution", "statement"]}
 {"parent": "SmallBiasPRF.lemma_18", "child": "SmallBiasPRF_statePoly", "via": ["solution", "statement"]}
-{"parent": "SmallBiasPRF.lemma_24", "child": "SmallBiasPRF_statePoly", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_25", "child": "SmallBiasPRF_statePoly", "via": ["statement"]}
+{"parent": "SmallBiasPRF.lemma_24", "child": "SmallBiasPRF_statePoly", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_25", "child": "SmallBiasPRF_statePoly", "via": ["solution", "statement"]}
 {"parent": "SmallBiasPRF.lemma_28", "child": "SmallBiasPRF_HasMinRelDist", "via": ["solution", "statement"]}
 {"parent": "SmallBiasPRF.lemma_28", "child": "SmallBiasPRF_statePoly", "via": ["solution", "statement"]}
 {"parent": "SmallBiasPRF.lemma_29", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["solution", "statement"]}
@@ -22581,7 +22581,7 @@
 {"parent": "SmallBiasPRF.lemma_31", "child": "SmallBiasPRF_HasMinRelDist", "via": ["solution", "statement"]}
 {"parent": "SmallBiasPRF.lemma_31", "child": "SmallBiasPRF_IsSpectralExpander", "via": ["solution", "statement"]}
 {"parent": "SmallBiasPRF.lemma_31", "child": "SmallBiasPRF_KB", "via": ["solution", "statement"]}
-{"parent": "SmallBiasPRF.theorem_32", "child": "SmallBiasPRF_IsSpectralExpander", "via": ["statement"]}
+{"parent": "SmallBiasPRF.theorem_32", "child": "SmallBiasPRF_IsSpectralExpander", "via": ["solution", "statement"]}
 {"parent": "SmallBiasPRF.theorem_7", "child": "SmallBiasPRF_Ftilde", "via": ["solution", "statement"]}
 {"parent": "SmallBiasPRF.theorem_7", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["solution", "statement"]}
 {"parent": "SmallBiasPRF.theorem_7", "child": "SmallBiasPRF_HasMinRelDist", "via": ["solution", "statement"]}
@@ -23016,19 +23016,19 @@
 {"parent": "SmallSecretLWE.Classical.corollary_4_8", "child": "PrefixMixLearn_Proper_Machine", "via": ["statement"]}
 {"parent": "SmallSecretLWE.Classical.corollary_4_8", "child": "SmallSecretLWE_Classical_Basic", "via": ["statement"]}
 {"parent": "SmallSecretLWE.Classical.corollary_4_8", "child": "SmallSecretLWE_Classical_Encoding", "via": ["statement"]}
-{"parent": "SmallSecretLWE.Classical.eqs_8_9", "child": "SmallSecretLWE_Classical_Kikuchi", "via": ["statement"]}
+{"parent": "SmallSecretLWE.Classical.eqs_8_9", "child": "SmallSecretLWE_Classical_Kikuchi", "via": ["solution", "statement"]}
 {"parent": "SmallSecretLWE.Classical.lemma_4_1", "child": "PrefixMixLearn_Proper_Machine", "via": ["statement"]}
 {"parent": "SmallSecretLWE.Classical.lemma_4_1", "child": "SmallSecretLWE_Classical_Encoding", "via": ["statement"]}
 {"parent": "SmallSecretLWE.Classical.lemma_4_1", "child": "SmallSecretLWE_Classical_Kikuchi", "via": ["statement"]}
 {"parent": "SmallSecretLWE.Classical.lemma_4_2", "child": "SmallSecretLWE_Classical_Digraph", "via": ["statement"]}
 {"parent": "SmallSecretLWE.Classical.lemma_4_3", "child": "SmallSecretLWE_Classical_Digraph", "via": ["statement"]}
-{"parent": "SmallSecretLWE.Classical.lemma_4_5", "child": "SmallSecretLWE_Classical_Kikuchi", "via": ["statement"]}
+{"parent": "SmallSecretLWE.Classical.lemma_4_5", "child": "SmallSecretLWE_Classical_Kikuchi", "via": ["solution", "statement"]}
 {"parent": "SmallSecretLWE.Classical.lemma_4_6", "child": "SmallSecretLWE_Classical_Kikuchi", "via": ["statement"]}
-{"parent": "SmallSecretLWE.Classical.observation_4_11", "child": "SmallSecretLWE_Classical_Kikuchi", "via": ["statement"]}
+{"parent": "SmallSecretLWE.Classical.observation_4_11", "child": "SmallSecretLWE_Classical_Kikuchi", "via": ["solution", "statement"]}
 {"parent": "SmallSecretLWE.Classical.observation_4_13", "child": "SmallSecretLWE_Classical_Kikuchi", "via": ["solution", "statement"]}
 {"parent": "SmallSecretLWE.Classical.observation_4_6", "child": "SmallSecretLWE_Classical_Digraph", "via": ["solution", "statement"]}
 {"parent": "SmallSecretLWE.Classical.observations_3_2_3_3", "child": "SmallSecretLWE_Classical_Basic", "via": ["solution", "statement"]}
-{"parent": "SmallSecretLWE.Classical.observations_4_2_4_3", "child": "SmallSecretLWE_Classical_Kikuchi", "via": ["statement"]}
+{"parent": "SmallSecretLWE.Classical.observations_4_2_4_3", "child": "SmallSecretLWE_Classical_Kikuchi", "via": ["solution", "statement"]}
 {"parent": "SmallSecretLWE.Classical.proposition_4_4", "child": "SmallSecretLWE_Classical_Kikuchi", "via": ["statement"]}
 {"parent": "SmallSecretLWE.Classical.theorem_5_1", "child": "PrefixMixLearn_Proper_Machine", "via": ["statement"]}
 {"parent": "SmallSecretLWE.Classical.theorem_5_1", "child": "SmallSecretLWE_Classical_Basic", "via": ["statement"]}
@@ -49401,8 +49401,8 @@
 {"parent": "StaticProphetSec.demand_depends_on_parameters", "child": "StaticProphetSec_expUtil", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.demand_depends_on_parameters", "child": "StaticProphetSec_pbE", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.demand_depends_on_parameters", "child": "StaticProphetSec_tieParam", "via": ["solution", "statement"]}
-{"parent": "StaticProphetSec.exists_threshold", "child": "StaticProphetSec_expUtil", "via": ["statement"]}
-{"parent": "StaticProphetSec.exists_threshold", "child": "StaticProphetSec_gamma", "via": ["statement"]}
+{"parent": "StaticProphetSec.exists_threshold", "child": "StaticProphetSec_expUtil", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.exists_threshold", "child": "StaticProphetSec_gamma", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.hoeffding_monotonicity", "child": "CommitteeVoting_SingleVoter_PoissonBinomial", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.lemma_1", "child": "StaticProphetSec_expAR", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.lemma_1", "child": "StaticProphetSec_expUtil", "via": ["solution", "statement"]}
@@ -49430,11 +49430,11 @@
 {"parent": "StaticProphetSec.lemma_7", "child": "StaticProphetSec_poisE", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.poisson_limit", "child": "StaticProphetSec_pbE", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.poisson_limit", "child": "StaticProphetSec_poisE", "via": ["solution", "statement"]}
-{"parent": "StaticProphetSec.theorem_2", "child": "StaticProphetSec_expUtil", "via": ["statement"]}
-{"parent": "StaticProphetSec.theorem_2", "child": "StaticProphetSec_gamma", "via": ["statement"]}
-{"parent": "StaticProphetSec.theorem_2", "child": "StaticProphetSec_lpValue", "via": ["statement"]}
-{"parent": "StaticProphetSec.theorem_2", "child": "StaticProphetSec_performance", "via": ["statement"]}
-{"parent": "StaticProphetSec.theorem_2", "child": "StaticProphetSec_prophet", "via": ["statement"]}
+{"parent": "StaticProphetSec.theorem_2", "child": "StaticProphetSec_expUtil", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.theorem_2", "child": "StaticProphetSec_gamma", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.theorem_2", "child": "StaticProphetSec_lpValue", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.theorem_2", "child": "StaticProphetSec_performance", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.theorem_2", "child": "StaticProphetSec_prophet", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec_expAR", "child": "StaticProphetSec_AR", "via": ["statement"]}
 {"parent": "StaticProphetSec_expAR", "child": "StaticProphetSec_accepted", "via": ["statement"]}
 {"parent": "StaticProphetSec_expAR", "child": "StaticProphetSec_coinProb", "via": ["statement"]}
@@ -70543,7 +70543,7 @@
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.bipartite_cfi_separation", "child": "SymmetricDepthHierarchy_ConstantDepth_CFI", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.bipartite_cfi_separation", "child": "SymmetricDepthHierarchy_ConstantDepth_Oddomorphism", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.bipartite_cfi_separation", "child": "SymmetricDepthHierarchy_ConstantDepth_Pattern", "via": ["statement"]}
-{"parent": "SymmetricDepthHierarchy.ConstantDepth.bipartite_partition_identity", "child": "SymmetricDepthHierarchy_ConstantDepth_CFI", "via": ["statement"]}
+{"parent": "SymmetricDepthHierarchy.ConstantDepth.bipartite_partition_identity", "child": "SymmetricDepthHierarchy_ConstantDepth_CFI", "via": ["solution", "statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.bounded_forestwidth_circuit", "child": "SymmetricDepthHierarchy_ConstantDepth_Circuit", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.bounded_forestwidth_circuit", "child": "SymmetricDepthHierarchy_ConstantDepth_Forestwidth", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.bounded_forestwidth_circuit", "child": "SymmetricDepthHierarchy_ConstantDepth_Pattern", "via": ["statement"]}

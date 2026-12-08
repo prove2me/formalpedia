@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f8.Thm_GlobalTheory_CosRatApprox_exists_rat_approx
 -- name    : GlobalTheory.CosRatApprox.exists_rat_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:01:43.85435+00:00
 -- url     : https://prove2.me/theorems/0bf8a217-9df0-59a8-8902-174288c0d6af

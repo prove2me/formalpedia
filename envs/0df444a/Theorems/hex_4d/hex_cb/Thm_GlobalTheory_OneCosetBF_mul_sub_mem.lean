@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_cb.Thm_GlobalTheory_OneCosetBF_mul_sub_mem
 -- name    : GlobalTheory.OneCosetBF.mul_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:00:21.506206+00:00
 -- url     : https://prove2.me/theorems/4dcbc7a0-677e-5b01-9025-75382c202f83

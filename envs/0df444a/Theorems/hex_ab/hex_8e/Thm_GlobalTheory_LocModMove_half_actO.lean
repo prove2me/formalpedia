@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8e.Thm_GlobalTheory_LocModMove_half_actO
 -- name    : GlobalTheory.LocModMove.half_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:26:17.060213+00:00
 -- url     : https://prove2.me/theorems/ab8e6862-7474-50bb-ad0d-7d0e7827d172

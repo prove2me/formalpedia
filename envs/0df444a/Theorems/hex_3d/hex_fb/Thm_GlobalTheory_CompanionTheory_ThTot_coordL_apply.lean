@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_fb.Thm_GlobalTheory_CompanionTheory_ThTot_coordL_apply
 -- name    : GlobalTheory.CompanionTheory.ThTot.coordL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:59:43.341218+00:00
 -- url     : https://prove2.me/theorems/3dfb7179-3c0e-59e7-9056-6e47ab241f39

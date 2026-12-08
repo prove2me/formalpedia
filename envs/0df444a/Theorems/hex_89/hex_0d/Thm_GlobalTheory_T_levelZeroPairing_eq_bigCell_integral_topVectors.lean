@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_0d.Thm_GlobalTheory_T_levelZeroPairing_eq_bigCell_integral_topVectors
 -- name    : GlobalTheory.T.levelZeroPairing_eq_bigCell_integral_topVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T11:09:51.489993+00:00
 -- url     : https://prove2.me/theorems/890d0b8c-443f-5009-ac62-a4bfd339d150

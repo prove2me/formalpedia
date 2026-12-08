@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_94.Thm_GlobalTheory_DetExtendZero_IsExtValue_change
 -- name    : GlobalTheory.DetExtendZero.IsExtValue.change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:33:34.578737+00:00
 -- url     : https://prove2.me/theorems/9394f84c-4ec7-53b2-bfda-46ecd52329a0

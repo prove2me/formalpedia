@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c6.Thm_P2M_GlobalTheory_LocMod_BoxModel_isThetaFunO_add__8daf9c85f9f4
 -- name    : P2M_GlobalTheory_LocMod_BoxModel_isThetaFunO_add__8daf9c85f9f4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:22:33.799968+00:00
 -- url     : https://prove2.me/theorems/65c6d558-65d7-56e7-a82e-57390d620c77

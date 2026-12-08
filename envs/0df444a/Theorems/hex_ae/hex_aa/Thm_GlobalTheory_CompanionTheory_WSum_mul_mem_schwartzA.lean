@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_aa.Thm_GlobalTheory_CompanionTheory_WSum_mul_mem_schwartzA
 -- name    : GlobalTheory.CompanionTheory.WSum.mul_mem_schwartzA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:25:45.313028+00:00
 -- url     : https://prove2.me/theorems/aeaa81ae-211b-5998-91e5-ff886955a393

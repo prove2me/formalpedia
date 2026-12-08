@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_fb.Thm_Formalism_L2_Col_recDGam_dvd
 -- name    : Formalism.L2.Col.recDGam_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:11:30.525231+00:00
 -- url     : https://prove2.me/theorems/f7fbd5cd-f7b6-56fd-b5c3-16d131696a6f

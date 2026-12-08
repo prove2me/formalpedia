@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_13.Thm_GlobalTheory_FinPl_mix_mem_decompAt
 -- name    : GlobalTheory.FinPl.mix_mem_decompAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:42:55.8415+00:00
 -- url     : https://prove2.me/theorems/f313305d-5c41-5654-81c3-1767c9fb12f9

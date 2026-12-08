@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_68.Thm_LowRankShifts_MatPoly_corollary_3_3
 -- name    : LowRankShifts.MatPoly.corollary_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:56:41.652219+00:00
 -- url     : https://prove2.me/theorems/6168c94c-9c16-4805-aa2c-46443f6b4548

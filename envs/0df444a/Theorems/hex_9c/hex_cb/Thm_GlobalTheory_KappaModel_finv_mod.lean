@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_cb.Thm_GlobalTheory_KappaModel_finv_mod
 -- name    : GlobalTheory.KappaModel.finv_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:18:37.969151+00:00
 -- url     : https://prove2.me/theorems/9ccbdfe7-13f0-5e3c-a48b-895dbec286f9

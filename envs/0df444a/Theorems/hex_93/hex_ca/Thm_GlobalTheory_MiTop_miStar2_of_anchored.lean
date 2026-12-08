@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ca.Thm_GlobalTheory_MiTop_miStar2_of_anchored
 -- name    : GlobalTheory.MiTop.miStar2_of_anchored
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:12:04.725922+00:00
 -- url     : https://prove2.me/theorems/93ca7aa4-bfc5-5440-b8b4-27cac91277f5

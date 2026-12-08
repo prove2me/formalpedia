@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_7f.Thm_UpperTheory_finite_adelic_double_cosets
 -- name    : UpperTheory.finite_adelic_double_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:15:07.144571+00:00
 -- url     : https://prove2.me/theorems/0c7f0af2-1ee3-5e7d-98c3-60cf4fe8554e

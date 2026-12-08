@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_97.Thm_PRUMicrocrypt_lemma_H_1
 -- name    : PRUMicrocrypt.lemma_H_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-09T22:28:41.371185+00:00
 -- url     : https://prove2.me/theorems/0c97e089-9085-441f-aeda-d9cec0836874

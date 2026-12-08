@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_78.Thm_GlobalTheory_Unf_FlagSub_radX_le_Nfix
 -- name    : GlobalTheory.Unf.FlagSub.radX_le_Nfix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:10:22.14722+00:00
 -- url     : https://prove2.me/theorems/25788f97-d159-5f6a-9378-16897357c605

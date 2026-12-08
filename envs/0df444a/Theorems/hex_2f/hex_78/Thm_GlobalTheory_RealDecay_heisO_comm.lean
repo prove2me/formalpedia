@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_78.Thm_GlobalTheory_RealDecay_heisO_comm
 -- name    : GlobalTheory.RealDecay.heisO_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:59:48.399234+00:00
 -- url     : https://prove2.me/theorems/2f789338-f5cc-580a-a261-07989c8ef9cb

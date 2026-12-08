@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b3.Thm_GlobalTheory_LocMod_LevBack_red_of_pattern
 -- name    : GlobalTheory.LocMod.LevBack.red_of_pattern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:19:32.68934+00:00
 -- url     : https://prove2.me/theorems/89b3114c-07a0-5f6b-b39a-ddacde799344

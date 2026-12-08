@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_3b.Thm_GlobalTheory_LevelOffS_finE_coe
 -- name    : GlobalTheory.LevelOffS.finE_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:59:41.9861+00:00
 -- url     : https://prove2.me/theorems/233b9346-cc86-59ce-b8bb-7d9adbbfea94

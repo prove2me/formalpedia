@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d1.Thm_GlobalTheory_RowArrow_exists_frame
 -- name    : GlobalTheory.RowArrow.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:23:58.417241+00:00
 -- url     : https://prove2.me/theorems/44d14506-c8bd-5c0d-ac0d-f0c3a01c338f

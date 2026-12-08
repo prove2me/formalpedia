@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_7e.Thm_CompanionTheory_WaveGrid_Tied_coefCC1_of
 -- name    : CompanionTheory.WaveGrid.Tied.coefCC1_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:11:50.501077+00:00
 -- url     : https://prove2.me/theorems/c17e7696-a8ee-5ffa-bf2d-0ce991362650

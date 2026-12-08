@@ -16362,22 +16362,22 @@
 {"parent": "Collect.mem_collect_iff_reachable", "child": "Bdd_Collect", "via": ["solution", "statement"]}
 {"parent": "Collect.mem_collect_iff_reachable", "child": "Collect.collect_spec", "via": ["solution"]}
 {"parent": "Collect.mem_collect_iff_reachable", "child": "Collect.collect_spec_reverse", "via": ["solution"]}
-{"parent": "CollectiveDFS.base_four", "child": "CollectiveDFS_SectorUniversal", "via": ["statement"]}
-{"parent": "CollectiveDFS.base_three", "child": "CollectiveDFS_SectorUniversal", "via": ["statement"]}
-{"parent": "CollectiveDFS.casimir_eq_exchange", "child": "CollectiveDFS_exchange", "via": ["statement"]}
-{"parent": "CollectiveDFS.casimir_eq_exchange", "child": "CollectiveDFS_partialCasimir", "via": ["statement"]}
-{"parent": "CollectiveDFS.conj_mem_exchangeLie", "child": "CollectiveDFS_exchangeLie", "via": ["statement"]}
-{"parent": "CollectiveDFS.dfs_finrank", "child": "CollectiveDFS_LegalJ", "via": ["statement"]}
-{"parent": "CollectiveDFS.dfs_finrank", "child": "CollectiveDFS_LegalM", "via": ["statement"]}
-{"parent": "CollectiveDFS.dfs_finrank", "child": "CollectiveDFS_dfs", "via": ["statement"]}
-{"parent": "CollectiveDFS.enlarging_lemma", "child": "CollectiveDFS_IsSuOn", "via": ["statement"]}
-{"parent": "CollectiveDFS.exchange_commute_collective", "child": "CollectiveDFS_exchangeLie", "via": ["statement"]}
-{"parent": "CollectiveDFS.exchange_commute_collective", "child": "CollectiveDFS_partialCasimir", "via": ["statement"]}
-{"parent": "CollectiveDFS.exchange_commute_collective", "child": "CollectiveDFS_szEigenspace", "via": ["statement"]}
-{"parent": "CollectiveDFS.exchange_last_two", "child": "CollectiveDFS_IsPath", "via": ["statement"]}
-{"parent": "CollectiveDFS.exchange_last_two", "child": "CollectiveDFS_LegalM", "via": ["statement"]}
-{"parent": "CollectiveDFS.exchange_last_two", "child": "CollectiveDFS_exchange", "via": ["statement"]}
-{"parent": "CollectiveDFS.exchange_last_two", "child": "CollectiveDFS_pathSpace", "via": ["statement"]}
+{"parent": "CollectiveDFS.base_four", "child": "CollectiveDFS_SectorUniversal", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.base_three", "child": "CollectiveDFS_SectorUniversal", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.casimir_eq_exchange", "child": "CollectiveDFS_exchange", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.casimir_eq_exchange", "child": "CollectiveDFS_partialCasimir", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.conj_mem_exchangeLie", "child": "CollectiveDFS_exchangeLie", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.dfs_finrank", "child": "CollectiveDFS_LegalJ", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.dfs_finrank", "child": "CollectiveDFS_LegalM", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.dfs_finrank", "child": "CollectiveDFS_dfs", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.enlarging_lemma", "child": "CollectiveDFS_IsSuOn", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.exchange_commute_collective", "child": "CollectiveDFS_exchangeLie", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.exchange_commute_collective", "child": "CollectiveDFS_partialCasimir", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.exchange_commute_collective", "child": "CollectiveDFS_szEigenspace", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.exchange_last_two", "child": "CollectiveDFS_IsPath", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.exchange_last_two", "child": "CollectiveDFS_LegalM", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.exchange_last_two", "child": "CollectiveDFS_exchange", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.exchange_last_two", "child": "CollectiveDFS_pathSpace", "via": ["solution", "statement"]}
 {"parent": "CollectiveDFS.exchange_pauli", "child": "CollectiveDFS_exchange", "via": ["solution", "statement"]}
 {"parent": "CollectiveDFS.exchange_pauli", "child": "CollectiveDFS_onWire", "via": ["solution", "statement"]}
 {"parent": "CollectiveDFS.exchange_pauli", "child": "CollectiveDFS_pauli", "via": ["solution", "statement"]}
@@ -16386,11 +16386,11 @@
 {"parent": "CollectiveDFS.mix_partner_su2", "child": "CollectiveDFS_SectorUniversal", "via": ["statement"]}
 {"parent": "CollectiveDFS.mix_partner_su2", "child": "CollectiveDFS_pathSpace", "via": ["statement"]}
 {"parent": "CollectiveDFS.partial_casimir_commute", "child": "CollectiveDFS_partialS", "via": ["solution", "statement"]}
-{"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_IsPath", "via": ["statement"]}
-{"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_LegalJ", "via": ["statement"]}
-{"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_LegalM", "via": ["statement"]}
-{"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_dfs", "via": ["statement"]}
-{"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_pathSpace", "via": ["statement"]}
+{"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_IsPath", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_LegalJ", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_LegalM", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_dfs", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_pathSpace", "via": ["solution", "statement"]}
 {"parent": "CollectiveDFS.special_top_sector", "child": "CollectiveDFS_SectorUniversal", "via": ["statement"]}
 {"parent": "CollectiveDFS.theorem_5", "child": "CollectiveDFS_IsSuOn", "via": ["statement"]}
 {"parent": "CollectiveDFS.theorem_5", "child": "CollectiveDFS_LegalJ", "via": ["statement"]}

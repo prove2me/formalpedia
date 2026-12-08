@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_68.Thm_GlobalTheory_LocSympl_e_mul_hO_up
 -- name    : GlobalTheory.LocSympl.e_mul_hO_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:59:00.566311+00:00
 -- url     : https://prove2.me/theorems/92684907-b832-534f-8738-e9ff0292b443

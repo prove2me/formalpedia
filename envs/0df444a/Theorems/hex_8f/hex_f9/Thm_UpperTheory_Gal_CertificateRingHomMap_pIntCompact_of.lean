@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f9.Thm_UpperTheory_Gal_CertificateRingHomMap_pIntCompact_of
 -- name    : UpperTheory.Gal.CertificateRingHomMap.pIntCompact_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:23:10.490037+00:00
 -- url     : https://prove2.me/theorems/8ff9c44d-bf04-573e-ad11-3f17b892f503

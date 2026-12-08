@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f2.Thm_UpperTheory_Lit_Rallis_ThetaDensCauchy_sobO_word_le
 -- name    : UpperTheory.Lit.Rallis.ThetaDensCauchy.sobO_word_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:26:09.463367+00:00
 -- url     : https://prove2.me/theorems/a8f2edfb-bbd9-586a-9db0-ce555ee0ba2d

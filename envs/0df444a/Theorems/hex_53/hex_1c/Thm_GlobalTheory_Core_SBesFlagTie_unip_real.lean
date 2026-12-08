@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_1c.Thm_GlobalTheory_Core_SBesFlagTie_unip_real
 -- name    : GlobalTheory.Core.SBesFlagTie.unip_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:11:47.191671+00:00
 -- url     : https://prove2.me/theorems/531c4df7-5935-5ba7-a14c-f3097557d345

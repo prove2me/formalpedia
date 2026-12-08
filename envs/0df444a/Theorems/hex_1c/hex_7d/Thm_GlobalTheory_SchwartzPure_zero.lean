@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7d.Thm_GlobalTheory_SchwartzPure_zero
 -- name    : GlobalTheory.SchwartzPure.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:04:24.985265+00:00
 -- url     : https://prove2.me/theorems/1c7d6182-3607-56da-8157-77026e9720fb

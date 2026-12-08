@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_24.Thm_GlobalTheory_HeckeSplitGen_FinF_exists_not_fixed
 -- name    : GlobalTheory.HeckeSplitGen.FinF.exists_not_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:07:40.43726+00:00
 -- url     : https://prove2.me/theorems/33241ec6-a358-5efb-9622-fc8ee05f8355

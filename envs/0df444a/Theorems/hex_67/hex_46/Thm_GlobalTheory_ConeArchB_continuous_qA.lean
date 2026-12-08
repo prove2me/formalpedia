@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_46.Thm_GlobalTheory_ConeArchB_continuous_qA
 -- name    : GlobalTheory.ConeArchB.continuous_qA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:25:36.739434+00:00
 -- url     : https://prove2.me/theorems/67467765-b171-50cd-a960-cb35532ee7f6

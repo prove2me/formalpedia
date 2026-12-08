@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_19.Thm_PositivityTheory_RgJS_unit_exponent_holds
 -- name    : PositivityTheory.RgJS.unit_exponent_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:48:53.732525+00:00
 -- url     : https://prove2.me/theorems/c619c749-9a53-5021-afb5-51bfa245fedf

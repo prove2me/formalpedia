@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2f.Thm_GlobalTheory_ThetaDensCauchy_sobO_word_le
 -- name    : GlobalTheory.ThetaDensCauchy.sobO_word_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:27:21.394098+00:00
 -- url     : https://prove2.me/theorems/f02f39b0-dc3f-5060-9499-11681c5a0df6

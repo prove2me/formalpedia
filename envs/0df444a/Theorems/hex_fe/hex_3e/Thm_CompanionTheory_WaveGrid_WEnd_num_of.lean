@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_3e.Thm_CompanionTheory_WaveGrid_WEnd_num_of
 -- name    : CompanionTheory.WaveGrid.WEnd.num_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:02:00.59998+00:00
 -- url     : https://prove2.me/theorems/fe3e2205-074a-523b-9965-211957606557

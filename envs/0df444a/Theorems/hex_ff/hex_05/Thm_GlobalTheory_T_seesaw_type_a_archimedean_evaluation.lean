@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_05.Thm_GlobalTheory_T_seesaw_type_a_archimedean_evaluation
 -- name    : GlobalTheory.T.seesaw_type_a_archimedean_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:30:45.534486+00:00
 -- url     : https://prove2.me/theorems/ff05ce95-add4-5816-b940-b0578e01b87c

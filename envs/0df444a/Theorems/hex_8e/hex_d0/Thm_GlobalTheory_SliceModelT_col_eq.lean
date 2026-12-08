@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d0.Thm_GlobalTheory_SliceModelT_col_eq
 -- name    : GlobalTheory.SliceModelT.col_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:19:59.525503+00:00
 -- url     : https://prove2.me/theorems/8ed0f3f0-2818-5dbb-a343-2edee9ff90cc

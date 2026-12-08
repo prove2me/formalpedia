@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b3.Thm_GlobalTheory_FinPl_Comm_integral_vecInd_coset
 -- name    : GlobalTheory.FinPl.Comm.integral_vecInd_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:44:37.64468+00:00
 -- url     : https://prove2.me/theorems/48b38a03-03da-5f29-a5e9-fda336872561

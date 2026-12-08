@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_e3.Thm_GlobalTheory_LevelCompact_exists_level_compact
 -- name    : GlobalTheory.LevelCompact.exists_level_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:03:14.007116+00:00
 -- url     : https://prove2.me/theorems/9de3ae7f-feba-560e-bd2e-dc415f70686e

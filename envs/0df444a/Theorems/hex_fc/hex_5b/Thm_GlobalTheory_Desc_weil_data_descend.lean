@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5b.Thm_GlobalTheory_Desc_weil_data_descend
 -- name    : GlobalTheory.Desc.weil_data_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:36:25.422481+00:00
 -- url     : https://prove2.me/theorems/fc5ba1a8-1c24-50d0-974e-1ba2794664d0

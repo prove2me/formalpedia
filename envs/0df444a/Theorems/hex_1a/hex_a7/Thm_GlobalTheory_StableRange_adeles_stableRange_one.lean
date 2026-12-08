@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a7.Thm_GlobalTheory_StableRange_adeles_stableRange_one
 -- name    : GlobalTheory.StableRange.adeles_stableRange_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:55:57.250182+00:00
 -- url     : https://prove2.me/theorems/1aa7f0b2-0eec-533a-8a61-739f836fd747

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b3.Thm_GlobalTheory_CompanionTheory_WSum_Sep_sig_trace_sq
 -- name    : GlobalTheory.CompanionTheory.WSum.Sep.sig_trace_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:26:41.891879+00:00
 -- url     : https://prove2.me/theorems/cfb3835b-16f2-5e48-b604-e8e0f49cc3f4

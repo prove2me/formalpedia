@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c5.Thm_GlobalTheory_Core_Rk_ZcComm_isCarried_centreAct
 -- name    : GlobalTheory.Core.Rk.ZcComm.isCarried_centreAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:04:36.835427+00:00
 -- url     : https://prove2.me/theorems/e0c5cdb2-6338-57a4-9ba3-a82dd41ed947

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_62.Thm_GlobalTheory_SepPer_realInputPar
 -- name    : GlobalTheory.SepPer.realInputPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:57:31.973281+00:00
 -- url     : https://prove2.me/theorems/7b626669-f9f2-5029-9fce-90770d5b8c09

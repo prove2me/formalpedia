@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f3.Thm_GlobalTheory_ConeArchB_shift_decay
 -- name    : GlobalTheory.ConeArchB.shift_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:25:38.494303+00:00
 -- url     : https://prove2.me/theorems/65f3e211-07d1-504d-8932-f05156a2718f

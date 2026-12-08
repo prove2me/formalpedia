@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_67.Thm_GlobalTheory_CompanionTheory_WhitFree_Coefs_gramTest_eq
 -- name    : GlobalTheory.CompanionTheory.WhitFree.Coefs.gramTest_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:32:42.048371+00:00
 -- url     : https://prove2.me/theorems/93673ea5-e7de-569a-9e57-db1767256df8

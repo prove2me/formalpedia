@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f9.Thm_Formalism_MainNotions_TestSideCounting_VS_eq
 -- name    : Formalism.MainNotions.TestSideCounting.VS_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:18:16.504281+00:00
 -- url     : https://prove2.me/theorems/0df97979-c3b6-57f4-adda-506d39bc68a4

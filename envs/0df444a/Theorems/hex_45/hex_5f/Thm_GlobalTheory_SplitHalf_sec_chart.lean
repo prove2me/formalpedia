@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_5f.Thm_GlobalTheory_SplitHalf_sec_chart
 -- name    : GlobalTheory.SplitHalf.sec_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:08:42.310554+00:00
 -- url     : https://prove2.me/theorems/455f24ac-581a-5fb4-8817-90693fb67077

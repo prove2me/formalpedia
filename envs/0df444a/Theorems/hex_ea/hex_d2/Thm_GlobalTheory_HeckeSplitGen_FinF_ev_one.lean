@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d2.Thm_GlobalTheory_HeckeSplitGen_FinF_ev_one
 -- name    : GlobalTheory.HeckeSplitGen.FinF.ev_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:08:59.265656+00:00
 -- url     : https://prove2.me/theorems/ead2806c-7079-54f9-8ada-3ec69be05717

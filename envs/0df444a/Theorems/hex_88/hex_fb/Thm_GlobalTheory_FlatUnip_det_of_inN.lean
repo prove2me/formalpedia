@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_fb.Thm_GlobalTheory_FlatUnip_det_of_inN
 -- name    : GlobalTheory.FlatUnip.det_of_inN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:30:38.624479+00:00
 -- url     : https://prove2.me/theorems/88fb71a2-5496-5e3d-b1ae-576580d1d60d

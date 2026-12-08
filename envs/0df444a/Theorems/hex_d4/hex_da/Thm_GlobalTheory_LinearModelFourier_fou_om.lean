@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_da.Thm_GlobalTheory_LinearModelFourier_fou_om
 -- name    : GlobalTheory.LinearModelFourier.fou_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:03:55.074462+00:00
 -- url     : https://prove2.me/theorems/d4da953d-df79-54e4-9a7d-3a6c113d44ae

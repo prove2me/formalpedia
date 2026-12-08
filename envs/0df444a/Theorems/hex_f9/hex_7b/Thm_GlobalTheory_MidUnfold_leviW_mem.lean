@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_7b.Thm_GlobalTheory_MidUnfold_leviW_mem
 -- name    : GlobalTheory.MidUnfold.leviW_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:30:13.211557+00:00
 -- url     : https://prove2.me/theorems/f97bdf3a-f876-5470-a266-f8f71bd59553

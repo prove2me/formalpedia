@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_49.Thm_GlobalTheory_JacMeas_radX_sup_lv
 -- name    : GlobalTheory.JacMeas.radX_sup_lv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:13:49.722355+00:00
 -- url     : https://prove2.me/theorems/ef49be5c-4819-587a-9614-6060de6a9c8f

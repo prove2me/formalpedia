@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_bf.Thm_GlobalTheory_T_weil_operators_witt_parabolic_origin_to_point
 -- name    : GlobalTheory.T.weil_operators_witt_parabolic_origin_to_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:05:16.072063+00:00
 -- url     : https://prove2.me/theorems/12bf6934-40d5-5489-8cc2-a33a859f8ad7

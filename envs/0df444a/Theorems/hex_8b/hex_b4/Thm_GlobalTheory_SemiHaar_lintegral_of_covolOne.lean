@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b4.Thm_GlobalTheory_SemiHaar_lintegral_of_covolOne
 -- name    : GlobalTheory.SemiHaar.lintegral_of_covolOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T20:53:47.219615+00:00
 -- url     : https://prove2.me/theorems/8bb4102b-0ee3-5446-95a3-0994fcc2a6a3

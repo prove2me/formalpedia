@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_0e.Thm_GlobalTheory_ChainOnto_RealData_exists_kStable
 -- name    : GlobalTheory.ChainOnto.RealData.exists_kStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:31:11.499786+00:00
 -- url     : https://prove2.me/theorems/190e5780-6018-57ca-ac1e-968bfa37c990

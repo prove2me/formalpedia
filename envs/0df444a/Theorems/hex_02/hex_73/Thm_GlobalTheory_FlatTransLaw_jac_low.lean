@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_73.Thm_GlobalTheory_FlatTransLaw_jac_low
 -- name    : GlobalTheory.FlatTransLaw.jac_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:57:51.761098+00:00
 -- url     : https://prove2.me/theorems/02733428-497f-5901-a12c-6d26e87a89b6

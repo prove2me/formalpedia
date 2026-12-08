@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_fc.Thm_UpperTheory_idele_integral_character_nonzero
 -- name    : UpperTheory.idele_integral_character_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:55:02.538764+00:00
 -- url     : https://prove2.me/theorems/c3fc5d88-dedb-5f41-bea1-2a093882c28e

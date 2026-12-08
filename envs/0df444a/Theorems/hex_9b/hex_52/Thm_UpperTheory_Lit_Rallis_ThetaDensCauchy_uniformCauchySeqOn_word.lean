@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_52.Thm_UpperTheory_Lit_Rallis_ThetaDensCauchy_uniformCauchySeqOn_word
 -- name    : UpperTheory.Lit.Rallis.ThetaDensCauchy.uniformCauchySeqOn_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:53:15.596699+00:00
 -- url     : https://prove2.me/theorems/9b52a1e8-b62a-5abc-82a6-2241a292f92f

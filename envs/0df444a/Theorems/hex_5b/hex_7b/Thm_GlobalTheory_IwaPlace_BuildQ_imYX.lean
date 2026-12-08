@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_7b.Thm_GlobalTheory_IwaPlace_BuildQ_imYX
 -- name    : GlobalTheory.IwaPlace.BuildQ.imYX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:16:03.253481+00:00
 -- url     : https://prove2.me/theorems/5b7bb276-bd9c-5277-b89b-b3e1acb78363

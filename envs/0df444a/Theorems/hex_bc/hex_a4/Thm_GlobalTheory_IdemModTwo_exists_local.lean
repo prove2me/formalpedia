@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a4.Thm_GlobalTheory_IdemModTwo_exists_local
 -- name    : GlobalTheory.IdemModTwo.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-30T15:53:16.842708+00:00
 -- url     : https://prove2.me/theorems/bca40e7a-eb67-5073-ad7a-21e5a21659d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3a.Thm_GlobalTheory_CompanionTheory_AnnLattice_exists_isCompact_annihilator
 -- name    : GlobalTheory.CompanionTheory.AnnLattice.exists_isCompact_annihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:19:10.779002+00:00
 -- url     : https://prove2.me/theorems/253ab86a-1ae6-5413-a8cc-a8e8c473309c

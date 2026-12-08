@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_4c.Thm_GlobalTheory_T_standardFrameLink_map_inverts_hermitianSkewAdjoint
 -- name    : GlobalTheory.T.standardFrameLink_map_inverts_hermitianSkewAdjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:30:04.679188+00:00
 -- url     : https://prove2.me/theorems/064c7b8a-eb67-5110-8112-5f362ebc0e76

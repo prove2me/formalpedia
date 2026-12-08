@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_37.Thm_GlobalTheory_LocGrp_Tri_OX
 -- name    : GlobalTheory.LocGrp.Tri.OX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:54:56.165539+00:00
 -- url     : https://prove2.me/theorems/9537aa4d-8ba7-5d58-a500-05453092d15f

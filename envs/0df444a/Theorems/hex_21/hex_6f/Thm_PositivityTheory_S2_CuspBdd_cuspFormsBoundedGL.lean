@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6f.Thm_PositivityTheory_S2_CuspBdd_cuspFormsBoundedGL
 -- name    : PositivityTheory.S2.CuspBdd.cuspFormsBoundedGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:20:40.532627+00:00
 -- url     : https://prove2.me/theorems/216f9456-e3b8-5f70-b012-63d7c234017a

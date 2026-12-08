@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_04.Thm_GlobalTheory_RegSch_IkSchwartz_map_emb_fin
 -- name    : GlobalTheory.RegSch.IkSchwartz.map_emb_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:32:24.921642+00:00
 -- url     : https://prove2.me/theorems/9e0485ba-a5da-5f71-ad0a-93cfd6ddc2a6

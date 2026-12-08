@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f6.Thm_GlobalTheory_DefPt_OrbitGeo_liesOn_congr
 -- name    : GlobalTheory.DefPt.OrbitGeo.liesOn_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:32:45.730306+00:00
 -- url     : https://prove2.me/theorems/f7f69eb8-08bc-56f2-bfba-cffc536fdf9c

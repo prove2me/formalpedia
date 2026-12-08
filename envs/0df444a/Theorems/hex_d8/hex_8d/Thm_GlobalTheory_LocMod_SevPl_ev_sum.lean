@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8d.Thm_GlobalTheory_LocMod_SevPl_ev_sum
 -- name    : GlobalTheory.LocMod.SevPl.ev_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:18:59.978906+00:00
 -- url     : https://prove2.me/theorems/d88dcb83-3e17-5c3c-8abf-efd78aad61c2

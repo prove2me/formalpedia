@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_99.Thm_GlobalTheory_UpperRecord_upper
 -- name    : GlobalTheory.UpperRecord.upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:22:43.821025+00:00
 -- url     : https://prove2.me/theorems/70997198-7be6-5cb1-8368-4bfa13c26af3

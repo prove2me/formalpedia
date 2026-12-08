@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_9e.Thm_GlobalTheory_T_discreteSeriesTestData_of_noncompactGaps
 -- name    : GlobalTheory.T.discreteSeriesTestData_of_noncompactGaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:18:58.500636+00:00
 -- url     : https://prove2.me/theorems/d19e7eaa-a674-5c3e-ad96-645dbbb79a1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_28.Thm_GlobalTheory_SepSum_sum_weights_le_of_separated
 -- name    : GlobalTheory.SepSum.sum_weights_le_of_separated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:07:35.64182+00:00
 -- url     : https://prove2.me/theorems/8f288907-e5e7-5d4c-b9cd-34cbad677396

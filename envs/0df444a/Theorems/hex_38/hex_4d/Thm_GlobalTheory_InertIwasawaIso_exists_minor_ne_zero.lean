@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_4d.Thm_GlobalTheory_InertIwasawaIso_exists_minor_ne_zero
 -- name    : GlobalTheory.InertIwasawaIso.exists_minor_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:08:30.081771+00:00
 -- url     : https://prove2.me/theorems/384d5638-681d-56f4-8b3f-9e8e3c8fc003

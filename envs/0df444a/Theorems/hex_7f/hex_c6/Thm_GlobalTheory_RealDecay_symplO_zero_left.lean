@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c6.Thm_GlobalTheory_RealDecay_symplO_zero_left
 -- name    : GlobalTheory.RealDecay.symplO_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:03:23.251144+00:00
 -- url     : https://prove2.me/theorems/7fc6ce9b-7aba-5e0f-8559-df2985a4c712

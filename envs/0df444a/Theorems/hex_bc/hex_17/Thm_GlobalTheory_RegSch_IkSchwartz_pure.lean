@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_17.Thm_GlobalTheory_RegSch_IkSchwartz_pure
 -- name    : GlobalTheory.RegSch.IkSchwartz.pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:32:25.876423+00:00
 -- url     : https://prove2.me/theorems/bc17621e-4b12-508e-b046-b5a8042762dd

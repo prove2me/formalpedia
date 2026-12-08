@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d5.Thm_GlobalTheory_CompanionTheory_FourierN_sym_herm
 -- name    : GlobalTheory.CompanionTheory.FourierN.sym_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:25:10.271246+00:00
 -- url     : https://prove2.me/theorems/2fd5c292-4107-56b9-948e-607b7c3fcf4f

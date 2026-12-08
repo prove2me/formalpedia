@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c3.Thm_SmallSecretLWE_Classical_observation_4_11
 -- name    : SmallSecretLWE.Classical.observation_4_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:28:06.774408+00:00
 -- url     : https://prove2.me/theorems/27c30aae-ed85-437c-a1fa-f77f0f72564e

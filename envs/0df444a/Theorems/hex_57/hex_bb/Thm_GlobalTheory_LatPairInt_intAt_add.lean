@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_bb.Thm_GlobalTheory_LatPairInt_intAt_add
 -- name    : GlobalTheory.LatPairInt.intAt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:58:55.874675+00:00
 -- url     : https://prove2.me/theorems/57bb7646-69af-5cf0-a1d8-d9b50a535731

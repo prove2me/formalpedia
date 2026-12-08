@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_18.Thm_GlobalTheory_AscFin_LocCond_off_entries
 -- name    : GlobalTheory.AscFin.LocCond.off_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:01:05.796586+00:00
 -- url     : https://prove2.me/theorems/9e18e0a3-730d-59dd-9757-97c778ea6679

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fc.Thm_Formalism_L2_Col_GSD_Ev_opOn_apply
 -- name    : Formalism.L2.Col.GSD.Ev.opOn_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:11:16.868787+00:00
 -- url     : https://prove2.me/theorems/0afcdd9d-c5c9-5cad-b84f-23cee3025b1b

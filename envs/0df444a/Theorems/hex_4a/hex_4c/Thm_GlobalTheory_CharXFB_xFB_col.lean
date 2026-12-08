@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_4c.Thm_GlobalTheory_CharXFB_xFB_col
 -- name    : GlobalTheory.CharXFB.xFB_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:31:06.846839+00:00
 -- url     : https://prove2.me/theorems/4a4cceba-0a5f-599e-9dab-06ab56c5e7c2

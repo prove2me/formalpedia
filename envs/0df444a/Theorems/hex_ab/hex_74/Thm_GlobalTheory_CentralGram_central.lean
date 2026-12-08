@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_74.Thm_GlobalTheory_CentralGram_central
 -- name    : GlobalTheory.CentralGram.central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:34:37.717729+00:00
 -- url     : https://prove2.me/theorems/ab74f667-38de-52d5-9a94-e5b827873e66

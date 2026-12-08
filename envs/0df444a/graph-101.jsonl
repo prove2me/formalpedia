@@ -4506,47 +4506,47 @@
 {"parent": "GlobalTheory.TypeSum.SmoothFrechet.der_act", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NormDwLeSobNorm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TypeSum.SmoothFrechet.der_act", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsClosedDerivativeFamiliesModerateGrowthStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TypeSum.SmoothFrechet.der_act", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLocalLog", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigIsoCongr", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ModuliModelUltrametricPointsStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_LevelConditionValuedFieldTwistedUniformisationStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.Ex.RealAt.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.Ex.RealAt.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsLinearUniformisationBaseChangeAdmissibleStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TorsionIsoOfLinearUniformisationTripleStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AdmissibleBaseOfCompleteDvr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ModelIsoOfValuedAgreementOverFieldStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_FamiliesValuesCorrespondStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsCompleteIsAlgClosedCExt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TwistedLabelsAllLevelsOfFourLeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsRigidifiedIso", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsomorphismValuesCocycleEqBundleIsoValueStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_FamilyFibreEqUniformisedPullbackGenericFibreStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TwistedLabelsMatchOfLevelGeFourStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_PolarizedAbelianPullbackLineBundleStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ValuesIsoCommActionAbelianPartTorsionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TorsionCoordinatesEqDegenerationSeriesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsCompleteDVRExtensionTorsionRationalStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_LevelConditionOfOneAlgClosedFieldStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_PolarisedAVIsoDescendsOfRationalThreeTorsionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsMonHomOfMul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_LiftValuationIntegralNormStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.ThetaSpecialise.IsPull.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.ThetaSpecialise.IsPull.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TorusTorsionPointsCorrespondValuesStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.Trait.hasArcData_at_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_RatTors", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.Tors.coef_scale", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefTwistPull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.Tors.coef_scale", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ProductOfSectionsExpandsToConvolution", "via": ["solution", "statement"]}

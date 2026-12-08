@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_71.Thm_GlobalTheory_AdjLatO_rat_mul_tensM
 -- name    : GlobalTheory.AdjLatO.rat_mul_tensM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:05:08.228572+00:00
 -- url     : https://prove2.me/theorems/5871ff52-71fd-5d92-8b9e-9cc2c07d0952

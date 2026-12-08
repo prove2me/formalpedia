@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_cb.Thm_P2M_GlobalTheory_IwaPlace_BuildQ_kill_mid__ce83db3e8f46
 -- name    : P2M_GlobalTheory_IwaPlace_BuildQ_kill_mid__ce83db3e8f46
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:14:41.985457+00:00
 -- url     : https://prove2.me/theorems/37cb3c57-d39d-5619-b6c8-3c48a79d4328

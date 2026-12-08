@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_45.Thm_GlobalTheory_SliceLine_box_apply
 -- name    : GlobalTheory.SliceLine.box_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:29:25.06369+00:00
 -- url     : https://prove2.me/theorems/91457562-686e-5b72-9815-b301b6048d3e

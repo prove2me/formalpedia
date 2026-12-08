@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ed.Thm_GlobalTheory_BiTransfer_dagger_add
 -- name    : GlobalTheory.BiTransfer.dagger_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:04:40.852431+00:00
 -- url     : https://prove2.me/theorems/83ed8687-6b13-5167-b7bd-0ca27bf08e5d

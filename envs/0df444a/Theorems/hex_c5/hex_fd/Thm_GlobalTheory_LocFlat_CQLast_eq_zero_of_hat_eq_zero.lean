@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_fd.Thm_GlobalTheory_LocFlat_CQLast_eq_zero_of_hat_eq_zero
 -- name    : GlobalTheory.LocFlat.CQLast.eq_zero_of_hat_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:22:35.890048+00:00
 -- url     : https://prove2.me/theorems/c5fdb420-f3ed-5192-9226-cab2e68da344

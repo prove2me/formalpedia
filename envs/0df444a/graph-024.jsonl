@@ -70812,7 +70812,7 @@
 {"parent": "MultAddExt.Multiplicative.lemma_4_37", "child": "MultAddExt_Multiplicative_FinDist", "via": ["solution", "statement"]}
 {"parent": "MultAddExt.Multiplicative.lemma_4_4", "child": "MultAddExt_Multiplicative_FinDist", "via": ["solution", "statement"]}
 {"parent": "MultAddExt.Multiplicative.lemma_4_5", "child": "MultAddExt_Multiplicative_FinDist", "via": ["solution", "statement"]}
-{"parent": "MultAddExt.Multiplicative.lemma_6_1", "child": "MultAddExt_Multiplicative_FinDist", "via": ["statement"]}
+{"parent": "MultAddExt.Multiplicative.lemma_6_1", "child": "MultAddExt_Multiplicative_FinDist", "via": ["solution", "statement"]}
 {"parent": "MultAddExt.Multiplicative.lemma_6_3", "child": "MultAddExt_Multiplicative_FinDist", "via": ["statement"]}
 {"parent": "MultAddExt.Multiplicative.lemma_6_3", "child": "MultAddExt_Multiplicative_Hardness", "via": ["statement"]}
 {"parent": "MultAddExt.Multiplicative.lemma_6_3", "child": "MultAddExt_Multiplicative_NondetCircuit", "via": ["statement"]}

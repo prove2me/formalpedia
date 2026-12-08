@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d5.Thm_GlobalTheory_T_weilOperator_integral_comm_of_bounded_finiteMeasure
 -- name    : GlobalTheory.T.weilOperator_integral_comm_of_bounded_finiteMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:06:19.666141+00:00
 -- url     : https://prove2.me/theorems/7fd5b846-8f73-5e0e-b9e0-d23ec6ca89f3

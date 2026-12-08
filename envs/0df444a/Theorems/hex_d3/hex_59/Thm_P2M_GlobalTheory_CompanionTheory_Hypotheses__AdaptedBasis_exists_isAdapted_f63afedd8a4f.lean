@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_59.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__AdaptedBasis_exists_isAdapted_f63afedd8a4f
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__AdaptedBasis_exists_isAdapted_f63afedd8a4f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:31:00.698196+00:00
 -- url     : https://prove2.me/theorems/d3597de6-875d-5e8f-8811-2c2f8c20adc0

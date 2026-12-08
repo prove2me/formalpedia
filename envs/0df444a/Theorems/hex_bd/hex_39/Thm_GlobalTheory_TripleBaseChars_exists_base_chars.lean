@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_39.Thm_GlobalTheory_TripleBaseChars_exists_base_chars
 -- name    : GlobalTheory.TripleBaseChars.exists_base_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:26:31.565201+00:00
 -- url     : https://prove2.me/theorems/bd394464-baab-5614-973a-50fc923dc845

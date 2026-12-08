@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_45.Thm_GlobalTheory_MixPer_charLaws
 -- name    : GlobalTheory.MixPer.charLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T20:50:22.148693+00:00
 -- url     : https://prove2.me/theorems/80452d23-26ba-57f3-bf8d-278dc3a25c03

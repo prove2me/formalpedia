@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c0.Thm_GlobalTheory_T_invariant_integral_in_stages_alt
 -- name    : GlobalTheory.T.invariant_integral_in_stages_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:32:04.783661+00:00
 -- url     : https://prove2.me/theorems/1ec0eb57-32e5-5b88-81ac-1ad2ff44ccb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_0b.Thm_GlobalTheory_T_character_unramified_off_bad
 -- name    : GlobalTheory.T.character_unramified_off_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:44:56.414174+00:00
 -- url     : https://prove2.me/theorems/d20b4f1b-b376-547a-90ba-3d4b2821d3c9

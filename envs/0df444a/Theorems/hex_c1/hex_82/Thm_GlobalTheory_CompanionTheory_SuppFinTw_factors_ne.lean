@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_82.Thm_GlobalTheory_CompanionTheory_SuppFinTw_factors_ne
 -- name    : GlobalTheory.CompanionTheory.SuppFinTw.factors_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:42:00.870023+00:00
 -- url     : https://prove2.me/theorems/c1822ae5-3dc8-5ac4-8689-840dcf3bcae0

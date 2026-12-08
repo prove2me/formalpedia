@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_7a.Thm_GlobalTheory_T_heckeChar_unramified_place_of_unramified_one_prime
 -- name    : GlobalTheory.T.heckeChar_unramified_place_of_unramified_one_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:49:19.315859+00:00
 -- url     : https://prove2.me/theorems/c97ad20d-861e-56a6-a13c-e499a22ec8dd

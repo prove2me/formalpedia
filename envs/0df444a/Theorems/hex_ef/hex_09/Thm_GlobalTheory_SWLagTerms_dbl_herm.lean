@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_09.Thm_GlobalTheory_SWLagTerms_dbl_herm
 -- name    : GlobalTheory.SWLagTerms.dbl_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:07:36.438402+00:00
 -- url     : https://prove2.me/theorems/ef09329b-5ca4-509a-8540-a85a1489015d

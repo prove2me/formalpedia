@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_31.Thm_GlobalTheory_CompanionTheory_HermVol_exists_isCovolOneH
 -- name    : GlobalTheory.CompanionTheory.HermVol.exists_isCovolOneH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:24:11.123772+00:00
 -- url     : https://prove2.me/theorems/61310a02-7f8a-5183-984f-ca09ab8ca627

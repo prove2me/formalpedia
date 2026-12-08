@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d3.Thm_GlobalTheory_GluedExp_datum_expand
 -- name    : GlobalTheory.GluedExp.datum_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:08:31.577319+00:00
 -- url     : https://prove2.me/theorems/11d39817-efd1-5fe2-bba3-912a98b9c411

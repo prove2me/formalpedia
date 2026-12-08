@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d1.Thm_GlobalTheory_FibreAtTau_isClosed_atP_and_isClosed_offP
 -- name    : GlobalTheory.FibreAtTau.isClosed_atP_and_isClosed_offP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:42:54.083786+00:00
 -- url     : https://prove2.me/theorems/10d1103b-0ade-598b-8dae-0e63cb488c90

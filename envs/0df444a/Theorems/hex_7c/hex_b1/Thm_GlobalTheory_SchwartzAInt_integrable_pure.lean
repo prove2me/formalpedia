@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b1.Thm_GlobalTheory_SchwartzAInt_integrable_pure
 -- name    : GlobalTheory.SchwartzAInt.integrable_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:02:20.146482+00:00
 -- url     : https://prove2.me/theorems/7cb155b7-4b4d-514e-a83e-862847f14645

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c2.Thm_GlobalTheory_Core_TieSign_psi_fin_trace
 -- name    : GlobalTheory.Core.TieSign.psi_fin_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:28:07.43894+00:00
 -- url     : https://prove2.me/theorems/3fc229bd-e5e1-5e8a-81ad-805befb5e22b

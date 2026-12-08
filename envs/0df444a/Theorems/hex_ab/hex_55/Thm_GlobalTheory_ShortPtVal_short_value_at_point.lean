@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_55.Thm_GlobalTheory_ShortPtVal_short_value_at_point
 -- name    : GlobalTheory.ShortPtVal.short_value_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:36:38.274672+00:00
 -- url     : https://prove2.me/theorems/ab55ad8d-d6e7-5ccb-b960-0bae95a8ce3a

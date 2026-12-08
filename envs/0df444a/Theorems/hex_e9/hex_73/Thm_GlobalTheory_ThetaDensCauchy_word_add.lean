@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_73.Thm_GlobalTheory_ThetaDensCauchy_word_add
 -- name    : GlobalTheory.ThetaDensCauchy.word_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:28:07.776117+00:00
 -- url     : https://prove2.me/theorems/e9739c43-f684-57c7-816b-2b810e5f45d2

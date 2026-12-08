@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_8f.Thm_GlobalTheory_T_exists_latticeHom_onto_modulo_depthIdeal
 -- name    : GlobalTheory.T.exists_latticeHom_onto_modulo_depthIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:34:14.797083+00:00
 -- url     : https://prove2.me/theorems/bf8f93da-6c15-5290-8a71-e62ae647cf4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b6.Thm_GlobalTheory_T_weilRepresentation_thetaFunction_sup_le_quotientHeight
 -- name    : GlobalTheory.T.weilRepresentation_thetaFunction_sup_le_quotientHeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:30:04.023063+00:00
 -- url     : https://prove2.me/theorems/2ab633e4-a4e1-53fa-bb7b-e64fb212b438

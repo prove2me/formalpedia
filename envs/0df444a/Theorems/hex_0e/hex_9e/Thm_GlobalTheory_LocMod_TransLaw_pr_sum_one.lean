@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_9e.Thm_GlobalTheory_LocMod_TransLaw_pr_sum_one
 -- name    : GlobalTheory.LocMod.TransLaw.pr_sum_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:53:50.104689+00:00
 -- url     : https://prove2.me/theorems/0e9e564b-6af9-5ce3-a15d-48b2b13eea98

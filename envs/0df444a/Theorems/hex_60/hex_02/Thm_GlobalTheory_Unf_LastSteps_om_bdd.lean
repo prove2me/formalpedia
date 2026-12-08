@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_02.Thm_GlobalTheory_Unf_LastSteps_om_bdd
 -- name    : GlobalTheory.Unf.LastSteps.om_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:13:06.27838+00:00
 -- url     : https://prove2.me/theorems/6002ea5c-09c2-5791-a355-a086c2c18606

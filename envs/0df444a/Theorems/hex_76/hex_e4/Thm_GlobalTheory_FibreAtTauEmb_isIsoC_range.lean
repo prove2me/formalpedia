@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e4.Thm_GlobalTheory_FibreAtTauEmb_isIsoC_range
 -- name    : GlobalTheory.FibreAtTauEmb.isIsoC_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:48:26.640362+00:00
 -- url     : https://prove2.me/theorems/76e47435-eb78-583f-b3e4-17cba35eed7e

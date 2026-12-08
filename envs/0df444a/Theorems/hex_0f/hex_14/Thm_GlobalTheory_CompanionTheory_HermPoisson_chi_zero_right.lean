@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_14.Thm_GlobalTheory_CompanionTheory_HermPoisson_chi_zero_right
 -- name    : GlobalTheory.CompanionTheory.HermPoisson.chi_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:50:10.50462+00:00
 -- url     : https://prove2.me/theorems/0f14708d-dc64-553b-a018-b0045428a148

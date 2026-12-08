@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_4e.Thm_GlobalTheory_LocFlat_LastColumn_hatCol_mem_SB
 -- name    : GlobalTheory.LocFlat.LastColumn.hatCol_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:17:45.549663+00:00
 -- url     : https://prove2.me/theorems/354e3456-20a4-5d29-9f9c-34c1f984094b

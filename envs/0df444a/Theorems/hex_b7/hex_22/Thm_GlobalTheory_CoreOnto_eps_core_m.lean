@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_22.Thm_GlobalTheory_CoreOnto_eps_core_m
 -- name    : GlobalTheory.CoreOnto.eps_core_m
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:02:11.826267+00:00
 -- url     : https://prove2.me/theorems/b722a35a-9cd6-56ac-873d-c93dfbd5ca68

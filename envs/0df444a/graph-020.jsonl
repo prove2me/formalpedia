@@ -5497,9 +5497,9 @@
 {"parent": "LiftSAParity.sa_duality", "child": "LiftSAParity_HasSADegreeAtMost", "via": ["statement"]}
 {"parent": "LiftSAParity.sa_duality", "child": "LiftSAParity_IsLocalDist", "via": ["statement"]}
 {"parent": "LiftSAParity.sa_duality", "child": "LiftSAParity_SARefutation", "via": ["statement"]}
-{"parent": "LiftSAParity.semantic_subsumes_syntactic", "child": "LiftSAParity_CNF", "via": ["statement"]}
-{"parent": "LiftSAParity.semantic_subsumes_syntactic", "child": "LiftSAParity_SAXorRefutation", "via": ["statement"]}
-{"parent": "LiftSAParity.semantic_subsumes_syntactic", "child": "LiftSAParity_SemSAXorRefutation", "via": ["statement"]}
+{"parent": "LiftSAParity.semantic_subsumes_syntactic", "child": "LiftSAParity_CNF", "via": ["solution", "statement"]}
+{"parent": "LiftSAParity.semantic_subsumes_syntactic", "child": "LiftSAParity_SAXorRefutation", "via": ["solution", "statement"]}
+{"parent": "LiftSAParity.semantic_subsumes_syntactic", "child": "LiftSAParity_SemSAXorRefutation", "via": ["solution", "statement"]}
 {"parent": "LiftSAParity.theorem_1_1_lifting", "child": "LiftSAParity_CNF", "via": ["statement"]}
 {"parent": "LiftSAParity.theorem_1_1_lifting", "child": "LiftSAParity_HasSADegreeAtMost", "via": ["statement"]}
 {"parent": "LiftSAParity.theorem_1_1_lifting", "child": "LiftSAParity_IsOneStifling", "via": ["statement"]}
@@ -8757,10 +8757,10 @@
 {"parent": "LimitsLifting.Approximation.Supplement.lemma_5_7", "child": "LimitsLifting_Approximation_Supplement_SliceBarrier", "via": ["statement"]}
 {"parent": "LimitsLifting.Approximation.Supplement.theorem_5_6", "child": "LimitsLifting_Approximation_ApproxModel", "via": ["statement"]}
 {"parent": "LimitsLifting.Approximation.Supplement.theorem_5_6", "child": "LimitsLifting_Approximation_Supplement_SliceBarrier", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.claim_4_8", "child": "LimitsLifting_Approximation_ApproxModel", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.claim_4_8", "child": "LimitsLifting_Approximation_CanonicalCover", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.claim_4_8", "child": "LimitsLifting_Approximation_RectangleScheme", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.claim_4_8", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["statement"]}
+{"parent": "LimitsLifting.Approximation.claim_4_8", "child": "LimitsLifting_Approximation_ApproxModel", "via": ["solution", "statement"]}
+{"parent": "LimitsLifting.Approximation.claim_4_8", "child": "LimitsLifting_Approximation_CanonicalCover", "via": ["solution", "statement"]}
+{"parent": "LimitsLifting.Approximation.claim_4_8", "child": "LimitsLifting_Approximation_RectangleScheme", "via": ["solution", "statement"]}
+{"parent": "LimitsLifting.Approximation.claim_4_8", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["solution", "statement"]}
 {"parent": "LimitsLifting.Approximation.lemma_4_10", "child": "LimitsLifting_Approximation_ApproxModel", "via": ["statement"]}
 {"parent": "LimitsLifting.Approximation.lemma_4_10", "child": "LimitsLifting_Approximation_CanonicalCover", "via": ["statement"]}
 {"parent": "LimitsLifting.Approximation.lemma_4_10", "child": "LimitsLifting_Approximation_RectangleScheme", "via": ["statement"]}
@@ -8781,18 +8781,18 @@
 {"parent": "LimitsLifting.Approximation.lifting_is_probabilistic_approximation", "child": "LimitsLifting_Approximation_CanonicalCover", "via": ["statement"]}
 {"parent": "LimitsLifting.Approximation.lifting_is_probabilistic_approximation", "child": "LimitsLifting_Approximation_RectangleScheme", "via": ["statement"]}
 {"parent": "LimitsLifting.Approximation.lifting_is_probabilistic_approximation", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.proposition_4_14", "child": "LimitsLifting_Approximation_ApproxModel", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.proposition_4_14", "child": "LimitsLifting_Approximation_CanonicalCover", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.proposition_4_14", "child": "LimitsLifting_Approximation_RectangleScheme", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.proposition_4_14", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.proposition_4_15", "child": "LimitsLifting_Approximation_ApproxModel", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.proposition_4_15", "child": "LimitsLifting_Approximation_CanonicalCover", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.proposition_4_15", "child": "LimitsLifting_Approximation_RectangleScheme", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.proposition_4_15", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.proposition_4_5", "child": "LimitsLifting_Approximation_ApproxModel", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.proposition_4_5", "child": "LimitsLifting_Approximation_CanonicalCover", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.proposition_4_5", "child": "LimitsLifting_Approximation_RectangleScheme", "via": ["statement"]}
-{"parent": "LimitsLifting.Approximation.proposition_4_5", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["statement"]}
+{"parent": "LimitsLifting.Approximation.proposition_4_14", "child": "LimitsLifting_Approximation_ApproxModel", "via": ["solution", "statement"]}
+{"parent": "LimitsLifting.Approximation.proposition_4_14", "child": "LimitsLifting_Approximation_CanonicalCover", "via": ["solution", "statement"]}
+{"parent": "LimitsLifting.Approximation.proposition_4_14", "child": "LimitsLifting_Approximation_RectangleScheme", "via": ["solution", "statement"]}
+{"parent": "LimitsLifting.Approximation.proposition_4_14", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["solution", "statement"]}
+{"parent": "LimitsLifting.Approximation.proposition_4_15", "child": "LimitsLifting_Approximation_ApproxModel", "via": ["solution", "statement"]}
+{"parent": "LimitsLifting.Approximation.proposition_4_15", "child": "LimitsLifting_Approximation_CanonicalCover", "via": ["solution", "statement"]}
+{"parent": "LimitsLifting.Approximation.proposition_4_15", "child": "LimitsLifting_Approximation_RectangleScheme", "via": ["solution", "statement"]}
+{"parent": "LimitsLifting.Approximation.proposition_4_15", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["solution", "statement"]}
+{"parent": "LimitsLifting.Approximation.proposition_4_5", "child": "LimitsLifting_Approximation_ApproxModel", "via": ["solution", "statement"]}
+{"parent": "LimitsLifting.Approximation.proposition_4_5", "child": "LimitsLifting_Approximation_CanonicalCover", "via": ["solution", "statement"]}
+{"parent": "LimitsLifting.Approximation.proposition_4_5", "child": "LimitsLifting_Approximation_RectangleScheme", "via": ["solution", "statement"]}
+{"parent": "LimitsLifting.Approximation.proposition_4_5", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["solution", "statement"]}
 {"parent": "LimitsLifting_Approximation_CanonicalCover", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["statement"]}
 {"parent": "LimitsLifting_Approximation_RectangleScheme", "child": "LimitsLifting_Approximation_ApproxModel", "via": ["statement"]}
 {"parent": "LimitsLifting_Approximation_RectangleScheme", "child": "LimitsLifting_Approximation_CanonicalCover", "via": ["statement"]}
@@ -9064,22 +9064,22 @@
 {"parent": "LinSysAmp.Supplement.theorem_8_6", "child": "LinSysAmp_Supplement_KeyAgreement", "via": ["statement"]}
 {"parent": "LinSysAmp.Supplement.theorem_8_6", "child": "LinSysAmp_Supplement_OracleMachine", "via": ["statement"]}
 {"parent": "LinSysAmp.Supplement.theorem_8_6", "child": "LinSysAmp_lineqSuccess", "via": ["statement"]}
-{"parent": "LinSysAmp.lemma_4_1", "child": "LinSysAmp_MarkovNotions", "via": ["statement"]}
-{"parent": "LinSysAmp.lemma_4_1", "child": "LinSysAmp_additiveWalk", "via": ["statement"]}
+{"parent": "LinSysAmp.lemma_4_1", "child": "LinSysAmp_MarkovNotions", "via": ["solution", "statement"]}
+{"parent": "LinSysAmp.lemma_4_1", "child": "LinSysAmp_additiveWalk", "via": ["solution", "statement"]}
 {"parent": "LinSysAmp.lemma_4_5_accept", "child": "LinSysAmp_rankUpdate", "via": ["solution", "statement"]}
 {"parent": "LinSysAmp.lemma_4_5_cost", "child": "LinSysAmp_omegaAlg", "via": ["statement"]}
 {"parent": "LinSysAmp.lemma_4_5_cost", "child": "OAI_MatrixMultiplication_Arithmetic_omega", "via": ["statement"]}
-{"parent": "LinSysAmp.lemma_4_5_spectral", "child": "LinSysAmp_MarkovNotions", "via": ["statement"]}
-{"parent": "LinSysAmp.lemma_4_5_spectral", "child": "LinSysAmp_rankUpdate", "via": ["statement"]}
+{"parent": "LinSysAmp.lemma_4_5_spectral", "child": "LinSysAmp_MarkovNotions", "via": ["solution", "statement"]}
+{"parent": "LinSysAmp.lemma_4_5_spectral", "child": "LinSysAmp_rankUpdate", "via": ["solution", "statement"]}
 {"parent": "LinSysAmp.lemma_4_5_valid", "child": "LinSysAmp_rankUpdate", "via": ["solution", "statement"]}
 {"parent": "LinSysAmp.proposition_4_8", "child": "LinSysAmp_Machine", "via": ["statement"]}
 {"parent": "LinSysAmp.proposition_4_8", "child": "LinSysAmp_lineqSuccess", "via": ["statement"]}
 {"parent": "LinSysAmp.proposition_4_8", "child": "LinSysAmp_omegaAlg", "via": ["statement"]}
 {"parent": "LinSysAmp.proposition_4_8_attempts", "child": "LinSysAmp_MarkovNotions", "via": ["solution", "statement"]}
 {"parent": "LinSysAmp.proposition_4_8_attempts", "child": "LinSysAmp_figure3", "via": ["solution", "statement"]}
-{"parent": "LinSysAmp.proposition_4_8_chebyshev", "child": "LinSysAmp_MarkovNotions", "via": ["statement"]}
-{"parent": "LinSysAmp.proposition_4_8_chebyshev", "child": "LinSysAmp_rankUpdate", "via": ["statement"]}
-{"parent": "LinSysAmp.proposition_4_8_figure3", "child": "LinSysAmp_figure3", "via": ["statement"]}
+{"parent": "LinSysAmp.proposition_4_8_chebyshev", "child": "LinSysAmp_MarkovNotions", "via": ["solution", "statement"]}
+{"parent": "LinSysAmp.proposition_4_8_chebyshev", "child": "LinSysAmp_rankUpdate", "via": ["solution", "statement"]}
+{"parent": "LinSysAmp.proposition_4_8_figure3", "child": "LinSysAmp_figure3", "via": ["solution", "statement"]}
 {"parent": "LinSysAmp_Supplement_KeyAgreement", "child": "LinSysAmp_Supplement_OracleMachine", "via": ["statement"]}
 {"parent": "LinSysAmp_Supplement_KeyAgreement", "child": "LinSysAmp_lineqSuccess", "via": ["statement"]}
 {"parent": "LinSysAmp_Supplement_OMv", "child": "LinSysAmp_Supplement_OracleMachine", "via": ["statement"]}
@@ -27960,17 +27960,17 @@
 {"parent": "LowRankShifts.MatPoly.corollary_2_9", "child": "LowRankShifts_MatPoly_Inputs", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.corollary_2_9", "child": "LowRankShifts_MatPoly_Machine", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.corollary_2_9", "child": "LowRankShifts_MatPoly_MatPoly", "via": ["statement"]}
-{"parent": "LowRankShifts.MatPoly.corollary_3_3", "child": "ZamirInversion581_Mult_Uniform", "via": ["statement"]}
+{"parent": "LowRankShifts.MatPoly.corollary_3_3", "child": "ZamirInversion581_Mult_Uniform", "via": ["solution", "statement"]}
 {"parent": "LowRankShifts.MatPoly.lemma_2_11", "child": "LowRankShifts_MatPoly_Inputs", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.lemma_2_11", "child": "LowRankShifts_MatPoly_Machine", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.lemma_2_11", "child": "ZamirInversion581_Mult_Uniform", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.lemma_2_8", "child": "LowRankShifts_MatPoly_Inputs", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.lemma_2_8", "child": "LowRankShifts_MatPoly_Machine", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.lemma_2_8", "child": "LowRankShifts_MatPoly_MatPoly", "via": ["statement"]}
-{"parent": "LowRankShifts.MatPoly.lemma_3_2", "child": "ZamirInversion581_Mult_Uniform", "via": ["statement"]}
+{"parent": "LowRankShifts.MatPoly.lemma_3_2", "child": "ZamirInversion581_Mult_Uniform", "via": ["solution", "statement"]}
 {"parent": "LowRankShifts.MatPoly.section_2_5_eq_1", "child": "LowRankShifts_MatPoly_Fourier", "via": ["solution", "statement"]}
-{"parent": "LowRankShifts.MatPoly.section_2_5_eq_2", "child": "LowRankShifts_MatPoly_Fourier", "via": ["statement"]}
-{"parent": "LowRankShifts.MatPoly.section_2_5_eq_2", "child": "ZamirInversion581_Mult_Uniform", "via": ["statement"]}
+{"parent": "LowRankShifts.MatPoly.section_2_5_eq_2", "child": "LowRankShifts_MatPoly_Fourier", "via": ["solution", "statement"]}
+{"parent": "LowRankShifts.MatPoly.section_2_5_eq_2", "child": "ZamirInversion581_Mult_Uniform", "via": ["solution", "statement"]}
 {"parent": "LowRankShifts.MatPoly.theorem_2_5", "child": "LowRankShifts_MatPoly_Inputs", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.theorem_2_5", "child": "LowRankShifts_MatPoly_Machine", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.theorem_2_5", "child": "LowRankShifts_MatPoly_MatPoly", "via": ["statement"]}

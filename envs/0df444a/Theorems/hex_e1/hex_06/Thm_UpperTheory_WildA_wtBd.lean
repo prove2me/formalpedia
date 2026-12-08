@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_06.Thm_UpperTheory_WildA_wtBd
 -- name    : UpperTheory.WildA.wtBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:24:04.326405+00:00
 -- url     : https://prove2.me/theorems/e106d974-8e86-5cfe-8fa3-f34ef33b84cc

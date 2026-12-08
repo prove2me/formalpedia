@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d9.Thm_GlobalTheory_CongOff_cong_fin
 -- name    : GlobalTheory.CongOff.cong_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:34:03.074348+00:00
 -- url     : https://prove2.me/theorems/32d9714f-a1f1-54e7-a5ab-b9e48b1d39d7

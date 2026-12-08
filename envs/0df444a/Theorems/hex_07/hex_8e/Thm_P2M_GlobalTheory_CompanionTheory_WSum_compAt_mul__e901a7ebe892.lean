@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8e.Thm_P2M_GlobalTheory_CompanionTheory_WSum_compAt_mul__e901a7ebe892
 -- name    : P2M_GlobalTheory_CompanionTheory_WSum_compAt_mul__e901a7ebe892
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:17:27.328119+00:00
 -- url     : https://prove2.me/theorems/078e1529-c666-5050-96fd-0f2d9b18a1a4

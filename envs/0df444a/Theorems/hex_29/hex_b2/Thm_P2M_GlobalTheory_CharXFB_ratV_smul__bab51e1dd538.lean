@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b2.Thm_P2M_GlobalTheory_CharXFB_ratV_smul__bab51e1dd538
 -- name    : P2M_GlobalTheory_CharXFB_ratV_smul__bab51e1dd538
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:31:52.123214+00:00
 -- url     : https://prove2.me/theorems/29b2181b-8b24-5aa0-833c-5a00c9b89e9c

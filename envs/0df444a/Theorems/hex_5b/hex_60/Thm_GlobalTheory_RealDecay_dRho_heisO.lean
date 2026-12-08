@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_60.Thm_GlobalTheory_RealDecay_dRho_heisO
 -- name    : GlobalTheory.RealDecay.dRho_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:59:07.648845+00:00
 -- url     : https://prove2.me/theorems/5b602b4b-4f70-5e59-8230-09331a42983d

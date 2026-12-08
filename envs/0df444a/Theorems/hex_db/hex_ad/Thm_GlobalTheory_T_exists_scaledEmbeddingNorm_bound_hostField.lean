@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ad.Thm_GlobalTheory_T_exists_scaledEmbeddingNorm_bound_hostField
 -- name    : GlobalTheory.T.exists_scaledEmbeddingNorm_bound_hostField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:25:12.527195+00:00
 -- url     : https://prove2.me/theorems/dbadf042-2ddb-5e59-b1ce-24400718ab2b

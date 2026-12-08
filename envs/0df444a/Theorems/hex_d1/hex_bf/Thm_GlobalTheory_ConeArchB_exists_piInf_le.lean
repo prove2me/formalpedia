@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_bf.Thm_GlobalTheory_ConeArchB_exists_piInf_le
 -- name    : GlobalTheory.ConeArchB.exists_piInf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:21:47.150925+00:00
 -- url     : https://prove2.me/theorems/d1bf748d-f04f-5545-b3ac-7ab556e79cf6

@@ -1,0 +1,815 @@
+-- Prove2me | Definitions.hex_2c.hex_0c.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_NotBadPrimeBase
+-- name    : Development_AbelianVarietyTheory_Definitions_LatticeFrames_NotBadPrimeBase
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-12-08T01:10:08.324217+00:00
+-- url     : https://prove2.me/theorems/2c0cd3d4-2f4c-5d69-81be-9f452e545780
+-- title:
+--   Not Bad Prime Base
+-- statement:
+--   Definitions and structural lemmas for Not Bad Prime Base, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/LatticeFrames/NotBadPrimeBase.lean
+
+import Mathlib
+import Definitions.hex_72.hex_50.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_UnitRatio
+import Definitions.hex_86.hex_88.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_CxTiesOf
+import Definitions.hex_cb.hex_7d.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_TopFormula
+import Theorems.hex_d8.hex_63.Thm_CCRuleCW_LieW_tail
+import Theorems.hex_55.hex_be.Thm_CCRuleCW_apO_cons
+import Theorems.hex_43.hex_a7.Thm_CCRuleCW_apO_nil
+import Theorems.hex_e4.hex_cf.Thm_Formalism_BasicNotions_D7_NuFull_rank
+import Theorems.hex_ba.hex_f1.Thm_Formalism_BasicNotions_DGamMink_chTw
+import Theorems.hex_3e.hex_34.Thm_Formalism_CyclotomicNorms_residueMatrixData_blockExtend_succ_succ
+import Theorems.hex_22.hex_fd.Thm_Formalism_CyclotomicNorms_residueMatrixData_blockExtend_succ_zero
+import Theorems.hex_4a.hex_bf.Thm_Formalism_CyclotomicNorms_residueMatrixData_blockExtend_zero_succ
+import Theorems.hex_b2.hex_3c.Thm_Formalism_CyclotomicNorms_residueMatrixData_blockExtend_zero_zero
+import Theorems.hex_5f.hex_51.Thm_Formalism_DoubleCosetMeasures_P_Phase_blk_revF
+import Theorems.hex_30.hex_99.Thm_Formalism_DoubleCosetMeasures_P_Phase_revF_revF
+import Theorems.hex_c2.hex_12.Thm_Formalism_DoubleCosetMeasures_P_Phase_revF_val
+import Theorems.hex_29.hex_6d.Thm_Formalism_FourierDecayAlt_P_A5x5_mv_apply
+import Theorems.hex_83.hex_fa.Thm_Formalism_FourierDecayAlt_P_B2x6_base_vector_first_eq_one
+import Theorems.hex_41.hex_66.Thm_Formalism_FourierDecayAlt_P_B2x6_base_vector_last_eq_zero
+import Theorems.hex_b4.hex_49.Thm_Formalism_FourierDecayAlt_P_B2x6_base_vector_restriction_zero
+import Theorems.hex_91.hex_90.Thm_Formalism_FourierDecayAlt_P_B2x6_dual_base_vector_first_eq_zero
+import Theorems.hex_19.hex_e8.Thm_Formalism_FourierDecayAlt_P_B2x6_dual_base_vector_last
+import Theorems.hex_fa.hex_ca.Thm_Formalism_FourierDecayAlt_P_B2x6_dual_base_vector_restriction_zero
+import Theorems.hex_31.hex_23.Thm_Formalism_FourierDecayAlt_P_B2x6_lift_F
+import Theorems.hex_b8.hex_32.Thm_Formalism_FourierDecayAlt_P_B2x6_lift_L
+import Theorems.hex_45.hex_b8.Thm_Formalism_FourierDecayAlt_P_B2x6_lift_res
+import Theorems.hex_be.hex_f8.Thm_Formalism_FourierDecayAlt_P_CapelliAbstractCharacter_star
+import Theorems.hex_5b.hex_88.Thm_Formalism_FourierDecayAlt_P_DeterminantVectorSums_star
+import Theorems.hex_42.hex_a9.Thm_Formalism_FourierDecayAlt_P_DeterminantVectorSums_zs
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_b7.hex_49.Thm_Formalism_FourierDecayAlt_P_LeftDerivativeCurves_Comm_symm
+import Theorems.hex_74.hex_6c.Thm_Formalism_FourierDecayAlt_P_MAx2_R2_hT
+import Theorems.hex_fe.hex_f3.Thm_Formalism_FourierDecayAlt_P_NFRadRedLocSec_pt
+import Theorems.hex_b1.hex_28.Thm_Formalism_FourierDecayAlt_P_NormBallVolumes_one_mem
+import Theorems.hex_56.hex_23.Thm_Formalism_FourierDecayAlt_P_OrbitalIntegralReduction_Sm_mem
+import Theorems.hex_08.hex_46.Thm_Formalism_FourierDecayAlt_P_Qx2_PolyFam_at
+import Theorems.hex_57.hex_63.Thm_Formalism_FourierDecayAlt_P_Qx4_Dec_mem
+import Theorems.hex_eb.hex_a3.Thm_Formalism_FourierDecayAlt_P_RootChangeOfVariables_jac
+import Theorems.hex_8a.hex_9f.Thm_Formalism_FourierDecayAlt_P_RuleGD_fc
+import Theorems.hex_d6.hex_6c.Thm_Formalism_FourierDecayAlt_P_S3x2_coe_phi
+import Theorems.hex_05.hex_6c.Thm_Formalism_FourierDecayAlt_P_S3x3_block11_levi_embedding
+import Theorems.hex_a1.hex_4b.Thm_Formalism_FourierDecayAlt_P_S3x3_block11_levi_embedding_mul
+import Theorems.hex_0c.hex_25.Thm_Formalism_FourierDecayAlt_P_S3x3_block11_map
+import Theorems.hex_a7.hex_ba.Thm_Formalism_FourierDecayAlt_P_S3x3_block11_mul_levi_embedding
+import Theorems.hex_f4.hex_7a.Thm_Formalism_FourierDecayAlt_P_S3x3_block12_levi_embedding
+import Theorems.hex_cf.hex_3f.Thm_Formalism_FourierDecayAlt_P_S3x3_block12_levi_embedding_mul
+import Theorems.hex_57.hex_92.Thm_Formalism_FourierDecayAlt_P_S3x3_block12_map
+import Theorems.hex_69.hex_5c.Thm_Formalism_FourierDecayAlt_P_S3x3_block12_mul_levi_embedding
+import Theorems.hex_ce.hex_ff.Thm_Formalism_FourierDecayAlt_P_S3x3_block13_levi_embedding
+import Theorems.hex_16.hex_fb.Thm_Formalism_FourierDecayAlt_P_S3x3_block13_levi_embedding_mul
+import Theorems.hex_35.hex_ab.Thm_Formalism_FourierDecayAlt_P_S3x3_block13_map
+import Theorems.hex_88.hex_3e.Thm_Formalism_FourierDecayAlt_P_S3x3_block13_mul_levi_embedding
+import Theorems.hex_32.hex_cb.Thm_Formalism_FourierDecayAlt_P_S3x3_block21_levi_embedding
+import Theorems.hex_25.hex_9d.Thm_Formalism_FourierDecayAlt_P_S3x3_block21_levi_embedding_mul
+import Theorems.hex_14.hex_77.Thm_Formalism_FourierDecayAlt_P_S3x3_block21_map
+import Theorems.hex_1f.hex_f2.Thm_Formalism_FourierDecayAlt_P_S3x3_block21_mul_levi_embedding
+import Theorems.hex_fa.hex_2b.Thm_Formalism_FourierDecayAlt_P_S3x3_block22_levi_embedding
+import Theorems.hex_e8.hex_47.Thm_Formalism_FourierDecayAlt_P_S3x3_block22_levi_embedding_mul
+import Theorems.hex_b9.hex_4b.Thm_Formalism_FourierDecayAlt_P_S3x3_block22_map
+import Theorems.hex_c1.hex_1d.Thm_Formalism_FourierDecayAlt_P_S3x3_block22_mul_levi_embedding
+import Theorems.hex_59.hex_24.Thm_Formalism_FourierDecayAlt_P_S3x3_block23_levi_embedding
+import Theorems.hex_b4.hex_ec.Thm_Formalism_FourierDecayAlt_P_S3x3_block23_levi_embedding_mul
+import Theorems.hex_d7.hex_be.Thm_Formalism_FourierDecayAlt_P_S3x3_block23_map
+import Theorems.hex_26.hex_71.Thm_Formalism_FourierDecayAlt_P_S3x3_block23_mul_levi_embedding
+import Theorems.hex_7a.hex_5d.Thm_Formalism_FourierDecayAlt_P_S3x3_block31_levi_embedding
+import Theorems.hex_35.hex_15.Thm_Formalism_FourierDecayAlt_P_S3x3_block31_levi_embedding_mul
+import Theorems.hex_75.hex_e4.Thm_Formalism_FourierDecayAlt_P_S3x3_block31_map
+import Theorems.hex_f7.hex_12.Thm_Formalism_FourierDecayAlt_P_S3x3_block31_mul_levi_embedding
+import Theorems.hex_ef.hex_48.Thm_Formalism_FourierDecayAlt_P_S3x3_block32_levi_embedding
+import Theorems.hex_f4.hex_80.Thm_Formalism_FourierDecayAlt_P_S3x3_block32_levi_embedding_mul
+import Theorems.hex_20.hex_4c.Thm_Formalism_FourierDecayAlt_P_S3x3_block32_map
+import Theorems.hex_dd.hex_64.Thm_Formalism_FourierDecayAlt_P_S3x3_block32_mul_levi_embedding
+import Theorems.hex_23.hex_ad.Thm_Formalism_FourierDecayAlt_P_S3x3_block33_levi_embedding
+import Theorems.hex_f4.hex_4b.Thm_Formalism_FourierDecayAlt_P_S3x3_block33_levi_embedding_mul
+import Theorems.hex_0f.hex_d6.Thm_Formalism_FourierDecayAlt_P_S3x3_block33_map
+import Theorems.hex_93.hex_2c.Thm_Formalism_FourierDecayAlt_P_S3x3_block33_mul_levi_embedding
+import Theorems.hex_86.hex_95.Thm_Formalism_FourierDecayAlt_P_S3x7_border_cc
+import Theorems.hex_e1.hex_f0.Thm_Formalism_FourierDecayAlt_P_S3x7_border_cl
+import Theorems.hex_9f.hex_a9.Thm_Formalism_FourierDecayAlt_P_S3x7_border_lc
+import Theorems.hex_9a.hex_eb.Thm_Formalism_FourierDecayAlt_P_S3x7_border_ll
+import Theorems.hex_ae.hex_8a.Thm_Formalism_FourierDecayAlt_P_SignAntidiagonal_pe_val
+import Theorems.hex_42.hex_b6.Thm_Formalism_FourierDecayAlt_P_SignAntidiagonal_ps_val
+import Theorems.hex_8b.hex_24.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_RE_rearr_apply
+import Theorems.hex_d4.hex_fd.Thm_Formalism_FourierDecayAlt_P_WittOrthonormalBasis_onb
+import Theorems.hex_df.hex_7f.Thm_Formalism_FrobeniusOrbits_galEquiv_apply
+import Theorems.hex_9d.hex_1b.Thm_Formalism_GM_FrozenVariableComponents_comb_castSucc
+import Theorems.hex_6e.hex_62.Thm_Formalism_GM_FrozenVariableComponents_comb_last
+import Theorems.hex_10.hex_3f.Thm_Formalism_GM_FrozenVariableComponents_etaPart_apply
+import Theorems.hex_68.hex_34.Thm_Formalism_GM_FrozenVariableComponents_etaPart_comb
+import Theorems.hex_9d.hex_6b.Thm_Formalism_GM_FrozenVariableComponents_llPart_apply
+import Theorems.hex_dc.hex_c6.Thm_Formalism_GM_FrozenVariableComponents_llPart_comb
+import Theorems.hex_3b.hex_cb.Thm_Formalism_GM_M_FB_evVal_castSucc
+import Theorems.hex_b5.hex_f9.Thm_Formalism_GM_M_FB_evVal_last
+import Theorems.hex_7a.hex_72.Thm_Formalism_GM_M_FB_ext_castSucc
+import Theorems.hex_27.hex_4e.Thm_Formalism_GM_M_FB_ext_last
+import Theorems.hex_12.hex_5c.Thm_Formalism_GM_M_FB_res_apply
+import Theorems.hex_f0.hex_3f.Thm_Formalism_GM_M_FB_res_ext
+import Theorems.hex_21.hex_b4.Thm_Formalism_GM_M_FB_snoc_deg_castSucc
+import Theorems.hex_65.hex_e6.Thm_Formalism_GM_M_FB_snoc_deg_last
+import Theorems.hex_47.hex_68.Thm_Formalism_GM_M_FB_snoc_vec_castSucc
+import Theorems.hex_0d.hex_48.Thm_Formalism_GM_M_FB_snoc_vec_last
+import Theorems.hex_25.hex_07.Thm_Formalism_GM_QuotientRingDecomposition_E_apply
+import Theorems.hex_af.hex_d3.Thm_Formalism_GM_QuotientRingDecomposition_divQ_apply
+import Theorems.hex_6d.hex_fb.Thm_Formalism_GaloisCohomology_scalRep_apply
+import Theorems.hex_5e.hex_97.Thm_Formalism_GaloisIrreducibility_BorderedIndexCases_bord_succ_succ
+import Theorems.hex_82.hex_d3.Thm_Formalism_GaloisIrreducibility_BorderedIndexCases_bord_succ_zero
+import Theorems.hex_7b.hex_30.Thm_Formalism_GaloisIrreducibility_BorderedIndexCases_bord_zero_succ
+import Theorems.hex_9c.hex_4e.Thm_Formalism_GaloisIrreducibility_BorderedIndexCases_bord_zero_zero
+import Theorems.hex_05.hex_e2.Thm_Formalism_GradedWeylDivisibility_rowDivL_apply
+import Theorems.hex_9c.hex_ba.Thm_Formalism_HC_Der_eta
+import Theorems.hex_56.hex_7a.Thm_Formalism_HC_Frame_iotaInv_iota
+import Theorems.hex_a9.hex_63.Thm_Formalism_HC_Frame_iota_iotaInv
+import Theorems.hex_ac.hex_5c.Thm_Formalism_HC_HostRaw_jOf_coe
+import Theorems.hex_7a.hex_33.Thm_Formalism_H_dualEquiv_apply
+import Theorems.hex_b6.hex_1f.Thm_Formalism_IndefR_FWT_IsChosenExtremalVector_io
+import Theorems.hex_92.hex_4b.Thm_Formalism_IndefR_LatticeTransfer_Lat_Tr_rank
+import Theorems.hex_43.hex_9d.Thm_Formalism_L2_Col_HiRel_symm
+import Theorems.hex_4e.hex_6e.Thm_Formalism_L2_G_Cmp_yK_apply
+import Theorems.hex_c2.hex_30.Thm_Formalism_L2_Host_Frame_iso_coe
+import Theorems.hex_bc.hex_8a.Thm_Formalism_L2_Host_Frame_range
+import Theorems.hex_a1.hex_e4.Thm_Formalism_L2_Host_algC_coe
+import Theorems.hex_27.hex_00.Thm_Formalism_L2_Host_jOf_coe
+import Theorems.hex_33.hex_e0.Thm_Formalism_L2_Host_restr_apply
+import Theorems.hex_ce.hex_1f.Thm_Formalism_L2_Indef_ColData_invZ_B
+import Theorems.hex_99.hex_ca.Thm_Formalism_L2_Indef_ColData_invZ_sE
+import Theorems.hex_58.hex_3d.Thm_Formalism_L2_SG_Pf_UnipB_lvk_f
+import Theorems.hex_f6.hex_67.Thm_Formalism_L2_SG_Pf_UnipB_lvk_inl
+import Theorems.hex_33.hex_aa.Thm_Formalism_L2_SG_Pf_UnipB_lvk_w
+import Theorems.hex_15.hex_58.Thm_Formalism_L2_S_locC_Fp
+import Theorems.hex_73.hex_76.Thm_Formalism_L2_S_ptEquiv_apply
+import Theorems.hex_78.hex_86.Thm_Formalism_MainNotions_BridgeLemma_GeoDec_symm
+import Theorems.hex_7a.hex_a6.Thm_Formalism_MainNotions_ExistsIdealDenominator_ConjPl_symm
+import Theorems.hex_7f.hex_48.Thm_Formalism_MainNotions_GL3Theta_TwistedThetaTheorem_rec
+import Theorems.hex_c0.hex_47.Thm_Formalism_MainNotions_G_GLWeightTheory_homRepresentation_apply
+import Theorems.hex_8a.hex_2d.Thm_Formalism_MainNotions_G_GLWeightTheory_prodRepresentation_apply
+import Theorems.hex_43.hex_ca.Thm_Formalism_MainNotions_G_GLWeightTheory_restrictRepresentation_coe
+import Theorems.hex_42.hex_88.Thm_Formalism_MainNotions_G_GLWeightTheory_restricted_operator_coe
+import Theorems.hex_f6.hex_58.Thm_Formalism_MainNotions_G_KapIDef_mem
+import Theorems.hex_73.hex_24.Thm_Formalism_MainNotions_Gaps_LevGap_diagMap_apply
+import Theorems.hex_c9.hex_52.Thm_Formalism_MainNotions_Gaps_LevGap_vecAt_same
+import Theorems.hex_6d.hex_73.Thm_Formalism_MainNotions_PlaneGram_divE_apply
+import Theorems.hex_e5.hex_0a.Thm_Formalism_MainNotions_PlaneGram_letE_apply
+import Theorems.hex_3e.hex_6d.Thm_Formalism_MainNotions_S_Loc_Pt_cast_blocks
+import Theorems.hex_ab.hex_8b.Thm_Formalism_NG_epsMap_apply
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+import Theorems.hex_ad.hex_67.Thm_Formalism_ResultantValuation_LaplaceProof_glue_castAdd
+import Theorems.hex_0d.hex_a9.Thm_Formalism_ResultantValuation_LaplaceProof_glue_natAdd
+import Theorems.hex_db.hex_4d.Thm_Formalism_ResultantValuation_LaplaceProof_shuffle_castAdd
+import Theorems.hex_ca.hex_0f.Thm_Formalism_ResultantValuation_LaplaceProof_shuffle_natAdd
+import Theorems.hex_e8.hex_47.Thm_Formalism_SL_P_SphereChartDerivatives_sn_cast
+import Theorems.hex_90.hex_4e.Thm_Formalism_SL_P_SphereChartDerivatives_sn_last
+import Theorems.hex_c8.hex_d2.Thm_Formalism_ThetaLiftIndependence_ChainScalarLemmas_mem
+import Theorems.hex_3c.hex_76.Thm_GlobalTheory_AdelicU_embOverOf_val
+import Theorems.hex_de.hex_5c.Thm_GlobalTheory_AdelicU_heightGL_one
+import Theorems.hex_f1.hex_3d.Thm_GlobalTheory_AdelicU_height_one
+import Theorems.hex_6d.hex_40.Thm_GlobalTheory_AdelicU_infEmb_tmul
+import Theorems.hex_b0.hex_b7.Thm_GlobalTheory_AdelicU_restrictedEquiv_apply
+import Theorems.hex_ac.hex_a1.Thm_GlobalTheory_AutMult_toFin_coe
+import Theorems.hex_51.hex_f4.Thm_GlobalTheory_AutMult_toFin_coe_inf
+import Theorems.hex_cf.hex_72.Thm_GlobalTheory_AutMult_toInf_coe
+import Theorems.hex_99.hex_d5.Thm_GlobalTheory_AutMult_toInf_coe_fin
+import Theorems.hex_22.hex_a8.Thm_GlobalTheory_AutMult_toRep_apply
+import Theorems.hex_52.hex_c9.Thm_GlobalTheory_CMVal_coe_latticeSub
+import Theorems.hex_9c.hex_a8.Thm_GlobalTheory_Cont_coeffAt_zero
+import Theorems.hex_09.hex_86.Thm_GlobalTheory_Doubling_HasIwasawa_fin
+import Theorems.hex_5f.hex_2f.Thm_GlobalTheory_Doubling_flatSec_self
+import Theorems.hex_c7.hex_f3.Thm_GlobalTheory_Doubling_unitFin_ideleAtInf
+import Theorems.hex_b6.hex_ae.Thm_GlobalTheory_Doubling_unitFin_ideleAt_self
+import Theorems.hex_34.hex_4b.Thm_GlobalTheory_Doubling_unitInf_ideleAt
+import Theorems.hex_f3.hex_2d.Thm_GlobalTheory_Doubling_unitInf_ideleAtInf_self
+import Theorems.hex_2e.hex_f6.Thm_GlobalTheory_Doubling_val_aOf
+import Theorems.hex_a2.hex_23.Thm_GlobalTheory_Doubling_val_leviOf
+import Theorems.hex_a0.hex_f7.Thm_GlobalTheory_FockCompare_Rel_cart
+import Theorems.hex_7b.hex_6b.Thm_GlobalTheory_GalTheta_IsTr_single
+import Theorems.hex_97.hex_0b.Thm_GlobalTheory_GalTheta_Period_period
+import Theorems.hex_6f.hex_47.Thm_GlobalTheory_Idele_adelicMulEquiv_mk
+import Theorems.hex_8a.hex_8d.Thm_GlobalTheory_IdemModTwo_SplitAt_mem
+import Theorems.hex_d7.hex_9e.Thm_GlobalTheory_IndefiniteRowSideFullHecke_InvariantRadonFibre_fibreIntegral_mk
+import Theorems.hex_d0.hex_89.Thm_GlobalTheory_LFun_HasParamOff_card
+import Theorems.hex_13.hex_f4.Thm_GlobalTheory_LFun_HasSatGL_card
+import Theorems.hex_9c.hex_35.Thm_GlobalTheory_LFun_val_inv
+import Theorems.hex_58.hex_cd.Thm_GlobalTheory_LFun_val_mul
+import Theorems.hex_c0.hex_3a.Thm_GlobalTheory_LFun_val_one
+import Theorems.hex_29.hex_89.Thm_GlobalTheory_LGrp_checkFun_apply
+import Theorems.hex_c8.hex_ac.Thm_GlobalTheory_LGrp_checkFun_checkFun
+import Theorems.hex_d1.hex_ea.Thm_GlobalTheory_LGrp_lFactor_singleton
+import Theorems.hex_66.hex_1f.Thm_GlobalTheory_LGrp_lFactor_zero
+import Theorems.hex_08.hex_8d.Thm_GlobalTheory_LocFlat_CFac_mulLC_apply
+import Theorems.hex_93.hex_37.Thm_GlobalTheory_LocalLattice_hermPairing_apply
+import Theorems.hex_ee.hex_93.Thm_GlobalTheory_Mem_Col2_xiDet_one
+import Theorems.hex_ac.hex_95.Thm_GlobalTheory_MixModel_adj_add
+import Theorems.hex_1d.hex_dc.Thm_GlobalTheory_MixModel_adj_adj
+import Theorems.hex_5d.hex_53.Thm_GlobalTheory_MixModel_adj_gA
+import Theorems.hex_e9.hex_bf.Thm_GlobalTheory_MixModel_adj_giA
+import Theorems.hex_b8.hex_de.Thm_GlobalTheory_MixModel_adj_mul
+import Theorems.hex_40.hex_21.Thm_GlobalTheory_MixModel_adj_neg
+import Theorems.hex_53.hex_12.Thm_GlobalTheory_MixModel_adj_one
+import Theorems.hex_1a.hex_7c.Thm_GlobalTheory_MixModel_adj_smul
+import Theorems.hex_0a.hex_81.Thm_GlobalTheory_MixModel_adj_sub
+import Theorems.hex_e5.hex_6f.Thm_GlobalTheory_MixModel_adj_zero
+import Theorems.hex_e2.hex_a5.Thm_GlobalTheory_MixModel_cA_half
+import Theorems.hex_12.hex_a4.Thm_GlobalTheory_MixModel_gA_giA_cancel
+import Theorems.hex_c9.hex_88.Thm_GlobalTheory_MixModel_gA_mul_giA
+import Theorems.hex_28.hex_a9.Thm_GlobalTheory_MixModel_giA_gA_cancel
+import Theorems.hex_dc.hex_7f.Thm_GlobalTheory_MixModel_mt_ofMat
+import Theorems.hex_ff.hex_02.Thm_GlobalTheory_MixModel_mt_one
+import Theorems.hex_b0.hex_59.Thm_GlobalTheory_MixModel_rat_add
+import Theorems.hex_94.hex_98.Thm_GlobalTheory_MixModel_rat_neg
+import Theorems.hex_cb.hex_7b.Thm_GlobalTheory_MixModel_rat_smul
+import Theorems.hex_8d.hex_04.Thm_GlobalTheory_MixModel_rat_sub
+import Theorems.hex_41.hex_af.Thm_GlobalTheory_MixModel_rat_zero
+import Theorems.hex_15.hex_76.Thm_GlobalTheory_Orb_IsTestArchG_mem
+import Theorems.hex_7b.hex_f0.Thm_GlobalTheory_RestrMeas_normHaar_self
+import Theorems.hex_ab.hex_eb.Thm_GlobalTheory_ThFr_Gauss_one_mem
+import Theorems.hex_5b.hex_30.Thm_GlobalTheory_latticeIsogeny_latticePoint
+import Theorems.hex_4d.hex_95.Thm_GlobalTheory_latticePointEquiv_mk
+import Theorems.hex_47.hex_52.Thm_GlobalTheory_lineDerivList_nil
+import Theorems.hex_40.hex_19.Thm_GlobalTheory_lineDerivList_zero
+import Theorems.hex_52.hex_f0.Thm_GlobalTheory_orthogonalQuotientForm_mk
+import Theorems.hex_3e.hex_e3.Thm_GlobalTheory_polyDerivLinear_apply
+import Theorems.hex_95.hex_87.Thm_GlobalTheory_polyDeriv_C
+import Theorems.hex_c7.hex_2e.Thm_GlobalTheory_polyDeriv_monomial
+import Theorems.hex_6e.hex_33.Thm_GlobalTheory_polyDeriv_one
+import Theorems.hex_5a.hex_23.Thm_GlobalTheory_polyDeriv_zero
+import Theorems.hex_ab.hex_26.Thm_GlobalTheory_polyDeriv_zero_fun
+import Theorems.hex_74.hex_6e.Thm_NFOne_sg_val
+import Theorems.hex_4a.hex_de.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_e_cd4c86133218
+import Theorems.hex_23.hex_10.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_f_95382bea84da
+import Theorems.hex_5e.hex_7e.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_k_8a59f7856bba
+import Theorems.hex_cd.hex_a5.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_m_92f5719d2794
+import Theorems.hex_b6.hex_ed.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_n_ddfb24727e1c
+import Theorems.hex_69.hex_0e.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_order_e93fa31b6760
+import Theorems.hex_71.hex_6c.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_r_6b0f69a7b59a
+import Theorems.hex_b7.hex_d0.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537
+import Theorems.hex_e9.hex_ef.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304
+import Theorems.hex_3c.hex_4d.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_vertexCount_b44560ac9584
+import Theorems.hex_a7.hex_79.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_wittIndex_e86ea14fff7c
+import Theorems.hex_7f.hex_a0.Thm_P2M_Formalism_GaloisIrreducibility_BorderedIndexCases_zero_ne_succ__49ef2f236cb8
+import Theorems.hex_f9.hex_85.Thm_P2M_Formalism_L2_Indef_ColData_invZ___f21f866b969d
+import Theorems.hex_31.hex_e5.Thm_P2M_Formalism_L2_NC_HC_inv___db7a40f75b03
+import Theorems.hex_f5.hex_82.Thm_P2M_Formalism_L2_NC_HC_mul___082d14869b16
+import Theorems.hex_c9.hex_1f.Thm_P2M_Formalism_L2_NC_HC_one___541991261b81
+import Theorems.hex_74.hex_4a.Thm_PI_GGMirBoundW_blkM_cc
+import Theorems.hex_d6.hex_25.Thm_PI_GGMirBoundW_blkM_cl
+import Theorems.hex_01.hex_76.Thm_PI_GGMirBoundW_blkM_lc
+import Theorems.hex_85.hex_fd.Thm_PI_GGMirBoundW_blkM_ll
+import Theorems.hex_58.hex_ec.Thm_PI_GGMirBoundW_colM_cc
+import Theorems.hex_ce.hex_c8.Thm_PI_GGMirBoundW_colM_cl
+import Theorems.hex_2e.hex_eb.Thm_PI_GGMirBoundW_colM_lc
+import Theorems.hex_56.hex_4e.Thm_PI_GGMirBoundW_colM_ll
+import Theorems.hex_24.hex_c2.Thm_PI_PolynomialProperness_GN_one_mem
+import Theorems.hex_36.hex_1d.Thm_PI_QnWCellW_cN_val
+import Theorems.hex_a2.hex_81.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_e_e
+import Theorems.hex_a2.hex_66.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_e_es
+import Theorems.hex_61.hex_dd.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_e_l
+import Theorems.hex_8f.hex_2e.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_es_e
+import Theorems.hex_fb.hex_02.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_es_es
+import Theorems.hex_8f.hex_49.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_es_l
+import Theorems.hex_f3.hex_4e.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_l_e
+import Theorems.hex_53.hex_b9.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_l_es
+import Theorems.hex_ed.hex_e4.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_StepA_lift_last
+import Theorems.hex_54.hex_47.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_StepA_lift_mp
+import Theorems.hex_eb.hex_9e.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_StepA_lift_zero_pos
+import Theorems.hex_e4.hex_dd.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_add
+import Theorems.hex_42.hex_b8.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_cc
+import Theorems.hex_fd.hex_07.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_eq_zero
+import Theorems.hex_6f.hex_10.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_intCast
+import Theorems.hex_cb.hex_3e.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_inv
+import Theorems.hex_6c.hex_e1.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_mul
+import Theorems.hex_88.hex_d7.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_natCast
+import Theorems.hex_b2.hex_3f.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_neg
+import Theorems.hex_dd.hex_5b.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_one
+import Theorems.hex_c7.hex_78.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_sub
+import Theorems.hex_1d.hex_5e.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_zero
+import Theorems.hex_dc.hex_0a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_symm
+import Theorems.hex_ae.hex_aa.Thm_ReciprocityTheory_L2DbarEstimates_CkR_ofReal
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+import Theorems.hex_17.hex_5b.Thm_Reformulated_AutPerF_AinfInv_liftFracWitt_algebraMap
+import Theorems.hex_6e.hex_fa.Thm_Reformulated_AutPerF_Ainf_ofWitt_teichmuller
+import Theorems.hex_cd.hex_fd.Thm_Reformulated_AutPerF_Ainf_theta_xi
+import Theorems.hex_a8.hex_6a.Thm_Reformulated_AutPerF_Bcris_logTeich_one
+import Theorems.hex_b8.hex_3c.Thm_Reformulated_AutPerF_BdRPlus_mapEquiv_apply
+import Theorems.hex_ec.hex_21.Thm_Reformulated_AutPerF_BdRPlus_thetaC_wittSection
+import Theorems.hex_c9.hex_36.Thm_Reformulated_AutPerF_BdR_map_algebraMap
+import Theorems.hex_24.hex_3f.Thm_Reformulated_AutPerF_BdR_map_algebraMap_padic
+import Theorems.hex_66.hex_ea.Thm_Reformulated_AutPerF_BdR_map_refl
+import Theorems.hex_54.hex_a7.Thm_Reformulated_AutPerF_Bst_frob_algebraMap
+import Theorems.hex_4b.hex_33.Thm_Reformulated_AutPerF_Bst_frob_algebraMap_padic
+import Theorems.hex_a9.hex_03.Thm_Reformulated_AutPerF_Bst_frob_logFlat
+import Theorems.hex_b9.hex_38.Thm_Reformulated_AutPerF_Bst_map_algebraMap
+import Theorems.hex_b2.hex_9e.Thm_Reformulated_AutPerF_Bst_map_algebraMap_padic
+import Theorems.hex_7c.hex_95.Thm_Reformulated_AutPerF_Bst_map_id
+import Theorems.hex_00.hex_38.Thm_Reformulated_AutPerF_Bst_map_logFlat
+import Theorems.hex_51.hex_36.Thm_Reformulated_AutPerF_Bst_monodromy_algebraMap
+import Theorems.hex_32.hex_c0.Thm_Reformulated_AutPerF_Bst_monodromy_logFlat
+import Theorems.hex_2e.hex_0c.Thm_Reformulated_AutPerF_OCK_coe_ofInteger
+import Theorems.hex_c4.hex_d8.Thm_Reformulated_AutPerF_awayMap_algebraMap
+import Theorems.hex_31.hex_43.Thm_Reformulated_AutPerF_fracWittLift_algebraMap
+import Theorems.hex_b5.hex_a0.Thm_Reformulated_AutPerF_thetaC_padicAlgClToBdRPlus
+import Theorems.hex_55.hex_bd.Thm_UpperTheory_MUQ_mu
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] CCRuleCW.apO_cons
+attribute [local simp] CCRuleCW.apO_nil
+attribute [local simp] Formalism.CyclotomicNorms.residueMatrixData.blockExtend_succ_succ
+attribute [local simp] Formalism.CyclotomicNorms.residueMatrixData.blockExtend_succ_zero
+attribute [local simp] Formalism.CyclotomicNorms.residueMatrixData.blockExtend_zero_succ
+attribute [local simp] Formalism.CyclotomicNorms.residueMatrixData.blockExtend_zero_zero
+attribute [local simp] Formalism.DoubleCosetMeasures.P.Phase.blk_revF
+attribute [local simp] Formalism.DoubleCosetMeasures.P.Phase.revF_revF
+attribute [local simp] Formalism.DoubleCosetMeasures.P.Phase.revF_val
+attribute [local simp] Formalism.FourierDecayAlt.P.A5x5.mv_apply
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.base_vector_first_eq_one
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.base_vector_last_eq_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.base_vector_restriction_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.dual_base_vector_first_eq_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.dual_base_vector_last
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.dual_base_vector_restriction_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.lift_F
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.lift_L
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.lift_res
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x2.coe_phi
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block11_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block11_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block11_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block11_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block12_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block12_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block12_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block12_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block13_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block13_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block13_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block13_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block21_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block21_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block21_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block21_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block22_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block22_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block22_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block22_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block23_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block23_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block23_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block23_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block31_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block31_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block31_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block31_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block32_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block32_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block32_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block32_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block33_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block33_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block33_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block33_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x7.border_cc
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x7.border_cl
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x7.border_lc
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x7.border_ll
+attribute [local simp] Formalism.FourierDecayAlt.P.SignAntidiagonal.pe_val
+attribute [local simp] Formalism.FourierDecayAlt.P.SignAntidiagonal.ps_val
+attribute [local simp] Formalism.FourierDecayAlt.P.StabilizerDisintegration.RE.rearr_apply
+attribute [local simp] Formalism.FrobeniusOrbits.galEquiv_apply
+attribute [local simp] Formalism.GM.FrozenVariableComponents.comb_castSucc
+attribute [local simp] Formalism.GM.FrozenVariableComponents.comb_last
+attribute [local simp] Formalism.GM.FrozenVariableComponents.etaPart_apply
+attribute [local simp] Formalism.GM.FrozenVariableComponents.etaPart_comb
+attribute [local simp] Formalism.GM.FrozenVariableComponents.llPart_apply
+attribute [local simp] Formalism.GM.FrozenVariableComponents.llPart_comb
+attribute [local simp] Formalism.GM.M.FB.evVal_castSucc
+attribute [local simp] Formalism.GM.M.FB.evVal_last
+attribute [local simp] Formalism.GM.M.FB.ext_castSucc
+attribute [local simp] Formalism.GM.M.FB.ext_last
+attribute [local simp] Formalism.GM.M.FB.res_apply
+attribute [local simp] Formalism.GM.M.FB.res_ext
+attribute [local simp] Formalism.GM.M.FB.snoc_deg_castSucc
+attribute [local simp] Formalism.GM.M.FB.snoc_deg_last
+attribute [local simp] Formalism.GM.M.FB.snoc_vec_castSucc
+attribute [local simp] Formalism.GM.M.FB.snoc_vec_last
+attribute [local simp] Formalism.GM.QuotientRingDecomposition.E_apply
+attribute [local simp] Formalism.GM.QuotientRingDecomposition.divQ_apply
+attribute [local simp] Formalism.GaloisCohomology.scalRep_apply
+attribute [local simp] Formalism.GaloisIrreducibility.BorderedIndexCases.bord_succ_succ
+attribute [local simp] Formalism.GaloisIrreducibility.BorderedIndexCases.bord_succ_zero
+attribute [local simp] Formalism.GaloisIrreducibility.BorderedIndexCases.bord_zero_succ
+attribute [local simp] Formalism.GaloisIrreducibility.BorderedIndexCases.bord_zero_zero
+attribute [local simp] Formalism.GradedWeylDivisibility.rowDivL_apply
+attribute [local simp] Formalism.H.dualEquiv_apply
+attribute [local simp] Formalism.HC.Frame.iotaInv_iota
+attribute [local simp] Formalism.HC.Frame.iota_iotaInv
+attribute [local simp] Formalism.HC.HostRaw.jOf_coe
+attribute [local simp] Formalism.L2.G.Cmp.yK_apply
+attribute [local simp] Formalism.L2.Host.Frame.iso_coe
+attribute [local simp] Formalism.L2.Host.algC_coe
+attribute [local simp] Formalism.L2.Host.jOf_coe
+attribute [local simp] Formalism.L2.Host.restr_apply
+attribute [local simp] Formalism.L2.Indef.ColData.invZ_B
+attribute [local simp] Formalism.L2.Indef.ColData.invZ_sE
+attribute [local simp] Formalism.L2.S.locC_Fp
+attribute [local simp] Formalism.L2.S.ptEquiv_apply
+attribute [local simp] Formalism.L2.SG.Pf.UnipB.lvk_f
+attribute [local simp] Formalism.L2.SG.Pf.UnipB.lvk_inl
+attribute [local simp] Formalism.L2.SG.Pf.UnipB.lvk_w
+attribute [local simp] Formalism.MainNotions.G.GLWeightTheory.homRepresentation_apply
+attribute [local simp] Formalism.MainNotions.G.GLWeightTheory.prodRepresentation_apply
+attribute [local simp] Formalism.MainNotions.G.GLWeightTheory.restrictRepresentation_coe
+attribute [local simp] Formalism.MainNotions.G.GLWeightTheory.restricted_operator_coe
+attribute [local simp] Formalism.MainNotions.Gaps.LevGap.diagMap_apply
+attribute [local simp] Formalism.MainNotions.Gaps.LevGap.vecAt_same
+attribute [local simp] Formalism.MainNotions.PlaneGram.divE_apply
+attribute [local simp] Formalism.MainNotions.PlaneGram.letE_apply
+attribute [local simp] Formalism.MainNotions.S.Loc.Pt.cast_blocks
+attribute [local simp] Formalism.NG.epsMap_apply
+attribute [local simp] Formalism.ResultantValuation.LaplaceProof.glue_castAdd
+attribute [local simp] Formalism.ResultantValuation.LaplaceProof.glue_natAdd
+attribute [local simp] Formalism.ResultantValuation.LaplaceProof.shuffle_castAdd
+attribute [local simp] Formalism.ResultantValuation.LaplaceProof.shuffle_natAdd
+attribute [local simp] Formalism.SL.P.SphereChartDerivatives.sn_cast
+attribute [local simp] Formalism.SL.P.SphereChartDerivatives.sn_last
+attribute [local simp] GlobalTheory.AdelicU.embOverOf_val
+attribute [local simp] GlobalTheory.AdelicU.heightGL_one
+attribute [local simp] GlobalTheory.AdelicU.height_one
+attribute [local simp] GlobalTheory.AdelicU.infEmb_tmul
+attribute [local simp] GlobalTheory.AdelicU.restrictedEquiv_apply
+attribute [local simp] GlobalTheory.AutMult.toFin_coe
+attribute [local simp] GlobalTheory.AutMult.toFin_coe_inf
+attribute [local simp] GlobalTheory.AutMult.toInf_coe
+attribute [local simp] GlobalTheory.AutMult.toInf_coe_fin
+attribute [local simp] GlobalTheory.AutMult.toRep_apply
+attribute [local simp] GlobalTheory.CMVal.coe_latticeSub
+attribute [local simp] GlobalTheory.Cont.coeffAt_zero
+attribute [local simp] GlobalTheory.Doubling.flatSec_self
+attribute [local simp] GlobalTheory.Doubling.unitFin_ideleAtInf
+attribute [local simp] GlobalTheory.Doubling.unitFin_ideleAt_self
+attribute [local simp] GlobalTheory.Doubling.unitInf_ideleAt
+attribute [local simp] GlobalTheory.Doubling.unitInf_ideleAtInf_self
+attribute [local simp] GlobalTheory.Doubling.val_aOf
+attribute [local simp] GlobalTheory.Doubling.val_leviOf
+attribute [local simp] GlobalTheory.Idele.adelicMulEquiv_mk
+attribute [local simp] GlobalTheory.IndefiniteRowSideFullHecke.InvariantRadonFibre.fibreIntegral_mk
+attribute [local simp] GlobalTheory.LFun.val_inv
+attribute [local simp] GlobalTheory.LFun.val_mul
+attribute [local simp] GlobalTheory.LFun.val_one
+attribute [local simp] GlobalTheory.LGrp.checkFun_apply
+attribute [local simp] GlobalTheory.LGrp.checkFun_checkFun
+attribute [local simp] GlobalTheory.LGrp.lFactor_singleton
+attribute [local simp] GlobalTheory.LGrp.lFactor_zero
+attribute [local simp] GlobalTheory.LocFlat.CFac.mulLC_apply
+attribute [local simp] GlobalTheory.LocalLattice.hermPairing_apply
+attribute [local simp] GlobalTheory.Mem.Col2.xiDet_one
+attribute [local simp] GlobalTheory.MixModel.adj_add
+attribute [local simp] GlobalTheory.MixModel.adj_adj
+attribute [local simp] GlobalTheory.MixModel.adj_gA
+attribute [local simp] GlobalTheory.MixModel.adj_giA
+attribute [local simp] GlobalTheory.MixModel.adj_mul
+attribute [local simp] GlobalTheory.MixModel.adj_neg
+attribute [local simp] GlobalTheory.MixModel.adj_one
+attribute [local simp] GlobalTheory.MixModel.adj_smul
+attribute [local simp] GlobalTheory.MixModel.adj_sub
+attribute [local simp] GlobalTheory.MixModel.adj_zero
+attribute [local simp] GlobalTheory.MixModel.cA_half
+attribute [local simp] GlobalTheory.MixModel.gA_giA_cancel
+attribute [local simp] GlobalTheory.MixModel.gA_mul_giA
+attribute [local simp] GlobalTheory.MixModel.giA_gA_cancel
+attribute [local simp] GlobalTheory.MixModel.mt_ofMat
+attribute [local simp] GlobalTheory.MixModel.mt_one
+attribute [local simp] GlobalTheory.MixModel.rat_add
+attribute [local simp] GlobalTheory.MixModel.rat_neg
+attribute [local simp] GlobalTheory.MixModel.rat_smul
+attribute [local simp] GlobalTheory.MixModel.rat_sub
+attribute [local simp] GlobalTheory.MixModel.rat_zero
+attribute [local simp] GlobalTheory.RestrMeas.normHaar_self
+attribute [local simp] GlobalTheory.latticeIsogeny_latticePoint
+attribute [local simp] GlobalTheory.latticePointEquiv_mk
+attribute [local simp] GlobalTheory.lineDerivList_nil
+attribute [local simp] GlobalTheory.lineDerivList_zero
+attribute [local simp] GlobalTheory.orthogonalQuotientForm_mk
+attribute [local simp] GlobalTheory.polyDerivLinear_apply
+attribute [local simp] GlobalTheory.polyDeriv_C
+attribute [local simp] GlobalTheory.polyDeriv_monomial
+attribute [local simp] GlobalTheory.polyDeriv_one
+attribute [local simp] GlobalTheory.polyDeriv_zero
+attribute [local simp] GlobalTheory.polyDeriv_zero_fun
+attribute [local simp] NFOne.sg_val
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_e_cd4c86133218
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_f_95382bea84da
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_k_8a59f7856bba
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_m_92f5719d2794
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_n_ddfb24727e1c
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_order_e93fa31b6760
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_r_6b0f69a7b59a
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_vertexCount_b44560ac9584
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_wittIndex_e86ea14fff7c
+attribute [local simp] P2M_Formalism_GaloisIrreducibility_BorderedIndexCases_zero_ne_succ__49ef2f236cb8
+attribute [local simp] P2M_Formalism_L2_Indef_ColData_invZ___f21f866b969d
+attribute [local simp] P2M_Formalism_L2_NC_HC_inv___db7a40f75b03
+attribute [local simp] P2M_Formalism_L2_NC_HC_mul___082d14869b16
+attribute [local simp] P2M_Formalism_L2_NC_HC_one___541991261b81
+attribute [local simp] PI.GGMirBoundW.blkM_cc
+attribute [local simp] PI.GGMirBoundW.blkM_cl
+attribute [local simp] PI.GGMirBoundW.blkM_lc
+attribute [local simp] PI.GGMirBoundW.blkM_ll
+attribute [local simp] PI.GGMirBoundW.colM_cc
+attribute [local simp] PI.GGMirBoundW.colM_cl
+attribute [local simp] PI.GGMirBoundW.colM_lc
+attribute [local simp] PI.GGMirBoundW.colM_ll
+attribute [local simp] PI.QnWCellW.cN_val
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_e_e
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_e_es
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_e_l
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_es_e
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_es_es
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_es_l
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_l_e
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_l_es
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.StepA.lift_last
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.StepA.lift_mp
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.StepA.lift_zero_pos
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_add
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_cc
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_eq_zero
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_intCast
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_inv
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_mul
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_natCast
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_neg
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_one
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_sub
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_zero
+attribute [local simp] Reformulated.AutPerF.Ainf.ofWitt_teichmuller
+attribute [local simp] Reformulated.AutPerF.Ainf.theta_xi
+attribute [local simp] Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bcris.logTeich_one
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BdR.map_refl
+attribute [local simp] Reformulated.AutPerF.BdRPlus.mapEquiv_apply
+attribute [local simp] Reformulated.AutPerF.BdRPlus.thetaC_wittSection
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.frob_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.map_id
+attribute [local simp] Reformulated.AutPerF.Bst.map_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_logFlat
+attribute [local simp] Reformulated.AutPerF.OCK.coe_ofInteger
+attribute [local simp] Reformulated.AutPerF.awayMap_algebraMap
+attribute [local simp] Reformulated.AutPerF.fracWittLift_algebraMap
+attribute [local simp] Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus
+
+
+set_option autoImplicit false
+set_option genSizeOfSpec false
+set_option genInjectivity false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.L2.DIV Formalism.IndefR Formalism.IndefR.Links Formalism.IndefR.Lev Formalism.IndefR.Mult Formalism.IndefR.Datum Formalism.L2.Forms MeasureTheory IsDedekindDomain NumberField Matrix
+open GlobalTheory.MixModel GlobalTheory.MixPer GlobalTheory.Unf GlobalTheory.SeeSaw
+open scoped TensorProduct Classical
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+namespace GlobalTheory.Fam
+variable {D : D7}
+theorem idx_top {j m : ℕ} (h : j + 2 * 0 + 2 = m) : m - 1 = j + 1 := by omega
+set_option maxHeartbeats 1000000 in
+
+structure Geo (D : D7) where
+
+  vol : ∀ j, Vol (Yc D j)
+  volT : Vol D.sp.X'
+
+  x : ∀ j, DefSp (D.sp.X j)
+  vac : ∀ j, WO (D.sp.X j) (D.sp.X (j + 1)) → ℂ
+
+  bes : ∀ j ρ, j + 2 * ρ + 2 = D.R.m → BesAt (Yc D j) (D.sp.X j) ρ
+  jac : ∀ j ρ, j + 2 * ρ + 2 = D.R.m → JacAt (Yc D (j + 1)) (D.sp.X (j + 1)) ρ
+  lnk : ∀ j σ h, Link ((bes j (σ + 1) h).lev (x j).vol) (bes (j + 1 + 1) σ (idx_step h)).L (bes (j + 1 + 1) σ (idx_step h)).ζ
+  vL : ∀ j σ (h : j + 2 * (σ + 1) + 2 = D.R.m), VolM D (bes (j + 1 + 1) σ (idx_step h)).L.rank (D.sp.X (j + 1)).rank
+
+  Lz : HSp D
+  oT : ∀ n, n = D.R.m → OrthDec (D.sp.X n) D.sp.X' Lz
+
+  μf : ∀ j, Measure (GfC (Yc D j))
+  μT : Measure (GfC D.sp.X')
+  ρJ : ∀ j ρ h, Measure ((jacGrp (jac j ρ h).d).subgroupOf (GfC (Yc D (j + 1))))
+  ρB : ∀ j ρ h, Measure ((besGrp (bes j ρ h).d (bes j ρ h).o).subgroupOf (GfC (Yc D j)))
+
+  κ : ℕ → ℝ
+
+  b : ∀ j, GA D (Yc D j)
+  bT : GA D D.sp.X'
+  LT : GlobalTheory.FinPl.Lat D.sp.X'
+section Package
+variable {G : Type} [Group G] [Fintype G] {Pl0 T : Type} {A : FamIn D.what₂.LL G Pl0 T D.R.m} {Ks : Type} [Field Ks] [NumberField Ks]
+  [Algebra Ks D.what₂.LL] (R : RealDat D A Ks) (P : LevelP R.Pg D.R.r ℂ) (u : D.what₂.Word) (g : Geo D)
+@[reducible] def commOf : Comm D where
+  θ := R.θ
+  ψ := R.ψ
+  V := Yc D
+  par := fun j => parB (Ptw D) (min j D.R.m)
+  M := R.MY
+  T := D.sp.X'
+  parT := parB (Ptw D) D.R.m
+  MT := R.MX
+  It := R.ItY
+  ItT := fun _ h => Eq.rec (motive := fun n _ => PolF D D.sp.X'.rank (Yc D n).rank →ₗ[ℂ] SmT R.MX →ₗ[ℂ] SmT (R.MY n)) R.ItX (idx_top h)
+  vol := g.vol
+  volT := g.volT
+  X := D.sp.X
+  x := g.x
+  vac := g.vac
+  bes := g.bes
+  jac := g.jac
+  lnk := g.lnk
+  vL := g.vL
+  Lz := g.Lz
+  oT := g.oT
+  μf := g.μf
+  ρJ := g.ρJ
+  ρB := g.ρB
+  Fr := (D.mem u).C.Y
+@[reducible] def baseOf : Base (commOf R u g) := ⟨R.ΛY, R.βY, g.b, R.ΛX, R.βX, g.bT, g.LT, R.Pg, P⟩
+def datXP (t : T) : LevDat D.host.E ℂ D.sp.X'.rank := datY _ D.R.r D.R.t D.R.m r_le_X R.Pg (R.Q t) P R.chi (R.xiR t) Frm.B
+abbrev CP (t : T) (j : ℕ) : Submodule ℂ (SmT (R.MY j) →ₗ[ℂ] (GA D (Yc D j) → ℂ)) :=
+  MultT R.θ (R.MY j) (levS _ (R.βY j) (R.datYt t j P)) (levChi _ (R.βY j) (R.datYt t j P))
+abbrev CXP (t : T) : Submodule ℂ (SmT R.MX →ₗ[ℂ] (GA D D.sp.X' → ℂ)) :=
+  MultT R.θ R.MX (levS _ R.βX (datXP R P t)) (levChi _ R.βX (datXP R P t))
+def omT (t : T) (j : ℕ) (h : j + 2 * 0 + 2 = D.R.m) : Om (Yc D (j + 1)) D.sp.X' :=
+  Eq.rec (motive := fun n _ => Om (Yc D n) D.sp.X') (R.ωX t) (idx_top h)
+def vacT (j : ℕ) (h : j + 2 * 0 + 2 = D.R.m) : WO (Yc D (j + 1)) D.sp.X' → ℂ :=
+  Eq.rec (motive := fun n _ => WO (Yc D n) D.sp.X' → ℂ) R.vacX (idx_top h)
+def ioXT (t : T) (j : ℕ) (h : j + 2 * 0 + 2 = D.R.m) :
+    LinearMap.range (R.cX.toMap R.prX ∘ₗ (R.HX t).e) →ₗ[ℂ] R.CC t (j + 1) :=
+  Eq.rec (motive := fun n _ => LinearMap.range (R.cX.toMap R.prX ∘ₗ (R.HX t).e) →ₗ[ℂ] R.CC t n) (R.ioX t) (idx_top h)
+def volLev (t : T) (j : ℕ) : ℝ :=
+  if j + 1 < D.R.m then (g.μf (j + 1) {k | k.1 ∈ levS _ (R.βY (j + 1)) (R.datYt t (j + 1) R.triv)}).toReal
+  else (g.μT {k | k.1 ∈ levS _ R.βX (R.datXt t)}).toReal
+def cIOf (t : T) (j : ℕ) : ℂ := (Nat.card P.H : ℂ) * (g.κ (j + 1) : ℂ) * (volLev R g t j : ℂ)
+set_option maxHeartbeats 1000000 in
+
+structure RowCh (t : T) where
+  vP : ∀ j, WO (Yc D j) (Yc D (j + 1)) → ℂ
+  vT : ∀ j, j + 2 * 0 + 2 = D.R.m → WO (Yc D (j + 1)) D.sp.X' → ℂ
+  sBF : ∀ j ρ h, StepBF R.ψ ((commOf R u g).B j ρ h) ((commOf R u g).J j ρ h)
+  sFB : ∀ j σ h, StepFB R.ψ ((commOf R u g).J j (σ + 1) h) ((commOf R u g).B (j + 1 + 1) σ (idx_step h))
+  io : ∀ j, CP R P t (j + 1) →ₗ[ℂ] CP R P t j
+  ioT : ∀ j, j + 2 * 0 + 2 = D.R.m → CXP R P t →ₗ[ℂ] CP R P t (j + 1)
+structure ColCh (C : ColumnChain D.R D.what₂.Tau (D.hcW u)) where
+
+  kom : ∀ j, Om (D.sp.X j) (D.sp.X (j + 1))
+
+  Ch : ℕ → Type
+  [fin : ∀ j, Fintype (Ch j)]
+
+  dd : ∀ j, Ch j → Ch (j + 1) → WO (D.sp.X j) (D.sp.X (j + 1)) →₀ ℂ
+  e : ∀ j, Ch j → GA D (Yc D j) →₀ ℂ
+  eT : ∀ n, n = D.R.m → Ch n → GA D D.sp.X' →₀ ℂ
+
+  Ram : ∀ j, Set (C.cls j → C.Y j → ℂ)
+  S : ∀ j, (C.cls j → C.Y j → ℂ) → (C.cls j → C.Y j → ℂ)
+  rd : ∀ j, Ch j → (C.cls j → C.Y j → ℂ) → (D.mem u).C.Y j → GA D (D.sp.X j) → ℂ
+
+  cV : ℕ → ℂ
+  cK : ℕ → ℂ
+  cP : ℂ
+attribute [instance] ColCh.fin
+@[reducible] def tupOf (t : T) (r : RowCh R P u g t) {C : ColumnChain D.R D.what₂.Tau (D.hcW u)} (k : ColCh u C)
+    (tl : (C.cls D.R.m → C.Y D.R.m → ℂ) → CXP R P t → ℂ) : Tup (commOf R u g) where
+  om := R.ωY t
+  omT := omT R t
+  pt := fun j Q => pureTensorO R.ψ R.θ (Yc D j) (Yc D (j + 1)) (cart (R.MY j)) (cart (R.MY (j + 1))) (onb (R.MY j))
+    (onb (R.MY (j + 1))) (r.vP j) Q
+  ptT := fun j h Q => pureTensorO R.ψ R.θ (Yc D (j + 1)) D.sp.X' (cart (R.MY (j + 1))) (cart R.MX) (onb (R.MY (j + 1)))
+    (onb R.MX) (r.vT j h) Q
+  sBF := r.sBF
+  sFB := r.sFB
+  CC := CP R P t
+  CT := CXP R P t
+  io := r.io
+  ioT := r.ioT
+  kom := k.kom
+  Ch := k.Ch
+  dd := k.dd
+  e := k.e
+  eT := k.eT
+  Col := fun j => C.cls j → C.Y j → ℂ
+  Ram := k.Ram
+  S := k.S
+  K := C.K
+  rd := k.rd
+  tail := fun _ h ψ F => tl (Eq.rec (motive := fun n _ => C.cls n → C.Y n → ℂ) ψ h) F
+  cI := cIOf R P g t
+  cV := k.cV
+  cK := k.cK
+  cP := k.cP
+structure GeoMeas : Prop where
+  μf : ∀ j, (g.μf j).IsHaarMeasure
+  μT : g.μT.IsHaarMeasure
+  ρJ : ∀ j ρ h, (g.ρJ j ρ h).IsHaarMeasure
+  ρB : ∀ j ρ h, (g.ρB j ρ h).IsHaarMeasure
+  κ : ∀ j, 0 < g.κ j
+  vol : ∀ t j, j + 1 < D.R.m → (g.vol (j + 1)).μ = ENNReal.ofReal (g.κ (j + 1) * volLev R g t j) • R.νY t (j + 1)
+  volT : ∀ t, g.volT.μ = ENNReal.ofReal (g.κ D.R.m * volLev R g t (D.R.m - 1)) • R.νX t
+variable {R P u g}
+structure RowCh.Is {t : T} (r : RowCh R P u g t) : Prop where
+  vP : ∀ j, j + 1 < D.R.m → IsStepVecOf R.ψ R.θ (Yc D j) (Yc D (j + 1)) (cart (R.MY j)) (cart (R.MY (j + 1))) (R.ΛY j)
+    (R.ΛY (j + 1)) (R.βY j) (R.βY (j + 1)) (R.datYt t j P) (R.chi (j + 1)) (R.Q t) (R.xiR t) (R.vac j) (r.vP j)
+  vT : ∀ j h, IsStepVecOf R.ψ R.θ (Yc D (j + 1)) D.sp.X' (cart (R.MY (j + 1))) (cart R.MX) (R.ΛY (j + 1)) R.ΛX
+    (R.βY (j + 1)) R.βX (R.datYt t (j + 1) P) (R.chi D.R.m) (R.Q t) (R.xiR t) (vacT R j h) (r.vT j h)
+  sBF : ∀ j ρ h, (r.sBF j ρ h).om = R.ωY t j ∧ (r.sBF j ρ h).vW = g.vol (j + 1) ∧
+    (r.sBF j ρ h).χV = R.toLevCh.mu t (j + 1) * R.eta⁻¹ ∧ (r.sBF j ρ h).χW = R.toLevCh.mu t (j + 1)
+  sFB : ∀ j σ h, (r.sFB j σ h).om = R.ωY t (j + 1) ∧ (r.sFB j σ h).vW = g.vol (j + 1 + 1) ∧
+    (r.sFB j σ h).χV = R.toLevCh.mu t (j + 1 + 1) ∧ (r.sFB j σ h).χW = R.toLevCh.mu t (j + 1 + 1) * R.eta⁻¹
+  io : ∀ j, j + 1 < D.R.m → ∀ F : CP R P t (j + 1), ∃ h : F.1 ∈ R.CC t (j + 1), (r.io j F).1 = (R.ioY t j ⟨F.1, h⟩).1
+  ioT : ∀ j h (F : CXP R P t), ∃ h' : F.1 ∈ LinearMap.range (R.cX.toMap R.prX ∘ₗ (R.HX t).e),
+    (r.ioT j h F).1 = (ioXT R t j h ⟨F.1, h'⟩).1
+def RowCh.Same {t t' : T} (r : RowCh R P u g t) (r' : RowCh R P u g t') : Prop :=
+  (∀ j ρ h, (r.sBF j ρ h).vS = (r'.sBF j ρ h).vS ∧ (r.sBF j ρ h).vT = (r'.sBF j ρ h).vT ∧ (r.sBF j ρ h).vU = (r'.sBF j ρ h).vU) ∧
+    ∀ j σ h, (r.sFB j σ h).vS = (r'.sFB j σ h).vS ∧ (r.sFB j σ h).vT = (r'.sFB j σ h).vT ∧ (r.sFB j σ h).vU = (r'.sFB j σ h).vU
+end Package
+section Read
+variable {u : D.what₂.Word} {C : ColumnChain D.R D.what₂.Tau (D.hcW u)} {A : ColumnsAtT D.R C} {Pm : PeriodMap D.R C}
+  {M : MemberForms D.what₂.LL D.what₂.embLL D.what₂.places D.what₂.Tau (D.hcW u) C A Pm} {bad : Set (HeightOneSpectrum (𝓞 D.host.F))}
+  (K : ClassesAtPrimes M bad)
+def LevG (x : GA D D.sp.X') (J : Set (GA D D.sp.X')) (χ : GA D D.sp.X' → ℂ) : Prop :=
+  (∀ h, x⁻¹ * h * x ∈ J ↔ ∃ κ : K.lev.U, GlobalTheory.Core.Rk.Top.HasMat h κ.1) ∧
+    ∀ h (κ : K.lev.U), GlobalTheory.Core.Rk.Top.HasMat h κ.1 → χ (x⁻¹ * h * x) = star ((K.lev.chi κ : ℂˣ) : ℂ)
+def ReadsG {S : D.what₂.Tau → SPar} {MX : DSModel D.sp.X' S} (eW : Pm.Wrow ≃ₗ[ℂ] (M.clsP → FrP D → ℂ))
+    (j : SmT MX →ₗ[ℂ] (FrP D → ℂ)) (x : GA D D.sp.X') (G : Pm.Mt) (f : SmT MX →ₗ[ℂ] (GA D D.sp.X' → ℂ)) : Prop :=
+  ∀ (c : M.clsP) (v : SmT MX) (h : GA D D.sp.X'), GlobalTheory.Core.Rk.Top.HasMat h (K.y c).1 →
+    f v (h * x) = (Nat.card (M.stabilizer₂ c) : ℂ) * Pm.period (eW.symm (Pi.single c (j v))) G
+theorem LevG.one_mem {x : GA D D.sp.X'} {J : Set (GA D D.sp.X')} {χ : GA D D.sp.X' → ℂ} (h : LevG K x J χ) : 1 ∈ J ∧ χ 1 = 1 := by
+  have h1 : GlobalTheory.Core.Rk.Top.HasMat (1 : GA D D.sp.X') (1 : K.lev.U).1 := by
+    refine ⟨Subgroup.one_mem _, fun i j => ?_⟩
+    simp [Matrix.one_apply]
+  have e : x⁻¹ * 1 * x = 1 := by group
+  refine ⟨e ▸ (h.1 1).2 ⟨1, h1⟩, ?_⟩
+  have := h.2 1 1 h1
+  rw [e] at this
+  simpa using this
+example (x : GA D D.sp.X') (χ : GA D D.sp.X' → ℂ) : ¬ LevG K x ∅ χ := fun h => (h.one_mem K).1
+end Read
+section Real
+open GlobalTheory.MiS
+variable {L : SizeData₂ D} {hT : GatTies D} {Gi : Formalism.MainNotions.G.Inst D L} {Gl : Formalism.MainNotions.G.LatInst D} {Kc : Formalism.MainNotions.G.Consts}
+  {Yd : DivX D} {cX : ExtraC} {ex : Extra D L hT Gi Gl Kc Yd cX} (W : RealPack ex)
+abbrev pk := W.Q.Rl.toRealDat
+abbrev lvP : LevelP (pk W).Pg D.R.r ℂ := (pk W).levR W.Q.F.lv2 true
+def LevAt (u : D.what₂.Word) (μ : D.what₂.Tup) (x : GA D D.sp.X') (J : Set (GA D D.sp.X')) (χ : GA D D.sp.X' → ℂ) : Prop :=
+  (μ = D.what₂.mu0 → LevG (W.R.T.cols.forms u).clsP.toG x J χ) ∧ ∀ h : μ ≠ D.what₂.mu0, LevG (W.R.T.tw.pt.cls u μ h) x J χ
+def Reads (u : D.what₂.Word) (j : SmT (pk W).MX →ₗ[ℂ] (FrP D → ℂ)) (x : GA D D.sp.X') (μ : D.what₂.Tup) (G : D.what₂.Amb μ)
+    (f : SmT (pk W).MX →ₗ[ℂ] (GA D D.sp.X' → ℂ)) : Prop :=
+  (∀ h : μ = D.what₂.mu0, ReadsG (W.R.T.cols.forms u).clsP.toG (W.R.T.cols.forms u).valP.eW j x
+    ((D.eMt u).symm (Eq.rec (motive := fun ν _ => D.what₂.Amb ν) G h)) f) ∧
+  ∀ h : μ ≠ D.what₂.mu0, ReadsG (W.R.T.tw.pt.cls u μ h) (W.R.T.tw.pt.val u μ h).eW j x ((D.eMtTw u μ).symm G) f
+def topOf (t : W.P.T) (F : Fin ((W.Q.F.fc (cxW W).zs).Df1.nV t) → D.what₂.LL) : SmT (pk W).MX →ₗ[ℂ] (GA D D.sp.X' → ℂ) :=
+  (pk W).cX.toMap (pk W).prX (((pk W).HX t).e ((pk W).jX t (W.Q.F.eV (cxW W).zs t F)))
+def TopReadAt (u : D.what₂.Word) (j : SmT (pk W).MX →ₗ[ℂ] (FrP D → ℂ)) (x : GA D D.sp.X') : Prop :=
+  GlobalTheory.Core.Rk.Top.IsJ u (pk W).MX j ∧ x ∈ GfC D.sp.X' ∧ ∀ t : W.P.T,
+    LevAt W u (W.P.I.tup t) x (levS _ (pk W).βX (datXP (pk W) (lvP W) t)) (levChi _ (pk W).βX (datXP (pk W) (lvP W) t)) ∧
+    ∀ (F : Fin ((W.P.A3.side3 W.P.Ps W.P.ψs W.P.Zs).nV t) → D.what₂.LL) (F' : Fin ((W.Q.F.fc (cxW W).zs).Df1.nV t) → D.what₂.LL),
+      HEq F F' → Reads W u j x (W.P.I.tup t) (W.P.I.jA t ((rV0 D W.P.A3.A W.P.Ps W.P.ψs t).mulVec F)) (topOf W t F')
+def TopRead : Prop := ∃ x, ∀ u, ∃ j, TopReadAt W u j x
+def tailOf (u : D.what₂.Word) (j : SmT (pk W).MX →ₗ[ℂ] (FrP D → ℂ)) (x : GA D D.sp.X') (μ : D.what₂.Tup)
+    (ψ : (D.chTw u μ).cls D.R.m → (D.chTw u μ).Y D.R.m → ℂ) (f : SmT (pk W).MX →ₗ[ℂ] (GA D D.sp.X' → ℂ)) : ℂ :=
+  if h : ∃ G, Reads W u j x μ G f then
+    if h0 : μ = D.what₂.mu0 then
+      (D.mem u).P.Ptil (Eq.rec (motive := fun C _ => C.cls D.R.m → C.Y D.R.m → ℂ)
+        (Eq.rec (motive := fun ν _ => (D.chTw u ν).cls D.R.m → (D.chTw u ν).Y D.R.m → ℂ) ψ h0) (D.memberColumns_twistedChain_base u))
+        ((D.eMt u).symm (Eq.rec (motive := fun ν _ => D.what₂.Amb ν) h.choose h0))
+    else (D.PTw u μ).Ptil ψ ((D.eMtTw u μ).symm h.choose)
+  else 0
+structure FamCh (u : D.what₂.Word) where
+  g : Geo D
+  j : SmT (pk W).MX →ₗ[ℂ] (FrP D → ℂ)
+  row : ∀ t, RowCh (pk W) (lvP W) u g t
+  col : ∀ t : W.P.T, ColCh u (D.chTw u (W.P.I.tup t))
+variable {W} {u : D.what₂.Word} (f : FamCh W u)
+abbrev FamCh.c : Comm D := commOf (pk W) u f.g
+abbrev FamCh.B : Base f.c := baseOf (pk W) (lvP W) u f.g
+abbrev FamCh.t (t : W.P.T) : Tup f.c :=
+  tupOf (pk W) (lvP W) u f.g t (f.row t) (f.col t) fun ψ F => tailOf W u f.j f.g.bT (W.P.I.tup t) ψ F.1
+def badPrime (W : RealPack ex) (_u : D.what₂.Word) (t : W.P.T) (p : ℕ) : Prop :=
+  ∃ PP ∈ (pk W).Q t, ((p : ℕ) : 𝓞 D.host.E) ∈ PP.asIdeal
+example (W : RealPack ex) (t : W.P.T) :
+    (W.P.A3.side3 W.P.Ps W.P.ψs W.P.Zs).nV t = (W.Q.F.fc (cxW W).zs).Df1.nV t := rfl
+end Real
+end GlobalTheory.Fam
+end
+
+

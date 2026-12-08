@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6f.Thm_GlobalTheory_PlaceSupp_equivFinsuppOfBasisRight_rTensor
 -- name    : GlobalTheory.PlaceSupp.equivFinsuppOfBasisRight_rTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:08:22.39742+00:00
 -- url     : https://prove2.me/theorems/f06ffdf4-86bb-52c8-a18e-7dd60a91b552

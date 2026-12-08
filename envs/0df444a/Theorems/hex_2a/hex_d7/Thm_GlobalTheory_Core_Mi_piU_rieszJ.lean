@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d7.Thm_GlobalTheory_Core_Mi_piU_rieszJ
 -- name    : GlobalTheory.Core.Mi.piU_rieszJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:09:21.851768+00:00
 -- url     : https://prove2.me/theorems/2ad742f3-0897-55af-b85b-47186535a9a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_86.Thm_GlobalTheory_LocFrame_isHermitianAuxiliaryVectorSystem_besselVectors
 -- name    : GlobalTheory.LocFrame.isHermitianAuxiliaryVectorSystem_besselVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:52:27.810872+00:00
 -- url     : https://prove2.me/theorems/4786f9d3-0f60-5511-8a76-abe1db1c018a

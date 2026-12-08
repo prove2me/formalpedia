@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_41.Thm_UpperTheory_Lit_Rallis_ThetaDens_WeilCompact_word_om_le
 -- name    : UpperTheory.Lit.Rallis.ThetaDens.WeilCompact.word_om_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:49:53.16958+00:00
 -- url     : https://prove2.me/theorems/ad410fdc-4d2a-55a7-9f2c-b4746472fbfc

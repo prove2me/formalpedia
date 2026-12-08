@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_93.Thm_GlobalTheory_T_pairedThetaKernel_continuous_and_rationally_invariant
 -- name    : GlobalTheory.T.pairedThetaKernel_continuous_and_rationally_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:01:27.390123+00:00
 -- url     : https://prove2.me/theorems/ae93cac7-cfe5-5411-a290-68de8626cee2

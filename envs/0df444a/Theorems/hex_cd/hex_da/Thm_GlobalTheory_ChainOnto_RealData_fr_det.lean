@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_da.Thm_GlobalTheory_ChainOnto_RealData_fr_det
 -- name    : GlobalTheory.ChainOnto.RealData.fr_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:31:26.533657+00:00
 -- url     : https://prove2.me/theorems/cddab876-4f2f-5cc8-a7ec-16dafda1306c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_29.Thm_GlobalTheory_FrameCont_continuous_gl
 -- name    : GlobalTheory.FrameCont.continuous_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:06:41.478437+00:00
 -- url     : https://prove2.me/theorems/09297248-a896-5a14-9618-50f2a257786e

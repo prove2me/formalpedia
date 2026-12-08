@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2e.Thm_GlobalTheory_HtWittLow_size_det_le
 -- name    : GlobalTheory.HtWittLow.size_det_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:01:19.619039+00:00
 -- url     : https://prove2.me/theorems/b72ef277-7a5d-5b12-bf57-7747b05ff38c

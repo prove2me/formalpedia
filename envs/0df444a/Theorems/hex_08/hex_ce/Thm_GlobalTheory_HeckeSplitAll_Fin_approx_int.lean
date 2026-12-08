@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ce.Thm_GlobalTheory_HeckeSplitAll_Fin_approx_int
 -- name    : GlobalTheory.HeckeSplitAll.Fin.approx_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:14:44.583877+00:00
 -- url     : https://prove2.me/theorems/08cec6e9-ab58-5117-9c3d-4c1c9d9f8416

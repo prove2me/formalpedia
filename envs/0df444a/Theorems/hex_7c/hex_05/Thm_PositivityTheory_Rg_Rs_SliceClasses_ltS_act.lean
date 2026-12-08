@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_05.Thm_PositivityTheory_Rg_Rs_SliceClasses_ltS_act
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.ltS_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:46:18.482056+00:00
 -- url     : https://prove2.me/theorems/7c05bced-3080-5a3d-a9a6-b1ceca846072

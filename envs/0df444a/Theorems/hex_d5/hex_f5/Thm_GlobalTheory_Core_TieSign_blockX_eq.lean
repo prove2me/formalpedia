@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f5.Thm_GlobalTheory_Core_TieSign_blockX_eq
 -- name    : GlobalTheory.Core.TieSign.blockX_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:29:28.343919+00:00
 -- url     : https://prove2.me/theorems/d5f598c3-3386-59fe-87c8-779a5d6497bf

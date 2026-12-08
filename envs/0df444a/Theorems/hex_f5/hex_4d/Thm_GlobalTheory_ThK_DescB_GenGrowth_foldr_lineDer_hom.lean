@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_4d.Thm_GlobalTheory_ThK_DescB_GenGrowth_foldr_lineDer_hom
 -- name    : GlobalTheory.ThK.DescB.GenGrowth.foldr_lineDer_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:31:54.523052+00:00
 -- url     : https://prove2.me/theorems/f54df40a-aa11-5c88-bce1-90962343df87

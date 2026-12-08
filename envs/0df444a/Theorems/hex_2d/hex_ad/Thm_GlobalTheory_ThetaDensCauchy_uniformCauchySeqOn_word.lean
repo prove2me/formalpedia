@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_ad.Thm_GlobalTheory_ThetaDensCauchy_uniformCauchySeqOn_word
 -- name    : GlobalTheory.ThetaDensCauchy.uniformCauchySeqOn_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:28:11.045462+00:00
 -- url     : https://prove2.me/theorems/2dad19ef-7276-5ce3-9eca-c8fa6bf73281

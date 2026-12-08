@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_90.Thm_P2M_GlobalTheory_LocMod_TransLaw_infPart___ce9f0871a7e5
 -- name    : P2M_GlobalTheory_LocMod_TransLaw_infPart___ce9f0871a7e5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:56:13.113889+00:00
 -- url     : https://prove2.me/theorems/b7902546-b63e-52b0-a02b-c36ecda31ee2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c6.Thm_GlobalTheory_SfinHaar_disint_finPart
 -- name    : GlobalTheory.SfinHaar.disint_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:05:49.42338+00:00
 -- url     : https://prove2.me/theorems/45c603e7-6524-5bca-99e9-e695980e844d

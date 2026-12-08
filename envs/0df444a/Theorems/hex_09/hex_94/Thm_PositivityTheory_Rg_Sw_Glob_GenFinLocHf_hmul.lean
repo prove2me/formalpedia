@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_94.Thm_PositivityTheory_Rg_Sw_Glob_GenFinLocHf_hmul
 -- name    : PositivityTheory.Rg.Sw.Glob.GenFinLocHf.hmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:06:59.989213+00:00
 -- url     : https://prove2.me/theorems/09948f6b-d582-5a90-952f-8471d72aae63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5f.Thm_GlobalTheory_FrameCont_continuous_mt
 -- name    : GlobalTheory.FrameCont.continuous_mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:06:41.609541+00:00
 -- url     : https://prove2.me/theorems/e45f759c-2706-55d7-ba29-a84920440cec

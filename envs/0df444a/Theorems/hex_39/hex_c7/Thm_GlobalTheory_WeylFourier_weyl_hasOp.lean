@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_c7.Thm_GlobalTheory_WeylFourier_weyl_hasOp
 -- name    : GlobalTheory.WeylFourier.weyl_hasOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:54:51.484071+00:00
 -- url     : https://prove2.me/theorems/39c75351-69c5-5716-8d03-4cc3a051961f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ce.Thm_PositivityTheory_CW_lift_of_steps
 -- name    : PositivityTheory.CW.lift_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:19:47.757411+00:00
 -- url     : https://prove2.me/theorems/5dce0d98-4467-5e21-bcdc-af1ffd88d045

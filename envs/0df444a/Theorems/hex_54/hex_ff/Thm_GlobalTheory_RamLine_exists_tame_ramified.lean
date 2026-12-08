@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ff.Thm_GlobalTheory_RamLine_exists_tame_ramified
 -- name    : GlobalTheory.RamLine.exists_tame_ramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:00:21.103774+00:00
 -- url     : https://prove2.me/theorems/54ff6303-93ec-59f7-8d4d-d5c3d42bed4d

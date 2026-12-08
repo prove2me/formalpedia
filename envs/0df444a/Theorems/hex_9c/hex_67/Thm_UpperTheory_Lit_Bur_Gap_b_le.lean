@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_67.Thm_UpperTheory_Lit_Bur_Gap_b_le
 -- name    : UpperTheory.Lit.Bur.Gap.b_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:38:13.839543+00:00
 -- url     : https://prove2.me/theorems/9c67a791-b1e4-5554-973d-59c84a46214b

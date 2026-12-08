@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a3.Thm_P2M_GlobalTheory_LocMod_TransLaw_map___mul_rat_98b3120a3a3b
 -- name    : P2M_GlobalTheory_LocMod_TransLaw_map___mul_rat_98b3120a3a3b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:54:36.622472+00:00
 -- url     : https://prove2.me/theorems/6aa3a26a-b027-5f5e-99bc-325cbe68b7a9

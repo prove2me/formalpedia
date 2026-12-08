@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_4d.Thm_GlobalTheory_UnitTransl_modChar_eq_one_of_sq
 -- name    : GlobalTheory.UnitTransl.modChar_eq_one_of_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:08:56.96859+00:00
 -- url     : https://prove2.me/theorems/674d2888-a006-50ca-9bb7-32fcf391977c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a2.Thm_GlobalTheory_T_thetaRestriction_invariant_rationalLeviGL
 -- name    : GlobalTheory.T.thetaRestriction_invariant_rationalLeviGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:40:32.395597+00:00
 -- url     : https://prove2.me/theorems/58a27714-4e05-54e8-a98b-9a5f5b431c28

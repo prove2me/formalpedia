@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f4.Thm_GlobalTheory_tGnorm
 -- name    : GlobalTheory.tGnorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:05:43.066757+00:00
 -- url     : https://prove2.me/theorems/09f4c00b-5af5-5856-a1ab-c78ecd5c5a8d

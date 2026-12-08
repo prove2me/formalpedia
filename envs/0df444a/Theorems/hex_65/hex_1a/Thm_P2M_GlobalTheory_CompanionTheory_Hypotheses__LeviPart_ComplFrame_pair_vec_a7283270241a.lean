@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_1a.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_ComplFrame_pair_vec_a7283270241a
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_ComplFrame_pair_vec_a7283270241a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:12:12.717839+00:00
 -- url     : https://prove2.me/theorems/651ac615-6ae2-58c4-90b6-a6faf1a1f4eb

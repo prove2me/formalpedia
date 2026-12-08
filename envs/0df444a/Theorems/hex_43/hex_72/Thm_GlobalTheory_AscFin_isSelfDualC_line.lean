@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_72.Thm_GlobalTheory_AscFin_isSelfDualC_line
 -- name    : GlobalTheory.AscFin.isSelfDualC_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:00:52.482286+00:00
 -- url     : https://prove2.me/theorems/437270e7-78ef-5397-bafe-dce77f6a3351

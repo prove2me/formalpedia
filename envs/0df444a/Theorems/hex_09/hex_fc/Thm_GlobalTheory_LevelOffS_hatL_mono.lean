@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_fc.Thm_GlobalTheory_LevelOffS_hatL_mono
 -- name    : GlobalTheory.LevelOffS.hatL_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:59:04.286814+00:00
 -- url     : https://prove2.me/theorems/09fc4d6d-a8b9-5428-98b1-c6f637cc0033

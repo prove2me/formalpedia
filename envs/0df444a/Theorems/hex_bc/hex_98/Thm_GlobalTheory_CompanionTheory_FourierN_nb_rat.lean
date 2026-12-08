@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_98.Thm_GlobalTheory_CompanionTheory_FourierN_nb_rat
 -- name    : GlobalTheory.CompanionTheory.FourierN.nb_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:23:42.520285+00:00
 -- url     : https://prove2.me/theorems/bc98e96e-2d39-5ab1-b525-65d11f6c7354

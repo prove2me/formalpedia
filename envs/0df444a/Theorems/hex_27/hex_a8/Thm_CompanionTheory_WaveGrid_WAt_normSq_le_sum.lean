@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a8.Thm_CompanionTheory_WaveGrid_WAt_normSq_le_sum
 -- name    : CompanionTheory.WaveGrid.WAt.normSq_le_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:32:54.215789+00:00
 -- url     : https://prove2.me/theorems/27a8623d-f8e1-5f15-a92c-48dc9dce50fa

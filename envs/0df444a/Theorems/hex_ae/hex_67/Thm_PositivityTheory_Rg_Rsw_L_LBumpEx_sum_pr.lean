@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_67.Thm_PositivityTheory_Rg_Rsw_L_LBumpEx_sum_pr
 -- name    : PositivityTheory.Rg.Rsw.L.LBumpEx.sum_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:36:52.336397+00:00
 -- url     : https://prove2.me/theorems/ae677d73-64f1-5a0b-86e9-0bb5c308f7cc

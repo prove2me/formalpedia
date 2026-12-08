@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_32.Thm_Formalism_L2_Col_frSub_apply
 -- name    : Formalism.L2.Col.frSub_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:11:06.272419+00:00
 -- url     : https://prove2.me/theorems/cc32735d-e3fa-5c3c-8ff3-532b6c42ada7

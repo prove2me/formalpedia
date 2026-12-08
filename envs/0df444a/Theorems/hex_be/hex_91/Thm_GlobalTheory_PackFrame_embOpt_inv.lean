@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_91.Thm_GlobalTheory_PackFrame_embOpt_inv
 -- name    : GlobalTheory.PackFrame.embOpt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:46:47.975799+00:00
 -- url     : https://prove2.me/theorems/be9162aa-fe97-54d2-a78b-a83928928674

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_05.Thm_GlobalTheory_CompanionTheory_WSum_trace_incA_algebraMap_mul
 -- name    : GlobalTheory.CompanionTheory.WSum.trace_incA_algebraMap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:19:08.061525+00:00
 -- url     : https://prove2.me/theorems/4705eca2-cd42-535f-89b4-cdda27fe4cb3

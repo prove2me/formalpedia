@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_83.Thm_GlobalTheory_CompanionTheory_HermPoisson_exists_chi_ne
 -- name    : GlobalTheory.CompanionTheory.HermPoisson.exists_chi_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:48:17.073698+00:00
 -- url     : https://prove2.me/theorems/30835250-1fa0-5d58-9170-7dbe5db11b2e

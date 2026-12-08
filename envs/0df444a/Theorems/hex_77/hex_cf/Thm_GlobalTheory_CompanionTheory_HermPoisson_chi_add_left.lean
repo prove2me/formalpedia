@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_cf.Thm_GlobalTheory_CompanionTheory_HermPoisson_chi_add_left
 -- name    : GlobalTheory.CompanionTheory.HermPoisson.chi_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:50:11.565596+00:00
 -- url     : https://prove2.me/theorems/77cf838d-649b-5b34-8afb-93b4ea779bbc

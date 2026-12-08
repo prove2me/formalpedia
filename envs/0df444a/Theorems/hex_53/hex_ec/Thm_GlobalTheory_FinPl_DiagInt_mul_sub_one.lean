@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ec.Thm_GlobalTheory_FinPl_DiagInt_mul_sub_one
 -- name    : GlobalTheory.FinPl.DiagInt.mul_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:19:00.075485+00:00
 -- url     : https://prove2.me/theorems/53ecf18d-ec32-53d8-8875-9764e68ec5d5

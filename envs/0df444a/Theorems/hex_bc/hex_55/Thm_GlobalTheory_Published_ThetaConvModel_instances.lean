@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_55.Thm_GlobalTheory_Published_ThetaConvModel_instances
 -- name    : GlobalTheory.Published.ThetaConvModel.instances
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:31:43.451747+00:00
 -- url     : https://prove2.me/theorems/bc55bacf-7fa4-5a47-b4b7-e6a8c1bcb765

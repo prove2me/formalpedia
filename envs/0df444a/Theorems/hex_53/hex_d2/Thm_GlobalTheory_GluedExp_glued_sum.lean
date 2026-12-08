@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d2.Thm_GlobalTheory_GluedExp_glued_sum
 -- name    : GlobalTheory.GluedExp.glued_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:08:01.574669+00:00
 -- url     : https://prove2.me/theorems/53d23843-7d5f-589c-a773-d62a4b40c096

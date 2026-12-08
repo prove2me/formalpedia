@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_2f.Thm_P2M_GlobalTheory_SliceModel___eq_90525a3c5a97
 -- name    : P2M_GlobalTheory_SliceModel___eq_90525a3c5a97
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:26:42.104475+00:00
 -- url     : https://prove2.me/theorems/ee2f5d8a-92bc-5ae3-a917-14708300da27

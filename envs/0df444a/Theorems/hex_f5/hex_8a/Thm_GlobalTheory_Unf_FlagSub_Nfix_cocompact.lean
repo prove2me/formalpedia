@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8a.Thm_GlobalTheory_Unf_FlagSub_Nfix_cocompact
 -- name    : GlobalTheory.Unf.FlagSub.Nfix_cocompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:09:28.243835+00:00
 -- url     : https://prove2.me/theorems/f58a6894-fc1d-51e2-8606-a11b9fecce4d

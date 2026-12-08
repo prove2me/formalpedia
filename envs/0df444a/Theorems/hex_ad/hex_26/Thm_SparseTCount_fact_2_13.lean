@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_26.Thm_SparseTCount_fact_2_13
 -- name    : SparseTCount.fact_2_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:28:56.165942+00:00
 -- url     : https://prove2.me/theorems/ad26de2a-98a0-5834-8535-37e191c97bf3

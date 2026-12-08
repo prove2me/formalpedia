@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8a.Thm_GlobalTheory_OneCosetBF_idAt_le_idOff
 -- name    : GlobalTheory.OneCosetBF.idAt_le_idOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:58:21.767722+00:00
 -- url     : https://prove2.me/theorems/2a8a84ff-2492-55ce-8573-136edabb94bb

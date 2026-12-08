@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_6a.Thm_GlobalTheory_T_zeta_integral_eisenstein_residue
 -- name    : GlobalTheory.T.zeta_integral_eisenstein_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:45:43.218997+00:00
 -- url     : https://prove2.me/theorems/b86a7a2a-39d4-526d-b662-b5f606cfe46a

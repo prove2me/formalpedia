@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b6.Thm_P2M_GlobalTheory_AscFinInhab_upSum_add__9feed4fa874c
 -- name    : P2M_GlobalTheory_AscFinInhab_upSum_add__9feed4fa874c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:01:17.560521+00:00
 -- url     : https://prove2.me/theorems/b6b6200b-d0e6-5dc1-8060-9dd7e4223031

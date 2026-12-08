@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d6.Thm_GlobalTheory_SWLagTerms_LagrangianFrames_ker_trivial
 -- name    : GlobalTheory.SWLagTerms.LagrangianFrames.ker_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:09:27.66428+00:00
 -- url     : https://prove2.me/theorems/50d63144-b819-529a-8695-d07602643765

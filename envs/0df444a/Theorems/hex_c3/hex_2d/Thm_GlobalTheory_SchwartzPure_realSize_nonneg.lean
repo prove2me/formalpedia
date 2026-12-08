@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_2d.Thm_GlobalTheory_SchwartzPure_realSize_nonneg
 -- name    : GlobalTheory.SchwartzPure.realSize_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:04:14.836773+00:00
 -- url     : https://prove2.me/theorems/c32d9d08-0dbb-5d75-9b91-3de3e7f4918b

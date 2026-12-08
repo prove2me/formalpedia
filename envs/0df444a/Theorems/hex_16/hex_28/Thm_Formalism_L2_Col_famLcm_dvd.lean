@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_28.Thm_Formalism_L2_Col_famLcm_dvd
 -- name    : Formalism.L2.Col.famLcm_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:11:26.402494+00:00
 -- url     : https://prove2.me/theorems/16282860-1f88-53ca-8fb5-fe7b731c71a7

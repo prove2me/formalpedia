@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_31.Thm_GlobalTheory_KapVac_lnk_tau_ne
 -- name    : GlobalTheory.KapVac.lnk_tau_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:58:58.618269+00:00
 -- url     : https://prove2.me/theorems/71316b9d-c8be-589c-90a4-ef04c66b9a18

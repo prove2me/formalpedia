@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_8e.Thm_GlobalTheory_CompanionTheory_CutOff_FinFT_box_fourier_main
 -- name    : GlobalTheory.CompanionTheory.CutOff.FinFT.box_fourier_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:17:04.24786+00:00
 -- url     : https://prove2.me/theorems/de8e6fc7-1925-56e9-ab84-1ec311c6f94e

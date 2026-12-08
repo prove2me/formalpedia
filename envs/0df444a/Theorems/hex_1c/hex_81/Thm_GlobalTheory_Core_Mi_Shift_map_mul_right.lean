@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_81.Thm_GlobalTheory_Core_Mi_Shift_map_mul_right
 -- name    : GlobalTheory.Core.Mi.Shift.map_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:24:50.059784+00:00
 -- url     : https://prove2.me/theorems/1c810f21-5bfe-52bd-a909-b737b938c229

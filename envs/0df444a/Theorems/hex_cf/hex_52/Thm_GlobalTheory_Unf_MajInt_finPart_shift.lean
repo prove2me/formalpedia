@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_52.Thm_GlobalTheory_Unf_MajInt_finPart_shift
 -- name    : GlobalTheory.Unf.MajInt.finPart_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:04:37.336331+00:00
 -- url     : https://prove2.me/theorems/cf5228bc-da01-5d7c-b51e-85a0fb0a4bfe

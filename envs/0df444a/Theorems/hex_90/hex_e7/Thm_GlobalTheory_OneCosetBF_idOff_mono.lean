@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e7.Thm_GlobalTheory_OneCosetBF_idOff_mono
 -- name    : GlobalTheory.OneCosetBF.idOff_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:00:24.430259+00:00
 -- url     : https://prove2.me/theorems/90e72405-a787-5d77-bd0c-f1dd9744871d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_df.Thm_GlobalTheory_Unf_FlagSub_radX_cocompact
 -- name    : GlobalTheory.Unf.FlagSub.radX_cocompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:09:45.840314+00:00
 -- url     : https://prove2.me/theorems/92df6f0a-771c-59d0-a86b-a3d364869fe9

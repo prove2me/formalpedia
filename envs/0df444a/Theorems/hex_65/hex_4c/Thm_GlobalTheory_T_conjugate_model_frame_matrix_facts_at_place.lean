@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_4c.Thm_GlobalTheory_T_conjugate_model_frame_matrix_facts_at_place
 -- name    : GlobalTheory.T.conjugate_model_frame_matrix_facts_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:57:32.177799+00:00
 -- url     : https://prove2.me/theorems/654c9a67-ed99-58e5-b3aa-cd4405dc1731

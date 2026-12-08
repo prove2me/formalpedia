@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_39.Thm_GlobalTheory_SkewVol_exists_haar_covol_one
 -- name    : GlobalTheory.SkewVol.exists_haar_covol_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:07:11.17374+00:00
 -- url     : https://prove2.me/theorems/99399fab-17e8-5d72-810c-bb51c493f886

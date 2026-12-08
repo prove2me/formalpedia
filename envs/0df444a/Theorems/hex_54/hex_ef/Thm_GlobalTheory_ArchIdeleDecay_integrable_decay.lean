@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ef.Thm_GlobalTheory_ArchIdeleDecay_integrable_decay
 -- name    : GlobalTheory.ArchIdeleDecay.integrable_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:27:07.788467+00:00
 -- url     : https://prove2.me/theorems/54ef0120-f24d-57b0-a8d7-b6f7355ac3eb

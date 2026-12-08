@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_42.Thm_GlobalTheory_CompanionTheory_Ar_PB_FMX_Frm_coefF_mem
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.FMX.Frm.coefF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:35:52.458541+00:00
 -- url     : https://prove2.me/theorems/1b4225d1-b5ef-5cde-a794-cac9fe01b91c

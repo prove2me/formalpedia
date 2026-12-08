@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b0.Thm_GlobalTheory_PureGlue_eq_pure_of_slices
 -- name    : GlobalTheory.PureGlue.eq_pure_of_slices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:22:50.893326+00:00
 -- url     : https://prove2.me/theorems/bab0dc3b-cf60-5e71-94f0-a23f635c68d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a5.Thm_Formalism_L2_Col_recDGam_pos
 -- name    : Formalism.L2.Col.recDGam_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:11:38.76399+00:00
 -- url     : https://prove2.me/theorems/2ea5fb88-f761-5167-8b00-dd1ca86cd1fb

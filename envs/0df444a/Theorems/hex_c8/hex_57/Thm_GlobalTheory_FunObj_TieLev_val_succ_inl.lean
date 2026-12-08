@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_57.Thm_GlobalTheory_FunObj_TieLev_val_succ_inl
 -- name    : GlobalTheory.FunObj.TieLev.val_succ_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:28:11.280734+00:00
 -- url     : https://prove2.me/theorems/c857d9b4-4cdb-5f67-8719-168fd6df5ddb

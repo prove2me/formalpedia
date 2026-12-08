@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_5f.Thm_GlobalTheory_T_emb0_mem_grpAt_of_mem_grpAt
 -- name    : GlobalTheory.T.emb0_mem_grpAt_of_mem_grpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:44:43.210274+00:00
 -- url     : https://prove2.me/theorems/825f42e2-e1c2-5613-a49d-b78951cb810e

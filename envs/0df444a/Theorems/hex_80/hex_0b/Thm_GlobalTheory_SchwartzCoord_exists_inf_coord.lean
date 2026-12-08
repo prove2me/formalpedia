@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_0b.Thm_GlobalTheory_SchwartzCoord_exists_inf_coord
 -- name    : GlobalTheory.SchwartzCoord.exists_inf_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:03:51.678253+00:00
 -- url     : https://prove2.me/theorems/800b35dc-4f73-563d-b091-1eca7b4de2df

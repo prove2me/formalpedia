@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_98.Thm_GlobalTheory_AscFin_colsOf_eq_mul
 -- name    : GlobalTheory.AscFin.colsOf_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:59:34.908486+00:00
 -- url     : https://prove2.me/theorems/45982183-a756-527b-8190-9d3ebed8c02f

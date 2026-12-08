@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_bb.Thm_GlobalTheory_LocFlat_CQLast_partialHat_injective
 -- name    : GlobalTheory.LocFlat.CQLast.partialHat_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:20:29.374795+00:00
 -- url     : https://prove2.me/theorems/10bb8920-a30c-5ed3-b8bc-a52c45b61b43

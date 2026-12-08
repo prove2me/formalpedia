@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_29.Thm_GlobalTheory_T_tuple_space_covolume_formula
 -- name    : GlobalTheory.T.tuple_space_covolume_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:36:17.4177+00:00
 -- url     : https://prove2.me/theorems/6f293209-2172-5b5d-8bfc-2e9a53f68f0f

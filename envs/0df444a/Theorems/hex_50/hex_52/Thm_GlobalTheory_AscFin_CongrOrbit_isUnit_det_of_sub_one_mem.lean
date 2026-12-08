@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_52.Thm_GlobalTheory_AscFin_CongrOrbit_isUnit_det_of_sub_one_mem
 -- name    : GlobalTheory.AscFin.CongrOrbit.isUnit_det_of_sub_one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:59:53.538313+00:00
 -- url     : https://prove2.me/theorems/5052992e-222b-5408-987b-d09ad84864d9

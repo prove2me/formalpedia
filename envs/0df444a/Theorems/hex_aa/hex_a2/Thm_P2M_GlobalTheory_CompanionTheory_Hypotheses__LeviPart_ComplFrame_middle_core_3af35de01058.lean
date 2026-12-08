@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a2.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_ComplFrame_middle_core_3af35de01058
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_ComplFrame_middle_core_3af35de01058
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:13:23.949872+00:00
 -- url     : https://prove2.me/theorems/aaa263f7-35ce-51f2-be5d-a4cb291abbf9

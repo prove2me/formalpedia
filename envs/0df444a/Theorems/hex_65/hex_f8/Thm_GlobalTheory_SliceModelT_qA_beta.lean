@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f8.Thm_GlobalTheory_SliceModelT_qA_beta
 -- name    : GlobalTheory.SliceModelT.qA_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:18:51.160518+00:00
 -- url     : https://prove2.me/theorems/65f8cb31-3d1d-52df-867a-9d4725f949a3

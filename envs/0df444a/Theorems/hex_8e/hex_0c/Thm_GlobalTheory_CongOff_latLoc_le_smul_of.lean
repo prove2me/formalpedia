@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_0c.Thm_GlobalTheory_CongOff_latLoc_le_smul_of
 -- name    : GlobalTheory.CongOff.latLoc_le_smul_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:31:58.618339+00:00
 -- url     : https://prove2.me/theorems/8e0c696a-e4ef-5607-a64a-5843e635709c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ed.Thm_GlobalTheory_ConeArchB_continuous_eval
 -- name    : GlobalTheory.ConeArchB.continuous_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:28:35.237278+00:00
 -- url     : https://prove2.me/theorems/f4ed7db9-97b4-5da6-a073-81f89cac4f01

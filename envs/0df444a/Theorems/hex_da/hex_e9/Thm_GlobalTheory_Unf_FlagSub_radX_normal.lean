@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e9.Thm_GlobalTheory_Unf_FlagSub_radX_normal
 -- name    : GlobalTheory.Unf.FlagSub.radX_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:09:15.291595+00:00
 -- url     : https://prove2.me/theorems/dae90a3e-4692-567c-9219-b12503328f61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f7.Thm_GlobalTheory_T_weilDatum_descends_to_wittCore
 -- name    : GlobalTheory.T.weilDatum_descends_to_wittCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:07:38.716073+00:00
 -- url     : https://prove2.me/theorems/b7f7fcb0-7265-5e2b-b1c1-ec0304d2e93a

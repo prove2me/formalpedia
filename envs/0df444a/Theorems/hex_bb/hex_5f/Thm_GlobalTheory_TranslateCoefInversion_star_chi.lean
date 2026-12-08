@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_5f.Thm_GlobalTheory_TranslateCoefInversion_star_chi
 -- name    : GlobalTheory.TranslateCoefInversion.star_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:58:30.644902+00:00
 -- url     : https://prove2.me/theorems/bb5fb3f8-48aa-58ce-873d-3c962df2b422

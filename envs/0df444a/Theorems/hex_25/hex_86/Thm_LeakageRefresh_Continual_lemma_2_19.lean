@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_86.Thm_LeakageRefresh_Continual_lemma_2_19
 -- name    : LeakageRefresh.Continual.lemma_2_19
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T23:09:00.889367+00:00
 -- url     : https://prove2.me/theorems/25863a4a-ef64-44f7-9b76-3069f5da8343

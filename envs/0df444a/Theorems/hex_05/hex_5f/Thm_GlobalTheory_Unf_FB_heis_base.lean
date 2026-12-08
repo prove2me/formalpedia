@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_5f.Thm_GlobalTheory_Unf_FB_heis_base
 -- name    : GlobalTheory.Unf.FB.heis_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:22:02.792158+00:00
 -- url     : https://prove2.me/theorems/055fa16a-8915-58eb-8f9e-86605a282447

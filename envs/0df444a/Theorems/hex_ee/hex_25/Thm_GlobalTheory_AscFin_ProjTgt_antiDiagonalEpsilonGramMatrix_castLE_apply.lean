@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_25.Thm_GlobalTheory_AscFin_ProjTgt_antiDiagonalEpsilonGramMatrix_castLE_apply
 -- name    : GlobalTheory.AscFin.ProjTgt.antiDiagonalEpsilonGramMatrix_castLE_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:04:00.334002+00:00
 -- url     : https://prove2.me/theorems/ee255c0a-a8ea-5fce-8d4a-cf3e2172dc21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_9f.Thm_GlobalTheory_CompanionTheory_CutOff_cInf_prod
 -- name    : GlobalTheory.CompanionTheory.CutOff.cInf_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:24:39.656068+00:00
 -- url     : https://prove2.me/theorems/ab9fbe7f-5f60-5299-99df-4147e082a232

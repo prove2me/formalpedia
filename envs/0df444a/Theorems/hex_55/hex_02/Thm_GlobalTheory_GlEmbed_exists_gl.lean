@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_02.Thm_GlobalTheory_GlEmbed_exists_gl
 -- name    : GlobalTheory.GlEmbed.exists_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:58:46.904695+00:00
 -- url     : https://prove2.me/theorems/55027a20-f2ff-5a9c-bb9f-d648fc7f8675

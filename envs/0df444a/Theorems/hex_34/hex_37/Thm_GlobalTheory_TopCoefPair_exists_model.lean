@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_37.Thm_GlobalTheory_TopCoefPair_exists_model
 -- name    : GlobalTheory.TopCoefPair.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:12:18.237716+00:00
 -- url     : https://prove2.me/theorems/34378a61-a973-5cbf-af10-74a49d352182

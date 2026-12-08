@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_bf.Thm_P2M_GlobalTheory_FlatTransLaw___mul_0230f968fc62
 -- name    : P2M_GlobalTheory_FlatTransLaw___mul_0230f968fc62
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:55:52.671059+00:00
 -- url     : https://prove2.me/theorems/6cbff462-b9f9-5763-a163-703796d9b620

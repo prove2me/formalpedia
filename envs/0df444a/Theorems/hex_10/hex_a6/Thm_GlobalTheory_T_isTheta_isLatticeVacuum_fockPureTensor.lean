@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a6.Thm_GlobalTheory_T_isTheta_isLatticeVacuum_fockPureTensor
 -- name    : GlobalTheory.T.isTheta_isLatticeVacuum_fockPureTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:33:41.014484+00:00
 -- url     : https://prove2.me/theorems/10a6cc24-de86-5f83-8f8e-981487013e67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e2.Thm_GlobalTheory_FinDecomp_heisAvg_invariant
 -- name    : GlobalTheory.FinDecomp.heisAvg_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:35:51.733199+00:00
 -- url     : https://prove2.me/theorems/85e28da0-fe39-5a3e-823a-9a9a021ed1ca

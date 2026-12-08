@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_66.Thm_GlobalTheory_Core_Mi_span_rieszJ
 -- name    : GlobalTheory.Core.Mi.span_rieszJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:40:04.548271+00:00
 -- url     : https://prove2.me/theorems/306603f2-7548-5c7f-9dd9-ab48901e59d8

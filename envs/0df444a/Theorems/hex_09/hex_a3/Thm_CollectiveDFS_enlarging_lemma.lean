@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a3.Thm_CollectiveDFS_enlarging_lemma
 -- name    : CollectiveDFS.enlarging_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T16:02:02.626405+00:00
 -- url     : https://prove2.me/theorems/09a3bfd6-a628-4404-80e9-6e0438437f4f

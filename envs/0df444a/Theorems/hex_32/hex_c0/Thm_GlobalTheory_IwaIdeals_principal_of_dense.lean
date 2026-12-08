@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c0.Thm_GlobalTheory_IwaIdeals_principal_of_dense
 -- name    : GlobalTheory.IwaIdeals.principal_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:31:27.93481+00:00
 -- url     : https://prove2.me/theorems/32c04959-cd26-5d99-805c-7031a23de27d

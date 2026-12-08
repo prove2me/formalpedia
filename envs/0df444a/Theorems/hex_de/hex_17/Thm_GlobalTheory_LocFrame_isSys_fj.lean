@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_17.Thm_GlobalTheory_LocFrame_isSys_fj
 -- name    : GlobalTheory.LocFrame.isSys_fj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:52:16.915589+00:00
 -- url     : https://prove2.me/theorems/de179e67-e715-532d-89f5-030ad6953f3a

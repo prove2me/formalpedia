@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f6.Thm_GlobalTheory_CompanionTheory_SiegelND_TupCovolume_tupCovol
 -- name    : GlobalTheory.CompanionTheory.SiegelND.TupCovolume.tupCovol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:21:52.623421+00:00
 -- url     : https://prove2.me/theorems/d1f659d6-d4bd-5e9e-841c-6c952f182944

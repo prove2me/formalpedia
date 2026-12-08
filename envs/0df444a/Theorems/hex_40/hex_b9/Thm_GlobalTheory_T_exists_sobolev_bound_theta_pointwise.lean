@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b9.Thm_GlobalTheory_T_exists_sobolev_bound_theta_pointwise
 -- name    : GlobalTheory.T.exists_sobolev_bound_theta_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:30:21.197935+00:00
 -- url     : https://prove2.me/theorems/40b9d40a-b679-5939-87e7-fbc767a09521

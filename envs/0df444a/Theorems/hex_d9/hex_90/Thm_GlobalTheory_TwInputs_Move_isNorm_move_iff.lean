@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_90.Thm_GlobalTheory_TwInputs_Move_isNorm_move_iff
 -- name    : GlobalTheory.TwInputs.Move.isNorm_move_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:03:16.828946+00:00
 -- url     : https://prove2.me/theorems/d9906dec-d36a-531a-a494-40b90db24173

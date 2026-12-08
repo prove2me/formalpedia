@@ -49970,7 +49970,7 @@
 {"parent": "GlobalTheory.SepReal.UnitaryMatrixFamily.coef_continuous", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DiscreteBranchingUpq_57e5786fed140bc2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SepReal.UnitaryMatrixFamily.coef_continuous", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CoefficientProjection", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Pf14.restCloudY_of", "child": "Formalism_SharpRestriction_GrowthBounds_ScaleEdges_RestCloudXOfY", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.Pf14.restCloudY_of", "child": "Formalism.MainNotions.G.LatticeSystems.la_tw_det", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.Pf14.restCloudY_of", "child": "Formalism.MainNotions.G.LatticeSystems.la_tw_det", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Pf14.restCloudY_of", "child": "Formalism_SharpRestriction_GrowthBounds_ScaleEdges_SourcePrimitiveIntegrality", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Pf14.restCloudY_of", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_LetterWtAnti", "via": ["solution", "statement"]}
 {"parent": "CCT_SPC_U21", "child": "CCT_SPB_U0", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ce.Thm_GlobalTheory_SuperposT_symplOH_zero_right
 -- name    : GlobalTheory.SuperposT.symplOH_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:23:33.519586+00:00
 -- url     : https://prove2.me/theorems/c9cecd6c-252e-5122-9251-5472baed075d

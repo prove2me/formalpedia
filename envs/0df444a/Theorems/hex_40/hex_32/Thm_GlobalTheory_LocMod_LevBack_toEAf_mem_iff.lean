@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_32.Thm_GlobalTheory_LocMod_LevBack_toEAf_mem_iff
 -- name    : GlobalTheory.LocMod.LevBack.toEAf_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:20:41.892924+00:00
 -- url     : https://prove2.me/theorems/4032fa6c-7008-53e4-afbf-cbc2f839bf96

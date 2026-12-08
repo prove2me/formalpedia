@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a2.Thm_GlobalTheory_T_schwartzBruhat_tensor_indicator_character_facts
 -- name    : GlobalTheory.T.schwartzBruhat_tensor_indicator_character_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:09:53.889771+00:00
 -- url     : https://prove2.me/theorems/9ba23385-f68a-5c38-9d98-06ea7b7815be

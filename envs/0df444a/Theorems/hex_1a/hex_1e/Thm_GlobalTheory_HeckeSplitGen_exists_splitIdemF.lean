@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_1e.Thm_GlobalTheory_HeckeSplitGen_exists_splitIdemF
 -- name    : GlobalTheory.HeckeSplitGen.exists_splitIdemF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:38:26.278389+00:00
 -- url     : https://prove2.me/theorems/1a1e9ad2-80c2-5a37-8feb-624896ccb8b3

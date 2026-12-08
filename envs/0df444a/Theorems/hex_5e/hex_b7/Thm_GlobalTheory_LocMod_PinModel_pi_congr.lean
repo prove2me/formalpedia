@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b7.Thm_GlobalTheory_LocMod_PinModel_pi_congr
 -- name    : GlobalTheory.LocMod.PinModel.pi_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:28:57.479121+00:00
 -- url     : https://prove2.me/theorems/5eb76405-0fea-5438-95b0-6506bd4c6493

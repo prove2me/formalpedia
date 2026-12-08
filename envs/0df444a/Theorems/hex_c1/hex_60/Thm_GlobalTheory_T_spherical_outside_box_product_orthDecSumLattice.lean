@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_60.Thm_GlobalTheory_T_spherical_outside_box_product_orthDecSumLattice
 -- name    : GlobalTheory.T.spherical_outside_box_product_orthDecSumLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:18:43.975789+00:00
 -- url     : https://prove2.me/theorems/c16055e8-9218-5300-9d77-fe4f286faf85

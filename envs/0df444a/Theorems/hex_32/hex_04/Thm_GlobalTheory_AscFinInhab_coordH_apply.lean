@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_04.Thm_GlobalTheory_AscFinInhab_coordH_apply
 -- name    : GlobalTheory.AscFinInhab.coordH_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:05:46.096496+00:00
 -- url     : https://prove2.me/theorems/3204552c-ba12-5e56-b9fe-25e0e740936c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_cc.Thm_CompanionTheory_WaveGrid_WAt_coefOf_of_wsp
 -- name    : CompanionTheory.WaveGrid.WAt.coefOf_of_wsp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:32:52.288888+00:00
 -- url     : https://prove2.me/theorems/0dcc2b6c-4227-54c2-93a0-5e763b51f5eb

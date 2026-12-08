@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1d.Thm_GlobalTheory_T_thetaFunction_heisenbergWord_sup_le_level_pow
 -- name    : GlobalTheory.T.thetaFunction_heisenbergWord_sup_le_level_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:55:38.019798+00:00
 -- url     : https://prove2.me/theorems/f71d6856-10fa-5106-9cc8-042d2b881b27

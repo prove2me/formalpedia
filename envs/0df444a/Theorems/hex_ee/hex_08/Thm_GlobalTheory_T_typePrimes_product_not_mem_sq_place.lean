@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_08.Thm_GlobalTheory_T_typePrimes_product_not_mem_sq_place
 -- name    : GlobalTheory.T.typePrimes_product_not_mem_sq_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:13:25.939228+00:00
 -- url     : https://prove2.me/theorems/ee0830ab-ea45-5b3f-b4ac-a08ab9d34cc3

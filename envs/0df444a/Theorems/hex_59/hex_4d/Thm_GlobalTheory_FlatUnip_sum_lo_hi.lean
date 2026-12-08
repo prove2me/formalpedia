@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_4d.Thm_GlobalTheory_FlatUnip_sum_lo_hi
 -- name    : GlobalTheory.FlatUnip.sum_lo_hi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:29:50.686606+00:00
 -- url     : https://prove2.me/theorems/594da1f2-89cd-5bc1-bc43-cf807a8eb017

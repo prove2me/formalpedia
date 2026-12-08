@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2d.Thm_GlobalTheory_IwaPlace_SdComap_exists_natCast_mul_mem_intAt
 -- name    : GlobalTheory.IwaPlace.SdComap.exists_natCast_mul_mem_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:12:18.328304+00:00
 -- url     : https://prove2.me/theorems/f02dceb9-3041-59c4-b8cb-b50daeaa6992

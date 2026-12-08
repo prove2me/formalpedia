@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_86.Thm_GlobalTheory_T_adelicPointRationalLattice_unitaryModelIso_eq
 -- name    : GlobalTheory.T.adelicPointRationalLattice_unitaryModelIso_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:32:59.130631+00:00
 -- url     : https://prove2.me/theorems/ce864da3-2d72-5feb-81c2-9520b2860bc0

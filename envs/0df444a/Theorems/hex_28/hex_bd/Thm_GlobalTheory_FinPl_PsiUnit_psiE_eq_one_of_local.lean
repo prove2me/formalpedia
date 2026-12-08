@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_bd.Thm_GlobalTheory_FinPl_PsiUnit_psiE_eq_one_of_local
 -- name    : GlobalTheory.FinPl.PsiUnit.psiE_eq_one_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:40:19.4794+00:00
 -- url     : https://prove2.me/theorems/28bd453d-057a-5215-9063-5cf71a9eb30e

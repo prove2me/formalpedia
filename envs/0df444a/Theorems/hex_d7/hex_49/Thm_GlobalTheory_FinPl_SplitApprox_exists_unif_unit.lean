@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_49.Thm_GlobalTheory_FinPl_SplitApprox_exists_unif_unit
 -- name    : GlobalTheory.FinPl.SplitApprox.exists_unif_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:03:17.545142+00:00
 -- url     : https://prove2.me/theorems/d749fcac-b466-5675-8e31-9199651c3a23

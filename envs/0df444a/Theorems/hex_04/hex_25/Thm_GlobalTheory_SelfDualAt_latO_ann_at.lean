@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_25.Thm_GlobalTheory_SelfDualAt_latO_ann_at
 -- name    : GlobalTheory.SelfDualAt.latO_ann_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:04:05.792256+00:00
 -- url     : https://prove2.me/theorems/0425b38e-e605-53b9-8974-bb3b0edf1aec

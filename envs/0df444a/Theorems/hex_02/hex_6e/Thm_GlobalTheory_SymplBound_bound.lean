@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_6e.Thm_GlobalTheory_SymplBound_bound
 -- name    : GlobalTheory.SymplBound.bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:19:08.633406+00:00
 -- url     : https://prove2.me/theorems/026e9542-3362-50c8-8d64-483a1c9e6889

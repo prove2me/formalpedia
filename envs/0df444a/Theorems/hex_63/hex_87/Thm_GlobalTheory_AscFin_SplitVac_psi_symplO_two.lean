@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_87.Thm_GlobalTheory_AscFin_SplitVac_psi_symplO_two
 -- name    : GlobalTheory.AscFin.SplitVac.psi_symplO_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:54:48.798919+00:00
 -- url     : https://prove2.me/theorems/6387e5a4-396b-5bba-816f-730d186cc50c

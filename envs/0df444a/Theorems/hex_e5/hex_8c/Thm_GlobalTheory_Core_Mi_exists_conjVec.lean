@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_8c.Thm_GlobalTheory_Core_Mi_exists_conjVec
 -- name    : GlobalTheory.Core.Mi.exists_conjVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:49:50.478478+00:00
 -- url     : https://prove2.me/theorems/e58c3363-2744-5f9f-abda-357a5f0e9faa

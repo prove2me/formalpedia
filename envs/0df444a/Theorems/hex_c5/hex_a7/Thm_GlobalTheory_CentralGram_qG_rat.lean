@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a7.Thm_GlobalTheory_CentralGram_qG_rat
 -- name    : GlobalTheory.CentralGram.qG_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:34:20.465639+00:00
 -- url     : https://prove2.me/theorems/c5a7268b-ecc4-5edf-b48d-82f5f6be4046

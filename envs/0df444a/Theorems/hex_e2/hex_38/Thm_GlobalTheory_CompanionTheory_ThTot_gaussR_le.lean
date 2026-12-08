@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_38.Thm_GlobalTheory_CompanionTheory_ThTot_gaussR_le
 -- name    : GlobalTheory.CompanionTheory.ThTot.gaussR_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:05:06.969263+00:00
 -- url     : https://prove2.me/theorems/e238652a-2b23-546b-9c31-82bc272c2827

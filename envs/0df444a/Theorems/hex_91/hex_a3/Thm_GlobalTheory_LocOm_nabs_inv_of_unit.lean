@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a3.Thm_GlobalTheory_LocOm_nabs_inv_of_unit
 -- name    : GlobalTheory.LocOm.nabs_inv_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:30:44.239337+00:00
 -- url     : https://prove2.me/theorems/91a3c141-7e19-55ab-8701-3e790928a69c

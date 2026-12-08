@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_df.Thm_GlobalTheory_Core_Mi_rowFun_evS
 -- name    : GlobalTheory.Core.Mi.rowFun_evS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:00:52.466733+00:00
 -- url     : https://prove2.me/theorems/6adf23c2-0b3f-55cf-bb97-bcd9d6091cbb

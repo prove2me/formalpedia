@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7c.Thm_GlobalTheory_FlatCM_TorsGen_gen
 -- name    : GlobalTheory.FlatCM.TorsGen.gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:58:37.777307+00:00
 -- url     : https://prove2.me/theorems/7f7c799c-960a-51ba-8eb9-c18756106b05

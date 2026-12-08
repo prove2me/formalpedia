@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_bc.Thm_GlobalTheory_Core_Mi_PinModel_pinBot_of_matches
 -- name    : GlobalTheory.Core.Mi.PinModel.pinBot_of_matches
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:37:55.538982+00:00
 -- url     : https://prove2.me/theorems/aebc592a-c704-5870-80a6-c1e519a39b5d

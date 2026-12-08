@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_fd.Thm_GlobalTheory_Core_Mi_PhCont_ph_continuousOn
 -- name    : GlobalTheory.Core.Mi.PhCont.ph_continuousOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:26:11.641528+00:00
 -- url     : https://prove2.me/theorems/63fdbee2-51d8-5aa5-854f-d59daf494d2d

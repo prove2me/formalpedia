@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a3.Thm_GlobalTheory_CMSharedCompare_typings_agree
 -- name    : GlobalTheory.CMSharedCompare.typings_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:06:59.246981+00:00
 -- url     : https://prove2.me/theorems/6aa3f7d5-58b7-5458-9ccd-f00f8435e8fb

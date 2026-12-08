@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_cc.Thm_GlobalTheory_MiTop_colC_eq_lin
 -- name    : GlobalTheory.MiTop.colC_eq_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:12:30.22131+00:00
 -- url     : https://prove2.me/theorems/56ccdeb8-ef07-53d3-954b-d8fea1e29471

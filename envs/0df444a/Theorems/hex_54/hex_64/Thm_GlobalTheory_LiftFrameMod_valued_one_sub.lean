@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_64.Thm_GlobalTheory_LiftFrameMod_valued_one_sub
 -- name    : GlobalTheory.LiftFrameMod.valued_one_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:40:34.809728+00:00
 -- url     : https://prove2.me/theorems/5464b530-c7fb-5b52-b9a2-abfd79554a4d

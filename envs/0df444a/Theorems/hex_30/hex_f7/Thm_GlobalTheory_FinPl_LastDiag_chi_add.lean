@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f7.Thm_GlobalTheory_FinPl_LastDiag_chi_add
 -- name    : GlobalTheory.FinPl.LastDiag.chi_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:46:29.427491+00:00
 -- url     : https://prove2.me/theorems/30f75c84-71c1-517e-b36e-d4e67b1302d7

@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for GlobalTheory.GLExt.extZ_val
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-08T00:58:54.979698+00:00
+-- url     : https://prove2.me/submissions/cfa6c0dc-2737-46d5-8431-8b2681ae0c48
+
+import Mathlib
+import Definitions.hex_cc.hex_e1.Def_Development_AbelianVarietyTheory_Definitions_Divisors_GlRes
+import Definitions.hex_14.hex_6a.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsExpLieAlgebraComplexUnits
+import Definitions.hex_c4.hex_bf.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CentralNilGL
+import Definitions.hex_e9.hex_17.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfMemWeakIn
+import Definitions.hex_a5.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTestFunctionLieAlgebraPullbackDet
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField MeasureTheory Matrix GlobalTheory.CuspRep GlobalTheory.HCA GroundTheory.Automorphic
+open scoped ContDiff Topology
+attribute [local instance] Matrix.linftyOpNormedRing Matrix.linftyOpNormedAlgebra
+open GlobalTheory GlobalTheory.GLExt
+variable {E : Type} [Field E] [NumberField E] {a : ℕ}
+namespace GlobalTheory.GLExt
+theorem _root_.solution (α : glG E a → ℂ) (y : glG E a) :
+    extZ α (toL y.1.val) = ((|detL (toL y.1.val)|⁻¹ : ℝ) : ℂ) * α y := by
+  have h : IsUnit (Matrix.of (toL y.1.val)) := y.1.isUnit
+  have e : (⟨h.unit, Subgroup.mem_top _⟩ : glG E a) = y := Subtype.ext (Units.ext h.unit_spec)
+  rw [extZ, dif_pos h, e]
+end GlobalTheory.GLExt

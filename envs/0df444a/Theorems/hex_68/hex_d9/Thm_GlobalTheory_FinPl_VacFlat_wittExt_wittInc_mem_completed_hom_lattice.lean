@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d9.Thm_GlobalTheory_FinPl_VacFlat_wittExt_wittInc_mem_completed_hom_lattice
 -- name    : GlobalTheory.FinPl.VacFlat.wittExt_wittInc_mem_completed_hom_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:16:44.75163+00:00
 -- url     : https://prove2.me/theorems/68d96e90-ac5a-5dea-86c5-a7c18d516f2b

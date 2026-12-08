@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8c.Thm_GlobalTheory_FinDecomp_repm_zero_mem
 -- name    : GlobalTheory.FinDecomp.repm_zero_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:12:13.066521+00:00
 -- url     : https://prove2.me/theorems/f58c86d2-a99c-559c-8f40-7dbcadb977c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d6.Thm_GlobalTheory_MidUnfold_shear_coef
 -- name    : GlobalTheory.MidUnfold.shear_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:27:45.054854+00:00
 -- url     : https://prove2.me/theorems/bdd678ef-f536-5463-a898-04ab845894e4

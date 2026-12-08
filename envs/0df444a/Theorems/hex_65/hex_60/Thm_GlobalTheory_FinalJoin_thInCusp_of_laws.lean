@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_60.Thm_GlobalTheory_FinalJoin_thInCusp_of_laws
 -- name    : GlobalTheory.FinalJoin.thInCusp_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:00.300746+00:00
 -- url     : https://prove2.me/theorems/6560d98b-b45d-5257-a15b-26620c0de0e4

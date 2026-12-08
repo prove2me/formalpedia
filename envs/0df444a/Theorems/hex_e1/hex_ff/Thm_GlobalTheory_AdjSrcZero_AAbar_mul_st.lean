@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ff.Thm_GlobalTheory_AdjSrcZero_AAbar_mul_st
 -- name    : GlobalTheory.AdjSrcZero.AAbar_mul_st
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:58:08.225937+00:00
 -- url     : https://prove2.me/theorems/e1ff21ff-b78c-560f-9ba9-d344decc6aee

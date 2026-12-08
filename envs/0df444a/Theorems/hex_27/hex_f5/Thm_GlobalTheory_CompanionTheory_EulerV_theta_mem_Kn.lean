@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f5.Thm_GlobalTheory_CompanionTheory_EulerV_theta_mem_Kn
 -- name    : GlobalTheory.CompanionTheory.EulerV.theta_mem_Kn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:13:51.906335+00:00
 -- url     : https://prove2.me/theorems/27f53a2b-466c-525a-bd30-aff43065c11e

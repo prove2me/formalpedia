@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_44.Thm_GlobalTheory_T_orthogonalSummandProjection_mem_lattice_of_splits
 -- name    : GlobalTheory.T.orthogonalSummandProjection_mem_lattice_of_splits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:30:10.773585+00:00
 -- url     : https://prove2.me/theorems/2f443fb2-89a3-5ec2-9e9e-2a78162537d1

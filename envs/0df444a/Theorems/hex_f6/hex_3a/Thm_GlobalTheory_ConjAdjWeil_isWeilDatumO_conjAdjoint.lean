@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_3a.Thm_GlobalTheory_ConjAdjWeil_isWeilDatumO_conjAdjoint
 -- name    : GlobalTheory.ConjAdjWeil.isWeilDatumO_conjAdjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:00:32.78027+00:00
 -- url     : https://prove2.me/theorems/f63a4c94-dcd4-5d10-9d2e-3890f6396e87

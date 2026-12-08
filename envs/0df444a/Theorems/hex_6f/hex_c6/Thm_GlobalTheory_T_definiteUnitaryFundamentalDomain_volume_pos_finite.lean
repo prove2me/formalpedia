@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c6.Thm_GlobalTheory_T_definiteUnitaryFundamentalDomain_volume_pos_finite
 -- name    : GlobalTheory.T.definiteUnitaryFundamentalDomain_volume_pos_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:06:45.763396+00:00
 -- url     : https://prove2.me/theorems/6fc6492e-2363-5d3b-8f41-a8b3f6c480e0

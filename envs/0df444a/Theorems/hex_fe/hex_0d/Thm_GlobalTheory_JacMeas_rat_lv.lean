@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0d.Thm_GlobalTheory_JacMeas_rat_lv
 -- name    : GlobalTheory.JacMeas.rat_lv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:13:57.230515+00:00
 -- url     : https://prove2.me/theorems/fe0dba9e-e558-52f9-ba86-68109db0f36b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_22.Thm_SAInterp_Res2_lemma_7_6
 -- name    : SAInterp.Res2.lemma_7_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:41:49.951197+00:00
 -- url     : https://prove2.me/theorems/8f2294be-d804-4bb2-b537-7efbff14adf5

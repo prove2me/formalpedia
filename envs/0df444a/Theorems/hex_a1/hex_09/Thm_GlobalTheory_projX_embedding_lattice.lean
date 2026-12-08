@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_09.Thm_GlobalTheory_projX_embedding_lattice
 -- name    : GlobalTheory.projX_embedding_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:58:24.135675+00:00
 -- url     : https://prove2.me/theorems/a109ac58-2934-5a1d-b8bb-e4383fe1aff9

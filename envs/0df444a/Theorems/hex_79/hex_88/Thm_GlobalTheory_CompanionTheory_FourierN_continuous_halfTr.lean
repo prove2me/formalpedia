@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_88.Thm_GlobalTheory_CompanionTheory_FourierN_continuous_halfTr
 -- name    : GlobalTheory.CompanionTheory.FourierN.continuous_halfTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:23:52.856513+00:00
 -- url     : https://prove2.me/theorems/7988ec68-f46b-5d79-bd05-c96a1ec6e85b

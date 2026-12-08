@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e4.Thm_GlobalTheory_IwaPlace_BuildQ_imOX
 -- name    : GlobalTheory.IwaPlace.BuildQ.imOX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:17:13.556439+00:00
 -- url     : https://prove2.me/theorems/e2e4b2b5-4f0b-5173-9403-8f6012b6cf49

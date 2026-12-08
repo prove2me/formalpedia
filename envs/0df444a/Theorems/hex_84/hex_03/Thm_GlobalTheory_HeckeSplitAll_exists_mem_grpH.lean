@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_03.Thm_GlobalTheory_HeckeSplitAll_exists_mem_grpH
 -- name    : GlobalTheory.HeckeSplitAll.exists_mem_grpH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:18:31.731224+00:00
 -- url     : https://prove2.me/theorems/84030952-bd66-5472-9020-5668c0150425

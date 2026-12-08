@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c8.Thm_Formalism_MainNotions_TestSideCounting_normDeg_add
 -- name    : Formalism.MainNotions.TestSideCounting.normDeg_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:17:34.812427+00:00
 -- url     : https://prove2.me/theorems/dfc89671-03eb-581b-a6e2-0f999448c513

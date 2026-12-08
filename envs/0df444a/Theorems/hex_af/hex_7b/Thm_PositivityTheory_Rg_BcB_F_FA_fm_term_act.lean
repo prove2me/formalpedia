@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_7b.Thm_PositivityTheory_Rg_BcB_F_FA_fm_term_act
 -- name    : PositivityTheory.Rg.BcB.F.FA.fm_term_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:13:41.422223+00:00
 -- url     : https://prove2.me/theorems/af7b1097-1326-572e-bebd-9a7b66bc9780

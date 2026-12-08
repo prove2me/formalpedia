@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_09.Thm_GlobalTheory_TranslateCoefInversion_chiR_eq_zero
 -- name    : GlobalTheory.TranslateCoefInversion.chiR_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:59:10.008489+00:00
 -- url     : https://prove2.me/theorems/95092775-9397-54a4-b5f8-8d129d38bd72

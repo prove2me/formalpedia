@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_98.Thm_GlobalTheory_CompanionTheory_FourierN_nb_zero
 -- name    : GlobalTheory.CompanionTheory.FourierN.nb_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:21:55.597683+00:00
 -- url     : https://prove2.me/theorems/2d983854-6769-5e48-9643-8fb9b56e2c21

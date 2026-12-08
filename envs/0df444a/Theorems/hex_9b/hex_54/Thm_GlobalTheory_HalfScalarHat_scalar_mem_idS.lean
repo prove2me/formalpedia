@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_54.Thm_GlobalTheory_HalfScalarHat_scalar_mem_idS
 -- name    : GlobalTheory.HalfScalarHat.scalar_mem_idS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:02:31.488232+00:00
 -- url     : https://prove2.me/theorems/9b54c69f-c296-5e8c-ac2b-2412293427ea

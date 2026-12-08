@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_bd.Thm_GlobalTheory_StableRange_adeles_tensor_stableRange_one
 -- name    : GlobalTheory.StableRange.adeles_tensor_stableRange_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:12:34.484143+00:00
 -- url     : https://prove2.me/theorems/9fbd8dfe-7980-5f09-ae39-c799f846c04f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1a.Thm_GlobalTheory_CompanionTheory_FourierN_isClosed_hermA
 -- name    : GlobalTheory.CompanionTheory.FourierN.isClosed_hermA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:24:48.103294+00:00
 -- url     : https://prove2.me/theorems/461a5455-5ea3-53f2-9a24-671cd0e19914

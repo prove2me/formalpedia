@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e8.Thm_GlobalTheory_Unf_MajInt_real_ineq
 -- name    : GlobalTheory.Unf.MajInt.real_ineq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:01:59.571611+00:00
 -- url     : https://prove2.me/theorems/c4e8ed7b-3003-5f19-8dd4-0359537be38b

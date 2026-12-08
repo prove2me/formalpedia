@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_33.Thm_GlobalTheory_HtWittLow_nFin_mul_le
 -- name    : GlobalTheory.HtWittLow.nFin_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:58:39.82889+00:00
 -- url     : https://prove2.me/theorems/6633674e-6530-5e74-94ab-4d1d25a61de9

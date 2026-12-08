@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_61.Thm_GlobalTheory_T_character_annihilator_compact_box
 -- name    : GlobalTheory.T.character_annihilator_compact_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:27:30.676338+00:00
 -- url     : https://prove2.me/theorems/54619399-d1bd-5e5d-85e2-818bf942a4e9

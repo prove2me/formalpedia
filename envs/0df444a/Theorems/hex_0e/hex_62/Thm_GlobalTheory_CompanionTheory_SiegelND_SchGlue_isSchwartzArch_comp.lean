@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_62.Thm_GlobalTheory_CompanionTheory_SiegelND_SchGlue_isSchwartzArch_comp
 -- name    : GlobalTheory.CompanionTheory.SiegelND.SchGlue.isSchwartzArch_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:33:39.235897+00:00
 -- url     : https://prove2.me/theorems/0e6226ab-6ae6-5a68-946f-66c5b4b0b52e

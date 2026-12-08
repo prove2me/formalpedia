@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3f.Thm_GlobalTheory_CompanionTheory_ThTot_continuous_gaussR
 -- name    : GlobalTheory.CompanionTheory.ThTot.continuous_gaussR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:04:37.47914+00:00
 -- url     : https://prove2.me/theorems/e33fffd4-ea51-5ce3-85b4-5574d93570b3

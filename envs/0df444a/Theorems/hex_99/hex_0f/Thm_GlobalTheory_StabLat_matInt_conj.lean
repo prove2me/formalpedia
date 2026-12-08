@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_0f.Thm_GlobalTheory_StabLat_matInt_conj
 -- name    : GlobalTheory.StabLat.matInt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T20:54:57.532156+00:00
 -- url     : https://prove2.me/theorems/990f6ea1-1f3f-5f61-ac0c-0398e6f7e406

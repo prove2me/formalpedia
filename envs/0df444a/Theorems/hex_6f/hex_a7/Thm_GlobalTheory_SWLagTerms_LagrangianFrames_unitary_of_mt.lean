@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a7.Thm_GlobalTheory_SWLagTerms_LagrangianFrames_unitary_of_mt
 -- name    : GlobalTheory.SWLagTerms.LagrangianFrames.unitary_of_mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:09:13.072733+00:00
 -- url     : https://prove2.me/theorems/6fa73277-dac8-5aa7-9d06-de1d5b361ea5

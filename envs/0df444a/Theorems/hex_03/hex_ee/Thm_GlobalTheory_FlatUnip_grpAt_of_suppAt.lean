@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ee.Thm_GlobalTheory_FlatUnip_grpAt_of_suppAt
 -- name    : GlobalTheory.FlatUnip.grpAt_of_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:30:58.72771+00:00
 -- url     : https://prove2.me/theorems/03eef740-68df-554c-843e-d84f88c15de4

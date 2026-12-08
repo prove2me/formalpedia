@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_72.Thm_GlobalTheory_FinPl_ramBijective_holds
 -- name    : GlobalTheory.FinPl.ramBijective_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:19:53.685205+00:00
 -- url     : https://prove2.me/theorems/3072a0b4-b3bd-555e-87d9-4668e871b202

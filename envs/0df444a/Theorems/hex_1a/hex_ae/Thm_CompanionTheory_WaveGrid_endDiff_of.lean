@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ae.Thm_CompanionTheory_WaveGrid_endDiff_of
 -- name    : CompanionTheory.WaveGrid.endDiff_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T20:56:17.441819+00:00
 -- url     : https://prove2.me/theorems/1aae314d-f149-5d6e-a14c-e33a04758a3f

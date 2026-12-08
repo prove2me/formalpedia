@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c2.Thm_GlobalTheory_CompanionTheory_CutOff_pLoc_sLoc_ne
 -- name    : GlobalTheory.CompanionTheory.CutOff.pLoc_sLoc_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:25:12.467607+00:00
 -- url     : https://prove2.me/theorems/d0c2c6ec-02c7-56a6-9cd7-c48c68cbfd72

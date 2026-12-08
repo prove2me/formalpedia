@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_3f.Thm_GlobalTheory_ShortLineCusp_least_nonneg
 -- name    : GlobalTheory.ShortLineCusp.least_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:02:45.799678+00:00
 -- url     : https://prove2.me/theorems/c13f1740-4853-520e-926f-447df5428ae8

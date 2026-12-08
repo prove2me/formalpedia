@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ee.Thm_GlobalTheory_CompHt_sum_bLie_mem_htLat_iff_of_pointOver
 -- name    : GlobalTheory.CompHt.sum_bLie_mem_htLat_iff_of_pointOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:45:00.802161+00:00
 -- url     : https://prove2.me/theorems/85eee6e3-2d06-5def-8e5b-cd5b43d0559c

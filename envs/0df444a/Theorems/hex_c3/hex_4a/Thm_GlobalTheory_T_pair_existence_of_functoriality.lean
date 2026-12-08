@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_4a.Thm_GlobalTheory_T_pair_existence_of_functoriality
 -- name    : GlobalTheory.T.pair_existence_of_functoriality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:45:12.25858+00:00
 -- url     : https://prove2.me/theorems/c34ab83e-d05c-5298-acd6-315fa08b226c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_5b.Thm_GlobalTheory_OneCosetBF_mxOff_mono
 -- name    : GlobalTheory.OneCosetBF.mxOff_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:04:44.929903+00:00
 -- url     : https://prove2.me/theorems/a35bceda-cfcb-569d-a166-6eda6302f70b

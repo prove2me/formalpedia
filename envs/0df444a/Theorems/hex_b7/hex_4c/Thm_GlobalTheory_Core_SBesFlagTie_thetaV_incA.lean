@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_4c.Thm_GlobalTheory_Core_SBesFlagTie_thetaV_incA
 -- name    : GlobalTheory.Core.SBesFlagTie.thetaV_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:21:07.644707+00:00
 -- url     : https://prove2.me/theorems/b74c572e-044a-54b3-9917-703ce9c429ee

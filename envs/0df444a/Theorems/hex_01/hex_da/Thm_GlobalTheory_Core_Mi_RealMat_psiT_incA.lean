@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_da.Thm_GlobalTheory_Core_Mi_RealMat_psiT_incA
 -- name    : GlobalTheory.Core.Mi.RealMat.psiT_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:08:51.028793+00:00
 -- url     : https://prove2.me/theorems/01da3b41-4028-530a-86f8-e4f2525cf42d

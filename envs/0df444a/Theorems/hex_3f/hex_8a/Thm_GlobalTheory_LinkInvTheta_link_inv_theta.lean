@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_8a.Thm_GlobalTheory_LinkInvTheta_link_inv_theta
 -- name    : GlobalTheory.LinkInvTheta.link_inv_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:57:10.566753+00:00
 -- url     : https://prove2.me/theorems/3f8a8bca-13bf-5df7-bc19-f3da8826f5ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_fc.Thm_GlobalTheory_T_hermitian_isotropic_vector_cartan
 -- name    : GlobalTheory.T.hermitian_isotropic_vector_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:23:38.467848+00:00
 -- url     : https://prove2.me/theorems/0cfc60a4-266f-52cd-bcdb-4c1f6449aa49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ac.Thm_GlobalTheory_IwaIdeals_intAt_mul
 -- name    : GlobalTheory.IwaIdeals.intAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:31:12.453302+00:00
 -- url     : https://prove2.me/theorems/8cac0137-b69a-5dc9-b7af-710602e47212

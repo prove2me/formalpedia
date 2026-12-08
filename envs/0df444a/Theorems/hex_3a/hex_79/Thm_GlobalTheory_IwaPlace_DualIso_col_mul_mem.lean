@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_79.Thm_GlobalTheory_IwaPlace_DualIso_col_mul_mem
 -- name    : GlobalTheory.IwaPlace.DualIso.col_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:19:20.828469+00:00
 -- url     : https://prove2.me/theorems/3a799e6f-30d7-5089-8070-e1a1ebe9a927

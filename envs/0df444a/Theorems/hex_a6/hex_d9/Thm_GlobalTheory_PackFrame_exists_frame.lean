@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d9.Thm_GlobalTheory_PackFrame_exists_frame
 -- name    : GlobalTheory.PackFrame.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:42:24.507349+00:00
 -- url     : https://prove2.me/theorems/a6d9f858-63d4-5849-afe0-a3b13edefee8

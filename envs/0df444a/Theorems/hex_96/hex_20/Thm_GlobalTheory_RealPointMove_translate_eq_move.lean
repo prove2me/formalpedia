@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_20.Thm_GlobalTheory_RealPointMove_translate_eq_move
 -- name    : GlobalTheory.RealPointMove.translate_eq_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:27:35.687932+00:00
 -- url     : https://prove2.me/theorems/962074e3-3cd1-53a4-8922-0d83a940b9b6

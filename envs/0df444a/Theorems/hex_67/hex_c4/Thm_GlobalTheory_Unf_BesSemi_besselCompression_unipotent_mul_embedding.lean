@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c4.Thm_GlobalTheory_Unf_BesSemi_besselCompression_unipotent_mul_embedding
 -- name    : GlobalTheory.Unf.BesSemi.besselCompression_unipotent_mul_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:23:35.25389+00:00
 -- url     : https://prove2.me/theorems/67c43a88-757c-5de9-aad3-2e62c3e63b6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_18.Thm_GlobalTheory_TripleBaseChars_exists_good_place
 -- name    : GlobalTheory.TripleBaseChars.exists_good_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:25:52.20034+00:00
 -- url     : https://prove2.me/theorems/da18c3f4-4821-5b1a-9306-fcede648247f

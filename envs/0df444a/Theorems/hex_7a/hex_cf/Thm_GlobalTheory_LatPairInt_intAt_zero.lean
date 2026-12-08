@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_cf.Thm_GlobalTheory_LatPairInt_intAt_zero
 -- name    : GlobalTheory.LatPairInt.intAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:05:39.578002+00:00
 -- url     : https://prove2.me/theorems/7acf403f-a812-5266-b8c7-3c5c9fb9fdba

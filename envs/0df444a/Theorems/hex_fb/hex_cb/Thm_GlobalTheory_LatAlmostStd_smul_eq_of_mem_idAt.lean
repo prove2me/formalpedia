@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_cb.Thm_GlobalTheory_LatAlmostStd_smul_eq_of_mem_idAt
 -- name    : GlobalTheory.LatAlmostStd.smul_eq_of_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:08:25.362786+00:00
 -- url     : https://prove2.me/theorems/fbcb6bed-02ca-5bf5-9028-f8edad8798b8

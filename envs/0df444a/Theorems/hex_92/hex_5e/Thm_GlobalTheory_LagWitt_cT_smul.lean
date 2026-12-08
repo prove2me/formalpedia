@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_5e.Thm_GlobalTheory_LagWitt_cT_smul
 -- name    : GlobalTheory.LagWitt.cT_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:06:52.296867+00:00
 -- url     : https://prove2.me/theorems/925ecd81-d18c-515d-aea9-aa19fd268275

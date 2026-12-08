@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_fa.Thm_GlobalTheory_Asc_symplO_swap
 -- name    : GlobalTheory.Asc.symplO_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:53:05.08225+00:00
 -- url     : https://prove2.me/theorems/3afa3054-67d8-56ea-930c-c751fb7f6673

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_be.Thm_GlobalTheory_SplitSBProd_eventually_pow_smul_mem
 -- name    : GlobalTheory.SplitSBProd.eventually_pow_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:26:33.206912+00:00
 -- url     : https://prove2.me/theorems/91be6400-af03-5646-a5b5-b479cba15757

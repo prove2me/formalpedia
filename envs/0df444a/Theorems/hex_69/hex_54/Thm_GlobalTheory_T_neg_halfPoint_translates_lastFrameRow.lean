@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_54.Thm_GlobalTheory_T_neg_halfPoint_translates_lastFrameRow
 -- name    : GlobalTheory.T.neg_halfPoint_translates_lastFrameRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:13:19.286504+00:00
 -- url     : https://prove2.me/theorems/6954076a-acb1-5140-95ad-489465279d20

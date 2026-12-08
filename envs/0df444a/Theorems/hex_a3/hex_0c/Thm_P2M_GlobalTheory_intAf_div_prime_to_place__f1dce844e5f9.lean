@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_0c.Thm_P2M_GlobalTheory_intAf_div_prime_to_place__f1dce844e5f9
 -- name    : P2M_GlobalTheory_intAf_div_prime_to_place__f1dce844e5f9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:58:22.592638+00:00
 -- url     : https://prove2.me/theorems/a30c35bc-0e04-50f7-a0e7-0bb6fc9209a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_85.Thm_GlobalTheory_CompanionTheory_SuppFinTw_glue
 -- name    : GlobalTheory.CompanionTheory.SuppFinTw.glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:38:33.715287+00:00
 -- url     : https://prove2.me/theorems/e185963e-3ec1-543f-ad9a-7c96ad53aebc

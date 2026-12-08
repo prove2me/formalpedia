@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_9a.Thm_GlobalTheory_Core_TieSign_coefX_eq
 -- name    : GlobalTheory.Core.TieSign.coefX_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:28:02.443947+00:00
 -- url     : https://prove2.me/theorems/8c9a45c5-5808-5916-bd7d-be5d18b24148

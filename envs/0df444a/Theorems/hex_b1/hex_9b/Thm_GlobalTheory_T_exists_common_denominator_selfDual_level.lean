@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9b.Thm_GlobalTheory_T_exists_common_denominator_selfDual_level
 -- name    : GlobalTheory.T.exists_common_denominator_selfDual_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:34:47.845584+00:00
 -- url     : https://prove2.me/theorems/b19bd1f7-e380-5b67-9bf4-15ec25b61f6d

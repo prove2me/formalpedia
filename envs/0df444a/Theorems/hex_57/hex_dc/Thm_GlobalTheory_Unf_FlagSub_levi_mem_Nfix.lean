@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_dc.Thm_GlobalTheory_Unf_FlagSub_levi_mem_Nfix
 -- name    : GlobalTheory.Unf.FlagSub.levi_mem_Nfix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:10:07.731925+00:00
 -- url     : https://prove2.me/theorems/57dc55f6-67d0-581d-87db-83520ee4c2cc

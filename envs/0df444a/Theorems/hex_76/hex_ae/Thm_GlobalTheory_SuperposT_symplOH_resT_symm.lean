@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ae.Thm_GlobalTheory_SuperposT_symplOH_resT_symm
 -- name    : GlobalTheory.SuperposT.symplOH_resT_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:23:37.795141+00:00
 -- url     : https://prove2.me/theorems/76ae83c0-b3c8-5c08-af30-f1902d8c13a9

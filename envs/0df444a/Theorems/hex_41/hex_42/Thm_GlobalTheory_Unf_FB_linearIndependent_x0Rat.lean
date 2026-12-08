@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_42.Thm_GlobalTheory_Unf_FB_linearIndependent_x0Rat
 -- name    : GlobalTheory.Unf.FB.linearIndependent_x0Rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:14:16.28845+00:00
 -- url     : https://prove2.me/theorems/41426045-b6ec-5058-b144-a8502639c9e4

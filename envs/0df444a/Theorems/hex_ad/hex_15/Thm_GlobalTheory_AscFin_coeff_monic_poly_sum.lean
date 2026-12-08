@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_15.Thm_GlobalTheory_AscFin_coeff_monic_poly_sum
 -- name    : GlobalTheory.AscFin.coeff_monic_poly_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:00:04.28603+00:00
 -- url     : https://prove2.me/theorems/ad1596c4-b470-51c2-8e37-b961eb987d7f

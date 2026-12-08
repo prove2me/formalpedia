@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_3c.Thm_GlobalTheory_CosDualStep_smul_homLat_mul
 -- name    : GlobalTheory.CosDualStep.smul_homLat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:33:19.386205+00:00
 -- url     : https://prove2.me/theorems/e43ca786-c31b-5ec8-869f-9b84fc317450

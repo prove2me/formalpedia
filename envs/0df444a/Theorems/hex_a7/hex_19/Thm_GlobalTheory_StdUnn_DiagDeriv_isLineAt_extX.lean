@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_19.Thm_GlobalTheory_StdUnn_DiagDeriv_isLineAt_extX
 -- name    : GlobalTheory.StdUnn.DiagDeriv.isLineAt_extX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:12:38.124801+00:00
 -- url     : https://prove2.me/theorems/a719da31-e2a3-5c02-8e58-5cbedaf6d184

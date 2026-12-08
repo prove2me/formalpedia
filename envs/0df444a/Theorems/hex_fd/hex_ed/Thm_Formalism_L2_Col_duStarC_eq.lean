@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ed.Thm_Formalism_L2_Col_duStarC_eq
 -- name    : Formalism.L2.Col.duStarC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:11:40.470049+00:00
 -- url     : https://prove2.me/theorems/fdeda846-7eac-5fcf-9f80-b9a802a4e9ff

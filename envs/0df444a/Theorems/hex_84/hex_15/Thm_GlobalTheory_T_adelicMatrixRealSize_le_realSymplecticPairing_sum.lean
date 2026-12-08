@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_15.Thm_GlobalTheory_T_adelicMatrixRealSize_le_realSymplecticPairing_sum
 -- name    : GlobalTheory.T.adelicMatrixRealSize_le_realSymplecticPairing_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:26:36.66058+00:00
 -- url     : https://prove2.me/theorems/8415700c-8897-5604-b5a7-44594001c671

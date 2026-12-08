@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3d.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_shiftW_shiftW_neg
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.shiftW_shiftW_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:06:54.490262+00:00
 -- url     : https://prove2.me/theorems/a73d6927-3c80-53b2-9523-4fcd64976a47

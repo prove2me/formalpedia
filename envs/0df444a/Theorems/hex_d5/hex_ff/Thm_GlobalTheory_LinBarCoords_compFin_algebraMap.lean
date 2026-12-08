@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ff.Thm_GlobalTheory_LinBarCoords_compFin_algebraMap
 -- name    : GlobalTheory.LinBarCoords.compFin_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:19:57.104026+00:00
 -- url     : https://prove2.me/theorems/d5ffcfd7-4a63-573d-aa6b-78519dc36a34

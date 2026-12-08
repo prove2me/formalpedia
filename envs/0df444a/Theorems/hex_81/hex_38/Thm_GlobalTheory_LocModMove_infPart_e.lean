@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_38.Thm_GlobalTheory_LocModMove_infPart_e
 -- name    : GlobalTheory.LocModMove.infPart_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:19:06.989693+00:00
 -- url     : https://prove2.me/theorems/8138d521-4e20-551e-ad31-9dc5bd11c1c3

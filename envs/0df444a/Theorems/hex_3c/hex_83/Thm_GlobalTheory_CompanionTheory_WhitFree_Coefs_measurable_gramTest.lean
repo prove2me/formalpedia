@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_83.Thm_GlobalTheory_CompanionTheory_WhitFree_Coefs_measurable_gramTest
 -- name    : GlobalTheory.CompanionTheory.WhitFree.Coefs.measurable_gramTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:31:47.558084+00:00
 -- url     : https://prove2.me/theorems/3c83aa64-ae85-502b-813b-f1fdea2bb510

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_24.Thm_GlobalTheory_ThreeLayers_act_coords
 -- name    : GlobalTheory.ThreeLayers.act_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:03:09.525483+00:00
 -- url     : https://prove2.me/theorems/0724ecd9-acb1-5d21-a6ea-000074a93205

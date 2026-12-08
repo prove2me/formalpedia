@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_08.Thm_GlobalTheory_LocMod_PinModel_exists_ord
 -- name    : GlobalTheory.LocMod.PinModel.exists_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:27:59.295953+00:00
 -- url     : https://prove2.me/theorems/97080e3c-dc56-57ec-b07a-0f132770b92f

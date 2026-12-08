@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_03.Thm_GlobalTheory_LocMod_TransLaw_zCol_e
 -- name    : GlobalTheory.LocMod.TransLaw.zCol_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:54:30.51364+00:00
 -- url     : https://prove2.me/theorems/24030f09-ebd8-5c66-82ae-52a6ecb364a7

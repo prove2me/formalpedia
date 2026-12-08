@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_76.Thm_PositivityTheory_Rg_Rs_SliceClasses_ctn_add
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.ctn_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:47:22.984685+00:00
 -- url     : https://prove2.me/theorems/c276ae4a-83d1-558c-a22c-53a1e9ee6925

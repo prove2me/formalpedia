@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b7.Thm_GlobalTheory_TrueCx_flagConst_add
 -- name    : GlobalTheory.TrueCx.flagConst_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:31:34.365646+00:00
 -- url     : https://prove2.me/theorems/0cb74fca-7cca-5912-b114-780b9a0ac8fc

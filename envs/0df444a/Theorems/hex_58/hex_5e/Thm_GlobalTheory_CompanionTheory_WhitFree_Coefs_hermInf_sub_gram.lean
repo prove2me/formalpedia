@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_5e.Thm_GlobalTheory_CompanionTheory_WhitFree_Coefs_hermInf_sub_gram
 -- name    : GlobalTheory.CompanionTheory.WhitFree.Coefs.hermInf_sub_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:32:58.401665+00:00
 -- url     : https://prove2.me/theorems/585e3a50-1629-512d-9ccc-1dd0343fe163

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_00.Thm_Formalism_L2_Col_modP_mk_osmul
 -- name    : Formalism.L2.Col.modP.mk_osmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:11:04.975795+00:00
 -- url     : https://prove2.me/theorems/de0066d0-4890-5662-8952-3803ac3fd6c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_50.Thm_GlobalTheory_IwaPlace_exists_grpAt_of_dual_frames
 -- name    : GlobalTheory.IwaPlace.exists_grpAt_of_dual_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:16:58.638978+00:00
 -- url     : https://prove2.me/theorems/96502764-4697-559a-acab-e1c8fe0ca350

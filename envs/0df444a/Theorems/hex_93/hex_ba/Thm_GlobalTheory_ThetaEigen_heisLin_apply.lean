@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ba.Thm_GlobalTheory_ThetaEigen_heisLin_apply
 -- name    : GlobalTheory.ThetaEigen.heisLin_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:26:27.849436+00:00
 -- url     : https://prove2.me/theorems/93ba77dd-5248-5018-8440-bbfe1a7dffd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_04.Thm_GlobalTheory_FlatTransLaw_mul_up_eq_zero
 -- name    : GlobalTheory.FlatTransLaw.mul_up_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:57:43.828671+00:00
 -- url     : https://prove2.me/theorems/80045c1d-6fad-547c-8756-387267afb002

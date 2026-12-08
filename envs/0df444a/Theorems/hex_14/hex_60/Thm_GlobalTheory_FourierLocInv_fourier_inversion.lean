@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_60.Thm_GlobalTheory_FourierLocInv_fourier_inversion
 -- name    : GlobalTheory.FourierLocInv.fourier_inversion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:31:28.633348+00:00
 -- url     : https://prove2.me/theorems/14608b05-9d09-5d73-8257-8a8a835a2185

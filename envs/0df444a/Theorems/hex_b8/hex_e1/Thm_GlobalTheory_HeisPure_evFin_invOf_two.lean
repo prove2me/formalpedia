@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_e1.Thm_GlobalTheory_HeisPure_evFin_invOf_two
 -- name    : GlobalTheory.HeisPure.evFin_invOf_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:22:08.856527+00:00
 -- url     : https://prove2.me/theorems/b8e1ed72-9268-594d-8f62-cc668248e66d

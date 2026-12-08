@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_27.Thm_GlobalTheory_FinPl_RdInt_entry_mem
 -- name    : GlobalTheory.FinPl.RdInt.entry_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:09:56.147217+00:00
 -- url     : https://prove2.me/theorems/7027fb7b-8d0c-5db4-ab6f-6c9d0adcfbed

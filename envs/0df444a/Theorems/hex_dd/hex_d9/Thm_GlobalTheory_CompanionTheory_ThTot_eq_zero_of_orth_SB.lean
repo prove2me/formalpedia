@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_d9.Thm_GlobalTheory_CompanionTheory_ThTot_eq_zero_of_orth_SB
 -- name    : GlobalTheory.CompanionTheory.ThTot.eq_zero_of_orth_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:02:07.986361+00:00
 -- url     : https://prove2.me/theorems/ddd95046-4c06-58a0-894c-71fe5c6f24e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_be.Thm_GlobalTheory_Published_ThetaConvModel_absThetaInt_pos
 -- name    : GlobalTheory.Published.ThetaConvModel.absThetaInt_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:32:37.896083+00:00
 -- url     : https://prove2.me/theorems/e5be23be-f47c-5089-b73e-f07f8e2be75f

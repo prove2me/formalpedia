@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_c6.Thm_GlobalTheory_FinPl_LatIndHalf_mulVec_sec
 -- name    : GlobalTheory.FinPl.LatIndHalf.mulVec_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:04:27.860314+00:00
 -- url     : https://prove2.me/theorems/1cc6f0e8-3773-5afe-bbf3-59ff5c70b2f2

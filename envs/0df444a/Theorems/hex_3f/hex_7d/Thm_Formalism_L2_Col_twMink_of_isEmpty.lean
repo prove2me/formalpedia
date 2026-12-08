@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7d.Thm_Formalism_L2_Col_twMink_of_isEmpty
 -- name    : Formalism.L2.Col.twMink_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:11:21.403952+00:00
 -- url     : https://prove2.me/theorems/3f7d4b3b-91d1-55d0-b176-1edecc3f6f34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e5.Thm_PositivityTheory_Rg_BcB_F_Slots_continuous_cpH
 -- name    : PositivityTheory.Rg.BcB.F.Slots.continuous_cpH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:36:29.951813+00:00
 -- url     : https://prove2.me/theorems/84e50439-e7e3-5822-9d99-0d78dcaa754d

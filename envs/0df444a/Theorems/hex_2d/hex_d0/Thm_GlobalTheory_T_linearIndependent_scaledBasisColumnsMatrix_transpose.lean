@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d0.Thm_GlobalTheory_T_linearIndependent_scaledBasisColumnsMatrix_transpose
 -- name    : GlobalTheory.T.linearIndependent_scaledBasisColumnsMatrix_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:38:18.431627+00:00
 -- url     : https://prove2.me/theorems/2dd06211-4691-5283-9343-a2102f60877c

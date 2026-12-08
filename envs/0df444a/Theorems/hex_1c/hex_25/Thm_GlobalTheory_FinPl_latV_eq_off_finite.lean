@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_25.Thm_GlobalTheory_FinPl_latV_eq_off_finite
 -- name    : GlobalTheory.FinPl.latV_eq_off_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:07:51.775235+00:00
 -- url     : https://prove2.me/theorems/1c251758-363c-596f-95da-8c215d411a1c

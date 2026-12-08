@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_65.Thm_GlobalTheory_IwaIdeals_principal_at
 -- name    : GlobalTheory.IwaIdeals.principal_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:31:48.432464+00:00
 -- url     : https://prove2.me/theorems/10654bb2-5aaa-5689-bcc0-e36125fab6f1

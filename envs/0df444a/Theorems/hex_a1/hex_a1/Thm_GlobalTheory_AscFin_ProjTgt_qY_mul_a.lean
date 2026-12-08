@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a1.Thm_GlobalTheory_AscFin_ProjTgt_qY_mul_a
 -- name    : GlobalTheory.AscFin.ProjTgt.qY_mul_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:56:56.783024+00:00
 -- url     : https://prove2.me/theorems/a1a113a3-369c-51b2-b9c8-61b1c2703f9e

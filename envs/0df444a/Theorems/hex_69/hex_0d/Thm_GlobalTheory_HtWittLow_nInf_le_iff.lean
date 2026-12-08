@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_0d.Thm_GlobalTheory_HtWittLow_nInf_le_iff
 -- name    : GlobalTheory.HtWittLow.nInf_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:00:39.034565+00:00
 -- url     : https://prove2.me/theorems/690d2612-8d2e-5dbf-9c86-f93963e67e0c

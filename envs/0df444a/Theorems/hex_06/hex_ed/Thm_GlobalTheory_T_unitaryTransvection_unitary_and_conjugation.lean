@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ed.Thm_GlobalTheory_T_unitaryTransvection_unitary_and_conjugation
 -- name    : GlobalTheory.T.unitaryTransvection_unitary_and_conjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:16:31.82033+00:00
 -- url     : https://prove2.me/theorems/06ed9865-ec08-5801-9bb2-4092e5383dea

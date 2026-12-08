@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_33.Thm_GlobalTheory_BiTransfer_snd_inr
 -- name    : GlobalTheory.BiTransfer.snd_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:05:33.133361+00:00
 -- url     : https://prove2.me/theorems/1e33a068-181f-5262-944a-4f343ea0e4d9

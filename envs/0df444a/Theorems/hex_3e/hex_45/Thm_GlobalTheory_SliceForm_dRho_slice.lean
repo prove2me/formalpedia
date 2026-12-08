@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_45.Thm_GlobalTheory_SliceForm_dRho_slice
 -- name    : GlobalTheory.SliceForm.dRho_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:30:07.28491+00:00
 -- url     : https://prove2.me/theorems/3e45aa5f-3e65-5bfc-8d6d-881341095965

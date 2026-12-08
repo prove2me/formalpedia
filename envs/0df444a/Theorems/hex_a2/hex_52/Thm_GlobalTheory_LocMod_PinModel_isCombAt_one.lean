@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_52.Thm_GlobalTheory_LocMod_PinModel_isCombAt_one
 -- name    : GlobalTheory.LocMod.PinModel.isCombAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:29:07.521661+00:00
 -- url     : https://prove2.me/theorems/a252a2bb-1a46-53f4-bc1c-1ed59cc82539

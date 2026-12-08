@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_8a.Thm_CompanionTheory_WaveGrid_WAt_V_sum
 -- name    : CompanionTheory.WaveGrid.WAt.V_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:32:51.097903+00:00
 -- url     : https://prove2.me/theorems/9c8a27d3-bcb7-564a-b8e3-94fdd60ddcf0

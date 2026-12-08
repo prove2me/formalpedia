@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3c.Thm_GlobalTheory_LocTwist_twist_apply
 -- name    : GlobalTheory.LocTwist.twist_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:31:24.024768+00:00
 -- url     : https://prove2.me/theorems/773c5e26-2154-58f3-bf57-11ae8961cab6

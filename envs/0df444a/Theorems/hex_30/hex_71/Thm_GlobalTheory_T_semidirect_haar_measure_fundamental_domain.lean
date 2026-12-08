@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_71.Thm_GlobalTheory_T_semidirect_haar_measure_fundamental_domain
 -- name    : GlobalTheory.T.semidirect_haar_measure_fundamental_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:26:24.110411+00:00
 -- url     : https://prove2.me/theorems/3071a05d-5c02-5e49-8384-4d7b8ba71f23

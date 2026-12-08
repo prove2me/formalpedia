@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_bb.Thm_PositivityTheory_Rg_Rsw_L_LRowTotal_finBump
 -- name    : PositivityTheory.Rg.Rsw.L.LRowTotal.finBump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:02:30.334084+00:00
 -- url     : https://prove2.me/theorems/41bb6866-96d1-502b-8938-579467a4672a

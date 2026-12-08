@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_5f.Thm_GlobalTheory_Unf_LinkGram_link_gram
 -- name    : GlobalTheory.Unf.LinkGram.link_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:08:14.742586+00:00
 -- url     : https://prove2.me/theorems/f05f41b2-3d93-5494-b3eb-5548c1069fe8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_29.Thm_GlobalTheory_LocModMove_mtMul
 -- name    : GlobalTheory.LocModMove.mtMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:26:22.186357+00:00
 -- url     : https://prove2.me/theorems/00299a1a-dabe-5224-8a2d-ff12c4bc0401

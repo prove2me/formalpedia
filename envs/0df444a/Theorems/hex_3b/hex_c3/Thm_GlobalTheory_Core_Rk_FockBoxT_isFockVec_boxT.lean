@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c3.Thm_GlobalTheory_Core_Rk_FockBoxT_isFockVec_boxT
 -- name    : GlobalTheory.Core.Rk.FockBoxT.isFockVec_boxT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T20:59:10.780331+00:00
 -- url     : https://prove2.me/theorems/3bc3d49e-2927-538a-bd71-d8ac1fc2e863

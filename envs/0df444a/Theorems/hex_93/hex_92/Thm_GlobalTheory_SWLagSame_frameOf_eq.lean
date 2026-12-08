@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_92.Thm_GlobalTheory_SWLagSame_frameOf_eq
 -- name    : GlobalTheory.SWLagSame.frameOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:12:07.164326+00:00
 -- url     : https://prove2.me/theorems/93927566-9aeb-5308-9355-66c607a53721

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_9b.Thm_GlobalTheory_Core_SBesFlagTie_core
 -- name    : GlobalTheory.Core.SBesFlagTie.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:12:29.725192+00:00
 -- url     : https://prove2.me/theorems/169b1440-e96d-5a13-92d0-5483aa5e3b2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_75.Thm_GlobalTheory_T_integralFiniteAdele_supported_div_prime_to_place
 -- name    : GlobalTheory.T.integralFiniteAdele_supported_div_prime_to_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:31:19.554083+00:00
 -- url     : https://prove2.me/theorems/a1755ea3-8bd0-5395-8283-5cbce5430515

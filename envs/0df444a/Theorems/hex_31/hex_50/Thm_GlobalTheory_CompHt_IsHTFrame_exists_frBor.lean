@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_50.Thm_GlobalTheory_CompHt_IsHTFrame_exists_frBor
 -- name    : GlobalTheory.CompHt.IsHTFrame.exists_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:49:21.488459+00:00
 -- url     : https://prove2.me/theorems/31507e50-4e67-5db8-9a26-11a9296eaaf6

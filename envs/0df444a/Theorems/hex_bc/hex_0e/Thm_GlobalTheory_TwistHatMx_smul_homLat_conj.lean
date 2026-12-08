@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_0e.Thm_GlobalTheory_TwistHatMx_smul_homLat_conj
 -- name    : GlobalTheory.TwistHatMx.smul_homLat_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:52:24.786605+00:00
 -- url     : https://prove2.me/theorems/bc0e4fbd-e29b-50bf-9c44-0f3beac4782d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_15.Thm_Formalism_L2_Col_recAtT_emb_mem_Mram
 -- name    : Formalism.L2.Col.recAtT_emb_mem_Mram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:11:48.867592+00:00
 -- url     : https://prove2.me/theorems/ff15c9f1-bbf3-54d6-95ab-21d27fa56297

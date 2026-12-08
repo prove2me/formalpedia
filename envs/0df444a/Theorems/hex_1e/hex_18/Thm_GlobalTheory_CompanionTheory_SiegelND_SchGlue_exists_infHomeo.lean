@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_18.Thm_GlobalTheory_CompanionTheory_SiegelND_SchGlue_exists_infHomeo
 -- name    : GlobalTheory.CompanionTheory.SiegelND.SchGlue.exists_infHomeo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:33:30.900477+00:00
 -- url     : https://prove2.me/theorems/1e181cfd-d55f-504c-be31-2dbd3390a3f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b5.Thm_GlobalTheory_LocMod_Place_isComp_of_chrEq
 -- name    : GlobalTheory.LocMod.Place.isComp_of_chrEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:58:20.92823+00:00
 -- url     : https://prove2.me/theorems/c7b5c4d3-a305-5697-b05d-7c7d826927a3

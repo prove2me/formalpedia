@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_da.Thm_GlobalTheory_HtWittLow_vInf_le_iff
 -- name    : GlobalTheory.HtWittLow.vInf_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:04:34.540775+00:00
 -- url     : https://prove2.me/theorems/94da7564-c8b7-5eb5-b359-f130fed363e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d7.Thm_GlobalTheory_CompanionTheory_Eis_coeffAt_neg_one_zeta
 -- name    : GlobalTheory.CompanionTheory.Eis.coeffAt_neg_one_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:20:30.555239+00:00
 -- url     : https://prove2.me/theorems/e6d7a730-3d48-57ea-b84f-b741c1469a5c

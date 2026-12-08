@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_1c.Thm_GlobalTheory_T_exists_realCentralCharacter_definiteVertexMultiplicity
 -- name    : GlobalTheory.T.exists_realCentralCharacter_definiteVertexMultiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:49:11.299008+00:00
 -- url     : https://prove2.me/theorems/e41cad5e-b72f-5700-aaae-435fa66d4b30

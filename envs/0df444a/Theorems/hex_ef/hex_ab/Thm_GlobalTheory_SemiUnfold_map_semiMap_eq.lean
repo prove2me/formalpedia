@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ab.Thm_GlobalTheory_SemiUnfold_map_semiMap_eq
 -- name    : GlobalTheory.SemiUnfold.map_semiMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:49:56.025164+00:00
 -- url     : https://prove2.me/theorems/efabf9a7-9125-56f7-82b2-f149c2739595

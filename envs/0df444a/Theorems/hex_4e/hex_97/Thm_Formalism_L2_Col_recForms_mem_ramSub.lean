@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_97.Thm_Formalism_L2_Col_recForms_mem_ramSub
 -- name    : Formalism.L2.Col.recForms_mem_ramSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:10:59.197286+00:00
 -- url     : https://prove2.me/theorems/4e97c3b3-4199-5d04-bf76-b57c9dadb0b3

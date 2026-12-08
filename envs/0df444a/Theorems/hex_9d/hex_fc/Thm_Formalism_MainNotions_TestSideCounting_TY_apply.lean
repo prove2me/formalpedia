@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_fc.Thm_Formalism_MainNotions_TestSideCounting_TY_apply
 -- name    : Formalism.MainNotions.TestSideCounting.TY_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:18:02.084777+00:00
 -- url     : https://prove2.me/theorems/9dfc8bb7-998d-59af-9235-c831ec6919ca

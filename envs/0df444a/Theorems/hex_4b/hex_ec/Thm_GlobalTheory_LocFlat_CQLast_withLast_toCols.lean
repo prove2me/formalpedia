@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ec.Thm_GlobalTheory_LocFlat_CQLast_withLast_toCols
 -- name    : GlobalTheory.LocFlat.CQLast.withLast_toCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:20:41.956874+00:00
 -- url     : https://prove2.me/theorems/4bec9b8f-3b3d-523e-b242-a50f9fa9edb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ac.Thm_GlobalTheory_LocGrp_isLoc_unique
 -- name    : GlobalTheory.LocGrp.isLoc_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:52:21.486714+00:00
 -- url     : https://prove2.me/theorems/efac9f73-dd30-549b-b4ab-fe81492e1df4

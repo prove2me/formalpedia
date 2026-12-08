@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8c.Thm_GlobalTheory_AvgKill_average_kills_theta
 -- name    : GlobalTheory.AvgKill.average_kills_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:22:18.971222+00:00
 -- url     : https://prove2.me/theorems/8e8cdebe-e5f7-5790-bc14-f3b4b16d5799

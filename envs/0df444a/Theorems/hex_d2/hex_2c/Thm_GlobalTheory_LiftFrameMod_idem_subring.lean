@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_2c.Thm_GlobalTheory_LiftFrameMod_idem_subring
 -- name    : GlobalTheory.LiftFrameMod.idem_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:37:36.35834+00:00
 -- url     : https://prove2.me/theorems/d22c0ffc-d432-534f-8489-18d0bbb652bf

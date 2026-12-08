@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_cb.Thm_GlobalTheory_HtOrth_quotHeight_orthDec_cmp
 -- name    : GlobalTheory.HtOrth.quotHeight_orthDec_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:04:56.363396+00:00
 -- url     : https://prove2.me/theorems/81cb892a-40c6-5c00-80ac-b66ac39c0dda

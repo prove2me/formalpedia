@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fa.Thm_GlobalTheory_CompanionTheory_Chain_blockX_scaleHyp
 -- name    : GlobalTheory.CompanionTheory.Chain.blockX_scaleHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:40:50.335492+00:00
 -- url     : https://prove2.me/theorems/abfa45be-988b-56ad-9992-e20037969dce

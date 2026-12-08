@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d6.Thm_GlobalTheory_SWLagSame_keeps_map_iff
 -- name    : GlobalTheory.SWLagSame.keeps_map_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:13:13.506543+00:00
 -- url     : https://prove2.me/theorems/52d60c82-2466-560b-8edb-e6b84c121807

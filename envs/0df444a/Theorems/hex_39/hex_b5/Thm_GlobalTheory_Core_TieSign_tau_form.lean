@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b5.Thm_GlobalTheory_Core_TieSign_tau_form
 -- name    : GlobalTheory.Core.TieSign.tau_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:28:43.675684+00:00
 -- url     : https://prove2.me/theorems/39b581bb-1abd-5053-ab6a-b86d8de734e1

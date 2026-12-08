@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_87.Thm_GlobalTheory_T_exists_unitary_equiv_conj_of_gram_transpose_eq_neg
 -- name    : GlobalTheory.T.exists_unitary_equiv_conj_of_gram_transpose_eq_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:46:19.813417+00:00
 -- url     : https://prove2.me/theorems/0087547b-b59e-5588-a272-b80f8f872fb9

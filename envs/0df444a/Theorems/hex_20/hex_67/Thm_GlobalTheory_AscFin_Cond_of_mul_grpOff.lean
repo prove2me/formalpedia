@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_67.Thm_GlobalTheory_AscFin_Cond_of_mul_grpOff
 -- name    : GlobalTheory.AscFin.Cond.of_mul_grpOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:04:44.743708+00:00
 -- url     : https://prove2.me/theorems/2067ec40-b622-53d3-bad1-707714459aa2

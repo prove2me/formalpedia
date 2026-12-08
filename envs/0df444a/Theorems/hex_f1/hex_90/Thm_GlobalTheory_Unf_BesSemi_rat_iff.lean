@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_90.Thm_GlobalTheory_Unf_BesSemi_rat_iff
 -- name    : GlobalTheory.Unf.BesSemi.rat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:22:34.85624+00:00
 -- url     : https://prove2.me/theorems/f1903dea-f3ef-520b-9435-91e92083be47

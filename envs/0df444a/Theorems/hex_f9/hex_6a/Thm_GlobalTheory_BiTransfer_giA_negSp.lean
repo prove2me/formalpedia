@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_6a.Thm_GlobalTheory_BiTransfer_giA_negSp
 -- name    : GlobalTheory.BiTransfer.giA_negSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:05:21.985485+00:00
 -- url     : https://prove2.me/theorems/f96a9cd7-4957-50cd-ad04-91f617770613

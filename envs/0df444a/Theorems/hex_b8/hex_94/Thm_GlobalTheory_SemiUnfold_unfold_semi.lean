@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_94.Thm_GlobalTheory_SemiUnfold_unfold_semi
 -- name    : GlobalTheory.SemiUnfold.unfold_semi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:50:54.411138+00:00
 -- url     : https://prove2.me/theorems/b894f264-263e-5b3b-8674-746fc818f07b

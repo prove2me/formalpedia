@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e7.Thm_GlobalTheory_Core_TieSign_evV_trace
 -- name    : GlobalTheory.Core.TieSign.evV_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:28:06.272901+00:00
 -- url     : https://prove2.me/theorems/b5e771f7-9af6-5b7e-a454-26858204fe8f

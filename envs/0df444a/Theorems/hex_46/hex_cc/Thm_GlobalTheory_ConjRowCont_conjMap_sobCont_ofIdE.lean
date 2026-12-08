@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_cc.Thm_GlobalTheory_ConjRowCont_conjMap_sobCont_ofIdE
 -- name    : GlobalTheory.ConjRowCont.conjMap_sobCont_ofIdE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:20:59.351876+00:00
 -- url     : https://prove2.me/theorems/46ccb3ac-b160-5fd6-b91f-789c35e3c71b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_56.Thm_GlobalTheory_NormRatio_SphCoset_reads_sum
 -- name    : GlobalTheory.NormRatio.SphCoset.reads_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:30:48.212429+00:00
 -- url     : https://prove2.me/theorems/de5638cb-ca08-5a1c-8657-2830646577ca

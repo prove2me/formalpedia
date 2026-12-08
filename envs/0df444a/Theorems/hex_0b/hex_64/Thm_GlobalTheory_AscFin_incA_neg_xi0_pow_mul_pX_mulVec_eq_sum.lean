@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_64.Thm_GlobalTheory_AscFin_incA_neg_xi0_pow_mul_pX_mulVec_eq_sum
 -- name    : GlobalTheory.AscFin.incA_neg_xi0_pow_mul_pX_mulVec_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:57:15.623689+00:00
 -- url     : https://prove2.me/theorems/0b64d647-1790-5b7d-a118-96122dfdb4fb

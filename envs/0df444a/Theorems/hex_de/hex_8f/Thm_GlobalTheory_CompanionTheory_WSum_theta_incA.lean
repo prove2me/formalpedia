@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_8f.Thm_GlobalTheory_CompanionTheory_WSum_theta_incA
 -- name    : GlobalTheory.CompanionTheory.WSum.theta_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:17:26.182629+00:00
 -- url     : https://prove2.me/theorems/de8ff622-c7c6-5d87-9567-3a17e592fc8a

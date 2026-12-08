@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_63.Thm_GlobalTheory_CompanionTheory_Chain_Frames_psiN_rat
 -- name    : GlobalTheory.CompanionTheory.Chain.Frames.psiN_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:38:50.518003+00:00
 -- url     : https://prove2.me/theorems/5d634150-793e-574a-8108-eb30a9b90b50

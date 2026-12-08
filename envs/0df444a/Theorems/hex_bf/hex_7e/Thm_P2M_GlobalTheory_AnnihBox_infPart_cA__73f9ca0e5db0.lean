@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_7e.Thm_P2M_GlobalTheory_AnnihBox_infPart_cA__73f9ca0e5db0
 -- name    : P2M_GlobalTheory_AnnihBox_infPart_cA__73f9ca0e5db0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:49:11.079398+00:00
 -- url     : https://prove2.me/theorems/bf7e5f9c-01c8-5584-838e-7a2062209048

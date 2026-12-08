@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for Formalism.L2.Col.GFam.Ev.opOn_comp
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-08T00:49:04.418725+00:00
+-- url     : https://prove2.me/submissions/631b1fff-4ca9-4995-84a5-1c498be43719
+
+import Mathlib
+import Definitions.hex_78.hex_93.Def_Formalism_LocalToGlobal_Columns_Record
+import Definitions.hex_ab.hex_35.Def_Formalism_LocalToGlobal_Columns_FiniteDimensionalForms
+import Definitions.hex_a9.hex_8a.Def_Formalism_LocalToGlobal_Columns_GFamEv
+import Theorems.hex_34.hex_ae.Thm_Formalism_L2_Col_GFam_Ev_atPt_eq
+import Theorems.hex_f6.hex_58.Thm_Formalism_MainNotions_G_KapIDef_mem
+import Theorems.hex_c8.hex_d2.Thm_Formalism_ThetaLiftIndependence_ChainScalarLemmas_mem
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Module Matrix
+open scoped TensorProduct
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.Col
+open Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.L2.DIV Formalism.L2.Forms
+open Formalism.L2.Col.GFam
+variable {K : Type} [Field K] [NumberField K] [StarRing K]
+open Formalism.L2.Col.GFam.Ev
+variable {F : GFam K} {σ : K →+* ℂ} (E : F.Ev σ)
+namespace Formalism.L2.Col.GFam.Ev
+theorem _root_.solution (hf : F.Free) (δ δ' : F.Pt → F.Pt)
+    (hδ' : ∀ (b : F.β) (g : F.G b) (d : F.D b), ∃ g' : F.G (δ' ⟨b, d⟩).1,
+      δ' ⟨b, g • d⟩ = ⟨(δ' ⟨b, d⟩).1, g' • (δ' ⟨b, d⟩).2⟩ ∧ E.tr _ g' = E.tr b g) :
+    E.opOn δ ∘ₗ E.opOn δ' = E.opOn fun p => δ' (δ p) := by
+  ext Φ c : 2
+  show E.trPt (δ (F.repPt c)) (E.atPt (δ' (F.repPt (F.cls (δ (F.repPt c))))) Φ) = E.atPt (δ' (δ (F.repPt c))) Φ
+  generalize δ (F.repPt c) = p
+  obtain ⟨b, d⟩ := p
+  obtain ⟨g', h1, h2⟩ := hδ' b ((F.mem b).outSec.mv d) ((F.mem b).outSec.rep ((F.mem b).cls d))
+  rw [(F.mem b).outSec.mv_smul d] at h1
+  rw [h1]
+  show E.tr b ((F.mem b).outSec.mv d) (E.atPt (δ' ⟨b, (F.mem b).outSec.rep ((F.mem b).cls d)⟩) Φ) = _
+  generalize δ' ⟨b, (F.mem b).outSec.rep ((F.mem b).cls d)⟩ = q at g' h2
+  obtain ⟨b', d'⟩ := q
+  rw [E.atPt_eq hf Φ b' (g' • d') ((F.mem b').cls d') (g' * (F.mem b').outSec.mv d')
+    (by rw [mul_smul, (F.mem b').outSec.mv_smul]), map_mul, h2]
+  rfl
+end Formalism.L2.Col.GFam.Ev

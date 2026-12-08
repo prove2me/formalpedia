@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_73.Thm_GlobalTheory_HtOrth_of_sizes
 -- name    : GlobalTheory.HtOrth.of_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:01:49.81135+00:00
 -- url     : https://prove2.me/theorems/b1737f29-e780-5175-86f4-deaa6ddc025c

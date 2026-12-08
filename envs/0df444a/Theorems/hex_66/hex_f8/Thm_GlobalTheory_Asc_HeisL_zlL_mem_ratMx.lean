@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f8.Thm_GlobalTheory_Asc_HeisL_zlL_mem_ratMx
 -- name    : GlobalTheory.Asc.HeisL.zlL_mem_ratMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:58:51.776636+00:00
 -- url     : https://prove2.me/theorems/66f85c55-442e-5f44-8f5e-6fbb0ab1ef1a

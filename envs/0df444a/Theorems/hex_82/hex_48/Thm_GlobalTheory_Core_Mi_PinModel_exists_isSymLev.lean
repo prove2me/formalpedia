@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_48.Thm_GlobalTheory_Core_Mi_PinModel_exists_isSymLev
 -- name    : GlobalTheory.Core.Mi.PinModel.exists_isSymLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:39:05.070758+00:00
 -- url     : https://prove2.me/theorems/82489f20-e19a-5d87-8496-5786a4a217c6

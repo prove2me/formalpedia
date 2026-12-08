@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_92.Thm_GlobalTheory_ClassCount_levRow_congLev_le
 -- name    : GlobalTheory.ClassCount.levRow_congLev_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:40:42.06778+00:00
 -- url     : https://prove2.me/theorems/d59254de-f4b1-54fc-abc3-4666d79c1ddb

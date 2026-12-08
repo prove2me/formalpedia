@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c1.Thm_GlobalTheory_FlatUnip_smul_three
 -- name    : GlobalTheory.FlatUnip.smul_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:30:32.142944+00:00
 -- url     : https://prove2.me/theorems/90c1739b-eb27-58ad-80b4-c57e1438df03

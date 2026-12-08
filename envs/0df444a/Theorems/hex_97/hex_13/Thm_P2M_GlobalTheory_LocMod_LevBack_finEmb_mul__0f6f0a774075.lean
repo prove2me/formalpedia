@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_13.Thm_P2M_GlobalTheory_LocMod_LevBack_finEmb_mul__0f6f0a774075
 -- name    : P2M_GlobalTheory_LocMod_LevBack_finEmb_mul__0f6f0a774075
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:19:43.135486+00:00
 -- url     : https://prove2.me/theorems/97135d38-5048-5484-8ff4-c13c2bf6c816

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_bc.Thm_GlobalTheory_FinPl_CosetPairing_char_coset
 -- name    : GlobalTheory.FinPl.CosetPairing.char_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:41:42.94575+00:00
 -- url     : https://prove2.me/theorems/78bc483c-44c0-5bbc-a519-87dcbd65326a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_56.Thm_PositivityTheory_RgJS_UnitExponent_norm_absChar_zc
 -- name    : PositivityTheory.RgJS.UnitExponent.norm_absChar_zc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:47:22.616327+00:00
 -- url     : https://prove2.me/theorems/555637d8-fe7a-55fb-99ad-c5c73fee8594

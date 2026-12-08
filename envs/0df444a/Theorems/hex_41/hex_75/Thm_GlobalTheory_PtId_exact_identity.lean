@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_75.Thm_GlobalTheory_PtId_exact_identity
 -- name    : GlobalTheory.PtId.exact_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:22:53.735311+00:00
 -- url     : https://prove2.me/theorems/4175e48e-1481-516d-8d1a-e27e7df23a00

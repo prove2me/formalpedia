@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_61.Thm_OptTwoSrcExt_corollary_4_4
 -- name    : OptTwoSrcExt.corollary_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T20:25:30.121976+00:00
 -- url     : https://prove2.me/theorems/c4610fc3-d8e6-4c4c-9d6e-3702aa651930

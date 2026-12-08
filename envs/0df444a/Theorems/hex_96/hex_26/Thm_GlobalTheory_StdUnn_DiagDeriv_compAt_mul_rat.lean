@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_26.Thm_GlobalTheory_StdUnn_DiagDeriv_compAt_mul_rat
 -- name    : GlobalTheory.StdUnn.DiagDeriv.compAt_mul_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:11:57.086005+00:00
 -- url     : https://prove2.me/theorems/962638df-b1fd-5d7b-b66b-225f36fa2dd1

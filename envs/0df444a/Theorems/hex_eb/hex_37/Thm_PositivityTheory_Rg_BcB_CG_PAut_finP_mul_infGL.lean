@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_37.Thm_PositivityTheory_Rg_BcB_CG_PAut_finP_mul_infGL
 -- name    : PositivityTheory.Rg.BcB.CG.PAut.finP_mul_infGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:48:36.52134+00:00
 -- url     : https://prove2.me/theorems/eb378510-427c-5515-bf65-d05e776ecbbb

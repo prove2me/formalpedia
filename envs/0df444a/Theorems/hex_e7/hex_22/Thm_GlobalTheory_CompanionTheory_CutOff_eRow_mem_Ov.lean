@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_22.Thm_GlobalTheory_CompanionTheory_CutOff_eRow_mem_Ov
 -- name    : GlobalTheory.CompanionTheory.CutOff.eRow_mem_Ov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:24:39.971868+00:00
 -- url     : https://prove2.me/theorems/e722d6f8-3b00-5234-8661-c317adaf969b

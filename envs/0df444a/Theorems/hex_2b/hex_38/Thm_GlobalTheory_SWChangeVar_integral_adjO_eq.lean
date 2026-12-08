@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_38.Thm_GlobalTheory_SWChangeVar_integral_adjO_eq
 -- name    : GlobalTheory.SWChangeVar.integral_adjO_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:08:11.869773+00:00
 -- url     : https://prove2.me/theorems/2b3867d9-6b67-5315-8db7-f38e49c254b8

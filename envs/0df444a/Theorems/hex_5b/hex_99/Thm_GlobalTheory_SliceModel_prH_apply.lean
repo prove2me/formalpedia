@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_99.Thm_GlobalTheory_SliceModel_prH_apply
 -- name    : GlobalTheory.SliceModel.prH_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:21:17.518481+00:00
 -- url     : https://prove2.me/theorems/5b99e6c0-ba15-5a03-a41a-1ec8ad4fd6c0

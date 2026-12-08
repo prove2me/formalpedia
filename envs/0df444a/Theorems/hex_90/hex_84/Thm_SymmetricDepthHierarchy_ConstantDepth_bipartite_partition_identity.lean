@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_84.Thm_SymmetricDepthHierarchy_ConstantDepth_bipartite_partition_identity
 -- name    : SymmetricDepthHierarchy.ConstantDepth.bipartite_partition_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:31:48.728728+00:00
 -- url     : https://prove2.me/theorems/9084b24c-ce44-4d2a-adb8-57307afe1696

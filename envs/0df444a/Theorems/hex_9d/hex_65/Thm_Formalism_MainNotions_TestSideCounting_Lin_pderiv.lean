@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_65.Thm_Formalism_MainNotions_TestSideCounting_Lin_pderiv
 -- name    : Formalism.MainNotions.TestSideCounting.Lin_pderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:17:35.541547+00:00
 -- url     : https://prove2.me/theorems/9d6589a4-f609-538b-9bd8-725ee40074c5

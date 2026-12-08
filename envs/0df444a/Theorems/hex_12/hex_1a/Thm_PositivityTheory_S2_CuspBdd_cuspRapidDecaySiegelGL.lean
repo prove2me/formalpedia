@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_1a.Thm_PositivityTheory_S2_CuspBdd_cuspRapidDecaySiegelGL
 -- name    : PositivityTheory.S2.CuspBdd.cuspRapidDecaySiegelGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:22:34.411165+00:00
 -- url     : https://prove2.me/theorems/121a43c3-0db4-57f6-abcf-c398daeca526

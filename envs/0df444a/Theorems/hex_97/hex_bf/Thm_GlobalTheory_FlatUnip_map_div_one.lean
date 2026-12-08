@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_bf.Thm_GlobalTheory_FlatUnip_map_div_one
 -- name    : GlobalTheory.FlatUnip.map_div_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:31:00.236549+00:00
 -- url     : https://prove2.me/theorems/97bf4595-736a-53ed-b475-b82f38b85145

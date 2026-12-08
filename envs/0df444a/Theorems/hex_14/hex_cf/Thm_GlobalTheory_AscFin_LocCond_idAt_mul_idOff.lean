@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_cf.Thm_GlobalTheory_AscFin_LocCond_idAt_mul_idOff
 -- name    : GlobalTheory.AscFin.LocCond.idAt_mul_idOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:03:39.250366+00:00
 -- url     : https://prove2.me/theorems/14cf2872-2c70-5b08-be01-c6a0b9ef0122

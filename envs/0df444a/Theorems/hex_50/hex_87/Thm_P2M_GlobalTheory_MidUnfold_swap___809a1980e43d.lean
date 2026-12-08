@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_87.Thm_P2M_GlobalTheory_MidUnfold_swap___809a1980e43d
 -- name    : P2M_GlobalTheory_MidUnfold_swap___809a1980e43d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:30:00.927695+00:00
 -- url     : https://prove2.me/theorems/5087d083-3a9c-57c6-8808-75c18e6de74e

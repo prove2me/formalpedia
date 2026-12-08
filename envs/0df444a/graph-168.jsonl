@@ -28773,15 +28773,15 @@
 {"parent": "GlobalTheory.CharDepth.ramOverZ_pos_place", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_IntegralChartDepthLeResidueCharTwoStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharDepth.ramOverZ_pos_place", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ValuationBoundAtResidueCharacteristic", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k2106", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_HarmonicGermValueChartIndependent", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ThInCuspCusp", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsCompletionOfCoreSatisfyingLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Development_AbelianVarietyTheory_Definitions_Jets_EmbShortThLeThetaPlain", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepthTie", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_MemPerGrpOfIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsTopOfCore", "via": ["statement"]}
+{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_HarmonicGermValueChartIndependent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ThInCuspCusp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsCompletionOfCoreSatisfyingLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Development_AbelianVarietyTheory_Definitions_Jets_EmbShortThLeThetaPlain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepthTie", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_MemPerGrpOfIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin.thInCusp_of_laws", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsTopOfCore", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k2198", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipotentCompactFundamentalSetStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DiffsZeroOfLev", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipotentCompactFundamentalSetStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipotentCompactFundamentalSet", "via": ["statement"]}

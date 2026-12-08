@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_57.Thm_GlobalTheory_SchwartzPure_add
 -- name    : GlobalTheory.SchwartzPure.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:02:40.601903+00:00
 -- url     : https://prove2.me/theorems/bb574d66-9fcc-5e52-9759-4583925a98d0

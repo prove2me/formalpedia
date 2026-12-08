@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_95.Thm_GlobalTheory_PoinCount_mem_mul_of_mem
 -- name    : GlobalTheory.PoinCount.mem_mul_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:03:01.233017+00:00
 -- url     : https://prove2.me/theorems/e195ee54-b2e5-54c7-bb73-646e459df9b1

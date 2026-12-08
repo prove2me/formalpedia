@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_22.Thm_GlobalTheory_CovolGL_lcsc_GL
 -- name    : GlobalTheory.CovolGL.lcsc_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:17:55.13388+00:00
 -- url     : https://prove2.me/theorems/c922504e-e7fb-5de4-87c3-eaca227a4467

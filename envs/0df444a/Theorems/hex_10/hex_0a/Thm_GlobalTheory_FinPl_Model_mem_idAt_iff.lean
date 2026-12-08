@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_0a.Thm_GlobalTheory_FinPl_Model_mem_idAt_iff
 -- name    : GlobalTheory.FinPl.Model.mem_idAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:08:23.993285+00:00
 -- url     : https://prove2.me/theorems/100a673e-6f50-5b1c-88c7-c1eccdba1307

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_fd.Thm_GlobalTheory_TwistHatMx_rat_conj_mem_hatMx
 -- name    : GlobalTheory.TwistHatMx.rat_conj_mem_hatMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:52:31.403865+00:00
 -- url     : https://prove2.me/theorems/bdfde795-f21c-5c88-be47-ed00777f8dc9

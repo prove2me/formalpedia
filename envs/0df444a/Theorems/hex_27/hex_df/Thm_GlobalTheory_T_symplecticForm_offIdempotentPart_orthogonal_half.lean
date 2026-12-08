@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_df.Thm_GlobalTheory_T_symplecticForm_offIdempotentPart_orthogonal_half
 -- name    : GlobalTheory.T.symplecticForm_offIdempotentPart_orthogonal_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:33:09.289317+00:00
 -- url     : https://prove2.me/theorems/27dfa8bb-aac4-591b-9766-b18d7b21f764

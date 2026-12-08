@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_91.Thm_GlobalTheory_OneMapRef_Equivar_compare
 -- name    : GlobalTheory.OneMapRef.Equivar.compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:20.270909+00:00
 -- url     : https://prove2.me/theorems/379189f1-060c-58c1-85d3-db57509f7bfd

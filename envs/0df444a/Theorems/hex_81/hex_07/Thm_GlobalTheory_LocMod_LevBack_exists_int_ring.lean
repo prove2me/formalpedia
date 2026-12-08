@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_07.Thm_GlobalTheory_LocMod_LevBack_exists_int_ring
 -- name    : GlobalTheory.LocMod.LevBack.exists_int_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:21:06.146921+00:00
 -- url     : https://prove2.me/theorems/81076866-c9d7-56ff-933a-346166aceed4

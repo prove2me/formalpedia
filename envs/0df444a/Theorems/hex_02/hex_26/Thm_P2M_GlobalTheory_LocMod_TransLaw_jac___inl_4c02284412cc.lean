@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_26.Thm_P2M_GlobalTheory_LocMod_TransLaw_jac___inl_4c02284412cc
 -- name    : P2M_GlobalTheory_LocMod_TransLaw_jac___inl_4c02284412cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:55:21.002491+00:00
 -- url     : https://prove2.me/theorems/0226c3d0-66e9-5bd2-b689-f9b1ea5f94fa

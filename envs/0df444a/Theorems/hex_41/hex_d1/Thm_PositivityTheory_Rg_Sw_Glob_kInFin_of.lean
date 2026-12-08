@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d1.Thm_PositivityTheory_Rg_Sw_Glob_kInFin_of
 -- name    : PositivityTheory.Rg.Sw.Glob.kInFin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:34:51.224312+00:00
 -- url     : https://prove2.me/theorems/41d115df-a264-58dd-9f9a-5d08405aa5f5

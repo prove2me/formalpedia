@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_0d.Thm_GlobalTheory_HkAnyField_isHkIsog_up
 -- name    : GlobalTheory.HkAnyField.isHkIsog_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:58:02.923925+00:00
 -- url     : https://prove2.me/theorems/500df7fb-fe15-5e4b-91ce-095b1213fa31

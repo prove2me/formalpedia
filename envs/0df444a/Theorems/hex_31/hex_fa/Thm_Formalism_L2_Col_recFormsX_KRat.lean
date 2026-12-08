@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_fa.Thm_Formalism_L2_Col_recFormsX_KRat
 -- name    : Formalism.L2.Col.recFormsX_KRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:11:41.694318+00:00
 -- url     : https://prove2.me/theorems/31fa2605-a1a6-51eb-b3e8-ba46b3770e56

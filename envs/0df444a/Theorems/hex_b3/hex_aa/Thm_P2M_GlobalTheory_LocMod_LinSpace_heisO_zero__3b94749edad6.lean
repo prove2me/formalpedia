@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_aa.Thm_P2M_GlobalTheory_LocMod_LinSpace_heisO_zero__3b94749edad6
 -- name    : P2M_GlobalTheory_LocMod_LinSpace_heisO_zero__3b94749edad6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:18:54.732486+00:00
 -- url     : https://prove2.me/theorems/b3aace40-c6f6-50c4-83ab-a2fca03231bb

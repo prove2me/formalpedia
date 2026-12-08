@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_59.Thm_GlobalTheory_Unf_MajMeas_maj_rat_le
 -- name    : GlobalTheory.Unf.MajMeas.maj_rat_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:09:23.033841+00:00
 -- url     : https://prove2.me/theorems/8559f9e7-f1c9-5920-9aba-d4dc32ecf089

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b6.Thm_P2M_GlobalTheory_FlatUnip___c___29c6da3f1e7c
 -- name    : P2M_GlobalTheory_FlatUnip___c___29c6da3f1e7c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:30:39.863743+00:00
 -- url     : https://prove2.me/theorems/fdb615d8-fd84-53f9-a8f5-b6ce1f8ae2c5

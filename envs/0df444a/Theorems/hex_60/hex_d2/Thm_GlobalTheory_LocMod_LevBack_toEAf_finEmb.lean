@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_d2.Thm_GlobalTheory_LocMod_LevBack_toEAf_finEmb
 -- name    : GlobalTheory.LocMod.LevBack.toEAf_finEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:20:10.073039+00:00
 -- url     : https://prove2.me/theorems/60d24d17-3f06-56eb-9765-c9de5a95c850

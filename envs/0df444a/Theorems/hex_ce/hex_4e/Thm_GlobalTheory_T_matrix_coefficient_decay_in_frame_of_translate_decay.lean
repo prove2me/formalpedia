@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_4e.Thm_GlobalTheory_T_matrix_coefficient_decay_in_frame_of_translate_decay
 -- name    : GlobalTheory.T.matrix_coefficient_decay_in_frame_of_translate_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:50:54.231361+00:00
 -- url     : https://prove2.me/theorems/ce4e8063-747d-5939-991b-38bf6f613e93

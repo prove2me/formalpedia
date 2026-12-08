@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b2.Thm_SmallBiasPRF_theorem_8
 -- name    : SmallBiasPRF.theorem_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T09:13:17.370919+00:00
 -- url     : https://prove2.me/theorems/ddb270b6-9991-477a-be78-95f3da767209

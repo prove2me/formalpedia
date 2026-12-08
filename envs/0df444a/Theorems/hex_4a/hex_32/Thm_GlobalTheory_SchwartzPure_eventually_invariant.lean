@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_32.Thm_GlobalTheory_SchwartzPure_eventually_invariant
 -- name    : GlobalTheory.SchwartzPure.eventually_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:02:45.001562+00:00
 -- url     : https://prove2.me/theorems/4a32ff44-2601-578c-b3b1-4aa4d0894c7a

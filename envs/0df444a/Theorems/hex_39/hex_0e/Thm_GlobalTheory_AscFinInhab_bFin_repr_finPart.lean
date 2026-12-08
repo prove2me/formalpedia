@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0e.Thm_GlobalTheory_AscFinInhab_bFin_repr_finPart
 -- name    : GlobalTheory.AscFinInhab.bFin_repr_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:59:10.966463+00:00
 -- url     : https://prove2.me/theorems/390e6d85-e3b1-51c2-97aa-b33e72e3ce3b

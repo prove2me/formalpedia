@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_9c.Thm_GlobalTheory_SeeSaw_Model_nonempty_hypDec
 -- name    : GlobalTheory.SeeSaw.Model.nonempty_hypDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:46:02.129663+00:00
 -- url     : https://prove2.me/theorems/079c8d35-324f-530d-912e-7a41aae627db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_24.Thm_GlobalTheory_T_translateToSecondModel_cuspFormMap_value_automorphic
 -- name    : GlobalTheory.T.translateToSecondModel_cuspFormMap_value_automorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:20:13.551+00:00
 -- url     : https://prove2.me/theorems/09240f4a-a611-50e0-a620-19d774235ccd

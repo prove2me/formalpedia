@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7d.Thm_GlobalTheory_T_innerThetaSteps_preserve_faceLevel
 -- name    : GlobalTheory.T.innerThetaSteps_preserve_faceLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:28:36.710513+00:00
 -- url     : https://prove2.me/theorems/927d8f25-6aff-55c7-b6b9-e752d16b17a6

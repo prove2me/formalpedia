@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_48.Thm_GlobalTheory_T_local_lattice_hermitian_skew
 -- name    : GlobalTheory.T.local_lattice_hermitian_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:52:21.980582+00:00
 -- url     : https://prove2.me/theorems/cd4889f3-5403-5944-8812-73dbed6037af

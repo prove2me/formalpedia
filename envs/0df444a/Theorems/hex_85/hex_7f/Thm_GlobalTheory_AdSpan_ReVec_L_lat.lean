@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_7f.Thm_GlobalTheory_AdSpan_ReVec_L_lat
 -- name    : GlobalTheory.AdSpan.ReVec.L_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:13:28.431871+00:00
 -- url     : https://prove2.me/theorems/857fcc09-e808-57eb-a18e-fd43079ecfc2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_6e.Thm_GlobalTheory_LocMod_PinModel_movedTo_unique
 -- name    : GlobalTheory.LocMod.PinModel.movedTo_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:28:49.932257+00:00
 -- url     : https://prove2.me/theorems/e96e71f0-72b5-5326-9618-96632b6b4093

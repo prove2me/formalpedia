@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c4.Thm_GlobalTheory_LatExchPf_AAbar_eq
 -- name    : GlobalTheory.LatExchPf.AAbar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:08:10.462892+00:00
 -- url     : https://prove2.me/theorems/a1c44a6a-68fc-5ae1-b2e9-9a411916ab51

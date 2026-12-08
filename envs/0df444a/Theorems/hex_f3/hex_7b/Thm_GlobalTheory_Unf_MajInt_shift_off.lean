@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7b.Thm_GlobalTheory_Unf_MajInt_shift_off
 -- name    : GlobalTheory.Unf.MajInt.shift_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:02:15.360711+00:00
 -- url     : https://prove2.me/theorems/f37b2f84-015b-50ee-9137-132672282172

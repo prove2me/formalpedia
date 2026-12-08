@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c1.Thm_GlobalTheory_T_siegelCone_integral_matrix_lattice_count
 -- name    : GlobalTheory.T.siegelCone_integral_matrix_lattice_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:52:23.948599+00:00
 -- url     : https://prove2.me/theorems/a1c16176-2b2e-5153-9ffc-dbec4997d8b4

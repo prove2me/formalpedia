@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_7d.Thm_GlobalTheory_HtWittLow_vFin_le_iff
 -- name    : GlobalTheory.HtWittLow.vFin_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:58:52.125715+00:00
 -- url     : https://prove2.me/theorems/6b7dda29-17d9-5e59-8932-4eb662403e1d

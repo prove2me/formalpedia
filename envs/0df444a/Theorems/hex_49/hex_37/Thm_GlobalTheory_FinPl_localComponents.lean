@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_37.Thm_GlobalTheory_FinPl_localComponents
 -- name    : GlobalTheory.FinPl.localComponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:00:00.626308+00:00
 -- url     : https://prove2.me/theorems/4937bdd6-6b20-5aaf-b729-87d45cc51747

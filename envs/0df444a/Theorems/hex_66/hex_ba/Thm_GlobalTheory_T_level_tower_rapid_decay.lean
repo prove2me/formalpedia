@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ba.Thm_GlobalTheory_T_level_tower_rapid_decay
 -- name    : GlobalTheory.T.level_tower_rapid_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:36:20.773154+00:00
 -- url     : https://prove2.me/theorems/66bae01d-04ff-50ba-aa77-a8da5d549b33

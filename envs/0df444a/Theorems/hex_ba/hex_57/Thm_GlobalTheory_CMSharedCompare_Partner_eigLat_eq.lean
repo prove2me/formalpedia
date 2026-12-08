@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_57.Thm_GlobalTheory_CMSharedCompare_Partner_eigLat_eq
 -- name    : GlobalTheory.CMSharedCompare.Partner.eigLat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:07:35.005426+00:00
 -- url     : https://prove2.me/theorems/ba571a7a-a14e-5a09-99ff-344793cb7028

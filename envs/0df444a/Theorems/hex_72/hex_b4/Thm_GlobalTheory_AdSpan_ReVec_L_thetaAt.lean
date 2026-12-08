@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b4.Thm_GlobalTheory_AdSpan_ReVec_L_thetaAt
 -- name    : GlobalTheory.AdSpan.ReVec.L_thetaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:13:28.499202+00:00
 -- url     : https://prove2.me/theorems/72b4bffb-099b-526d-a7bd-ba4ebb579c9a

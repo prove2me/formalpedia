@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_05.Thm_GlobalTheory_ClassScalarIn_sqrt_pow_odd
 -- name    : GlobalTheory.ClassScalarIn.sqrt_pow_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:25:59.477755+00:00
 -- url     : https://prove2.me/theorems/0a05b005-7bfa-5170-97df-56e086261ce4

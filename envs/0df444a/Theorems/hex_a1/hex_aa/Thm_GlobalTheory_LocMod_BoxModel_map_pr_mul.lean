@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_aa.Thm_GlobalTheory_LocMod_BoxModel_map_pr_mul
 -- name    : GlobalTheory.LocMod.BoxModel.map_pr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:22:03.549052+00:00
 -- url     : https://prove2.me/theorems/a1aab5b1-da56-5f33-8f66-cb3420c36423

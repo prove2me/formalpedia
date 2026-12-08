@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f8.Thm_CollectiveDFS_exchange_last_two
 -- name    : CollectiveDFS.exchange_last_two
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T16:05:59.927034+00:00
 -- url     : https://prove2.me/theorems/c2f85569-9ef9-4f17-90a1-7305591ccda2

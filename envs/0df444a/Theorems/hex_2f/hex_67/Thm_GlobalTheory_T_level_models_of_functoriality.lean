@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_67.Thm_GlobalTheory_T_level_models_of_functoriality
 -- name    : GlobalTheory.T.level_models_of_functoriality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:44:06.905658+00:00
 -- url     : https://prove2.me/theorems/2f677f78-aa95-5347-bd0a-c2e8583edf78

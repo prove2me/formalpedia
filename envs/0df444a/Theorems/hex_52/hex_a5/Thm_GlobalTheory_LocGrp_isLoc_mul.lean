@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a5.Thm_GlobalTheory_LocGrp_isLoc_mul
 -- name    : GlobalTheory.LocGrp.isLoc_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:54:13.670124+00:00
 -- url     : https://prove2.me/theorems/52a5bc1c-07d3-55d1-ad1b-cc2be8ad5bc8

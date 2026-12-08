@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7a.Thm_GlobalTheory_CompanionTheory_FourierN_adj_sym
 -- name    : GlobalTheory.CompanionTheory.FourierN.adj_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:24:57.310608+00:00
 -- url     : https://prove2.me/theorems/ed7aa2b1-ef4d-5b47-8790-610f394ab4c4

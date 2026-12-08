@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_65.Thm_GlobalTheory_LatSum_norm_deriv_psi_symplO_lineAt
 -- name    : GlobalTheory.LatSum.norm_deriv_psi_symplO_lineAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:18:27.287338+00:00
 -- url     : https://prove2.me/theorems/7065e7f2-bd00-513f-a21a-1e34affa3609

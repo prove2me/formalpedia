@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_3f.Thm_UpperTheory_Lit_Bur_Gap_lowsOver_of_sizeRows
 -- name    : UpperTheory.Lit.Bur.Gap.lowsOver_of_sizeRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:37:37.28401+00:00
 -- url     : https://prove2.me/theorems/1e3f7c56-994e-5e43-bd39-700e988fb378

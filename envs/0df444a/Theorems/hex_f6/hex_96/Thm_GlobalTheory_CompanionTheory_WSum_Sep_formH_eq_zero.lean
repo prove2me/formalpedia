@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_96.Thm_GlobalTheory_CompanionTheory_WSum_Sep_formH_eq_zero
 -- name    : GlobalTheory.CompanionTheory.WSum.Sep.formH_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:26:39.164047+00:00
 -- url     : https://prove2.me/theorems/f6963b07-d4ed-53fb-b44a-bfcc4f9933ca

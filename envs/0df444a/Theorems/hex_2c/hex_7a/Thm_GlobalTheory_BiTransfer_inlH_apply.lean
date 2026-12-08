@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_7a.Thm_GlobalTheory_BiTransfer_inlH_apply
 -- name    : GlobalTheory.BiTransfer.inlH_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:05:33.654625+00:00
 -- url     : https://prove2.me/theorems/2c7aa9e4-cc0f-5829-a5ca-d79b22c830a5

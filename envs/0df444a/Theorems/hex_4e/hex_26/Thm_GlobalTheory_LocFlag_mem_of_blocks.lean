@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_26.Thm_GlobalTheory_LocFlag_mem_of_blocks
 -- name    : GlobalTheory.LocFlag.mem_of_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:57:26.038285+00:00
 -- url     : https://prove2.me/theorems/4e26e90f-09b7-5ffa-904c-25ee830fc8c1

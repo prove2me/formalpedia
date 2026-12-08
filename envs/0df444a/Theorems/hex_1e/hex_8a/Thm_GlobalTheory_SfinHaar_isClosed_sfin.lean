@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_8a.Thm_GlobalTheory_SfinHaar_isClosed_sfin
 -- name    : GlobalTheory.SfinHaar.isClosed_sfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:06:45.386438+00:00
 -- url     : https://prove2.me/theorems/1e8afd73-9a2a-57e2-afee-d55c9253c895

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_7c.Thm_GlobalTheory_RawLift_schur_trPair_real_fin
 -- name    : GlobalTheory.RawLift.schur_trPair_real_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:49:20.615464+00:00
 -- url     : https://prove2.me/theorems/087c64e4-6b27-5d0b-9853-89bdb762c32a

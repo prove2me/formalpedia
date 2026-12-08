@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d5.Thm_GlobalTheory_T_flatThetaMaps_preserve_thetaFunctions
 -- name    : GlobalTheory.T.flatThetaMaps_preserve_thetaFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:07:34.066407+00:00
 -- url     : https://prove2.me/theorems/51d5ed36-c097-5669-a3f4-d0fc3c7fedde

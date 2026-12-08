@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_36.Thm_GlobalTheory_SeeSaw_Model_nonempty_top
 -- name    : GlobalTheory.SeeSaw.Model.nonempty_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:47:33.918512+00:00
 -- url     : https://prove2.me/theorems/0c36330e-3ea5-590c-b28c-4fd7b7c66366

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_45.Thm_P2M_GlobalTheory_LocMod_TransLaw_qY_i__d1fa7a9cd71c
 -- name    : P2M_GlobalTheory_LocMod_TransLaw_qY_i__d1fa7a9cd71c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:56:34.213028+00:00
 -- url     : https://prove2.me/theorems/99457c1b-6d1d-599b-9071-2ecb5fd1dfcf

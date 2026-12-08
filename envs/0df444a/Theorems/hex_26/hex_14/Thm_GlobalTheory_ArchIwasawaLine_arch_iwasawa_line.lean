@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_14.Thm_GlobalTheory_ArchIwasawaLine_arch_iwasawa_line
 -- name    : GlobalTheory.ArchIwasawaLine.arch_iwasawa_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:49:05.269673+00:00
 -- url     : https://prove2.me/theorems/2614ecac-625a-5e88-8115-47cf5241fd3f

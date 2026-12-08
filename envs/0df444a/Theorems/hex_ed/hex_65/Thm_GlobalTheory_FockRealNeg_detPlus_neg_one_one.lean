@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_65.Thm_GlobalTheory_FockRealNeg_detPlus_neg_one_one
 -- name    : GlobalTheory.FockRealNeg.detPlus_neg_one_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:02:55.190355+00:00
 -- url     : https://prove2.me/theorems/ed6507ef-9abb-5a1d-b1bf-0a0ed7020dce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d1.Thm_GlobalTheory_T_besselLineLink_gram_similitude_bijective
 -- name    : GlobalTheory.T.besselLineLink_gram_similitude_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:31:43.198437+00:00
 -- url     : https://prove2.me/theorems/46d1e9b9-b14f-5244-b30d-57f0acbb88d0

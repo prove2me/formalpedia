@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_53.Thm_GlobalTheory_TransvAdelic_transv_unitary_conj
 -- name    : GlobalTheory.TransvAdelic.transv_unitary_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:00:36.972424+00:00
 -- url     : https://prove2.me/theorems/3c53b633-dce0-51e1-8147-d279457a77c9

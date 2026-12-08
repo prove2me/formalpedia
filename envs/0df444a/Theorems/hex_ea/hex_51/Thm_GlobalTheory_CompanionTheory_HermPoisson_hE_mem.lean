@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_51.Thm_GlobalTheory_CompanionTheory_HermPoisson_hE_mem
 -- name    : GlobalTheory.CompanionTheory.HermPoisson.hE_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:50:12.558978+00:00
 -- url     : https://prove2.me/theorems/ea51e15c-4a99-58c4-a3ec-17100135e8f2

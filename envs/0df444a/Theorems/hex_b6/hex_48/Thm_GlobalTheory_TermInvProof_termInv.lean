@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_48.Thm_GlobalTheory_TermInvProof_termInv
 -- name    : GlobalTheory.TermInvProof.termInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:25:02.009527+00:00
 -- url     : https://prove2.me/theorems/b6484d9f-1097-54d9-9a3b-b47a0ce89057

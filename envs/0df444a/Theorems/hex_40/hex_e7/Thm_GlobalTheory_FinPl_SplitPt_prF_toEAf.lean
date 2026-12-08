@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e7.Thm_GlobalTheory_FinPl_SplitPt_prF_toEAf
 -- name    : GlobalTheory.FinPl.SplitPt.prF_toEAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:29:57.842172+00:00
 -- url     : https://prove2.me/theorems/40e708c8-7f6f-5266-8543-9b879aed1ca4

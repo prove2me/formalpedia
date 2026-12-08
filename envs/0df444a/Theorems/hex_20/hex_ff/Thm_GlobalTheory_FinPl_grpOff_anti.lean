@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ff.Thm_GlobalTheory_FinPl_grpOff_anti
 -- name    : GlobalTheory.FinPl.grpOff_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:41:55.291265+00:00
 -- url     : https://prove2.me/theorems/20ff428d-3482-5242-a031-2867f2016774

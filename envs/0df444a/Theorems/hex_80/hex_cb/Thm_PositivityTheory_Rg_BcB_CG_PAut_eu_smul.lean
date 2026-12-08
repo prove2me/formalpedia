@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_cb.Thm_PositivityTheory_Rg_BcB_CG_PAut_eu_smul
 -- name    : PositivityTheory.Rg.BcB.CG.PAut.eu_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:48:56.282533+00:00
 -- url     : https://prove2.me/theorems/80cb2ece-cef5-5ff3-86f2-59f7e73a966f

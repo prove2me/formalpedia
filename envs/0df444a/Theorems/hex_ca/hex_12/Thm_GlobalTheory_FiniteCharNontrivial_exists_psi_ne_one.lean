@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_12.Thm_GlobalTheory_FiniteCharNontrivial_exists_psi_ne_one
 -- name    : GlobalTheory.FiniteCharNontrivial.exists_psi_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:45:48.136918+00:00
 -- url     : https://prove2.me/theorems/ca12bd79-70d4-52fb-9d71-13c0ba989cbe

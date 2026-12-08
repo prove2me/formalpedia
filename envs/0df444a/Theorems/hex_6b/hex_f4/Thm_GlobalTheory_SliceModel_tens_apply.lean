@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f4.Thm_GlobalTheory_SliceModel_tens_apply
 -- name    : GlobalTheory.SliceModel.tens_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:22:10.014304+00:00
 -- url     : https://prove2.me/theorems/6bf41cbc-4519-5d22-a780-d1175e384de5

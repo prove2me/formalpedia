@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_82.Thm_GlobalTheory_TypeIdent_nonempty_ident
 -- name    : GlobalTheory.TypeIdent.nonempty_ident
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:20:25.348979+00:00
 -- url     : https://prove2.me/theorems/bb82e769-5d8b-59e3-8259-116cfeeb5277

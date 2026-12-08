@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_8c.Thm_GlobalTheory_CompanionTheory_EulerV_coe_level
 -- name    : GlobalTheory.CompanionTheory.EulerV.coe_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:14:04.399438+00:00
 -- url     : https://prove2.me/theorems/cb8cbfc8-1d6d-5727-be91-2d8955396a22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b4.Thm_GlobalTheory_T_adelicMatrixRealSize_bounds_along_real_parametrisation
 -- name    : GlobalTheory.T.adelicMatrixRealSize_bounds_along_real_parametrisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:33:46.857647+00:00
 -- url     : https://prove2.me/theorems/07b47b8d-3ab8-55c9-8503-8635aaac29e7

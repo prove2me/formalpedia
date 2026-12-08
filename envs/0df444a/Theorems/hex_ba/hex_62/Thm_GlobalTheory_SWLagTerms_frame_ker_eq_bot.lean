@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_62.Thm_GlobalTheory_SWLagTerms_frame_ker_eq_bot
 -- name    : GlobalTheory.SWLagTerms.frame_ker_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:06:31.864275+00:00
 -- url     : https://prove2.me/theorems/ba6284a4-485e-5411-a90b-38d69d55e1ff

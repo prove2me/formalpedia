@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6c.Thm_GlobalTheory_CompanionTheory_WSum_Sep_formH_apply
 -- name    : GlobalTheory.CompanionTheory.WSum.Sep.formH_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:19:41.822934+00:00
 -- url     : https://prove2.me/theorems/886c109f-2b12-5939-8454-2cd880694373

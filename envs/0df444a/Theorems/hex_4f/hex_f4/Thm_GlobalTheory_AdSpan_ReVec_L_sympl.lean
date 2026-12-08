@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f4.Thm_GlobalTheory_AdSpan_ReVec_L_sympl
 -- name    : GlobalTheory.AdSpan.ReVec.L_sympl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:13:26.033212+00:00
 -- url     : https://prove2.me/theorems/4ff4ffc8-1797-52f1-af2f-0849611ec6d1

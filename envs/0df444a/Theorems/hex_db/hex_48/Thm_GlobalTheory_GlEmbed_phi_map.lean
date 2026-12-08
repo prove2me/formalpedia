@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_48.Thm_GlobalTheory_GlEmbed_phi_map
 -- name    : GlobalTheory.GlEmbed.phi_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:58:59.168533+00:00
 -- url     : https://prove2.me/theorems/db48bd69-c459-537e-aa65-9c588bd2cb53

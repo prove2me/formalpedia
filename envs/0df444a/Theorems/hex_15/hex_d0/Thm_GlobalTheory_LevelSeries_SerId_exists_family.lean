@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d0.Thm_GlobalTheory_LevelSeries_SerId_exists_family
 -- name    : GlobalTheory.LevelSeries.SerId.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:30:50.186661+00:00
 -- url     : https://prove2.me/theorems/15d0f41d-192c-5c24-92bb-1bee99709259

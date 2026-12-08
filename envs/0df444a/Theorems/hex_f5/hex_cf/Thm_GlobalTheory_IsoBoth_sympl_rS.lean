@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_cf.Thm_GlobalTheory_IsoBoth_sympl_rS
 -- name    : GlobalTheory.IsoBoth.sympl_rS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:20:27.343404+00:00
 -- url     : https://prove2.me/theorems/f5cf6f27-a527-5983-a172-a6f390cf29b9

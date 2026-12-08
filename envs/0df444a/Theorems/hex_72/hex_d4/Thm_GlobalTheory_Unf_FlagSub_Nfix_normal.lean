@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d4.Thm_GlobalTheory_Unf_FlagSub_Nfix_normal
 -- name    : GlobalTheory.Unf.FlagSub.Nfix_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:09:34.636072+00:00
 -- url     : https://prove2.me/theorems/72d438e8-bd9b-5bb1-a794-7e6fc93a0fa0

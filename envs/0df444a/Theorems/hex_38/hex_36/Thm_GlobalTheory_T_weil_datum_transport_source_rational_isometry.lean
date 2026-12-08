@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_36.Thm_GlobalTheory_T_weil_datum_transport_source_rational_isometry
 -- name    : GlobalTheory.T.weil_datum_transport_source_rational_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:04:51.001209+00:00
 -- url     : https://prove2.me/theorems/38361271-76e9-5296-9d12-6ceac7e27a73

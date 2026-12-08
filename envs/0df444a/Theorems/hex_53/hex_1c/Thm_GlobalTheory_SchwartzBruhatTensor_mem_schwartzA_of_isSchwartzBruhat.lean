@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_1c.Thm_GlobalTheory_SchwartzBruhatTensor_mem_schwartzA_of_isSchwartzBruhat
 -- name    : GlobalTheory.SchwartzBruhatTensor.mem_schwartzA_of_isSchwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:10:34.378493+00:00
 -- url     : https://prove2.me/theorems/531c61a5-d63c-5fa3-9b73-12cff093cf9b

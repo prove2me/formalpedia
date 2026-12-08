@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_53.Thm_AcceptSubcube_lemma_2_4
 -- name    : AcceptSubcube.lemma_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T21:59:38.906006+00:00
 -- url     : https://prove2.me/theorems/4e539868-4550-478f-82a9-05fca6bdb6f1

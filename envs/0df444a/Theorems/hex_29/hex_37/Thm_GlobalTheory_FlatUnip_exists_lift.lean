@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_37.Thm_GlobalTheory_FlatUnip_exists_lift
 -- name    : GlobalTheory.FlatUnip.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:30:43.866762+00:00
 -- url     : https://prove2.me/theorems/2937db59-814e-5c9b-bb8f-3e4b37e2021e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_4e.Thm_GlobalTheory_SWLink_exists_pt_anti
 -- name    : GlobalTheory.SWLink.exists_pt_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:03:12.998489+00:00
 -- url     : https://prove2.me/theorems/e74e58c3-5d5d-5eb5-b83b-2b3c7d2636a4

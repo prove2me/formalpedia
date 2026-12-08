@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e5.Thm_GlobalTheory_T_genus_type_places_pairwise_not_conjugate
 -- name    : GlobalTheory.T.genus_type_places_pairwise_not_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:14:53.903502+00:00
 -- url     : https://prove2.me/theorems/99e58252-3a14-5407-b794-2a7eac056f5c

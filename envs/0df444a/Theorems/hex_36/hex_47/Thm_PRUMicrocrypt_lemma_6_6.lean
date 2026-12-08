@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_47.Thm_PRUMicrocrypt_lemma_6_6
 -- name    : PRUMicrocrypt.lemma_6_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-09T22:28:49.874213+00:00
 -- url     : https://prove2.me/theorems/3647baab-9c4c-4fb6-a66a-675607d76f8f

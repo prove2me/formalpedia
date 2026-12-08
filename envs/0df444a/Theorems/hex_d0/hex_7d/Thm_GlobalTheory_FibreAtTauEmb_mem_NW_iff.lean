@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_7d.Thm_GlobalTheory_FibreAtTauEmb_mem_NW_iff
 -- name    : GlobalTheory.FibreAtTauEmb.mem_NW_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:48:30.164898+00:00
 -- url     : https://prove2.me/theorems/d07d2ae4-228f-55b9-8c64-b1811edab9e2

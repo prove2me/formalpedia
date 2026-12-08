@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_68.Thm_GlobalTheory_Asc_HeisL_mixedModelBasePoint_mul_mem_rationalMatrices
 -- name    : GlobalTheory.Asc.HeisL.mixedModelBasePoint_mul_mem_rationalMatrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:58:09.468123+00:00
 -- url     : https://prove2.me/theorems/4d68c352-a8d9-5685-a242-c661efcfaba9

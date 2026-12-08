@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_d1.Thm_GlobalTheory_FinPl_LineAct_kappa_wCol_translate
 -- name    : GlobalTheory.FinPl.LineAct.kappa_wCol_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:45:43.992074+00:00
 -- url     : https://prove2.me/theorems/24d11d62-19e9-5fdf-9105-8530cc320307

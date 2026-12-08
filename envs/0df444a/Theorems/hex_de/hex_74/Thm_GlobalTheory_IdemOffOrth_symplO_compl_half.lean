@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_74.Thm_GlobalTheory_IdemOffOrth_symplO_compl_half
 -- name    : GlobalTheory.IdemOffOrth.symplO_compl_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:59:10.995965+00:00
 -- url     : https://prove2.me/theorems/de74317d-5cba-564a-8d5a-c941f340ecfb

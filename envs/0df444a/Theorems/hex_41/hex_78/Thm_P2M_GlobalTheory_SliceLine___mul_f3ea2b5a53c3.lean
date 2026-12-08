@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_78.Thm_P2M_GlobalTheory_SliceLine___mul_f3ea2b5a53c3
 -- name    : P2M_GlobalTheory_SliceLine___mul_f3ea2b5a53c3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:29:21.207074+00:00
 -- url     : https://prove2.me/theorems/41781a2c-af6c-5b69-9e03-d6ef058f6c10

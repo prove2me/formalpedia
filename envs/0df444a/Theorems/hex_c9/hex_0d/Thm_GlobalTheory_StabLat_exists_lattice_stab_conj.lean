@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_0d.Thm_GlobalTheory_StabLat_exists_lattice_stab_conj
 -- name    : GlobalTheory.StabLat.exists_lattice_stab_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T20:54:29.393052+00:00
 -- url     : https://prove2.me/theorems/c90d770b-5a82-5d41-869f-9ee31308ac05

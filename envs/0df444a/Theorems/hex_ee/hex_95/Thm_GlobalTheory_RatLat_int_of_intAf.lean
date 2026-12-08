@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_95.Thm_GlobalTheory_RatLat_int_of_intAf
 -- name    : GlobalTheory.RatLat.int_of_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:57:10.915813+00:00
 -- url     : https://prove2.me/theorems/ee95d70f-d026-5e46-a6f9-e4f3802a0fd9

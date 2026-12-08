@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_60.Thm_GlobalTheory_CongSelfDual_inId_inf
 -- name    : GlobalTheory.CongSelfDual.inId_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:11:57.25187+00:00
 -- url     : https://prove2.me/theorems/72609515-3de2-5e63-aadd-941f1e8d1c7c

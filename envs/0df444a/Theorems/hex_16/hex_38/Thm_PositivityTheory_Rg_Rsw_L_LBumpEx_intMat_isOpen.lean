@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_38.Thm_PositivityTheory_Rg_Rsw_L_LBumpEx_intMat_isOpen
 -- name    : PositivityTheory.Rg.Rsw.L.LBumpEx.intMat_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:05:45.384638+00:00
 -- url     : https://prove2.me/theorems/16387c94-8f3b-50af-b73b-859e4e4c01a5

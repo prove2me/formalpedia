@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b5.Thm_GlobalTheory_SepRows_Good_levRow_sub
 -- name    : GlobalTheory.SepRows.Good.levRow_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:22:14.886543+00:00
 -- url     : https://prove2.me/theorems/bab548a1-cb30-5e42-a6ef-334aff1f6116

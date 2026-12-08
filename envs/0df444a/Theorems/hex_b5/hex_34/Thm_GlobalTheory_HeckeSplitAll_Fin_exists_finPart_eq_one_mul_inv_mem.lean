@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_34.Thm_GlobalTheory_HeckeSplitAll_Fin_exists_finPart_eq_one_mul_inv_mem
 -- name    : GlobalTheory.HeckeSplitAll.Fin.exists_finPart_eq_one_mul_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:12:31.33364+00:00
 -- url     : https://prove2.me/theorems/b534d9f2-ff10-5300-9a28-a8ae8d6e2a3a

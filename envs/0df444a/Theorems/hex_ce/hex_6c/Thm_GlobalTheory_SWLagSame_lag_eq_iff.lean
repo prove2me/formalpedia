@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_6c.Thm_GlobalTheory_SWLagSame_lag_eq_iff
 -- name    : GlobalTheory.SWLagSame.lag_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:12:54.388423+00:00
 -- url     : https://prove2.me/theorems/ce6c5a1a-6fcb-56c1-8534-a3a964208023

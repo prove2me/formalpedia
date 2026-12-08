@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_44.Thm_GlobalTheory_T_quasiMeasurePreserving_skewHermitianCongruence_unitriangular
 -- name    : GlobalTheory.T.quasiMeasurePreserving_skewHermitianCongruence_unitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:34:08.355182+00:00
 -- url     : https://prove2.me/theorems/014492f9-3329-5669-bbb1-c48fa2e2f9fc

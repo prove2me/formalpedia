@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_98.Thm_CompanionTheory_WaveGrid_endDiffW_of
 -- name    : CompanionTheory.WaveGrid.endDiffW_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:11:10.971342+00:00
 -- url     : https://prove2.me/theorems/7c986ceb-c457-5b44-bd8d-82b9394c316c

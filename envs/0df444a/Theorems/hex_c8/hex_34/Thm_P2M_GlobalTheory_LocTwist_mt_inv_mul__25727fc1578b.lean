@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_34.Thm_P2M_GlobalTheory_LocTwist_mt_inv_mul__25727fc1578b
 -- name    : P2M_GlobalTheory_LocTwist_mt_inv_mul__25727fc1578b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:31:11.325518+00:00
 -- url     : https://prove2.me/theorems/c8347190-26b8-59ce-a83a-a26fcf69b4db

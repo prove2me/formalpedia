@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_4c.Thm_GlobalTheory_BiTransfer_dagger_zero
 -- name    : GlobalTheory.BiTransfer.dagger_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:05:42.797387+00:00
 -- url     : https://prove2.me/theorems/1f4c0b96-b26f-55dd-b67e-c9af87aead32

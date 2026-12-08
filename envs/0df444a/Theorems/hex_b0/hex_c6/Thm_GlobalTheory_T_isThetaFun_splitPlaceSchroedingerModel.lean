@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c6.Thm_GlobalTheory_T_isThetaFun_splitPlaceSchroedingerModel
 -- name    : GlobalTheory.T.isThetaFun_splitPlaceSchroedingerModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:31:56.370722+00:00
 -- url     : https://prove2.me/theorems/b0c66daf-5f64-5a1f-b0d4-0bf5b2336d6c

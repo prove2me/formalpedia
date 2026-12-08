@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_76.Thm_GlobalTheory_FinPl_SplitPt_prF_mem_iff
 -- name    : GlobalTheory.FinPl.SplitPt.prF_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:29:12.451227+00:00
 -- url     : https://prove2.me/theorems/6f76538b-699e-564b-9dba-cbb0f280181a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_20.Thm_GlobalTheory_LabPin_typeLab_of_local
 -- name    : GlobalTheory.LabPin.typeLab_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:12:18.873638+00:00
 -- url     : https://prove2.me/theorems/f120858b-c7d6-5704-a5de-fd6fe657439a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_b1.Thm_LowRankShifts_MatPoly_section_2_5_eq_2
 -- name    : LowRankShifts.MatPoly.section_2_5_eq_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:57:21.571425+00:00
 -- url     : https://prove2.me/theorems/69b13c01-f6b7-47b1-8505-a7342cd6e3d5

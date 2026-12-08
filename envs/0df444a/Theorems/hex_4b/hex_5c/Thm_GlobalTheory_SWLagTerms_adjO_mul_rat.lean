@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_5c.Thm_GlobalTheory_SWLagTerms_adjO_mul_rat
 -- name    : GlobalTheory.SWLagTerms.adjO_mul_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:08:49.255534+00:00
 -- url     : https://prove2.me/theorems/4b5c8d88-5a93-5c90-a369-730b0499e6e3

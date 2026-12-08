@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_37.Thm_P2M_GlobalTheory_FlatUnip_eta_c___83f7bbfe31e5
 -- name    : P2M_GlobalTheory_FlatUnip_eta_c___83f7bbfe31e5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:30:49.035202+00:00
 -- url     : https://prove2.me/theorems/6437facb-0d0d-548e-9508-f157a78f94f3

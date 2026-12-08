@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_8b.Thm_GlobalTheory_FinPl_LineAct_ConjModul_conj_half_modul
 -- name    : GlobalTheory.FinPl.LineAct.ConjModul.conj_half_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:44:37.152705+00:00
 -- url     : https://prove2.me/theorems/958b04f3-af1b-5012-ad50-2b9daf5ca6f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a8.Thm_GlobalTheory_T_exists_weightEmbedding_harmonicPolynomials_lattices
 -- name    : GlobalTheory.T.exists_weightEmbedding_harmonicPolynomials_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T14:06:48.225765+00:00
 -- url     : https://prove2.me/theorems/8fa873fb-d0bf-5fdd-85fc-fb701030f68f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_16.Thm_Formalism_L2_Col_finrank_stepFi
 -- name    : Formalism.L2.Col.finrank_stepFi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:11:47.183325+00:00
 -- url     : https://prove2.me/theorems/03169544-8e75-51ca-a025-d37e60d7fbed

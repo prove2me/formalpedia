@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_67.Thm_GlobalTheory_MiTop_FirstVec_exists_elem
 -- name    : GlobalTheory.MiTop.FirstVec.exists_elem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:54:15.410005+00:00
 -- url     : https://prove2.me/theorems/3867358e-7ddb-5212-b4ee-69d81103ae2f

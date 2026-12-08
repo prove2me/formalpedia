@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_43.Thm_Formalism_MainNotions_TestSideCounting_NDsub_mono
 -- name    : Formalism.MainNotions.TestSideCounting.NDsub_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:17:38.092207+00:00
 -- url     : https://prove2.me/theorems/fe43f40a-091e-5892-b05f-dc951017bd63

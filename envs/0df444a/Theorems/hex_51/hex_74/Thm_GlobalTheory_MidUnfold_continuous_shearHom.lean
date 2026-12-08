@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_74.Thm_GlobalTheory_MidUnfold_continuous_shearHom
 -- name    : GlobalTheory.MidUnfold.continuous_shearHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:29:28.313967+00:00
 -- url     : https://prove2.me/theorems/5174828d-66d8-540e-b4c4-7897c70baa96

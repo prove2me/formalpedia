@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_03.Thm_GlobalTheory_IwaPlace_eq_alg_cP
 -- name    : GlobalTheory.IwaPlace.eq_alg_cP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:26:22.811072+00:00
 -- url     : https://prove2.me/theorems/a903226f-b5d5-5709-8cd3-ae8b5b0602db

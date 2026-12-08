@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_17.Thm_GlobalTheory_LagWitt_cT_form
 -- name    : GlobalTheory.LagWitt.cT_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:06:36.237475+00:00
 -- url     : https://prove2.me/theorems/0d1719c3-0701-5c17-be97-383017cad273

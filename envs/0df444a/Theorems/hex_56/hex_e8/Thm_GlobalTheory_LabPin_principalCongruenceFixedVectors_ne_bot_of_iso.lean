@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e8.Thm_GlobalTheory_LabPin_principalCongruenceFixedVectors_ne_bot_of_iso
 -- name    : GlobalTheory.LabPin.principalCongruenceFixedVectors_ne_bot_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:12:09.696991+00:00
 -- url     : https://prove2.me/theorems/56e84661-dd77-5215-b604-924a85b1ce1a

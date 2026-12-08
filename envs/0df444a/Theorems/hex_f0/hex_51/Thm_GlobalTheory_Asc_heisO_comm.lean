@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_51.Thm_GlobalTheory_Asc_heisO_comm
 -- name    : GlobalTheory.Asc.heisO_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:51:32.449522+00:00
 -- url     : https://prove2.me/theorems/f0512782-bdec-55da-905b-58cbe89a153f

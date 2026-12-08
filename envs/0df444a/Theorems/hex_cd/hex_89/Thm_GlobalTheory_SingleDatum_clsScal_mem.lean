@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_89.Thm_GlobalTheory_SingleDatum_clsScal_mem
 -- name    : GlobalTheory.SingleDatum.clsScal_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:23:46.311913+00:00
 -- url     : https://prove2.me/theorems/cd897fde-5882-5505-b4ed-6b5608f54c5b

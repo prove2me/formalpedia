@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_9e.Thm_GlobalTheory_FlatUnip_smul_inv_one
 -- name    : GlobalTheory.FlatUnip.smul_inv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:29:53.937852+00:00
 -- url     : https://prove2.me/theorems/aa9e14e4-fc57-53ec-a585-72987e821ba4

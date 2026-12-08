@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_31.Thm_GlobalTheory_CompanionTheory_SplitIso_map_sA_mem
 -- name    : GlobalTheory.CompanionTheory.SplitIso.map_sA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:39:51.375858+00:00
 -- url     : https://prove2.me/theorems/7831324c-4ad8-5e1c-bb28-abd264f9fb94

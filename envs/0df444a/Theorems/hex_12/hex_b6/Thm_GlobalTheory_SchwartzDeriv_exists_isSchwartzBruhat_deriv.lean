@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_b6.Thm_GlobalTheory_SchwartzDeriv_exists_isSchwartzBruhat_deriv
 -- name    : GlobalTheory.SchwartzDeriv.exists_isSchwartzBruhat_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:09:43.056637+00:00
 -- url     : https://prove2.me/theorems/12b600bf-bc9c-53dc-9e26-e678a928927b

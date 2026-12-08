@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_3b.Thm_GlobalTheory_CongSelfDual_inId_hform
 -- name    : GlobalTheory.CongSelfDual.inId_hform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:12:39.277377+00:00
 -- url     : https://prove2.me/theorems/ef3bfd4d-8df9-55d7-b7ff-3635d2287124

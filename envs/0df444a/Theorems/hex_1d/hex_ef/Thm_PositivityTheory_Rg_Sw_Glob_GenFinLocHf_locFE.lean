@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ef.Thm_PositivityTheory_Rg_Sw_Glob_GenFinLocHf_locFE
 -- name    : PositivityTheory.Rg.Sw.Glob.GenFinLocHf.locFE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:08:05.52543+00:00
 -- url     : https://prove2.me/theorems/1def8b56-2682-5361-b06e-a6f62ea0d503

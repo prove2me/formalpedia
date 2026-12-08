@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3d.Thm_GlobalTheory_T_exists_column_perfectPairing_definiteCoreNode
 -- name    : GlobalTheory.T.exists_column_perfectPairing_definiteCoreNode
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:32:05.612951+00:00
 -- url     : https://prove2.me/theorems/273d0e7c-7bcd-50bd-8bf9-995eb1f68b23

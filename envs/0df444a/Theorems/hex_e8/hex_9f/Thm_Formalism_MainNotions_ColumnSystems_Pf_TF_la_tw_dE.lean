@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_9f.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_la_tw_dE
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.la_tw_dE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:23:43.028904+00:00
 -- url     : https://prove2.me/theorems/e89f3b97-61c2-57e7-86be-008902c9066b

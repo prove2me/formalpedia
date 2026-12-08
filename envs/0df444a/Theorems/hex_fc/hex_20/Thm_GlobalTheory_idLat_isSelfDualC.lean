@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_20.Thm_GlobalTheory_idLat_isSelfDualC
 -- name    : GlobalTheory.idLat_isSelfDualC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:57:06.728463+00:00
 -- url     : https://prove2.me/theorems/fc20e852-9d07-58d9-a64a-3e3b824d9b35

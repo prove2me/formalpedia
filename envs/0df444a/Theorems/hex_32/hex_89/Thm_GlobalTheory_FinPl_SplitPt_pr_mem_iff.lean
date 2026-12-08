@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_89.Thm_GlobalTheory_FinPl_SplitPt_pr_mem_iff
 -- name    : GlobalTheory.FinPl.SplitPt.pr_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:29:14.375297+00:00
 -- url     : https://prove2.me/theorems/3289fb32-c096-5ad7-b39c-b2de06383148

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f2.Thm_GlobalTheory_InertIwasawaIso_extH_stab
 -- name    : GlobalTheory.InertIwasawaIso.extH_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:08:39.761829+00:00
 -- url     : https://prove2.me/theorems/c6f234e5-8b78-5d72-a180-4106f0672c05

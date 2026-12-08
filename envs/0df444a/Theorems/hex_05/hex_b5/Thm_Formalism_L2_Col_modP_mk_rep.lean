@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b5.Thm_Formalism_L2_Col_modP_mk_rep
 -- name    : Formalism.L2.Col.modP.mk_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:11:29.778007+00:00
 -- url     : https://prove2.me/theorems/05b59b09-4199-5bbd-a936-849525abb3cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_af.Thm_GlobalTheory_MiTop_CentralShift_ipM_eq_of_iff
 -- name    : GlobalTheory.MiTop.CentralShift.ipM_eq_of_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:14:20.919701+00:00
 -- url     : https://prove2.me/theorems/03af5c61-6526-5980-8557-be9d81fadfea

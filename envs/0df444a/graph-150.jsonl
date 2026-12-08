@@ -92142,15 +92142,15 @@
 {"parent": "PositivityTheory.UnitaryDecomposition.X4.uRep_of", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.UnitaryDecomposition.X4.uRep_of", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutBP.thmBpAt_main6", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutNFMainS", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.CutBP.thmBpAt_main6", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.CutBP.thmBpAt_main6", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutBP.thmBpAt_main6", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutNFTopFormDone", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutBP.thmBpAt_main6", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutNFDomS", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.CutBP.thmBpAt_main6", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.id", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.CutBP.thmBpAt_main6", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.id", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutBP.thmBpAt_main6", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutNFLeibMain", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutBP.thmBpAt_main6", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutNFFormIdS", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutBP.thmBpAt_main6", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutLimENFMainS", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutBP.thmBpAt_main6", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutNFTopPtw", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.CutBP.thmBpAt_main6", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.CutBP.thmBpAt_main6", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacIndic.indicator_int_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SquareStanding", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacIndic.indicator_int_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventuallySelfDualLatticeIndicatorIsVacuum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacIndic.indicator_int_ne_zero", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b6.Thm_GlobalTheory_CompanionTheory_SWCoef_coefDataExists
 -- name    : GlobalTheory.CompanionTheory.SWCoef.coefDataExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:56:01.950415+00:00
 -- url     : https://prove2.me/theorems/d0b6fb9f-dc42-5a39-976d-f653bea137f8

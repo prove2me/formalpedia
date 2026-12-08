@@ -72927,11 +72927,11 @@
 {"parent": "Formalism.MainNotions.G.CountingStatementReduction.weight_condition_of_integral_form", "child": "Formalism_SharpRestriction_GrowthBounds_FlipOneThree", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.PadicGainBound.gain_bound_of_parts", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CongruenceGainBound_Development", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.PadicGainBound.gain_bound_of_parts", "child": "Formalism_SharpRestriction_GlobalSchurBounds_StatementFormalValuationAllFields", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.G.Model.flatTop", "child": "Formalism.MainNotions.G.LatticeSystems.lb_D_det", "via": ["statement"]}
+{"parent": "Formalism.L2.G.Model.flatTop", "child": "Formalism.MainNotions.G.LatticeSystems.lb_D_det", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.flatTop", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_LetterWtAnti", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.flatTop", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_LaTwTranspose", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.G.Model.flatTop", "child": "Formalism.MainNotions.G.LatticeSystems.la_indep", "via": ["statement"]}
-{"parent": "Formalism.L2.G.Model.flatTop", "child": "Formalism.MainNotions.G.LatticeSystems.H0_eq_twisted_nabla", "via": ["statement"]}
+{"parent": "Formalism.L2.G.Model.flatTop", "child": "Formalism.MainNotions.G.LatticeSystems.la_indep", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.G.Model.flatTop", "child": "Formalism.MainNotions.G.LatticeSystems.H0_eq_twisted_nabla", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.flatTop", "child": "Formalism.MainNotions.G.LatticeSystems.la_tw_det", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.flatTop", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_EdgePlane", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.flatTop", "child": "Formalism_SharpRestriction_GrowthBounds_ColumnSystems", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a1.Thm_GlobalTheory_LevelOffS_finIn_mem_idAt
 -- name    : GlobalTheory.LevelOffS.finIn_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:59:12.696722+00:00
 -- url     : https://prove2.me/theorems/e7a1971d-c569-5e3e-809e-4c7aee7533c0

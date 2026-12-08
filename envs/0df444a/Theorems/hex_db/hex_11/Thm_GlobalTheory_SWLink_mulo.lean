@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_11.Thm_GlobalTheory_SWLink_mulo
 -- name    : GlobalTheory.SWLink.mulo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:03:58.495061+00:00
 -- url     : https://prove2.me/theorems/db110a8d-50e0-5ef8-92f3-407a9fba1892

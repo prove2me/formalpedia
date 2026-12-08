@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c7.Thm_GlobalTheory_PackLocFacts_frame_facts
 -- name    : GlobalTheory.PackLocFacts.frame_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:29:40.785133+00:00
 -- url     : https://prove2.me/theorems/5bc7eb31-b05d-545e-98c7-792ce8dc9739

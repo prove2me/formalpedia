@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_81.Thm_GlobalTheory_EisMidHt_LowBd_normInf_adVec_eq
 -- name    : GlobalTheory.EisMidHt.LowBd.normInf_adVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:08:38.226486+00:00
 -- url     : https://prove2.me/theorems/88811951-d02a-5036-a779-c7355cdccb28

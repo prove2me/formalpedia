@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c0.Thm_GlobalTheory_FrameDecay_coef_frame_decay
 -- name    : GlobalTheory.FrameDecay.coef_frame_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:25:40.934083+00:00
 -- url     : https://prove2.me/theorems/b8c08ba8-92a0-5d49-aeb9-70a88d7475a7

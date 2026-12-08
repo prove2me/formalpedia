@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_50.Thm_GlobalTheory_Core_TieSign_psi_inf_trace
 -- name    : GlobalTheory.Core.TieSign.psi_inf_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:29:51.68078+00:00
 -- url     : https://prove2.me/theorems/40500414-1120-5e3d-9b55-5f40cf5e81f6

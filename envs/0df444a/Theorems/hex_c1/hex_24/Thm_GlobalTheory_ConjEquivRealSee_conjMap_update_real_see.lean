@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_24.Thm_GlobalTheory_ConjEquivRealSee_conjMap_update_real_see
 -- name    : GlobalTheory.ConjEquivRealSee.conjMap_update_real_see
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:26:29.611855+00:00
 -- url     : https://prove2.me/theorems/c1249e0c-1a1d-59f1-acdc-ef21c6ba792b

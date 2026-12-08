@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_91.Thm_GlobalTheory_CompanionTheory_FourierN_continuous_pr
 -- name    : GlobalTheory.CompanionTheory.FourierN.continuous_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:22:13.955178+00:00
 -- url     : https://prove2.me/theorems/5091efe8-1746-51d1-ae1f-b7bbacd4fad5

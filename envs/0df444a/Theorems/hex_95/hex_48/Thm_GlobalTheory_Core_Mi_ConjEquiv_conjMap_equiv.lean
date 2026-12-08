@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_48.Thm_GlobalTheory_Core_Mi_ConjEquiv_conjMap_equiv
 -- name    : GlobalTheory.Core.Mi.ConjEquiv.conjMap_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:50:32.715597+00:00
 -- url     : https://prove2.me/theorems/9548965d-9ebd-597d-9c5a-74b42e11131f

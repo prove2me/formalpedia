@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_7a.Thm_GlobalTheory_GluedExp_last_lat
 -- name    : GlobalTheory.GluedExp.last_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:07:07.424724+00:00
 -- url     : https://prove2.me/theorems/0f7a9689-2465-5d38-8f0d-51c254b7bdc3

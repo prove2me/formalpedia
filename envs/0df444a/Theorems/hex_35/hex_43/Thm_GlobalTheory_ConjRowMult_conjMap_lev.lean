@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_43.Thm_GlobalTheory_ConjRowMult_conjMap_lev
 -- name    : GlobalTheory.ConjRowMult.conjMap_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:45:12.088327+00:00
 -- url     : https://prove2.me/theorems/3543d061-96ad-5fde-8ca5-b0736817379d

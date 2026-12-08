@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_95.Thm_GlobalTheory_HalfScalarHat_smul_pair
 -- name    : GlobalTheory.HalfScalarHat.smul_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:02:25.148619+00:00
 -- url     : https://prove2.me/theorems/e395e97a-7c9c-5f83-8fbf-79c663a34eda

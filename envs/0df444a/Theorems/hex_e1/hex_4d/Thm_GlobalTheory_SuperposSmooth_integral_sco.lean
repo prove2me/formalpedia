@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_4d.Thm_GlobalTheory_SuperposSmooth_integral_sco
 -- name    : GlobalTheory.SuperposSmooth.integral_sco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:47:04.165592+00:00
 -- url     : https://prove2.me/theorems/e14d5983-fe67-5dd3-949e-17dec7134fd8

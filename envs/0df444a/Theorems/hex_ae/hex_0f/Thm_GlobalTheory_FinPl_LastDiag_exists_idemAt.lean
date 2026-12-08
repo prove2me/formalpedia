@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_0f.Thm_GlobalTheory_FinPl_LastDiag_exists_idemAt
 -- name    : GlobalTheory.FinPl.LastDiag.exists_idemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:45:28.552593+00:00
 -- url     : https://prove2.me/theorems/ae0f8d78-bf6c-553f-b106-944da995d85f

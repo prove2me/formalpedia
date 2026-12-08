@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e6.Thm_P2M_GlobalTheory_LocMod_LinSpace_heisO_add__fb4773949431
 -- name    : P2M_GlobalTheory_LocMod_LinSpace_heisO_add__fb4773949431
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:19:15.837493+00:00
 -- url     : https://prove2.me/theorems/0fe6d4ce-e2b8-5133-a224-4bd297c463c6

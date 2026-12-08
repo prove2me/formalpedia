@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_53.Thm_GlobalTheory_PackFrame_colM_gram
 -- name    : GlobalTheory.PackFrame.colM_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:45:46.615487+00:00
 -- url     : https://prove2.me/theorems/d6538e66-dc0e-59a0-a4e7-2bc87f46d7fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_92.Thm_PositivityTheory_Rg_Rs_SliceClasses_Aop_act
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.Aop_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:47:23.927562+00:00
 -- url     : https://prove2.me/theorems/55926441-dde8-55a4-a92b-88c528c29c25

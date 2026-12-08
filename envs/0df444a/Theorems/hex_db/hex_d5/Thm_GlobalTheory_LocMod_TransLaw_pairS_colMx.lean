@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d5.Thm_GlobalTheory_LocMod_TransLaw_pairS_colMx
 -- name    : GlobalTheory.LocMod.TransLaw.pairS_colMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:54:29.871147+00:00
 -- url     : https://prove2.me/theorems/dbd5e13c-8046-5edf-95c1-59e80e74cd89

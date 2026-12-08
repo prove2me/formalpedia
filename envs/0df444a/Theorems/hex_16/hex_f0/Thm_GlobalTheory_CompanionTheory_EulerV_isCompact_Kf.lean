@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f0.Thm_GlobalTheory_CompanionTheory_EulerV_isCompact_Kf
 -- name    : GlobalTheory.CompanionTheory.EulerV.isCompact_Kf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:14:01.274723+00:00
 -- url     : https://prove2.me/theorems/16f0fb11-4ac0-5fcd-8ffd-80f494fa891c

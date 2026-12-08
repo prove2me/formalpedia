@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_19.Thm_GlobalTheory_ArchIdeleDecay_integrable_absE_pow_div
 -- name    : GlobalTheory.ArchIdeleDecay.integrable_absE_pow_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:26:57.035039+00:00
 -- url     : https://prove2.me/theorems/2f19ad71-a098-5de5-a868-141351211f3a

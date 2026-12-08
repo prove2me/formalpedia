@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_67.Thm_GlobalTheory_T_continuous_thetaMatrixCoeff_heisenbergTranslate
 -- name    : GlobalTheory.T.continuous_thetaMatrixCoeff_heisenbergTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:31:26.611942+00:00
 -- url     : https://prove2.me/theorems/5867e8b7-fa78-550a-8e0b-a9361cd1492c

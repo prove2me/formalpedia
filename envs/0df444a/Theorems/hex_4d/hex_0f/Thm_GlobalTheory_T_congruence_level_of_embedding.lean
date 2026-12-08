@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_0f.Thm_GlobalTheory_T_congruence_level_of_embedding
 -- name    : GlobalTheory.T.congruence_level_of_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:32:55.571039+00:00
 -- url     : https://prove2.me/theorems/4d0f115e-f7bd-5d6b-8799-8fa2ae966206

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d1.Thm_GlobalTheory_JacHom_cenS_mul
 -- name    : GlobalTheory.JacHom.cenS_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T20:49:45.216132+00:00
 -- url     : https://prove2.me/theorems/b8d18ee5-b607-596b-9f68-b86f80f6a720

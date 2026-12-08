@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_19.Thm_GlobalTheory_StdUnn_DiagDeriv_hasDerivAt_mixS_extX
 -- name    : GlobalTheory.StdUnn.DiagDeriv.hasDerivAt_mixS_extX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:12:02.324958+00:00
 -- url     : https://prove2.me/theorems/88199442-cce4-5012-8c1d-511818b75458

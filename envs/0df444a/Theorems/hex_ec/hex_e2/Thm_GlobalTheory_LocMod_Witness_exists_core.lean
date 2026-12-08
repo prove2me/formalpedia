@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e2.Thm_GlobalTheory_LocMod_Witness_exists_core
 -- name    : GlobalTheory.LocMod.Witness.exists_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:29:08.164692+00:00
 -- url     : https://prove2.me/theorems/ece2eb86-0ba0-5f95-b1fa-2b86508620ee

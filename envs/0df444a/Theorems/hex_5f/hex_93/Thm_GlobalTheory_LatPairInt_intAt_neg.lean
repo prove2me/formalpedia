@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_93.Thm_GlobalTheory_LatPairInt_intAt_neg
 -- name    : GlobalTheory.LatPairInt.intAt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:00:04.287887+00:00
 -- url     : https://prove2.me/theorems/5f93df6a-25bc-5d0d-a15a-b39f30a4d35d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_6f.Thm_GlobalTheory_T_q0_mulVec_mem_of_splits
 -- name    : GlobalTheory.T.q0_mulVec_mem_of_splits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:29:28.938055+00:00
 -- url     : https://prove2.me/theorems/4b6fe127-c5f5-50eb-86d1-f887d6a8bce3

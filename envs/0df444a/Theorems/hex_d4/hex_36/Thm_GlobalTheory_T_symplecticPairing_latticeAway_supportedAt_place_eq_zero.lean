@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_36.Thm_GlobalTheory_T_symplecticPairing_latticeAway_supportedAt_place_eq_zero
 -- name    : GlobalTheory.T.symplecticPairing_latticeAway_supportedAt_place_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:42:59.99259+00:00
 -- url     : https://prove2.me/theorems/d436be0b-2a86-52b2-a38e-2ee6fa54392d

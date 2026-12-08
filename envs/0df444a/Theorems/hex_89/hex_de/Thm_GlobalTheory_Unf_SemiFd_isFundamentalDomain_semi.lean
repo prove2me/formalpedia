@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_de.Thm_GlobalTheory_Unf_SemiFd_isFundamentalDomain_semi
 -- name    : GlobalTheory.Unf.SemiFd.isFundamentalDomain_semi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:05:05.446893+00:00
 -- url     : https://prove2.me/theorems/89de790a-d02a-5d54-b9d5-09dd15f11b41

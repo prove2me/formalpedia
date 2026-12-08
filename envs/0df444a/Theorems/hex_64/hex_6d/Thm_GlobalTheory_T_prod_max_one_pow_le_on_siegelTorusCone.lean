@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_6d.Thm_GlobalTheory_T_prod_max_one_pow_le_on_siegelTorusCone
 -- name    : GlobalTheory.T.prod_max_one_pow_le_on_siegelTorusCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:26:45.981554+00:00
 -- url     : https://prove2.me/theorems/646d22a3-3219-5e6b-ae11-1f6280e38336

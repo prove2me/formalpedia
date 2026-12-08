@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_2e.Thm_GlobalTheory_LocMod_TransLaw_pairVal_last
 -- name    : GlobalTheory.LocMod.TransLaw.pairVal_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:55:21.99567+00:00
 -- url     : https://prove2.me/theorems/bf2e9b83-56b3-567e-b311-d5383ce36b48

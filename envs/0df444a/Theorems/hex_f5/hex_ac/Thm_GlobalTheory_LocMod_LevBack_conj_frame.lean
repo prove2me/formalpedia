@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ac.Thm_GlobalTheory_LocMod_LevBack_conj_frame
 -- name    : GlobalTheory.LocMod.LevBack.conj_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:19:56.533122+00:00
 -- url     : https://prove2.me/theorems/f5ac9006-794f-5d3b-b00d-9a3236b95a5a

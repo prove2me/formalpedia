@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_0f.Thm_GlobalTheory_DiagFrameWeights_exists_diag_frame
 -- name    : GlobalTheory.DiagFrameWeights.exists_diag_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:41:07.203731+00:00
 -- url     : https://prove2.me/theorems/6a0f55ed-6a72-5df9-a924-53a89ef2e8ba

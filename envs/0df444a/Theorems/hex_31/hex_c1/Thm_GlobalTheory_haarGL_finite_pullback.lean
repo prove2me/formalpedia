@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c1.Thm_GlobalTheory_haarGL_finite_pullback
 -- name    : GlobalTheory.haarGL_finite_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T20:52:26.416691+00:00
 -- url     : https://prove2.me/theorems/31c12d65-cc17-51ad-9265-f2cac7cdda61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9d.Thm_GlobalTheory_SliceForm_lineAt_slice
 -- name    : GlobalTheory.SliceForm.lineAt_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:30:33.765503+00:00
 -- url     : https://prove2.me/theorems/639d19d9-ac88-5e69-8284-aa2c9eb282db

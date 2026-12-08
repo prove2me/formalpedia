@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a3.Thm_GlobalTheory_FunObj_TieLev_isIxR_of_isIx
 -- name    : GlobalTheory.FunObj.TieLev.isIxR_of_isIx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:21:53.448309+00:00
 -- url     : https://prove2.me/theorems/a9a34b16-b07a-56ef-a99b-e55913d927ed

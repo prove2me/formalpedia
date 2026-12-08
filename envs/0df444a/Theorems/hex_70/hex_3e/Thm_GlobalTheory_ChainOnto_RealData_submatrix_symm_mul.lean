@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_3e.Thm_GlobalTheory_ChainOnto_RealData_submatrix_symm_mul
 -- name    : GlobalTheory.ChainOnto.RealData.submatrix_symm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:31:00.660652+00:00
 -- url     : https://prove2.me/theorems/703e12b9-145c-5303-8aaa-00ba1f807f5f

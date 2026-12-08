@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_68.Thm_GlobalTheory_Core_Rk_SW_Model_exists_isSkewOne
 -- name    : GlobalTheory.Core.Rk.SW.Model.exists_isSkewOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:30:51.565475+00:00
 -- url     : https://prove2.me/theorems/ad6844c5-af6b-5f2c-af23-9fe4961b0fe4

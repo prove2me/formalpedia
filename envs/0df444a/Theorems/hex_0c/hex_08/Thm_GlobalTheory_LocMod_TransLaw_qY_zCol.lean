@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_08.Thm_GlobalTheory_LocMod_TransLaw_qY_zCol
 -- name    : GlobalTheory.LocMod.TransLaw.qY_zCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:53:43.887343+00:00
 -- url     : https://prove2.me/theorems/0c08db60-b8b3-592e-b60c-40927ca06142

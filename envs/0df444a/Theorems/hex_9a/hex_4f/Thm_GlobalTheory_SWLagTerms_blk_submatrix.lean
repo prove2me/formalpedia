@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_4f.Thm_GlobalTheory_SWLagTerms_blk_submatrix
 -- name    : GlobalTheory.SWLagTerms.blk_submatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:05:20.258723+00:00
 -- url     : https://prove2.me/theorems/9a4f6915-68c5-5831-8512-4ce64567a944

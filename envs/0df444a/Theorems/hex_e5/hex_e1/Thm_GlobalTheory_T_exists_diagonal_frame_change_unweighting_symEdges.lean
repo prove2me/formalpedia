@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e1.Thm_GlobalTheory_T_exists_diagonal_frame_change_unweighting_symEdges
 -- name    : GlobalTheory.T.exists_diagonal_frame_change_unweighting_symEdges
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:14:24.255377+00:00
 -- url     : https://prove2.me/theorems/e5e17432-0b2d-55da-b344-b8d2a70cf009

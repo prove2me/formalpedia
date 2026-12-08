@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4a.Thm_GlobalTheory_T_flag_unipotent_bessel_character_laws
 -- name    : GlobalTheory.T.flag_unipotent_bessel_character_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T20:52:05.961735+00:00
 -- url     : https://prove2.me/theorems/074a52ef-7437-5b7b-b7b0-df602aaba0ed

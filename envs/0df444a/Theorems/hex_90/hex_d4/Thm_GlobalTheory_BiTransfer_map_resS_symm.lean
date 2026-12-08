@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d4.Thm_GlobalTheory_BiTransfer_map_resS_symm
 -- name    : GlobalTheory.BiTransfer.map_resS_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:04:00.452861+00:00
 -- url     : https://prove2.me/theorems/90d47da1-5a47-5687-a00d-03ed2e6de2bd

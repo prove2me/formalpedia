@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_19.Thm_GlobalTheory_SliceLine_toCols_add
 -- name    : GlobalTheory.SliceLine.toCols_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:28:18.884044+00:00
 -- url     : https://prove2.me/theorems/b61939b0-a0db-5069-913a-2b669bb79313

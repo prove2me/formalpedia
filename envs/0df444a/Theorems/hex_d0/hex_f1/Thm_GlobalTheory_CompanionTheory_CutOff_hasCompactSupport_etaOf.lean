@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f1.Thm_GlobalTheory_CompanionTheory_CutOff_hasCompactSupport_etaOf
 -- name    : GlobalTheory.CompanionTheory.CutOff.hasCompactSupport_etaOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:17:46.64216+00:00
 -- url     : https://prove2.me/theorems/d0f1b523-f154-586a-ab98-83e3e9d7dcaa

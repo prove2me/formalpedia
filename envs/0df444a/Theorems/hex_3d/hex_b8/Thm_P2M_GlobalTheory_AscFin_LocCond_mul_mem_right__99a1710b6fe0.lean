@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b8.Thm_P2M_GlobalTheory_AscFin_LocCond_mul_mem_right__99a1710b6fe0
 -- name    : P2M_GlobalTheory_AscFin_LocCond_mul_mem_right__99a1710b6fe0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:05:27.743487+00:00
 -- url     : https://prove2.me/theorems/3db8ab39-4fe6-57c9-9416-680af14da7c8

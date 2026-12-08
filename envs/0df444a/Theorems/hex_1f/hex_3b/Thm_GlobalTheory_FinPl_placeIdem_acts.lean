@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3b.Thm_GlobalTheory_FinPl_placeIdem_acts
 -- name    : GlobalTheory.FinPl.placeIdem_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:07:23.5932+00:00
 -- url     : https://prove2.me/theorems/1f3bf886-a25e-54e8-b5c1-32017fc6236e

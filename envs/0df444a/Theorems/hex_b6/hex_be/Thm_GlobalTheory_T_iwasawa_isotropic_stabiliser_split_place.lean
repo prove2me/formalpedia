@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_be.Thm_GlobalTheory_T_iwasawa_isotropic_stabiliser_split_place
 -- name    : GlobalTheory.T.iwasawa_isotropic_stabiliser_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:04:26.302921+00:00
 -- url     : https://prove2.me/theorems/b6be3176-447f-5b94-80b9-ff61e2a541bd

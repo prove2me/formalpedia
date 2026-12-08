@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b6.Thm_GlobalTheory_FlatUnip_jacT_levi
 -- name    : GlobalTheory.FlatUnip.jacT_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:30:08.608616+00:00
 -- url     : https://prove2.me/theorems/35b60459-542f-5e03-b475-3f8c7c44b706

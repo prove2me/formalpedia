@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_68.Thm_GlobalTheory_T_weilRep_average_kills_theta_of_dense_family
 -- name    : GlobalTheory.T.weilRep_average_kills_theta_of_dense_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:46:19.998219+00:00
 -- url     : https://prove2.me/theorems/b968b1a1-3e8e-5a2a-a484-eb95422ef30b
