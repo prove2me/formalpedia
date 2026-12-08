@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_0a.Thm_LoeffenRenaud2010_Bridges_barrier_clip_second_at_minimum
 -- name    : LoeffenRenaud2010.Bridges.barrier_clip_second_at_minimum
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:54:10.633251+00:00
 -- url     : https://prove2.me/theorems/9d0a11f4-2733-534b-8d8d-42fb03e04de7

@@ -1,0 +1,42 @@
+-- Prove2me | Theorems.hex_4a.hex_9c.Thm_TomamichelThesis_Apps_section_8_1_2_direct_limit
+-- name    : TomamichelThesis.Apps.section_8_1_2_direct_limit
+-- status  : Open
+-- author  : @Iris Ye
+-- created : 2026-12-08T13:27:01.942401+00:00
+-- url     : https://prove2.me/theorems/4a9cc42e-b7b9-5ee1-96de-8eb94d2d6789
+-- title:
+--   Section 8.1.2 direct limit — $\lim_{n\to\infty}\bar m^\varepsilon(Z|B)_\rho\le H(Z|B)_\rho$ (as lim sup)
+-- statement:
+--   Let $\rho_{ZB}$ be a state classical on $Z$ (as in (8.1)) and $0<\varepsilon<1$. Then $\limsup_{n\to\infty}\bar m^\varepsilon(Z|B)_\rho\le H(Z|B)_\rho$: information reconciliation with any error probability $\varepsilon>0$ needs asymptotically at most $H(Z|B)_\rho$ bits per round.
+--
+--   Differences from the source:
+--   - reading: lim_{n→∞} m̄^ε(Z|B)_ρ ≤ H(Z|B)_ρ → limsup (fun n => m̄^ε(Z|B)_ρ) atTop ≤ H(Z|B)_ρ; reason: the source does not show that the limit exists; lim sup is the strongest reading and equals lim when it exists
+--   - reading: ρ_ZB ∈ S≤(H_ZB) classical on Z → IsNormalized ρ (tr ρ = 1) and IsClassicalOn ρ; reason: the setting (8.1) on p. 128 fixes P_Z a probability distribution and ρ^z_B ∈ S=(H_B), and p_err is defined with Σ_z P(z) = 1; for strictly sub-normalized ρ_ZB with 1 − tr ρ > ε every protocol has p_err ≥ 1 − tr ρ > ε, so m^ε = +∞ and the direct bound fails (DISPROOF.md)
+--   - encoding: finite-dimensional Hilbert spaces H_Z, H_B, H_E, H_M, H_S; operators, P(H), S=(H), S≤(H) → Matrix ι ι ℂ over finite index types (bipartite systems as product index types z × b); P(H) = PosSemidef; S=(H) = IsNormalized (PSD, trace 1); S≤(H) = IsSubnormalized (PSD, 0 < tr ≤ 1); reason: Lean convention for finite-dimensional systems; same instances
+--   - encoding: min-, max- and smooth entropies with values in [−∞, +∞], binary log → EReal-valued condMin, condMax, smoothCondMin, smoothCondMax with Real.logb 2 and log₂ 0 = ⊥; reason: Lean convention for extended-real values; for the states of the theorem the entropies are finite, so no instance changes
+--   - encoding: ρ_ZB classical on Z, ρ_ZB = Σ_z P_Z(z)|z⟩⟨z| ⊗ ρ^z_B (8.1) → IsClassicalOn ρ (block diagonal in the standard basis of H_Z), with P_Z(z)ρ^z_B = blockOf ρ z; reason: every block-diagonal state has the form (8.1) (P_Z(z) = tr of the block, ρ^z_B its normalization, arbitrary when P_Z(z) = 0) and conversely; same instances
+--   - encoding: protocol P = {e, D} with message register M of dimension d_M, m^ε = min{log d_M : p_err ≤ ε} → msgLen ε ρ = sInf in EReal of log₂ d over d : ℕ, encoders e : Z → Fin d and POVMs D : Z → Matrix (b × Fin d) with errProb ≤ ε; reason: M ≅ ℂ^d; the set of values log₂ d is discrete and nonempty (d = |Z| with perfect decoding), so the infimum is the attained minimum
+--   - encoding: ρ_{ZⁿBⁿ} = ρ_ZB^{⊗n} as a state on Zⁿ Bⁿ → jointPow ρ n on (Fin n → z) × (Fin n → b), entries ∏ᵢ ρ_{(xᵢ,yᵢ),(x′ᵢ,y′ᵢ)}; reason: the regrouped tensor power; same operator
+-- source:
+--   arXiv:1203.2142v2, Section 8.1.2 direct limit, p. 130
+
+import Mathlib
+import Definitions.hex_8c.hex_79.Def_TomamichelThesis_Apps_Basic
+import Definitions.hex_04.hex_9c.Def_TomamichelThesis_Apps_Protocols
+
+set_option autoImplicit false
+
+open Matrix ComplexOrder Filter
+
+namespace TomamichelThesis.Apps
+
+/-- **Section 8.1.2, direct limit** (Tomamichel, arXiv:1203.2142v2, p. 130, PDF 136). Let `ρ_ZB`
+be a state classical on `Z` (as in (8.1)) and `0 < ε < 1`. Then
+`lim_{n→∞} m̄^ε(Z|B)_ρ ≤ H(Z|B)_ρ`, with the printed `lim` read as `lim sup` (its existence is
+not shown in the source). -/
+theorem section_8_1_2_direct_limit {z b : Type} [Fintype z] [DecidableEq z] [Fintype b]
+    [DecidableEq b] (ρ : Matrix (z × b) (z × b) ℂ) (hρ : IsNormalized ρ) (hcl : IsClassicalOn ρ)
+    (ε : ℝ) (hε0 : 0 < ε) (hε1 : ε < 1) :
+    limsup (fun n : ℕ => perRoundMsgLen ε ρ n) atTop ≤ ((condEnt ρ : ℝ) : EReal) := by sorry
+
+end TomamichelThesis.Apps

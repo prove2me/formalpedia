@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a9.Thm_CausalFailureRank_truncated_controller
 -- name    : CausalFailureRank.truncated_controller
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T11:15:50.786049+00:00
 -- url     : https://prove2.me/theorems/66a9078f-98b2-4453-a36a-990bd44e7811

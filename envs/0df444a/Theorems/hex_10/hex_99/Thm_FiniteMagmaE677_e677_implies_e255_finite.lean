@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_99.Thm_FiniteMagmaE677_e677_implies_e255_finite
 -- name    : FiniteMagmaE677.e677_implies_e255_finite
--- status  : Open
+-- status  : Disproved
 -- author  : @mysticflounder
 -- created : 2026-09-10T06:37:27.556723+00:00
 -- url     : https://prove2.me/theorems/1099cadd-bb04-4b1a-8f15-c18fbf662281

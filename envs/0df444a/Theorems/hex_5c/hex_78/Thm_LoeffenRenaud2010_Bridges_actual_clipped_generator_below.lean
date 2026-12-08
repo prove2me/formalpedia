@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_78.Thm_LoeffenRenaud2010_Bridges_actual_clipped_generator_below
 -- name    : LoeffenRenaud2010.Bridges.actual_clipped_generator_below
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:54:52.730174+00:00
 -- url     : https://prove2.me/theorems/5c782c85-9116-505c-8395-8ae16eec9931

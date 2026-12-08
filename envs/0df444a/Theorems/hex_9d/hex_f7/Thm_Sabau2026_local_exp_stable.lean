@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f7.Thm_Sabau2026_local_exp_stable
 -- name    : Sabau2026.local_exp_stable
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-08T07:35:02.903931+00:00
 -- url     : https://prove2.me/theorems/9df79762-a573-511e-b23d-1b06ca44fd8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d1.Thm_LoeffenRenaud2010_Bridges_actual_optimal_barrier_verification_data
 -- name    : LoeffenRenaud2010.Bridges.actual_optimal_barrier_verification_data
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T13:00:07.449784+00:00
 -- url     : https://prove2.me/theorems/d0d1b0d0-3ff5-58e1-ad78-f4aa1f50554e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d2.Thm_LoeffenRenaud2010_Bridges_actual_universe_nonnegative_compensation
 -- name    : LoeffenRenaud2010.Bridges.actual_universe_nonnegative_compensation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T13:28:41.376598+00:00
 -- url     : https://prove2.me/theorems/ced22c1b-2994-5b85-924a-af6e40888d17

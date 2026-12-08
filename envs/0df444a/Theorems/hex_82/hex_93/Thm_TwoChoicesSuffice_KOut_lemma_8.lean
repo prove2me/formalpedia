@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_93.Thm_TwoChoicesSuffice_KOut_lemma_8
 -- name    : TwoChoicesSuffice.KOut.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:37:18.456399+00:00
 -- url     : https://prove2.me/theorems/8293dfa7-4c51-41a0-a866-f2b3b3217daa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ea.Thm_TwoChoicesSuffice_KOut_lemma_11
 -- name    : TwoChoicesSuffice.KOut.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:37:09.953597+00:00
 -- url     : https://prove2.me/theorems/40eac888-e074-47bc-9383-e60127b64360

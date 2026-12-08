@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_4a.Thm_Helfgott_arcMass_le_book
 -- name    : Helfgott.arcMass_le_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T04:38:52.812619+00:00
 -- url     : https://prove2.me/theorems/e34aab96-882c-5c70-adaf-a3e9125243f7

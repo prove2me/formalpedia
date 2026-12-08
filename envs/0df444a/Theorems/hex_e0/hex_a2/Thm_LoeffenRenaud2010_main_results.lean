@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a2.Thm_LoeffenRenaud2010_main_results
 -- name    : LoeffenRenaud2010.main_results
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T07:10:57.40471+00:00
 -- url     : https://prove2.me/theorems/e0a2adb3-ac5d-56f1-8a11-761faa19f33d

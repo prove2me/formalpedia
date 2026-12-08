@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_4a.Thm_AHU_Sorting_theorem_3_4
 -- name    : AHU.Sorting.theorem_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:55:55.466831+00:00
 -- url     : https://prove2.me/theorems/5f4a40f8-fb5f-5eeb-b01f-836a8a2a3cdd

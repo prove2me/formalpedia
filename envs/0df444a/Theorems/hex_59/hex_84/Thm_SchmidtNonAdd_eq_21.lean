@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_84.Thm_SchmidtNonAdd_eq_21
 -- name    : SchmidtNonAdd.eq_21
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:27:09.730972+00:00
 -- url     : https://prove2.me/theorems/59840778-3d3d-573e-b8ee-1234c5caa5f5

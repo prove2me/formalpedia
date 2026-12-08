@@ -50743,9 +50743,9 @@
 {"parent": "e7_finite_map_restrict_of_finite_source", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["statement"]}
 {"parent": "e7_finite_map_restrict_of_finite_source", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["statement"]}
 {"parent": "e7_finite_map_restrict_of_finite_source", "child": "auto_M04_6e37b463_processPast", "via": ["statement"]}
-{"parent": "e7_finite_measure_eq_zero_of_mass_eq_zero", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["statement"]}
-{"parent": "e7_finite_measure_eq_zero_of_mass_eq_zero", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["statement"]}
-{"parent": "e7_finite_measure_eq_zero_of_mass_eq_zero", "child": "auto_M04_6e37b463_processPast", "via": ["statement"]}
+{"parent": "e7_finite_measure_eq_zero_of_mass_eq_zero", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["solution", "statement"]}
+{"parent": "e7_finite_measure_eq_zero_of_mass_eq_zero", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["solution", "statement"]}
+{"parent": "e7_finite_measure_eq_zero_of_mass_eq_zero", "child": "auto_M04_6e37b463_processPast", "via": ["solution", "statement"]}
 {"parent": "e7_forward_eq_primitive", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["solution", "statement"]}
 {"parent": "e7_forward_eq_primitive", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["solution", "statement"]}
 {"parent": "e7_forward_eq_primitive", "child": "auto_M04_6e37b463_processPast", "via": ["solution", "statement"]}

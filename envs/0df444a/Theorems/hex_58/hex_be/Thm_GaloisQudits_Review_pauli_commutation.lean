@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_be.Thm_GaloisQudits_Review_pauli_commutation
 -- name    : GaloisQudits.Review.pauli_commutation
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:16.838474+00:00
 -- url     : https://prove2.me/theorems/58becdde-a852-54d9-b53a-8686d2a2151d

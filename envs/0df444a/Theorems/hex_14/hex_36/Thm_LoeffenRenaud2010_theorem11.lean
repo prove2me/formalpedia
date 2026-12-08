@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_36.Thm_LoeffenRenaud2010_theorem11
 -- name    : LoeffenRenaud2010.theorem11
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T07:05:28.590024+00:00
 -- url     : https://prove2.me/theorems/1436f267-ebf3-5e8b-9612-732916b799cf

@@ -14881,8 +14881,8 @@
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_PsiSympLatAtVK", "child": "Formalism.DivisionValues.W5.blk", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_PsiSympLatAtVK", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_PsiSympLatAtVK", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "WernerTwoCopy.lemma_6_4", "child": "WernerTwoCopy_PartialTrace", "via": ["statement"]}
-{"parent": "WernerTwoCopy.lemma_6_4", "child": "WernerTwoCopy_Inner", "via": ["statement"]}
+{"parent": "WernerTwoCopy.lemma_6_4", "child": "WernerTwoCopy_PartialTrace", "via": ["solution", "statement"]}
+{"parent": "WernerTwoCopy.lemma_6_4", "child": "WernerTwoCopy_Inner", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.GalN.monodromy_free_of_eigenvalue_ratio", "child": "Formalism.FrobeniusOrbits.Final.frob", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.GalN.monodromy_free_of_eigenvalue_ratio", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IrreducibleWdEigenEqualNorm", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.GalN.monodromy_free_of_eigenvalue_ratio", "child": "GlobalTheory.HeckeGal.IsLAdicOf.frob", "via": ["solution", "statement"]}
@@ -86531,7 +86531,7 @@
 {"parent": "UpperTheory.N.mid_of_rowOn_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_NRowOn", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.N.mid_of_rowOn_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_BoundAtTwoThreeFamilyFon", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.N.mid_of_rowOn_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["solution", "statement"]}
-{"parent": "OptDQI.lemma_D_3", "child": "OptDQI_PEEA", "via": ["statement"]}
+{"parent": "OptDQI.lemma_D_3", "child": "OptDQI_PEEA", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KK.vacF_deriv_k", "child": "GlobalTheory.IsGradedMap.pi", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KK.vacF_deriv_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKkfinTDer", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KK.vacF_deriv_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab", "via": ["solution", "statement"]}

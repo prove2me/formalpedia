@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d7.Thm_QuantumLTF_Membership_Supplement_qht_prepare_tagged_basis
 -- name    : QuantumLTF.Membership.Supplement.qht_prepare_tagged_basis
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-05T21:33:55.560527+00:00
 -- url     : https://prove2.me/theorems/d1d729fd-6d9e-5e13-98ac-5ab300099821

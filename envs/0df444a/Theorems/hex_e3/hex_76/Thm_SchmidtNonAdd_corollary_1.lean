@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_76.Thm_SchmidtNonAdd_corollary_1
 -- name    : SchmidtNonAdd.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:27:09.649988+00:00
 -- url     : https://prove2.me/theorems/e376612b-a091-5b5f-8e8b-f66be007c3d0

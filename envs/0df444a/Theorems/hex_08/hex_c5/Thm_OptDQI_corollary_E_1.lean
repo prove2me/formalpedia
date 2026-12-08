@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c5.Thm_OptDQI_corollary_E_1
 -- name    : OptDQI.corollary_E_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:27:56.871669+00:00
 -- url     : https://prove2.me/theorems/08c5da99-4c15-5c91-bfb7-11b2093013df

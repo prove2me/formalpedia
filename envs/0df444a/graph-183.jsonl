@@ -13629,7 +13629,7 @@
 {"parent": "GlobalTheory.T.columnsMemberRows_of_logLevel_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ColumnsMemberRowsOfLogLevelLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.columnsMemberRows_of_logLevel_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ColumnsMemberRowsOfLogLevelLeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.columnsMemberRows_of_logLevel_le", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
-{"parent": "OpCharQT.lemma_4", "child": "OpCharQT_Basic", "via": ["statement"]}
+{"parent": "OpCharQT.lemma_4", "child": "OpCharQT_Basic", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_LocalAdditiveCharacterEqAdelicStatement", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_LocalAdditiveCharacterEqAdelic", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_LocalAdditiveCharacterEqAdelicStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HeckeTateFunctionalEquationCM_b5d8ee93a05fae49", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_LocalAdditiveCharacterEqAdelicStatement", "child": "GroundTheory_GlobalFields_TateThesis_RootNumberLocalFinite", "via": ["statement"]}
@@ -60678,7 +60678,7 @@
 {"parent": "GlobalTheory.ConjReading.jEvExists_and_jEvBar", "child": "GlobalTheory.CuspValues.jEvExists_and_jEvBar", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConjReading.jEvExists_and_jEvBar", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsHalfOfBasePins", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConjReading.jEvExists_and_jEvBar", "child": "Formalism_LocalToGlobal_IndefiniteReal_OneMapT", "via": ["solution", "statement"]}
-{"parent": "LocalDecodersFT.lemma_5_3", "child": "LocalDecodersFT_ToricCA", "via": ["statement"]}
+{"parent": "LocalDecodersFT.lemma_5_3", "child": "LocalDecodersFT_ToricCA", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Ws.wM_map", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_SymplecticGSp4_SgnMulSelf", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Ws.wM_map", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_NearSplit", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Ws.wM_map", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_SymplecticGSp4_LMemMax", "via": ["solution", "statement"]}
@@ -77242,9 +77242,9 @@
 {"parent": "GlobalTheory.TopFlip.LinSmall.linB_smul", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TopFlip.LinSmall.linB_smul", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TopFlip.LinSmall.linB_smul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GridLocalTensorPlacesSplitIdempotentSum", "via": ["solution", "statement"]}
-{"parent": "syracuse_survivor_descent_outside_two_step_word_progressions_after_uniform_certificate_256", "child": "syracuseStep", "via": ["statement"]}
-{"parent": "syracuse_survivor_descent_outside_two_step_word_progressions_after_uniform_certificate_256", "child": "syracuseAffineCertificate", "via": ["statement"]}
-{"parent": "syracuse_survivor_descent_outside_two_step_word_progressions_after_uniform_certificate_256", "child": "syracuseOffsetMod", "via": ["statement"]}
+{"parent": "syracuse_survivor_descent_outside_two_step_word_progressions_after_uniform_certificate_256", "child": "syracuseStep", "via": ["solution", "statement"]}
+{"parent": "syracuse_survivor_descent_outside_two_step_word_progressions_after_uniform_certificate_256", "child": "syracuseAffineCertificate", "via": ["solution", "statement"]}
+{"parent": "syracuse_survivor_descent_outside_two_step_word_progressions_after_uniform_certificate_256", "child": "syracuseOffsetMod", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KWhit.Ht.compFin_sigR", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_HeightLattices_FinIndex", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KWhit.Ht.compFin_sigR", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_HeightLattices_EvLatLatO", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KWhit.Ht.compFin_sigR", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_InFrameForm", "via": ["solution", "statement"]}

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for LoeffenRenaud2010.Bridges.actual_finite_activity_origin_coefficient
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-08T13:30:56.302046+00:00
 -- url     : https://prove2.me/submissions/5f23613c-c4e5-4256-93f8-eff4536a1730
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_a6.hex_a1.Thm_LoeffenRenaud2010_Bridges_actual_finite_activity_mean_drift
 import Theorems.hex_f2.hex_d7.Thm_LoeffenRenaud2010_Bridges_actual_finite_activity_scale_renewal

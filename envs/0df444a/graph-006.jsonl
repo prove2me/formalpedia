@@ -78955,7 +78955,7 @@
 {"parent": "Eight.ViaGrouping.exists_goodP", "child": "Eight_ViaGrouping_Search", "via": ["solution", "statement"]}
 {"parent": "Eight.ViaGrouping.exponent_eq", "child": "Eight_ViaGrouping_Main", "via": ["solution", "statement"]}
 {"parent": "Eight.ViaGrouping.exponent_eq", "child": "Eight_ViaGrouping_Search", "via": ["solution", "statement"]}
-{"parent": "Eight.ViaGrouping.exponent_eq", "child": "SingleBitPieces.exponent_eq", "via": ["statement"]}
+{"parent": "Eight.ViaGrouping.exponent_eq", "child": "SingleBitPieces.exponent_eq", "via": ["solution", "statement"]}
 {"parent": "Eight.ViaGrouping.exponent_eq", "child": "StepMachines_Math_RebalanceArith", "via": ["solution", "statement"]}
 {"parent": "Eight.ViaGrouping.goodP_iff", "child": "Eight.ViaGrouping.Uc_eq_U", "via": ["solution"]}
 {"parent": "Eight.ViaGrouping.goodP_iff", "child": "Eight.ViaGrouping.lbLen_eq_Y", "via": ["solution"]}

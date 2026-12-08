@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_99.Thm_LoeffenRenaud2010_Bridges_barrier_clip_derivative
 -- name    : LoeffenRenaud2010.Bridges.barrier_clip_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:53:59.755252+00:00
 -- url     : https://prove2.me/theorems/e1992d93-cd8b-5753-b758-8f7f6fe49a35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ab.Thm_LoeffenRenaud2010_Bridges_actual_predictable_pre_reserve_geometry
 -- name    : LoeffenRenaud2010.Bridges.actual_predictable_pre_reserve_geometry
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T13:27:55.78461+00:00
 -- url     : https://prove2.me/theorems/fdab3b94-5a8b-57ec-9fd3-450c0b6a32a4

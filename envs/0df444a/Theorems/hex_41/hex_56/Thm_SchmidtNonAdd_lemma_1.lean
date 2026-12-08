@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_56.Thm_SchmidtNonAdd_lemma_1
 -- name    : SchmidtNonAdd.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:27:09.708988+00:00
 -- url     : https://prove2.me/theorems/41565862-518c-5939-b8f2-05cc6564a70f

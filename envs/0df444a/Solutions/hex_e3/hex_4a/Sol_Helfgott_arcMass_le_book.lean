@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.arcMass_le_book
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-08T08:39:04.469491+00:00
 -- url     : https://prove2.me/submissions/9920c3be-28e0-43c5-a115-7428cefb29a7
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_d8.hex_f2.Def_Helfgott_ArcCounting

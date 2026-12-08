@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_48.Thm_CausalFailureRank_eq_19_monotone
 -- name    : CausalFailureRank.eq_19_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T11:15:06.536663+00:00
 -- url     : https://prove2.me/theorems/c748de94-a184-4f61-a5ac-bf56cee429d5

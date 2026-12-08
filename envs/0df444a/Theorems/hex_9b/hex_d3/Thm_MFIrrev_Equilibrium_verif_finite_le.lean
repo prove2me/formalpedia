@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d3.Thm_MFIrrev_Equilibrium_verif_finite_le
 -- name    : MFIrrev.Equilibrium.verif_finite_le
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-01T15:31:48.115173+00:00
 -- url     : https://prove2.me/theorems/9bd3f2bb-313f-528f-bc11-695bcc572e48

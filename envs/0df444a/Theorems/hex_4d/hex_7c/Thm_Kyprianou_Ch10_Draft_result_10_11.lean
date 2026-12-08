@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_7c.Thm_Kyprianou_Ch10_Draft_result_10_11
 -- name    : Kyprianou.Ch10.Draft.result_10_11
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-19T15:46:50.919852+00:00
 -- url     : https://prove2.me/theorems/4d7c320a-58d5-47ff-8448-1f07f4fe51d5

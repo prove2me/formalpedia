@@ -1,0 +1,46 @@
+-- Prove2me | solution 3 for Formalism.L2.Col.plEquiv_eq_plOf
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-08T15:43:44.518277+00:00
+-- url     : https://prove2.me/submissions/3105c3c0-fa9f-4c59-b476-d935e0bb467b
+
+import Definitions.hex_eb.hex_6b.Def_Formalism_LocalToGlobal_Columns_AlgebraMapMemMaximalIdealPowIff
+import Definitions.hex_db.hex_35.Def_Formalism_SizeWindowBrackets_ChainSlopeWindows_ExistsNsmulMem
+import Definitions.hex_6d.hex_b0.Def_Formalism_SizeWindowBrackets_SBrDiv
+import Definitions.hex_80.hex_09.Def_Formalism_LocalRingCardinality_DataDIVDefs
+import Definitions.hex_e2.hex_c1.Def_Formalism_LocalRingCardinality_DataForms
+import Definitions.hex_ca.hex_55.Def_Formalism_LocalRingCardinality_SpanPowerMembership_Places
+import Definitions.hex_78.hex_6c.Def_Formalism_HermitianLattices_HermitianLatticesProofs_IndexBasic
+import Definitions.hex_66.hex_41.Def_Formalism_GL3MeanSquares_HookFormulaTorsion_InvariantKernelTraceVanishes
+import Definitions.hex_15.hex_69.Def_Formalism_LocalRingCardinality_DataIdx
+import Definitions.hex_e2.hex_e2.Def_Formalism_LocalRingCardinality_Lemmas
+import Definitions.hex_c6.hex_61.Def_Formalism_SizeWindowBrackets_JointCSlopeExists
+import Definitions.hex_9b.hex_3e.Def_Formalism_LocalToGlobal_GlobalTheory_IsResidueClassZero
+import Definitions.hex_2f.hex_54.Def_Formalism_LocalToGlobal_Columns_LocWLemmas
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.Col
+variable {K : Type} [Field K] [NumberField K]
+theorem solution (w : HeightOneSpectrum (𝓞 K)) : plEquiv K w = Formalism.LFunctionChainParameters.LBrDiv.plOf w := by
+  try intros
+  first
+  | rfl
+  | ring
+  | abel
+  | norm_num
+  | simp
+  | simp_all
+  | (simp_all; first | ring | abel | norm_num)
+  | (field_simp; first | ring | simp_all)
+  | (ext; simp_all)
+  | grind
+  | aesop
+  | (try unfold plEquiv; try unfold Formalism.LFunctionChainParameters.LBrDiv.plOf; first | rfl | ring | abel | norm_num | simp_all | grind)

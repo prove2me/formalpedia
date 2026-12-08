@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for LoeffenRenaud2010.main_results
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-08T07:15:05.906039+00:00
 -- url     : https://prove2.me/submissions/3020b742-ef76-4044-bdf3-c37e5f16170e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_14.hex_36.Thm_LoeffenRenaud2010_theorem11
 import Theorems.hex_d4.hex_3a.Thm_LoeffenRenaud2010_theorem12

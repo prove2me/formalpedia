@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_bf.Thm_YM202_add_le_add_z
 -- name    : YM202.add_le_add_z
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T13:26:13.392657+00:00
 -- url     : https://prove2.me/theorems/4abf5e3d-16bf-5bb4-9560-c8bc32184497

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_61.Thm_LoeffenRenaud2010_Bridges_actual_finite_activity_origin_coefficient
 -- name    : LoeffenRenaud2010.Bridges.actual_finite_activity_origin_coefficient
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T13:26:21.39234+00:00
 -- url     : https://prove2.me/theorems/70617541-a678-51f2-a58d-d3a4263cf5d7

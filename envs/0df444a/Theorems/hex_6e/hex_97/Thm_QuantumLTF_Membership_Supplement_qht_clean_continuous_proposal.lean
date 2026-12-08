@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_97.Thm_QuantumLTF_Membership_Supplement_qht_clean_continuous_proposal
 -- name    : QuantumLTF.Membership.Supplement.qht_clean_continuous_proposal
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-07T15:36:58.29849+00:00
 -- url     : https://prove2.me/theorems/6e97e1b6-abe9-5613-b56e-7e84198b202c

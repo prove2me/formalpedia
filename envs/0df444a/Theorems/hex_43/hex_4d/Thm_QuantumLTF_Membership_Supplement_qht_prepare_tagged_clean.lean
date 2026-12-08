@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_4d.Thm_QuantumLTF_Membership_Supplement_qht_prepare_tagged_clean
 -- name    : QuantumLTF.Membership.Supplement.qht_prepare_tagged_clean
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-04T17:28:06.684205+00:00
 -- url     : https://prove2.me/theorems/434df3ca-d299-5448-b949-8fb60cdab3a6

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for LoeffenRenaud2010.Bridges.actual_finite_activity_mean_drift
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-08T13:30:12.538571+00:00
 -- url     : https://prove2.me/submissions/15e4345e-1b54-4d0b-8aaf-d1d9984aee07
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_58.hex_05.Thm_LoeffenRenaud2010_Bridges_finite_activity_first_jump_moment
 import Definitions.hex_8a.hex_11.Def_LoeffenRenaud2010_Model

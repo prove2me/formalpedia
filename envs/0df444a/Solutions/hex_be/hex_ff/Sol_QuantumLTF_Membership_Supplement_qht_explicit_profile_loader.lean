@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumLTF.Membership.Supplement.qht_explicit_profile_loader
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-07T20:03:51.801341+00:00
 -- url     : https://prove2.me/submissions/767a361a-94c2-40bf-8d69-6ae0f12e7923
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_b4.hex_92.Def_Section5Verified_HermiteProposalProfile
 import Theorems.hex_dc.hex_5a.Thm_QuantumLTF_Membership_Supplement_qht_centered_bucket_circuit

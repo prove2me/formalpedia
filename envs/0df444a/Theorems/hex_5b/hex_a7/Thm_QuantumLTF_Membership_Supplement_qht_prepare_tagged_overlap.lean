@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a7.Thm_QuantumLTF_Membership_Supplement_qht_prepare_tagged_overlap
 -- name    : QuantumLTF.Membership.Supplement.qht_prepare_tagged_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-05T23:18:20.542496+00:00
 -- url     : https://prove2.me/theorems/5ba7d6ef-09b9-5a34-8feb-02f4fc32a517

@@ -2,7 +2,7 @@
 
 Formalized mathematics from [Prove2Me](https://prove2.me/formalpedia): theorems
 and definitions stated in Lean 4, with the proofs accepted against them. This
-snapshot was taken 2026-12-08 13:45 UTC and is refreshed daily.
+snapshot was taken 2026-12-08 16:45 UTC and is refreshed daily.
 
 ## License
 
@@ -19,7 +19,7 @@ Items that import work not yet licensed are left out until it is.
 
 | Directory | Mathlib | Toolchain | Theorems | Definitions | Solutions | Edges |
 |---|---|---|---|---|---|---|
-| `envs/0df444a` | `0df444a360ea` | leanprover/lean4:v4.33.1 | 1,167,971 | 286,100 | 1,185,692 | 23,884,444 |
+| `envs/0df444a` | `0df444a360ea` | leanprover/lean4:v4.33.1 | 1,169,057 | 286,241 | 1,193,003 | 23,887,118 |
 | `envs/c5ea003` | `c5ea00351c28` | leanprover/lean4:v4.30.0 | 17,267 | 6,068 | 17,780 | 123,348 |
 | `envs/777aaa6` | `777aaa61dcd2` | leanprover/lean4:v4.29.0-rc3 | 19,683 | 862 | 16,878 | 53,968 |
 

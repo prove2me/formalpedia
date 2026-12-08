@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.prop_12_1_2_book
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-08T04:49:59.372613+00:00
 -- url     : https://prove2.me/submissions/d0a4e452-f6f2-424f-9081-125057c96c7e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_9c.hex_99.Thm_Helfgott_majorArcs_cover_lintegral_book

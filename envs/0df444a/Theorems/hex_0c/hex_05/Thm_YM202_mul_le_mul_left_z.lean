@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_05.Thm_YM202_mul_le_mul_left_z
 -- name    : YM202.mul_le_mul_left_z
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T13:26:03.439697+00:00
 -- url     : https://prove2.me/theorems/0c05a1d9-6937-538b-a623-77a4ccaed7a9

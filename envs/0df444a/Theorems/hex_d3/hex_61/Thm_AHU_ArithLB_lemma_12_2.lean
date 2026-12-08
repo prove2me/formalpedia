@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_61.Thm_AHU_ArithLB_lemma_12_2
 -- name    : AHU.ArithLB.lemma_12_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:55:35.544276+00:00
 -- url     : https://prove2.me/theorems/d361488a-7f6b-5bab-943d-315acace55fb

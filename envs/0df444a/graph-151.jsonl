@@ -59776,13 +59776,13 @@
 {"parent": "GlobalTheory.ThetaSplit.subst_zero", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSplit.subst_zero", "child": "Formalism_PairingDivisors_StatementH", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSplit.subst_zero", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaSplit.subst_zero", "child": "GlobalTheory.CMEndo.subst_zero", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaSplit.subst_zero", "child": "GlobalTheory.CMEndo.subst_zero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSplit.subst_zero", "child": "Formalism.L2.Th1.C.Clo.CoeffCont.subst", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSplit.subst_zero", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmThetaValuesVanishAtOddSplitPrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSplit.subst_zero", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmThetaPointsIntegralNormConjugateLawsStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaSplit.subst_zero", "child": "Formalism.L2.Th1.C.FormalGroupJetIntegrality.subst_zero", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaSplit.subst_zero", "child": "Formalism.L2.Th1.C.FormalGroupJetIntegrality.subst_zero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSplit.subst_zero", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_CoeffSubstInvMemOfTwoLeOrder", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaSplit.subst_zero", "child": "Formalism.L2.Th1.D.TorusDerivation.subst_zero", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaSplit.subst_zero", "child": "Formalism.L2.Th1.D.TorusDerivation.subst_zero", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_QCartCone_mult_nsmul__15324f569764", "child": "P2M_UpperTheory_Reformulated_B_Qe3b_measurePreserving_swapPi__572dad87e320", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_QCartCone_mult_nsmul__15324f569764", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_QCartCone_mult_nsmul__15324f569764", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__PointSeparationPair_dc3de5feb595dd3f", "via": ["solution", "statement"]}

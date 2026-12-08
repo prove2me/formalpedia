@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_3e.Thm_Sabau2026_prop1a
 -- name    : Sabau2026.prop1a
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-08T07:20:59.901576+00:00
 -- url     : https://prove2.me/theorems/5c3e1307-f8ee-50ee-b6b9-f31d3386e005

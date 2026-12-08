@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_71.Thm_OptDQI_lemma_E_3
 -- name    : OptDQI.lemma_E_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:27:59.561485+00:00
 -- url     : https://prove2.me/theorems/9171d6da-810b-5cef-82c5-09cfdee9422c

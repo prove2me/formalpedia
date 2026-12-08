@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumLTF.Membership.Supplement.clean_qht_tagged_synthesis_and_erasure
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-05T21:04:48.628535+00:00
 -- url     : https://prove2.me/submissions/464b72e0-38d9-4e25-89d2-4e7bffa22ec1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_dc.hex_78.Def_QAlgorithms_Defs_Circuit

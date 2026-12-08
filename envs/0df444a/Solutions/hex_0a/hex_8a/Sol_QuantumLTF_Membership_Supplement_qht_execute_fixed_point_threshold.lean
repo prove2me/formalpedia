@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumLTF.Membership.Supplement.qht_execute_fixed_point_threshold
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-08T12:56:38.962579+00:00
 -- url     : https://prove2.me/submissions/03e763df-5a27-4775-be52-a9664e4fc68c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_25.hex_3d.Def_Section5Verified_HermitePortableTrace
 import Theorems.hex_2c.hex_3f.Thm_QuantumLTF_Membership_Supplement_qht_portable_threshold_trace_length

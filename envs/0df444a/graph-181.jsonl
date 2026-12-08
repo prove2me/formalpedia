@@ -71417,7 +71417,7 @@
 {"parent": "GlobalTheory.FockInclK.piInf_inclR", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigurationBArchimedeanIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockInclK.piInf_inclR", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAdaptedFrame", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockInclK.piInf_inclR", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchHeisenbergDerivativesExist", "via": ["solution", "statement"]}
-{"parent": "QaryBPQM.lemma_18", "child": "QaryBPQM_Basic", "via": ["statement"]}
+{"parent": "QaryBPQM.lemma_18", "child": "QaryBPQM_Basic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AcrisMuBound.mem_of_l_mul", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsAlgClosedTiltFieldAndValuationRing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AcrisMuBound.mem_of_l_mul", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_ConductorExponents", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AcrisMuBound.mem_of_l_mul", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UntiltNormUltrametricEqZero", "via": ["solution", "statement"]}
@@ -85472,8 +85472,8 @@
 {"parent": "GlobalTheory.CrysPrism.isAdicComplete_Sd", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NatCastNeZeroPs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CrysPrism.isAdicComplete_Sd", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsAdicCompleteDividedPowerSeriesSubringPrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CrysPrism.isAdicComplete_Sd", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DividedPowerSeriesSubringEqGeneratorSetStatement", "via": ["solution", "statement"]}
-{"parent": "GaloisQudits.Review.pauli_commutation", "child": "GaloisQudits_Review_FieldTrace", "via": ["statement"]}
-{"parent": "GaloisQudits.Review.pauli_commutation", "child": "GaloisQudits_Review_Pauli", "via": ["statement"]}
+{"parent": "GaloisQudits.Review.pauli_commutation", "child": "GaloisQudits_Review_FieldTrace", "via": ["solution", "statement"]}
+{"parent": "GaloisQudits.Review.pauli_commutation", "child": "GaloisQudits_Review_Pauli", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SlopeEigen.slopeInequality", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPrincipalIdealRingStalk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SlopeEigen.slopeInequality", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SlopeEigen.slopeInequality", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
@@ -89080,7 +89080,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilLineCmModelActionStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsOneParamSubgroupTransposeGramLieAt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilLineCmModelActionStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilLineCmModelAction", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k4633", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "OptDQI.corollary_E_1", "child": "OptDQI_Bent", "via": ["statement"]}
+{"parent": "OptDQI.corollary_E_1", "child": "OptDQI_Bent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TateRes.lintegral_normOne_mul", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_BaseOneSide_PsiSide", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TateRes.lintegral_normOne_mul", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TateIntegralFormula", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TateRes.lintegral_normOne_mul", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}

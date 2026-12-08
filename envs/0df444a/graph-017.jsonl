@@ -11733,10 +11733,10 @@
 {"parent": "HMajConsensus_pathLaw", "child": "HMajConsensus_majLaw", "via": ["statement"]}
 {"parent": "HMajConsensus_pathLaw", "child": "MarkovChainPathMeasure", "via": ["statement"]}
 {"parent": "HMajConsensus_potential", "child": "HMajConsensus_pathLaw", "via": ["statement"]}
-{"parent": "HOTrap.Supplement.theorem_3_1", "child": "GeomDRSub_cube", "via": ["statement"]}
-{"parent": "HOTrap.Supplement.theorem_3_1", "child": "HOTrap_HolderClass", "via": ["statement"]}
-{"parent": "HOTrap.Supplement.theorem_3_1", "child": "HOTrap_Supplement_StrictBatchAlg", "via": ["statement"]}
-{"parent": "HOTrap.Supplement.theorem_3_1", "child": "HOTrap_projGrad", "via": ["statement"]}
+{"parent": "HOTrap.Supplement.theorem_3_1", "child": "GeomDRSub_cube", "via": ["solution", "statement"]}
+{"parent": "HOTrap.Supplement.theorem_3_1", "child": "HOTrap_HolderClass", "via": ["solution", "statement"]}
+{"parent": "HOTrap.Supplement.theorem_3_1", "child": "HOTrap_Supplement_StrictBatchAlg", "via": ["solution", "statement"]}
+{"parent": "HOTrap.Supplement.theorem_3_1", "child": "HOTrap_projGrad", "via": ["solution", "statement"]}
 {"parent": "HOTrap.Supplement.theorem_5_1", "child": "GeomDRSub_cube", "via": ["solution", "statement"]}
 {"parent": "HOTrap.Supplement.theorem_5_1", "child": "HOTrap_HolderClass", "via": ["solution", "statement"]}
 {"parent": "HOTrap.Supplement.theorem_5_1", "child": "HOTrap_Supplement_StrictBatchAlg", "via": ["solution", "statement"]}
@@ -11745,8 +11745,8 @@
 {"parent": "HOTrap.Supplement.theorem_5_2", "child": "HOTrap_HolderClass", "via": ["solution", "statement"]}
 {"parent": "HOTrap.Supplement.theorem_5_2", "child": "HOTrap_Supplement_StrictBatchAlg", "via": ["solution", "statement"]}
 {"parent": "HOTrap.Supplement.theorem_5_2", "child": "HOTrap_projGrad", "via": ["solution", "statement"]}
-{"parent": "HOTrap.Supplement.theorem_6_1", "child": "HOTrap_Supplement_RandomFOAlg", "via": ["statement"]}
-{"parent": "HOTrap.Supplement.theorem_6_1", "child": "HOTrap_Supplement_effectiveCurvature", "via": ["statement"]}
+{"parent": "HOTrap.Supplement.theorem_6_1", "child": "HOTrap_Supplement_RandomFOAlg", "via": ["solution", "statement"]}
+{"parent": "HOTrap.Supplement.theorem_6_1", "child": "HOTrap_Supplement_effectiveCurvature", "via": ["solution", "statement"]}
 {"parent": "HOTrap.Supplement.theorem_6_5", "child": "HOTrap_Supplement_RandomFOAlg", "via": ["statement"]}
 {"parent": "HOTrap.Supplement.theorem_6_5", "child": "HOTrap_Supplement_effectiveCurvature", "via": ["statement"]}
 {"parent": "HOTrap.Supplement.theorem_A_10", "child": "HOTrap_HolderNear", "via": ["solution", "statement"]}

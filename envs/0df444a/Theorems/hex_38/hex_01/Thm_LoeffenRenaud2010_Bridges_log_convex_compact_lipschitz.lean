@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_01.Thm_LoeffenRenaud2010_Bridges_log_convex_compact_lipschitz
 -- name    : LoeffenRenaud2010.Bridges.log_convex_compact_lipschitz
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:54:12.038475+00:00
 -- url     : https://prove2.me/theorems/38013338-e687-518f-9668-5b74304f15fc

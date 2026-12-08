@@ -97544,7 +97544,7 @@
 {"parent": "GlobalTheory.CompanionTheory.RgBase.Theta.pr_fst", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicTupleProjectionsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgBase.Theta.pr_fst", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HermitianOneByOneIsScalarStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k1778", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "OptDQI.lemma_E_3", "child": "OptDQI_Bent", "via": ["statement"]}
+{"parent": "OptDQI.lemma_E_3", "child": "OptDQI_Bent", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Global.Quadratic.eq_one_or_eq_conj", "child": "GroundTheory_GlobalFields_AnalyticClassNumber_Quadratic", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Global.Quadratic.eq_one_or_eq_conj", "child": "GroundTheory_GlobalFields_AnalyticClassNumber_QuadraticLegendre", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKH.Locpair.continuous_liftU", "child": "GlobalTheory.EmbChart.tensAt_tmul", "via": ["solution", "statement"]}

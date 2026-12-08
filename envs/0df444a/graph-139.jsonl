@@ -54666,7 +54666,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.list_sum_flatMap", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.Cl.sum", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.list_sum_flatMap", "child": "Formalism.FourierDecayAlt.P.MAx2.J0.L2.sum", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.list_sum_flatMap", "child": "Formalism.FourierDecayAlt.P.Qx8.IsLin.sum", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.ThKW.SplitChar.fin_fj", "child": "GlobalTheory.SplitCharTrivial.fin_fj", "via": ["statement"]}
+{"parent": "PositivityTheory.ThKW.SplitChar.fin_fj", "child": "GlobalTheory.SplitCharTrivial.fin_fj", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.SplitChar.fin_fj", "child": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_ExistsSplitAt", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.SplitChar.fin_fj", "child": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_WeilPairData_ImportsMore", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.SplitChar.fin_fj", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryAdelicCharacterTrivialRatAndSplit", "via": ["solution", "statement"]}

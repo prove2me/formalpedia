@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_a0.Thm_QuantumLTF_Membership_Supplement_qht_finite_band_proposal
 -- name    : QuantumLTF.Membership.Supplement.qht_finite_band_proposal
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-07T15:14:56.128325+00:00
 -- url     : https://prove2.me/theorems/a6a0faae-c9e9-58ac-8e5f-66a6be70ff35

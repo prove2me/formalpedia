@@ -25308,39 +25308,39 @@
 {"parent": "CausalFailureRank.Supplement.theorem_D_1", "child": "CausalFailureRank_Supplement_paidModel", "via": ["statement"]}
 {"parent": "CausalFailureRank.Supplement.theorem_D_10", "child": "CausalFailureRank_Supplement_paidModel", "via": ["statement"]}
 {"parent": "CausalFailureRank.Supplement.theorem_D_9", "child": "CausalFailureRank_Supplement_paidModel", "via": ["statement"]}
-{"parent": "CausalFailureRank.eq_19_monotone", "child": "CausalFailureRank_G", "via": ["statement"]}
-{"parent": "CausalFailureRank.eq_1_rank_recursion", "child": "CausalFailureRank_coefficient", "via": ["statement"]}
-{"parent": "CausalFailureRank.eq_22", "child": "CausalFailureRank_coefficient", "via": ["statement"]}
-{"parent": "CausalFailureRank.eq_22", "child": "CausalFailureRank_refController", "via": ["statement"]}
-{"parent": "CausalFailureRank.eq_23_overflow", "child": "CausalFailureRank_J", "via": ["statement"]}
-{"parent": "CausalFailureRank.eq_23_overflow", "child": "CausalFailureRank_Qanalytic", "via": ["statement"]}
-{"parent": "CausalFailureRank.eq_23_overflow", "child": "CausalFailureRank_tapeLaw", "via": ["statement"]}
-{"parent": "CausalFailureRank.eq_24_dominates", "child": "CausalFailureRank_Qanalytic", "via": ["statement"]}
-{"parent": "CausalFailureRank.eq_4", "child": "CausalFailureRank_coefficient", "via": ["statement"]}
-{"parent": "CausalFailureRank.infinite_rank", "child": "CausalFailureRank_coefficient", "via": ["statement"]}
-{"parent": "CausalFailureRank.infinite_rank", "child": "CausalFailureRank_step", "via": ["statement"]}
-{"parent": "CausalFailureRank.lemma_B_1", "child": "CausalFailureRank_J", "via": ["statement"]}
-{"parent": "CausalFailureRank.lemma_B_1", "child": "CausalFailureRank_coefficient", "via": ["statement"]}
-{"parent": "CausalFailureRank.lemma_B_2", "child": "CausalFailureRank_G", "via": ["statement"]}
-{"parent": "CausalFailureRank.lemma_B_2", "child": "CausalFailureRank_step", "via": ["statement"]}
-{"parent": "CausalFailureRank.lemma_B_3", "child": "CausalFailureRank_G", "via": ["statement"]}
-{"parent": "CausalFailureRank.lemma_B_3", "child": "CausalFailureRank_coefficient", "via": ["statement"]}
-{"parent": "CausalFailureRank.lower_bound", "child": "CausalFailureRank_G", "via": ["statement"]}
-{"parent": "CausalFailureRank.lower_bound", "child": "CausalFailureRank_V", "via": ["statement"]}
-{"parent": "CausalFailureRank.reference_cost", "child": "CausalFailureRank_coefficient", "via": ["statement"]}
-{"parent": "CausalFailureRank.reference_cost", "child": "CausalFailureRank_refController", "via": ["statement"]}
-{"parent": "CausalFailureRank.reference_cost", "child": "CausalFailureRank_tapeLaw", "via": ["statement"]}
-{"parent": "CausalFailureRank.reference_risk", "child": "CausalFailureRank_refController", "via": ["statement"]}
-{"parent": "CausalFailureRank.reference_risk", "child": "CausalFailureRank_tapeLaw", "via": ["statement"]}
-{"parent": "CausalFailureRank.sprt_bound", "child": "CausalFailureRank_J", "via": ["statement"]}
-{"parent": "CausalFailureRank.sprt_bound", "child": "CausalFailureRank_coefficient", "via": ["statement"]}
-{"parent": "CausalFailureRank.sprt_bound", "child": "CausalFailureRank_tapeLaw", "via": ["statement"]}
-{"parent": "CausalFailureRank.theorem_3_1", "child": "CausalFailureRank_Qualifies", "via": ["statement"]}
-{"parent": "CausalFailureRank.theorem_3_1", "child": "CausalFailureRank_V", "via": ["statement"]}
-{"parent": "CausalFailureRank.theorem_3_1", "child": "CausalFailureRank_coefficient", "via": ["statement"]}
-{"parent": "CausalFailureRank.truncated_controller", "child": "CausalFailureRank_Qualifies", "via": ["statement"]}
-{"parent": "CausalFailureRank.truncated_controller", "child": "CausalFailureRank_V", "via": ["statement"]}
-{"parent": "CausalFailureRank.truncated_controller", "child": "CausalFailureRank_refController", "via": ["statement"]}
+{"parent": "CausalFailureRank.eq_19_monotone", "child": "CausalFailureRank_G", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.eq_1_rank_recursion", "child": "CausalFailureRank_coefficient", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.eq_22", "child": "CausalFailureRank_coefficient", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.eq_22", "child": "CausalFailureRank_refController", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.eq_23_overflow", "child": "CausalFailureRank_J", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.eq_23_overflow", "child": "CausalFailureRank_Qanalytic", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.eq_23_overflow", "child": "CausalFailureRank_tapeLaw", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.eq_24_dominates", "child": "CausalFailureRank_Qanalytic", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.eq_4", "child": "CausalFailureRank_coefficient", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.infinite_rank", "child": "CausalFailureRank_coefficient", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.infinite_rank", "child": "CausalFailureRank_step", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.lemma_B_1", "child": "CausalFailureRank_J", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.lemma_B_1", "child": "CausalFailureRank_coefficient", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.lemma_B_2", "child": "CausalFailureRank_G", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.lemma_B_2", "child": "CausalFailureRank_step", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.lemma_B_3", "child": "CausalFailureRank_G", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.lemma_B_3", "child": "CausalFailureRank_coefficient", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.lower_bound", "child": "CausalFailureRank_G", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.lower_bound", "child": "CausalFailureRank_V", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.reference_cost", "child": "CausalFailureRank_coefficient", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.reference_cost", "child": "CausalFailureRank_refController", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.reference_cost", "child": "CausalFailureRank_tapeLaw", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.reference_risk", "child": "CausalFailureRank_refController", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.reference_risk", "child": "CausalFailureRank_tapeLaw", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.sprt_bound", "child": "CausalFailureRank_J", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.sprt_bound", "child": "CausalFailureRank_coefficient", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.sprt_bound", "child": "CausalFailureRank_tapeLaw", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.theorem_3_1", "child": "CausalFailureRank_Qualifies", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.theorem_3_1", "child": "CausalFailureRank_V", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.theorem_3_1", "child": "CausalFailureRank_coefficient", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.truncated_controller", "child": "CausalFailureRank_Qualifies", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.truncated_controller", "child": "CausalFailureRank_V", "via": ["solution", "statement"]}
+{"parent": "CausalFailureRank.truncated_controller", "child": "CausalFailureRank_refController", "via": ["solution", "statement"]}
 {"parent": "CausalFailureRank_Event", "child": "CausalFailureRank_Instance", "via": ["statement"]}
 {"parent": "CausalFailureRank_G", "child": "CausalFailureRank_J", "via": ["statement"]}
 {"parent": "CausalFailureRank_J", "child": "CausalFailureRank_tapeLaw", "via": ["statement"]}

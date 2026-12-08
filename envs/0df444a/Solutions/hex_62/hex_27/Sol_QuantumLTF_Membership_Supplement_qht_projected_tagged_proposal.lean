@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumLTF.Membership.Supplement.qht_projected_tagged_proposal
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-07T15:21:00.23242+00:00
 -- url     : https://prove2.me/submissions/acc8978c-3ce2-40e1-b4e6-320f8e345fb6
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_7a.hex_73.Def_Section5Verified_HermiteTaggedPreparation

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f9.Thm_BipartiteQS_Semigroup_lemma_2_10
 -- name    : BipartiteQS.Semigroup.lemma_2_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:58:10.956009+00:00
 -- url     : https://prove2.me/theorems/2af9aab1-1766-51b1-bc92-73d79b2c672a

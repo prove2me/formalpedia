@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_4c.Thm_LoeffenRenaud2010_Bridges_actual_affine_verification_aggregation
 -- name    : LoeffenRenaud2010.Bridges.actual_affine_verification_aggregation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:30:11.458066+00:00
 -- url     : https://prove2.me/theorems/8c4c1b8e-f7a4-58b9-b952-3cbfdb8a2f1b

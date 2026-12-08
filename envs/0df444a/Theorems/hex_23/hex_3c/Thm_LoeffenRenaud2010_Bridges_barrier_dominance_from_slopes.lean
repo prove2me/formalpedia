@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_3c.Thm_LoeffenRenaud2010_Bridges_barrier_dominance_from_slopes
 -- name    : LoeffenRenaud2010.Bridges.barrier_dominance_from_slopes
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:08:54.311585+00:00
 -- url     : https://prove2.me/theorems/233c16df-ebf6-5d15-a6c2-832305cdb946

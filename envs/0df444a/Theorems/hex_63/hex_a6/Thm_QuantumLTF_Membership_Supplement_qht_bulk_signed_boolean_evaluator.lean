@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a6.Thm_QuantumLTF_Membership_Supplement_qht_bulk_signed_boolean_evaluator
 -- name    : QuantumLTF.Membership.Supplement.qht_bulk_signed_boolean_evaluator
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-07T19:41:19.670206+00:00
 -- url     : https://prove2.me/theorems/63a67d39-b49a-56df-be59-980d55e96b78

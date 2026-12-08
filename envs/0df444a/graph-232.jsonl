@@ -50564,8 +50564,8 @@
 {"parent": "GlobalTheory.LocGl.hermAt_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HomLatticeIndicatorOnSplitHalfEqHalfIndicator", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocGl.hermAt_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacua", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocGl.hermAt_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsSelfDualLatticeAtPlaceLatticeCompletion", "via": ["solution", "statement"]}
-{"parent": "Helfgott.etaStar_level_bound_x49_book", "child": "Helfgott_ArcCounting", "via": ["statement"]}
-{"parent": "Helfgott.etaStar_level_bound_x49_book", "child": "Helfgott_MinorTotalNumerics", "via": ["statement"]}
+{"parent": "Helfgott.etaStar_level_bound_x49_book", "child": "Helfgott_ArcCounting", "via": ["solution", "statement"]}
+{"parent": "Helfgott.etaStar_level_bound_x49_book", "child": "Helfgott_MinorTotalNumerics", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FixLev.frame_conj", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FixLev.frame_conj", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnitarySupportedSplitPlacesEqProdLocalPartsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FixLev.frame_conj", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}

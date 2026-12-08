@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_df.Thm_QuantumLTF_Membership_Supplement_qht_portable_threshold_trace_guards
 -- name    : QuantumLTF.Membership.Supplement.qht_portable_threshold_trace_guards
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-08T12:55:39.81755+00:00
 -- url     : https://prove2.me/theorems/badffe4f-7077-55da-a621-6b8c547c70c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ff.Thm_QuantumLTF_Membership_Supplement_qht_explicit_profile_loader
 -- name    : QuantumLTF.Membership.Supplement.qht_explicit_profile_loader
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-07T16:03:55.085423+00:00
 -- url     : https://prove2.me/theorems/beff71c7-5596-5663-8fd4-6b9b24f38c04

@@ -71754,7 +71754,7 @@
 {"parent": "GlobalTheory.CompanionTheory.ConeLocal.CoefMemCmp.map_self", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FormSumRepresentativeLift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ConeLocal.CoefMemCmp.map_self", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsDerivationExt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ConeLocal.CoefMemCmp.map_self", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BasicOpenRsLe", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ConeLocal.CoefMemCmp.map_self", "child": "CrystallineSemistableComparison.Auxfc.map_self", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ConeLocal.CoefMemCmp.map_self", "child": "CrystallineSemistableComparison.Auxfc.map_self", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ConeLocal.CoefMemCmp.map_self", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StCocycle", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ConeLocal.CoefMemCmp.map_self", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalGradedClassRepresentative", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ConeLocal.CoefMemCmp.map_self", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RepUnique", "via": ["solution", "statement"]}

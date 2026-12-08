@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_95.Thm_QuantumLTF_Membership_Supplement_clean_one_register_qht
 -- name    : QuantumLTF.Membership.Supplement.clean_one_register_qht
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-03T18:55:09.526368+00:00
 -- url     : https://prove2.me/theorems/1e95b722-a8dd-51b4-b0aa-fd72823f8221

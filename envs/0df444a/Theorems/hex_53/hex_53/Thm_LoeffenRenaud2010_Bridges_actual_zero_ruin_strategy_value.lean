@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_53.Thm_LoeffenRenaud2010_Bridges_actual_zero_ruin_strategy_value
 -- name    : LoeffenRenaud2010.Bridges.actual_zero_ruin_strategy_value
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T13:26:53.170285+00:00
 -- url     : https://prove2.me/theorems/5353c54d-c0de-5f7b-8fde-95e19ea54df9

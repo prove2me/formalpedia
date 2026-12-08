@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_05.Thm_LoeffenRenaud2010_Bridges_finite_activity_first_jump_moment
 -- name    : LoeffenRenaud2010.Bridges.finite_activity_first_jump_moment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:14:05.765282+00:00
 -- url     : https://prove2.me/theorems/5805d9f6-2bc9-5598-894c-ba2144dcd13b

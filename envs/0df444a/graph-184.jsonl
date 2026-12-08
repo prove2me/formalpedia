@@ -20975,7 +20975,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k1184", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MixedCyclePointDictionaryStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MixedCyclePointDictionary", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MixedCyclePointDictionaryStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsSmoothHermCombLine", "via": ["statement"]}
-{"parent": "WernerTwoCopy.lemma_6_2", "child": "WernerTwoCopy_Inner", "via": ["statement"]}
+{"parent": "WernerTwoCopy.lemma_6_2", "child": "WernerTwoCopy_Inner", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceTensor.PureScalar.wAt_zero", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergOperatorPureTensorPlaceByPlaceStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceTensor.PureScalar.wAt_zero", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsPureTensorBaseVectorAndLocalFactorStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceTensor.PureScalar.wAt_zero", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PureTensorInnerProductEqFinprodLocalInnerProduct", "via": ["solution", "statement"]}
@@ -31301,8 +31301,8 @@
 {"parent": "GlobalTheory.Mem.OneTuple.chrStep_eq", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsPosIsQuotInt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.OneTuple.chrStep_eq", "child": "Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.OneTuple.chrStep_eq", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HcFiniteAndSchurMult", "via": ["solution", "statement"]}
-{"parent": "KDistinctLB.fact_3_5", "child": "KDistinctLB_QueryModel", "via": ["statement"]}
-{"parent": "KDistinctLB.fact_3_5", "child": "KDistinctLB_HiddenProblem", "via": ["statement"]}
+{"parent": "KDistinctLB.fact_3_5", "child": "KDistinctLB_QueryModel", "via": ["solution", "statement"]}
+{"parent": "KDistinctLB.fact_3_5", "child": "KDistinctLB_HiddenProblem", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k3874", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EisRes.PoleRes.poleRes_of_eisensteinResidue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TendstoConstTerm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EisRes.PoleRes.poleRes_of_eisensteinResidue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoreConcl", "via": ["solution", "statement"]}
@@ -75421,7 +75421,7 @@
 {"parent": "GlobalTheory.DblVacStab.vecMulVec_mem_latDbl", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubledVacuumLatticeStabilizerPreservesDoubledSp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DblVacStab.vecMulVec_mem_latDbl", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMemKAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DblVacStab.vecMulVec_mem_latDbl", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AntiCols", "via": ["solution", "statement"]}
-{"parent": "OptDQI.lemma_E_1", "child": "OptDQI_Bent", "via": ["statement"]}
+{"parent": "OptDQI.lemma_E_1", "child": "OptDQI_Bent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaneIdeal.form_swap", "child": "Formalism.HermitianLattices.Ext.L3.WCA.InL.form", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaneIdeal.form_swap", "child": "GlobalTheory.CartanTrace.herm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaneIdeal.form_swap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianLatticeSelfDualEverywhere", "via": ["solution", "statement"]}
@@ -96289,7 +96289,7 @@
 {"parent": "GlobalTheory.OffVLocalWeights.exists_box_nhds", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLocalizingWeightEqualOffPlaceMasses", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OffVLocalWeights.exists_box_nhds", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicRapidDecayOfMemAdelicSchwartzSpace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OffVLocalWeights.exists_box_nhds", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTranslatesEqPrimFrameLat", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.lemma_E_1", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.lemma_E_1", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UseLoc.chiT_cyc", "child": "GlobalTheory.CuspRep.CG.IsLoc.loc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UseLoc.chiT_cyc", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocChiEpsU", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UseLoc.chiT_cyc", "child": "GlobalTheory.NRows.LamUsed.loc", "via": ["solution", "statement"]}

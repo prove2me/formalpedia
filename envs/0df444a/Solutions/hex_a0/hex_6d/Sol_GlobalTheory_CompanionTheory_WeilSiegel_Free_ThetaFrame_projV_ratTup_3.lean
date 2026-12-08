@@ -1,0 +1,48 @@
+-- Prove2me | solution 3 for GlobalTheory.CompanionTheory.WeilSiegel.Free.ThetaFrame.projV_ratTup
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-08T16:14:31.841555+00:00
+-- url     : https://prove2.me/submissions/04159bc3-62bd-4a5e-8a18-5f09a326506b
+
+import Mathlib
+import Definitions.hex_26.hex_e2.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HypOneZeroZero
+import Definitions.hex_c3.hex_4d.Def_Development_WeilBound_CoreStatements_ThetaDilations_ThetaLint
+import Definitions.hex_2f.hex_e7.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicTupleCompactSetsStatement
+import Definitions.hex_a2.hex_63.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ThetaMeasureNonzeroVectorsBoundStatement
+import Definitions.hex_a0.hex_a3.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicUnitaryGroupProjectionsStatement
+import Definitions.hex_d6.hex_49.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicTupleProjectionsStatement
+import Definitions.hex_09.hex_06.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_FreeOpen
+import Definitions.hex_4c.hex_bc.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_TopoAF
+import Definitions.hex_93.hex_59.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaMeasureLocallyFiniteInvariant
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open HeckeCharacterZeroLocus.SiegelWeilU GlobalTheory.CompanionTheory.SW NumberField IsDedekindDomain MeasureTheory Topology
+open scoped TensorProduct ENNReal NNReal Matrix
+open GlobalTheory.CompanionTheory.WeilSiegel.Frame GlobalTheory.CompanionTheory.WeilSiegel.Free
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.WeilSiegel GlobalTheory.CompanionTheory.WeilSiegel.Free GlobalTheory.CompanionTheory.WeilSiegel.Free.ThetaFrame
+variable {F E : Type} [Field F] [Field E] [Algebra F E]
+variable [NumberField F]
+theorem solution (v : HeightOneSpectrum (𝓞 F)) {M n : ℕ} (X : Fin n → Fin M → E) :
+    projV v (projFin (ratTup (F := F) (AF F) X)) = ratTup (Fv F v) X := by
+  try intros
+  first
+  | rfl
+  | omega
+  | ring
+  | norm_num
+  | decide
+  | simp
+  | simp_all
+  | (norm_cast; first | omega | ring | simp_all)
+  | (simp_all; first | omega | ring | norm_num)
+  | (ext; simp_all)
+  | grind
+  | aesop
+  | (try unfold ratTup; first | rfl | omega | ring | norm_num | simp_all | grind)

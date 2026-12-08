@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_43.Thm_LoeffenRenaud2010_Bridges_actual_exposure_pathwise_loss_bound
 -- name    : LoeffenRenaud2010.Bridges.actual_exposure_pathwise_loss_bound
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T13:28:50.506365+00:00
 -- url     : https://prove2.me/theorems/a943d058-947a-50a5-a827-d9107840c33f

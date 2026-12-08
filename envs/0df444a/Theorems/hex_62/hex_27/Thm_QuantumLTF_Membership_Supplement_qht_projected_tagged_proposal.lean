@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_27.Thm_QuantumLTF_Membership_Supplement_qht_projected_tagged_proposal
 -- name    : QuantumLTF.Membership.Supplement.qht_projected_tagged_proposal
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-07T11:43:41.119779+00:00
 -- url     : https://prove2.me/theorems/62273061-ef2f-5992-8ab7-0d95c795f785

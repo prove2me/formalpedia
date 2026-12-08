@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumLTF.Membership.Supplement.qht_bulk_fixed_point_trace
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-08T12:26:51.46819+00:00
 -- url     : https://prove2.me/submissions/35c73c3d-0a7a-45a0-81f6-5761f7887895
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_76.hex_72.Def_Section5Verified_HermiteFixedPointProfile
 import Definitions.hex_68.hex_65.Def_Section5Verified_HermiteArithmetic

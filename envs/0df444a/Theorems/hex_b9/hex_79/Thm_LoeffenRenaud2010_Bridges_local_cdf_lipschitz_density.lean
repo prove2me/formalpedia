@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_79.Thm_LoeffenRenaud2010_Bridges_local_cdf_lipschitz_density
 -- name    : LoeffenRenaud2010.Bridges.local_cdf_lipschitz_density
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T13:25:19.583993+00:00
 -- url     : https://prove2.me/theorems/b9794c3e-a246-575a-a6e2-ca67f3276278

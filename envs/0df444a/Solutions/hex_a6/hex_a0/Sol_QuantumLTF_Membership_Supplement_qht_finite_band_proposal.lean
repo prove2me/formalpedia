@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumLTF.Membership.Supplement.qht_finite_band_proposal
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-07T15:51:36.374438+00:00
 -- url     : https://prove2.me/submissions/661a29aa-2bba-4a51-843f-132e547affbd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_6e.hex_97.Thm_QuantumLTF_Membership_Supplement_qht_clean_continuous_proposal
 import Definitions.hex_62.hex_f1.Def_QuantumLTF_Example_HermiteModel

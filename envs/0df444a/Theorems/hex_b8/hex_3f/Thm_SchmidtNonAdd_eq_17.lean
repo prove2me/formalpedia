@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3f.Thm_SchmidtNonAdd_eq_17
 -- name    : SchmidtNonAdd.eq_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:27:06.80095+00:00
 -- url     : https://prove2.me/theorems/b83fc02d-b5d1-5c0e-bd48-5c2844c3b2e6

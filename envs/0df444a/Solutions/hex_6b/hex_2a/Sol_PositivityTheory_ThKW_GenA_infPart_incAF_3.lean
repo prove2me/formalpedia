@@ -1,0 +1,43 @@
+-- Prove2me | solution 3 for PositivityTheory.ThKW.GenA.infPart_incAF
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-08T14:24:36.214133+00:00
+-- url     : https://prove2.me/submissions/d75ff7b9-dc6b-4ef5-941e-defb989ce4c1
+
+import Definitions.hex_bc.hex_88.Def_Development_WeilBound_ThetaLifts_Reductions_WeilPairs_AutDef
+import Definitions.hex_b2.hex_40.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_UnitaryMatrixEqProdQuasiReflections
+import Definitions.hex_a4.hex_e3.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_UnitaryQuasiReflectionLaws
+import Definitions.hex_8c.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsThetaFunNeZero
+import Definitions.hex_aa.hex_b7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCartanInvolutionCommQuasiReflectionStatement
+import Definitions.hex_93.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_RealSymplecticFormAlternatingInvariantDefinite
+import Definitions.hex_93.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHalfAbstract
+import Definitions.hex_6a.hex_04.Def_Development_WeilBound_ThetaLifts_Reductions_WeilPairs_AutGenA
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option linter.unusedSectionVars false
+noncomputable section
+open scoped TensorProduct Matrix Kronecker Classical
+open NumberField Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Matrix Formalism.IndefR.DatumF
+open PositivityTheory PositivityTheory.ThKW PositivityTheory.ThKW.GenA
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E]
+theorem solution (x : E) : infPartF F E (incAF F E x) = (1 : Ainf F) ⊗ₜ[F] x := by
+  try intros
+  first
+  | rfl
+  | ring
+  | abel
+  | norm_num
+  | simp
+  | simp_all
+  | (simp_all; first | ring | abel | norm_num)
+  | (field_simp; first | ring | simp_all)
+  | (ext; simp_all)
+  | grind
+  | aesop
+  | (try unfold Ainf; first | rfl | ring | abel | norm_num | simp_all | grind)

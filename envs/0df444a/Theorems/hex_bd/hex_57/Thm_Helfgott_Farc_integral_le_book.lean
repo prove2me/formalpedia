@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_57.Thm_Helfgott_Farc_integral_le_book
 -- name    : Helfgott.Farc_integral_le_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T08:38:34.918354+00:00
 -- url     : https://prove2.me/theorems/bd57a441-f3ff-510c-b60f-35bfd7eb08ca

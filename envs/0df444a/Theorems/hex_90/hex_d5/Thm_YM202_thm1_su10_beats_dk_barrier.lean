@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d5.Thm_YM202_thm1_su10_beats_dk_barrier
 -- name    : YM202.thm1_su10_beats_dk_barrier
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T13:26:18.973498+00:00
 -- url     : https://prove2.me/theorems/90d55aa1-38b0-5683-b301-c002f093546c

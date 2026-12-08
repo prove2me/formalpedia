@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_68.Thm_LoeffenRenaud2010_Bridges_actual_finite_activity_run_optimal
 -- name    : LoeffenRenaud2010.Bridges.actual_finite_activity_run_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:59:15.329175+00:00
 -- url     : https://prove2.me/theorems/fd68a6a0-a381-56a3-8218-caa288e26edf

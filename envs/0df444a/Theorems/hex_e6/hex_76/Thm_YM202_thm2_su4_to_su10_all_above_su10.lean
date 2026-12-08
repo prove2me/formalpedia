@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_76.Thm_YM202_thm2_su4_to_su10_all_above_su10
 -- name    : YM202.thm2_su4_to_su10_all_above_su10
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T13:26:24.896219+00:00
 -- url     : https://prove2.me/theorems/e676ddf4-00df-55d6-bd78-ef7bd789563b

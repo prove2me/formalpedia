@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for LoeffenRenaud2010.Bridges.actual_infinite_mean_run_optimal
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-08T13:29:49.463043+00:00
 -- url     : https://prove2.me/submissions/d0339c2b-58f7-444d-b6e4-f91a0c1cbd33
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_53.hex_53.Thm_LoeffenRenaud2010_Bridges_actual_zero_ruin_strategy_value
 import Theorems.hex_d7.hex_3a.Thm_LoeffenRenaud2010_Bridges_actual_infinite_mean_surviving_terminal_loss

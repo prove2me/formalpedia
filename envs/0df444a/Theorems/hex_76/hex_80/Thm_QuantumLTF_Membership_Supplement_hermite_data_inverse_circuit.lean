@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_80.Thm_QuantumLTF_Membership_Supplement_hermite_data_inverse_circuit
 -- name    : QuantumLTF.Membership.Supplement.hermite_data_inverse_circuit
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-03T17:15:31.833299+00:00
 -- url     : https://prove2.me/theorems/76806216-3db6-576b-a48c-a1b5f264f739

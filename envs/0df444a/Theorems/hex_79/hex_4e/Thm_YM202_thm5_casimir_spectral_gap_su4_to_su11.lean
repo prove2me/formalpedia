@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_4e.Thm_YM202_thm5_casimir_spectral_gap_su4_to_su11
 -- name    : YM202.thm5_casimir_spectral_gap_su4_to_su11
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T13:26:31.598822+00:00
 -- url     : https://prove2.me/theorems/794ef588-28d7-58b7-a2ed-26a16d95a27f

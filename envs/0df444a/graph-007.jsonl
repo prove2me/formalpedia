@@ -67541,7 +67541,7 @@
 {"parent": "FiniteMagmaE677.e255_of_e677_of_parametrized_row_transport", "child": "FiniteMagmaE677.fixer_unique", "via": ["solution"]}
 {"parent": "FiniteMagmaE677.e255_of_twisted_extension_of_right_cancel", "child": "FiniteMagmaE677", "via": ["solution", "statement"]}
 {"parent": "FiniteMagmaE677.e255_of_twisted_extension_of_right_divisible", "child": "FiniteMagmaE677", "via": ["solution", "statement"]}
-{"parent": "FiniteMagmaE677.e677_implies_e255_finite", "child": "FiniteMagmaE677", "via": ["statement"]}
+{"parent": "FiniteMagmaE677.e677_implies_e255_finite", "child": "FiniteMagmaE677", "via": ["solution", "statement"]}
 {"parent": "FiniteMagmaE677.e677_implies_e255_finite", "child": "FiniteMagmaE677.fixer_exists", "via": ["solution"]}
 {"parent": "FiniteMagmaE677.e677_implies_e255_finite", "child": "FiniteMagmaE677.fixer_unique", "via": ["solution"]}
 {"parent": "FiniteMagmaE677.e677_implies_e255_finite_of_two_left_orbit_complement_escape", "child": "FiniteMagmaE677", "via": ["solution", "statement"]}

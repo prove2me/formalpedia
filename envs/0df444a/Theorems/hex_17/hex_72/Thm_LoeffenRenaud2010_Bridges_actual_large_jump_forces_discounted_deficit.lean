@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_72.Thm_LoeffenRenaud2010_Bridges_actual_large_jump_forces_discounted_deficit
 -- name    : LoeffenRenaud2010.Bridges.actual_large_jump_forces_discounted_deficit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:30:15.255033+00:00
 -- url     : https://prove2.me/theorems/1772070e-8027-5ce2-a2f3-95e995bdfce5

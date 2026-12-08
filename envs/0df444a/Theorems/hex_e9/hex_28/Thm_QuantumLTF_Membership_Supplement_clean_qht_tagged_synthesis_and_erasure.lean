@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_28.Thm_QuantumLTF_Membership_Supplement_clean_qht_tagged_synthesis_and_erasure
 -- name    : QuantumLTF.Membership.Supplement.clean_qht_tagged_synthesis_and_erasure
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-03T23:45:02.723115+00:00
 -- url     : https://prove2.me/theorems/e9282713-489b-57d3-aabc-2731283f67fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_72.Thm_Helfgott_Phi2_small_book
 -- name    : Helfgott.Phi2_small_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T11:11:03.187983+00:00
 -- url     : https://prove2.me/theorems/b072b870-3e5b-5982-9012-394c05439099

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_12.Thm_SchmidtNonAdd_theorem_2
 -- name    : SchmidtNonAdd.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:27:07.427405+00:00
 -- url     : https://prove2.me/theorems/fb124785-e165-5e3b-8fd8-514985e5687f

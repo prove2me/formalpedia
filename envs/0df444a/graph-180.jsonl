@@ -88405,10 +88405,10 @@
 {"parent": "GlobalTheory.Mem.Df.Model.nontrivial_symF", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_NontrivialReferenceForms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Df.Model.nontrivial_symF", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LevOkTwists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Df.Model.nontrivial_symF", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
-{"parent": "KDistinctLB.proposition_4_5", "child": "KDistinctLB_Partitions", "via": ["statement"]}
-{"parent": "KDistinctLB.proposition_4_5", "child": "KDistinctLB_HiddenProblem", "via": ["statement"]}
-{"parent": "KDistinctLB.proposition_4_5", "child": "KDistinctLB_QueryModel", "via": ["statement"]}
-{"parent": "KDistinctLB.proposition_4_5", "child": "KDistinctLB_Knowledge", "via": ["statement"]}
+{"parent": "KDistinctLB.proposition_4_5", "child": "KDistinctLB_Partitions", "via": ["solution", "statement"]}
+{"parent": "KDistinctLB.proposition_4_5", "child": "KDistinctLB_HiddenProblem", "via": ["solution", "statement"]}
+{"parent": "KDistinctLB.proposition_4_5", "child": "KDistinctLB_QueryModel", "via": ["solution", "statement"]}
+{"parent": "KDistinctLB.proposition_4_5", "child": "KDistinctLB_Knowledge", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.non_norm_gauss_integral_sign", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NonNormGaussIntegralSignStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.non_norm_gauss_integral_sign", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NonNormGaussIntegralSign", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.non_norm_gauss_integral_sign", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_LocalWhittakerDuality_WSteps", "via": ["solution", "statement"]}

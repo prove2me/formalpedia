@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b4.Thm_Sabau2026_prop1b_P
 -- name    : Sabau2026.prop1b_P
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-08T07:28:23.979463+00:00
 -- url     : https://prove2.me/theorems/47b49ef0-fdbb-53c9-a3fc-e457e8efd6f1

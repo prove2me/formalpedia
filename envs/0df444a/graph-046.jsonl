@@ -64625,7 +64625,7 @@
 {"parent": "SemisimpleQFT.corollary_4_25", "child": "SemisimpleQFT_Diagram", "via": ["statement"]}
 {"parent": "SemisimpleQFT.lemma_2_13", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}
 {"parent": "SemisimpleQFT.lemma_3_5", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}
-{"parent": "SemisimpleQFT.lemma_4_22", "child": "SemisimpleQFT_Diagram", "via": ["statement"]}
+{"parent": "SemisimpleQFT.lemma_4_22", "child": "SemisimpleQFT_Diagram", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.lemma_4_4", "child": "SemisimpleQFT_Diagram", "via": ["statement"]}
 {"parent": "SemisimpleQFT.lemma_5_3", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}
 {"parent": "SemisimpleQFT.lemma_5_4", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}

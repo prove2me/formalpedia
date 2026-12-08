@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_32.Thm_LoeffenRenaud2010_Bridges_actual_clipped_barrier_regularity
 -- name    : LoeffenRenaud2010.Bridges.actual_clipped_barrier_regularity
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T13:00:24.281076+00:00
 -- url     : https://prove2.me/theorems/77324766-5835-54ba-9363-fb582dfd28c8

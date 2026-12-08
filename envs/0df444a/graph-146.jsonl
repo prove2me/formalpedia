@@ -6400,7 +6400,7 @@
 {"parent": "GlobalTheory.FlipCharFormula.finPart_incA", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsBaseChangeFiniteAdeleRingEquiv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlipCharFormula.finPart_incA", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsFlipDet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlipCharFormula.finPart_incA", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CharInvCentralFlipIdeleEqProdLocalComponents", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FlipCharFormula.finPart_incA", "child": "GlobalTheory.LatVac.finPart_incA", "via": ["statement"]}
+{"parent": "GlobalTheory.FlipCharFormula.finPart_incA", "child": "GlobalTheory.LatVac.finPart_incA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlipCharFormula.finPart_incA", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HeckeCharEqProdLocalComponentsApproximating", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlipCharFormula.finPart_incA", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsFinitePlaceIdempotentBaseChangeAdeles", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelHeight.openSub", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsNatMulIntegralMatricesSubsetOpenAddSubgrouStatement", "via": ["solution", "statement"]}
@@ -10791,12 +10791,12 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLatticeEqStdPowerSeriesAtZero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PadicNormZpowSubOnePadicValInt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLatticeEqStdPowerSeriesAtZero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachExpansionLatticeGradedOfLevelLeStatement", "via": ["statement"]}
 {"parent": "GlobalTheory.CMEndo.subst_zero", "child": "Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_AdditionIdentityOfSigmaFormulaUnit", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CMEndo.subst_zero", "child": "Formalism.L2.Th1.D.TorusDerivation.subst_zero", "via": ["statement"]}
+{"parent": "GlobalTheory.CMEndo.subst_zero", "child": "Formalism.L2.Th1.D.TorusDerivation.subst_zero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMEndo.subst_zero", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMEndo.subst_zero", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsNormPrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMEndo.subst_zero", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_FgBasic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMEndo.subst_zero", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_MulByIntegralIsClosed", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CMEndo.subst_zero", "child": "Formalism.L2.Th1.C.FormalGroupJetIntegrality.subst_zero", "via": ["statement"]}
+{"parent": "GlobalTheory.CMEndo.subst_zero", "child": "Formalism.L2.Th1.C.FormalGroupJetIntegrality.subst_zero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMEndo.subst_zero", "child": "Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_RetcutA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMEndo.subst_zero", "child": "Formalism.L2.Th1.C.Clo.CoeffCont.subst", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMEndo.subst_zero", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_CoeffSubstInvMemOfTwoLeOrder", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_e5.Thm_SemisimpleQFT_lemma_4_22
 -- name    : SemisimpleQFT.lemma_4_22
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-19T15:12:51.238846+00:00
 -- url     : https://prove2.me/theorems/9de50656-3fd9-4826-b1c6-c378a6253f03

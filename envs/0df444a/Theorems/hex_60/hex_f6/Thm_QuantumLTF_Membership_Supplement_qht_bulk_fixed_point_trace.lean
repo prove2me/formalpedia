@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f6.Thm_QuantumLTF_Membership_Supplement_qht_bulk_fixed_point_trace
 -- name    : QuantumLTF.Membership.Supplement.qht_bulk_fixed_point_trace
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-08T10:21:12.481476+00:00
 -- url     : https://prove2.me/theorems/60f6b9bf-746d-5ed7-af06-2d15b3656f89

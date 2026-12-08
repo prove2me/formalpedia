@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_28.Thm_LoeffenRenaud2010_Bridges_actual_barrier_above_hjb
 -- name    : LoeffenRenaud2010.Bridges.actual_barrier_above_hjb
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:55:01.660715+00:00
 -- url     : https://prove2.me/theorems/d6284072-22ff-5fca-8757-aab362f94af9

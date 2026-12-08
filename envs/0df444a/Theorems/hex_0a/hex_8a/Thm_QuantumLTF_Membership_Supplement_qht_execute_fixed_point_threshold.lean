@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_8a.Thm_QuantumLTF_Membership_Supplement_qht_execute_fixed_point_threshold
 -- name    : QuantumLTF.Membership.Supplement.qht_execute_fixed_point_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-08T12:25:44.850484+00:00
 -- url     : https://prove2.me/theorems/0a8a8493-b441-55ad-88df-01366470a3f6

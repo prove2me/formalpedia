@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_40.Thm_LoeffenRenaud2010_Bridges_actual_log_convex_tail_absolutely_continuous
 -- name    : LoeffenRenaud2010.Bridges.actual_log_convex_tail_absolutely_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T13:27:38.23497+00:00
 -- url     : https://prove2.me/theorems/62404da8-c280-5c16-9d03-fcf87459c58e

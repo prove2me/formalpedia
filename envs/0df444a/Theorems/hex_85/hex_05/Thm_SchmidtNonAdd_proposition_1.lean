@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_05.Thm_SchmidtNonAdd_proposition_1
 -- name    : SchmidtNonAdd.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:27:07.306204+00:00
 -- url     : https://prove2.me/theorems/85054e4a-43ff-5408-b848-b33e4534df22

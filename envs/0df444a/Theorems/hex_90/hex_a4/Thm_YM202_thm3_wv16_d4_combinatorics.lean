@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a4.Thm_YM202_thm3_wv16_d4_combinatorics
 -- name    : YM202.thm3_wv16_d4_combinatorics
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T13:24:00.525265+00:00
 -- url     : https://prove2.me/theorems/90a4c46f-d12e-5171-9c7e-d0d58493c477

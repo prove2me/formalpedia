@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3a.Thm_LoeffenRenaud2010_Bridges_actual_infinite_mean_surviving_terminal_loss
 -- name    : LoeffenRenaud2010.Bridges.actual_infinite_mean_surviving_terminal_loss
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T13:28:59.89971+00:00
 -- url     : https://prove2.me/theorems/d73a3cde-ceb0-58b8-b2f2-0f6ca9027760

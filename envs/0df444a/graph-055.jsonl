@@ -59190,7 +59190,7 @@
 {"parent": "LateralTheory.CohomologicalPurity.Thom.ExcP.dbl_hom_ext", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafExcPPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocGL.IwahoriFactor.one_ne", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_EmbedsLevelZeroDepthZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocGL.IwahoriFactor.one_ne", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsJLeviMulJPlus", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LocGL.IwahoriFactor.one_ne", "child": "Formalism.FrobeniusOrbits.Principal.one_ne", "via": ["statement"]}
+{"parent": "GlobalTheory.LocGL.IwahoriFactor.one_ne", "child": "Formalism.FrobeniusOrbits.Principal.one_ne", "via": ["solution", "statement"]}
 {"parent": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_StatementsConeChartIntegrable", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_MemMinimalPrimesOfMemFundCycleSupport", "via": ["statement"]}
 {"parent": "Formalism.L2.FormalSeriesBounds.MulLFrob.pderiv_pt", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePGmExLem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.FormalSeriesBounds.MulLFrob.pderiv_pt", "child": "Formalism_LocalToGlobal_CharacterGerms_ConstantZeroDoubleMultiplicationPair", "via": ["solution", "statement"]}

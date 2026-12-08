@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_6f.Thm_YM202_thm4_wv16_beats_1link_su4_hk
 -- name    : YM202.thm4_wv16_beats_1link_su4_hk
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T13:26:56.518227+00:00
 -- url     : https://prove2.me/theorems/a26f9787-e52d-5a8d-bb45-ba02912b6179

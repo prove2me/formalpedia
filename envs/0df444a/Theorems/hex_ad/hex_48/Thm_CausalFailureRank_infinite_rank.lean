@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_48.Thm_CausalFailureRank_infinite_rank
 -- name    : CausalFailureRank.infinite_rank
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T11:14:54.255217+00:00
 -- url     : https://prove2.me/theorems/ad48ff20-f50a-49b6-8cbd-971135595de9

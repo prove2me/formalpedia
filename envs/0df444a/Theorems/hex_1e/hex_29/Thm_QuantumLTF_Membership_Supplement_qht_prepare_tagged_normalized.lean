@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_29.Thm_QuantumLTF_Membership_Supplement_qht_prepare_tagged_normalized
 -- name    : QuantumLTF.Membership.Supplement.qht_prepare_tagged_normalized
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-06T18:50:17.901904+00:00
 -- url     : https://prove2.me/theorems/1e29f297-0c8e-5ac6-b9fe-e4042f7e3993

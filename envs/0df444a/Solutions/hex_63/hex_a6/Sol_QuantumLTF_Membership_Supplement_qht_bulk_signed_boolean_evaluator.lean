@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumLTF.Membership.Supplement.qht_bulk_signed_boolean_evaluator
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-08T10:46:41.767336+00:00
 -- url     : https://prove2.me/submissions/a5e1f7ef-7b8f-4b23-bb62-4f9ba830ef8f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_6b.hex_d9.Def_Section5Verified_HermiteWordCircuit
 

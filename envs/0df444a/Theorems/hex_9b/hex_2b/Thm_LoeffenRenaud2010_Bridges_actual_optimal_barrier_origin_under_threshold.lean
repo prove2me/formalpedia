@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2b.Thm_LoeffenRenaud2010_Bridges_actual_optimal_barrier_origin_under_threshold
 -- name    : LoeffenRenaud2010.Bridges.actual_optimal_barrier_origin_under_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:58:20.349743+00:00
 -- url     : https://prove2.me/theorems/9b2b54ec-9168-5669-9622-560c6dbc4c1c

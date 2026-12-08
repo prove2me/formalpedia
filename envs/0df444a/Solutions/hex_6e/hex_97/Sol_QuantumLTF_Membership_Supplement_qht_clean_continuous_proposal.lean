@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumLTF.Membership.Supplement.qht_clean_continuous_proposal
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-07T19:40:16.888128+00:00
 -- url     : https://prove2.me/submissions/cc9eee14-d0a2-4f64-84e4-378c586a80f5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_7f.hex_d4.Thm_QuantumLTF_Membership_Supplement_qht_bulk_profile_properties
 import Theorems.hex_be.hex_ff.Thm_QuantumLTF_Membership_Supplement_qht_explicit_profile_loader

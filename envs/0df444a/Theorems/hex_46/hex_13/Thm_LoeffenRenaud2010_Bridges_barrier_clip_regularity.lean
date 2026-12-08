@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_13.Thm_LoeffenRenaud2010_Bridges_barrier_clip_regularity
 -- name    : LoeffenRenaud2010.Bridges.barrier_clip_regularity
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:54:07.905909+00:00
 -- url     : https://prove2.me/theorems/46137612-0db1-5ce2-bae5-aff2ae2fe18e

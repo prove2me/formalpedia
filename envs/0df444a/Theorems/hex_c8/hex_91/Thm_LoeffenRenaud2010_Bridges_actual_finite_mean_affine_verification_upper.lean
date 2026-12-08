@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_91.Thm_LoeffenRenaud2010_Bridges_actual_finite_mean_affine_verification_upper
 -- name    : LoeffenRenaud2010.Bridges.actual_finite_mean_affine_verification_upper
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T13:27:48.924563+00:00
 -- url     : https://prove2.me/theorems/c891bff6-acfa-5dfa-84c6-3f5106e32565

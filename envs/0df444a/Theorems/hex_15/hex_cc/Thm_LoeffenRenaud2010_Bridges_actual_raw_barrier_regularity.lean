@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_cc.Thm_LoeffenRenaud2010_Bridges_actual_raw_barrier_regularity
 -- name    : LoeffenRenaud2010.Bridges.actual_raw_barrier_regularity
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T13:00:14.018272+00:00
 -- url     : https://prove2.me/theorems/15ccea80-2bcf-5dd5-8dc2-5ae0df6e2df5

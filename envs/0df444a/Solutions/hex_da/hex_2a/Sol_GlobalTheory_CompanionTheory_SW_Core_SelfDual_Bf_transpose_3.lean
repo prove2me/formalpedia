@@ -1,0 +1,42 @@
+-- Prove2me | solution 3 for GlobalTheory.CompanionTheory.SW.Core.SelfDual.Bf_transpose
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-08T13:54:39.340052+00:00
+-- url     : https://prove2.me/submissions/b6379cc2-210c-4897-ba17-55174721e7dc
+
+import Mathlib
+import Definitions.hex_48.hex_97.Def_CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_CountData
+import Definitions.hex_46.hex_a1.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_FiniteAdeleTopologyStatement
+import Definitions.hex_99.hex_2a.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_StandardAdelicCharacterStatement
+import Definitions.hex_01.hex_40.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicHaarMeasureLinearChangeStatement
+import Definitions.hex_a4.hex_9d.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelesSelfDualStatement
+import Definitions.hex_5b.hex_0f.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AnnihilatorOfAnnihilatorLeStatement
+import Definitions.hex_7c.hex_67.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_WeilRepresentationQuadraticDatum
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain MeasureTheory Matrix Topology GlobalTheory.CompanionTheory.SW.Core
+open scoped ENNReal NNReal MatrixGroups
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.SW GlobalTheory.CompanionTheory.SW.Core GlobalTheory.CompanionTheory.SW.Core.SelfDual
+variable {F : Type} [Field F] [NumberField F] {ι : Type}
+variable [Fintype ι] [DecidableEq ι]
+theorem solution (g : Matrix ι ι F) : Bf gᵀ = (Bf g)ᵀ := by
+  try intros
+  first
+  | rfl
+  | ring
+  | abel
+  | norm_num
+  | simp
+  | simp_all
+  | (simp_all; first | ring | abel | norm_num)
+  | (field_simp; first | ring | simp_all)
+  | (ext; simp_all)
+  | grind
+  | aesop

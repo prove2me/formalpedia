@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_35.Thm_LoeffenRenaud2010_Bridges_actual_barrier_above_dominance
 -- name    : LoeffenRenaud2010.Bridges.actual_barrier_above_dominance
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:54:54.447696+00:00
 -- url     : https://prove2.me/theorems/df351245-fb3f-549b-a47c-bfdf1d69515b

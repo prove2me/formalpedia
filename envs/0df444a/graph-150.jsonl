@@ -77804,10 +77804,10 @@
 {"parent": "GlobalTheory.LiftIdeal.star_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_NotIsConjPlOfIdemSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftIdeal.star_eq", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftIdeal.star_eq", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.star", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LiftIdeal.star_eq", "child": "Formalism.FourierDecayAlt.P.Mx9.star_eq", "via": ["statement"]}
+{"parent": "GlobalTheory.LiftIdeal.star_eq", "child": "Formalism.FourierDecayAlt.P.Mx9.star_eq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftIdeal.star_eq", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftIdeal.star_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RedMFrMapAdjZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LiftIdeal.star_eq", "child": "Formalism.L2.DIV.IsAbsIrrChar.star_eq", "via": ["statement"]}
+{"parent": "GlobalTheory.LiftIdeal.star_eq", "child": "Formalism.L2.DIV.IsAbsIrrChar.star_eq", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k1577", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DarbouxSymp.symplO_darboux", "child": "GlobalTheory.CoverDS.UnitEquiv.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DarbouxSymp.symplO_darboux", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["solution", "statement"]}

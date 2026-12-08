@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for LoeffenRenaud2010.Bridges.actual_log_convex_tail_absolutely_continuous
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-08T13:29:26.997653+00:00
 -- url     : https://prove2.me/submissions/902ba63c-e31c-4bf7-8e3d-73aaa26bcf29
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Tactic.Ring
 import Theorems.hex_38.hex_01.Thm_LoeffenRenaud2010_Bridges_log_convex_compact_lipschitz

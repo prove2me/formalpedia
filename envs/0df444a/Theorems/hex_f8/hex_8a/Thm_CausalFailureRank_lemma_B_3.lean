@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8a.Thm_CausalFailureRank_lemma_B_3
 -- name    : CausalFailureRank.lemma_B_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T11:15:18.771173+00:00
 -- url     : https://prove2.me/theorems/f88a2a26-c39e-49e3-ae93-35c3df2414f1

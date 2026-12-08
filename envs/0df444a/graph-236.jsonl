@@ -56847,7 +56847,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2693", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "QAdviceGoodCodes_QueryModel", "child": "ClonableQMASep_Main_QueryModel", "via": ["statement"]}
 {"parent": "QAdviceGoodCodes_QueryModel", "child": "QAdviceGoodCodes_Oracle", "via": ["statement"]}
-{"parent": "TCS500_Check_6359", "child": "TCS500_A_Concurrency", "via": ["statement"]}
 {"parent": "OneHalfDeFinetti.theorem_III_2", "child": "OneHalfDeFinetti_Young", "via": ["statement"]}
 {"parent": "OneHalfDeFinetti.theorem_III_2", "child": "ArgmaxDeFinetti_Supplement_marginal", "via": ["statement"]}
 {"parent": "OneHalfDeFinetti.theorem_III_2", "child": "OneHalfDeFinetti_Symmetry", "via": ["statement"]}
@@ -56990,7 +56989,6 @@
 {"parent": "GlobalTheory.Mass.PrimMeanRow.one_le_rdE", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_PrimitiveSublatticesMoveWithIsometries", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mass.PrimMeanRow.one_le_rdE", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__MaxMass_96db7412d6455637", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mass.PrimMeanRow.one_le_rdE", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_CongruenceAtSplitFrobeniusHolds", "via": ["solution", "statement"]}
-{"parent": "TCS500_Check_7319", "child": "TCS500_C_Circuits", "via": ["statement"]}
 {"parent": "FullyConnectedAreaLaw.remark_S36", "child": "FullyConnectedAreaLaw_Basic", "via": ["statement"]}
 {"parent": "FullyConnectedAreaLaw.remark_S36", "child": "FullyConnectedAreaLaw_Model", "via": ["statement"]}
 {"parent": "FullyConnectedAreaLaw.remark_S36", "child": "FullyConnectedAreaLaw_Robustness", "via": ["statement"]}
@@ -58054,7 +58052,6 @@
 {"parent": "PositivityTheory.Rg.Sw.Glob.DHolH.enorm_thS_le", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_IntegrableAbsThetaToReal", "via": ["solution", "statement"]}
 {"parent": "KurodaLBA.remark_p220_strong", "child": "KurodaLBA_Acceptance", "via": ["statement"]}
 {"parent": "KurodaLBA.remark_p220_strong", "child": "KurodaLBA_StronglyRepresentable", "via": ["statement"]}
-{"parent": "TCS500_Check_5088", "child": "TCS500_B_Arithmetic", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BigCellJ.continuous_inner_self", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaRestrictIsotropicQuotientWittTowerPropertie", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BigCellJ.continuous_inner_self", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaIntegralContinuous", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BigCellJ.continuous_inner_self", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_WeilSiegelTheta_BigCellDefs", "via": ["solution", "statement"]}
@@ -60148,7 +60145,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3770", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "AgainstProb.remark_A_5", "child": "AgainstProb_Quantum", "via": ["statement"]}
 {"parent": "TCS500.Atlas.TCS0687", "child": "TCS500_B_Arithmetic", "via": ["statement"]}
-{"parent": "Sabau2026.prop1b_P", "child": "Sabau2026_Defs", "via": ["statement"]}
+{"parent": "Sabau2026.prop1b_P", "child": "Sabau2026_Defs", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS0980", "child": "TCS500_A_Streams", "via": ["statement"]}
 {"parent": "GRHLean.aroots_pow_eq_frobenius_orbit", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "GRHLean.aroots_pow_eq_frobenius_orbit", "child": "GRHLeanT370", "via": ["solution", "statement"]}
@@ -65088,7 +65085,7 @@
 {"parent": "UnivCorrDetect_SRCode", "child": "UnivCorrDetect_Basic", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3136", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3228", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Sabau2026.prop1a", "child": "Sabau2026_Defs", "via": ["statement"]}
+{"parent": "Sabau2026.prop1a", "child": "Sabau2026_Defs", "via": ["solution", "statement"]}
 {"parent": "QDriftCompiler.eq_B13", "child": "QDriftCompiler_Channels", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.Val.dilT", "child": "Formalism_LocalToGlobal_Columns_TiedValDil", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.Val.dilT", "child": "Formalism_LocalToGlobal_Columns_TiedVal", "via": ["statement"]}
@@ -83385,7 +83382,7 @@
 {"parent": "GRHLean.Lift.KummerChart.JumpLattice.Hom.wittMap_mem_frobKisinAinf", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Lift.KummerChart.JumpLattice.Hom.wittMap_mem_frobKisinAinf", "child": "GRHLeanT377", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS6820", "child": "TCS500_C_Machines", "via": ["statement"]}
-{"parent": "Sabau2026.local_exp_stable", "child": "Sabau2026_Defs", "via": ["statement"]}
+{"parent": "Sabau2026.local_exp_stable", "child": "Sabau2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SphEis.ColImg.exists_point_images", "child": "Formalism.L2.Pj.OverLa.bc", "via": ["statement"]}
 {"parent": "GlobalTheory.SphEis.ColImg.exists_point_images", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLv", "via": ["statement"]}
 {"parent": "GlobalTheory.SphEis.ColImg.exists_point_images", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUnitaryAdelicPointPrescribedFrameImages", "via": ["statement"]}
@@ -86630,7 +86627,6 @@
 {"parent": "GlobalTheory.Packing.packing_count", "child": "Formalism.L2.Pj.OverLa.bc", "via": ["statement"]}
 {"parent": "GlobalTheory.Packing.packing_count", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLv", "via": ["statement"]}
 {"parent": "GlobalTheory.Packing.packing_count", "child": "GlobalTheory.LFun.HasSatGL.card", "via": ["statement"]}
-{"parent": "TCS500_Check_6646", "child": "TCS500_B_Determinacy", "via": ["statement"]}
 {"parent": "GlobalTheory.RealScalarAlg.EIn.add", "child": "Formalism.FourierDecayAlt.P.Qx8.IsLin.add", "via": ["statement"]}
 {"parent": "GlobalTheory.RealScalarAlg.EIn.add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsEtaTildeUnramified", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealScalarAlg.EIn.add", "child": "Formalism.FourierDecayAlt.P.Mx7.IsPoly.add", "via": ["statement"]}
@@ -86753,7 +86749,6 @@
 {"parent": "DistMonogamy.lemma_13", "child": "DistMonogamy_Theta", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2161", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2200", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "TCS500_Check_5651", "child": "TCS500_A_Concurrency", "via": ["statement"]}
 {"parent": "NotMicrocrypt.lemma_5_7", "child": "NotMicrocrypt_SwapMeas", "via": ["statement"]}
 {"parent": "GlobalTheory.TorRef.extendSt", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsGenOfFrames", "via": ["statement"]}
 {"parent": "GlobalTheory.TorRef.extendSt", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelMapFiniteEtaleSurjective", "via": ["statement"]}

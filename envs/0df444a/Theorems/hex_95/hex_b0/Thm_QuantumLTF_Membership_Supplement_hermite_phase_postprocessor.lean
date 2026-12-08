@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b0.Thm_QuantumLTF_Membership_Supplement_hermite_phase_postprocessor
 -- name    : QuantumLTF.Membership.Supplement.hermite_phase_postprocessor
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-03T17:06:41.478792+00:00
 -- url     : https://prove2.me/theorems/95b09f78-0309-5a59-a6ca-2f9669557993

@@ -1,0 +1,41 @@
+-- Prove2me | solution 3 for GlobalTheory.ThK.TorusCentre.cA_incV
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-08T14:16:19.112939+00:00
+-- url     : https://prove2.me/submissions/4a764c9a-f92c-45bc-a1df-e277f856d7b5
+
+import Definitions.hex_52.hex_3c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian
+import Definitions.hex_03.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone
+import Definitions.hex_4b.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetNeZeroOfIsSkew
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct NNReal Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK
+open GlobalTheory.Doubling (absE)
+open GlobalTheory GlobalTheory.ThK GlobalTheory.ThK.TorusCentre
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E] {σ : E →ₐ[F] E}
+theorem solution {d : ℕ} (v : Fin d → E) : (fun i => (cA σ).toRingHom (incV F v i)) = incV F (fun i => σ (v i)) := by
+  try intros
+  first
+  | rfl
+  | omega
+  | ring
+  | norm_num
+  | decide
+  | simp
+  | simp_all
+  | (norm_cast; first | omega | ring | simp_all)
+  | (simp_all; first | omega | ring | norm_num)
+  | (ext; simp_all)
+  | grind
+  | aesop
+  | (try unfold toRingHom; try unfold incV; first | rfl | omega | ring | norm_num | simp_all | grind)

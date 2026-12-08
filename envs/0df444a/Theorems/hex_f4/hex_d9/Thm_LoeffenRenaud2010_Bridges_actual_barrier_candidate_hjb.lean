@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_d9.Thm_LoeffenRenaud2010_Bridges_actual_barrier_candidate_hjb
 -- name    : LoeffenRenaud2010.Bridges.actual_barrier_candidate_hjb
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:54:58.692279+00:00
 -- url     : https://prove2.me/theorems/f4d9cb03-2b7c-594c-af18-30a8a7f52dee

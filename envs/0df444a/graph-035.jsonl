@@ -65407,8 +65407,8 @@
 {"parent": "Potential.simpleFourCycles_fourCycle", "child": "Potential.rectangle_vertices_nodup", "via": ["solution"]}
 {"parent": "Potential.vertices_cons", "child": "MondererShapley_Solution", "via": ["solution", "statement"]}
 {"parent": "Potential.vertices_nil", "child": "MondererShapley_Solution", "via": ["solution", "statement"]}
-{"parent": "PottsCIZeroFree.Supplement.theorem_5_2", "child": "PottsCIZeroFree_Supplement_fieldNormPinned", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.Supplement.theorem_5_2", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["statement"]}
+{"parent": "PottsCIZeroFree.Supplement.theorem_5_2", "child": "PottsCIZeroFree_Supplement_fieldNormPinned", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.Supplement.theorem_5_2", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["solution", "statement"]}
 {"parent": "PottsCIZeroFree.Supplement.theorem_5_6", "child": "PottsCIZeroFree_Supplement_holantPoly", "via": ["solution", "statement"]}
 {"parent": "PottsCIZeroFree.Supplement.theorem_5_6", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["solution", "statement"]}
 {"parent": "PottsCIZeroFree.corollary_4_13", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["statement"]}

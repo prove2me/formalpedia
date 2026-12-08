@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_b0.Thm_TwoChoicesSuffice_KOut_theorem_10
 -- name    : TwoChoicesSuffice.KOut.theorem_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:35:10.192931+00:00
 -- url     : https://prove2.me/theorems/9cb06219-5b9d-490a-baec-442b01ede522

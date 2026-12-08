@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for LoeffenRenaud2010.lemma51
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-08T13:30:01.668811+00:00
 -- url     : https://prove2.me/submissions/2db19efd-2ddb-455b-baba-9765aa491064
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_8c.hex_4c.Thm_LoeffenRenaud2010_Bridges_actual_affine_verification_aggregation
 import Theorems.hex_c8.hex_91.Thm_LoeffenRenaud2010_Bridges_actual_finite_mean_affine_verification_upper

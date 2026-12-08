@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_6d.Thm_LoeffenRenaud2010_Bridges_actual_barrier_candidate_derivatives
 -- name    : LoeffenRenaud2010.Bridges.actual_barrier_candidate_derivatives
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:54:36.694478+00:00
 -- url     : https://prove2.me/theorems/df6d9ec4-49d1-5cef-aff5-73f68652dd9e

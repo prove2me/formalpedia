@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e1.Thm_LoeffenRenaud2010_Bridges_actual_predictable_bounded_exposure
 -- name    : LoeffenRenaud2010.Bridges.actual_predictable_bounded_exposure
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T13:27:42.402823+00:00
 -- url     : https://prove2.me/theorems/93e14483-9157-5c0e-a0db-df95e65ef278

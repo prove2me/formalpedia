@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_9d.Thm_OpCharQT_lemma_4
 -- name    : OpCharQT.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:05.778533+00:00
 -- url     : https://prove2.me/theorems/a29d666b-6d33-5c3f-ae49-6fd1986c6e1c

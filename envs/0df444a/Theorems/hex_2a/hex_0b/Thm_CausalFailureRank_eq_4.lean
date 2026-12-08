@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0b.Thm_CausalFailureRank_eq_4
 -- name    : CausalFailureRank.eq_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T11:14:02.347077+00:00
 -- url     : https://prove2.me/theorems/2a0b097b-83ff-4c19-8124-93505828dc74
