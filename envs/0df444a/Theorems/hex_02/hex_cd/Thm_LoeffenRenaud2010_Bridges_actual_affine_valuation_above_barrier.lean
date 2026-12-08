@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_cd.Thm_LoeffenRenaud2010_Bridges_actual_affine_valuation_above_barrier
 -- name    : LoeffenRenaud2010.Bridges.actual_affine_valuation_above_barrier
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T10:28:35.045751+00:00
 -- url     : https://prove2.me/theorems/02cdfe0f-70fd-5293-81b0-f78e5afd19b8

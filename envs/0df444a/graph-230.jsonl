@@ -11939,7 +11939,7 @@
 {"parent": "GlobalTheory.CompanionTheory.EmbK.map_one_apply", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_HermitianCellMeasures_EmDefs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.EmbK.map_one_apply", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockMatrixApplyInrInr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.EmbK.map_one_apply", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JacobiMapsExist", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.IwFinFlag.mat_one", "child": "GlobalTheory.VolPairExists.mat_one", "via": ["statement"]}
+{"parent": "GlobalTheory.IwFinFlag.mat_one", "child": "GlobalTheory.VolPairExists.mat_one", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IwFinFlag.mat_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LocalDecompositionNonsplitPlaceStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IwFinFlag.mat_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LocalDecompositionSplitPlaceStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IwFinFlag.mat_one", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_AdjointRadical", "via": ["solution", "statement"]}
@@ -13599,17 +13599,17 @@
 {"parent": "GlobalTheory.FinPl.GlobImage.latV_supp", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualImageAdelicPointWittCore", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.GlobImage.latV_supp", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SelfDualLatticeImageAdelicUnitary", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.GlobImage.latV_supp", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LatticeCompletionAtPlacesMemCompletedHermitianLaStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitCut.mt_one", "child": "GlobalTheory.MixModel.mt_one", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitCut.mt_one", "child": "GlobalTheory.WeilVacMove.mt_one", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitCut.mt_one", "child": "GlobalTheory.MixModel.mt_one", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitCut.mt_one", "child": "GlobalTheory.WeilVacMove.mt_one", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCut.mt_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIdempotentComponentOfGroupElement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCut.mt_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IdempotentMulEntryEqZeroOfCutInverse", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCut.mt_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EqSumFiniteCoordsOfInfinitePartZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitCut.mt_one", "child": "GlobalTheory.BesselChar.mt_one", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitCut.mt_one", "child": "GlobalTheory.BesselChar.mt_one", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCut.mt_one", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_CombAtSingleZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCut.mt_one", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsCombAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCut.mt_one", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FinPartAlgebraMap", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitCut.mt_one", "child": "GlobalTheory.AdelicLatMove.mt_one", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitCut.mt_one", "child": "GlobalTheory.BesselCompare.mt_one", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitCut.mt_one", "child": "GlobalTheory.AdelicLatMove.mt_one", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitCut.mt_one", "child": "GlobalTheory.BesselCompare.mt_one", "via": ["solution", "statement"]}
 {"parent": "PlanckThermal.eq_8", "child": "PlanckThermal_Basic", "via": ["statement"]}
 {"parent": "PlanckThermal.eq_8", "child": "PlanckThermal_Machine", "via": ["statement"]}
 {"parent": "GlobalTheory.LocMod.GValProof.cont_of_cond", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatMapsPreserveSchwartzBruhatAndSurjective", "via": ["solution", "statement"]}
@@ -19677,7 +19677,7 @@
 {"parent": "GlobalTheory.LocMod.StepVec.extend_apply", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsSchwartzBruhatHalfSplitPlaceProductStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocMod.StepVec.extend_apply", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IndexEquivalenceReduction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocMod.StepVec.extend_apply", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IdempotentSubMulComplementEqComplement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LocMod.StepVec.extend_apply", "child": "GlobalTheory.IsLatticeEmb.extend_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.LocMod.StepVec.extend_apply", "child": "GlobalTheory.IsLatticeEmb.extend_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocMod.StepVec.extend_apply", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_AllPositions", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.PRW.GKD.hasDerivAt_toL_exp", "child": "Development_WeilBound_CoreStatements_AbelianHeightsDuality_GelfandKazhdanDuality_PairingL2", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.PRW.GKD.hasDerivAt_toL_exp", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_HasDerivAtLpOfDominated", "via": ["solution", "statement"]}
@@ -24157,15 +24157,15 @@
 {"parent": "Formalism.L2.Col.GFam.Ev.span_basis", "child": "Formalism_LocalToGlobal_Columns_Record", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFam.Ev.span_basis", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCut.mt_mul", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIdempotentComponentOfGroupElement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitCut.mt_mul", "child": "GlobalTheory.WeilVacMove.mt_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitCut.mt_mul", "child": "GlobalTheory.WeilVacMove.mt_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCut.mt_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IdempotentMulEntryEqZeroOfCutInverse", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCut.mt_mul", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EqSumFiniteCoordsOfInfinitePartZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitCut.mt_mul", "child": "GlobalTheory.BesselCompare.mt_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitCut.mt_mul", "child": "GlobalTheory.BesselCompare.mt_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCut.mt_mul", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_CombAtSingleZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCut.mt_mul", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsCombAt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitCut.mt_mul", "child": "GlobalTheory.BesselChar.mt_mul", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitCut.mt_mul", "child": "GlobalTheory.MixModel.mt_mul", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitCut.mt_mul", "child": "GlobalTheory.AdelicLatMove.mt_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitCut.mt_mul", "child": "GlobalTheory.BesselChar.mt_mul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitCut.mt_mul", "child": "GlobalTheory.MixModel.mt_mul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitCut.mt_mul", "child": "GlobalTheory.AdelicLatMove.mt_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCut.mt_mul", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FinPartAlgebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainOnto.RealData.multiplicityMap_value_kFinite_mem_cuspForms", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_RealLowestKTypeCoeffSquareIntegrable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainOnto.RealData.multiplicityMap_value_kFinite_mem_cuspForms", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}

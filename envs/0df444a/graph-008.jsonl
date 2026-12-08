@@ -51904,7 +51904,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.LongWeylElement.continuous_herm", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LongWeylElement", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.LongWeylElement.continuous_herm", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentHeisenbergDecomposition", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.LongWeylElement.continuous_herm", "child": "Formalism_HermitianCurvature_WeylElementCommutesLevelOne", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.LongWeylElement.continuous_lift", "child": "Formalism.FourierDecayAlt.P.B2x5.continuous_lift", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.LongWeylElement.continuous_lift", "child": "Formalism.FourierDecayAlt.P.B2x5.continuous_lift", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.LongWeylElement.continuous_lift", "child": "Formalism.FourierDecayAlt.P.B2x6.base_vector_first_eq_one", "via": ["solution"]}
 {"parent": "Formalism.FourierDecayAlt.P.LongWeylElement.continuous_lift", "child": "Formalism.FourierDecayAlt.P.B2x6.base_vector_last_eq_zero", "via": ["solution"]}
 {"parent": "Formalism.FourierDecayAlt.P.LongWeylElement.continuous_lift", "child": "Formalism.FourierDecayAlt.P.B2x6.base_vector_restriction_zero", "via": ["solution"]}

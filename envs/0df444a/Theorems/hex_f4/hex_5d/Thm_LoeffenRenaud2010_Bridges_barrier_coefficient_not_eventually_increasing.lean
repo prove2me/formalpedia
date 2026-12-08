@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5d.Thm_LoeffenRenaud2010_Bridges_barrier_coefficient_not_eventually_increasing
 -- name    : LoeffenRenaud2010.Bridges.barrier_coefficient_not_eventually_increasing
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T10:25:23.1494+00:00
 -- url     : https://prove2.me/theorems/f45da87a-d91e-589a-a58c-86627073674d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_4f.Thm_QuantumLTF_Membership_Supplement_qht_arithmetic_word_add
 -- name    : QuantumLTF.Membership.Supplement.qht_arithmetic_word_add
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-08T10:45:23.321488+00:00
 -- url     : https://prove2.me/theorems/ea4ffe2f-87a4-54de-8466-6d07b17bb1fd

@@ -31686,7 +31686,7 @@
 {"parent": "Formalism.L2.SG.Pf.MeasInfW.thI_sigR", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_InfiniteMeasureTransfer_ContinuousEvI", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DetSlab.continuous_detNorm", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UnitaryLatticeStabilizerDetRoot", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DetSlab.continuous_detNorm", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_IsGaugeAll", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DetSlab.continuous_detNorm", "child": "GlobalTheory.LatDom.continuous_detNorm", "via": ["statement"]}
+{"parent": "GlobalTheory.DetSlab.continuous_detNorm", "child": "GlobalTheory.LatDom.continuous_detNorm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DetSlab.continuous_detNorm", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LeftQuotientCovolumeWithDensityDetNormSq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DetSlab.continuous_detNorm", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsScalarStableLatticeAutomorphismFundamentalStatement", "via": ["solution", "statement"]}
 {"parent": "SphereOddDegree.inducedOnRPFiberMap_coe", "child": "NRR_OddSphereDegree_Covering", "via": ["solution", "statement"]}

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PottsCIZeroFree.proposition_4_12
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @ANON CHIHAYA
 -- created : 2026-12-08T09:33:47.007486+00:00
 -- url     : https://prove2.me/submissions/88e10131-2387-4ef4-adfe-deebf2a40b48
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_7b.hex_7a.Def_mm_transport

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_09.Thm_Airr_9AJRYP_one_mul_z
 -- name    : Airr_9AJRYP.one_mul_z
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T10:40:42.886644+00:00
 -- url     : https://prove2.me/theorems/34097ef7-0b28-5a0c-958f-589be5aced99

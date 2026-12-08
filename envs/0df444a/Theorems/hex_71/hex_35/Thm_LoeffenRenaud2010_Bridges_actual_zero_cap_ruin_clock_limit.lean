@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_35.Thm_LoeffenRenaud2010_Bridges_actual_zero_cap_ruin_clock_limit
 -- name    : LoeffenRenaud2010.Bridges.actual_zero_cap_ruin_clock_limit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T10:29:15.150514+00:00
 -- url     : https://prove2.me/theorems/71355940-4423-55a7-a792-829ab55e58c7

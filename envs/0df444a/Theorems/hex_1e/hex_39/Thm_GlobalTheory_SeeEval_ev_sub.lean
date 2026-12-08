@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_39.Thm_GlobalTheory_SeeEval_ev_sub
 -- name    : GlobalTheory.SeeEval.ev_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:08:58.570847+00:00
 -- url     : https://prove2.me/theorems/1e394b7b-0a9f-5b3b-a4ef-8fad0971937d

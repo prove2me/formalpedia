@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f7.Thm_QaryBPQM_lemma_5
 -- name    : QaryBPQM.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:32:02.565513+00:00
 -- url     : https://prove2.me/theorems/7cf71516-dbb8-5189-bb04-af2058d79c9e

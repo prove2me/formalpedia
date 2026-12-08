@@ -85446,7 +85446,7 @@
 {"parent": "GlobalTheory.T.wedge_line_lattice_trivial_mod", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_WedgeLineLatticeTrivialModStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.wedge_line_lattice_trivial_mod", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_LevelSectionsExactKernelLocusOpen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.TensFlat.nat_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtC.TensFlat.nat_apply", "child": "GlobalTheory.EtC.TensLocBij.nat_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.EtC.TensFlat.nat_apply", "child": "GlobalTheory.EtC.TensLocBij.nat_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.TensFlat.nat_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SectionwiseTensorPresheafLocallyBijectiveStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.TensFlat.nat_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TensorFlatEtaleSheafPreservesLocalExactness", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.TensFlat.nat_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}

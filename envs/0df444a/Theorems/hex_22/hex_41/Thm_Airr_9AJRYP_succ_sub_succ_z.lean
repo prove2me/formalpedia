@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_41.Thm_Airr_9AJRYP_succ_sub_succ_z
 -- name    : Airr_9AJRYP.succ_sub_succ_z
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T10:39:38.664487+00:00
 -- url     : https://prove2.me/theorems/2241fa07-1d8f-5eec-bf23-af0d2fb621ff

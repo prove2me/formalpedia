@@ -2508,10 +2508,10 @@
 {"parent": "GlobalTheory.ColNorms.IndPres.AA_fg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CosetRefinement", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutEXUw.continuous_gN", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutEX_UwTop", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutEXUw.continuous_gN", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_PBGLet", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.CutEXUw.continuous_gN", "child": "Formalism.FourierDecayAlt.P.Ux10.continuous_gN", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.CutEXUw.continuous_gN", "child": "Formalism.FourierDecayAlt.P.Ux1.continuous_gN", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.CutEXUw.continuous_gN", "child": "Formalism.FourierDecayAlt.P.Ux10.continuous_gN", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.CutEXUw.continuous_gN", "child": "Formalism.FourierDecayAlt.P.Ux1.continuous_gN", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutEXUw.continuous_gN", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutEX2", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.CutEXUw.continuous_gN", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.Orb.continuous_gN", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.CutEXUw.continuous_gN", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.Orb.continuous_gN", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigTransfer.linearMap_ext_of_iSup_eq_top", "child": "Formalism_LocalToGlobal_IndefiniteReal_Bridge", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigTransfer.linearMap_ext_of_iSup_eq_top", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigTransfer.linearMap_ext_of_iSup_eq_top", "child": "Formalism_SatakeDualWeyl_KpqSubgroupCompact", "via": ["solution", "statement"]}

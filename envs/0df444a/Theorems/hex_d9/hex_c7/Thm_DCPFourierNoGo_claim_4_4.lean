@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c7.Thm_DCPFourierNoGo_claim_4_4
 -- name    : DCPFourierNoGo.claim_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:21:46.379888+00:00
 -- url     : https://prove2.me/theorems/d9c7b05b-3b8c-58ca-b584-e2b7db641c8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2c.Thm_MetricMinTest_theorem_B_2
 -- name    : MetricMinTest.theorem_B_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T03:12:11.199331+00:00
 -- url     : https://prove2.me/theorems/5a2c8a1f-f701-437b-b057-029654eb4e06

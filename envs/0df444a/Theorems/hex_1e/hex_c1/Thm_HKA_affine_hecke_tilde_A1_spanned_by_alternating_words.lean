@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c1.Thm_HKA_affine_hecke_tilde_A1_spanned_by_alternating_words
 -- name    : HKA.affine_hecke_tilde_A1_spanned_by_alternating_words
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-06T19:15:02.329591+00:00
 -- url     : https://prove2.me/theorems/1ec1f126-eed5-5bb7-a362-5e02888e3870

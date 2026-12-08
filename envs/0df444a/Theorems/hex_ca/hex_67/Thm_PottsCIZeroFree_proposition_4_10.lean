@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_67.Thm_PottsCIZeroFree_proposition_4_10
 -- name    : PottsCIZeroFree.proposition_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @ANON CHIHAYA
 -- created : 2026-12-08T09:41:57.061945+00:00
 -- url     : https://prove2.me/theorems/ca671bcc-b60c-5fb3-9166-cf198f43a2d7

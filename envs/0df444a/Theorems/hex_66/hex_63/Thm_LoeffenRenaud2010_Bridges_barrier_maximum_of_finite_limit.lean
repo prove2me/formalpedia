@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_63.Thm_LoeffenRenaud2010_Bridges_barrier_maximum_of_finite_limit
 -- name    : LoeffenRenaud2010.Bridges.barrier_maximum_of_finite_limit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T10:26:21.480908+00:00
 -- url     : https://prove2.me/theorems/666396c5-7f6c-5038-8569-2896b1da2c73

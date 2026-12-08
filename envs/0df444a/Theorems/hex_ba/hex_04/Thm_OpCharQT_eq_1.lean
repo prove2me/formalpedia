@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_04.Thm_OpCharQT_eq_1
 -- name    : OpCharQT.eq_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:41.837949+00:00
 -- url     : https://prove2.me/theorems/ba0430fc-3f49-5a36-ab11-8c36a292622e

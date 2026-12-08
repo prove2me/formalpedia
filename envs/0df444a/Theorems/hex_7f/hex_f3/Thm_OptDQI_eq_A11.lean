@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f3.Thm_OptDQI_eq_A11
 -- name    : OptDQI.eq_A11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:29:04.46608+00:00
 -- url     : https://prove2.me/theorems/7ff3d7f7-d056-57f0-9bb6-3fdb537eb64a

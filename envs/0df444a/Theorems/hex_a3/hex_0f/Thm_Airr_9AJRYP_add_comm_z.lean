@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_0f.Thm_Airr_9AJRYP_add_comm_z
 -- name    : Airr_9AJRYP.add_comm_z
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T10:45:24.419341+00:00
 -- url     : https://prove2.me/theorems/a30fe81c-0051-5e23-91b6-5d05a8fa22dc

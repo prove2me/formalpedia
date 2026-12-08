@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a2.Thm_LoeffenRenaud2010_Bridges_right_continuous_stopped_payoff_limit
 -- name    : LoeffenRenaud2010.Bridges.right_continuous_stopped_payoff_limit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T10:30:17.53948+00:00
 -- url     : https://prove2.me/theorems/baa273c8-3515-5ba4-91c3-fdd8fb7bf440

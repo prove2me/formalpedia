@@ -39698,8 +39698,8 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FischerInnerFormFockSubstitutionUnitaryInvariant", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_TranslateMemCoefLatFn", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FischerInnerFormFockSubstitutionUnitaryInvariant", "child": "ReciprocityTheory_DualLattices_FischerSelfNeZero", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FischerInnerFormFockSubstitutionUnitaryInvariant", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FisSelfReNonneg", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.VandermondePolynomialIntegral.continuous_psi", "child": "Formalism.FourierDecayAlt.P.G7.continuous_psi", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.VandermondePolynomialIntegral.continuous_psi", "child": "Formalism.FourierDecayAlt.P.G8.continuous_psi", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.VandermondePolynomialIntegral.continuous_psi", "child": "Formalism.FourierDecayAlt.P.G7.continuous_psi", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.VandermondePolynomialIntegral.continuous_psi", "child": "Formalism.FourierDecayAlt.P.G8.continuous_psi", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.VandermondePolynomialIntegral.continuous_psi", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TopFirstOfParts", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.VandermondePolynomialIntegral.continuous_psi", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_Imports", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.VandermondePolynomialIntegral.continuous_psi", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_OrbSplitPt", "via": ["solution", "statement"]}

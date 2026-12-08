@@ -86174,8 +86174,8 @@
 {"parent": "GlobalTheory.SliceForm.lineAt_slice", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_RealSizeNonneg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SliceForm.lineAt_slice", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["solution", "statement"]}
 {"parent": "QuantumLTF.Membership.Supplement.qht_bulk_signed_boolean_evaluator", "child": "QAlgorithms_Defs_Classical", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.qht_bulk_signed_boolean_evaluator", "child": "Section5Verified_HermiteProposalProfile", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.qht_bulk_signed_boolean_evaluator", "child": "Section5Verified_HermiteTaggedPreparation", "via": ["statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.qht_bulk_signed_boolean_evaluator", "child": "Section5Verified_HermiteProposalProfile", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.qht_bulk_signed_boolean_evaluator", "child": "Section5Verified_HermiteTaggedPreparation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HSCore.RegSeqGlue.locSpan_of_vanishesTo", "child": "Formalism_HarderNarasimhan_StatementPl", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HSCore.RegSeqGlue.locSpan_of_vanishesTo", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HSCore.RegSeqGlue.locSpan_of_vanishesTo", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}

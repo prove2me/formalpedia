@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e9.Thm_LoeffenRenaud2010_Bridges_integrated_scale_tail_ratio
 -- name    : LoeffenRenaud2010.Bridges.integrated_scale_tail_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T10:29:54.837033+00:00
 -- url     : https://prove2.me/theorems/e5e96890-e880-545c-b618-eee6f6e2840d

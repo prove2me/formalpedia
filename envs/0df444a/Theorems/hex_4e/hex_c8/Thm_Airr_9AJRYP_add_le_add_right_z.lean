@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c8.Thm_Airr_9AJRYP_add_le_add_right_z
 -- name    : Airr_9AJRYP.add_le_add_right_z
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T10:42:33.867766+00:00
 -- url     : https://prove2.me/theorems/4ec8ad7b-447e-5686-bfc7-e51bcca641e9

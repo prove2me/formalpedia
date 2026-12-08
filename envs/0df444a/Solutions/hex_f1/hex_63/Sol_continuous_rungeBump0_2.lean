@@ -1,0 +1,24 @@
+-- Prove2me | solution 2 for continuous_rungeBump0
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-08T11:10:18.760928+00:00
+-- url     : https://prove2.me/submissions/abaad0f9-6d2c-4173-b1b0-830322f2f438
+
+module
+public import Definitions.hex_c6.hex_9a.Def_RequestProject_MainBase
+public import Definitions.hex_fc.hex_8b.Def_RequestProject_MainMiddle
+set_option autoImplicit true
+@[expose] public section
+public section
+noncomputable section
+open scoped InnerProductSpace ComplexConjugate Convolution ContDiff
+open MeasureTheory Set Real Metric Complex Filter Topology
+theorem solution (ρ1 : ℝ) : Continuous (rungeBump0 ρ1) := by
+  try intros
+  first
+  | fun_prop
+  | continuity
+  | measurability
+  | simp_all
+  | aesop
+  | (try unfold rungeBump0; first | fun_prop | continuity | measurability | simp_all | aesop)

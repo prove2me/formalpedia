@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_16.Thm_PottsCIZeroFree_proposition_4_12
 -- name    : PottsCIZeroFree.proposition_4_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T20:29:42.747504+00:00
 -- url     : https://prove2.me/theorems/38167f18-4bf5-4f55-bed3-9e365c7d60e8

@@ -65538,8 +65538,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k2357", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MemLoc.GaussCore.untilt_zero", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AcrisToBdRPlusInjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MemLoc.GaussCore.untilt_zero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AcrisNormOfNonzeroStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.MemLoc.GaussCore.untilt_zero", "child": "GlobalTheory.GaussSlope.untilt_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.MemLoc.GaussCore.untilt_zero", "child": "GlobalTheory.GaussExt.untilt_zero", "via": ["statement"]}
+{"parent": "GlobalTheory.MemLoc.GaussCore.untilt_zero", "child": "GlobalTheory.GaussSlope.untilt_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MemLoc.GaussCore.untilt_zero", "child": "GlobalTheory.GaussExt.untilt_zero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MemLoc.GaussCore.untilt_zero", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsCrisP", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MemLoc.GaussCore.untilt_zero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AcrisGaussNormEventuallyMonomialStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MemLoc.GaussCore.untilt_zero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsGaussNormExtensionAcrisStatement", "via": ["solution", "statement"]}

@@ -98205,7 +98205,7 @@
 {"parent": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ExtendByZeroTrivialDecomposition", "child": "Formalism.FourierDecayAlt.P.S3x7.border_cc", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ExtendByZeroTrivialDecomposition", "child": "Formalism.FourierDecayAlt.P.OperatorRepresentations.Rep.ext", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ExtendByZeroTrivialDecomposition", "child": "ReciprocityTheory.MultiplicativeHeights.SemiDegIdx.consZero_succ", "via": ["statement"]}
-{"parent": "GlobalTheory.VacLoc.pairA_zero", "child": "GlobalTheory.FinPlLoc.pairA_zero", "via": ["statement"]}
+{"parent": "GlobalTheory.VacLoc.pairA_zero", "child": "GlobalTheory.FinPlLoc.pairA_zero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacLoc.pairA_zero", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeisenbergOperatorDisjointSupportSmulAddStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacLoc.pairA_zero", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LatticeVacuumIffPlacewise", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacLoc.pairA_zero", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaLatticeVacuumOfCarriesLatticeCompletionsStatement", "via": ["solution", "statement"]}

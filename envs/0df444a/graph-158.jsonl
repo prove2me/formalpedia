@@ -98948,7 +98948,7 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.continuous_conj", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LocalCharacterIntegrals_SetIntegralCharEqZero", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.continuous_conj", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LocalCharacterIntegrals_MeasurePreservingOfAddEquiv", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.continuous_conj", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LocalCharacterIntegrals_ShellInv", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.continuous_conj", "child": "GlobalTheory.FockCompare.ThetaCont.continuous_conj", "via": ["statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.continuous_conj", "child": "GlobalTheory.FockCompare.ThetaCont.continuous_conj", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.continuous_conj", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LocalCharacterIntegrals_ShellNu", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k4105", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k4198", "child": "GoldbachSieve", "via": ["solution", "statement"]}

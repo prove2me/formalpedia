@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_0a.Thm_LoeffenRenaud2010_Bridges_actual_uncontrolled_survival_scale_limit
 -- name    : LoeffenRenaud2010.Bridges.actual_uncontrolled_survival_scale_limit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T10:26:06.869583+00:00
 -- url     : https://prove2.me/theorems/4d0a73a3-9374-596d-9abc-7d27b5c4bdfa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_1e.Thm_LocalDecodersFT_proposition_5_1
 -- name    : LocalDecodersFT.proposition_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:41:28.326814+00:00
 -- url     : https://prove2.me/theorems/721ec685-70a2-535c-99bd-f8824ba5a494

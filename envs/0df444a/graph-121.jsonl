@@ -58502,7 +58502,7 @@
 {"parent": "Formalism.L2.PairingIndexBounds.Eq.Mu.mem_stdL", "child": "Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_TripleSumIndependence_TripleSumIndep", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.PairingIndexBounds.Eq.Mu.mem_stdL", "child": "Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_TripleSumIndependence_RowSwApply", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.PairingIndexBounds.Eq.Mu.mem_stdL", "child": "Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_IntegralSquareRoots_MulIntegerMemBaseLattice", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.PairingIndexBounds.Eq.Mu.mem_stdL", "child": "Formalism.MainNotions.GlobalTheoryTheory.Inhab.mem_stdL", "via": ["statement"]}
+{"parent": "Formalism.L2.PairingIndexBounds.Eq.Mu.mem_stdL", "child": "Formalism.MainNotions.GlobalTheoryTheory.Inhab.mem_stdL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TupleCover.exists_coeff_ge", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_MemRangeOfIsAlgebraicRatFun", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TupleCover.exists_coeff_ge", "child": "Formalism_LocalToGlobal_IndefiniteReal_OneMapT", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TupleCover.exists_coeff_ge", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsSecCharVal", "via": ["solution", "statement"]}

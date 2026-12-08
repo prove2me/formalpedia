@@ -12009,7 +12009,7 @@
 {"parent": "Formalism.L2.KerInert.Sigma.ChartWirtingerDerivatives.hasCMBy_curve", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_SigmaAlg", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.Sigma.ChartWirtingerDerivatives.hasCMBy_curve", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_CoeffPowEqZeroOfCc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.OrbUniq.continuous_mt", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_SingularNullSets_WeakApproximationFinitePlace", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.OrbUniq.continuous_mt", "child": "GlobalTheory.MixModel.continuous_mt", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.OrbUniq.continuous_mt", "child": "GlobalTheory.MixModel.continuous_mt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.OrbUniq.continuous_mt", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsEqSmulOfInvariant", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SPartTensor.tQ_mul", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_SingularNullSets_WeakApproximationFinitePlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SPartTensor.tQ_mul", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EvFinSSOneNot", "via": ["solution", "statement"]}
@@ -20547,7 +20547,7 @@
 {"parent": "GlobalTheory.RealLift.KLineProof.map_star_mul", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsHermitianLogUnitaryBlockDiagonal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.KLineProof.map_star_mul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MaximalCompactOneParameterLinesOfLieLines", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.KLineProof.map_star_mul", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RealLift.KLineProof.map_star_mul", "child": "GlobalTheory.Dec.FormF.map_star_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.RealLift.KLineProof.map_star_mul", "child": "GlobalTheory.Dec.FormF.map_star_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.KLineProof.map_star_mul", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BranchNormBound.sumGram_one", "child": "Formalism_MirabolicMackeyTheory_MirabolicMackeyProofs_RamBasic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BranchNormBound.sumGram_one", "child": "Development_AbelianVarietyTheory_Statements_HeckeThetaIntegrals_FormulaAt", "via": ["solution", "statement"]}
@@ -75549,7 +75549,7 @@
 {"parent": "GlobalTheory.CMEndo.const_l", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMEndo.const_l", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsNormPrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMEndo.const_l", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_FgBasic", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CMEndo.const_l", "child": "GlobalTheory.SerTransport.const_l", "via": ["statement"]}
+{"parent": "GlobalTheory.CMEndo.const_l", "child": "GlobalTheory.SerTransport.const_l", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMEndo.const_l", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_MulByIntegralIsClosed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMEndo.const_l", "child": "Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_RetcutA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMEndo.const_l", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_CoeffSubstInvMemOfTwoLeOrder", "via": ["solution", "statement"]}

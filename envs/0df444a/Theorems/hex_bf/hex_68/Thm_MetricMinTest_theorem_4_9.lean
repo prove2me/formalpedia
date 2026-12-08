@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_68.Thm_MetricMinTest_theorem_4_9
 -- name    : MetricMinTest.theorem_4_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T03:12:30.265174+00:00
 -- url     : https://prove2.me/theorems/bf68955c-1c19-4885-bfc7-bd3f921faa3a

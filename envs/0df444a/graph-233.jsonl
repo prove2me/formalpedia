@@ -238,14 +238,14 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaCoefficientOfConvergence", "child": "ReciprocityTheory.ChartRestriction.G.I2.DimB.descend", "via": ["statement"]}
 {"parent": "GlobalTheory.FinPl.PlacesAdeles.mt_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacuaStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.PlacesAdeles.mt_mul", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FinPl.PlacesAdeles.mt_mul", "child": "GlobalTheory.MixModel.mt_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.FinPl.PlacesAdeles.mt_mul", "child": "GlobalTheory.MixModel.mt_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.PlacesAdeles.mt_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualImageAdelicPointWittCoreStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.PlacesAdeles.mt_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PlacewiseToAdelicDecompositionForall", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FinPl.PlacesAdeles.mt_mul", "child": "GlobalTheory.FinPlLoc.mt_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.FinPl.PlacesAdeles.mt_mul", "child": "GlobalTheory.FinPlLoc.mt_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.PlacesAdeles.mt_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LatticesAgreeAlmostEverywhereStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FinPl.PlacesAdeles.mt_mul", "child": "GlobalTheory.BesselCompare.mt_mul", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.PlacesAdeles.mt_mul", "child": "Formalism.IndefR.Fin.LevelGroupLemmas.Lat.mt_mul", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.PlacesAdeles.mt_mul", "child": "GlobalTheory.BesselChar.mt_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.FinPl.PlacesAdeles.mt_mul", "child": "GlobalTheory.BesselCompare.mt_mul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.PlacesAdeles.mt_mul", "child": "Formalism.IndefR.Fin.LevelGroupLemmas.Lat.mt_mul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.PlacesAdeles.mt_mul", "child": "GlobalTheory.BesselChar.mt_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftLevel.DatSum.partAt_sub", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RedMFrMapAdjZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftLevel.DatSum.partAt_sub", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SmulMemLatO", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftLevel.DatSum.partAt_sub", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_TensorLatticeSelfDualSemicharacterIndex", "via": ["solution", "statement"]}
@@ -4515,7 +4515,7 @@
 {"parent": "GlobalTheory.LevDesc.pull_apply", "child": "GlobalTheory.SecRingIso.IsQuot.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevDesc.pull_apply", "child": "GlobalTheory.TorusCoord.IsPointOf.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevDesc.pull_apply", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FramedPointBaseChangeUniqueReflIff", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LevDesc.pull_apply", "child": "GlobalTheory.SecAff.pull_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.LevDesc.pull_apply", "child": "GlobalTheory.SecAff.pull_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevDesc.pull_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsCoprimeOfNatCast", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevDesc.pull_apply", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsProbabilityMeasureMuPart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevDesc.pull_apply", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThClassPins", "via": ["solution", "statement"]}
@@ -16657,7 +16657,7 @@
 {"parent": "GlobalTheory.TypeBase.bc_apply", "child": "Formalism_LocalToGlobal_IndefiniteReal_RhoGeo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TypeBase.bc_apply", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksChar", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TypeBase.bc_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CongModRefl", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TypeBase.bc_apply", "child": "GlobalTheory.GlobalFunctions.bc_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.TypeBase.bc_apply", "child": "GlobalTheory.GlobalFunctions.bc_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.MoveZero.S_smul", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.MoveZero.S_smul", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TailRd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.MoveZero.S_smul", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PairForm", "via": ["solution", "statement"]}

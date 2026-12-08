@@ -37493,7 +37493,7 @@
 {"parent": "GlobalTheory.FrameSym.jetMap_mk", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExistsTruncatedIntegralChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameSym.jetMap_mk", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_GermCut", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameSym.jetMap_mk", "child": "Formalism_LocalToGlobal_ProjectiveLattices_PlaceBelow", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FrameSym.jetMap_mk", "child": "Formalism.MainNotions.ModuliIntegralCharts.H1.GermD.jetMap_mk", "via": ["statement"]}
+{"parent": "GlobalTheory.FrameSym.jetMap_mk", "child": "Formalism.MainNotions.ModuliIntegralCharts.H1.GermD.jetMap_mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnderMap.map_nsmul_of_add", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleInteger", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnderMap.map_nsmul_of_add", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnderMap.map_nsmul_of_add", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PushEquivSymmLeft", "via": ["solution", "statement"]}

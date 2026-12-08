@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_df.Thm_GlobalTheory_WeilSumScalar_opB_apply
 -- name    : GlobalTheory.WeilSumScalar.opB_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:46:15.304479+00:00
 -- url     : https://prove2.me/theorems/19df28ba-45bd-55e9-b5b7-bd698529cdbe

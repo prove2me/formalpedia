@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_2a.Thm_LoeffenRenaud2010_lemma42
 -- name    : LoeffenRenaud2010.lemma42
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T07:09:41.278831+00:00
 -- url     : https://prove2.me/theorems/9e2a51cc-deac-5821-9da2-c6db21eae440

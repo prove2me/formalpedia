@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e0.Thm_LoeffenRenaud2010_Bridges_actual_zero_cap_reserve_approximation
 -- name    : LoeffenRenaud2010.Bridges.actual_zero_cap_reserve_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T10:20:06.375183+00:00
 -- url     : https://prove2.me/theorems/d4e0d85a-e071-59cb-af6f-7fecca2690cd

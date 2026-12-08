@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_0b.Thm_GlobalTheory_TorRef_fnR_one
 -- name    : GlobalTheory.TorRef.fnR_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:18:14.958516+00:00
 -- url     : https://prove2.me/theorems/c70b1b7b-f6cb-5d7b-99c0-54f1b562666e

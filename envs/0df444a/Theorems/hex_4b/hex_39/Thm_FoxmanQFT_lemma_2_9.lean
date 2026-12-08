@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_39.Thm_FoxmanQFT_lemma_2_9
 -- name    : FoxmanQFT.lemma_2_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:58.183909+00:00
 -- url     : https://prove2.me/theorems/4b398e74-55e3-58ee-b999-43d1809ef80a

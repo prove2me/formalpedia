@@ -80911,7 +80911,7 @@
 {"parent": "PinwheelDensity.ExactRange.Cover.coverF_m4F9I4_c156", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.coverF_m4F9I4_c156", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Xgn.ImageLatticeBaseChange.mem_stdLat", "child": "Development_WeilBound_CoreStatements_TorusUniformisation_ChowMahlerFamilies_XGraphRestrictBc", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Xgn.ImageLatticeBaseChange.mem_stdLat", "child": "PositivityTheory.Xgn.GoodLatticeBaseChange.mem_stdLat", "via": ["statement"]}
+{"parent": "PositivityTheory.Xgn.ImageLatticeBaseChange.mem_stdLat", "child": "PositivityTheory.Xgn.GoodLatticeBaseChange.mem_stdLat", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Xgn.ImageLatticeBaseChange.mem_stdLat", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_LatticeGoodBaseChangeStatement", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Xgn.ImageLatticeBaseChange.mem_stdLat", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_LieLatticeData", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Xgn.ImageLatticeBaseChange.mem_stdLat", "child": "Development_WeilBound_CoreStatements_TorusUniformisation_ChowMahlerFamilies_ImageLatticeBaseChange", "via": ["solution", "statement"]}

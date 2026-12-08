@@ -1,0 +1,40 @@
+-- Prove2me | solution 3 for GlobalTheory.CompanionTheory.LTHodge.CharEx.continuous_coe_unit
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-08T11:38:16.897423+00:00
+-- url     : https://prove2.me/submissions/b5565d64-7c0f-423e-bf49-9cb55df7c12b
+
+import Mathlib
+import Definitions.hex_98.hex_bb.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__HeckeLAdicCharacterDeRham_3b9264f2cb74b969
+import Definitions.hex_20.hex_ed.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_DeRhamJacobian_IsdRJ
+import Definitions.hex_2a.hex_80.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HasPeriods
+import Definitions.hex_33.hex_82.Def_GroundTheory_PAdicHodge_LocalBridge
+import Definitions.hex_72.hex_f2.Def_GroundTheory_PAdicHodge_FieldOfNormsCyclBase
+import Definitions.hex_77.hex_08.Def_GroundTheory_LocalFields_LubinTateLimitGalois
+import Definitions.hex_c1.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MemFiniteExtPadicRingOfIntegersIffNormLeOne
+import Definitions.hex_cd.hex_e7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ValuationLtOneOfEq
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.Loc ValuativeRel GroundTheory.LocalField GroundTheory.LocalField.FormalGroup GroundTheory.PAdicHodge
+open scoped GroundTheory.PAdicHodge.CyclNorms
+set_option maxSynthPendingDepth 1
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.LTHodge GlobalTheory.CompanionTheory.LTHodge.CharEx
+variable {l : ℕ} [Fact l.Prime]
+attribute [local instance] GlobalTheory.CompanionTheory.LTHodge.CharEx.finDim
+attribute [local instance] GlobalTheory.CompanionTheory.LTHodge.CharEx.valExt
+theorem solution (K : FinExt l) :
+    Continuous fun u : 𝒪[↥K.1]ˣ => (((u : 𝒪[↥K.1]) : ↥K.1) : Om l) := by
+  try intros
+  first
+  | fun_prop
+  | continuity
+  | measurability
+  | simp_all
+  | aesop

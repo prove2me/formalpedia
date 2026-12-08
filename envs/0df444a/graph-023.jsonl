@@ -53797,66 +53797,66 @@
 {"parent": "MetricMinTest.Supplement.theorem_K_3", "child": "MetricMinTest_Supplement_CstarOn", "via": ["statement"]}
 {"parent": "MetricMinTest.Supplement.theorem_K_3", "child": "MetricMinTest_Supplement_IsAbsorbingChain", "via": ["statement"]}
 {"parent": "MetricMinTest.Supplement.theorem_K_3", "child": "MetricMinTest_Supplement_IsSuperharmonic", "via": ["statement"]}
-{"parent": "MetricMinTest.lemma_4_8", "child": "MetricMinTest_certWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.lemma_4_8", "child": "MetricMinTest_corrPsi", "via": ["statement"]}
-{"parent": "MetricMinTest.lemma_4_8", "child": "MetricMinTest_geomMetric", "via": ["statement"]}
-{"parent": "MetricMinTest.lemma_A_1", "child": "MetricMinTest_oneStreamStat", "via": ["statement"]}
-{"parent": "MetricMinTest.lemma_A_1", "child": "MetricMinTest_oneStreamTime", "via": ["statement"]}
+{"parent": "MetricMinTest.lemma_4_8", "child": "MetricMinTest_certWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.lemma_4_8", "child": "MetricMinTest_corrPsi", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.lemma_4_8", "child": "MetricMinTest_geomMetric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.lemma_A_1", "child": "MetricMinTest_oneStreamStat", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.lemma_A_1", "child": "MetricMinTest_oneStreamTime", "via": ["solution", "statement"]}
 {"parent": "MetricMinTest.lemma_A_4", "child": "MetricMinTest_signedBernoulli", "via": ["solution", "statement"]}
-{"parent": "MetricMinTest.lemma_B_1", "child": "MetricMinTest_InClass", "via": ["statement"]}
-{"parent": "MetricMinTest.lemma_B_1", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.lemma_B_1", "child": "MetricMinTest_drawLaw", "via": ["statement"]}
-{"parent": "MetricMinTest.lemma_B_1", "child": "MetricMinTest_screenStat", "via": ["statement"]}
-{"parent": "MetricMinTest.lemma_B_1", "child": "MetricMinTest_streamLaw", "via": ["statement"]}
-{"parent": "MetricMinTest.proposition_4_1", "child": "MetricMinTest_IsGapProfile", "via": ["statement"]}
-{"parent": "MetricMinTest.proposition_4_1", "child": "MetricMinTest_certWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.proposition_4_1", "child": "MetricMinTest_gapMetric", "via": ["statement"]}
-{"parent": "MetricMinTest.proposition_4_1", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.proposition_4_1", "child": "MetricMinTest_kappa", "via": ["statement"]}
-{"parent": "MetricMinTest.proposition_C_7", "child": "MetricMinTest_Bround", "via": ["statement"]}
-{"parent": "MetricMinTest.proposition_C_7", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.proposition_C_7", "child": "MetricMinTest_IsRCover", "via": ["statement"]}
-{"parent": "MetricMinTest.proposition_C_7", "child": "MetricMinTest_RoundTester_IsValid", "via": ["statement"]}
-{"parent": "MetricMinTest.proposition_C_7", "child": "MetricMinTest_regionRatio", "via": ["statement"]}
-{"parent": "MetricMinTest.proposition_C_7", "child": "MetricMinTest_regionWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.proposition_C_7", "child": "MetricMinTest_twoRound", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_3_1", "child": "MetricMinTest_Ddelta", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_3_1", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_3_1", "child": "MetricMinTest_Tester_IsValid", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_3_1", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_3_1", "child": "MetricMinTest_signedBernoulli", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_2", "child": "MetricMinTest_IsUltrametric", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_2", "child": "MetricMinTest_certWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_2", "child": "MetricMinTest_certWorkloadInt", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_2", "child": "MetricMinTest_distProfile", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_2", "child": "MetricMinTest_dm", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_2", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_5", "child": "MetricMinTest_Bna", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_5", "child": "MetricMinTest_Cna", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_5", "child": "MetricMinTest_IsGapProfile", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_5", "child": "MetricMinTest_corrPsi", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_5", "child": "MetricMinTest_gapMetric", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_5", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_9", "child": "MetricMinTest_Bna", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_9", "child": "MetricMinTest_Cna", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_9", "child": "MetricMinTest_certWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_9", "child": "MetricMinTest_geomMetric", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_4_9", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_Bna", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_Bround", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_Cna", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_Cround", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_IsUltrametric", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_ball", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_certWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_certWorkloadInt", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_dm", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_B_2", "child": "MetricMinTest_Bstar", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_B_2", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_B_2", "child": "MetricMinTest_Tester_IsValid", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_B_2", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.theorem_B_2", "child": "MetricMinTest_sharedTester", "via": ["statement"]}
+{"parent": "MetricMinTest.lemma_B_1", "child": "MetricMinTest_InClass", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.lemma_B_1", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.lemma_B_1", "child": "MetricMinTest_drawLaw", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.lemma_B_1", "child": "MetricMinTest_screenStat", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.lemma_B_1", "child": "MetricMinTest_streamLaw", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.proposition_4_1", "child": "MetricMinTest_IsGapProfile", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.proposition_4_1", "child": "MetricMinTest_certWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.proposition_4_1", "child": "MetricMinTest_gapMetric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.proposition_4_1", "child": "MetricMinTest_infoWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.proposition_4_1", "child": "MetricMinTest_kappa", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.proposition_C_7", "child": "MetricMinTest_Bround", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.proposition_C_7", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.proposition_C_7", "child": "MetricMinTest_IsRCover", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.proposition_C_7", "child": "MetricMinTest_RoundTester_IsValid", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.proposition_C_7", "child": "MetricMinTest_regionRatio", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.proposition_C_7", "child": "MetricMinTest_regionWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.proposition_C_7", "child": "MetricMinTest_twoRound", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_3_1", "child": "MetricMinTest_Ddelta", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_3_1", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_3_1", "child": "MetricMinTest_Tester_IsValid", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_3_1", "child": "MetricMinTest_infoWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_3_1", "child": "MetricMinTest_signedBernoulli", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_2", "child": "MetricMinTest_IsUltrametric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_2", "child": "MetricMinTest_certWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_2", "child": "MetricMinTest_certWorkloadInt", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_2", "child": "MetricMinTest_distProfile", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_2", "child": "MetricMinTest_dm", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_2", "child": "MetricMinTest_infoWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_5", "child": "MetricMinTest_Bna", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_5", "child": "MetricMinTest_Cna", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_5", "child": "MetricMinTest_IsGapProfile", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_5", "child": "MetricMinTest_corrPsi", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_5", "child": "MetricMinTest_gapMetric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_5", "child": "MetricMinTest_infoWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_9", "child": "MetricMinTest_Bna", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_9", "child": "MetricMinTest_Cna", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_9", "child": "MetricMinTest_certWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_9", "child": "MetricMinTest_geomMetric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_4_9", "child": "MetricMinTest_infoWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_Bna", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_Bround", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_Cna", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_Cround", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_IsUltrametric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_ball", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_certWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_certWorkloadInt", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_dm", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_A", "child": "MetricMinTest_infoWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_B_2", "child": "MetricMinTest_Bstar", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_B_2", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_B_2", "child": "MetricMinTest_Tester_IsValid", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_B_2", "child": "MetricMinTest_infoWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.theorem_B_2", "child": "MetricMinTest_sharedTester", "via": ["solution", "statement"]}
 {"parent": "MetricMinTest_Bna", "child": "MetricMinTest_RoundTester_IsValid", "via": ["statement"]}
 {"parent": "MetricMinTest_Bna", "child": "MetricMinTest_RoundTester_naCost", "via": ["statement"]}
 {"parent": "MetricMinTest_Bround", "child": "MetricMinTest_RoundTester_IsValid", "via": ["statement"]}

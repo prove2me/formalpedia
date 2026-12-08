@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_1e.Thm_MetricMinTest_theorem_A
 -- name    : MetricMinTest.theorem_A
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T03:13:16.700592+00:00
 -- url     : https://prove2.me/theorems/5f1e5017-ec01-4ff4-a013-6c09f1591127

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8d.Thm_MetricMinTest_proposition_4_1
 -- name    : MetricMinTest.proposition_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T03:07:45.521629+00:00
 -- url     : https://prove2.me/theorems/3e8d7f15-666c-47fe-90af-5326bf1b4953

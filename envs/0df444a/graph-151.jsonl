@@ -52445,12 +52445,12 @@
 {"parent": "GlobalTheory.EvenTheta.intSer_iff", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmThetaTorsionTranslateIntegralSeriesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EvenTheta.intSer_iff", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_OddThetaFunctionExistenceUniqueness", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSplit.const_l", "child": "Formalism_PairingDivisors_StatementH", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaSplit.const_l", "child": "GlobalTheory.CMEndo.const_l", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaSplit.const_l", "child": "GlobalTheory.CMEndo.const_l", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSplit.const_l", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSplit.const_l", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmThetaValuesVanishAtOddSplitPrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSplit.const_l", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_CoeffSubstInvMemOfTwoLeOrder", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSplit.const_l", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmThetaPointsIntegralNormConjugateLawsStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaSplit.const_l", "child": "GlobalTheory.SerTransport.const_l", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaSplit.const_l", "child": "GlobalTheory.SerTransport.const_l", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PrimitiveVectorsContentDecompositionStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PrimitiveVectorsContentDecomposition", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PrimitiveVectorsContentDecompositionStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsContent", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmThetaNormBoundHypothesesSatisfied", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_VacuumNormConjCmPointsAllEmbeddingsStatement", "via": ["statement"]}

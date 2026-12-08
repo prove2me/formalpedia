@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_74.Thm_LoeffenRenaud2010_lemma52
 -- name    : LoeffenRenaud2010.lemma52
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T07:10:18.705328+00:00
 -- url     : https://prove2.me/theorems/7d74c104-3da9-5130-9afa-b2701208ba8a

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PottsCIZeroFree.theorem_4_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @ANON CHIHAYA
 -- created : 2026-12-08T08:51:14.946284+00:00
 -- url     : https://prove2.me/submissions/330e8e8e-ebe5-4521-ab23-91f3d26d5229
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_38.hex_16.Thm_PottsCIZeroFree_proposition_4_12
 import Theorems.hex_35.hex_6f.Thm_PottsCIZeroFree_lemma_2_1

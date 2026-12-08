@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d0.Thm_LoeffenRenaud2010_Bridges_barrier_coefficient_limit_from_scale_ratios
 -- name    : LoeffenRenaud2010.Bridges.barrier_coefficient_limit_from_scale_ratios
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T10:30:05.977318+00:00
 -- url     : https://prove2.me/theorems/51d0cf84-0eee-5851-8255-cc31fec57b9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f4.Thm_LoeffenRenaud2010_Bridges_actual_avram_above_barrier_terminal_transport
 -- name    : LoeffenRenaud2010.Bridges.actual_avram_above_barrier_terminal_transport
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T10:20:40.380204+00:00
 -- url     : https://prove2.me/theorems/3bf42af9-7185-5f68-a2c9-966aeaa8e643

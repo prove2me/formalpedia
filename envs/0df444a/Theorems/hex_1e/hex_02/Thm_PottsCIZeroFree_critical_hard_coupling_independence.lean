@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_02.Thm_PottsCIZeroFree_critical_hard_coupling_independence
 -- name    : PottsCIZeroFree.critical_hard_coupling_independence
--- status  : Open
+-- status  : Proved
 -- author  : @ANON CHIHAYA
 -- created : 2026-12-08T08:52:48.092497+00:00
 -- url     : https://prove2.me/theorems/1e029d9b-8906-58a1-a53b-ba76bde16754

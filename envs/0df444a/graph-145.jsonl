@@ -57123,7 +57123,7 @@
 {"parent": "GroundTheory.PAdicHodge.SenTateChar.pow_mem_fixingSubgroup_base", "child": "GroundTheory_PAdicHodge_SenTateCharStep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unfold.GenLoc.mem_img", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsDatumOfTwoCongruentFramesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unfold.GenLoc.mem_img", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RationalIsometryExtendsLocalIsometryStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Unfold.GenLoc.mem_img", "child": "GlobalTheory.LocOver.TermOver.mem_img", "via": ["statement"]}
+{"parent": "GlobalTheory.Unfold.GenLoc.mem_img", "child": "GlobalTheory.LocOver.TermOver.mem_img", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unfold.GenLoc.mem_img", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_AtBase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unfold.GenLoc.mem_img", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_SaturatedPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unfold.GenLoc.mem_img", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_LocFacts", "via": ["solution", "statement"]}
@@ -57743,7 +57743,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.Comp0.gpos_open", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_BigCellVanishingOfCommute", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.Comp0.gpos_open", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SpectralCompositionZero", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.UnitaryDecomposition.continuous_emb", "child": "Development_WeilBound_CoreStatements_BranchingTraces_ContinuousEmb", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.UnitaryDecomposition.continuous_emb", "child": "ReciprocityTheory.ChartRestriction.DS.S7.GPs.continuous_emb", "via": ["statement"]}
+{"parent": "PositivityTheory.UnitaryDecomposition.continuous_emb", "child": "ReciprocityTheory.ChartRestriction.DS.S7.GPs.continuous_emb", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.UnitaryDecomposition.continuous_emb", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_BruhatCellsKronecker_FamilyProjectorSectionLocal", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.UnitaryDecomposition.continuous_emb", "child": "Development_WeilBound_CoreStatements_BranchingTraces_HeBranching", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.UnitaryDecomposition.continuous_emb", "child": "CompanionTheory_HarishChandraModules_BesselParameterIntegrals_SmoothCyclicVectors_SmoothVec", "via": ["solution", "statement"]}
@@ -71404,13 +71404,13 @@
 {"parent": "GlobalTheory.RealLiftGen.map_star_mul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneParamSubgroupGeneratorsExist", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLiftGen.map_star_mul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousUnitaryOneParameterRealPlaceComponentStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLiftGen.map_star_mul", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RealLiftGen.map_star_mul", "child": "GlobalTheory.Dec.FormF.map_star_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.RealLiftGen.map_star_mul", "child": "GlobalTheory.Dec.FormF.map_star_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLiftGen.map_star_mul", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.OneParam.map_star_mul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFockMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.OneParam.map_star_mul", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.OneParam.map_star_mul", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.OneParam.map_star_mul", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RealLift.OneParam.map_star_mul", "child": "GlobalTheory.Dec.FormF.map_star_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.RealLift.OneParam.map_star_mul", "child": "GlobalTheory.Dec.FormF.map_star_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.OneParam.map_star_mul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryLieElementsGenerateOneParamLines", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.OneParam.map_star_mul", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_L2_KerInert_K1_expS_zero__e19a1d9684e1", "child": "Formalism_ThetaLogCoordinates_UniformThetaSubstitution_FinalS", "via": ["solution", "statement"]}

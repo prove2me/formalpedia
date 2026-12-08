@@ -29427,7 +29427,7 @@
 {"parent": "GlobalTheory.KerGood.map_aeval", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsJumpVOfInjective", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k2105", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.ThetaDictR.PureB.map_star_mul", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_ThetaPlaces_RelReal", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.ThetaDictR.PureB.map_star_mul", "child": "GlobalTheory.Dec.FormF.map_star_mul", "via": ["statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.ThetaDictR.PureB.map_star_mul", "child": "GlobalTheory.Dec.FormF.map_star_mul", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.ThetaDictR.PureB.map_star_mul", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.ThetaDictR.PureB.map_star_mul", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.ThetaDictR.PureB.map_star_mul", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["solution", "statement"]}
@@ -32995,7 +32995,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RealPlaceLinesRelatedAndVanishOffPlaceStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsHeisenbergDerivativeArchimedeanDirectionStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RealPlaceLinesRelatedAndVanishOffPlaceStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RealPlaceLinesRelatedAndVanishOffPlaceStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSchrodingerThetaDatumAddAdelicSchwartz", "via": ["statement"]}
-{"parent": "LocalDecodersFT.proposition_4_2", "child": "LocalDecodersFT_RepetitionCA", "via": ["statement"]}
+{"parent": "LocalDecodersFT.proposition_4_2", "child": "LocalDecodersFT_RepetitionCA", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Tauto.exists_meanAdm", "child": "Formalism.FrobeniusOrbits.Final.real", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Tauto.exists_meanAdm", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_ThetaAutomorphy_ExistsMeanAdm", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Tauto.exists_meanAdm", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_ThetaAutomorphy_ExistsLth", "via": ["solution", "statement"]}
@@ -41642,7 +41642,7 @@
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SpanInfRatFK", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SpanInfRatFK", "child": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_SpanInfRatF", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SpanInfRatFK", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_ActOFIotaVFEqIotaVFMulVec", "via": ["statement"]}
-{"parent": "NeutronDiffQ.lemma_10", "child": "NeutronDiffQ_Interp", "via": ["statement"]}
+{"parent": "NeutronDiffQ.lemma_10", "child": "NeutronDiffQ_Interp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.RkFamModel.colTo_one", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_NZRowW", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.RkFamModel.colTo_one", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_RankConditionRankOneIffEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.RkFamModel.colTo_one", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_NZRowGat", "via": ["solution", "statement"]}
@@ -62468,7 +62468,7 @@
 {"parent": "FunctorialResolution.EmbeddedResolution.LowerDimReductionPullback.nonempty_strictPullback_appendLowerDimReduction", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_SupportsAlongSequence", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.LowerDimReductionPullback.nonempty_strictPullback_appendLowerDimReduction", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_IdealSheafOrder", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.LowerDimReductionPullback.nonempty_strictPullback_appendLowerDimReduction", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_MaximalContactHypersurfaces_TunedSheaf", "via": ["solution", "statement"]}
-{"parent": "OptDQI.lemma_D_4", "child": "OptDQI_PEEA", "via": ["statement"]}
+{"parent": "OptDQI.lemma_D_4", "child": "OptDQI_PEEA", "via": ["solution", "statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_ThetaCoefficients_SiegelWeilHermitianFormulaStatement", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_ThetaCoefficients_SiegelWeilHermitianFormula", "via": ["statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_ThetaCoefficients_SiegelWeilHermitianFormulaStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaPartD", "via": ["statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_ThetaCoefficients_SiegelWeilHermitianFormulaStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBoundUnitary", "via": ["statement"]}

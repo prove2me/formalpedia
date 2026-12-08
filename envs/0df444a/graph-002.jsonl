@@ -22833,7 +22833,7 @@
 {"parent": "BookProof.CarlemanTwoStep.sub_add_singleK", "child": "ChapterGaussCoreQuadBounds", "via": ["statement"]}
 {"parent": "BookProof.CarlemanTwoStep.sub_add_singleK", "child": "ChapterHermiteCarlemanEsaPromoted", "via": ["solution", "statement"]}
 {"parent": "BookProof.CarlemanTwoStep.sub_singleK_apply", "child": "ChapterCarlemanTwoStepPromoted", "via": ["solution", "statement"]}
-{"parent": "BookProof.CarlemanTwoStep.sub_singleK_apply", "child": "ChapterGaussCoreQuadBounds", "via": ["statement"]}
+{"parent": "BookProof.CarlemanTwoStep.sub_singleK_apply", "child": "ChapterGaussCoreQuadBounds", "via": ["solution", "statement"]}
 {"parent": "BookProof.CarlemanTwoStep.sub_singleK_apply", "child": "ChapterHermiteCarlemanEsaPromoted", "via": ["solution", "statement"]}
 {"parent": "BookProof.CarlemanTwoStep.sum_cube_hop_im", "child": "BookProof.CarlemanTwoStep.sum_cube_splitK", "via": ["solution"]}
 {"parent": "BookProof.CarlemanTwoStep.sum_cube_hop_im", "child": "BookProof.CarlemanTwoStep.sum_ltermG", "via": ["solution"]}
@@ -50690,8 +50690,8 @@
 {"parent": "BookProof.QuantumGravityDensitized.conformal_absorption", "child": "ChapterBddBelowFiberSumEsa", "via": ["statement"]}
 {"parent": "BookProof.QuantumGravityDensitized.conformal_absorption", "child": "ChapterFarisLavine", "via": ["statement"]}
 {"parent": "BookProof.QuantumGravityDensitized.conformal_absorption", "child": "ChapterQuantumGravityDensitized", "via": ["solution", "statement"]}
-{"parent": "BookProof.QuantumGravityDensitized.continuous_densY", "child": "ChapterBddBelowFiberSumEsa", "via": ["statement"]}
-{"parent": "BookProof.QuantumGravityDensitized.continuous_densY", "child": "ChapterFarisLavine", "via": ["statement"]}
+{"parent": "BookProof.QuantumGravityDensitized.continuous_densY", "child": "ChapterBddBelowFiberSumEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuantumGravityDensitized.continuous_densY", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuantumGravityDensitized.continuous_densY", "child": "ChapterQuantumGravityDensitized", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuantumGravityDensitized.densTetrad_det", "child": "ChapterBddBelowFiberSumEsa", "via": ["statement"]}
 {"parent": "BookProof.QuantumGravityDensitized.densTetrad_det", "child": "ChapterFarisLavine", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_9b.Thm_PositivityTheory_Rg_Sw_Glob_DHolH_iF_zero
 -- name    : PositivityTheory.Rg.Sw.Glob.DHolH.iF_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:46:15.237087+00:00
 -- url     : https://prove2.me/theorems/ed9b14d4-2552-554b-a058-ba28d37e9048

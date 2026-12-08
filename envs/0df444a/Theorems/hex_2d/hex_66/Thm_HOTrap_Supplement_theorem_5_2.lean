@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_66.Thm_HOTrap_Supplement_theorem_5_2
 -- name    : HOTrap.Supplement.theorem_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-17T04:31:15.891516+00:00
 -- url     : https://prove2.me/theorems/2d66a635-de73-4541-b91a-9a8046486fd6

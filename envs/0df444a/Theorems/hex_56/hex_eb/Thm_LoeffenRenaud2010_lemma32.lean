@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_eb.Thm_LoeffenRenaud2010_lemma32
 -- name    : LoeffenRenaud2010.lemma32
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T07:09:18.496116+00:00
 -- url     : https://prove2.me/theorems/56ebe75e-4bc4-5a31-8c8e-af8565dae133

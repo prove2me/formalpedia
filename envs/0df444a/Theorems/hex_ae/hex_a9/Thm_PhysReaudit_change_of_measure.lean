@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a9.Thm_PhysReaudit_change_of_measure
 -- name    : PhysReaudit.change_of_measure
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-12T06:47:10.155371+00:00
 -- url     : https://prove2.me/theorems/aea90292-49f2-49f6-b3af-8db677f9dc02

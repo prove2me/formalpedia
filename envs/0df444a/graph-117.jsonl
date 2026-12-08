@@ -58293,7 +58293,7 @@
 {"parent": "GlobalTheory.FlagBase.OneClass.measurable_layerProd", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_AutInstDegreeRootDiscriminantRankStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagBase.OneClass.measurable_layerProd", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnitaryIwasawaIntegrationFormulaRealPlaceStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagBase.OneClass.measurable_layerProd", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FlagLayerProductMeasureMulProdLocalStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FlagBase.OneClass.measurable_layerProd", "child": "GlobalTheory.IwDelta.measurable_layerProd", "via": ["statement"]}
+{"parent": "GlobalTheory.FlagBase.OneClass.measurable_layerProd", "child": "GlobalTheory.IwDelta.measurable_layerProd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagBase.OneClass.measurable_layerProd", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsSaturatedIsotropicFlagOfAdaptedBasisStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagBase.OneClass.measurable_layerProd", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FlagLatticeStabiliserRealGroupMulMemStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagBase.OneClass.measurable_layerProd", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsotropicFlagUnipotentRadicalClosedSubgroupKeepsStatement", "via": ["solution", "statement"]}

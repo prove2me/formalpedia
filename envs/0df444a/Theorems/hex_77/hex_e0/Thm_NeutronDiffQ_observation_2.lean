@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e0.Thm_NeutronDiffQ_observation_2
 -- name    : NeutronDiffQ.observation_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:16:56.64379+00:00
 -- url     : https://prove2.me/theorems/77e044c3-7d75-54de-a95e-1d2ef0cc554e

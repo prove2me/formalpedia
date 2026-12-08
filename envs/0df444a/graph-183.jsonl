@@ -4354,7 +4354,7 @@
 {"parent": "GlobalTheory.CompanionTheory.SphTheta.SplitRW.nsg_pair", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegrableIntIndMul", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerSmoothness", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsSmoothOfTranslationLaw", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerSmoothness", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_SquareIntegrable_SSmooth", "via": ["statement"]}
-{"parent": "LocalDecodersFT.proposition_5_1", "child": "LocalDecodersFT_ToricCA", "via": ["statement"]}
+{"parent": "LocalDecodersFT.proposition_5_1", "child": "LocalDecodersFT_ToricCA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.Dbl.Bad.ev_adm", "child": "GlobalTheory.PlaceModelSum.IsOrthSum.idem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.Dbl.Bad.ev_adm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFactorPureTensorComponentAtPlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.Dbl.Bad.ev_adm", "child": "Development_WeilBound_ThetaLifts_LatticeBasics_SchrUnit", "via": ["solution", "statement"]}
@@ -20378,7 +20378,7 @@
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FixesBaseIff", "child": "Formalism.L2.Col.CoordAt.comp", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FixesBaseIff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_BaseAt", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k2240", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "LocalDecodersFT.proposition_4_1", "child": "LocalDecodersFT_RepetitionCA", "via": ["statement"]}
+{"parent": "LocalDecodersFT.proposition_4_1", "child": "LocalDecodersFT_RepetitionCA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SiegelND.DxN.euler_product_of_standard_local_measures", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SiegelND.DxN.euler_product_of_standard_local_measures", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_SelfDualTransport", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SiegelND.DxN.euler_product_of_standard_local_measures", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsUnitHermOfDet", "via": ["solution", "statement"]}
@@ -20583,7 +20583,7 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftLocalWhittaker", "child": "GroundTheory.LocalField.modulus_zero", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MajC.TInt.measurable_kern", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_Ga", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MajC.TInt.measurable_kern", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegralUnitPowDecayLe", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.MajC.TInt.measurable_kern", "child": "GlobalTheory.CompanionTheory.MajGm.measurable_kern", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.MajC.TInt.measurable_kern", "child": "GlobalTheory.CompanionTheory.MajGm.measurable_kern", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MajC.TInt.measurable_kern", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MajorantLeSumSwap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MajC.TInt.measurable_kern", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MajorantScaled", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MajC.TInt.measurable_kern", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TateLocalL1", "via": ["solution", "statement"]}
@@ -50149,7 +50149,7 @@
 {"parent": "GlobalTheory.T.mem_annihilator_small_ball_eventually", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_FiniteAdeleBoxMeasureProduct", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.mem_annihilator_small_ball_eventually", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_FiniteAdeleBoxMeasureProductStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.mem_annihilator_small_ball_eventually", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_CoefS", "via": ["solution", "statement"]}
-{"parent": "LocalDecodersFT.lemma_4_3", "child": "LocalDecodersFT_RepetitionCA", "via": ["statement"]}
+{"parent": "LocalDecodersFT.lemma_4_3", "child": "LocalDecodersFT_RepetitionCA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitChart.chart", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MajorantStabilizerIwasawaLine", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitChart.chart", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalStabilizerLocallyCompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitChart.chart", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StabilizerCommutesMajorant", "via": ["solution", "statement"]}
@@ -73872,7 +73872,7 @@
 {"parent": "GlobalTheory.Cong.AdaptLev.mem_levelOf_iff_of_locU", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Cong.AdaptLev.mem_levelOf_iff_of_locU", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IwahoriProjSurjective", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k0395", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "LocalDecodersFT.lemma_5_4", "child": "LocalDecodersFT_ToricCA", "via": ["statement"]}
+{"parent": "LocalDecodersFT.lemma_5_4", "child": "LocalDecodersFT_ToricCA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BSP.SeedAsm.comm_phi", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeIntegral_d879f240b77b1e29", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BSP.SeedAsm.comm_phi", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BSP.SeedAsm.comm_phi", "child": "Development_AbelianVarietyTheory_CrystallinePeriods_RingIface", "via": ["solution", "statement"]}
@@ -75897,7 +75897,7 @@
 {"parent": "GlobalTheory.T.fundamental_domain_description", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FundamentalDomainDescriptionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.fundamental_domain_description", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.fundamental_domain_description", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FundamentalDomainDescription", "via": ["solution", "statement"]}
-{"parent": "NeutronDiffQ.observation_2", "child": "NeutronDiffQ_Interp", "via": ["statement"]}
+{"parent": "NeutronDiffQ.observation_2", "child": "NeutronDiffQ_Interp", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.zeroSectionOverOpen_comp_restrict", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_MonomialPrincipalization", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.zeroSectionOverOpen_comp_restrict", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_AffineSpaceCoordinates", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.zeroSectionOverOpen_comp_restrict", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities", "via": ["solution", "statement"]}

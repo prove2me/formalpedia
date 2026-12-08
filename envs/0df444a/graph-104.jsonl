@@ -89077,7 +89077,7 @@
 {"parent": "Formalism.L2.SG.Pf.hs_continuous", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_ConcreteLevelAdelicSubset", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.hs_continuous", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_IndefiniteUnitaryPreservesForm", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.hs_continuous", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_IUnfold", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.Pf.hs_continuous", "child": "Formalism.FourierDecayAlt.P.B5.hs_continuous", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.Pf.hs_continuous", "child": "Formalism.FourierDecayAlt.P.B5.hs_continuous", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.hs_continuous", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_SCompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.TObj.HasTh.unit_mul", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsVeryGeneralPointOfHolomorphicFamily", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.TObj.HasTh.unit_mul", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}

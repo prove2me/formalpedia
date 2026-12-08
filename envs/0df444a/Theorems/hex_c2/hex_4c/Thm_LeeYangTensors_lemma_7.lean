@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4c.Thm_LeeYangTensors_lemma_7
 -- name    : LeeYangTensors.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:54.868486+00:00
 -- url     : https://prove2.me/theorems/c24c7888-9793-5d76-9e7a-c0fcc4dec61c

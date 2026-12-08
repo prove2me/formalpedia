@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_03.Thm_QCEquivAnd_example_3_6
 -- name    : QCEquivAnd.example_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:14.737375+00:00
 -- url     : https://prove2.me/theorems/ec03aeaf-a3e7-5fe1-989c-2fbdf662e45e

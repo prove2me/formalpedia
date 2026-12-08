@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_6a.Thm_PhysReaudit_theorem_4
 -- name    : PhysReaudit.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-12T06:49:54.839847+00:00
 -- url     : https://prove2.me/theorems/e16ac817-1a3e-43d3-875d-a226cd2863bd

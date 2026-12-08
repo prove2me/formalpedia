@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_de.Thm_LocalDecodersFT_proposition_4_2
 -- name    : LocalDecodersFT.proposition_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:41:45.442375+00:00
 -- url     : https://prove2.me/theorems/33de2e68-0393-54ac-a369-3cf713d420cb

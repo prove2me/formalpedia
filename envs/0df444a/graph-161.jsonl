@@ -44472,7 +44472,7 @@
 {"parent": "GlobalTheory.OneVectorMean.continuous_qEps", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SiegelMeanCcOfOneVectorCc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneVectorMean.continuous_qEps", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CmEulerProductDiscrUnramified", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneVectorMean.continuous_qEps", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ArchimedeanDensityProductTestFunctionAtSignStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OneVectorMean.continuous_qEps", "child": "GlobalTheory.GaussMean.Density.continuous_qEps", "via": ["statement"]}
+{"parent": "GlobalTheory.OneVectorMean.continuous_qEps", "child": "GlobalTheory.GaussMean.Density.continuous_qEps", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneVectorMean.continuous_qEps", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SiegelMeanOfWeilSiegel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneVectorMean.continuous_qEps", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsOrthComplementOfUnitVectorAtRealPlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneVectorMean.continuous_qEps", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SelfDualMeasureGaussian", "via": ["solution", "statement"]}

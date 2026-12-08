@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f2.Thm_PositivityTheory_PfSWUS_SwSpan_matInf_map
 -- name    : PositivityTheory.PfSWUS.SwSpan.matInf_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:21:05.217489+00:00
 -- url     : https://prove2.me/theorems/fbf2aa42-381e-5ab5-87ca-0c2ff8e882bb

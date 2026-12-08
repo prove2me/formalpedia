@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_36.Thm_DeletionCodeRates_Levenshtein_eq_33
 -- name    : DeletionCodeRates.Levenshtein.eq_33
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T02:20:46.826019+00:00
 -- url     : https://prove2.me/theorems/a636c0e5-81a4-41c5-a739-3f932a6bfaae

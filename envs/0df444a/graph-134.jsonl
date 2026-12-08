@@ -31223,7 +31223,7 @@
 {"parent": "GlobalTheory.Mem.Isom.map_conj", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsSmoothAutomorphicFunctionTranslateAtRealPlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Isom.map_conj", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsContinuousAdelicUnitaryEmbedding", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Isom.map_conj", "child": "Formalism_LocalToGlobal_IndefiniteReal_LocalNewformFunction", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mem.Isom.map_conj", "child": "GlobalTheory.FockCompare.RealAction.map_conj", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.Isom.map_conj", "child": "GlobalTheory.FockCompare.RealAction.map_conj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Isom.map_conj", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousKapSymm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SlopeRec.toCo_bijective", "child": "Formalism_LocalToGlobal_ProjectiveLattices_TowerOfAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SlopeRec.toCo_bijective", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_ValuationFormPsiBalancedSymmetricPeriodForm", "via": ["solution", "statement"]}
@@ -78408,7 +78408,7 @@
 {"parent": "Formalism.L2.KerInert.MMOnb.mem_stdL", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_IsometryLinkageTrivialLevel", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.MMOnb.mem_stdL", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_GlobalOrthonormalBasisFour", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.MMOnb.mem_stdL", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsMMOnb", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.KerInert.MMOnb.mem_stdL", "child": "Formalism.MainNotions.GlobalTheoryTheory.Inhab.mem_stdL", "via": ["statement"]}
+{"parent": "Formalism.L2.KerInert.MMOnb.mem_stdL", "child": "Formalism.MainNotions.GlobalTheoryTheory.Inhab.mem_stdL", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.ProfCoh.exists_infLocalTransition_eq_zero", "child": "GroundTheory_ProfiniteCohomology_GlobalClassFormation_IdeleLimits_LocalTransition", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.ProfCoh.exists_infLocalTransition_eq_zero", "child": "GroundTheory_ProfiniteCohomology_FilteredHomology", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.ProfCoh.exists_infLocalTransition_eq_zero", "child": "GroundTheory_ProfiniteCohomology_GlobalClassFormation_LocalLimits_InfRange", "via": ["solution", "statement"]}
@@ -85854,7 +85854,7 @@
 {"parent": "Formalism.L2.KerInert.FrLocB.mem_stdL", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_PSelfDual", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.FrLocB.mem_stdL", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_FrLocB", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.FrLocB.mem_stdL", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsFrONB", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.KerInert.FrLocB.mem_stdL", "child": "Formalism.MainNotions.GlobalTheoryTheory.Inhab.mem_stdL", "via": ["statement"]}
+{"parent": "Formalism.L2.KerInert.FrLocB.mem_stdL", "child": "Formalism.MainNotions.GlobalTheoryTheory.Inhab.mem_stdL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GaugeEx.SdInf.BR_continuous", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_IntegralCompContinuousLinearEquiv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GaugeEx.SdInf.BR_continuous", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_ExistsUniqueNormed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GaugeEx.SdInf.BR_continuous", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUniqueSelfDualHaarMeasureInfiniteAdeles", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_84.Thm_PottsCIZeroFree_potts_zero_free
 -- name    : PottsCIZeroFree.potts_zero_free
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T20:27:47.680205+00:00
 -- url     : https://prove2.me/theorems/eb848492-4aba-4163-8dfc-87d04115c174

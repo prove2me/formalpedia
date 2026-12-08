@@ -836,7 +836,7 @@
 {"parent": "PositivityTheory.ThKG.Std.skF_ne", "child": "Development_WeilBound_ThetaLifts_LocalTheory_UnramifiedDeterminedBySpherical", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.Std.skF_ne", "child": "Development_AutomorphicSpectrum_Proofs_MembershipProofs_ResCardAndUniformizer", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.Std.skF_ne", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
-{"parent": "QaryBPQM.lemma_6", "child": "QaryBPQM_Basic", "via": ["statement"]}
+{"parent": "QaryBPQM.lemma_6", "child": "QaryBPQM_Basic", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.LocalRamifiedLeviRestriction.full_omB", "child": "Development_WeilBound_ThetaLifts_LocalTheory_DixmierCommutants_LocalMultiplicityOneIrreducibleGL", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.LocalRamifiedLeviRestriction.full_omB", "child": "Development_WeilBound_ThetaLifts_LocalTheory_DixmierCommutants_KilEmpty", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.LocalRamifiedLeviRestriction.full_omB", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
@@ -57023,7 +57023,7 @@
 {"parent": "GlobalTheory.T.theta_lift_diagonal_level_preserved", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_lift_diagonal_level_preserved", "child": "GlobalTheory.StepData.MaxM.neg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_lift_diagonal_level_preserved", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
-{"parent": "DCPFourierNoGo.claim_4_4", "child": "DCPFourierNoGo_SimonStep3", "via": ["statement"]}
+{"parent": "DCPFourierNoGo.claim_4_4", "child": "DCPFourierNoGo_SimonStep3", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKReal.kappa_bijective", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_RealisesUnitPow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKReal.kappa_bijective", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExistsIterateDerivative", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKReal.kappa_bijective", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation", "via": ["solution", "statement"]}
@@ -64562,7 +64562,7 @@
 {"parent": "GlobalTheory.ArrowLiftAut.isQuot_of_is", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_NegativeThetaLevelSecond", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArrowLiftAut.isQuot_of_is", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RangeSndRel", "via": ["solution", "statement"]}
 {"parent": "id_law_vague_toolkit_away0", "child": "LeanLevy_Levy_InfiniteDivisible", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.lemma_A_1", "child": "DaviesMFHeis_Rep", "via": ["statement"]}
+{"parent": "DaviesMFHeis.lemma_A_1", "child": "DaviesMFHeis_Rep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RatioBase.countable_off", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_BaseOneSide_PsiSide", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RatioBase.countable_off", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalDensityRatioFormula", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch10.LampertiRepair.actual_branching_restricted_laplace_right_derivative", "child": "Kyprianou_Ch10_Core01", "via": ["solution", "statement"]}
@@ -82141,7 +82141,7 @@
 {"parent": "PositivityTheory.ThKW.AutEtaA.ev_rI", "child": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_AutEtaC", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.AutEtaA.ev_rI", "child": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_AutEtaB", "via": ["solution", "statement"]}
 {"parent": "P10A_PairwiseIntersectionCertificate", "child": "P10A_PairwiseIntersectionModel", "via": ["solution", "statement"]}
-{"parent": "QCEquivAnd.example_3_6", "child": "QCEquivAnd_Gates", "via": ["statement"]}
+{"parent": "QCEquivAnd.example_3_6", "child": "QCEquivAnd_Gates", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.Eta.key", "child": "Formalism.G0.TopsConditionalProbabilityWindows.key", "via": ["statement"]}
 {"parent": "PositivityTheory.ThKW.Eta.key", "child": "Formalism.FrobeniusOrbits.ThickOrbit.key", "via": ["statement"]}
 {"parent": "PositivityTheory.ThKW.Eta.key", "child": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_MemSEOfFin", "via": ["solution", "statement"]}

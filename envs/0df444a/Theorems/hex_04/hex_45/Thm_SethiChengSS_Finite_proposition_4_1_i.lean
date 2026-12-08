@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_45.Thm_SethiChengSS_Finite_proposition_4_1_i
 -- name    : SethiChengSS.Finite.proposition_4_1_i
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:26:34.57098+00:00
 -- url     : https://prove2.me/theorems/0445d6d0-4a0b-4f1e-8fc5-1144b8ed568b

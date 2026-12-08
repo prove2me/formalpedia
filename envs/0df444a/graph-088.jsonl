@@ -89965,7 +89965,7 @@
 {"parent": "RMT.matrixBernstein_trace_exp_abs_le_ae_of_summands_isHermitian_norm_bound", "child": "SLT_RMT_MatBern", "via": ["solution", "statement"]}
 {"parent": "RMT.matrixBernstein_trace_exp_abs_le_ae_of_summands_isHermitian_norm_bound", "child": "SLT_RMT_Lieb", "via": ["solution", "statement"]}
 {"parent": "RSGPaper.QuarticNumericSteps.channelPlan_poly", "child": "rsg_quartic_runtime_07", "via": ["solution", "statement"]}
-{"parent": "LoeffenRenaud2010.theorem11", "child": "LoeffenRenaud2010_Model", "via": ["statement"]}
+{"parent": "LoeffenRenaud2010.theorem11", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "NRR_PrimePolyhedron_FoxNeuwirth_RouteBCanonicalCoordinateSplit", "child": "NRR_PrimePolyhedron_FoxNeuwirth_RouteBSelectedVectorBlock", "via": ["statement"]}
 {"parent": "NRR_PrimePolyhedron_FoxNeuwirth_RouteBCanonicalCoordinateSplit", "child": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ExplicitAffineRelativeCollar.RouteB.MixedFaceCase.vectorParameter_injective", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.bridge_inv_mul", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_SpectralGap_GapBigLap", "via": ["solution", "statement"]}
@@ -95590,7 +95590,7 @@
 {"parent": "CompanionTheory.RgFd.nd_Jm", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_KSchur", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.RgFd.nd_Jm", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_IntMuCD", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.RgFd.nd_Jm", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_RhoNSubNab", "via": ["solution", "statement"]}
-{"parent": "LoeffenRenaud2010.lemma32", "child": "LoeffenRenaud2010_Model", "via": ["statement"]}
+{"parent": "LoeffenRenaud2010.lemma32", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "RSGPaper.QuarticNumericCompile.build_poly", "child": "rsg_quartic_runtime_07", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.occB_pieri", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_HidaSetting", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.occB_pieri", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_ExistsKEquivariantMap", "via": ["solution", "statement"]}

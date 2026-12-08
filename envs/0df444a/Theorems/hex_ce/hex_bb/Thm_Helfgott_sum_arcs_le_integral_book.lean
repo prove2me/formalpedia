@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_bb.Thm_Helfgott_sum_arcs_le_integral_book
 -- name    : Helfgott.sum_arcs_le_integral_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T10:03:57.87581+00:00
 -- url     : https://prove2.me/theorems/cebb46e6-923f-5ddb-b571-d5d6712cf27a

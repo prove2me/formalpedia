@@ -718,7 +718,7 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.Kdil.kerFT_norm", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_DilationDecomposition_LocTop", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Kdil.kerFT_norm", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_DBoundB", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch10.Grey.actual_cumulant_derivative_from_size_bias", "child": "Kyprianou_Ch10_Core01", "via": ["solution", "statement"]}
-{"parent": "LocalDecodersFT.lemma_4_4", "child": "LocalDecodersFT_RepetitionCA", "via": ["statement"]}
+{"parent": "LocalDecodersFT.lemma_4_4", "child": "LocalDecodersFT_RepetitionCA", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KK.mZ_add_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKkfinTDer", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KK.mZ_add_k", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_KFiniteVectors_CharacterQuadraticDerivativeZero", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KK.mZ_add_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab", "via": ["solution", "statement"]}
@@ -3369,8 +3369,8 @@
 {"parent": "GlobalTheory.CompanionTheory.WeilSplit.Uni.split_weil_whittaker_unipotent_equivariant", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormUnitPair", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WeilSplit.Uni.split_weil_whittaker_unipotent_equivariant", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitWeilWhittakerLeftUnipotent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WeilSplit.Uni.split_weil_whittaker_unipotent_equivariant", "child": "GroundTheory_LocalFields_QuadraticAbelian_WeilRepQuadratic", "via": ["solution", "statement"]}
-{"parent": "Helfgott.prop_12_2_4_book", "child": "Helfgott_BookConstants", "via": ["statement"]}
-{"parent": "Helfgott.prop_12_2_4_book", "child": "Helfgott_LargeSieveWeights", "via": ["statement"]}
+{"parent": "Helfgott.prop_12_2_4_book", "child": "Helfgott_BookConstants", "via": ["solution", "statement"]}
+{"parent": "Helfgott.prop_12_2_4_book", "child": "Helfgott_LargeSieveWeights", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_Coef_Test_localDual_e4487a647a56", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_Coef_Test_localDual_e4487a647a56", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_CharEqOneOfNear", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_Coef_Test_localDual_e4487a647a56", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_AdelicAnnihilatorBoxProduct", "via": ["solution", "statement"]}

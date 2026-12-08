@@ -22447,7 +22447,7 @@
 {"parent": "PositivityTheory.Member.ZakTransform.map_smul_piW", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNatMulIntegralOfIsCompact", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Member.ZakTransform.map_smul_piW", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilObjectsInhabited", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IwEmb.continuous_blk", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.IwEmb.continuous_blk", "child": "GlobalTheory.RealWeil.continuous_blk", "via": ["statement"]}
+{"parent": "GlobalTheory.IwEmb.continuous_blk", "child": "GlobalTheory.RealWeil.continuous_blk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IwEmb.continuous_blk", "child": "Formalism.DivisionValues.W5.blk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IwEmb.continuous_blk", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviEmbeddingExistsDoublingConfiguration", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IwEmb.continuous_blk", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}

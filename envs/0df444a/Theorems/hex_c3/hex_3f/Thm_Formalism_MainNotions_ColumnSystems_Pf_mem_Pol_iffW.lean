@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_3f.Thm_Formalism_MainNotions_ColumnSystems_Pf_mem_Pol_iffW
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.mem_Pol_iffW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:43:28.328851+00:00
 -- url     : https://prove2.me/theorems/c33f742f-4c61-5cac-ba2a-d447d5fb8e58

@@ -36632,12 +36632,12 @@
 {"parent": "PhysReaudit.Supplement.theorem_6", "child": "PhysReaudit_lawQ", "via": ["statement"]}
 {"parent": "PhysReaudit.Supplement.theorem_6", "child": "PhysReaudit_mu", "via": ["statement"]}
 {"parent": "PhysReaudit.Supplement.theorem_6", "child": "PhysReaudit_run", "via": ["statement"]}
-{"parent": "PhysReaudit.change_of_measure", "child": "LimitedPriceChanges_LowerBound_KL", "via": ["statement"]}
-{"parent": "PhysReaudit.change_of_measure", "child": "PhysReaudit_Delta", "via": ["statement"]}
-{"parent": "PhysReaudit.change_of_measure", "child": "PhysReaudit_Rule", "via": ["statement"]}
-{"parent": "PhysReaudit.change_of_measure", "child": "PhysReaudit_lawQ", "via": ["statement"]}
-{"parent": "PhysReaudit.change_of_measure", "child": "PhysReaudit_mu", "via": ["statement"]}
-{"parent": "PhysReaudit.change_of_measure", "child": "PhysReaudit_run", "via": ["statement"]}
+{"parent": "PhysReaudit.change_of_measure", "child": "LimitedPriceChanges_LowerBound_KL", "via": ["solution", "statement"]}
+{"parent": "PhysReaudit.change_of_measure", "child": "PhysReaudit_Delta", "via": ["solution", "statement"]}
+{"parent": "PhysReaudit.change_of_measure", "child": "PhysReaudit_Rule", "via": ["solution", "statement"]}
+{"parent": "PhysReaudit.change_of_measure", "child": "PhysReaudit_lawQ", "via": ["solution", "statement"]}
+{"parent": "PhysReaudit.change_of_measure", "child": "PhysReaudit_mu", "via": ["solution", "statement"]}
+{"parent": "PhysReaudit.change_of_measure", "child": "PhysReaudit_run", "via": ["solution", "statement"]}
 {"parent": "PhysReaudit.expected_tau_finite", "child": "PhysReaudit_Delta", "via": ["solution", "statement"]}
 {"parent": "PhysReaudit.expected_tau_finite", "child": "PhysReaudit_lawQ", "via": ["solution", "statement"]}
 {"parent": "PhysReaudit.expected_tau_finite", "child": "PhysReaudit_sprtS", "via": ["solution", "statement"]}
@@ -36679,17 +36679,17 @@
 {"parent": "PhysReaudit.sprt_validity", "child": "PhysReaudit_run", "via": ["solution", "statement"]}
 {"parent": "PhysReaudit.sprt_validity", "child": "PhysReaudit_sprtRule", "via": ["solution", "statement"]}
 {"parent": "PhysReaudit.sprt_validity", "child": "PhysReaudit_sprtS", "via": ["solution", "statement"]}
-{"parent": "PhysReaudit.theorem_4", "child": "LimitedPriceChanges_LowerBound_KL", "via": ["statement"]}
-{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_Delta", "via": ["statement"]}
-{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_IsSound", "via": ["statement"]}
-{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_Rule", "via": ["statement"]}
-{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_V", "via": ["statement"]}
-{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_fullTraversalRule", "via": ["statement"]}
-{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_lawQ", "via": ["statement"]}
-{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_mu", "via": ["statement"]}
-{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_run", "via": ["statement"]}
-{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_sprtRule", "via": ["statement"]}
-{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_sprtS", "via": ["statement"]}
+{"parent": "PhysReaudit.theorem_4", "child": "LimitedPriceChanges_LowerBound_KL", "via": ["solution", "statement"]}
+{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_Delta", "via": ["solution", "statement"]}
+{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_IsSound", "via": ["solution", "statement"]}
+{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_Rule", "via": ["solution", "statement"]}
+{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_V", "via": ["solution", "statement"]}
+{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_fullTraversalRule", "via": ["solution", "statement"]}
+{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_lawQ", "via": ["solution", "statement"]}
+{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_mu", "via": ["solution", "statement"]}
+{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_run", "via": ["solution", "statement"]}
+{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_sprtRule", "via": ["solution", "statement"]}
+{"parent": "PhysReaudit.theorem_4", "child": "PhysReaudit_sprtS", "via": ["solution", "statement"]}
 {"parent": "PhysReaudit_IsSound", "child": "PhysReaudit_Delta", "via": ["statement"]}
 {"parent": "PhysReaudit_IsSound", "child": "PhysReaudit_Rule", "via": ["statement"]}
 {"parent": "PhysReaudit_IsSound", "child": "PhysReaudit_lawQ", "via": ["statement"]}

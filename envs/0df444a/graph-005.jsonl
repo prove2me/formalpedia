@@ -67862,8 +67862,8 @@
 {"parent": "DeletionCodeRates.Levenshtein.eq_31_32", "child": "DeletionCodeRates_Levenshtein_DiagonalEval", "via": ["statement"]}
 {"parent": "DeletionCodeRates.Levenshtein.eq_31_32", "child": "DeletionCodeRates_Levenshtein_RateFunctions", "via": ["statement"]}
 {"parent": "DeletionCodeRates.Levenshtein.eq_31_32", "child": "DeletionCodeRates_Levenshtein_Witness", "via": ["statement"]}
-{"parent": "DeletionCodeRates.Levenshtein.eq_33", "child": "DeletionCodeRates_Levenshtein_RateFunctions", "via": ["statement"]}
-{"parent": "DeletionCodeRates.Levenshtein.eq_33", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
+{"parent": "DeletionCodeRates.Levenshtein.eq_33", "child": "DeletionCodeRates_Levenshtein_RateFunctions", "via": ["solution", "statement"]}
+{"parent": "DeletionCodeRates.Levenshtein.eq_33", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
 {"parent": "DeletionCodeRates.Levenshtein.lemma_11", "child": "DeletionCodeRates_Levenshtein_RunEnsemble", "via": ["statement"]}
 {"parent": "DeletionCodeRates.Levenshtein.lemma_11", "child": "DeletionCodeRates_Levenshtein_Witness", "via": ["statement"]}
 {"parent": "DeletionCodeRates.Levenshtein.lemma_12", "child": "DeletionCodeRates_Levenshtein_GenFun", "via": ["statement"]}
