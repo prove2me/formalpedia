@@ -31801,25 +31801,6 @@
 {"parent": "GlobalTheory.CartanInertPf.mem_localization_iff_of_isUnimodular", "child": "Formalism.HC.Frame.iota_iotaInv", "via": ["solution"]}
 {"parent": "GlobalTheory.CartanInertPf.mem_localization_iff_of_isUnimodular", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_f_95382bea84da", "via": ["solution"]}
 {"parent": "GlobalTheory.CartanInertPf.mem_localization_iff_of_isUnimodular", "child": "Formalism.MainNotions.S.Loc.Pt.cast_blocks", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.result_10_6_v2", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.Round21.result_10_2_v2", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.Round6.child_certtheorem10_1_conservative", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.Draft.result_10_8_v3", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.result_10_10_v2", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou_Ch10_Round19", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.Draft.exercise_10_1", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.result_10_7_v3", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou_Ch10_Round18Align", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.Draft.exercise_10_2_repaired_v2", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.result_10_12_v3", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.Draft.exercise_10_3", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.Round21.result_10_13_v3", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.result_10_11_v2", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou_Ch10_Round15Align", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.result_10_9_v2", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.Draft.result_10_3", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.Round21.result_10_14_v3", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou.Ch10.Draft.result_10_5", "via": ["solution"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_ThTw_block_mul__555796cb0573", "child": "Reformulated.AutPerF.awayMap_algebraMap", "via": ["solution"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_ThTw_block_mul__555796cb0573", "child": "GlobalTheory.MixModel.adj_smul", "via": ["solution"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_ThTw_block_mul__555796cb0573", "child": "GlobalTheory.CuspRep.CGu.equivChar_symm_val", "via": ["solution"]}
@@ -65917,7 +65898,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4825", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "LoeffenRenaud2010.Bridges.actual_zero_cap_ruin_clock_limit", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4067", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Prove2MeUpperLowerLurothInterval.exact_interval", "child": "Prove2MeUpperLowerLurothInterval", "via": ["statement"]}
+{"parent": "Prove2MeUpperLowerLurothInterval.exact_interval", "child": "Prove2MeUpperLowerLurothInterval", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Filling.norm_sq_middle_part_eq", "child": "GRHLeanT366", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Filling.norm_sq_middle_part_eq", "child": "GRHLeanT219", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Filling.norm_sq_middle_part_eq", "child": "GRHLeanT339", "via": ["solution", "statement"]}

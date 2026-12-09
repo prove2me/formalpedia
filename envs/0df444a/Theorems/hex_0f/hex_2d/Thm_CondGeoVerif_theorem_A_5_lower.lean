@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2d.Thm_CondGeoVerif_theorem_A_5_lower
 -- name    : CondGeoVerif.theorem_A_5_lower
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T07:41:10.023679+00:00
 -- url     : https://prove2.me/theorems/0f2d451f-3080-48a4-ad5a-8fc269f48193

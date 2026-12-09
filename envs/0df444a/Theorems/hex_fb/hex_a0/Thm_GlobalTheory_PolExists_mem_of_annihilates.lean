@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a0.Thm_GlobalTheory_PolExists_mem_of_annihilates
 -- name    : GlobalTheory.PolExists.mem_of_annihilates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:11:51.880074+00:00
 -- url     : https://prove2.me/theorems/fba0027a-4738-506b-883c-cbbcfef3482b

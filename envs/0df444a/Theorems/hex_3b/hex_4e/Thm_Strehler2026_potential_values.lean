@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_4e.Thm_Strehler2026_potential_values
 -- name    : Strehler2026.potential_values
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:39:04.274065+00:00
 -- url     : https://prove2.me/theorems/3b4e8219-6c09-5a83-ba63-73ce09ee4ecb

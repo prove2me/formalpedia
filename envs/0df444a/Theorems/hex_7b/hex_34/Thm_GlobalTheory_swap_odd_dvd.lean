@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_34.Thm_GlobalTheory_swap_odd_dvd
 -- name    : GlobalTheory.swap_odd_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:52:42.530539+00:00
 -- url     : https://prove2.me/theorems/7b344ede-02ca-533f-965a-2e8b9a8ee9b8

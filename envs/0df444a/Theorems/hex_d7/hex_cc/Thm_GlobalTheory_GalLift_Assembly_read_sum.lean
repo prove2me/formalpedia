@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_cc.Thm_GlobalTheory_GalLift_Assembly_read_sum
 -- name    : GlobalTheory.GalLift.Assembly.read_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:14:19.152514+00:00
 -- url     : https://prove2.me/theorems/d7cc25bf-314c-542e-bd6c-f71177e04e43

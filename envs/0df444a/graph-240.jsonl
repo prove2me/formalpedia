@@ -18333,10 +18333,10 @@
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Untw.trace_eq", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BaseChangeSpehOfDiscreteSeries", "via": ["statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Untw.trace_eq", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Untw.trace_eq", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPoly.sum", "via": ["statement"]}
-{"parent": "HKOT23.FiniteDecoder.rounded_batch_power_arithmetic_trace", "child": "HKOT23.FiniteDecoder.power_and_max_score_arithmetic_trace", "via": ["statement"]}
-{"parent": "HKOT23.FiniteDecoder.rounded_batch_power_arithmetic_trace", "child": "Section5Verified_Section5IntegerMatrixBounds", "via": ["statement"]}
-{"parent": "HKOT23.FiniteDecoder.rounded_batch_power_arithmetic_trace", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
-{"parent": "HKOT23.FiniteDecoder.rounded_batch_power_arithmetic_trace", "child": "Section5Verified_HermiteArithmetic", "via": ["statement"]}
+{"parent": "HKOT23.FiniteDecoder.rounded_batch_power_arithmetic_trace", "child": "HKOT23.FiniteDecoder.power_and_max_score_arithmetic_trace", "via": ["solution", "statement"]}
+{"parent": "HKOT23.FiniteDecoder.rounded_batch_power_arithmetic_trace", "child": "Section5Verified_Section5IntegerMatrixBounds", "via": ["solution", "statement"]}
+{"parent": "HKOT23.FiniteDecoder.rounded_batch_power_arithmetic_trace", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
+{"parent": "HKOT23.FiniteDecoder.rounded_batch_power_arithmetic_trace", "child": "Section5Verified_HermiteArithmetic", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4404", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k4414", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3757", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -20783,7 +20783,7 @@
 {"parent": "Renaud2019.Parisian.Bridges.reflectedPrefixComparison", "child": "Renaud2019_Parisian_Model", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.reflectedPrefixComparison", "child": "AvramDividend.Classical.riskProcess_barrier_before_firstUpcrossing_eq_raw", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.reflectedPrefixComparison", "child": "AvramDividend.Classical.firstUpcrossing_prethreshold_le", "via": ["solution", "statement"]}
-{"parent": "HKOT23.FiniteDecoder.constant_word_prelude", "child": "Section5Verified_HermiteArithmetic", "via": ["statement"]}
+{"parent": "HKOT23.FiniteDecoder.constant_word_prelude", "child": "Section5Verified_HermiteArithmetic", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.secondScaleBasic", "child": "Renaud2019_Parisian_Model", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.secondScaleBasic", "child": "Noba2018.Periodic.Bridges.tiltedScaleTail", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.secondScaleBasic", "child": "Noba2018.Periodic.Bridges.tiltedScaleDerivative", "via": ["solution", "statement"]}
@@ -21154,7 +21154,7 @@
 {"parent": "PositivityTheory.jumpWindows.PSmo.val_eq_prod", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SphericalHeckeValuesSameParameters", "via": ["statement"]}
 {"parent": "PositivityTheory.jumpWindows.PSmo.val_eq_prod", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SatakeParametersOfTwist", "via": ["statement"]}
 {"parent": "PositivityTheory.jumpWindows.PSmo.val_eq_prod", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.Tri.prod", "via": ["statement"]}
-{"parent": "FMS1.maxRunningTime_cycleGraph", "child": "FMS1_MaxRunningTime", "via": ["statement"]}
+{"parent": "FMS1.maxRunningTime_cycleGraph", "child": "FMS1_MaxRunningTime", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4057", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "Section5Verified_Section5MixedQEXMeasurement", "via": ["statement"]}
 {"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "QuantumLTF_Membership_Supplement_padDensity", "via": ["statement"]}
@@ -22321,9 +22321,9 @@
 {"parent": "RamanujanLostNotebook.PartI.lemma_1_4_1_p02", "child": "RamanujanLostNotebook_PartI_shared_ramanujanTheta", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4382", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k4669", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Helfgott.cor_7_1_3_q_one_book", "child": "Helfgott_etaU", "via": ["statement"]}
-{"parent": "Helfgott.cor_7_1_3_q_one_book", "child": "Helfgott_ArcCounting", "via": ["statement"]}
-{"parent": "Helfgott.cor_7_1_3_q_one_book", "child": "Helfgott_Schar", "via": ["statement"]}
+{"parent": "Helfgott.cor_7_1_3_q_one_book", "child": "Helfgott_etaU", "via": ["solution", "statement"]}
+{"parent": "Helfgott.cor_7_1_3_q_one_book", "child": "Helfgott_ArcCounting", "via": ["solution", "statement"]}
+{"parent": "Helfgott.cor_7_1_3_q_one_book", "child": "Helfgott_Schar", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacDatum.vacDatum_exists", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["statement"]}
 {"parent": "GlobalTheory.VacDatum.vacDatum_exists", "child": "GlobalTheory.LocalQuad.HermClass.Congr.submatrix", "via": ["statement"]}
 {"parent": "GlobalTheory.VacDatum.vacDatum_exists", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
@@ -27546,7 +27546,7 @@
 {"parent": "Renaud2019.Parisian.Bridges.killedGeneratorZeroBV", "child": "AvramDividend.Classical.levy_exponential_generatorIntegrable_of_moment", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.killedGeneratorZeroBV", "child": "AvramDividend.Classical.generator_exp_eq_psi", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4268", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.orientation_input_subregisters", "child": "Section5Verified_Section5OrientationLayout", "via": ["statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.orientation_input_subregisters", "child": "Section5Verified_Section5OrientationLayout", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.jumpWindows.PSmo.sameSat_twist", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterUnramifiedAeAndExistsLevel", "via": ["statement"]}
 {"parent": "PositivityTheory.jumpWindows.PSmo.sameSat_twist", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_SmoothVectorEstimates_WhittakerVanishingImpliesZero", "via": ["statement"]}
 {"parent": "PositivityTheory.jumpWindows.PSmo.sameSat_twist", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalEqTwistNormalised", "via": ["statement"]}
@@ -27735,8 +27735,8 @@
 {"parent": "GlobalTheory.CompanionTheory.CTFin.MonicCofin.cofin_of_algHom", "child": "GroundTheory_IdeleRoots_ConstantFrames_GaugeExistence_QdetSub", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CTFin.MonicCofin.cofin_of_algHom", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CofiniteOfCapelliMonic", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CTFin.MonicCofin.cofin_of_algHom", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "HKOT23.FiniteDecoder.offset_word_columns", "child": "Section5Verified_Section5IntegerSpectralBridge", "via": ["statement"]}
-{"parent": "HKOT23.FiniteDecoder.offset_word_columns", "child": "Section5Verified_HermiteArithmetic", "via": ["statement"]}
+{"parent": "HKOT23.FiniteDecoder.offset_word_columns", "child": "Section5Verified_Section5IntegerSpectralBridge", "via": ["solution", "statement"]}
+{"parent": "HKOT23.FiniteDecoder.offset_word_columns", "child": "Section5Verified_HermiteArithmetic", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3982", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4377", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3458", "child": "GoldbachSieve", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c6.Thm_Cycbp_stepA
 -- name    : Cycbp.stepA
--- status  : Open
+-- status  : Proved
 -- author  : @Alejandro Lizardi
 -- created : 2026-12-09T06:58:44.5073+00:00
 -- url     : https://prove2.me/theorems/22c6554f-41f6-5159-91e2-ab5959833257

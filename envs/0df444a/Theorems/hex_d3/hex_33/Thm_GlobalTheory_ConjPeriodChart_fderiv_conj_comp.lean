@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_33.Thm_GlobalTheory_ConjPeriodChart_fderiv_conj_comp
 -- name    : GlobalTheory.ConjPeriodChart.fderiv_conj_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:27:49.920775+00:00
 -- url     : https://prove2.me/theorems/d3334f8f-f681-5a8e-9742-4b1d94e7aa23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_bf.Thm_QuantumLTF_Membership_Supplement_orientation_input_subregisters
 -- name    : QuantumLTF.Membership.Supplement.orientation_input_subregisters
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-09T01:27:40.508421+00:00
 -- url     : https://prove2.me/theorems/fabfabc8-d789-5d78-8de8-49ba79c2f99f

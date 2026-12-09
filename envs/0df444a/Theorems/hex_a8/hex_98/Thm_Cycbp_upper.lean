@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_98.Thm_Cycbp_upper
 -- name    : Cycbp.upper
--- status  : Open
+-- status  : Proved
 -- author  : @Alejandro Lizardi
 -- created : 2026-12-09T05:35:14.815544+00:00
 -- url     : https://prove2.me/theorems/a898c9e2-6169-5843-a3a5-d2c4f95377ed

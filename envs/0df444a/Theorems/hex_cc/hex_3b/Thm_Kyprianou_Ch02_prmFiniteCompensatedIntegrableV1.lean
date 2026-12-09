@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_3b.Thm_Kyprianou_Ch02_prmFiniteCompensatedIntegrableV1
 -- name    : Kyprianou.Ch02.prmFiniteCompensatedIntegrableV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T19:25:16.467287+00:00
 -- url     : https://prove2.me/theorems/cc3b3210-f5c1-439b-a975-aad401dddf58

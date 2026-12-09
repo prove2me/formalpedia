@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_8f.Thm_ConjDurParseval_zeta_sum_orthogonality
 -- name    : ConjDurParseval.zeta_sum_orthogonality
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-09T07:07:40.758184+00:00
 -- url     : https://prove2.me/theorems/e58f1bb1-10dc-5622-a072-8758610dfbfa

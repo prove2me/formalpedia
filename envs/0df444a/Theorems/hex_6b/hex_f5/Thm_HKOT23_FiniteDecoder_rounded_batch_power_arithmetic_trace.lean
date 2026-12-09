@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f5.Thm_HKOT23_FiniteDecoder_rounded_batch_power_arithmetic_trace
 -- name    : HKOT23.FiniteDecoder.rounded_batch_power_arithmetic_trace
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-09T01:28:17.988504+00:00
 -- url     : https://prove2.me/theorems/6bf5a72b-2db7-5871-aa3c-7a2e893f85ba

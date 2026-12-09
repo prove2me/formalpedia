@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_bf.Thm_CondGeoVerif_lemma_A_4
 -- name    : CondGeoVerif.lemma_A_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T07:31:50.839198+00:00
 -- url     : https://prove2.me/theorems/c8bfaa4e-349b-4e92-ab72-6dc62afff80c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_d8.Thm_ConjDurParseval_dft_zero
 -- name    : ConjDurParseval.dft_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-09T07:07:51.576143+00:00
 -- url     : https://prove2.me/theorems/64d8678e-b762-50c7-9a4b-3ad8cc14515b

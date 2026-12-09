@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_92.Thm_FMS1_maxRunningTime_cycleGraph_odd5
 -- name    : FMS1.maxRunningTime_cycleGraph_odd5
--- status  : Open
+-- status  : Proved
 -- author  : @Alejandro Lizardi
 -- created : 2026-12-09T05:39:04.017305+00:00
 -- url     : https://prove2.me/theorems/cd92cfe1-ce98-5d80-b845-89d54aa13b93

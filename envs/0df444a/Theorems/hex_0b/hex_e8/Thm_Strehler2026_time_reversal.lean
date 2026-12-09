@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e8.Thm_Strehler2026_time_reversal
 -- name    : Strehler2026.time_reversal
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:41:07.243738+00:00
 -- url     : https://prove2.me/theorems/0be8f601-a144-5163-a78e-335b5eca9a4b

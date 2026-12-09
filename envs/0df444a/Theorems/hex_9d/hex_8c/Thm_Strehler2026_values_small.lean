@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8c.Thm_Strehler2026_values_small
 -- name    : Strehler2026.values_small
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:41:28.751775+00:00
 -- url     : https://prove2.me/theorems/9d8c999e-01b7-5c70-8ce8-df157cf07f85

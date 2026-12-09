@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_28.Thm_Strehler2026_lower_bound_a
 -- name    : Strehler2026.lower_bound_a
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:40:18.82775+00:00
 -- url     : https://prove2.me/theorems/8228d1be-e433-5672-a7c6-61a983266318

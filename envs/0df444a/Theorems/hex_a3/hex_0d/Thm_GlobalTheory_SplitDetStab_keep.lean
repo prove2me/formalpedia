@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_0d.Thm_GlobalTheory_SplitDetStab_keep
 -- name    : GlobalTheory.SplitDetStab.keep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:40:12.17752+00:00
 -- url     : https://prove2.me/theorems/a30d5ec0-72b3-5da5-a1d3-ef810e6f5b9e

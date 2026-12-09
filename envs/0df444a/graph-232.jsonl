@@ -81754,12 +81754,12 @@
 {"parent": "GlobalTheory.ResLineLevi.initCols_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemFrameStabOfParFlag", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ResLineLevi.initCols_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LocallyCompactSpaceAxis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ResLineLevi.initCols_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviDecompositionGradedIsotropicFlag", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3", "child": "Kyprianou_Ch10_Round21_TiltedFamily", "via": ["statement"]}
-{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3", "child": "Kyprianou_Ch10_Core03", "via": ["statement"]}
-{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3", "child": "Kyprianou.Ch10.LampertiRepair.canonical_lemma_10_13_with_immigration_triplet", "via": ["statement"]}
-{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3", "child": "Kyprianou.Ch10.Grey.size_biased_immigration_triplet", "via": ["statement"]}
-{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3", "child": "Kyprianou.Ch10.Grey.size_biased_immigration_equals_derivative_gap", "via": ["statement"]}
-{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3", "child": "Kyprianou.Ch10.Grey.population_conditioned_laplace_on_history", "via": ["statement"]}
+{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3", "child": "Kyprianou_Ch10_Round21_TiltedFamily", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3", "child": "Kyprianou_Ch10_Core03", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3", "child": "Kyprianou.Ch10.LampertiRepair.canonical_lemma_10_13_with_immigration_triplet", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3", "child": "Kyprianou.Ch10.Grey.size_biased_immigration_triplet", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3", "child": "Kyprianou.Ch10.Grey.size_biased_immigration_equals_derivative_gap", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3", "child": "Kyprianou.Ch10.Grey.population_conditioned_laplace_on_history", "via": ["solution", "statement"]}
 {"parent": "Prove2MeSimmonsWeissHausdorff.mobius_extension", "child": "Prove2MeSimmonsWeissHausdorff", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNonzeroCuspSectionLargeEvenScalarWeightStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HtValOnSubset", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNonzeroCuspSectionLargeEvenScalarWeightStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNonzeroCuspSectionLargeEvenScalarWeight", "via": ["statement"]}

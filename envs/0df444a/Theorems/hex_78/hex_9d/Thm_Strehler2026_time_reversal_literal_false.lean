@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9d.Thm_Strehler2026_time_reversal_literal_false
 -- name    : Strehler2026.time_reversal_literal_false
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:41:17.719108+00:00
 -- url     : https://prove2.me/theorems/789dc4e4-ca9f-5ad7-9322-d6deba2c7b67

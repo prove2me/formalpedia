@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_51.Thm_Strehler2026_defect_ge_events
 -- name    : Strehler2026.defect_ge_events
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:39:37.544092+00:00
 -- url     : https://prove2.me/theorems/81514787-9f38-59e8-ab63-525f4eda3cd1

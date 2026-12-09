@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_2e.Thm_GlobalTheory_PolAdjoint_exists_wedge
 -- name    : GlobalTheory.PolAdjoint.exists_wedge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:36:13.068613+00:00
 -- url     : https://prove2.me/theorems/f82e183d-3e9e-5651-9a43-819416bd7678

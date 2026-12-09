@@ -57292,7 +57292,6 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenIntertwinerLocalFactor", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenIntertwinerLocalFactor", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianTensorSkewHermitianLatticeOpenCompact", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenIntertwinerLocalFactor", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsotropicOrbitOrthogonalAtPlaceStatement", "via": ["statement"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v7", "child": "Kyprianou_Ch10_Round24", "via": ["solution", "statement"]}
 {"parent": "QMACollapse.lemma_5_3", "child": "QMACollapse_Claw", "via": ["statement"]}
 {"parent": "CorrelatorStnCerts.table2_effmass_bounds_certified", "child": "CorrelatorStnCerts_8FSAPJ", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.ColOpen.hcSeq_zero", "child": "Formalism_LogVandermondeBounds_LogVandermondeProofs_LogRatioLowerBoundOfLogVandermondeGap", "via": ["solution", "statement"]}
@@ -62486,7 +62485,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3332", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "MadhokDiscord.discord_eq_zero_iff", "child": "MadhokDiscord_Basic", "via": ["statement"]}
 {"parent": "TCS500.Atlas.TCS6510", "child": "TCS500_A_Streams", "via": ["statement"]}
-{"parent": "TCS500.Atlas.TCS6562", "child": "TCS500_A_Automata", "via": ["statement"]}
+{"parent": "TCS500.Atlas.TCS6562", "child": "TCS500_A_Automata", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3099", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3709", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "CatalyticLorenzRE.lemma_14", "child": "CatalyticLorenzRE_Pairs", "via": ["statement"]}

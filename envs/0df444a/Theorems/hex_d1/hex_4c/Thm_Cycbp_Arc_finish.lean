@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4c.Thm_Cycbp_Arc_finish
 -- name    : Cycbp.Arc_finish
--- status  : Open
+-- status  : Proved
 -- author  : @Alejandro Lizardi
 -- created : 2026-12-09T06:59:32.117099+00:00
 -- url     : https://prove2.me/theorems/d14ccbd8-60d6-5e4f-a973-56c9fed6cd20

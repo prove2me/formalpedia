@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_97.Thm_GlobalTheory_T_X_sub_X_dvd_of_rename_swap_eq_neg
 -- name    : GlobalTheory.T.X_sub_X_dvd_of_rename_swap_eq_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:29:59.890513+00:00
 -- url     : https://prove2.me/theorems/e59717cb-68ef-59e5-9add-a806e66291d0

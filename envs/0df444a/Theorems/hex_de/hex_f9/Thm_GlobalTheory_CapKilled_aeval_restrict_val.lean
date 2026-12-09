@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f9.Thm_GlobalTheory_CapKilled_aeval_restrict_val
 -- name    : GlobalTheory.CapKilled.aeval_restrict_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:20:05.998898+00:00
 -- url     : https://prove2.me/theorems/def90a7c-34a9-5dc4-8b77-23a7f0c3430d

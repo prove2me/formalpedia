@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f1.Thm_HKOT23_FiniteDecoder_offset_word_columns
 -- name    : HKOT23.FiniteDecoder.offset_word_columns
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-09T01:27:23.239008+00:00
 -- url     : https://prove2.me/theorems/cbf1c8c0-5664-5e76-a966-9a9bfc19da3d

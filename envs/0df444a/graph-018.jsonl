@@ -66214,8 +66214,8 @@
 {"parent": "Kyprianou.Ch02.prmFiniteRegionMarkedIntegralSquareIntegrableV1", "child": "Kyprianou.Ch02.prmMarkedIntegralMeasurableAmbientV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.prmFiniteRegionMarkedIntegralSquareIntegrableV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.prmFiniteRegionMarkedIntegralSquareIntegrableV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch02.prmFiniteRegionRawMarkedIntegralL1GivenFirstMomentV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.prmFiniteRegionRawMarkedIntegralL1GivenFirstMomentV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.prmFiniteRegionRawMarkedIntegralL1GivenFirstMomentV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.prmFiniteRegionRawMarkedIntegralL1GivenFirstMomentV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.prmFiniteRegionRawMarkedIntegralL2V1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.prmFiniteRegionRawMarkedIntegralL2V1", "child": "Kyprianou.Ch02.prmFiniteRegionMarkedIntegralSquareIntegrableV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.prmFiniteRegionRawMarkedIntegralL2V1", "child": "Kyprianou.Ch02.prmMarkedIntegralMeasurableAmbientV1", "via": ["solution"]}

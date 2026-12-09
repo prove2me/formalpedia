@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_9d.Thm_GlobalTheory_PolExists_exists_sum_wedge
 -- name    : GlobalTheory.PolExists.exists_sum_wedge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:12:06.005313+00:00
 -- url     : https://prove2.me/theorems/459d2ed2-5df7-56af-9c96-7c10de69bb0e

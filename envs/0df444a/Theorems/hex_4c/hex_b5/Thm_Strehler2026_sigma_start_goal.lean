@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b5.Thm_Strehler2026_sigma_start_goal
 -- name    : Strehler2026.sigma_start_goal
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:40:55.212716+00:00
 -- url     : https://prove2.me/theorems/4cb5fd43-180e-586c-92c0-b2e39d133679

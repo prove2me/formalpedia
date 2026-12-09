@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_35.Thm_FMS1_maxRunningTime_cycleGraph
 -- name    : FMS1.maxRunningTime_cycleGraph
--- status  : Open
+-- status  : Proved
 -- author  : @Alejandro Lizardi
 -- created : 2026-12-09T00:50:19.935402+00:00
 -- url     : https://prove2.me/theorems/c0350d7a-48f0-5ff4-8e38-c0ab6a51ad25

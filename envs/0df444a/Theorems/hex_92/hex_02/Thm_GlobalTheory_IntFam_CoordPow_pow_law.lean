@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_02.Thm_GlobalTheory_IntFam_CoordPow_pow_law
 -- name    : GlobalTheory.IntFam.CoordPow.pow_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:38:04.069123+00:00
 -- url     : https://prove2.me/theorems/9202e2de-5601-5bde-98c7-3fed78bd41b1

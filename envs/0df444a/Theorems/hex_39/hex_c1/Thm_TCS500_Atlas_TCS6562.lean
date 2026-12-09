@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_c1.Thm_TCS500_Atlas_TCS6562
 -- name    : TCS500.Atlas.TCS6562
--- status  : Open
+-- status  : Disproved
 -- author  : @vasek rozhon
 -- created : 2026-12-08T04:47:22.391321+00:00
 -- url     : https://prove2.me/theorems/39c151d2-7477-5be8-89e8-60e4f04d405c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_2a.Thm_Cycbp_A_inner
 -- name    : Cycbp.A_inner
--- status  : Open
+-- status  : Proved
 -- author  : @Alejandro Lizardi
 -- created : 2026-12-09T06:58:22.022775+00:00
 -- url     : https://prove2.me/theorems/7a2a7b6d-5062-5bc8-ad1d-3e479bc7a270

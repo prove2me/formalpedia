@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_96.Thm_Kyprianou_Ch02_prmFiniteRegionRawMarkedIntegralL1GivenFirstMomentV1
 -- name    : Kyprianou.Ch02.prmFiniteRegionRawMarkedIntegralL1GivenFirstMomentV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T19:44:05.181038+00:00
 -- url     : https://prove2.me/theorems/719614b9-ff6f-4721-baae-5a53b43d4423

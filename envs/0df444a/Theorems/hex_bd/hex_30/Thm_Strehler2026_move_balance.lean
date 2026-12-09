@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_30.Thm_Strehler2026_move_balance
 -- name    : Strehler2026.move_balance
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:39:14.948879+00:00
 -- url     : https://prove2.me/theorems/bd304057-14a7-5adb-b6af-b259a3c1561b

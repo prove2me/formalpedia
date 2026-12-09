@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_13.Thm_GlobalTheory_ResLine_exists_equiv_reps
 -- name    : GlobalTheory.ResLine.exists_equiv_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:08:13.273895+00:00
 -- url     : https://prove2.me/theorems/8a132d71-d284-52bb-b14a-827c915d9cb3

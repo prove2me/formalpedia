@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ec.Thm_Strehler2026_perfect_move
 -- name    : Strehler2026.perfect_move
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:40:42.999753+00:00
 -- url     : https://prove2.me/theorems/f1ece757-6531-57fb-b25c-e1416779e656

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_7f.Thm_Cycbp_orderk_le
 -- name    : Cycbp.orderk_le
--- status  : Open
+-- status  : Proved
 -- author  : @Alejandro Lizardi
 -- created : 2026-12-09T05:30:20.400904+00:00
 -- url     : https://prove2.me/theorems/0a7f6acf-b85e-5012-900d-c69e88f9c7a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e7.Thm_GlobalTheory_TorsConst_eq_zeroScale_of_pow_eq_one_of_affine_fieldAction
 -- name    : GlobalTheory.TorsConst.eq_zeroScale_of_pow_eq_one_of_affine_fieldAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:40:11.272478+00:00
 -- url     : https://prove2.me/theorems/48e792bb-0b5c-586a-a884-05b55ac345e3

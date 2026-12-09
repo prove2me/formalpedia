@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8a.Thm_HKOT23_FiniteSampler_two_level_givens_action
 -- name    : HKOT23.FiniteSampler.two_level_givens_action
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-09T01:27:15.909558+00:00
 -- url     : https://prove2.me/theorems/988a21b3-b271-5280-9481-bbcdac5567f2
