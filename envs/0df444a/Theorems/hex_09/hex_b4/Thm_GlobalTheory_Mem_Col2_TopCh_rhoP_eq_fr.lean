@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b4.Thm_GlobalTheory_Mem_Col2_TopCh_rhoP_eq_fr
 -- name    : GlobalTheory.Mem.Col2.TopCh.rhoP_eq_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:40:39.805485+00:00
 -- url     : https://prove2.me/theorems/09b4d7d5-d818-5176-8db8-f90bfb760116

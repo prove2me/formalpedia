@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_2f.Thm_P2M_GlobalTheory_GenBasis___inv_hom_dfe35b251552
 -- name    : P2M_GlobalTheory_GenBasis___inv_hom_dfe35b251552
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:21:42.783508+00:00
 -- url     : https://prove2.me/theorems/382f97ba-2f8c-512e-9bbd-aeeb2d57a427

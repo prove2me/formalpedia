@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_4e.Thm_PositivityTheory_PfSWUS_SwMatch_haarFam
 -- name    : PositivityTheory.PfSWUS.SwMatch.haarFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:52:25.513311+00:00
 -- url     : https://prove2.me/theorems/344e2957-1f53-54ed-bf79-cfee1625bb3b

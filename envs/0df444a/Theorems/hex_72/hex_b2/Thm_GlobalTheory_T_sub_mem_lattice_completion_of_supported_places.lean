@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b2.Thm_GlobalTheory_T_sub_mem_lattice_completion_of_supported_places
 -- name    : GlobalTheory.T.sub_mem_lattice_completion_of_supported_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:17:35.141074+00:00
 -- url     : https://prove2.me/theorems/72b24a75-fb49-58ef-b13c-dec9506e1ea8

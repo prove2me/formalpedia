@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_69.Thm_PositivityTheory_RSHS_LocalComponentGL_locCompGL_of_locComp
 -- name    : PositivityTheory.RSHS.LocalComponentGL.locCompGL_of_locComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:47:00.439495+00:00
 -- url     : https://prove2.me/theorems/b269839e-c703-51ab-ae83-530a28d22b84

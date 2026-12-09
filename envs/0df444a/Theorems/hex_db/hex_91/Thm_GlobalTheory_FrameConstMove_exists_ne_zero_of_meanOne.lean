@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_91.Thm_GlobalTheory_FrameConstMove_exists_ne_zero_of_meanOne
 -- name    : GlobalTheory.FrameConstMove.exists_ne_zero_of_meanOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:17:04.783084+00:00
 -- url     : https://prove2.me/theorems/db9188d5-de61-5c7a-b2bf-5b297dcedf65

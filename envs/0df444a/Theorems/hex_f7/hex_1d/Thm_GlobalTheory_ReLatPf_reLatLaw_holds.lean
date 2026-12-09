@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1d.Thm_GlobalTheory_ReLatPf_reLatLaw_holds
 -- name    : GlobalTheory.ReLatPf.reLatLaw_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:06:52.109345+00:00
 -- url     : https://prove2.me/theorems/f71d4539-e09d-5198-873c-3fa449dad28b

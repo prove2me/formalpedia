@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_33.Thm_GlobalTheory_ShFam_KeyRel_pow_mem_secZ
 -- name    : GlobalTheory.ShFam.KeyRel.pow_mem_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:45:30.143335+00:00
 -- url     : https://prove2.me/theorems/fd335924-76b3-5d15-be5e-09a43cc03861

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ef.Thm_GlobalTheory_T_exists_uniform_isotypic_average_real_centre
 -- name    : GlobalTheory.T.exists_uniform_isotypic_average_real_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:11:32.376029+00:00
 -- url     : https://prove2.me/theorems/a5ef7078-dac7-50ed-81f6-f4959139c023

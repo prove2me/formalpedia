@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_90.Thm_GlobalTheory_StairFrame_exists_frame
 -- name    : GlobalTheory.StairFrame.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:12:57.500659+00:00
 -- url     : https://prove2.me/theorems/8690862d-ffaf-5e91-9af9-7ffa9b6d072b

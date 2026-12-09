@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b0.Thm_Formalism_MainNotions_ColumnSystems_Pf_tgTop_surj
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.tgTop_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:30:48.392605+00:00
 -- url     : https://prove2.me/theorems/bfb03471-091a-5634-8e6b-ce7a71c315df

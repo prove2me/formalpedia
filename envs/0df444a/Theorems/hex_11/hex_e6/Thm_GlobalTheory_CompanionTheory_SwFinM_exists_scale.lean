@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e6.Thm_GlobalTheory_CompanionTheory_SwFinM_exists_scale
 -- name    : GlobalTheory.CompanionTheory.SwFinM.exists_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:05:35.579513+00:00
 -- url     : https://prove2.me/theorems/11e6b590-e035-5872-8f06-b46cf66dc4a1

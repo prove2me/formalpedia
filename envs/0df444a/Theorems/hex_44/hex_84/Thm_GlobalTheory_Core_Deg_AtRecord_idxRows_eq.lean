@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_84.Thm_GlobalTheory_Core_Deg_AtRecord_idxRows_eq
 -- name    : GlobalTheory.Core.Deg.AtRecord.idxRows_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:39:03.153751+00:00
 -- url     : https://prove2.me/theorems/4484549f-7c81-53da-b3b3-62a5ab5b80fb

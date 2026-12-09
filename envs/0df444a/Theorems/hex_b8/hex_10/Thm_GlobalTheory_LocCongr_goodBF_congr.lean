@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_10.Thm_GlobalTheory_LocCongr_goodBF_congr
 -- name    : GlobalTheory.LocCongr.goodBF_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:53:38.553226+00:00
 -- url     : https://prove2.me/theorems/b810e98d-d218-5d13-9a05-831a82a3f39f

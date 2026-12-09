@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d1.Thm_GlobalTheory_KeyFourth_tied_keyPB
 -- name    : GlobalTheory.KeyFourth.tied_keyPB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:17:41.191761+00:00
 -- url     : https://prove2.me/theorems/f5d1ad9b-fed8-5d1f-b978-996bd38a62a0

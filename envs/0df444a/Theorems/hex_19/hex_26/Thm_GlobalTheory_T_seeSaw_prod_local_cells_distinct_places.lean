@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_26.Thm_GlobalTheory_T_seeSaw_prod_local_cells_distinct_places
 -- name    : GlobalTheory.T.seeSaw_prod_local_cells_distinct_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:04:52.627484+00:00
 -- url     : https://prove2.me/theorems/19260980-2493-5523-93cb-99f34a611aa4

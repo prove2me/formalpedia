@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d1.Thm_GlobalTheory_CompanionTheory_ThTw_trace_mul_pr
 -- name    : GlobalTheory.CompanionTheory.ThTw.trace_mul_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:07:55.76618+00:00
 -- url     : https://prove2.me/theorems/79d136ff-3311-5e3c-a212-d9bf37d52763

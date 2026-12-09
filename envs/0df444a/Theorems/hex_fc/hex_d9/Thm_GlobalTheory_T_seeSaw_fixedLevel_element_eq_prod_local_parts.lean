@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d9.Thm_GlobalTheory_T_seeSaw_fixedLevel_element_eq_prod_local_parts
 -- name    : GlobalTheory.T.seeSaw_fixedLevel_element_eq_prod_local_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:59:23.338349+00:00
 -- url     : https://prove2.me/theorems/fcd9dd03-165f-5ad4-87ed-3f075eea08ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_3f.Thm_GlobalTheory_CartanInertPf_cartanInert
 -- name    : GlobalTheory.CartanInertPf.cartanInert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T05:46:13.134251+00:00
 -- url     : https://prove2.me/theorems/b43f1b38-fa97-53f7-9f18-5e011d6b8911

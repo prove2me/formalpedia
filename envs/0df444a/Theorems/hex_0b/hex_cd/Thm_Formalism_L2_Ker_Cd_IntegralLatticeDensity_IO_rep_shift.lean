@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_cd.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IO_rep_shift
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.rep_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:04:54.482484+00:00
 -- url     : https://prove2.me/theorems/0bcd66a1-c691-5068-b9fc-6baecd74a0dc

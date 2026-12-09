@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c3.Thm_GlobalTheory_CompanionTheory_ThTw_gl_weyl
 -- name    : GlobalTheory.CompanionTheory.ThTw.gl_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:02:36.104573+00:00
 -- url     : https://prove2.me/theorems/b7c3e3dc-9948-522b-84a5-212d12db9c17

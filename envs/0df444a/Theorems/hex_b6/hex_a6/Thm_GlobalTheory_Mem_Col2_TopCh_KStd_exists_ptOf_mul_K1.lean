@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a6.Thm_GlobalTheory_Mem_Col2_TopCh_KStd_exists_ptOf_mul_K1
 -- name    : GlobalTheory.Mem.Col2.TopCh.KStd.exists_ptOf_mul_K1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:44:38.847543+00:00
 -- url     : https://prove2.me/theorems/b6a622d2-b9f6-55e8-b07d-10039efc6359

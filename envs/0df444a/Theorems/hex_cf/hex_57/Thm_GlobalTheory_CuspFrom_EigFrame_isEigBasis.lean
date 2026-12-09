@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_57.Thm_GlobalTheory_CuspFrom_EigFrame_isEigBasis
 -- name    : GlobalTheory.CuspFrom.EigFrame.isEigBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:36:38.638474+00:00
 -- url     : https://prove2.me/theorems/cf577fdd-8442-5f8a-bcfd-37a4b2e0c561

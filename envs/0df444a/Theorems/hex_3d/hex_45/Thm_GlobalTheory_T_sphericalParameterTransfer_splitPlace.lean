@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_45.Thm_GlobalTheory_T_sphericalParameterTransfer_splitPlace
 -- name    : GlobalTheory.T.sphericalParameterTransfer_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:54:33.592605+00:00
 -- url     : https://prove2.me/theorems/3d458a18-0073-59d5-9e8b-c79fe7ec166a

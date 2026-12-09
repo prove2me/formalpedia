@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_99.Thm_AnalystRank_Informativeness_claim_1_B2
 -- name    : AnalystRank.Informativeness.claim_1_B2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:16:03.106944+00:00
 -- url     : https://prove2.me/theorems/8999a8f6-6487-4f60-861c-ccd84b964d0e

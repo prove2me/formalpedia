@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7c.Thm_GlobalTheory_ThetaConst_pow_mul_key_mem_secZ
 -- name    : GlobalTheory.ThetaConst.pow_mul_key_mem_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:14:22.478217+00:00
 -- url     : https://prove2.me/theorems/ed7c387a-6bba-5897-954f-41a0bb6a8be2

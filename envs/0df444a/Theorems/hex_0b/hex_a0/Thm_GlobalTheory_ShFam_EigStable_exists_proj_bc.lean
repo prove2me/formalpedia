@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a0.Thm_GlobalTheory_ShFam_EigStable_exists_proj_bc
 -- name    : GlobalTheory.ShFam.EigStable.exists_proj_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:41:43.932312+00:00
 -- url     : https://prove2.me/theorems/0ba0349a-21aa-5f87-914b-56e3b55391fc

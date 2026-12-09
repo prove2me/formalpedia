@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b7.Thm_GlobalTheory_CoverFin_ampAt_of_raises
 -- name    : GlobalTheory.CoverFin.ampAt_of_raises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:08:30.422007+00:00
 -- url     : https://prove2.me/theorems/bab76161-a26c-5e84-971b-df879bbc84e9

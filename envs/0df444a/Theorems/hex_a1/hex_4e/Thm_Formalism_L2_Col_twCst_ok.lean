@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_4e.Thm_Formalism_L2_Col_twCst_ok
 -- name    : Formalism.L2.Col.twCst_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:44:09.04623+00:00
 -- url     : https://prove2.me/theorems/a14e3f95-0d53-55ba-8af1-a8366c85e0b0

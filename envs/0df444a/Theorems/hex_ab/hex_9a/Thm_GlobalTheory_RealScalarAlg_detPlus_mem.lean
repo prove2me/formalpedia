@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_9a.Thm_GlobalTheory_RealScalarAlg_detPlus_mem
 -- name    : GlobalTheory.RealScalarAlg.detPlus_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:26:27.851063+00:00
 -- url     : https://prove2.me/theorems/ab9a3587-25cc-5e75-8336-b70b07d649ba

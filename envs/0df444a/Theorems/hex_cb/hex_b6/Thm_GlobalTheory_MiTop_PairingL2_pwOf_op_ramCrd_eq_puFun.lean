@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b6.Thm_GlobalTheory_MiTop_PairingL2_pwOf_op_ramCrd_eq_puFun
 -- name    : GlobalTheory.MiTop.PairingL2.pwOf_op_ramCrd_eq_puFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:39:02.963582+00:00
 -- url     : https://prove2.me/theorems/cbb6aafb-81a2-59d7-8082-bf676a0eee0c

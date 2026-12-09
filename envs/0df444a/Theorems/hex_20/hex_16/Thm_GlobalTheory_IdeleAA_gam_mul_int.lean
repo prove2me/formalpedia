@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_16.Thm_GlobalTheory_IdeleAA_gam_mul_int
 -- name    : GlobalTheory.IdeleAA.gam_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T05:47:52.215516+00:00
 -- url     : https://prove2.me/theorems/20167725-848a-53ea-a837-f3300b406fe1

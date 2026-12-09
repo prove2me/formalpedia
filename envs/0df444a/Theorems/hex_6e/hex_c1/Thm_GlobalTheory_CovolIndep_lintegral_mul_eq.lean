@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c1.Thm_GlobalTheory_CovolIndep_lintegral_mul_eq
 -- name    : GlobalTheory.CovolIndep.lintegral_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:01:29.523977+00:00
 -- url     : https://prove2.me/theorems/6ec1b657-9830-5e85-9997-f223c35f8ef9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_54.Thm_GlobalTheory_ShFam_CurvBound_ddcForm_smul
 -- name    : GlobalTheory.ShFam.CurvBound.ddcForm_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:20:22.83714+00:00
 -- url     : https://prove2.me/theorems/845433fe-38b4-5771-84c6-aa8b930351c3

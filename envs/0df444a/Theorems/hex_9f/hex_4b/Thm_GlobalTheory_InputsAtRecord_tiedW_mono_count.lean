@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_4b.Thm_GlobalTheory_InputsAtRecord_tiedW_mono_count
 -- name    : GlobalTheory.InputsAtRecord.tiedW_mono_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:42:08.654009+00:00
 -- url     : https://prove2.me/theorems/9f4b917f-5e25-5eb7-b161-2dc15204ebc5

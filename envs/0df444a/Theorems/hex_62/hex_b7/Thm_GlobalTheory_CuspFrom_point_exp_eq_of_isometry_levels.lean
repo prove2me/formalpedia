@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b7.Thm_GlobalTheory_CuspFrom_point_exp_eq_of_isometry_levels
 -- name    : GlobalTheory.CuspFrom.point_exp_eq_of_isometry_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:40:27.22614+00:00
 -- url     : https://prove2.me/theorems/62b7a95b-41c2-5152-8001-25f7c1071f53

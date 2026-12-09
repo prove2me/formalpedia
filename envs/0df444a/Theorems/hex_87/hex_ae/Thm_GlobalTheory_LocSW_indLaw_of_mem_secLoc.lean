@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ae.Thm_GlobalTheory_LocSW_indLaw_of_mem_secLoc
 -- name    : GlobalTheory.LocSW.indLaw_of_mem_secLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:10:37.993377+00:00
 -- url     : https://prove2.me/theorems/87ae16f3-600e-5077-bb7a-97044a2b1157

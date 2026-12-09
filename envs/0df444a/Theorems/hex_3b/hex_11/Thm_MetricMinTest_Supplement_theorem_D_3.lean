@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_11.Thm_MetricMinTest_Supplement_theorem_D_3
 -- name    : MetricMinTest.Supplement.theorem_D_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T02:49:06.852238+00:00
 -- url     : https://prove2.me/theorems/3b11501d-f13b-4798-8021-0c17274ef5b6

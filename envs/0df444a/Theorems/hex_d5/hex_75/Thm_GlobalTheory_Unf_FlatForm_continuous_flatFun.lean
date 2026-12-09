@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_75.Thm_GlobalTheory_Unf_FlatForm_continuous_flatFun
 -- name    : GlobalTheory.Unf.FlatForm.continuous_flatFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:14:14.281784+00:00
 -- url     : https://prove2.me/theorems/d575a753-0375-5189-9174-68e75fb5ba83

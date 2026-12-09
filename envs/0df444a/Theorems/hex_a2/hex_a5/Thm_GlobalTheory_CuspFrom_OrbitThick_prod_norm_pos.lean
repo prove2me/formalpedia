@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a5.Thm_GlobalTheory_CuspFrom_OrbitThick_prod_norm_pos
 -- name    : GlobalTheory.CuspFrom.OrbitThick.prod_norm_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:36:19.141324+00:00
 -- url     : https://prove2.me/theorems/a2a59a25-2acf-5575-b1d7-109c14f3a5a2

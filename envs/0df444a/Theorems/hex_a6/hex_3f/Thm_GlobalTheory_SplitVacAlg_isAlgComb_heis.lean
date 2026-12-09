@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_3f.Thm_GlobalTheory_SplitVacAlg_isAlgComb_heis
 -- name    : GlobalTheory.SplitVacAlg.isAlgComb_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:22:13.479937+00:00
 -- url     : https://prove2.me/theorems/a63f4f51-37af-5fba-9756-660034e8bc47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_82.Thm_GlobalTheory_T_lastSeeSawDatum_of_vacua_is_vacuum_both
 -- name    : GlobalTheory.T.lastSeeSawDatum_of_vacua_is_vacuum_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:07:23.844743+00:00
 -- url     : https://prove2.me/theorems/4582892f-7390-5a81-9316-11f6fa997658

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_32.Thm_PositivityTheory_Rg_Rsw_L_LThBdd_theta_cont
 -- name    : PositivityTheory.Rg.Rsw.L.LThBdd.theta_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:21:41.470404+00:00
 -- url     : https://prove2.me/theorems/2632ed39-fb26-5073-8c95-c1224eccc077

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2f.Thm_GlobalTheory_Mem_R3_LiftBrg_ActQ_ptS_mul_Q
 -- name    : GlobalTheory.Mem.R3.LiftBrg.ActQ.ptS_mul_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:06:37.976184+00:00
 -- url     : https://prove2.me/theorems/012f67c2-eb38-56be-996d-d713f4a14939

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_39.Thm_Renaud2019_Parisian_occupation_discount
 -- name    : Renaud2019.Parisian.occupation_discount
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T19:59:27.925294+00:00
 -- url     : https://prove2.me/theorems/61391a53-0c00-556c-8737-ef86adbb7902

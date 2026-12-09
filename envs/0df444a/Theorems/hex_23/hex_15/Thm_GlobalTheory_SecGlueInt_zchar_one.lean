@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_15.Thm_GlobalTheory_SecGlueInt_zchar_one
 -- name    : GlobalTheory.SecGlueInt.zchar_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:18:57.076651+00:00
 -- url     : https://prove2.me/theorems/23153402-07ed-54ca-a599-dd15b6a7e5ec

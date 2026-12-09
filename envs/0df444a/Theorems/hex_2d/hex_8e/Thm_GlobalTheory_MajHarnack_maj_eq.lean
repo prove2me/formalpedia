@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8e.Thm_GlobalTheory_MajHarnack_maj_eq
 -- name    : GlobalTheory.MajHarnack.maj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:19:52.265578+00:00
 -- url     : https://prove2.me/theorems/2d8e4048-83dd-5014-a6d6-aac2a8a5f925

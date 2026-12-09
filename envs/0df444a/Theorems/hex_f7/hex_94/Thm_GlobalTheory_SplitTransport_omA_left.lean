@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_94.Thm_GlobalTheory_SplitTransport_omA_left
 -- name    : GlobalTheory.SplitTransport.omA_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:19:06.264111+00:00
 -- url     : https://prove2.me/theorems/f794ec14-f408-55c7-8a8e-3cf4a59bf0c2

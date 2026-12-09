@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_45.Thm_MetricMinTest_Supplement_theorem_7_5
 -- name    : MetricMinTest.Supplement.theorem_7_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T02:45:30.536196+00:00
 -- url     : https://prove2.me/theorems/2345a21f-9e35-425a-a0ee-94f322be01cb

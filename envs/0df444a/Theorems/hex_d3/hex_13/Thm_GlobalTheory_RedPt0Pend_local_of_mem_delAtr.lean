@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_13.Thm_GlobalTheory_RedPt0Pend_local_of_mem_delAtr
 -- name    : GlobalTheory.RedPt0Pend.local_of_mem_delAtr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:46:40.162409+00:00
 -- url     : https://prove2.me/theorems/d313ee71-36ad-588e-a1b7-03789ced5988

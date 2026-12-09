@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_bd.Thm_GlobalTheory_T_iwasawa_decomposition_adelic
 -- name    : GlobalTheory.T.iwasawa_decomposition_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:06:42.000485+00:00
 -- url     : https://prove2.me/theorems/c5bd96c4-3ca6-564e-b85c-bde1c104960c

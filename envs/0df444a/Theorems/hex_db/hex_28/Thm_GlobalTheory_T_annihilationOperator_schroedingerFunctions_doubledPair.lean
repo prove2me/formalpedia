@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_28.Thm_GlobalTheory_T_annihilationOperator_schroedingerFunctions_doubledPair
 -- name    : GlobalTheory.T.annihilationOperator_schroedingerFunctions_doubledPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:05:57.417737+00:00
 -- url     : https://prove2.me/theorems/db288e20-3bc1-594f-b321-d4be75abf3b9

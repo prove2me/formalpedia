@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e3.Thm_PositivityTheory_PfSWUS_SwMatch_trPair_eq_halfTr
 -- name    : PositivityTheory.PfSWUS.SwMatch.trPair_eq_halfTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:22:02.32288+00:00
 -- url     : https://prove2.me/theorems/4be3832b-e38f-5126-9907-58cba77805ec

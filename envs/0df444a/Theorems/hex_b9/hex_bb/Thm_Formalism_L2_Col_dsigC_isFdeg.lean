@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_bb.Thm_Formalism_L2_Col_dsigC_isFdeg
 -- name    : Formalism.L2.Col.dsigC_isFdeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:29:27.158426+00:00
 -- url     : https://prove2.me/theorems/b9bbbea4-7e6a-561e-b3ff-8998aa8aca4f

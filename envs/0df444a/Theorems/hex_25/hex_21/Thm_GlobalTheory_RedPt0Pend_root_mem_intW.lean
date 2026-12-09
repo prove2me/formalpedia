@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_21.Thm_GlobalTheory_RedPt0Pend_root_mem_intW
 -- name    : GlobalTheory.RedPt0Pend.root_mem_intW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:44:59.184118+00:00
 -- url     : https://prove2.me/theorems/25214e68-1ca5-592a-9c8a-a0d7babf51a5

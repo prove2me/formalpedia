@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f1.Thm_Formalism_L2_Col_twAn_intMap_of_entries
 -- name    : Formalism.L2.Col.twAn_intMap_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:17:39.958565+00:00
 -- url     : https://prove2.me/theorems/60f1897e-d35d-5b1d-a55e-98e0dc88fc63

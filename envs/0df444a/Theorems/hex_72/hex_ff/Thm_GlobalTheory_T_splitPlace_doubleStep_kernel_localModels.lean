@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ff.Thm_GlobalTheory_T_splitPlace_doubleStep_kernel_localModels
 -- name    : GlobalTheory.T.splitPlace_doubleStep_kernel_localModels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:20:58.286053+00:00
 -- url     : https://prove2.me/theorems/72ffeff1-02e8-50a3-bf6f-09d6ec32a365

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_dd.Thm_GlobalTheory_Spread_gs_fromSpecStalk
 -- name    : GlobalTheory.Spread.gs_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:23:36.83309+00:00
 -- url     : https://prove2.me/theorems/5dddf36c-723d-5b24-9c3c-8f74929b9e0f

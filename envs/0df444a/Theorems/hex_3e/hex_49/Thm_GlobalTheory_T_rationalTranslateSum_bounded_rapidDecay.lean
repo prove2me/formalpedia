@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_49.Thm_GlobalTheory_T_rationalTranslateSum_bounded_rapidDecay
 -- name    : GlobalTheory.T.rationalTranslateSum_bounded_rapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:48:56.037238+00:00
 -- url     : https://prove2.me/theorems/3e49f982-7ad0-59db-81b1-2bf35b0ebf00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_71.Thm_GlobalTheory_SphEisModel_cT_inv_ad
 -- name    : GlobalTheory.SphEisModel.cT_inv_ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:08:19.481612+00:00
 -- url     : https://prove2.me/theorems/8871e7ae-2347-5578-ac0d-1309de64d30a

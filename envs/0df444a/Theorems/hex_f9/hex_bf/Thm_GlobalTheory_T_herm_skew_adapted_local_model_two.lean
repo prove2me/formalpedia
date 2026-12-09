@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_bf.Thm_GlobalTheory_T_herm_skew_adapted_local_model_two
 -- name    : GlobalTheory.T.herm_skew_adapted_local_model_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:31:43.582109+00:00
 -- url     : https://prove2.me/theorems/f9bfeda1-da8b-57a3-b246-1eb431b347ce

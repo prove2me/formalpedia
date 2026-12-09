@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_4d.Thm_GlobalTheory_T_heisenbergCombination_twoVariableModel_and_lineExtension
 -- name    : GlobalTheory.T.heisenbergCombination_twoVariableModel_and_lineExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:24:55.946432+00:00
 -- url     : https://prove2.me/theorems/3a4d6a99-868e-55c6-b63b-a832f1183220

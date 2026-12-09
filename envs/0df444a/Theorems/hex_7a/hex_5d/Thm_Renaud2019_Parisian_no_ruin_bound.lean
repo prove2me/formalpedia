@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_5d.Thm_Renaud2019_Parisian_no_ruin_bound
 -- name    : Renaud2019.Parisian.no_ruin_bound
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T20:00:53.930174+00:00
 -- url     : https://prove2.me/theorems/7a5dd13f-945d-5d4a-bd0b-5a6fda8fee23

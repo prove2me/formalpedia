@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_92.Thm_PositivityTheory_PfSWUS_SwsHwfin_botV_blk4_mulVec
 -- name    : PositivityTheory.PfSWUS.SwsHwfin.botV_blk4_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:46:16.810356+00:00
 -- url     : https://prove2.me/theorems/c6929aa3-8da2-5d13-9f72-96877c6da0a1

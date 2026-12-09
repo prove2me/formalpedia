@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7d.Thm_GlobalTheory_Mean4O_ReadsProj_man_int
 -- name    : GlobalTheory.Mean4O.ReadsProj.man_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:21:10.937256+00:00
 -- url     : https://prove2.me/theorems/337d72e9-10b1-5883-95eb-87777d1a8a67

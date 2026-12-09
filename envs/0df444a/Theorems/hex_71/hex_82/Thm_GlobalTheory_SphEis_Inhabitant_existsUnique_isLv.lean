@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_82.Thm_GlobalTheory_SphEis_Inhabitant_existsUnique_isLv
 -- name    : GlobalTheory.SphEis.Inhabitant.existsUnique_isLv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:05:16.757207+00:00
 -- url     : https://prove2.me/theorems/7182eee6-9ab4-5cc8-a0dd-acd0f09bbcc2

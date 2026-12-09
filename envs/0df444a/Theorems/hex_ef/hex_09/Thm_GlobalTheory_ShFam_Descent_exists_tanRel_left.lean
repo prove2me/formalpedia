@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_09.Thm_GlobalTheory_ShFam_Descent_exists_tanRel_left
 -- name    : GlobalTheory.ShFam.Descent.exists_tanRel_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:49:22.473315+00:00
 -- url     : https://prove2.me/theorems/ef09058c-da3e-544d-92ef-aedd26afbc29

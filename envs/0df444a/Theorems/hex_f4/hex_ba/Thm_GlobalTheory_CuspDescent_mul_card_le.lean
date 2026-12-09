@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ba.Thm_GlobalTheory_CuspDescent_mul_card_le
 -- name    : GlobalTheory.CuspDescent.mul_card_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:35:40.343169+00:00
 -- url     : https://prove2.me/theorems/f4ba6957-8db9-5535-b620-ebe35c688864

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_34.Thm_GlobalTheory_SphEis_UnipCrd_gr_mul_left
 -- name    : GlobalTheory.SphEis.UnipCrd.gr_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:20:08.455602+00:00
 -- url     : https://prove2.me/theorems/2a34ab6a-d54c-5593-a2ea-185678f6152c

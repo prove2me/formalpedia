@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_da.Thm_Formalism_L2_Col_localized_globalLattice_le
 -- name    : Formalism.L2.Col.localized_globalLattice_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:43:00.04501+00:00
 -- url     : https://prove2.me/theorems/abda8eec-90ee-5ccc-83f7-d6edf3813eba

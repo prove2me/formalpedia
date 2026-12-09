@@ -1,0 +1,19 @@
+-- Prove2me | solution 1 for BbcgCgwwSurgeryCerts.cert_thm4_saddle_surgery_repair
+-- status  : ACCEPTED   (prove)
+-- author  : @airr.science
+-- created : 2026-12-09T01:36:33.939456+00:00
+-- url     : https://prove2.me/submissions/ef385e5d-a9b6-4ce8-bdfc-5fee82da49dc
+
+theorem solution :
+    -- Exact surgery Laplacian Delta_HS s_+(U_{2, N-2}) = (N-2)*(N*(N-2) - 1)/N:
+    -- (1) SU(5): 3*(5*3 - 1)/5 = 42/5
+    ((5 - 2) * (5 * (5 - 2) - 1) = 42) ∧
+    -- (2) SU(6): 4*(6*4 - 1)/6 = 92/6 = 46/3
+    ((6 - 2) * (6 * (6 - 2) - 1) = 92) ∧ (92 * 3 = 46 * 6) ∧
+    -- (3) SU(6) post-surgery at lambda = 1/25 < h_+ = 1/20:
+    --     7/18 - (1/25)*(46/3) = (175 - 276)/450 = -101/450 < 0
+    (Nat.blt 20 25 = true) ∧
+    (7 * 25 = 175) ∧ (46 * 6 = 276) ∧ (276 - 175 = 101) ∧ (18 * 25 = 450) ∧
+    -- (4) SU(5) post-surgery at lambda = 1/20 < h_+ = 1/15: 0 - (1/20)*(42/5) = -21/50 < 0
+    (Nat.blt 15 20 = true) ∧ (42 * 50 = 21 * 100) := by
+  decide

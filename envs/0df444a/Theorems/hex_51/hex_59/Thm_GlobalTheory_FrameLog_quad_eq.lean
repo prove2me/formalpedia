@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_59.Thm_GlobalTheory_FrameLog_quad_eq
 -- name    : GlobalTheory.FrameLog.quad_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:16:42.826317+00:00
 -- url     : https://prove2.me/theorems/51591a08-ac61-5b36-968b-cda228513cea

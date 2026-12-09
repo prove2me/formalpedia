@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d6.Thm_GlobalTheory_ShFam_FlagCheck_not_red_double
 -- name    : GlobalTheory.ShFam.FlagCheck.not_red_double
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:44:15.025496+00:00
 -- url     : https://prove2.me/theorems/e8d6cb80-5c25-5874-96f1-0521256b8ff3

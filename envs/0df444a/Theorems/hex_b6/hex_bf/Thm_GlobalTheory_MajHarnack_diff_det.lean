@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_bf.Thm_GlobalTheory_MajHarnack_diff_det
 -- name    : GlobalTheory.MajHarnack.diff_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:46:08.570615+00:00
 -- url     : https://prove2.me/theorems/b6bf0334-a2d3-5108-9c6a-e65649163aed

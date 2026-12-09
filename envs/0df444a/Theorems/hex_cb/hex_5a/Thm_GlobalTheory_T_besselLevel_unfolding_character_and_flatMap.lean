@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_5a.Thm_GlobalTheory_T_besselLevel_unfolding_character_and_flatMap
 -- name    : GlobalTheory.T.besselLevel_unfolding_character_and_flatMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:40:41.34356+00:00
 -- url     : https://prove2.me/theorems/cb5ac9dd-ce12-5953-8408-a600ddca79bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_0c.Thm_GlobalTheory_ShFam_OddPrimesWithRootsOfUnity_met_vec_eq_zero
 -- name    : GlobalTheory.ShFam.OddPrimesWithRootsOfUnity.met_vec_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:50:37.462992+00:00
 -- url     : https://prove2.me/theorems/4f0c816d-cbe8-533c-8ee5-699b309ca460

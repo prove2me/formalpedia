@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_16.Thm_GlobalTheory_DStepOffSnd_main
 -- name    : GlobalTheory.DStepOffSnd.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:38:36.754486+00:00
 -- url     : https://prove2.me/theorems/b016d431-4c57-5a3c-b89e-3c6981db537b

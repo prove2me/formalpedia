@@ -90794,20 +90794,20 @@
 {"parent": "Formalism.L2.Col.RamFun.card_ne", "child": "Formalism_LocalToGlobal_Columns_AtTLemmas", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.RamFun.card_ne", "child": "Formalism_LocalToGlobal_Columns_AtTRank", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k1274", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
-{"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
+{"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
+{"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_NonemptySiegelFamilyOverArithmeticBaseStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsSeparatedOfIsQProjOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
+{"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_NonemptySiegelFamilyOverArithmeticBase", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
+{"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SA.zeta_mem_self_adjoint_levels", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAIsAdj", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SA.zeta_mem_self_adjoint_levels", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAStarOpModelAdj", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SA.zeta_mem_self_adjoint_levels", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAStarOp2", "via": ["solution", "statement"]}

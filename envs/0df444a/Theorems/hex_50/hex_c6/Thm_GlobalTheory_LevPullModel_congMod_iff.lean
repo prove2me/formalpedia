@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c6.Thm_GlobalTheory_LevPullModel_congMod_iff
 -- name    : GlobalTheory.LevPullModel.congMod_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:21:54.837479+00:00
 -- url     : https://prove2.me/theorems/50c6dfae-d641-5cf1-ac65-cceee56ead13

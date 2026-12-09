@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e2.Thm_GlobalTheory_LocFrame_rat_xLastQ
 -- name    : GlobalTheory.LocFrame.rat_xLastQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:49:12.237421+00:00
 -- url     : https://prove2.me/theorems/0ae2bd8e-26ed-549b-9ef9-40012335f34b

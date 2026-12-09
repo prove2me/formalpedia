@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f5.Thm_Formalism_MainNotions_TestSideWords_LD_prod
 -- name    : Formalism.MainNotions.TestSideWords.LD_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:17:34.555334+00:00
 -- url     : https://prove2.me/theorems/18f567ff-e24d-5d6d-8f46-e66db168cee3

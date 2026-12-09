@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f2.Thm_GlobalTheory_CompanionTheory_ThetaCoefND_theta_mul_nb
 -- name    : GlobalTheory.CompanionTheory.ThetaCoefND.theta_mul_nb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:04:25.62901+00:00
 -- url     : https://prove2.me/theorems/d3f2cf1b-f719-5dc3-b9f7-83e2501c17cc

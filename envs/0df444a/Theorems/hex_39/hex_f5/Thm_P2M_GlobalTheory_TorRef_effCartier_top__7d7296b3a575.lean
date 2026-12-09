@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f5.Thm_P2M_GlobalTheory_TorRef_effCartier_top__7d7296b3a575
 -- name    : P2M_GlobalTheory_TorRef_effCartier_top__7d7296b3a575
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:17:43.325048+00:00
 -- url     : https://prove2.me/theorems/39f525f5-c12e-57de-975d-a0e5ab4abaa7

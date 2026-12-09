@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5e.Thm_Formalism_L2_Col_valuation_pos_iff_mem_seen
 -- name    : Formalism.L2.Col.valuation_pos_iff_mem_seen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:58:58.538568+00:00
 -- url     : https://prove2.me/theorems/7d5e6ad7-6513-58a5-8d1b-2f2915201a72

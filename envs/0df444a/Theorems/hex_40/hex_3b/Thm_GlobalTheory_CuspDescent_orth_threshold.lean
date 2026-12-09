@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_3b.Thm_GlobalTheory_CuspDescent_orth_threshold
 -- name    : GlobalTheory.CuspDescent.orth_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:35:56.500166+00:00
 -- url     : https://prove2.me/theorems/403b3228-ae75-5064-95ff-5e98e1ece783

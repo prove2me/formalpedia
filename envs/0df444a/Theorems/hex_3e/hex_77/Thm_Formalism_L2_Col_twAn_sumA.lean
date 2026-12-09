@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_77.Thm_Formalism_L2_Col_twAn_sumA
 -- name    : Formalism.L2.Col.twAn_sumA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:22:23.024185+00:00
 -- url     : https://prove2.me/theorems/3e7757a6-c0e3-5eeb-964c-8bf82fda4365

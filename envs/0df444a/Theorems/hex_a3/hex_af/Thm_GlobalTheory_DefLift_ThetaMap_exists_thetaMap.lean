@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_af.Thm_GlobalTheory_DefLift_ThetaMap_exists_thetaMap
 -- name    : GlobalTheory.DefLift.ThetaMap.exists_thetaMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T23:46:56.033483+00:00
 -- url     : https://prove2.me/theorems/a3af6c70-c2be-5e06-8f74-f82bf95bf196

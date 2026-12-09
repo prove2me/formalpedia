@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_9f.Thm_GlobalTheory_BlockSymm_splitEquiv_X_self
 -- name    : GlobalTheory.BlockSymm.splitEquiv_X_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:15:32.984625+00:00
 -- url     : https://prove2.me/theorems/cf9f867e-ef76-5315-8f1b-c9fbfdf4bc4e

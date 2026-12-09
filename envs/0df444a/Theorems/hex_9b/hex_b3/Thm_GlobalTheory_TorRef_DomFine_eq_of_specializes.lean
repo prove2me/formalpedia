@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b3.Thm_GlobalTheory_TorRef_DomFine_eq_of_specializes
 -- name    : GlobalTheory.TorRef.DomFine.eq_of_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:49:41.986106+00:00
 -- url     : https://prove2.me/theorems/9bb3a4f5-1eb8-5d29-9dd0-584f48c580a9

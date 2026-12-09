@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_61.Thm_GlobalTheory_LocM_Inhab_tan_iff
 -- name    : GlobalTheory.LocM.Inhab.tan_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:14:49.805262+00:00
 -- url     : https://prove2.me/theorems/dc61a283-f4f2-5366-a31c-bda651c3aa54

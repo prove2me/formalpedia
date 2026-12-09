@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7f.Thm_GlobalTheory_DStepOff_main
 -- name    : GlobalTheory.DStepOff.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:37:49.821772+00:00
 -- url     : https://prove2.me/theorems/7f7fb8f9-2be9-5897-b441-42fdbb5c2c1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_31.Thm_GlobalTheory_UnipKill_cc_sum
 -- name    : GlobalTheory.UnipKill.cc_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:52:06.820532+00:00
 -- url     : https://prove2.me/theorems/34315b95-337e-5bab-a516-5c5f54d21681

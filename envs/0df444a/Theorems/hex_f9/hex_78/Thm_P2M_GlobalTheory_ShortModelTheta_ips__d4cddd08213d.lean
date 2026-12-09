@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_78.Thm_P2M_GlobalTheory_ShortModelTheta_ips__d4cddd08213d
 -- name    : P2M_GlobalTheory_ShortModelTheta_ips__d4cddd08213d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:15:22.967252+00:00
 -- url     : https://prove2.me/theorems/f978e416-6b65-57da-a7fe-95825006de4b

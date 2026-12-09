@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f8.Thm_Formalism_L2_Col_twAn_r_le
 -- name    : Formalism.L2.Col.twAn_r_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:14:07.922757+00:00
 -- url     : https://prove2.me/theorems/44f8576b-3684-5854-9bbc-7f798041b7da

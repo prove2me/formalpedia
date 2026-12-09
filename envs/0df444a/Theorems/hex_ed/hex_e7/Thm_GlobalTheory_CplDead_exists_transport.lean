@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e7.Thm_GlobalTheory_CplDead_exists_transport
 -- name    : GlobalTheory.CplDead.exists_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:18:38.372655+00:00
 -- url     : https://prove2.me/theorems/ede73b99-08f2-53df-bc48-0df3ba21b231

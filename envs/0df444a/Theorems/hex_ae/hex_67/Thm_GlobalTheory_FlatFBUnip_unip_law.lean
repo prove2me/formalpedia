@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_67.Thm_GlobalTheory_FlatFBUnip_unip_law
 -- name    : GlobalTheory.FlatFBUnip.unip_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:52:03.800908+00:00
 -- url     : https://prove2.me/theorems/ae67d807-29af-51a0-b08f-fed40bfc3f49

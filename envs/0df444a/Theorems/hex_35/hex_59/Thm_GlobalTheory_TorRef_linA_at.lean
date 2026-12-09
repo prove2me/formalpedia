@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_59.Thm_GlobalTheory_TorRef_linA_at
 -- name    : GlobalTheory.TorRef.linA_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:49:46.840775+00:00
 -- url     : https://prove2.me/theorems/35597cc2-84eb-52a3-a2ba-5c7585ca5f5c

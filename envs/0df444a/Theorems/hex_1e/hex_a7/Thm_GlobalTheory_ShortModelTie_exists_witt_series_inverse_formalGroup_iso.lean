@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a7.Thm_GlobalTheory_ShortModelTie_exists_witt_series_inverse_formalGroup_iso
 -- name    : GlobalTheory.ShortModelTie.exists_witt_series_inverse_formalGroup_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:42:42.497991+00:00
 -- url     : https://prove2.me/theorems/1ea76e59-f4c6-5397-8e08-6ed14ef9e200

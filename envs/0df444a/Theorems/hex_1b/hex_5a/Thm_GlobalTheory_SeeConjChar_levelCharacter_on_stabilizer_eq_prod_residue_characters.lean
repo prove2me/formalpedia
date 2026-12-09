@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5a.Thm_GlobalTheory_SeeConjChar_levelCharacter_on_stabilizer_eq_prod_residue_characters
 -- name    : GlobalTheory.SeeConjChar.levelCharacter_on_stabilizer_eq_prod_residue_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:38:56.825379+00:00
 -- url     : https://prove2.me/theorems/1b5a5068-f1b2-56bc-a76d-f6a6719c5c24

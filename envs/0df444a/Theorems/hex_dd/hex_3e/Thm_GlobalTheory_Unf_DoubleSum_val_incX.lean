@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_3e.Thm_GlobalTheory_Unf_DoubleSum_val_incX
 -- name    : GlobalTheory.Unf.DoubleSum.val_incX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:26:45.973419+00:00
 -- url     : https://prove2.me/theorems/dd3e11fc-4754-5687-b607-d32d20969936

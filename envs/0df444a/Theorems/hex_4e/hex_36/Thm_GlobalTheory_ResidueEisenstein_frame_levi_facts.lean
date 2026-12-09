@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_36.Thm_GlobalTheory_ResidueEisenstein_frame_levi_facts
 -- name    : GlobalTheory.ResidueEisenstein.frame_levi_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T05:45:47.763751+00:00
 -- url     : https://prove2.me/theorems/4e3623e2-e269-567e-899b-3b9c20f1c20c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_7d.Thm_GlobalTheory_Unf_FlatForm_enorm_evalAt_le
 -- name    : GlobalTheory.Unf.FlatForm.enorm_evalAt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:16:20.331122+00:00
 -- url     : https://prove2.me/theorems/ec7db612-e2ef-5013-99f3-a812416194f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_aa.Thm_GlobalTheory_TopFlip_MeasLevel_givenLevel_base
 -- name    : GlobalTheory.TopFlip.MeasLevel.givenLevel_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:47:31.894419+00:00
 -- url     : https://prove2.me/theorems/61aa45a8-3861-554b-bfaf-ecf8e7a67329

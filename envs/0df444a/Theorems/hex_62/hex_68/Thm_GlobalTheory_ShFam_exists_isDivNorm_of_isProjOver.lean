@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_68.Thm_GlobalTheory_ShFam_exists_isDivNorm_of_isProjOver
 -- name    : GlobalTheory.ShFam.exists_isDivNorm_of_isProjOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:48:09.039295+00:00
 -- url     : https://prove2.me/theorems/62681720-6fd9-5a03-a2b4-5ccecbc75996

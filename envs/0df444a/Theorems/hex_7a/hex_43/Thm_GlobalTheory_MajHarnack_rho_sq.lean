@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_43.Thm_GlobalTheory_MajHarnack_rho_sq
 -- name    : GlobalTheory.MajHarnack.rho_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:48:01.50348+00:00
 -- url     : https://prove2.me/theorems/7a433755-8d42-51f8-b70e-0f976d67d740

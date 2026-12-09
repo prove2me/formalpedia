@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_99.Thm_GlobalTheory_CompanionTheory_MM_LatStd_eventually_matV_mem_intLoc
 -- name    : GlobalTheory.CompanionTheory.MM.LatStd.eventually_matV_mem_intLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:05:57.883357+00:00
 -- url     : https://prove2.me/theorems/21993e6b-cab2-5ea3-b20c-83dd08fa5457

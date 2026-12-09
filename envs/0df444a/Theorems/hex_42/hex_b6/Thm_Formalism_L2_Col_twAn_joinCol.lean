@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b6.Thm_Formalism_L2_Col_twAn_joinCol
 -- name    : Formalism.L2.Col.twAn_joinCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:19:19.731922+00:00
 -- url     : https://prove2.me/theorems/42b616c5-f23e-5152-ae92-0a75c6a70d8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_07.Thm_GlobalTheory_ShFam_CoordComp_dualMap_comp2
 -- name    : GlobalTheory.ShFam.CoordComp.dualMap_comp2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:45:58.263417+00:00
 -- url     : https://prove2.me/theorems/f4076d33-0a41-5e5a-9b9f-3e92b56e9184

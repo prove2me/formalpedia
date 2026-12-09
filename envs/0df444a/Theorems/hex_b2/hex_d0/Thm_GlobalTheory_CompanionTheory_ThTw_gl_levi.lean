@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d0.Thm_GlobalTheory_CompanionTheory_ThTw_gl_levi
 -- name    : GlobalTheory.CompanionTheory.ThTw.gl_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:02:10.534683+00:00
 -- url     : https://prove2.me/theorems/b2d0c5d4-4fea-5e56-9dac-418e14d1b769

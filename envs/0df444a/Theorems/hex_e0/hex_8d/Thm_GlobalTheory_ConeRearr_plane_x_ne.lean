@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_8d.Thm_GlobalTheory_ConeRearr_plane_x_ne
 -- name    : GlobalTheory.ConeRearr.plane_x_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:17:40.787456+00:00
 -- url     : https://prove2.me/theorems/e08d3a75-e884-54b3-b8e8-c9d39942d71d

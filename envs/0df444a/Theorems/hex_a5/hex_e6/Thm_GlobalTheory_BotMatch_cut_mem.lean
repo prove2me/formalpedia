@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e6.Thm_GlobalTheory_BotMatch_cut_mem
 -- name    : GlobalTheory.BotMatch.cut_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:49:18.088974+00:00
 -- url     : https://prove2.me/theorems/a5e6703a-cb7c-580c-9dfd-4ed08c2c66f2

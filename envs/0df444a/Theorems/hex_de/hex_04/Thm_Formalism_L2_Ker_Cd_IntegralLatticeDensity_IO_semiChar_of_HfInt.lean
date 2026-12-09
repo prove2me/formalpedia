@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_04.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IO_semiChar_of_HfInt
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.semiChar_of_HfInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:04:52.926532+00:00
 -- url     : https://prove2.me/theorems/de0423ea-81c2-549d-bbb8-eab483b0b874

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b4.Thm_GlobalTheory_LieMetExist_valAt_act
 -- name    : GlobalTheory.LieMetExist.valAt_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:44:30.523398+00:00
 -- url     : https://prove2.me/theorems/6eb41c3e-5b9e-56cd-8c18-67cf3f1fb51b

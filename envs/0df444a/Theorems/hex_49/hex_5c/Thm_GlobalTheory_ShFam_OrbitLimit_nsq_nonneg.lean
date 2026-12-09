@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5c.Thm_GlobalTheory_ShFam_OrbitLimit_nsq_nonneg
 -- name    : GlobalTheory.ShFam.OrbitLimit.nsq_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:23:02.858931+00:00
 -- url     : https://prove2.me/theorems/495cd8c0-3317-5f98-878b-adf7e408f63a

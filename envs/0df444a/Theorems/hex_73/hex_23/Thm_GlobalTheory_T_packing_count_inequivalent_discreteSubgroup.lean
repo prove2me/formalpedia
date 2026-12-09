@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_23.Thm_GlobalTheory_T_packing_count_inequivalent_discreteSubgroup
 -- name    : GlobalTheory.T.packing_count_inequivalent_discreteSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:12:50.484204+00:00
 -- url     : https://prove2.me/theorems/732384e1-8f2d-5a82-bd58-7b66bd89b450

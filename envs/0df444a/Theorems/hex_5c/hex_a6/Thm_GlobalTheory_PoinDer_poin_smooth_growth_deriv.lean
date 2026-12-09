@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a6.Thm_GlobalTheory_PoinDer_poin_smooth_growth_deriv
 -- name    : GlobalTheory.PoinDer.poin_smooth_growth_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:13:40.951357+00:00
 -- url     : https://prove2.me/theorems/5ca6883e-0bcb-50de-8e96-7d94684fb15b

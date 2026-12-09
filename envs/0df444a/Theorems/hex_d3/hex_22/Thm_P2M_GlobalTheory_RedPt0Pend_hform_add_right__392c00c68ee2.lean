@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_22.Thm_P2M_GlobalTheory_RedPt0Pend_hform_add_right__392c00c68ee2
 -- name    : P2M_GlobalTheory_RedPt0Pend_hform_add_right__392c00c68ee2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:43:09.604828+00:00
 -- url     : https://prove2.me/theorems/d322b59d-1e48-57a3-9e10-f351cfeeb2e9

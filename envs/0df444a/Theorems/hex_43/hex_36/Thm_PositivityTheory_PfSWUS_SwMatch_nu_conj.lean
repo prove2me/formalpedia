@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_36.Thm_PositivityTheory_PfSWUS_SwMatch_nu_conj
 -- name    : PositivityTheory.PfSWUS.SwMatch.nu_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:51:25.709364+00:00
 -- url     : https://prove2.me/theorems/4336817b-8a0a-525f-9273-e903cce884f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_8c.Thm_Formalism_MainNotions_ColumnSystems_Pf_EhS_eq
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.EhS_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:30:51.752709+00:00
 -- url     : https://prove2.me/theorems/028c169c-f1cf-5b29-aad2-c681d5d36d4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_4a.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_FL_embA_bij
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.embA_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:42:55.467315+00:00
 -- url     : https://prove2.me/theorems/e94a1efe-f5a1-5ef2-b09c-efe0490fbd54

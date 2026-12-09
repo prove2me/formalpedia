@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b9.Thm_GlobalTheory_CuspFrom_OrbitThick_emb_smul
 -- name    : GlobalTheory.CuspFrom.OrbitThick.emb_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:18:55.526285+00:00
 -- url     : https://prove2.me/theorems/3fb9a4e9-630c-56b1-8680-c285808f7c05

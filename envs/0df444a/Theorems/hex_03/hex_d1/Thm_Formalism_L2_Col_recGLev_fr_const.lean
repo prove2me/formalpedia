@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d1.Thm_Formalism_L2_Col_recGLev_fr_const
 -- name    : Formalism.L2.Col.recGLev_fr_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:44:25.416204+00:00
 -- url     : https://prove2.me/theorems/03d14c9c-824b-5c57-9bab-f2ee1341ecbf

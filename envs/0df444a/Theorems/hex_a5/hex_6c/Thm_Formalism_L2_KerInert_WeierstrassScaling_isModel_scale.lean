@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_6c.Thm_Formalism_L2_KerInert_WeierstrassScaling_isModel_scale
 -- name    : Formalism.L2.KerInert.WeierstrassScaling.isModel_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:45:50.789238+00:00
 -- url     : https://prove2.me/theorems/a56cb4f7-612d-5b3b-970f-2a140afdd05b

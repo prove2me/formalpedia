@@ -7828,7 +7828,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k3643", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.NefSections.finrank_chartLatQ_nsmul_add_le", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsArith", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.NefSections.finrank_chartLatQ_nsmul_add_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_IsIntersectionFamily", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefSections.finrank_chartLatQ_nsmul_add_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ArithmeticHilbertSamuelLowerBound", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefSections.finrank_chartLatQ_nsmul_add_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ArithmeticHilbertSamuelLowerBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.NefSections.finrank_chartLatQ_nsmul_add_le", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsKodairaGeneric", "via": ["statement"]}
 {"parent": "GlobalTheory.GaussPairing.norm_integrand_le", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PairInfApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GaussPairing.norm_integrand_le", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["solution", "statement"]}

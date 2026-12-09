@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c3.Thm_GlobalTheory_CompanionTheory_ThTw_adj_pr
 -- name    : GlobalTheory.CompanionTheory.ThTw.adj_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:47:44.400977+00:00
 -- url     : https://prove2.me/theorems/c0c3f9f5-29bc-58f8-a309-89336c984b87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_07.Thm_GlobalTheory_T_integrable_schwartz_restriction_columns
 -- name    : GlobalTheory.T.integrable_schwartz_restriction_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:32:25.518272+00:00
 -- url     : https://prove2.me/theorems/5c076dc3-da6c-5f07-82e0-32c2c8a7466e

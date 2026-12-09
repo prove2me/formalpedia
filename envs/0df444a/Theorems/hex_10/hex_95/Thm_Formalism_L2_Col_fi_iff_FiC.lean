@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_95.Thm_Formalism_L2_Col_fi_iff_FiC
 -- name    : Formalism.L2.Col.fi_iff_FiC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:46:34.050033+00:00
 -- url     : https://prove2.me/theorems/1095c539-c6fb-5503-9043-119cd7b81f60

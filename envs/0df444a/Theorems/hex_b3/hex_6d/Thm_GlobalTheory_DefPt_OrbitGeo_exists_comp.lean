@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_6d.Thm_GlobalTheory_DefPt_OrbitGeo_exists_comp
 -- name    : GlobalTheory.DefPt.OrbitGeo.exists_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:33:10.68868+00:00
 -- url     : https://prove2.me/theorems/b36d3dff-9279-5b08-9513-34e8681c56b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_19.Thm_GlobalTheory_T_fourierJacobiGroup_split_real_finite
 -- name    : GlobalTheory.T.fourierJacobiGroup_split_real_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:29:56.915191+00:00
 -- url     : https://prove2.me/theorems/8c19f6c3-c6bf-5478-aca2-9ff064bdf8ee

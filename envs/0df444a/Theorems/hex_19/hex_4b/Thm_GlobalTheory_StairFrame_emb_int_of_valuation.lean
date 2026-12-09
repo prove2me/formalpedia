@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_4b.Thm_GlobalTheory_StairFrame_emb_int_of_valuation
 -- name    : GlobalTheory.StairFrame.emb_int_of_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:14:10.832178+00:00
 -- url     : https://prove2.me/theorems/194b9db5-df53-5d4a-94a8-d4db4b9382f5

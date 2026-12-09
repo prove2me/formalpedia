@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d3.Thm_Formalism_L2_KerInert_JetsModel_integral_model_exists
 -- name    : Formalism.L2.KerInert.JetsModel.integral_model_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:03:39.734769+00:00
 -- url     : https://prove2.me/theorems/a3d34674-c90a-5f31-af8a-413e42f5d0b5

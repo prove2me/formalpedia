@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_bc.Thm_Formalism_MainNotions_TestSideWords_tensor_operators_holds
 -- name    : Formalism.MainNotions.TestSideWords.tensor_operators_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:47:21.813033+00:00
 -- url     : https://prove2.me/theorems/9cbc867d-29d0-55af-ab35-17c90b078c91

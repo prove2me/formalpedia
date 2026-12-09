@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_1c.Thm_GlobalTheory_T_levyProductMapToFourierJacobi_preimage_integralGL
 -- name    : GlobalTheory.T.levyProductMapToFourierJacobi_preimage_integralGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:26:15.42095+00:00
 -- url     : https://prove2.me/theorems/e21c68d6-a27d-5ac6-9d01-3ca0d75cc89b

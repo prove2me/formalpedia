@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_07.Thm_GlobalTheory_CuspFrom_KeyHol_exists_sec_rdU_ne_zero
 -- name    : GlobalTheory.CuspFrom.KeyHol.exists_sec_rdU_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:39:06.338747+00:00
 -- url     : https://prove2.me/theorems/16079cbe-6f37-5eb2-9f57-fa521df670b8

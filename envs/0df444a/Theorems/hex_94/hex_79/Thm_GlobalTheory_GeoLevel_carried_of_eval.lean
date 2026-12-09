@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_79.Thm_GlobalTheory_GeoLevel_carried_of_eval
 -- name    : GlobalTheory.GeoLevel.carried_of_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:07:04.307248+00:00
 -- url     : https://prove2.me/theorems/947904e4-a3a5-5bf0-b13d-3a9606977708

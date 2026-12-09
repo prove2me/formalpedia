@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f7.Thm_P2M_Formalism_MainNotions_TestSideWords_vK_zero__75daeafd176b
 -- name    : P2M_Formalism_MainNotions_TestSideWords_vK_zero__75daeafd176b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:50:21.077021+00:00
 -- url     : https://prove2.me/theorems/40f70d5e-7648-5020-8774-52c5ca8cb508

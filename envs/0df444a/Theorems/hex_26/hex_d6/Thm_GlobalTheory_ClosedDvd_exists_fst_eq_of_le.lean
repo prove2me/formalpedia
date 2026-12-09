@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d6.Thm_GlobalTheory_ClosedDvd_exists_fst_eq_of_le
 -- name    : GlobalTheory.ClosedDvd.exists_fst_eq_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:36:41.590699+00:00
 -- url     : https://prove2.me/theorems/26d6ad9f-5baf-59fb-9989-71a6e47618e7

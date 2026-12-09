@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b0.Thm_GlobalTheory_SplitIdeleModulus_absFin_idemSum
 -- name    : GlobalTheory.SplitIdeleModulus.absFin_idemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:11:30.580125+00:00
 -- url     : https://prove2.me/theorems/6db07873-92c9-50ad-96ca-b5035b99c270

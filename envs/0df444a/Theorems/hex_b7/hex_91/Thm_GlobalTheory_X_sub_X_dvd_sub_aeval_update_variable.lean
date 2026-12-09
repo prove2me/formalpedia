@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_91.Thm_GlobalTheory_X_sub_X_dvd_sub_aeval_update_variable
 -- name    : GlobalTheory.X_sub_X_dvd_sub_aeval_update_variable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:52:38.539436+00:00
 -- url     : https://prove2.me/theorems/b7918cea-34b1-5ef8-8002-ca5ee4ca9df5

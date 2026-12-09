@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_12.Thm_GlobalTheory_ShFam_EigSpread_spread_basis
 -- name    : GlobalTheory.ShFam.EigSpread.spread_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:20:46.552485+00:00
 -- url     : https://prove2.me/theorems/3712be12-fa35-52ac-bf03-42547ef7d72b

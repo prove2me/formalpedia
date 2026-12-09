@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a8.Thm_GlobalTheory_CompanionTheory_Clozel_hasDerivAt_scalarCurve
 -- name    : GlobalTheory.CompanionTheory.Clozel.hasDerivAt_scalarCurve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:34:34.940591+00:00
 -- url     : https://prove2.me/theorems/0ea8b6cc-ef31-5a02-bf31-752d5336b018

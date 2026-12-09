@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0a.Thm_GlobalTheory_ThetaConst_TauValAt_frBor
 -- name    : GlobalTheory.ThetaConst.TauValAt.frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:13:49.318159+00:00
 -- url     : https://prove2.me/theorems/1d0a4b96-dce9-588e-9a46-2b089284ae81

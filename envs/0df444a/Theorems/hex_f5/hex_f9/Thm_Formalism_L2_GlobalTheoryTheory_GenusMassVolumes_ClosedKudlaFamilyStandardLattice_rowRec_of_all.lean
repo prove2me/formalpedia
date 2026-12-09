@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_f9.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_ClosedKudlaFamilyStandardLattice_rowRec_of_all
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.ClosedKudlaFamilyStandardLattice.rowRec_of_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:17:30.928281+00:00
 -- url     : https://prove2.me/theorems/f5f98a1e-5bcf-5dd7-b651-1b2741937895

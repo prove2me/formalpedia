@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_33.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IO_HfInt_closure
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.HfInt_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:44:12.269613+00:00
 -- url     : https://prove2.me/theorems/4433a99a-b67f-5975-a67b-10b095d923aa

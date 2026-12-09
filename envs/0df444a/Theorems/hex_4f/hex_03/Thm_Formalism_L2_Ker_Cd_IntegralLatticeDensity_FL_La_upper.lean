@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_03.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_FL_La_upper
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.La_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:28:00.787765+00:00
 -- url     : https://prove2.me/theorems/4f03c0b0-7df8-5288-89e6-b996341f23e5

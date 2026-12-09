@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_18.Thm_P2M_GlobalTheory_SphEis_UnipCrd_cT_sub__111fa5813c8d
 -- name    : P2M_GlobalTheory_SphEis_UnipCrd_cT_sub__111fa5813c8d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:20:13.639483+00:00
 -- url     : https://prove2.me/theorems/e91891e0-5aeb-5517-9cb4-15550cd73c41

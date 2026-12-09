@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ab.Thm_GlobalTheory_TorRef_dominates_of_map_on_part
 -- name    : GlobalTheory.TorRef.dominates_of_map_on_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:49:10.688978+00:00
 -- url     : https://prove2.me/theorems/4fabdecb-74b2-5b41-bb26-cf05a956f00e

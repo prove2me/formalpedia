@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_6c.Thm_GlobalTheory_UnitaryClasses_existForm
 -- name    : GlobalTheory.UnitaryClasses.existForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:19:44.41176+00:00
 -- url     : https://prove2.me/theorems/196c6848-3839-5b09-bffe-e98839918369

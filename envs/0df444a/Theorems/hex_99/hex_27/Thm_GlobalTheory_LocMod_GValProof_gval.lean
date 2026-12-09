@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_27.Thm_GlobalTheory_LocMod_GValProof_gval
 -- name    : GlobalTheory.LocMod.GValProof.gval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:22:01.670652+00:00
 -- url     : https://prove2.me/theorems/9927ac60-99e9-542d-bbbe-0033845fd027

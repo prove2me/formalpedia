@@ -53703,33 +53703,33 @@
 {"parent": "MetricMinTest.Supplement.theorem_5_1", "child": "MetricMinTest_certWorkload", "via": ["statement"]}
 {"parent": "MetricMinTest.Supplement.theorem_5_1", "child": "MetricMinTest_geomMetric", "via": ["statement"]}
 {"parent": "MetricMinTest.Supplement.theorem_5_1", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_6_1", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_6_1", "child": "MetricMinTest_Supplement_IsBallCover", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_6_1", "child": "MetricMinTest_Supplement_ballCoverCost", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_6_1", "child": "MetricMinTest_centerProfile", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_6_1", "child": "MetricMinTest_certWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_6_1", "child": "MetricMinTest_distProfile", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_6_1", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_3", "child": "MetricMinTest_Bstar", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_3", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_3", "child": "MetricMinTest_Supplement_Cstar", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_3", "child": "MetricMinTest_Supplement_mixedWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_3", "child": "MetricMinTest_Supplement_singleCoverInf", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_3", "child": "MetricMinTest_certWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_3", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_4", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_4", "child": "MetricMinTest_Supplement_mixedWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_4", "child": "MetricMinTest_certWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_4", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_5", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_5", "child": "MetricMinTest_Supplement_mixedWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_7", "child": "MetricMinTest_Bstar", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_7", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_7", "child": "MetricMinTest_Supplement_Cstar", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_7", "child": "MetricMinTest_Supplement_mixedWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_7", "child": "MetricMinTest_Supplement_singleCoverInf", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_7", "child": "MetricMinTest_certWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_7_7", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_6_1", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_6_1", "child": "MetricMinTest_Supplement_IsBallCover", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_6_1", "child": "MetricMinTest_Supplement_ballCoverCost", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_6_1", "child": "MetricMinTest_centerProfile", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_6_1", "child": "MetricMinTest_certWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_6_1", "child": "MetricMinTest_distProfile", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_6_1", "child": "MetricMinTest_infoWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_3", "child": "MetricMinTest_Bstar", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_3", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_3", "child": "MetricMinTest_Supplement_Cstar", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_3", "child": "MetricMinTest_Supplement_mixedWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_3", "child": "MetricMinTest_Supplement_singleCoverInf", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_3", "child": "MetricMinTest_certWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_3", "child": "MetricMinTest_infoWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_4", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_4", "child": "MetricMinTest_Supplement_mixedWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_4", "child": "MetricMinTest_certWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_4", "child": "MetricMinTest_infoWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_5", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_5", "child": "MetricMinTest_Supplement_mixedWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_7", "child": "MetricMinTest_Bstar", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_7", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_7", "child": "MetricMinTest_Supplement_Cstar", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_7", "child": "MetricMinTest_Supplement_mixedWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_7", "child": "MetricMinTest_Supplement_singleCoverInf", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_7", "child": "MetricMinTest_certWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_7_7", "child": "MetricMinTest_infoWorkload", "via": ["solution", "statement"]}
 {"parent": "MetricMinTest.Supplement.theorem_B", "child": "MetricMinTest_Bna", "via": ["statement"]}
 {"parent": "MetricMinTest.Supplement.theorem_B", "child": "MetricMinTest_Bstar", "via": ["statement"]}
 {"parent": "MetricMinTest.Supplement.theorem_B", "child": "MetricMinTest_Cna", "via": ["statement"]}
@@ -53747,56 +53747,56 @@
 {"parent": "MetricMinTest.Supplement.theorem_C_1", "child": "MetricMinTest_IsRCover", "via": ["solution", "statement"]}
 {"parent": "MetricMinTest.Supplement.theorem_C_1", "child": "MetricMinTest_Supplement_twoPhase", "via": ["solution", "statement"]}
 {"parent": "MetricMinTest.Supplement.theorem_C_1", "child": "MetricMinTest_Tester_IsValid", "via": ["solution", "statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_D", "child": "MetricMinTest_Bstar", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_D", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_D", "child": "MetricMinTest_certWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_D", "child": "MetricMinTest_dm", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_D", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_D_2", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_D_2", "child": "MetricMinTest_Supplement_IsBallCover", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_D_2", "child": "MetricMinTest_Supplement_ballCoverCost", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_D_2", "child": "MetricMinTest_Supplement_randBall", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_D_2", "child": "MetricMinTest_Tester_IsValid", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_D_3", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_D_3", "child": "MetricMinTest_Supplement_IsBallCover", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_D_3", "child": "MetricMinTest_Supplement_ballCoverCost", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_D_3", "child": "MetricMinTest_Tester_IsValid", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_E", "child": "MetricMinTest_Bstar", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_E", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_E", "child": "MetricMinTest_Supplement_mixedWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_E", "child": "MetricMinTest_Supplement_singleCoverInf", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_E", "child": "MetricMinTest_certWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_E", "child": "MetricMinTest_dm", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_E", "child": "MetricMinTest_infoWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_H_1", "child": "MetricMinTest_Ddelta", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_H_1", "child": "MetricMinTest_IsViolating", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_H_1", "child": "MetricMinTest_Supplement_InBlockClass", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_H_1", "child": "MetricMinTest_Supplement_IsBlockPositive", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_H_1", "child": "MetricMinTest_Supplement_IsValidOn", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_H_1", "child": "MetricMinTest_Supplement_blockWorkload", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_H_1", "child": "MetricMinTest_signedBernoulli", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_I_1", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_I_1", "child": "MetricMinTest_Supplement_Cstar", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_I_1", "child": "MetricMinTest_Supplement_coverNumber", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_I_1", "child": "MetricMinTest_Supplement_packingNumber", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_I_1", "child": "MetricMinTest_Supplement_seqTester", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_I_1", "child": "MetricMinTest_Tester_IsValid", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_J_1", "child": "MetricMinTest_Ddelta", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_J_1", "child": "MetricMinTest_IsViolating", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_J_1", "child": "MetricMinTest_Supplement_IsTwoLaw", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_J_1", "child": "MetricMinTest_Supplement_IsValidOn", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_J_1", "child": "MetricMinTest_Supplement_seqTester", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_J_1", "child": "MetricMinTest_signedBernoulli", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_K_2", "child": "MetricMinTest_Supplement_IsCertCover", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_K_2", "child": "MetricMinTest_Supplement_IsValidOn", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_K_2", "child": "MetricMinTest_Supplement_certCoverCost", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_K_2", "child": "MetricMinTest_Supplement_certCoverOpt", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_K_3", "child": "MetricMinTest_Ddelta", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_K_3", "child": "MetricMinTest_IsViolating", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_K_3", "child": "MetricMinTest_Supplement_BstarOn", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_K_3", "child": "MetricMinTest_Supplement_CstarOn", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_K_3", "child": "MetricMinTest_Supplement_IsAbsorbingChain", "via": ["statement"]}
-{"parent": "MetricMinTest.Supplement.theorem_K_3", "child": "MetricMinTest_Supplement_IsSuperharmonic", "via": ["statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_D", "child": "MetricMinTest_Bstar", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_D", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_D", "child": "MetricMinTest_certWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_D", "child": "MetricMinTest_dm", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_D", "child": "MetricMinTest_infoWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_D_2", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_D_2", "child": "MetricMinTest_Supplement_IsBallCover", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_D_2", "child": "MetricMinTest_Supplement_ballCoverCost", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_D_2", "child": "MetricMinTest_Supplement_randBall", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_D_2", "child": "MetricMinTest_Tester_IsValid", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_D_3", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_D_3", "child": "MetricMinTest_Supplement_IsBallCover", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_D_3", "child": "MetricMinTest_Supplement_ballCoverCost", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_D_3", "child": "MetricMinTest_Tester_IsValid", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_E", "child": "MetricMinTest_Bstar", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_E", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_E", "child": "MetricMinTest_Supplement_mixedWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_E", "child": "MetricMinTest_Supplement_singleCoverInf", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_E", "child": "MetricMinTest_certWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_E", "child": "MetricMinTest_dm", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_E", "child": "MetricMinTest_infoWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_H_1", "child": "MetricMinTest_Ddelta", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_H_1", "child": "MetricMinTest_IsViolating", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_H_1", "child": "MetricMinTest_Supplement_InBlockClass", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_H_1", "child": "MetricMinTest_Supplement_IsBlockPositive", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_H_1", "child": "MetricMinTest_Supplement_IsValidOn", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_H_1", "child": "MetricMinTest_Supplement_blockWorkload", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_H_1", "child": "MetricMinTest_signedBernoulli", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_I_1", "child": "MetricMinTest_IsPseudometric", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_I_1", "child": "MetricMinTest_Supplement_Cstar", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_I_1", "child": "MetricMinTest_Supplement_coverNumber", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_I_1", "child": "MetricMinTest_Supplement_packingNumber", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_I_1", "child": "MetricMinTest_Supplement_seqTester", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_I_1", "child": "MetricMinTest_Tester_IsValid", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_J_1", "child": "MetricMinTest_Ddelta", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_J_1", "child": "MetricMinTest_IsViolating", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_J_1", "child": "MetricMinTest_Supplement_IsTwoLaw", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_J_1", "child": "MetricMinTest_Supplement_IsValidOn", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_J_1", "child": "MetricMinTest_Supplement_seqTester", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_J_1", "child": "MetricMinTest_signedBernoulli", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_K_2", "child": "MetricMinTest_Supplement_IsCertCover", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_K_2", "child": "MetricMinTest_Supplement_IsValidOn", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_K_2", "child": "MetricMinTest_Supplement_certCoverCost", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_K_2", "child": "MetricMinTest_Supplement_certCoverOpt", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_K_3", "child": "MetricMinTest_Ddelta", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_K_3", "child": "MetricMinTest_IsViolating", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_K_3", "child": "MetricMinTest_Supplement_BstarOn", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_K_3", "child": "MetricMinTest_Supplement_CstarOn", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_K_3", "child": "MetricMinTest_Supplement_IsAbsorbingChain", "via": ["solution", "statement"]}
+{"parent": "MetricMinTest.Supplement.theorem_K_3", "child": "MetricMinTest_Supplement_IsSuperharmonic", "via": ["solution", "statement"]}
 {"parent": "MetricMinTest.lemma_4_8", "child": "MetricMinTest_certWorkload", "via": ["solution", "statement"]}
 {"parent": "MetricMinTest.lemma_4_8", "child": "MetricMinTest_corrPsi", "via": ["solution", "statement"]}
 {"parent": "MetricMinTest.lemma_4_8", "child": "MetricMinTest_geomMetric", "via": ["solution", "statement"]}

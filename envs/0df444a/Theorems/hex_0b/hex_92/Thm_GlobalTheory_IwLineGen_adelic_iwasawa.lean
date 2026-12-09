@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_92.Thm_GlobalTheory_IwLineGen_adelic_iwasawa
 -- name    : GlobalTheory.IwLineGen.adelic_iwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:02:53.99925+00:00
 -- url     : https://prove2.me/theorems/0b925a67-0dcb-5fe0-9413-e071cb48a9fd

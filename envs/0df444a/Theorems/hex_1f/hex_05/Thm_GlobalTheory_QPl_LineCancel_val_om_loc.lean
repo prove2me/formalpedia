@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_05.Thm_GlobalTheory_QPl_LineCancel_val_om_loc
 -- name    : GlobalTheory.QPl.LineCancel.val_om_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:28:50.839457+00:00
 -- url     : https://prove2.me/theorems/1f05c0e4-8649-5805-992d-af8303343eb4

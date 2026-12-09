@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_83.Thm_Formalism_MainNotions_ColumnSystems_Pf_key3At
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.key3At
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:23:54.063697+00:00
 -- url     : https://prove2.me/theorems/8483f32a-5ffe-53e2-bd17-71ed61a15b18

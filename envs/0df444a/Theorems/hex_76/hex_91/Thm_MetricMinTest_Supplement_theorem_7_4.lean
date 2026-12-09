@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_91.Thm_MetricMinTest_Supplement_theorem_7_4
 -- name    : MetricMinTest.Supplement.theorem_7_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T02:44:42.713936+00:00
 -- url     : https://prove2.me/theorems/7691a772-9456-411b-add7-4873f54e8b7d

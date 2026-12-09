@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ca.Thm_GlobalTheory_T_lastStep_twist_level_contains_principal_congruence
 -- name    : GlobalTheory.T.lastStep_twist_level_contains_principal_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:09:58.019147+00:00
 -- url     : https://prove2.me/theorems/97caadd4-b344-5fa2-ad71-f6862230e669

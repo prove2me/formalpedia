@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_44.Thm_GlobalTheory_FrameLog_mulVec_eq_sum_colP
 -- name    : GlobalTheory.FrameLog.mulVec_eq_sum_colP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:36:21.765981+00:00
 -- url     : https://prove2.me/theorems/3e44cde8-8a19-5c30-99ad-623cad72eed7

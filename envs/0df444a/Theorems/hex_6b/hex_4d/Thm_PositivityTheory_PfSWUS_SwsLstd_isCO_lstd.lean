@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_4d.Thm_PositivityTheory_PfSWUS_SwsLstd_isCO_lstd
 -- name    : PositivityTheory.PfSWUS.SwsLstd.isCO_lstd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:55:01.9872+00:00
 -- url     : https://prove2.me/theorems/6b4dc837-cd0c-58e6-9fe7-4bf10c392f65

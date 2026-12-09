@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9f.Thm_GlobalTheory_ShortModelTie_integral_ps
 -- name    : GlobalTheory.ShortModelTie.integral_ps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:43:55.253066+00:00
 -- url     : https://prove2.me/theorems/d79fc0e2-c0e6-5fde-9847-d8339a70565e

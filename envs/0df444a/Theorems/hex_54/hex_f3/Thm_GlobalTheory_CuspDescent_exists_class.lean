@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f3.Thm_GlobalTheory_CuspDescent_exists_class
 -- name    : GlobalTheory.CuspDescent.exists_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:35:39.859489+00:00
 -- url     : https://prove2.me/theorems/54f351f0-fd6f-50a5-8ec0-f2f525bde576

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_8e.Thm_AgnGaussTomo_cayley_husimi_profile
 -- name    : AgnGaussTomo.cayley_husimi_profile
--- status  : Open
+-- status  : Proved
 -- author  : @Senrui Chen
 -- created : 2026-12-08T22:18:57.38274+00:00
 -- url     : https://prove2.me/theorems/688e9533-07ff-57d2-9188-10e710a02806

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_74.Thm_GlobalTheory_T_lineProjection_mem_homLatticeCompletion
 -- name    : GlobalTheory.T.lineProjection_mem_homLatticeCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:24:23.400532+00:00
 -- url     : https://prove2.me/theorems/c37443df-c989-5e6b-9b03-bf84efe7e343

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_04.Thm_GlobalTheory_LocFrame_rat_xZeroQ
 -- name    : GlobalTheory.LocFrame.rat_xZeroQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:47:37.598515+00:00
 -- url     : https://prove2.me/theorems/8c040dc2-375d-59c9-8e32-92a461e93b7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_9b.Thm_GlobalTheory_CompanionTheory_CapelliTrace_coeff_eq_zero_of_forall
 -- name    : GlobalTheory.CompanionTheory.CapelliTrace.coeff_eq_zero_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:33:44.946399+00:00
 -- url     : https://prove2.me/theorems/f29b15e2-7942-53b4-8aa7-00d9c7387f85

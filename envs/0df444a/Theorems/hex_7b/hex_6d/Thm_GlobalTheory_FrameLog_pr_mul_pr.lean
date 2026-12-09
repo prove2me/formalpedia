@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6d.Thm_GlobalTheory_FrameLog_pr_mul_pr
 -- name    : GlobalTheory.FrameLog.pr_mul_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:16:35.557001+00:00
 -- url     : https://prove2.me/theorems/7b6d17e8-1c3c-5d1a-9240-1ff598b18792

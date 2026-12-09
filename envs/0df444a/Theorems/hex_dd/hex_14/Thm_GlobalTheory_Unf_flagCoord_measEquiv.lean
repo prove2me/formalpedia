@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_14.Thm_GlobalTheory_Unf_flagCoord_measEquiv
 -- name    : GlobalTheory.Unf.flagCoord_measEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:26:32.796504+00:00
 -- url     : https://prove2.me/theorems/dd14527b-a9b6-57d6-920e-4ba27c554069

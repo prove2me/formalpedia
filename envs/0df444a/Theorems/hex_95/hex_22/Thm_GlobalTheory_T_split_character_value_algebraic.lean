@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_22.Thm_GlobalTheory_T_split_character_value_algebraic
 -- name    : GlobalTheory.T.split_character_value_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:12:10.105985+00:00
 -- url     : https://prove2.me/theorems/9522cafb-ce7e-580d-be88-81d332341ca2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c8.Thm_GlobalTheory_ThK_CuspTransfer_Smooth_local_iwasawa
 -- name    : GlobalTheory.ThK.CuspTransfer.Smooth.local_iwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:31:31.616344+00:00
 -- url     : https://prove2.me/theorems/08c831e0-29b9-50ec-b343-c9022652221a

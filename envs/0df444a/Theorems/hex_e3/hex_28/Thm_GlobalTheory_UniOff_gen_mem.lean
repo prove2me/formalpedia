@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_28.Thm_GlobalTheory_UniOff_gen_mem
 -- name    : GlobalTheory.UniOff.gen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:18:26.493093+00:00
 -- url     : https://prove2.me/theorems/e3285832-6dac-59b4-960c-92aad27aa570

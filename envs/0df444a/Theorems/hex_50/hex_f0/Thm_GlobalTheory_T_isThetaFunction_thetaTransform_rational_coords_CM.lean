@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f0.Thm_GlobalTheory_T_isThetaFunction_thetaTransform_rational_coords_CM
 -- name    : GlobalTheory.T.isThetaFunction_thetaTransform_rational_coords_CM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:48:36.863517+00:00
 -- url     : https://prove2.me/theorems/50f068d2-0f04-50a9-b5df-e67c5ef84522

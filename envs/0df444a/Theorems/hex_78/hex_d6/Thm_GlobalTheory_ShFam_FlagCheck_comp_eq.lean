@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d6.Thm_GlobalTheory_ShFam_FlagCheck_comp_eq
 -- name    : GlobalTheory.ShFam.FlagCheck.comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:43:10.086789+00:00
 -- url     : https://prove2.me/theorems/78d606bf-36ee-590b-b4ed-cdd34ee04c60

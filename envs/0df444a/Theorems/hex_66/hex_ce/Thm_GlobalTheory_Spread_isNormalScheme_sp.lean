@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ce.Thm_GlobalTheory_Spread_isNormalScheme_sp
 -- name    : GlobalTheory.Spread.isNormalScheme_sp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:53:56.71801+00:00
 -- url     : https://prove2.me/theorems/66cef0d0-632b-5092-b32b-4d4ac258a64e

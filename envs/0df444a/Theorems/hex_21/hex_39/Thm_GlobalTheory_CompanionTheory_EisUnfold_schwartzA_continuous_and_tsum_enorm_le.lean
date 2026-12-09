@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_39.Thm_GlobalTheory_CompanionTheory_EisUnfold_schwartzA_continuous_and_tsum_enorm_le
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.schwartzA_continuous_and_tsum_enorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:17:07.665774+00:00
 -- url     : https://prove2.me/theorems/213957b3-9a0e-50b4-9ee9-ea2b1bacb420

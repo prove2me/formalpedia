@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7b.Thm_GlobalTheory_Mean4O_ReadsProj_halfWeight_triv
 -- name    : GlobalTheory.Mean4O.ReadsProj.halfWeight_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:42:35.555565+00:00
 -- url     : https://prove2.me/theorems/007bd487-06dd-5924-91f2-b0af869e9030

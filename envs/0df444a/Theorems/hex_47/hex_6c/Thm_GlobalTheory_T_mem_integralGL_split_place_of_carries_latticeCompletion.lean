@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6c.Thm_GlobalTheory_T_mem_integralGL_split_place_of_carries_latticeCompletion
 -- name    : GlobalTheory.T.mem_integralGL_split_place_of_carries_latticeCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:45:49.052709+00:00
 -- url     : https://prove2.me/theorems/476ca103-86c4-5dbc-afe0-4be234c3d043

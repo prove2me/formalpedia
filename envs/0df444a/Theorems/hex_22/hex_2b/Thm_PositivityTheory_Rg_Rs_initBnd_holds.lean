@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_2b.Thm_PositivityTheory_Rg_Rs_initBnd_holds
 -- name    : PositivityTheory.Rg.Rs.initBnd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:03:27.867833+00:00
 -- url     : https://prove2.me/theorems/222b1e08-e830-5084-b9a5-499140128e4a

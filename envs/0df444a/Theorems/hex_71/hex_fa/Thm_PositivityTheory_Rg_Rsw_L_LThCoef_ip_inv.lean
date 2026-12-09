@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_fa.Thm_PositivityTheory_Rg_Rsw_L_LThCoef_ip_inv
 -- name    : PositivityTheory.Rg.Rsw.L.LThCoef.ip_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:51:48.543642+00:00
 -- url     : https://prove2.me/theorems/71fa8cca-1623-548e-8d68-0489bad0af17

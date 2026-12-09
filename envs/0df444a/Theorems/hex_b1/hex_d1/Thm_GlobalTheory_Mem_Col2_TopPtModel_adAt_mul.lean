@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d1.Thm_GlobalTheory_Mem_Col2_TopPtModel_adAt_mul
 -- name    : GlobalTheory.Mem.Col2.TopPtModel.adAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:16:53.283508+00:00
 -- url     : https://prove2.me/theorems/b1d11ad3-30a9-53a8-9363-ec70e4038416

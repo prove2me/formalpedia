@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_81.Thm_GlobalTheory_CompanionTheory_ShearGrowth_exists_compact_fin
 -- name    : GlobalTheory.CompanionTheory.ShearGrowth.exists_compact_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:36:14.257483+00:00
 -- url     : https://prove2.me/theorems/dd810977-f6e2-57b5-94f9-3c16df29a6e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_79.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_CS_K_repr
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.CS.K_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:15:51.867338+00:00
 -- url     : https://prove2.me/theorems/d479a04a-582c-572f-b6da-7af7f14e5469

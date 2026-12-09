@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9f.Thm_GlobalTheory_FrameConstMove_anFib_frMove
 -- name    : GlobalTheory.FrameConstMove.anFib_frMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:39:14.549437+00:00
 -- url     : https://prove2.me/theorems/3f9fdeec-7a5e-5522-9f55-8d56f99417e1

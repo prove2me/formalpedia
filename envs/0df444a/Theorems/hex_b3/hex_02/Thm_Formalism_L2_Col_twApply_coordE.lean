@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_02.Thm_Formalism_L2_Col_twApply_coordE
 -- name    : Formalism.L2.Col.twApply_coordE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:43:34.987681+00:00
 -- url     : https://prove2.me/theorems/b3021592-1712-5425-aced-622d5ea36fc9

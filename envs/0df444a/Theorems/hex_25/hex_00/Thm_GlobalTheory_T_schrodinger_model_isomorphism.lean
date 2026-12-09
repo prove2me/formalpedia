@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_00.Thm_GlobalTheory_T_schrodinger_model_isomorphism
 -- name    : GlobalTheory.T.schrodinger_model_isomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:34:04.06084+00:00
 -- url     : https://prove2.me/theorems/250022bb-130e-5020-87c7-e45f382eff61

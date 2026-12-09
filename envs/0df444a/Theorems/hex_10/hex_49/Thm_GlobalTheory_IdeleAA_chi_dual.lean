@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_49.Thm_GlobalTheory_IdeleAA_chi_dual
 -- name    : GlobalTheory.IdeleAA.chi_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:47:51.213619+00:00
 -- url     : https://prove2.me/theorems/104960c5-4aec-585c-b916-5f7b08ee9a54

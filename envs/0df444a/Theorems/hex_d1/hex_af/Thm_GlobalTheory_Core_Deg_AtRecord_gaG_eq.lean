@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_af.Thm_GlobalTheory_Core_Deg_AtRecord_gaG_eq
 -- name    : GlobalTheory.Core.Deg.AtRecord.gaG_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:37:47.463477+00:00
 -- url     : https://prove2.me/theorems/d1af3aa1-ff66-5fd0-ae48-825ffd741879

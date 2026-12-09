@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_bd.Thm_GlobalTheory_Mem_Col2_TopPtModel_adAt_of_prV
 -- name    : GlobalTheory.Mem.Col2.TopPtModel.adAt_of_prV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:13:27.461516+00:00
 -- url     : https://prove2.me/theorems/f3bdb58c-cc05-5cef-b605-2bbc98136ada

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_77.Thm_GlobalTheory_CompanionTheory_CuspForms_memL2_and_bounded_of_normalised
 -- name    : GlobalTheory.CompanionTheory.CuspForms.memL2_and_bounded_of_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:18:20.70342+00:00
 -- url     : https://prove2.me/theorems/cf77f45a-1779-531a-806f-3ead5e6463bd

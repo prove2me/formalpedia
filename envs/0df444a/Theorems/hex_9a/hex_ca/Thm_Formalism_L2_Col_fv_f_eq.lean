@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ca.Thm_Formalism_L2_Col_fv_f_eq
 -- name    : Formalism.L2.Col.fv_f_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:16:43.515221+00:00
 -- url     : https://prove2.me/theorems/9aca6998-507c-5411-a8ee-1cdd4ff243dd

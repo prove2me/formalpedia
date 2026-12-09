@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_86.Thm_GlobalTheory_CompanionTheory_ClozelHerm_op_lie_single_neg
 -- name    : GlobalTheory.CompanionTheory.ClozelHerm.op_lie_single_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:32:05.15484+00:00
 -- url     : https://prove2.me/theorems/2e86ab5a-d39c-58f5-b390-e3e81714aea4

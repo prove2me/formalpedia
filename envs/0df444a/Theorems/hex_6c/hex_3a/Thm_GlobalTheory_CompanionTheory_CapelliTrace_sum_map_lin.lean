@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_3a.Thm_GlobalTheory_CompanionTheory_CapelliTrace_sum_map_lin
 -- name    : GlobalTheory.CompanionTheory.CapelliTrace.sum_map_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:34:26.545365+00:00
 -- url     : https://prove2.me/theorems/6c3a3529-e6d5-5c8e-8f1a-ecbf6405c8ba

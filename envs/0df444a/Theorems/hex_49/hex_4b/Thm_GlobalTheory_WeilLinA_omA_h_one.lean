@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_4b.Thm_GlobalTheory_WeilLinA_omA_h_one
 -- name    : GlobalTheory.WeilLinA.omA_h_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:16:20.913959+00:00
 -- url     : https://prove2.me/theorems/494b8665-1b8b-5e42-b93b-3bb3d53beb49

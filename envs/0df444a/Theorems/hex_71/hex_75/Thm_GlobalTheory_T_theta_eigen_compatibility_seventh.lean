@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_75.Thm_GlobalTheory_T_theta_eigen_compatibility_seventh
 -- name    : GlobalTheory.T.theta_eigen_compatibility_seventh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:16:33.725587+00:00
 -- url     : https://prove2.me/theorems/7175a9ef-0441-5105-8233-52a488f6ce55

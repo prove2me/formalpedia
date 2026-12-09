@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_0b.Thm_Formalism_L2_GlobalTheoryTheory_ColOpen_hcSeq_zero_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.ColOpen.hcSeq_zero_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:00:07.043169+00:00
 -- url     : https://prove2.me/theorems/b70b4fa1-d599-50bf-8411-fdf6a064376a

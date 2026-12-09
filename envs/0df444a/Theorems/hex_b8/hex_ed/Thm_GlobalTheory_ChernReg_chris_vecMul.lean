@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ed.Thm_GlobalTheory_ChernReg_chris_vecMul
 -- name    : GlobalTheory.ChernReg.chris_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:34:45.356274+00:00
 -- url     : https://prove2.me/theorems/b8eda3db-1463-503a-b0e3-6882ef23b29d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b1.Thm_Renaud2019_Parisian_rate_limits
 -- name    : Renaud2019.Parisian.rate_limits
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T20:00:41.908019+00:00
 -- url     : https://prove2.me/theorems/76b181c4-dbca-5fb7-9bdc-56ddc59be5e1

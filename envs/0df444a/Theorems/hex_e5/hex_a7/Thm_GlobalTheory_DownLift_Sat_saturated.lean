@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a7.Thm_GlobalTheory_DownLift_Sat_saturated
 -- name    : GlobalTheory.DownLift.Sat.saturated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:12:39.280407+00:00
 -- url     : https://prove2.me/theorems/e5a77d2e-ade2-58d3-b6ea-38bc622d0481

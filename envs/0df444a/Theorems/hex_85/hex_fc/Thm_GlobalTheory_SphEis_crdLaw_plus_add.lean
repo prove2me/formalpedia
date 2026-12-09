@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fc.Thm_GlobalTheory_SphEis_crdLaw_plus_add
 -- name    : GlobalTheory.SphEis.crdLaw_plus_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:45:08.525408+00:00
 -- url     : https://prove2.me/theorems/85fcecd9-f789-53b8-9e21-9cb443ec5a4a

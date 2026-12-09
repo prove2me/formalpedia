@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_55.Thm_GlobalTheory_ShFam_EigLoc_vec_eig_iff
 -- name    : GlobalTheory.ShFam.EigLoc.vec_eig_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:47:34.441571+00:00
 -- url     : https://prove2.me/theorems/8055b7c0-f7ca-52c2-a731-97c79771c1c0

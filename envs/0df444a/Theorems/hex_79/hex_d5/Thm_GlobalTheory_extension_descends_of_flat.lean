@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d5.Thm_GlobalTheory_extension_descends_of_flat
 -- name    : GlobalTheory.extension_descends_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:14:40.491698+00:00
 -- url     : https://prove2.me/theorems/79d5cfd0-28a2-5f2c-b59c-1e80ef46c986

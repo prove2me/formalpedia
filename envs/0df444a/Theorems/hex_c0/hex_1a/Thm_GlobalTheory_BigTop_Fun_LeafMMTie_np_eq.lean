@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_1a.Thm_GlobalTheory_BigTop_Fun_LeafMMTie_np_eq
 -- name    : GlobalTheory.BigTop.Fun.LeafMMTie.np_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:39:11.737264+00:00
 -- url     : https://prove2.me/theorems/c01a44ef-9980-520b-908a-ffb24a8a5374

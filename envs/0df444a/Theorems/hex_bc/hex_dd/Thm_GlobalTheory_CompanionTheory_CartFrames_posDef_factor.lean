@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_dd.Thm_GlobalTheory_CompanionTheory_CartFrames_posDef_factor
 -- name    : GlobalTheory.CompanionTheory.CartFrames.posDef_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:04:17.995044+00:00
 -- url     : https://prove2.me/theorems/bcdd3d11-1192-5ba8-879b-12c1574a39c4

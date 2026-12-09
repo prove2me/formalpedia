@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_fe.Thm_GlobalTheory_ConeRearr_inclR_inj
 -- name    : GlobalTheory.ConeRearr.inclR_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:15:21.836157+00:00
 -- url     : https://prove2.me/theorems/43fe0874-d4b2-557a-a583-06fdccb11c0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9f.Thm_GlobalTheory_T_modularCharacter_adelic_GL_eq_one
 -- name    : GlobalTheory.T.modularCharacter_adelic_GL_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:54:12.927747+00:00
 -- url     : https://prove2.me/theorems/529f9968-6867-5573-ad70-4eaa12060e51

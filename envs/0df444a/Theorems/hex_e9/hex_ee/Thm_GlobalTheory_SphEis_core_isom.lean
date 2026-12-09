@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ee.Thm_GlobalTheory_SphEis_core_isom
 -- name    : GlobalTheory.SphEis.core_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:07:47.323205+00:00
 -- url     : https://prove2.me/theorems/e9ee48fe-c3e1-522e-aca7-9058295db440

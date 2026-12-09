@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_32.Thm_GlobalTheory_limEvT_pow_mul_of_topDomination
 -- name    : GlobalTheory.limEvT_pow_mul_of_topDomination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:06:53.762672+00:00
 -- url     : https://prove2.me/theorems/43326efd-d9f0-5c07-b01a-4e8a76128c0d

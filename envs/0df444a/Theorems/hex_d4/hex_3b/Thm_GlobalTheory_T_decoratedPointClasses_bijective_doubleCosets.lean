@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_3b.Thm_GlobalTheory_T_decoratedPointClasses_bijective_doubleCosets
 -- name    : GlobalTheory.T.decoratedPointClasses_bijective_doubleCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:10:00.193482+00:00
 -- url     : https://prove2.me/theorems/d43b46f5-1713-51ee-ba41-6cc7ad4680f2

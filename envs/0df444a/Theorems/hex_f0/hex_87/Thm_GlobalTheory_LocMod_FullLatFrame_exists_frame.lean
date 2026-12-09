@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_87.Thm_GlobalTheory_LocMod_FullLatFrame_exists_frame
 -- name    : GlobalTheory.LocMod.FullLatFrame.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:25:59.765384+00:00
 -- url     : https://prove2.me/theorems/f087e367-c79a-5797-a599-e56089260e63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c9.Thm_Formalism_L2_Col_twAn_single_int
 -- name    : Formalism.L2.Col.twAn_single_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:11:53.238352+00:00
 -- url     : https://prove2.me/theorems/b1c92fd8-6e35-5ee5-a79f-f7a6b757c3cf

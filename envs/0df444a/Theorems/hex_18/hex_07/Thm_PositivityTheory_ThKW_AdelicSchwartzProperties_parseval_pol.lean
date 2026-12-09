@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_07.Thm_PositivityTheory_ThKW_AdelicSchwartzProperties_parseval_pol
 -- name    : PositivityTheory.ThKW.AdelicSchwartzProperties.parseval_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:09:53.601132+00:00
 -- url     : https://prove2.me/theorems/1807fe1b-e366-5fa1-b66d-c99c1d5e4c48

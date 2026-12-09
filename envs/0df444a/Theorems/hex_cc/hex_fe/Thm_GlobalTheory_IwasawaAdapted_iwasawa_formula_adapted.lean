@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_fe.Thm_GlobalTheory_IwasawaAdapted_iwasawa_formula_adapted
 -- name    : GlobalTheory.IwasawaAdapted.iwasawa_formula_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:21:24.341754+00:00
 -- url     : https://prove2.me/theorems/ccfefaf6-ade1-5275-a15b-c6a6f94551a0

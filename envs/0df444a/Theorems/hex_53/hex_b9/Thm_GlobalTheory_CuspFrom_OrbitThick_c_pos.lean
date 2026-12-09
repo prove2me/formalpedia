@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b9.Thm_GlobalTheory_CuspFrom_OrbitThick_c_pos
 -- name    : GlobalTheory.CuspFrom.OrbitThick.c_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:18:34.34285+00:00
 -- url     : https://prove2.me/theorems/53b9666d-3b42-5d68-b06c-822f51a063c1

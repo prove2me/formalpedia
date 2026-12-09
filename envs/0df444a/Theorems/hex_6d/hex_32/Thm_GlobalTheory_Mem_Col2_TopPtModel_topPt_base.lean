@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_32.Thm_GlobalTheory_Mem_Col2_TopPtModel_topPt_base
 -- name    : GlobalTheory.Mem.Col2.TopPtModel.topPt_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:15:31.035235+00:00
 -- url     : https://prove2.me/theorems/6d326033-b9ec-5686-996e-4333a3425a1e

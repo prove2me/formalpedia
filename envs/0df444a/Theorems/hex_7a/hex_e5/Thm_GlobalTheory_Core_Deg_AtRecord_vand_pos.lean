@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e5.Thm_GlobalTheory_Core_Deg_AtRecord_vand_pos
 -- name    : GlobalTheory.Core.Deg.AtRecord.vand_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:40:08.31148+00:00
 -- url     : https://prove2.me/theorems/7ae503e5-9b91-5a86-90a0-0e1cc89409b5

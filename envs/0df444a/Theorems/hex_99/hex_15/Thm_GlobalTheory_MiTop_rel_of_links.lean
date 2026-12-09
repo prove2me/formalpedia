@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_15.Thm_GlobalTheory_MiTop_rel_of_links
 -- name    : GlobalTheory.MiTop.rel_of_links
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:07:31.644556+00:00
 -- url     : https://prove2.me/theorems/99152ddd-43b5-5c38-9672-c13e4dff22a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_6d.Thm_Noba2018_Periodic_expected_uniform_left_source_mesh_tendsto
 -- name    : Noba2018.Periodic.expected_uniform_left_source_mesh_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T20:30:59.895041+00:00
 -- url     : https://prove2.me/theorems/f46d810f-5391-5252-94b2-cca199cced5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5e.Thm_Formalism_L2_GlobalTheoryTheory_ColOpen_hcSeq_last_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.ColOpen.hcSeq_last_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:59:48.406428+00:00
 -- url     : https://prove2.me/theorems/e15eb648-6f06-5af8-810b-6c3db7876df4

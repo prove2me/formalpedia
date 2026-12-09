@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_cf.Thm_GlobalTheory_SpreadFromGeneric_exists_spread
 -- name    : GlobalTheory.SpreadFromGeneric.exists_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:08:36.355626+00:00
 -- url     : https://prove2.me/theorems/50cf8d87-019d-584d-8c2d-0e04e23cafb3

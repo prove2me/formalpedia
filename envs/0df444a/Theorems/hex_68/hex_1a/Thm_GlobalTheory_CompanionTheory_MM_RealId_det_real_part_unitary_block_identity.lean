@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_1a.Thm_GlobalTheory_CompanionTheory_MM_RealId_det_real_part_unitary_block_identity
 -- name    : GlobalTheory.CompanionTheory.MM.RealId.det_real_part_unitary_block_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:03:14.233521+00:00
 -- url     : https://prove2.me/theorems/681a3e0c-f58c-5493-88a0-543d897efd2b

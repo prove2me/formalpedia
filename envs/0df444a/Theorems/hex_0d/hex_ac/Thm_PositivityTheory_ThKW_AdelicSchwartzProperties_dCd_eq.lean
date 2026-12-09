@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ac.Thm_PositivityTheory_ThKW_AdelicSchwartzProperties_dCd_eq
 -- name    : PositivityTheory.ThKW.AdelicSchwartzProperties.dCd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:46:34.280228+00:00
 -- url     : https://prove2.me/theorems/0dac7292-9979-5a66-b459-6ee216130c69

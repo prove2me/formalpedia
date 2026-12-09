@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_95.Thm_GlobalTheory_Mean4O_ReadsProj_om_sameForm
 -- name    : GlobalTheory.Mean4O.ReadsProj.om_sameForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:42:55.760576+00:00
 -- url     : https://prove2.me/theorems/0295133a-ab9d-56e2-80f4-d00a7cddb333

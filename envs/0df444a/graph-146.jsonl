@@ -26897,7 +26897,7 @@
 {"parent": "PositivityTheory.Rg.Sw.Glob.IInvH.xyC_single", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_ZReAddZImStar", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.IInvH.xyC_single", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_InvGroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.RegSum.reg_of_isTransl", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_VtMoveSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkIntegral.RegSum.reg_of_isTransl", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
+{"parent": "GlobalTheory.HkIntegral.RegSum.reg_of_isTransl", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.RegSum.reg_of_isTransl", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_VGeIffExtended", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.RegSum.reg_of_isTransl", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_ThetaNuPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.RegSum.reg_of_isTransl", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsTranslSum", "via": ["solution", "statement"]}

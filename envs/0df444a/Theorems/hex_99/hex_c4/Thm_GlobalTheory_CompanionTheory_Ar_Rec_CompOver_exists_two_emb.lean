@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c4.Thm_GlobalTheory_CompanionTheory_Ar_Rec_CompOver_exists_two_emb
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.CompOver.exists_two_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:40:26.891421+00:00
 -- url     : https://prove2.me/theorems/99c481b8-b794-5404-82f9-eb91d1e96f79

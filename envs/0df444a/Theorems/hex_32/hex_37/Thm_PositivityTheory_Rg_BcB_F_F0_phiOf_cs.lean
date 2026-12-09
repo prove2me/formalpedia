@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_37.Thm_PositivityTheory_Rg_BcB_F_F0_phiOf_cs
 -- name    : PositivityTheory.Rg.BcB.F.F0.phiOf_cs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:48:49.196311+00:00
 -- url     : https://prove2.me/theorems/3237c38b-f2e5-521a-944f-915cca8204ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9b.Thm_GlobalTheory_SmallGauss_cplx_pairS
 -- name    : GlobalTheory.SmallGauss.cplx_pairS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:04:26.916577+00:00
 -- url     : https://prove2.me/theorems/099b3fc8-6ed5-53a8-b2f1-64db8e621f14

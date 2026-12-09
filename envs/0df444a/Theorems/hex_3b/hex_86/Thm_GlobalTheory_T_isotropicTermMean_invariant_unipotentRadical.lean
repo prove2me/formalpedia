@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_86.Thm_GlobalTheory_T_isotropicTermMean_invariant_unipotentRadical
 -- name    : GlobalTheory.T.isotropicTermMean_invariant_unipotentRadical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T10:22:01.446183+00:00
 -- url     : https://prove2.me/theorems/3b86af81-56ed-572e-9eee-a812ae0c367e

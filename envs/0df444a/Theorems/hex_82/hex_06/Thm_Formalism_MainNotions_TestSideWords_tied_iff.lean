@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_06.Thm_Formalism_MainNotions_TestSideWords_tied_iff
 -- name    : Formalism.MainNotions.TestSideWords.tied_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:34:24.64783+00:00
 -- url     : https://prove2.me/theorems/820640c8-1416-5a2f-8a4d-6eb265adf080

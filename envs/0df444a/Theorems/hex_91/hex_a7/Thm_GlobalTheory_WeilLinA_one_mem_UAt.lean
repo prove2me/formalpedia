@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a7.Thm_GlobalTheory_WeilLinA_one_mem_UAt
 -- name    : GlobalTheory.WeilLinA.one_mem_UAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:12:53.479819+00:00
 -- url     : https://prove2.me/theorems/91a7d399-4b59-5c32-9cdd-9b87ce1cc1ab

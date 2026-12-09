@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_bb.Thm_GlobalTheory_TorRef_blowup_of_isPullback_of_flat
 -- name    : GlobalTheory.TorRef.blowup_of_isPullback_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:15:15.321995+00:00
 -- url     : https://prove2.me/theorems/e7bb11a8-bcb8-58bb-a0be-02ff1fea8856

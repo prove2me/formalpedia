@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_13.Thm_PositivityTheory_PfSWUS_SwMatch_integrable_comp_conjH
 -- name    : PositivityTheory.PfSWUS.SwMatch.integrable_comp_conjH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:55:19.249836+00:00
 -- url     : https://prove2.me/theorems/2c13600c-ce81-5142-9414-0e5db592164d

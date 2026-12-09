@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_50.Thm_GlobalTheory_QTw_Inh_mT_spec
 -- name    : GlobalTheory.QTw.Inh.mT_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:41:50.988036+00:00
 -- url     : https://prove2.me/theorems/e950a6ac-2e3e-5eb1-b847-c41d7077d19d

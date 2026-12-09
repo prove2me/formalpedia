@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_84.Thm_GlobalTheory_Mem_Col2_RowTie_mem_Fi_iff
 -- name    : GlobalTheory.Mem.Col2.RowTie.mem_Fi_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:44:50.121893+00:00
 -- url     : https://prove2.me/theorems/d884db30-c5ae-5749-9850-ee1a8b05edf3

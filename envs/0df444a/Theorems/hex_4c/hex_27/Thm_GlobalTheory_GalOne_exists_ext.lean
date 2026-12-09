@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_27.Thm_GlobalTheory_GalOne_exists_ext
 -- name    : GlobalTheory.GalOne.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:17:31.008054+00:00
 -- url     : https://prove2.me/theorems/4c270a7e-81d9-56cb-aace-db99caccd1dc

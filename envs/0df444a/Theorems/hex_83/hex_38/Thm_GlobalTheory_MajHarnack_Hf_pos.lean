@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_38.Thm_GlobalTheory_MajHarnack_Hf_pos
 -- name    : GlobalTheory.MajHarnack.Hf_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:20:12.406632+00:00
 -- url     : https://prove2.me/theorems/833865d9-1509-5fef-b691-f7241b6cd276

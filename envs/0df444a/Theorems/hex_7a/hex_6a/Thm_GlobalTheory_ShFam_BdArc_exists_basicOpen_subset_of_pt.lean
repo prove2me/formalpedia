@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_6a.Thm_GlobalTheory_ShFam_BdArc_exists_basicOpen_subset_of_pt
 -- name    : GlobalTheory.ShFam.BdArc.exists_basicOpen_subset_of_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:42:27.407695+00:00
 -- url     : https://prove2.me/theorems/7a6a5e1e-cc8f-5cdb-9191-8d6f8203245b

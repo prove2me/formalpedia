@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_46.Thm_GlobalTheory_T_shift_commutes_levi_embedding
 -- name    : GlobalTheory.T.shift_commutes_levi_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:10:16.477529+00:00
 -- url     : https://prove2.me/theorems/2946ba72-ace6-59ef-9dda-6f2ebd65e373

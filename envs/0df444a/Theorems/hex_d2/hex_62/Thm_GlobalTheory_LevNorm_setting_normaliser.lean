@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_62.Thm_GlobalTheory_LevNorm_setting_normaliser
 -- name    : GlobalTheory.LevNorm.setting_normaliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:30:53.172307+00:00
 -- url     : https://prove2.me/theorems/d2627d80-c931-5775-a000-64de21830634

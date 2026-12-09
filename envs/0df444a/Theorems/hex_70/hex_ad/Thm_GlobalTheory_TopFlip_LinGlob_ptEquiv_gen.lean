@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ad.Thm_GlobalTheory_TopFlip_LinGlob_ptEquiv_gen
 -- name    : GlobalTheory.TopFlip.LinGlob.ptEquiv_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:19:21.940553+00:00
 -- url     : https://prove2.me/theorems/70ad54c6-087d-5c35-a067-3f9eba428f0b

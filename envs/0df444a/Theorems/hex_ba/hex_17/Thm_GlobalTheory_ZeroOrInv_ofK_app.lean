@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_17.Thm_GlobalTheory_ZeroOrInv_ofK_app
 -- name    : GlobalTheory.ZeroOrInv.ofK_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:08:43.361819+00:00
 -- url     : https://prove2.me/theorems/ba1797c3-7810-51d4-9540-f2648db541da

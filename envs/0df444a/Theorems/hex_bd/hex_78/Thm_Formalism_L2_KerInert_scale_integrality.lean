@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_78.Thm_Formalism_L2_KerInert_scale_integrality
 -- name    : Formalism.L2.KerInert.scale_integrality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:09:38.902485+00:00
 -- url     : https://prove2.me/theorems/bd78da3c-d7f8-5017-b48f-15cbeb0ef65b

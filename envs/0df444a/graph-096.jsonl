@@ -30668,7 +30668,7 @@
 {"parent": "Hlawka310.mixed_cases_Split329B2S1_Split329B5S1", "child": "HlawkaSchatten_DiagonalConstruction_BoxConvexity", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.Formal.CechDeRham.kunnethPushforward_cup_assoc", "child": "HodgeComputerFormal_CechDeRham_KunnethPushforward1", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k2516", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Renaud2019.Parisian.generator_above", "child": "Renaud2019_Parisian_Model", "via": ["statement"]}
+{"parent": "Renaud2019.Parisian.generator_above", "child": "Renaud2019_Parisian_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.coh.disjointRestrictEquiv_apply", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_CechModulesFunctorShortExactOfIsAffineOpen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.coh.disjointRestrictEquiv_apply", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_HigherDirectImagesVanishOfIsAffineHom", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k0344", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -32886,7 +32886,7 @@
 {"parent": "GlobalTheory.TorsionZero.constHom_apply", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_ExistsSecNonzeroLocusEqOfLbIso", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorsionZero.constHom_apply", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_CardZerosOnTorsionCosetLe", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k2993", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Renaud2019.Parisian.main_results", "child": "Renaud2019_Parisian_Model", "via": ["statement"]}
+{"parent": "Renaud2019.Parisian.main_results", "child": "Renaud2019_Parisian_Model", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_LatticePacking_full_d76969673ca8", "child": "P2M_GroundTheory_Heights__Heights_Vertical_FibreClosedComponent_full_9b72a19dbb39", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_LatticePacking_full_d76969673ca8", "child": "GroundTheory_HeightsAndTheta_Heights_WeightedHomogeneous_ChartFormEvalAgree", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_LatticePacking_full_d76969673ca8", "child": "GroundTheory_HeightsAndTheta_Heights_WeightedHomogeneous_PFibreCompDimZ", "via": ["solution", "statement"]}
@@ -47027,7 +47027,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3602", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.K.QS.inertia_triviality_clause", "child": "Formalism_AdmissibleDesigns_CharacterTrivialWhereLattice", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.K.QS.inertia_triviality_clause", "child": "Formalism_AdmissibleDesigns_InertiaActsTrivially", "via": ["solution", "statement"]}
-{"parent": "Renaud2019.Parisian.occupation_discount", "child": "Renaud2019_Parisian_Model", "via": ["statement"]}
+{"parent": "Renaud2019.Parisian.occupation_discount", "child": "Renaud2019_Parisian_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.isTwPair_of_isFlip", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.isTwPair_of_isFlip", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CupGradedCommOfIsFlipStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.isTwPair_of_isFlip", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistCupProductGradedComm", "via": ["solution", "statement"]}
@@ -64244,7 +64244,7 @@
 {"parent": "Formalism.MainNotions.N.K.Topo.fracTop_O", "child": "Formalism_AdmissibleDesigns_NonemptyPl", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k3856", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k2025", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Renaud2019.Parisian.poisson_representation", "child": "Renaud2019_Parisian_Model", "via": ["statement"]}
+{"parent": "Renaud2019.Parisian.poisson_representation", "child": "Renaud2019_Parisian_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3540", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k1717", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.FourPlusTwoResidual.Proof.purityAffine3_level1", "child": "HodgeComputerFPT_PurityAffine3_Core", "via": ["statement"]}
@@ -84096,7 +84096,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k0474", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k3357", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3026", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Renaud2019.Parisian.logconvex_derivatives", "child": "Renaud2019_Parisian_Model", "via": ["statement"]}
+{"parent": "Renaud2019.Parisian.logconvex_derivatives", "child": "Renaud2019_Parisian_Model", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.KDim.count_eq", "child": "Formalism_WeaklyAdmissibleFiltrations_PhtGalois", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.KDim.count_eq", "child": "Formalism_AdmissibleDesigns_FiniteClassesContinuousLattice", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.KDim.count_eq", "child": "Formalism.RepresentationBoundsCohomology.CyclotomicTwistCohomology.h0W", "via": ["solution", "statement"]}

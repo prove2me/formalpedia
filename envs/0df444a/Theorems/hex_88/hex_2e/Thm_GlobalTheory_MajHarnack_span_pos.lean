@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_2e.Thm_GlobalTheory_MajHarnack_span_pos
 -- name    : GlobalTheory.MajHarnack.span_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:37:54.312426+00:00
 -- url     : https://prove2.me/theorems/882e7a88-4ae9-58d2-8b15-47ef8f798c78

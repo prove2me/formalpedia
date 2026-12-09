@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0a.Thm_GlobalTheory_LocMod_SuppFirst_isLoc_one
 -- name    : GlobalTheory.LocMod.SuppFirst.isLoc_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:22:05.063744+00:00
 -- url     : https://prove2.me/theorems/730ac013-6a7c-5caf-9254-3007fbacbe37

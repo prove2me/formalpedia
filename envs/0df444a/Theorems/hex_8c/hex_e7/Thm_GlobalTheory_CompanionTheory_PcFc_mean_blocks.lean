@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e7.Thm_GlobalTheory_CompanionTheory_PcFc_mean_blocks
 -- name    : GlobalTheory.CompanionTheory.PcFc.mean_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:04:33.576133+00:00
 -- url     : https://prove2.me/theorems/8ce7bf3b-d3fa-54c7-8c6e-ae6f00344fa8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f0.Thm_P2M_GlobalTheory_ShortModelTheta_integral_ps__3a72778d8860
 -- name    : P2M_GlobalTheory_ShortModelTheta_integral_ps__3a72778d8860
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:15:27.649383+00:00
 -- url     : https://prove2.me/theorems/e1f0093f-e4b1-59c4-9ee0-d2ccd4f14b2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f2.Thm_GlobalTheory_TopFlip_MeasLevel_levVol_ne_zero
 -- name    : GlobalTheory.TopFlip.MeasLevel.levVol_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:14:26.221032+00:00
 -- url     : https://prove2.me/theorems/8cf290c3-1b0f-5851-a365-3e4c8cbe3dc1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_56.Thm_GlobalTheory_ChernReg_isBounded_ball
 -- name    : GlobalTheory.ChernReg.isBounded_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:34:21.274484+00:00
 -- url     : https://prove2.me/theorems/c9569d8b-0d42-5715-b098-670f5196319d

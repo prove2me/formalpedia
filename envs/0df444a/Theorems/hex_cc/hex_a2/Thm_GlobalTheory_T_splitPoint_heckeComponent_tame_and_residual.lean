@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a2.Thm_GlobalTheory_T_splitPoint_heckeComponent_tame_and_residual
 -- name    : GlobalTheory.T.splitPoint_heckeComponent_tame_and_residual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:17:35.906286+00:00
 -- url     : https://prove2.me/theorems/cca29642-e7c8-5e8a-89b8-3e2bc60667d2

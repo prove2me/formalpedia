@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a7.Thm_GlobalTheory_T_continuous_idempotentCut_and_isClosed_scaledKernel
 -- name    : GlobalTheory.T.continuous_idempotentCut_and_isClosed_scaledKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:09:44.518604+00:00
 -- url     : https://prove2.me/theorems/9aa72bb9-6f35-5194-8082-e857edae1c41

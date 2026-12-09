@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d6.Thm_Renaud2019_Parisian_logconvex_derivatives
 -- name    : Renaud2019.Parisian.logconvex_derivatives
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T20:02:00.428845+00:00
 -- url     : https://prove2.me/theorems/c1d6c3ce-68f7-5179-a687-4a4dc03df3e6

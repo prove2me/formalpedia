@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_bb.Thm_GlobalTheory_KJInf_valC_poly
 -- name    : GlobalTheory.KJInf.valC_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:26:06.459362+00:00
 -- url     : https://prove2.me/theorems/4cbbe0d4-52b2-5473-bd21-661a76d32e6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_a7.Thm_Helfgott_gxbook_hfunbook_scale_le_book
 -- name    : Helfgott.gxbook_hfunbook_scale_le_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T16:20:20.207061+00:00
 -- url     : https://prove2.me/theorems/68a71945-4a82-5f95-ba17-7695d684ffa6

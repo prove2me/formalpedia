@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_9f.Thm_GlobalTheory_KeptRows_kept
 -- name    : GlobalTheory.KeptRows.kept
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:56:54.598375+00:00
 -- url     : https://prove2.me/theorems/b69fa9ce-941d-5d52-ab81-0d153fb6acb4

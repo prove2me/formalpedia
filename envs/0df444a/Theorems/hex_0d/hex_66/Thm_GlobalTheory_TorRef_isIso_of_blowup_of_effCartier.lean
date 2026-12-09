@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_66.Thm_GlobalTheory_TorRef_isIso_of_blowup_of_effCartier
 -- name    : GlobalTheory.TorRef.isIso_of_blowup_of_effCartier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:20:17.027408+00:00
 -- url     : https://prove2.me/theorems/0d66343b-94c3-5b61-88a0-a3e88d33a679

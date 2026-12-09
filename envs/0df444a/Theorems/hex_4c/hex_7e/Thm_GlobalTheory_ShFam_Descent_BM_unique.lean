@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7e.Thm_GlobalTheory_ShFam_Descent_BM_unique
 -- name    : GlobalTheory.ShFam.Descent.BM.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:46:39.675665+00:00
 -- url     : https://prove2.me/theorems/4c7e55f1-4617-50e6-bb9d-cf8fdc47358d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_88.Thm_GlobalTheory_LocMod_indicator_vac
 -- name    : GlobalTheory.LocMod.indicator_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:22:33.526268+00:00
 -- url     : https://prove2.me/theorems/c9889334-df6f-5260-a922-af72a59b5165

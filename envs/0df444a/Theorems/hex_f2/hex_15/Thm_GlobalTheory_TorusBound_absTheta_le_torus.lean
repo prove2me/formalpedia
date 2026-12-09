@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_15.Thm_GlobalTheory_TorusBound_absTheta_le_torus
 -- name    : GlobalTheory.TorusBound.absTheta_le_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:29:51.670733+00:00
 -- url     : https://prove2.me/theorems/f2151db3-e938-5351-9a56-63c96063e5ec

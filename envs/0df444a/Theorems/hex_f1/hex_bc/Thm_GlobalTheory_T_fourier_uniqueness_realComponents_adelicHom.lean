@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_bc.Thm_GlobalTheory_T_fourier_uniqueness_realComponents_adelicHom
 -- name    : GlobalTheory.T.fourier_uniqueness_realComponents_adelicHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:08:54.924819+00:00
 -- url     : https://prove2.me/theorems/f1bc9496-dfab-5e84-af70-b50abf241440

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_82.Thm_GlobalTheory_SiegelWeilLitCompare_summable_rat
 -- name    : GlobalTheory.SiegelWeilLitCompare.summable_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:20:48.282696+00:00
 -- url     : https://prove2.me/theorems/7082cc3b-9e79-57e4-9b25-bb3d9c0d2c6f

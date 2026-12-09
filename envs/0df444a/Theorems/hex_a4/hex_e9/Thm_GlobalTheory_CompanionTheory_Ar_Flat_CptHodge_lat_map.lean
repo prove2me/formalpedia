@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e9.Thm_GlobalTheory_CompanionTheory_Ar_Flat_CptHodge_lat_map
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.CptHodge.lat_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:20:36.688484+00:00
 -- url     : https://prove2.me/theorems/a4e94da6-624c-5028-aa81-3a612e6ef339

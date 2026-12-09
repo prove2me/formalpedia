@@ -1,0 +1,38 @@
+-- Prove2me | Definitions.hex_56.hex_d7.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_CurveDictOfCm
+-- name    : Development_AbelianVarietyTheory_Proofs_SatakeParameters_CurveDictOfCm
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-09T00:10:26.62829+00:00
+-- url     : https://prove2.me/theorems/56d7d59c-baa9-5846-850a-c3814fd12a94
+-- title:
+--   Curve Dict Of Cm
+-- statement:
+--   Definitions and structural lemmas for Curve Dict Of Cm, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/CurveDictOfCm.lean
+
+import Mathlib
+import Definitions.hex_99.hex_73.Def_Formalism_LocalToGlobal_InertKernelTheory_DefsRepDict
+import Definitions.hex_4f.hex_bd.Def_Formalism_LocalToGlobal_TorsionIntegrality_CMGoodModels_Statement
+import Definitions.hex_f8.hex_ff.Def_Formalism_LocalToGlobal_TorsionIntegrality_CMGoodModels_CM4
+import Definitions.hex_ef.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_PadicNormTwoHundredSixteenEqOneOfFiveLe
+import Definitions.hex_0f.hex_37.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_CurveLatticeSigmaTwoAlgebraicOfInvariantsAlgebraStatement
+import Definitions.hex_9a.hex_15.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_UnramifiedWeierstrassCurveTransformCoefficientsWStatement
+import Definitions.hex_78.hex_30.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_BetaModelCoefficientsInvertLStatement
+import Definitions.hex_e3.hex_19.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_LogCoordinatesExponentIsCoboundaryStatement
+import Definitions.hex_89.hex_a3.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_CoboundaryIntegralLawRespectsSimeqStatement
+import Definitions.hex_47.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_PhEquivShortWeierstrassModelStatement
+import Definitions.hex_e8.hex_f3.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaUnitFunctionShortModelIntegralStatement
+import Definitions.hex_46.hex_12.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_InverseSeriesFormalGroupIsoIntegralStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace GlobalTheory.CurveDictionary
+end GlobalTheory.CurveDictionary
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9e.Thm_GlobalTheory_Mean4O_ReadsProj_HalfWeight_congr
 -- name    : GlobalTheory.Mean4O.ReadsProj.HalfWeight.congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:23:22.442697+00:00
 -- url     : https://prove2.me/theorems/999eef9b-7d6c-5ba8-9aec-6cb7d6e6f1b0

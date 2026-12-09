@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_34.Thm_GlobalTheory_FinPl_AllBij_grpAt_comm
 -- name    : GlobalTheory.FinPl.AllBij.grpAt_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:48:50.274647+00:00
 -- url     : https://prove2.me/theorems/2434ec6d-6e4b-5918-9d94-a65baf5dc971

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_02.Thm_GlobalTheory_InputsAtRecord_tiedEt_of_etaOK
 -- name    : GlobalTheory.InputsAtRecord.tiedEt_of_etaOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:44:13.343308+00:00
 -- url     : https://prove2.me/theorems/fb028f26-d17f-5c7c-bd96-6bc7e9d1faed

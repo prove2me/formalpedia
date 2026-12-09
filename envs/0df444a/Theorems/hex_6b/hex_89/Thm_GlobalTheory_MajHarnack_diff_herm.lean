@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_89.Thm_GlobalTheory_MajHarnack_diff_herm
 -- name    : GlobalTheory.MajHarnack.diff_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:44:47.778188+00:00
 -- url     : https://prove2.me/theorems/6b893082-5e20-5e78-ac7b-b8ae250f99ec

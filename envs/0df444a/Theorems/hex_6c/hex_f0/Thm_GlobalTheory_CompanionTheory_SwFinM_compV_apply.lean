@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f0.Thm_GlobalTheory_CompanionTheory_SwFinM_compV_apply
 -- name    : GlobalTheory.CompanionTheory.SwFinM.compV_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:42:48.974264+00:00
 -- url     : https://prove2.me/theorems/6cf0448e-3123-5b96-a49f-73a62f11a63b

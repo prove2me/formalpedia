@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_34.Thm_GlobalTheory_TopFlip_MeasLevel_relIndex_parahoric
 -- name    : GlobalTheory.TopFlip.MeasLevel.relIndex_parahoric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:17:22.721068+00:00
 -- url     : https://prove2.me/theorems/6f34dd6d-facd-5041-a457-fefc0116da61

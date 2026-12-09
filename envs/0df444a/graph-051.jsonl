@@ -4827,13 +4827,13 @@
 {"parent": "UnitalMIP.lemma_4_1", "child": "UnitalMIP_HasMaxMixedMarginals", "via": ["statement"]}
 {"parent": "UnitalMIP.lemma_4_1", "child": "UnitalMIP_IsCompleteSDPIConst", "via": ["statement"]}
 {"parent": "UnitalMIP.lemma_4_1", "child": "UnitalMIP_rhoMax", "via": ["statement"]}
-{"parent": "UnitalMIP.proposition_2_28", "child": "UnitalMIP_HasMaxMixedMarginals", "via": ["statement"]}
-{"parent": "UnitalMIP.proposition_2_28", "child": "UnitalMIP_canonicalState", "via": ["statement"]}
-{"parent": "UnitalMIP.proposition_2_28", "child": "UnitalMIP_omegaInf", "via": ["statement"]}
-{"parent": "UnitalMIP.proposition_2_28", "child": "UnitalMIP_pauliString", "via": ["statement"]}
-{"parent": "UnitalMIP.proposition_2_28", "child": "UnitalMIP_rhoMax", "via": ["statement"]}
+{"parent": "UnitalMIP.proposition_2_28", "child": "UnitalMIP_HasMaxMixedMarginals", "via": ["solution", "statement"]}
+{"parent": "UnitalMIP.proposition_2_28", "child": "UnitalMIP_canonicalState", "via": ["solution", "statement"]}
+{"parent": "UnitalMIP.proposition_2_28", "child": "UnitalMIP_omegaInf", "via": ["solution", "statement"]}
+{"parent": "UnitalMIP.proposition_2_28", "child": "UnitalMIP_pauliString", "via": ["solution", "statement"]}
+{"parent": "UnitalMIP.proposition_2_28", "child": "UnitalMIP_rhoMax", "via": ["solution", "statement"]}
 {"parent": "UnitalMIP.proposition_3_8", "child": "UnitalMIP_HasMaxMixedMarginals", "via": ["statement"]}
-{"parent": "UnitalMIP.proposition_3_8", "child": "UnitalMIP_canonicalState", "via": ["statement"]}
+{"parent": "UnitalMIP.proposition_3_8", "child": "UnitalMIP_canonicalState", "via": ["solution", "statement"]}
 {"parent": "UnitalMIP.proposition_3_8", "child": "UnitalMIP_rhoMax", "via": ["statement"]}
 {"parent": "UnitalMIP.proposition_3_9", "child": "UnitalMIP_MIPPsi", "via": ["statement"]}
 {"parent": "UnitalMIP.proposition_3_9", "child": "UnitalMIP_NEXP", "via": ["statement"]}

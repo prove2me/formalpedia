@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_bb.Thm_DiscreteGroups_T1_G_Dcy_cp_decay
 -- name    : DiscreteGroups.T1.G.Dcy.cp_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:07:59.165143+00:00
 -- url     : https://prove2.me/theorems/29bb4cb3-64dc-557f-a12d-a91010d5ab77

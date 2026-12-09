@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f7.Thm_GlobalTheory_T_exists_nonzero_cuspSection_large_evenScalarWeight
 -- name    : GlobalTheory.T.exists_nonzero_cuspSection_large_evenScalarWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:52:28.083053+00:00
 -- url     : https://prove2.me/theorems/79f73f1e-8e8e-5a20-b75e-2ca6b1f4a521

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_37.Thm_GlobalTheory_QExtEx_combOf_spec
 -- name    : GlobalTheory.QExtEx.combOf_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:42:12.368093+00:00
 -- url     : https://prove2.me/theorems/543744c8-b6e3-5326-bea5-a572e5f32b54

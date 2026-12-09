@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_43.Thm_GlobalTheory_RelExp_exists_chart_of_smooth
 -- name    : GlobalTheory.RelExp.exists_chart_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:14:53.126925+00:00
 -- url     : https://prove2.me/theorems/414315d2-5fe9-59f7-9c64-dd41a1867d6c

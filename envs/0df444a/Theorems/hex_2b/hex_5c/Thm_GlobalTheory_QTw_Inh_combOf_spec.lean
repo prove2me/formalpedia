@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_5c.Thm_GlobalTheory_QTw_Inh_combOf_spec
 -- name    : GlobalTheory.QTw.Inh.combOf_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:40:12.185272+00:00
 -- url     : https://prove2.me/theorems/2b5c1f4e-6c23-5d35-99eb-f5809e539643

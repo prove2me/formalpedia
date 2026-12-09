@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_37.Thm_GlobalTheory_TopFlip_LinGlob_vac_fixed_half
 -- name    : GlobalTheory.TopFlip.LinGlob.vac_fixed_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:11:02.469979+00:00
 -- url     : https://prove2.me/theorems/02370b41-87ee-5f8a-ba07-025d5d31d948

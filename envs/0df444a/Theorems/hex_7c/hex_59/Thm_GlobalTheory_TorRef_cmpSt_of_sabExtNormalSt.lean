@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_59.Thm_GlobalTheory_TorRef_cmpSt_of_sabExtNormalSt
 -- name    : GlobalTheory.TorRef.cmpSt_of_sabExtNormalSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:45:51.220951+00:00
 -- url     : https://prove2.me/theorems/7c59da04-cae4-58cb-857a-1fee32500937

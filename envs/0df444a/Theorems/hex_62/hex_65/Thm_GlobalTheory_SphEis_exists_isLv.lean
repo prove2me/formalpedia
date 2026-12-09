@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_65.Thm_GlobalTheory_SphEis_exists_isLv
 -- name    : GlobalTheory.SphEis.exists_isLv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:44:41.405561+00:00
 -- url     : https://prove2.me/theorems/62656dd1-9976-5da0-8274-2310b1745e31

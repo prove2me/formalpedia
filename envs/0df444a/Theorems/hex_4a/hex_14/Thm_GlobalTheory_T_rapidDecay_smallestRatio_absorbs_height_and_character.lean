@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_14.Thm_GlobalTheory_T_rapidDecay_smallestRatio_absorbs_height_and_character
 -- name    : GlobalTheory.T.rapidDecay_smallestRatio_absorbs_height_and_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:09:01.953846+00:00
 -- url     : https://prove2.me/theorems/4a14a0b8-54dd-5602-a824-85fdbd82144b

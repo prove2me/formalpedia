@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_14.Thm_Formalism_L2_KerInert_ReBase_k1ThetaAllBases
 -- name    : Formalism.L2.KerInert.ReBase.k1ThetaAllBases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:30:16.49525+00:00
 -- url     : https://prove2.me/theorems/9014953e-e1b3-50dc-9789-bc93c61567e8

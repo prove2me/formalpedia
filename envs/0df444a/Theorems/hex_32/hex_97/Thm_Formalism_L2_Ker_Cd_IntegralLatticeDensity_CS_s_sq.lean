@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_97.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_CS_s_sq
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.CS.s_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:18:57.834876+00:00
 -- url     : https://prove2.me/theorems/329730e7-2a30-5582-8a29-b6afd8fb6fec

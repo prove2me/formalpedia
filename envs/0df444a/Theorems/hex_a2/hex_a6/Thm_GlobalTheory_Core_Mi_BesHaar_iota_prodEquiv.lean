@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a6.Thm_GlobalTheory_Core_Mi_BesHaar_iota_prodEquiv
 -- name    : GlobalTheory.Core.Mi.BesHaar.iota_prodEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:38:50.525961+00:00
 -- url     : https://prove2.me/theorems/a2a6e677-5427-5ef1-b0ab-e369c370321f

@@ -1,0 +1,39 @@
+-- Prove2me | Definitions.hex_d8.hex_9a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DiscreteTopologyProdMap
+-- name    : Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DiscreteTopologyProdMap
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-12-09T00:22:25.993345+00:00
+-- url     : https://prove2.me/theorems/d89af4d3-6f70-5795-bf64-08d880e0c7bf
+-- title:
+--   Discrete Topology Prod Map
+-- statement:
+--   Definitions and structural lemmas for Discrete Topology Prod Map, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/DiscreteTopologyProdMap.lean
+
+import Mathlib
+import Definitions.hex_8f.hex_67.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_QuotientVanishing_QuotIntegralZero
+import Definitions.hex_39.hex_0c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteTwConjOfIsTest
+import Definitions.hex_44.hex_35.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsFundamentalDomainRangeProdMap
+import Definitions.hex_ce.hex_1b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LintegralKernelNeTop
+import Definitions.hex_50.hex_78.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockMahlerBound
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Matrix MeasureTheory Function
+open GlobalTheory.CuspRep GlobalTheory.UnitaryBC PositivityTheory.Rg.Tf.Loc PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.D4
+open scoped Pointwise
+namespace GlobalTheory.CompanionTheory.TwUnfold
+section Adelic
+variable {E : Type} [Field E] [NumberField E] [IsCMField E] {a b : ℕ}
+end Adelic
+end GlobalTheory.CompanionTheory.TwUnfold
+end
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_82.Thm_GlobalTheory_LevPullModel_mb_ne_top
 -- name    : GlobalTheory.LevPullModel.mb_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:38:09.359181+00:00
 -- url     : https://prove2.me/theorems/fd82732f-8461-5675-83e9-d812854d7bf4

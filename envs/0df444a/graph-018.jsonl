@@ -38986,8 +38986,8 @@
 {"parent": "InterdepSOS.KHL.lemma_6_3", "child": "InterdepSOS_KHL_Setting", "via": ["statement"]}
 {"parent": "InterdepSOS.KHL.rs_ic_ir", "child": "InterdepSOS_KHL_Mechanisms", "via": ["statement"]}
 {"parent": "InterdepSOS.KHL.rs_ic_ir", "child": "InterdepSOS_KHL_Setting", "via": ["statement"]}
-{"parent": "InterdepSOS.KHL.rt_ic_ir", "child": "InterdepSOS_KHL_Mechanisms", "via": ["statement"]}
-{"parent": "InterdepSOS.KHL.rt_ic_ir", "child": "InterdepSOS_KHL_Setting", "via": ["statement"]}
+{"parent": "InterdepSOS.KHL.rt_ic_ir", "child": "InterdepSOS_KHL_Mechanisms", "via": ["solution", "statement"]}
+{"parent": "InterdepSOS.KHL.rt_ic_ir", "child": "InterdepSOS_KHL_Setting", "via": ["solution", "statement"]}
 {"parent": "InterdepSOS.KHL.theorem_6_1", "child": "InterdepSOS_KHL_Mechanisms", "via": ["solution", "statement"]}
 {"parent": "InterdepSOS.KHL.theorem_6_1", "child": "InterdepSOS_KHL_Setting", "via": ["solution", "statement"]}
 {"parent": "InterdepSOS.KSS.combination", "child": "InterdepSOS_KSS_Mechanisms", "via": ["solution", "statement"]}

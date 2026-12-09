@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_39.Thm_GlobalTheory_BotMatch_mem_localLattice_of_forall_addChar_eq_one
 -- name    : GlobalTheory.BotMatch.mem_localLattice_of_forall_addChar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:03:29.154333+00:00
 -- url     : https://prove2.me/theorems/1639f41d-22b8-5b77-88e0-ebb3b2149547

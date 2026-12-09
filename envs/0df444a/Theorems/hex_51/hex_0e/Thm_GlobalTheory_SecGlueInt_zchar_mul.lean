@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_0e.Thm_GlobalTheory_SecGlueInt_zchar_mul
 -- name    : GlobalTheory.SecGlueInt.zchar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:15:54.184885+00:00
 -- url     : https://prove2.me/theorems/510e33b8-3034-530a-8563-d9f5cbcbe461

@@ -1,0 +1,49 @@
+-- Prove2me | Theorems.hex_86.hex_fa.Thm_GlobalTheory_FlagTan_coef_unique
+-- name    : GlobalTheory.FlagTan.coef_unique
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-09T00:34:10.490612+00:00
+-- url     : https://prove2.me/theorems/86fa99e7-16e2-58ce-9941-3b07a7b00969
+-- title:
+--   Flag Tan: coef unique
+-- statement:
+--   The Flag Tan construction uses the coef unique property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/KodairaSpencerMatrixUnique.lean#L187-L198
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/KodairaSpencerMatrixUnique.lean#L187-L198
+
+import Mathlib
+import Definitions.hex_de.hex_be.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsUniqueIsTanFrameOfIsEmpty
+import Definitions.hex_3f.hex_19.Def_Development_AbelianVarietyTheory_Definitions_Divisors_P22
+import Definitions.hex_25.hex_6a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WedgeOrdVpBaseChangeOfNeBot
+import Definitions.hex_62.hex_23.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_LieBridgeG
+import Definitions.hex_92.hex_de.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_KodairaSpencerMatrixUnique
+import Theorems.hex_38.hex_f6.Thm_ReciprocityTheory_L2DbarEstimates_Y_b
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 400000
+noncomputable section
+open AlgebraicGeometry CategoryTheory Limits NumberField TensorProduct
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor Formalism.L2.Pj GlobalTheory.Frames GlobalTheory.AllWt
+open scoped Classical
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.FlagTan
+open GlobalTheory.DeRham GlobalTheory.Cris GlobalTheory.Published ReciprocityTheory.ChartRestriction.G.PullbackSections MonoidalCategory CartesianMonoidalCategory MonObj
+variable {E : Type} [Field E] [NumberField E] [IsCMField E] {H : Host E} {Dw : Datum H} {l : Level H}
+  {Xo : Moduli Dw l} {c : Coeff l} {K : Type} [Field K] [Algebra c.F K]
+variable {y : FrPt Xo c K} {B : Over (Sp K)} [GrpObj B] [IsCommMonObj B] {ρ : B.left ⟶ Xo.univ.t.G.left}
+  (hρ : IsGrpPullback B Xo.univ.t.G y.x ρ)
+include hρ
+
+theorem GlobalTheory.FlagTan.coef_unique {τ : E →+* ℂ} {u : Fin (Dw.mult τ) → (epsR K ⟶ B)}
+    (hu : ∀ i, pushHom hρ (epsR K) (u i) = tv (fullB y ⟨τ, i⟩)) {a b : Fin (Dw.mult τ) → K} {w : epsR K ⟶ B}
+    (ha : IsLieComb a u w) (hb : IsLieComb b u w) : a = b := by sorry

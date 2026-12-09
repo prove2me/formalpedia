@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_96.Thm_GlobalTheory_ShFam_FlagCheck_genericPt_eq
 -- name    : GlobalTheory.ShFam.FlagCheck.genericPt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:43:53.553689+00:00
 -- url     : https://prove2.me/theorems/e2960da5-1a8c-5137-81bc-d7acdd137313

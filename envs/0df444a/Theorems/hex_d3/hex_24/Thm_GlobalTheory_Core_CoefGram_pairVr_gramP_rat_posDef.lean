@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_24.Thm_GlobalTheory_Core_CoefGram_pairVr_gramP_rat_posDef
 -- name    : GlobalTheory.Core.CoefGram.pairVr_gramP_rat_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:17:02.201156+00:00
 -- url     : https://prove2.me/theorems/d3242f1b-a1ea-501c-9b94-df3d24a61bad

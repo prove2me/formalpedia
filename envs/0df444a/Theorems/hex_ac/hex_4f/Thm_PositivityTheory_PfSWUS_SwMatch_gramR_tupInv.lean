@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_4f.Thm_PositivityTheory_PfSWUS_SwMatch_gramR_tupInv
 -- name    : PositivityTheory.PfSWUS.SwMatch.gramR_tupInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:55:00.564333+00:00
 -- url     : https://prove2.me/theorems/ac4f3ea8-277d-565e-86c2-59e6dfc00122

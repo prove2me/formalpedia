@@ -73450,14 +73450,14 @@
 {"parent": "GlobalTheory.HeisTranslate.pt_mem_La_skew", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIntertwinerStandardToSkewMemThetaSpace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IdempotentTwistedGroupEndomorphism", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ColumnArrowRealAverageHoweDualityFockComponent", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["statement"]}
-{"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
+{"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SqNormIntegralFundamentalDomainEqL2NormSq", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["statement"]}
+{"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SumProdPartialEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ApplyAddInfRat", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
+{"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IdempotentMulAddOneSubInverse", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacMoveLow.om_base_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LatOIffOfSt", "via": ["solution", "statement"]}
 {"parent": "Development_WeilBound_ThetaLifts_LocalTheory_ArchimedeanBumps_TracePiReal", "child": "Reformulated.AutPerF.Bst.map_algebraMap_padic", "via": ["statement"]}
@@ -81032,7 +81032,7 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.GReal.hinv_herm", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_Integr", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.GReal.hinv_herm", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhitGenOf", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.GReal.hinv_herm", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_RealGaussianTraces_SecondCountableTens", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ExpansionInvariance.vac_move_high", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
+{"parent": "GlobalTheory.ExpansionInvariance.vac_move_high", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExpansionInvariance.vac_move_high", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CompMemGinfC", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExpansionInvariance.vac_move_high", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CompAtMtOfMemGfC", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExpansionInvariance.vac_move_high", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SqNormIntegralFundamentalDomainEqL2NormSq", "via": ["solution", "statement"]}

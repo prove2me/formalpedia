@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ab.Thm_GlobalTheory_CurveDictionary_flog_scale
 -- name    : GlobalTheory.CurveDictionary.flog_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:04:21.600347+00:00
 -- url     : https://prove2.me/theorems/6dabdc54-f683-5bb5-9173-3be4f5bc2ba2

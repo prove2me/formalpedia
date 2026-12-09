@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_76.Thm_Formalism_MainNotions_TestSideCounting_restXi_of_P
 -- name    : Formalism.MainNotions.TestSideCounting.restXi_of_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:14:01.536678+00:00
 -- url     : https://prove2.me/theorems/e376cf65-b112-5e04-b811-990c94f04c1b

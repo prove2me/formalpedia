@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_1e.Thm_GlobalTheory_T_exists_toric_torsion_sections_uniformisation
 -- name    : GlobalTheory.T.exists_toric_torsion_sections_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:54:40.666006+00:00
 -- url     : https://prove2.me/theorems/a11eb9e7-0dba-5c83-901f-cd9f47d22370

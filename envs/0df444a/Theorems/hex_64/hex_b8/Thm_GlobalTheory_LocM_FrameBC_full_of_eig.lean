@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b8.Thm_GlobalTheory_LocM_FrameBC_full_of_eig
 -- name    : GlobalTheory.LocM.FrameBC.full_of_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:08:39.114601+00:00
 -- url     : https://prove2.me/theorems/64b8099a-fb88-57c8-b811-f2bcfa0e4175

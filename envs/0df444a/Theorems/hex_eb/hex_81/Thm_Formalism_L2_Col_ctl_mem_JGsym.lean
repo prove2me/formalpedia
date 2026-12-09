@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_81.Thm_Formalism_L2_Col_ctl_mem_JGsym
 -- name    : Formalism.L2.Col.ctl_mem_JGsym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:45:43.094981+00:00
 -- url     : https://prove2.me/theorems/eb81342d-bece-54f5-8b42-11d83f168a3a

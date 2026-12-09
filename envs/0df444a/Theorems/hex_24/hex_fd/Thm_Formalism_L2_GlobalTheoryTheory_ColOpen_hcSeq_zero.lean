@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_fd.Thm_Formalism_L2_GlobalTheoryTheory_ColOpen_hcSeq_zero
 -- name    : Formalism.L2.GlobalTheoryTheory.ColOpen.hcSeq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:59:16.592166+00:00
 -- url     : https://prove2.me/theorems/24fd8106-49cf-55ea-9564-d9b97dd993f3

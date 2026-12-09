@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_52.Thm_GlobalTheory_ChernReg_exists_eq_sum
 -- name    : GlobalTheory.ChernReg.exists_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:15:31.133056+00:00
 -- url     : https://prove2.me/theorems/e6523540-eeae-5bc1-9a4d-1622cae0ee72

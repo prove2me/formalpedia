@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_57.Thm_GlobalTheory_CompanionTheory_ShearGrowth_exists_real_idele
 -- name    : GlobalTheory.CompanionTheory.ShearGrowth.exists_real_idele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:40:02.80781+00:00
 -- url     : https://prove2.me/theorems/fb571012-3ab3-5eeb-be6b-a82ac51ae9e4

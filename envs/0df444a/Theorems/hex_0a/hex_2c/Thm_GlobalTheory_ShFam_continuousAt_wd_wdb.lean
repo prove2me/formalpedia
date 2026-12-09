@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2c.Thm_GlobalTheory_ShFam_continuousAt_wd_wdb
 -- name    : GlobalTheory.ShFam.continuousAt_wd_wdb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:46:56.1477+00:00
 -- url     : https://prove2.me/theorems/0a2c57bf-22bc-5d05-bb2f-82ba8eb27f32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ac.Thm_GlobalTheory_LevPullModel_pull_smul
 -- name    : GlobalTheory.LevPullModel.pull_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:21:28.961363+00:00
 -- url     : https://prove2.me/theorems/1dac8f55-13ef-5768-b3de-ad12c48cd316

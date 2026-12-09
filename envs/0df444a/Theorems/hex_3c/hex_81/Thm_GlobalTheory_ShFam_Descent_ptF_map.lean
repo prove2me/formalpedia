@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_81.Thm_GlobalTheory_ShFam_Descent_ptF_map
 -- name    : GlobalTheory.ShFam.Descent.ptF_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:50:28.911119+00:00
 -- url     : https://prove2.me/theorems/3c81931a-42e7-5f18-abed-90c8d4c38ffc

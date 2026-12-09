@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_92.Thm_GlobalTheory_T_unipotent_heisenberg_mul
 -- name    : GlobalTheory.T.unipotent_heisenberg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:47:12.586344+00:00
 -- url     : https://prove2.me/theorems/92921cef-2745-5340-9365-02babeb3986b

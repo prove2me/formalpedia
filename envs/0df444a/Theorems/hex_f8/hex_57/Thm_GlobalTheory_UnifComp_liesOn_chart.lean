@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_57.Thm_GlobalTheory_UnifComp_liesOn_chart
 -- name    : GlobalTheory.UnifComp.liesOn_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:48:53.705685+00:00
 -- url     : https://prove2.me/theorems/f857e553-04b1-577e-8b0e-1c57ecb9c94d

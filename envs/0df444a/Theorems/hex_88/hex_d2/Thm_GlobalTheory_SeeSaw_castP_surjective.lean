@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d2.Thm_GlobalTheory_SeeSaw_castP_surjective
 -- name    : GlobalTheory.SeeSaw.castP_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:43:25.771566+00:00
 -- url     : https://prove2.me/theorems/88d216ae-58db-5f1c-bbad-407b90a757c5

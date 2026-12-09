@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_27.Thm_GlobalTheory_ResidueEisenstein_exists_isFlowJ
 -- name    : GlobalTheory.ResidueEisenstein.exists_isFlowJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:06:50.566802+00:00
 -- url     : https://prove2.me/theorems/1c27b922-20a7-518c-8ecb-81b8cbbb3ac4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8b.Thm_GlobalTheory_LevPullModel_pull_add
 -- name    : GlobalTheory.LevPullModel.pull_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:19:56.825748+00:00
 -- url     : https://prove2.me/theorems/798b0c91-f4f0-5ac3-80c0-db919c32b4f0

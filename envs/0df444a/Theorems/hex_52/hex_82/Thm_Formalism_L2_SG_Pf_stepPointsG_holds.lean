@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_82.Thm_Formalism_L2_SG_Pf_stepPointsG_holds
 -- name    : Formalism.L2.SG.Pf.stepPointsG_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:31:39.452094+00:00
 -- url     : https://prove2.me/theorems/5282b345-8dd4-5386-add5-aa45d3c0c2cc

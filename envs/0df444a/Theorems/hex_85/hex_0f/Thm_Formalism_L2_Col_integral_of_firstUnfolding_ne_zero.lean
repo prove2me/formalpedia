@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_0f.Thm_Formalism_L2_Col_integral_of_firstUnfolding_ne_zero
 -- name    : Formalism.L2.Col.integral_of_firstUnfolding_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:18:55.202268+00:00
 -- url     : https://prove2.me/theorems/850fb200-2a84-50a7-a040-e23693c3ff92

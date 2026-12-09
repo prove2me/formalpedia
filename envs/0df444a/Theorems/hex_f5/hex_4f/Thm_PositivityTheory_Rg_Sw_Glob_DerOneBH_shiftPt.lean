@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_4f.Thm_PositivityTheory_Rg_Sw_Glob_DerOneBH_shiftPt
 -- name    : PositivityTheory.Rg.Sw.Glob.DerOneBH.shiftPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:52:02.214669+00:00
 -- url     : https://prove2.me/theorems/f54ff303-ae65-590e-a60c-f06767554a58

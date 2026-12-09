@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_58.Thm_GlobalTheory_Mem_R3_MetBase_fcoord_add_of
 -- name    : GlobalTheory.Mem.R3.MetBase.fcoord_add_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:17:00.465866+00:00
 -- url     : https://prove2.me/theorems/35586a7d-9f5e-57be-aa76-86e85e76ddec

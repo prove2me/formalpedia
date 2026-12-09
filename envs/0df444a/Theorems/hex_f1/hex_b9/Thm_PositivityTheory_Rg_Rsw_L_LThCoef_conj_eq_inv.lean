@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b9.Thm_PositivityTheory_Rg_Rsw_L_LThCoef_conj_eq_inv
 -- name    : PositivityTheory.Rg.Rsw.L.LThCoef.conj_eq_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:49:40.871641+00:00
 -- url     : https://prove2.me/theorems/f1b99eb9-3d0d-5f99-b1bd-8e4714b4563d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_43.Thm_P2M_PositivityTheory_PfSWUS_SwMatch_inv_cpow_neg__dac939d801e3
 -- name    : P2M_PositivityTheory_PfSWUS_SwMatch_inv_cpow_neg__dac939d801e3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:54:22.866619+00:00
 -- url     : https://prove2.me/theorems/5b43306e-a3d5-545c-ab32-adcba18a023f

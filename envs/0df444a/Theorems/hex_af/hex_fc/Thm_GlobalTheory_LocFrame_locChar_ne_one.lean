@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_fc.Thm_GlobalTheory_LocFrame_locChar_ne_one
 -- name    : GlobalTheory.LocFrame.locChar_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:39:17.943955+00:00
 -- url     : https://prove2.me/theorems/affcdb74-21e8-5647-b276-32acbd87cf2c

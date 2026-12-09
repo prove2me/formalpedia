@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_13.Thm_GlobalTheory_Mem_Col2_RowTie_rat_iff
 -- name    : GlobalTheory.Mem.Col2.RowTie.rat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:44:26.300967+00:00
 -- url     : https://prove2.me/theorems/1013c779-9c6f-589f-866a-22f8944f3e86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_23.Thm_GlobalTheory_RowEx_FourierSelfDualModel_model_coset
 -- name    : GlobalTheory.RowEx.FourierSelfDualModel.model_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:15:20.557146+00:00
 -- url     : https://prove2.me/theorems/db237804-9f58-5d98-9bf4-bb036fdbef6e

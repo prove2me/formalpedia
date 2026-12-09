@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ca.Thm_GlobalTheory_T_delta_blocks_exponent
 -- name    : GlobalTheory.T.delta_blocks_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:06:17.030876+00:00
 -- url     : https://prove2.me/theorems/03cab090-66e4-5ff5-b3ce-06990976805e

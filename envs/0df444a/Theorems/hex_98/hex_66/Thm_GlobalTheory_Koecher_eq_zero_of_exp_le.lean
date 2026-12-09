@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_66.Thm_GlobalTheory_Koecher_eq_zero_of_exp_le
 -- name    : GlobalTheory.Koecher.eq_zero_of_exp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:46:19.775907+00:00
 -- url     : https://prove2.me/theorems/9866a404-0930-553d-9fb3-07b598d9a4cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_0a.Thm_GlobalTheory_LocM_SameFlag_trans
 -- name    : GlobalTheory.LocM.SameFlag.trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:22:53.70133+00:00
 -- url     : https://prove2.me/theorems/830ae999-51e2-5bd3-81cf-0d5a6d9988ce

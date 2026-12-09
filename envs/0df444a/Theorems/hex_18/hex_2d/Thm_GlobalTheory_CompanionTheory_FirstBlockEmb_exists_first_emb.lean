@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2d.Thm_GlobalTheory_CompanionTheory_FirstBlockEmb_exists_first_emb
 -- name    : GlobalTheory.CompanionTheory.FirstBlockEmb.exists_first_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:04:51.527049+00:00
 -- url     : https://prove2.me/theorems/182d85c6-0d90-5ed1-b82b-28da134ed7e5

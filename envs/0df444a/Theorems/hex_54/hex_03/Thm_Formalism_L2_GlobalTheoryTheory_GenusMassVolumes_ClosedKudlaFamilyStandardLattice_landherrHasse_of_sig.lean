@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_03.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_ClosedKudlaFamilyStandardLattice_landherrHasse_of_sig
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.ClosedKudlaFamilyStandardLattice.landherrHasse_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:24:39.089247+00:00
 -- url     : https://prove2.me/theorems/5403722a-6e9f-5264-a5a9-bc1af59bcc93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_17.Thm_Formalism_L2_Col_GSD_Ev_mem_Fi_iff
 -- name    : Formalism.L2.Col.GSD.Ev.mem_Fi_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:44:04.829497+00:00
 -- url     : https://prove2.me/theorems/c417f5a2-9bc6-515e-86e0-8592e5dbdd61

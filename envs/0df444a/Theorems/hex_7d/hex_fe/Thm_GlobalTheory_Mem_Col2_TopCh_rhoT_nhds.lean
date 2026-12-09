@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_fe.Thm_GlobalTheory_Mem_Col2_TopCh_rhoT_nhds
 -- name    : GlobalTheory.Mem.Col2.TopCh.rhoT_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:06:05.851782+00:00
 -- url     : https://prove2.me/theorems/7dfe63fb-79db-525f-b921-4f2192dbe5ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_54.Thm_GlobalTheory_T_weilRep_latticeVacuum_mem_span_inertTranslates
 -- name    : GlobalTheory.T.weilRep_latticeVacuum_mem_span_inertTranslates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:48:16.884734+00:00
 -- url     : https://prove2.me/theorems/f6544578-cc48-536c-af1c-704dced80c93

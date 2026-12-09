@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_21.Thm_GlobalTheory_CompanionTheory_ThTw_pairing_eq
 -- name    : GlobalTheory.CompanionTheory.ThTw.pairing_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:08:30.167123+00:00
 -- url     : https://prove2.me/theorems/43210213-5289-5762-861f-c696e88e744b

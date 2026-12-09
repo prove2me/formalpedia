@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b2.Thm_Formalism_L2_Col_twAnPhi_inj
 -- name    : Formalism.L2.Col.twAnPhi_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:20:59.267257+00:00
 -- url     : https://prove2.me/theorems/dfb270b4-97e6-5d49-b6d9-1a5b123efbed

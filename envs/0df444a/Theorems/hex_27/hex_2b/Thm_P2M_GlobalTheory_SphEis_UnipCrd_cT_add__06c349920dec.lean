@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2b.Thm_P2M_GlobalTheory_SphEis_UnipCrd_cT_add__06c349920dec
 -- name    : P2M_GlobalTheory_SphEis_UnipCrd_cT_add__06c349920dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:50:34.438652+00:00
 -- url     : https://prove2.me/theorems/272b89bc-d80a-595a-85bd-d4178366b732

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ef.Thm_GlobalTheory_T_absValue_adelic_product_formula
 -- name    : GlobalTheory.T.absValue_adelic_product_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:53:15.890033+00:00
 -- url     : https://prove2.me/theorems/83eff206-7925-5147-9d3f-8deffafaac5e

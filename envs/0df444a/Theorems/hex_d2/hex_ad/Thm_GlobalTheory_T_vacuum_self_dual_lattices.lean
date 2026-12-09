@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ad.Thm_GlobalTheory_T_vacuum_self_dual_lattices
 -- name    : GlobalTheory.T.vacuum_self_dual_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:47:28.826163+00:00
 -- url     : https://prove2.me/theorems/d2ad540a-4eca-563e-b99f-50c335961ec7

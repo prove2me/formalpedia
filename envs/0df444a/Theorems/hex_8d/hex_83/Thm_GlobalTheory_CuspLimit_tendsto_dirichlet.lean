@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_83.Thm_GlobalTheory_CuspLimit_tendsto_dirichlet
 -- name    : GlobalTheory.CuspLimit.tendsto_dirichlet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:35:37.699926+00:00
 -- url     : https://prove2.me/theorems/8d83c86d-fc1f-5aa8-a722-d0353953b1b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_73.Thm_GlobalTheory_CompanionTheory_ShearGrowth_rr_temperate
 -- name    : GlobalTheory.CompanionTheory.ShearGrowth.rr_temperate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:39:23.130081+00:00
 -- url     : https://prove2.me/theorems/1473c947-f23a-5782-9ac0-7f4254aae5af

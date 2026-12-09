@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_80.Thm_Noba2018_Periodic_finite_horizon_verification_smooth_hjb_budget_of_observation_continuity
 -- name    : Noba2018.Periodic.finite_horizon_verification_smooth_hjb_budget_of_observation_continuity
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T21:08:04.945499+00:00
 -- url     : https://prove2.me/theorems/2980cb45-8016-5cc4-a8e2-b04a2421cff7

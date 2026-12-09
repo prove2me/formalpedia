@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f5.Thm_GlobalTheory_FrameLog_one_sub_pr
 -- name    : GlobalTheory.FrameLog.one_sub_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:18:11.23432+00:00
 -- url     : https://prove2.me/theorems/90f5eb79-3d11-5795-b1fc-88f0e3348ed5

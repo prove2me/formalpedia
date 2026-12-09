@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_bb.Thm_GlobalTheory_ShFam_EigLoc_eig_bc
 -- name    : GlobalTheory.ShFam.EigLoc.eig_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:50:15.648825+00:00
 -- url     : https://prove2.me/theorems/1ebbacb1-d131-54f0-8b9d-b17c6d2230d1

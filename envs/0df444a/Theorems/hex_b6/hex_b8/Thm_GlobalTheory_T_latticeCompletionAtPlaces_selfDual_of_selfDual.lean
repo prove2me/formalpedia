@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b8.Thm_GlobalTheory_T_latticeCompletionAtPlaces_selfDual_of_selfDual
 -- name    : GlobalTheory.T.latticeCompletionAtPlaces_selfDual_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:06:31.857332+00:00
 -- url     : https://prove2.me/theorems/b6b83807-2368-5849-bd07-0d693b6e4bd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_13.Thm_GlobalTheory_FrameConstMove_hx_match
 -- name    : GlobalTheory.FrameConstMove.hx_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:19:25.329201+00:00
 -- url     : https://prove2.me/theorems/6113abcf-c268-5508-bce3-0f1e6524b63a

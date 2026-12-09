@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_f5.Thm_GlobalTheory_LevPullModel_laQ_eq
 -- name    : GlobalTheory.LevPullModel.laQ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:53:30.232614+00:00
 -- url     : https://prove2.me/theorems/dcf582c7-0ba8-5478-be04-b9b761055bc1

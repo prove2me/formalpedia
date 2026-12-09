@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_7a.Thm_GlobalTheory_T_thetaInnerProductFormulaDefinite_of_rallisConvergent
 -- name    : GlobalTheory.T.thetaInnerProductFormulaDefinite_of_rallisConvergent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:29:15.25533+00:00
 -- url     : https://prove2.me/theorems/4b7a893c-63c6-5411-b875-db52cc16e29f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_0d.Thm_GlobalTheory_T_unitaryIdempotentCut_mem_fourierJacobi_besselGroup
 -- name    : GlobalTheory.T.unitaryIdempotentCut_mem_fourierJacobi_besselGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:29:29.434645+00:00
 -- url     : https://prove2.me/theorems/eb0d931b-5a41-59e6-9d6b-2b31aa426a49

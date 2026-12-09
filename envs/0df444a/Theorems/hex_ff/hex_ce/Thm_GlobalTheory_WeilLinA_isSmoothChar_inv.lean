@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ce.Thm_GlobalTheory_WeilLinA_isSmoothChar_inv
 -- name    : GlobalTheory.WeilLinA.isSmoothChar_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:20:35.388329+00:00
 -- url     : https://prove2.me/theorems/ffcefac4-0553-5378-a583-b42f994a3996

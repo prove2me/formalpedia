@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3b.Thm_Formalism_L2_Col_twSt_int
 -- name    : Formalism.L2.Col.twSt_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:47:21.479047+00:00
 -- url     : https://prove2.me/theorems/e03bcc90-e418-58e3-a61a-3d3a23f013f7

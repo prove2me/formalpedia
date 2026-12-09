@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e6.Thm_GlobalTheory_LevPullModel_pull_mul
 -- name    : GlobalTheory.LevPullModel.pull_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:50:44.754482+00:00
 -- url     : https://prove2.me/theorems/a1e606c4-c90b-506d-a7a1-ec6efbfa651f

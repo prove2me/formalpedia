@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2a.Thm_PositivityTheory_RSHS_L1_cuspDiscrete
 -- name    : PositivityTheory.RSHS.L1.cuspDiscrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:11:09.203489+00:00
 -- url     : https://prove2.me/theorems/0c2af2dc-8b8c-53c4-8992-b28dd42d1a94

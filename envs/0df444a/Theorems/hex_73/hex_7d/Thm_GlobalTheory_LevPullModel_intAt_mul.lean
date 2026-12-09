@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_7d.Thm_GlobalTheory_LevPullModel_intAt_mul
 -- name    : GlobalTheory.LevPullModel.intAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:52:02.651174+00:00
 -- url     : https://prove2.me/theorems/737dcf9b-ef6f-5735-9222-7e1a9e9e8e9e

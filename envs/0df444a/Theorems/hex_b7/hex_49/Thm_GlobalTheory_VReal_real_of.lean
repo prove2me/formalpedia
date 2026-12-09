@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_49.Thm_GlobalTheory_VReal_real_of
 -- name    : GlobalTheory.VReal.real_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:28:24.79476+00:00
 -- url     : https://prove2.me/theorems/b749a81b-7bc8-5a69-a06f-4994c0bc1d87

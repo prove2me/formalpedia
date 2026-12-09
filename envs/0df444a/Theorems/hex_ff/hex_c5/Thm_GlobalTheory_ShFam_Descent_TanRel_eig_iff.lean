@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c5.Thm_GlobalTheory_ShFam_Descent_TanRel_eig_iff
 -- name    : GlobalTheory.ShFam.Descent.TanRel.eig_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:51:12.963216+00:00
 -- url     : https://prove2.me/theorems/ffc55d2e-bc38-5421-bc9e-e3c98df73671

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_6c.Thm_GlobalTheory_CuspFrom_FlowMaj_maj_jp
 -- name    : GlobalTheory.CuspFrom.FlowMaj.maj_jp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:38:28.91298+00:00
 -- url     : https://prove2.me/theorems/226c680e-924b-5e28-bd4a-ec397e5941f6

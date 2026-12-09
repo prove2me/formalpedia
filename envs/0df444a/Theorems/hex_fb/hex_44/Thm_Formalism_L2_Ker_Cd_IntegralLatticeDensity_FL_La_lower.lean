@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_44.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_FL_La_lower
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.La_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:28:16.040358+00:00
 -- url     : https://prove2.me/theorems/fb4458a7-aeb2-50e4-91d1-24eed061e8e4

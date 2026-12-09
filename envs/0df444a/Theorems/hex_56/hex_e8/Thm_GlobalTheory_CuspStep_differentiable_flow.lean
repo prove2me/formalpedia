@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e8.Thm_GlobalTheory_CuspStep_differentiable_flow
 -- name    : GlobalTheory.CuspStep.differentiable_flow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:38:18.701106+00:00
 -- url     : https://prove2.me/theorems/56e8191c-229c-5c2a-b282-735ec55ca4a9

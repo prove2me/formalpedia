@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_85.Thm_GlobalTheory_FinPl_Inhab_exists_good
 -- name    : GlobalTheory.FinPl.Inhab.exists_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:25:07.974097+00:00
 -- url     : https://prove2.me/theorems/4e8580d7-69af-5ed9-9cc3-bfab6a220d31

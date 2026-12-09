@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_fc.Thm_GlobalTheory_T_meanLogSupNorm_lowerBound_principalLevel
 -- name    : GlobalTheory.T.meanLogSupNorm_lowerBound_principalLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:53:04.07727+00:00
 -- url     : https://prove2.me/theorems/74fc823c-03da-5b67-bcde-57970e8f3afa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_bf.Thm_GlobalTheory_FinFactor_om_pure_factor
 -- name    : GlobalTheory.FinFactor.om_pure_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:40:08.103871+00:00
 -- url     : https://prove2.me/theorems/cebfa35a-476a-516a-b8f1-d95b9657dfd8

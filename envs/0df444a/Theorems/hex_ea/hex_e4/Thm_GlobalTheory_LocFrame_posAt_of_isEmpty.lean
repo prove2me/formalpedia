@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e4.Thm_GlobalTheory_LocFrame_posAt_of_isEmpty
 -- name    : GlobalTheory.LocFrame.posAt_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:45:41.019969+00:00
 -- url     : https://prove2.me/theorems/eae4f9ef-8ab8-5a93-9548-6752328fa575

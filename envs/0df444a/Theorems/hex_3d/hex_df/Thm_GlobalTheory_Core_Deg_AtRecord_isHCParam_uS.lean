@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_df.Thm_GlobalTheory_Core_Deg_AtRecord_isHCParam_uS
 -- name    : GlobalTheory.Core.Deg.AtRecord.isHCParam_uS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:15:59.830083+00:00
 -- url     : https://prove2.me/theorems/3ddf9757-ca9e-5312-a7ce-e7808e4d8cea

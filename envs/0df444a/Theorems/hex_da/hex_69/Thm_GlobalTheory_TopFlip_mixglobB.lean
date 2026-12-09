@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_69.Thm_GlobalTheory_TopFlip_mixglobB
 -- name    : GlobalTheory.TopFlip.mixglobB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:17:06.138293+00:00
 -- url     : https://prove2.me/theorems/da690ce7-40b5-5074-978f-e33f3f397b44

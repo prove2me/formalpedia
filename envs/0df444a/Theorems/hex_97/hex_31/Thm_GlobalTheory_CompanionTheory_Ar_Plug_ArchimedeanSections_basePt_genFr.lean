@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_31.Thm_GlobalTheory_CompanionTheory_Ar_Plug_ArchimedeanSections_basePt_genFr
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.basePt_genFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:35:05.580051+00:00
 -- url     : https://prove2.me/theorems/9731c502-bc25-5ee0-9cf7-e2b1e2f3c235

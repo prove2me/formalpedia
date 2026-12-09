@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_51.Thm_GlobalTheory_IwasawaKAvgInt_kInt_right_inv_of_integrable
 -- name    : GlobalTheory.IwasawaKAvgInt.kInt_right_inv_of_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:07:25.451739+00:00
 -- url     : https://prove2.me/theorems/b851db6a-44b7-5fd4-a820-98065fd75bf2

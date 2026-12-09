@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_15.Thm_GlobalTheory_ChernReg_mean_comp
 -- name    : GlobalTheory.ChernReg.mean_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:19:13.408572+00:00
 -- url     : https://prove2.me/theorems/a715c680-379a-5b12-bf3d-38e532210e4b

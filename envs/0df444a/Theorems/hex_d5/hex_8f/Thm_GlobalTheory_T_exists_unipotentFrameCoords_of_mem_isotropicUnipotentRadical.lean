@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8f.Thm_GlobalTheory_T_exists_unipotentFrameCoords_of_mem_isotropicUnipotentRadical
 -- name    : GlobalTheory.T.exists_unipotentFrameCoords_of_mem_isotropicUnipotentRadical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:49:39.346994+00:00
 -- url     : https://prove2.me/theorems/d58f5414-e8cd-5e27-97d8-4ab9ca359e84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_bd.Thm_GlobalTheory_T_exists_thetaTransform_eq_orientedThetaFunction_CM
 -- name    : GlobalTheory.T.exists_thetaTransform_eq_orientedThetaFunction_CM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:05:42.53949+00:00
 -- url     : https://prove2.me/theorems/57bd661f-17aa-573c-8693-ca2a64910a7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_2c.Thm_GlobalTheory_Mem_Col2_TopCh_localComponent_eq_frame
 -- name    : GlobalTheory.Mem.Col2.TopCh.localComponent_eq_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:05:27.470625+00:00
 -- url     : https://prove2.me/theorems/a72c475c-40ff-5db3-bf55-dc8e6fa5705b

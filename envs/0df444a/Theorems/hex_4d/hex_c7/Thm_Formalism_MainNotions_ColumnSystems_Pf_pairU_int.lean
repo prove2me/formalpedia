@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c7.Thm_Formalism_MainNotions_ColumnSystems_Pf_pairU_int
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.pairU_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:30:15.150478+00:00
 -- url     : https://prove2.me/theorems/4dc7824c-8bd7-5740-95db-8b9b499dd0e3

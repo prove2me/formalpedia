@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_86.Thm_Formalism_MainNotions_TestSideWords_NSet_mono
 -- name    : Formalism.MainNotions.TestSideWords.NSet_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:16:30.818618+00:00
 -- url     : https://prove2.me/theorems/0f861a41-6903-5789-8384-bdee87a4f727

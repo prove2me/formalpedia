@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_65.Thm_PositivityTheory_PfSWUS_SwMatch_integral_map_hermTo
 -- name    : PositivityTheory.PfSWUS.SwMatch.integral_map_hermTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:51:05.137234+00:00
 -- url     : https://prove2.me/theorems/506577a5-3deb-59fe-8f9c-449bfa14bf23

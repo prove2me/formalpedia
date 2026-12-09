@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_5c.Thm_GlobalTheory_ContrComb_contr_comb_main
 -- name    : GlobalTheory.ContrComb.contr_comb_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:56:18.882367+00:00
 -- url     : https://prove2.me/theorems/a55c90b0-6987-5c3b-aea9-f314c865dff9

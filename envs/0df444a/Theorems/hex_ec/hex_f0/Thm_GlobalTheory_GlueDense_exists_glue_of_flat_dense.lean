@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f0.Thm_GlobalTheory_GlueDense_exists_glue_of_flat_dense
 -- name    : GlobalTheory.GlueDense.exists_glue_of_flat_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:09:06.502599+00:00
 -- url     : https://prove2.me/theorems/ecf02406-6ba1-515a-a593-ada01cbdfc47

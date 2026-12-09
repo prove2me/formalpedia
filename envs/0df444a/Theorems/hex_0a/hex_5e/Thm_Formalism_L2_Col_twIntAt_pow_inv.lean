@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_5e.Thm_Formalism_L2_Col_twIntAt_pow_inv
 -- name    : Formalism.L2.Col.twIntAt_pow_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:21:05.373028+00:00
 -- url     : https://prove2.me/theorems/0a5ee5d0-a454-594f-b3bb-2a0bf2e98834

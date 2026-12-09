@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e6.Thm_GlobalTheory_QExtEx_twist_lev_zero
 -- name    : GlobalTheory.QExtEx.twist_lev_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:41:58.768276+00:00
 -- url     : https://prove2.me/theorems/b0e645fa-d547-5888-8c54-54bd8769cb48

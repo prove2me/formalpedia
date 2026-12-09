@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_47.Thm_GlobalTheory_CompanionTheory_ShearGrowth_blockMatrix_conj_upperUnipotent
 -- name    : GlobalTheory.CompanionTheory.ShearGrowth.blockMatrix_conj_upperUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:38:53.481349+00:00
 -- url     : https://prove2.me/theorems/3c47141f-c067-5b85-812f-d355c399adbb

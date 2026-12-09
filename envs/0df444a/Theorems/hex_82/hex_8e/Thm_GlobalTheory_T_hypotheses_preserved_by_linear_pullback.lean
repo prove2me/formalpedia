@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_8e.Thm_GlobalTheory_T_hypotheses_preserved_by_linear_pullback
 -- name    : GlobalTheory.T.hypotheses_preserved_by_linear_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:20:40.090372+00:00
 -- url     : https://prove2.me/theorems/828e4545-d101-5523-988a-96d692209b2d

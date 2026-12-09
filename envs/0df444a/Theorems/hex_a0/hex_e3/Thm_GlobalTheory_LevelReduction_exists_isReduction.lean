@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e3.Thm_GlobalTheory_LevelReduction_exists_isReduction
 -- name    : GlobalTheory.LevelReduction.exists_isReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:24:03.241838+00:00
 -- url     : https://prove2.me/theorems/a0e3dbd5-0c66-5a42-a5a0-f24b9ef67910

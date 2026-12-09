@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_2a.Thm_GlobalTheory_T_stabilizer_haar_local_factor_case_b
 -- name    : GlobalTheory.T.stabilizer_haar_local_factor_case_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:18:07.9611+00:00
 -- url     : https://prove2.me/theorems/e82af4fc-cbca-58b5-b189-b88b52320049

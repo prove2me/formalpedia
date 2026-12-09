@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_fb.Thm_GlobalTheory_SplitTransport_surjV
 -- name    : GlobalTheory.SplitTransport.surjV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:46:49.39961+00:00
 -- url     : https://prove2.me/theorems/e4fb3af2-f223-55e6-8562-61442a3025a9

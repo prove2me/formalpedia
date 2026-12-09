@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_65.Thm_GlobalTheory_LocM_SameFlag_push
 -- name    : GlobalTheory.LocM.SameFlag.push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:45:52.49687+00:00
 -- url     : https://prove2.me/theorems/63651726-171d-5cf4-a84b-d7624f9a0dae

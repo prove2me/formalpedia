@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b0.Thm_GlobalTheory_CompanionTheory_ShearGrowth_blockMatrix_smul_one_mul
 -- name    : GlobalTheory.CompanionTheory.ShearGrowth.blockMatrix_smul_one_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:38:04.900321+00:00
 -- url     : https://prove2.me/theorems/25b0905a-1a7e-551c-a4e8-b529e71ac5c3

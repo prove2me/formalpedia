@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_56.Thm_Formalism_L2_SG_Pf_ZsVolFin_orbitFinite_holds
 -- name    : Formalism.L2.SG.Pf.ZsVolFin.orbitFinite_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:04:33.259951+00:00
 -- url     : https://prove2.me/theorems/69562338-9f7f-55fc-b709-5705bd56bf24

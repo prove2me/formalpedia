@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_7c.Thm_GlobalTheory_T_besselGroup_split_real_finite
 -- name    : GlobalTheory.T.besselGroup_split_real_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:29:29.098681+00:00
 -- url     : https://prove2.me/theorems/6e7ce050-8276-58c2-abdc-97201f63e0f0

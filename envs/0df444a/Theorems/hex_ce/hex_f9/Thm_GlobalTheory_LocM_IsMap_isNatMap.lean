@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f9.Thm_GlobalTheory_LocM_IsMap_isNatMap
 -- name    : GlobalTheory.LocM.IsMap.isNatMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:48:19.005411+00:00
 -- url     : https://prove2.me/theorems/cef9ef0a-4a32-52c6-b9e5-935b25b72714

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_96.Thm_GlobalTheory_KapLatSupp_mxAt_embed_kappa
 -- name    : GlobalTheory.KapLatSupp.mxAt_embed_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:04:56.282897+00:00
 -- url     : https://prove2.me/theorems/e09655c0-a131-5540-bd6d-ca20f65f5253

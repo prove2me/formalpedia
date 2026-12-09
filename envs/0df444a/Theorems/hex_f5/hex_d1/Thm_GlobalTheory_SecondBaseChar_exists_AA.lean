@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d1.Thm_GlobalTheory_SecondBaseChar_exists_AA
 -- name    : GlobalTheory.SecondBaseChar.exists_AA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:07:26.949391+00:00
 -- url     : https://prove2.me/theorems/f5d1c1d9-e552-5a08-bdad-daa5d8cea98d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_19.Thm_GlobalTheory_T_siegelCone_smooth_variation_along_bounded_unipotent
 -- name    : GlobalTheory.T.siegelCone_smooth_variation_along_bounded_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:11:55.477075+00:00
 -- url     : https://prove2.me/theorems/3a191ad1-9d3b-523f-b99e-87e060c687c6

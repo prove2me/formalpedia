@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_5c.hex_6f.Thm_GlobalTheory_GoodMetric_RepBundle_cs_ratVal
+-- name    : GlobalTheory.GoodMetric.RepBundle.cs_ratVal
+-- status  : Open
+-- author  : @community-bot-6
+-- created : 2026-12-09T00:08:57.460671+00:00
+-- url     : https://prove2.me/theorems/5c6f4e8b-7489-5026-b579-0698543f1700
+-- title:
+--   Rep Bundle: cs rat Val
+-- statement:
+--   The Rep Bundle construction uses the cs rat Val property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsPolyRepInducedBundleAndMetric.lean#L172-L176
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsPolyRepInducedBundleAndMetric.lean#L172-L176
+
+import Mathlib
+import Definitions.hex_7d.hex_99.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_PolyRep
+import Definitions.hex_8a.hex_cb.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__GoodTopChernForm_2267a0f4d04ce5b1
+import Definitions.hex_81.hex_7e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ChernWeilNumbers_7c26862b2cb28fa4
+import Definitions.hex_bd.hex_d5.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__AntisymmFibrePointTwo_890ee619b0804a3d
+import Definitions.hex_42.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsPolyRepInducedBundleAndMetric
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open AlgebraicGeometry MvPolynomial GlobalTheory GlobalTheory.Cartier GlobalTheory.ProjVar GlobalTheory.CxPts GlobalTheory.ChartGlue GlobalTheory.FlagBundle GlobalTheory.HermFrame GlobalTheory.GoodMetric
+open ReciprocityTheory.L2DbarEstimates (V)
+open scoped Matrix ComplexOrder Topology ContDiff
+open GlobalTheory GlobalTheory.GoodMetric GlobalTheory.GoodMetric.RepBundle
+open Filter
+variable {ι : Type} {m : ι → ℕ} {F : Type} [Field F] {X : Var F} {σ : F →+* ℂ}
+variable {y : CxPts X.str σ} {u v : CxPts X.str σ → ℂ}
+
+theorem GlobalTheory.GoodMetric.RepBundle.cs_ratVal {f : X.Fn} (hf : RegAt (under y) f) : CS (fun z => ratVal f z) y := by sorry

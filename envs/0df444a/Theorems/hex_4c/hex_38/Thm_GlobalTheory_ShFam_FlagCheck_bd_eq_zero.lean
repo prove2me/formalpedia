@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_38.Thm_GlobalTheory_ShFam_FlagCheck_bd_eq_zero
 -- name    : GlobalTheory.ShFam.FlagCheck.bd_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:50:45.709617+00:00
 -- url     : https://prove2.me/theorems/4c3863fb-fcb9-5d97-be49-6f60dbddfd3c

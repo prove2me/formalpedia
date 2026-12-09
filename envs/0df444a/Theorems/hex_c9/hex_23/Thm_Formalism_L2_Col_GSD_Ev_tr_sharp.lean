@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_23.Thm_Formalism_L2_Col_GSD_Ev_tr_sharp
 -- name    : Formalism.L2.Col.GSD.Ev.tr_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:17:33.724677+00:00
 -- url     : https://prove2.me/theorems/c923be4e-f577-5e34-a43d-94742a585db7

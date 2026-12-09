@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_15.Thm_UpperTheory_Gal_W2_EigTop_holds
 -- name    : UpperTheory.Gal.W2.EigTop_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:32:18.264618+00:00
 -- url     : https://prove2.me/theorems/1215b1e9-b60c-5afa-a054-68a381268a93

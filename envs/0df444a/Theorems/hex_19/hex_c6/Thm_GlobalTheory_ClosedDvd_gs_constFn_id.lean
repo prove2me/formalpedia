@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c6.Thm_GlobalTheory_ClosedDvd_gs_constFn_id
 -- name    : GlobalTheory.ClosedDvd.gs_constFn_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:37:38.945277+00:00
 -- url     : https://prove2.me/theorems/19c6d676-5557-567f-872d-94f809803345

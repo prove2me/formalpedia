@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f0.Thm_Formalism_L2_Col_tud_locP_L
 -- name    : Formalism.L2.Col.tud_locP_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:11:42.265955+00:00
 -- url     : https://prove2.me/theorems/00f0dfad-64da-5350-8f65-c41297c5ddb4

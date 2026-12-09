@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_03.Thm_GlobalTheory_MajHarnack_ppos_span
 -- name    : GlobalTheory.MajHarnack.ppos_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:41:07.454787+00:00
 -- url     : https://prove2.me/theorems/b503ffcb-30ce-5cef-8d0c-8d56ba1bef02

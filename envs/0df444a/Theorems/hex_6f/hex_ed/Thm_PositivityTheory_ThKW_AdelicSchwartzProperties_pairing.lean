@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ed.Thm_PositivityTheory_ThKW_AdelicSchwartzProperties_pairing
 -- name    : PositivityTheory.ThKW.AdelicSchwartzProperties.pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:14:47.667484+00:00
 -- url     : https://prove2.me/theorems/6fed284b-84ab-5806-88e6-70f12c0e8f22

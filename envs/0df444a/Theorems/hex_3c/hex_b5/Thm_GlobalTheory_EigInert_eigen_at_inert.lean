@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b5.Thm_GlobalTheory_EigInert_eigen_at_inert
 -- name    : GlobalTheory.EigInert.eigen_at_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:43:03.542864+00:00
 -- url     : https://prove2.me/theorems/3cb5b3dc-5610-5a1a-914e-10837e897791

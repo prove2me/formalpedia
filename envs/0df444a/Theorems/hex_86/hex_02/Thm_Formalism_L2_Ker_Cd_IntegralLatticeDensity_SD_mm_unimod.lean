@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_02.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SD_mm_unimod
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SD.mm_unimod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:22:00.763409+00:00
 -- url     : https://prove2.me/theorems/8602c7a2-6848-59ab-998a-c50bc1bd792b

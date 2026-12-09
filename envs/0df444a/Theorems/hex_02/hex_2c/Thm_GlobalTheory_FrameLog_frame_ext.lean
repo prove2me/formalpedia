@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_2c.Thm_GlobalTheory_FrameLog_frame_ext
 -- name    : GlobalTheory.FrameLog.frame_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:16:36.927588+00:00
 -- url     : https://prove2.me/theorems/022ce72d-6b22-5c1a-8f27-18e517e04b47

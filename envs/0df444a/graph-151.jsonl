@@ -11642,13 +11642,13 @@
 {"parent": "GlobalTheory.CompanionTheory.FinLevelTw.atHom_apply", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaNormCommutation_LocalComparisonSplitting_GlobalCharacterOfInputs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FinLevelTw.atHom_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventuallyPcRatFMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftDictionary.split_low", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_GoodGeneric", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LiftDictionary.split_low", "child": "Formalism.L2.Col.Fields.Ok.core", "via": ["statement"]}
+{"parent": "GlobalTheory.LiftDictionary.split_low", "child": "Formalism.L2.Col.Fields.Ok.core", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftDictionary.split_low", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LiftDictionary.split_low", "child": "Formalism.ThetaLiftIndependence.GaussOperatorLemmas.core", "via": ["statement"]}
+{"parent": "GlobalTheory.LiftDictionary.split_low", "child": "Formalism.ThetaLiftIndependence.GaussOperatorLemmas.core", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftDictionary.split_low", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HyperspecialFixesAllChainVacuaAtInertPrimeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftDictionary.split_low", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_EveryLiftOperatorIsLabelOperatorWithPartner", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftDictionary.split_low", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LiftDictionary.split_low", "child": "GlobalTheory.InertDoubleCoset.core", "via": ["statement"]}
+{"parent": "GlobalTheory.LiftDictionary.split_low", "child": "GlobalTheory.InertDoubleCoset.core", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftDictionary.split_low", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftDictionary.split_low", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SelfDualAntitoneListIffInertPrimeHeckeExponentsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftDictionary.split_low", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftLevelsGoodPrimesProperties", "via": ["solution", "statement"]}
@@ -61030,14 +61030,14 @@
 {"parent": "GlobalTheory.InertConjSq.at_b", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FromBlocksMem", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RationalIsometryKeepsIsotropicFrameOfSiegelStatement", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MulVecPairVecDiag", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RationalIsometryKeepsIsotropicFrameOfSiegelStatement", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RationalIsometryKeepsIsotropicFrameOfSiegel", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSplitPrimeHeckeTransferCompositeLiftStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSplitPrimeHeckeTransferCompositeLift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift", "child": "Formalism_SatakeDualWeyl_KpqSubgroupCompact", "via": ["solution", "statement"]}

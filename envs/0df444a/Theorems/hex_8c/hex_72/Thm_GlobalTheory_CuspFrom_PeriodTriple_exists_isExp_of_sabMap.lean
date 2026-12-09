@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_72.Thm_GlobalTheory_CuspFrom_PeriodTriple_exists_isExp_of_sabMap
 -- name    : GlobalTheory.CuspFrom.PeriodTriple.exists_isExp_of_sabMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:40:54.191863+00:00
 -- url     : https://prove2.me/theorems/8c725e70-b285-5ab2-a69c-771a41f9c60b

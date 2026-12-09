@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_2b.Thm_Formalism_MainNotions_TestSideWords_jointE_factor
 -- name    : Formalism.MainNotions.TestSideWords.jointE_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:43:41.083892+00:00
 -- url     : https://prove2.me/theorems/672b0a84-d583-5863-897b-13c3c2b35439

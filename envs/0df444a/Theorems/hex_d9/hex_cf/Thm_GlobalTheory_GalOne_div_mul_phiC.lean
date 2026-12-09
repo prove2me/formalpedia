@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_cf.Thm_GlobalTheory_GalOne_div_mul_phiC
 -- name    : GlobalTheory.GalOne.div_mul_phiC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:40:30.801545+00:00
 -- url     : https://prove2.me/theorems/d9cfadd3-6296-50df-bb6a-3e9bea52ec9a

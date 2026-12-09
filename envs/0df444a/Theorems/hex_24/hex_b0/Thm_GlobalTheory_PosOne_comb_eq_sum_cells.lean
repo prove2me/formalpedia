@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b0.Thm_GlobalTheory_PosOne_comb_eq_sum_cells
 -- name    : GlobalTheory.PosOne.comb_eq_sum_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:06:18.351157+00:00
 -- url     : https://prove2.me/theorems/24b023e3-6a4d-5189-8bc1-f39d63cef2db

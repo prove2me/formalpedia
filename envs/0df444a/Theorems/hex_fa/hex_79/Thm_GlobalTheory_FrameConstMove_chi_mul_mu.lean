@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_79.Thm_GlobalTheory_FrameConstMove_chi_mul_mu
 -- name    : GlobalTheory.FrameConstMove.chi_mul_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:22:04.50665+00:00
 -- url     : https://prove2.me/theorems/fa79310c-0bb6-5941-a076-34eb2e58b40a

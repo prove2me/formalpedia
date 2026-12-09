@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f0.Thm_GlobalTheory_ShFam_BdArc_Leave_tendsto_eTwoPi
 -- name    : GlobalTheory.ShFam.BdArc.Leave.tendsto_eTwoPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:41:32.754579+00:00
 -- url     : https://prove2.me/theorems/cef0d69d-22c8-54b8-9a9c-8d0d016d6a15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_af.Thm_GlobalTheory_CompanionTheory_ShearGrowth_blockMatrix_conj_lowerUnipotent
 -- name    : GlobalTheory.CompanionTheory.ShearGrowth.blockMatrix_conj_lowerUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:39:20.001209+00:00
 -- url     : https://prove2.me/theorems/08af9b7a-5449-5598-bdaa-9e38f73be709

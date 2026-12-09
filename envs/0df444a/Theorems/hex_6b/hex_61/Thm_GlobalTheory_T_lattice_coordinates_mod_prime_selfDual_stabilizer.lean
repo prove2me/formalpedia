@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_61.Thm_GlobalTheory_T_lattice_coordinates_mod_prime_selfDual_stabilizer
 -- name    : GlobalTheory.T.lattice_coordinates_mod_prime_selfDual_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:45:42.033207+00:00
 -- url     : https://prove2.me/theorems/6b61ae0a-bb59-5ea7-88f0-d5b21757456f

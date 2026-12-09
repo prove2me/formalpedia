@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_16.Thm_GlobalTheory_FlagModulus_map_conj_smallerUnitary_flagUnipotent_haar
 -- name    : GlobalTheory.FlagModulus.map_conj_smallerUnitary_flagUnipotent_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:02:39.47626+00:00
 -- url     : https://prove2.me/theorems/cb16beb2-4aa1-5695-a229-f6992f0b86a1

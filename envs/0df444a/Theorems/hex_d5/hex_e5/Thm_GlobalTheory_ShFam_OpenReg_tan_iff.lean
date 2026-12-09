@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e5.Thm_GlobalTheory_ShFam_OpenReg_tan_iff
 -- name    : GlobalTheory.ShFam.OpenReg.tan_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:54:21.612647+00:00
 -- url     : https://prove2.me/theorems/d5e52c26-b3de-5e8b-bf4d-90b8edb2046d

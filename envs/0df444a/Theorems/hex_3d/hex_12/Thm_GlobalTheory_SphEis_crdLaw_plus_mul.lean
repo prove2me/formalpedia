@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_12.Thm_GlobalTheory_SphEis_crdLaw_plus_mul
 -- name    : GlobalTheory.SphEis.crdLaw_plus_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:08:34.907859+00:00
 -- url     : https://prove2.me/theorems/3d12b41b-9631-5e90-ad4b-90692998b4a8

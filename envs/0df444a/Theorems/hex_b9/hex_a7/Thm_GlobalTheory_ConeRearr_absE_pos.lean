@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_a7.Thm_GlobalTheory_ConeRearr_absE_pos
 -- name    : GlobalTheory.ConeRearr.absE_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:19:47.718965+00:00
 -- url     : https://prove2.me/theorems/b9a74907-9b1f-5959-ba7c-4e64a7b6e032

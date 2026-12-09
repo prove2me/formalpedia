@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ce.Thm_GlobalTheory_Mem_Col2_TilQ_pt_tilF_gen
 -- name    : GlobalTheory.Mem.Col2.TilQ.pt_tilF_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:44:31.037527+00:00
 -- url     : https://prove2.me/theorems/65ce777d-87f7-566a-aeeb-53516580b7aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c4.Thm_GlobalTheory_LiftLevel_DatSum_thPDatum_eq_levelSum
 -- name    : GlobalTheory.LiftLevel.DatSum.thPDatum_eq_levelSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:40:39.74453+00:00
 -- url     : https://prove2.me/theorems/69c47c92-bcdf-5a3f-9b34-3bf2de0c7d85

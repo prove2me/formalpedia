@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_02.Thm_PositivityTheory_Rg_Rsw_L_major
 -- name    : PositivityTheory.Rg.Rsw.L.major
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:12:08.410483+00:00
 -- url     : https://prove2.me/theorems/8f02672f-52ec-5dd0-91a2-7fb05f04e088

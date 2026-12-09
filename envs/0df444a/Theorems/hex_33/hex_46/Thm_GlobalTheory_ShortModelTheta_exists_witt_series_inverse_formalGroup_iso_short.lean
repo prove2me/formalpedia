@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_46.Thm_GlobalTheory_ShortModelTheta_exists_witt_series_inverse_formalGroup_iso_short
 -- name    : GlobalTheory.ShortModelTheta.exists_witt_series_inverse_formalGroup_iso_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:41:05.087357+00:00
 -- url     : https://prove2.me/theorems/3346c5b7-1efe-5c1e-b103-8c8cfa50d91e

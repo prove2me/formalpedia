@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_37.Thm_Formalism_L2_Col_twAn_dvd_of_div
 -- name    : Formalism.L2.Col.twAn_dvd_of_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:23:34.646114+00:00
 -- url     : https://prove2.me/theorems/37379912-c640-593c-9062-b3e4c604e401

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_11.Thm_Formalism_MainNotions_ColumnSystems_Pf_loc4Div_of
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.loc4Div_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:43:18.838314+00:00
 -- url     : https://prove2.me/theorems/28111271-d61c-50a7-a1f2-1f4556beb2d8

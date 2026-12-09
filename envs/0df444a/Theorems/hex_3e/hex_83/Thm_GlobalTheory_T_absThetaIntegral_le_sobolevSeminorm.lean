@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_83.Thm_GlobalTheory_T_absThetaIntegral_le_sobolevSeminorm
 -- name    : GlobalTheory.T.absThetaIntegral_le_sobolevSeminorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:10:11.833577+00:00
 -- url     : https://prove2.me/theorems/3e8361e1-275f-5efe-8c30-ba085bda5b62

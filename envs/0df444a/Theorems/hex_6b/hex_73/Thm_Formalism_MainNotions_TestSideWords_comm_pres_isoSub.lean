@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_73.Thm_Formalism_MainNotions_TestSideWords_comm_pres_isoSub
 -- name    : Formalism.MainNotions.TestSideWords.comm_pres_isoSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:02:33.723034+00:00
 -- url     : https://prove2.me/theorems/6b73a5b0-57c1-5c0a-9088-6b5028002a55

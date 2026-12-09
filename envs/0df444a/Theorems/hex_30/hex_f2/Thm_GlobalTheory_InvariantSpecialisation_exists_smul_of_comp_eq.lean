@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f2.Thm_GlobalTheory_InvariantSpecialisation_exists_smul_of_comp_eq
 -- name    : GlobalTheory.InvariantSpecialisation.exists_smul_of_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:14:27.985046+00:00
 -- url     : https://prove2.me/theorems/30f29860-3fe4-5b0e-84a5-a768ed675718

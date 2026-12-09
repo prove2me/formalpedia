@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7b.Thm_GlobalTheory_T_lintegral_conj_normalizer_eq_const_mul_haar
 -- name    : GlobalTheory.T.lintegral_conj_normalizer_eq_const_mul_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:48:23.71603+00:00
 -- url     : https://prove2.me/theorems/b47b78f0-f766-5498-a689-4d0dbd1d4400

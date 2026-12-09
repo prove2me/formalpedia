@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_df.Thm_PositivityTheory_SiegelWeilFormula_TBij_Adp_symplecticForm_coordinates
 -- name    : PositivityTheory.SiegelWeilFormula.TBij.Adp.symplecticForm_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:48:44.838599+00:00
 -- url     : https://prove2.me/theorems/0ddfb3a4-9a56-5859-b852-7df54ced9011

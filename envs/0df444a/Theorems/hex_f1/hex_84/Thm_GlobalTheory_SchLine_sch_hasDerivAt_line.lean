@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_84.Thm_GlobalTheory_SchLine_sch_hasDerivAt_line
 -- name    : GlobalTheory.SchLine.sch_hasDerivAt_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:24:07.372619+00:00
 -- url     : https://prove2.me/theorems/f184f72e-d985-5ecc-aed2-daec0d8e7059

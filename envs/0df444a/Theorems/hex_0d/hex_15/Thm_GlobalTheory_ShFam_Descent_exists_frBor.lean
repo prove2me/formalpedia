@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_15.Thm_GlobalTheory_ShFam_Descent_exists_frBor
 -- name    : GlobalTheory.ShFam.Descent.exists_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:50:06.90454+00:00
 -- url     : https://prove2.me/theorems/0d152741-f23e-5af9-bfe4-9aad0f87e812

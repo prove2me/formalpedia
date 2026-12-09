@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_18.Thm_GlobalTheory_MajHarnack_ppos_neg
 -- name    : GlobalTheory.MajHarnack.ppos_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:15:18.412792+00:00
 -- url     : https://prove2.me/theorems/f31819a8-6f39-53cd-aee9-b3495e8987e7

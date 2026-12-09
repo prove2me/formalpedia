@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_57.Thm_GlobalTheory_CompanionTheory_ThTw_pr_add_left
 -- name    : GlobalTheory.CompanionTheory.ThTw.pr_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:47:55.870267+00:00
 -- url     : https://prove2.me/theorems/8e57d35e-ca24-51d6-a70b-d80e82f02449

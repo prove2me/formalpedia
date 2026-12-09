@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_4c.Thm_InterdepSOS_KHL_rt_ic_ir
 -- name    : InterdepSOS.KHL.rt_ic_ir
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T10:59:27.436992+00:00
 -- url     : https://prove2.me/theorems/2d4c0090-debd-48a5-bc43-d35ea681a67b

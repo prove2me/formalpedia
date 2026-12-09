@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_07.Thm_GlobalTheory_CompanionTheory_PeterssonSkew_hasDerivAt_translate
 -- name    : GlobalTheory.CompanionTheory.PeterssonSkew.hasDerivAt_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:33:02.622335+00:00
 -- url     : https://prove2.me/theorems/b507aa17-c550-5483-ac47-6b65766e9a69

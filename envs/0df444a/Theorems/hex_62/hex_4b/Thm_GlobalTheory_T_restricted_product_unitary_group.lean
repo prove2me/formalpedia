@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4b.Thm_GlobalTheory_T_restricted_product_unitary_group
 -- name    : GlobalTheory.T.restricted_product_unitary_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:28:18.724336+00:00
 -- url     : https://prove2.me/theorems/624b2c31-88ea-586f-b099-d939fec2d494

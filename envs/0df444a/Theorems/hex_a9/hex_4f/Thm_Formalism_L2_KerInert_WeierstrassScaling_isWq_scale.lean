@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4f.Thm_Formalism_L2_KerInert_WeierstrassScaling_isWq_scale
 -- name    : Formalism.L2.KerInert.WeierstrassScaling.isWq_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:45:01.050131+00:00
 -- url     : https://prove2.me/theorems/a94fec65-eb82-57d0-8a49-b37e7577de9b

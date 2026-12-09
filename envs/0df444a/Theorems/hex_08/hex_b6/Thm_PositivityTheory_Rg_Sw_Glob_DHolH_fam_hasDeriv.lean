@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b6.Thm_PositivityTheory_Rg_Sw_Glob_DHolH_fam_hasDeriv
 -- name    : PositivityTheory.Rg.Sw.Glob.DHolH.fam_hasDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:49:32.715954+00:00
 -- url     : https://prove2.me/theorems/08b6bcb7-3394-5166-a5f2-f12bda6a0280

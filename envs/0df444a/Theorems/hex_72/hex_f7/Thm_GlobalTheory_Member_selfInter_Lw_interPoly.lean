@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f7.Thm_GlobalTheory_Member_selfInter_Lw_interPoly
 -- name    : GlobalTheory.Member.selfInter_Lw_interPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:39:11.658521+00:00
 -- url     : https://prove2.me/theorems/72f77e3c-28e4-57ce-b051-66ed818dd0e8

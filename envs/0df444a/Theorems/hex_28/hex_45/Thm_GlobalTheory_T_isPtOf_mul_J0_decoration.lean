@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_45.Thm_GlobalTheory_T_isPtOf_mul_J0_decoration
 -- name    : GlobalTheory.T.isPtOf_mul_J0_decoration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:44:50.062203+00:00
 -- url     : https://prove2.me/theorems/2845809f-b60d-5d90-a8e2-292c16cc79e2

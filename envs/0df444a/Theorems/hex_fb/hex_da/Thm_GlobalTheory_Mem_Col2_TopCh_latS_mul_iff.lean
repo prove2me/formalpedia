@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_da.Thm_GlobalTheory_Mem_Col2_TopCh_latS_mul_iff
 -- name    : GlobalTheory.Mem.Col2.TopCh.latS_mul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:40:32.969972+00:00
 -- url     : https://prove2.me/theorems/fbda8f49-9fe3-5e42-9a0a-d661e6ee72f4

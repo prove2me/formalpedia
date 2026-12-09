@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7f.Thm_GlobalTheory_T_jacquet_hecke_jacHk
 -- name    : GlobalTheory.T.jacquet_hecke_jacHk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:22:24.843687+00:00
 -- url     : https://prove2.me/theorems/3a7f0cfe-34da-5317-a2a2-a84489f93778

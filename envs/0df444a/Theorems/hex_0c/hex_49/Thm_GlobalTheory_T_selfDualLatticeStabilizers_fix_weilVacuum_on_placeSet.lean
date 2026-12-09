@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_49.Thm_GlobalTheory_T_selfDualLatticeStabilizers_fix_weilVacuum_on_placeSet
 -- name    : GlobalTheory.T.selfDualLatticeStabilizers_fix_weilVacuum_on_placeSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:05:19.812335+00:00
 -- url     : https://prove2.me/theorems/0c49d0e3-74a5-595b-a694-9e034c42f850

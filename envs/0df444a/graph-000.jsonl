@@ -22411,12 +22411,12 @@
 {"parent": "AggregatedCodeTesting_Testing_Supplement_Algebra", "child": "AggregatedCodeTesting_Testing_Orders", "via": ["statement"]}
 {"parent": "AggregatedCodeTesting_Testing_Supplement_Computation", "child": "AggregatedCodeTesting_Testing_Supplement_Algebra", "via": ["statement"]}
 {"parent": "AggregatedCodeTesting_Testing_Supplement_Computation", "child": "MetaSearch_Heyting_Machine", "via": ["statement"]}
-{"parent": "AgnGaussTomo.Supplement.theorem_5_1", "child": "AgnGaussTomo_IsGaussianPOVM", "via": ["statement"]}
-{"parent": "AgnGaussTomo.Supplement.theorem_5_1", "child": "AgnGaussTomo_LL", "via": ["statement"]}
-{"parent": "AgnGaussTomo.Supplement.theorem_5_1", "child": "AgnGaussTomo_Succeeds", "via": ["statement"]}
-{"parent": "AgnGaussTomo.Supplement.theorem_5_1", "child": "AgnGaussTomo_infid", "via": ["statement"]}
-{"parent": "AgnGaussTomo.Supplement.theorem_5_1", "child": "AgnGaussTomo_opNorm", "via": ["statement"]}
-{"parent": "AgnGaussTomo.Supplement.theorem_5_1", "child": "OptGaussTomo_boseGauss", "via": ["statement"]}
+{"parent": "AgnGaussTomo.Supplement.theorem_5_1", "child": "AgnGaussTomo_IsGaussianPOVM", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.Supplement.theorem_5_1", "child": "AgnGaussTomo_LL", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.Supplement.theorem_5_1", "child": "AgnGaussTomo_Succeeds", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.Supplement.theorem_5_1", "child": "AgnGaussTomo_infid", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.Supplement.theorem_5_1", "child": "AgnGaussTomo_opNorm", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.Supplement.theorem_5_1", "child": "OptGaussTomo_boseGauss", "via": ["solution", "statement"]}
 {"parent": "AgnGaussTomo.Supplement.theorem_5_6", "child": "AgnGaussTomo_Supplement_IsGaussianProtocol", "via": ["statement"]}
 {"parent": "AgnGaussTomo.Supplement.theorem_5_6", "child": "AgnGaussTomo_infid", "via": ["statement"]}
 {"parent": "AgnGaussTomo.Supplement.theorem_5_6", "child": "AgnGaussTomo_optG", "via": ["statement"]}
@@ -22461,12 +22461,12 @@
 {"parent": "AgnGaussTomo.theorem_3_4", "child": "AgnGaussTomo_opNorm", "via": ["statement"]}
 {"parent": "AgnGaussTomo.theorem_3_4", "child": "BosonicLearn_traceDist", "via": ["statement"]}
 {"parent": "AgnGaussTomo.theorem_3_4", "child": "OptGaussTomo_boseGauss", "via": ["statement"]}
-{"parent": "AgnGaussTomo.theorem_3_6", "child": "AgnGaussTomo_IsGaussianPOVM", "via": ["statement"]}
-{"parent": "AgnGaussTomo.theorem_3_6", "child": "AgnGaussTomo_LL", "via": ["statement"]}
-{"parent": "AgnGaussTomo.theorem_3_6", "child": "AgnGaussTomo_Succeeds", "via": ["statement"]}
-{"parent": "AgnGaussTomo.theorem_3_6", "child": "AgnGaussTomo_opNorm", "via": ["statement"]}
-{"parent": "AgnGaussTomo.theorem_3_6", "child": "BosonicLearn_traceDist", "via": ["statement"]}
-{"parent": "AgnGaussTomo.theorem_3_6", "child": "OptGaussTomo_boseGauss", "via": ["statement"]}
+{"parent": "AgnGaussTomo.theorem_3_6", "child": "AgnGaussTomo_IsGaussianPOVM", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.theorem_3_6", "child": "AgnGaussTomo_LL", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.theorem_3_6", "child": "AgnGaussTomo_Succeeds", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.theorem_3_6", "child": "AgnGaussTomo_opNorm", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.theorem_3_6", "child": "BosonicLearn_traceDist", "via": ["solution", "statement"]}
+{"parent": "AgnGaussTomo.theorem_3_6", "child": "OptGaussTomo_boseGauss", "via": ["solution", "statement"]}
 {"parent": "AgnGaussTomo.theorem_3_8", "child": "AgnGaussTomo_LL", "via": ["statement"]}
 {"parent": "AgnGaussTomo.theorem_3_8", "child": "AgnGaussTomo_Succeeds", "via": ["statement"]}
 {"parent": "AgnGaussTomo.theorem_3_8", "child": "AgnGaussTomo_infid", "via": ["statement"]}
@@ -65031,8 +65031,8 @@
 {"parent": "AnaliseDeFourier.parseval", "child": "analise_de_fourier_core", "via": ["solution", "statement"]}
 {"parent": "AnaliseDeFourier.summable_normSq_coeffC", "child": "analise_de_fourier_core", "via": ["solution", "statement"]}
 {"parent": "AnalystRank.Informativeness.claim_1_B1", "child": "AnalystRank_Informativeness_Model", "via": ["statement"]}
-{"parent": "AnalystRank.Informativeness.claim_1_B2", "child": "AnalystRank_Informativeness_ClosedForms", "via": ["statement"]}
-{"parent": "AnalystRank.Informativeness.claim_1_B2", "child": "AnalystRank_Informativeness_Model", "via": ["statement"]}
+{"parent": "AnalystRank.Informativeness.claim_1_B2", "child": "AnalystRank_Informativeness_ClosedForms", "via": ["solution", "statement"]}
+{"parent": "AnalystRank.Informativeness.claim_1_B2", "child": "AnalystRank_Informativeness_Model", "via": ["solution", "statement"]}
 {"parent": "AnalystRank.Informativeness.claim_2_A", "child": "AnalystRank_Informativeness_ClosedForms", "via": ["statement"]}
 {"parent": "AnalystRank.Informativeness.claim_2_A", "child": "AnalystRank_Informativeness_Model", "via": ["statement"]}
 {"parent": "AnalystRank.Informativeness.claim_2_B", "child": "AnalystRank_Informativeness_ClosedForms", "via": ["statement"]}

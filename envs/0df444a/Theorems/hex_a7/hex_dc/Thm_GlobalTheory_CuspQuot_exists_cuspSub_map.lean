@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_dc.Thm_GlobalTheory_CuspQuot_exists_cuspSub_map
 -- name    : GlobalTheory.CuspQuot.exists_cuspSub_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:04:15.641556+00:00
 -- url     : https://prove2.me/theorems/a7dc69db-73f9-5103-bf75-6561748d6587

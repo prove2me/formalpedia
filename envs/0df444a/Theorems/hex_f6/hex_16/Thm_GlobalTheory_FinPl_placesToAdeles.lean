@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_16.Thm_GlobalTheory_FinPl_placesToAdeles
 -- name    : GlobalTheory.FinPl.placesToAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:45:01.349307+00:00
 -- url     : https://prove2.me/theorems/f6160fbc-b824-5e2a-9a76-4704196d1aac

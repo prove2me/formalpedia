@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_33.Thm_GlobalTheory_Mean4O_ReadsProj_HalfWeight_tens
 -- name    : GlobalTheory.Mean4O.ReadsProj.HalfWeight.tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:24:44.078956+00:00
 -- url     : https://prove2.me/theorems/4233d4de-9f6b-59a0-83d8-6229c49e31dc

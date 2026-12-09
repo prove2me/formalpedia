@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ee.Thm_GlobalTheory_ShFam_CoordComp_comb_comb
 -- name    : GlobalTheory.ShFam.CoordComp.comb_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:18:57.303634+00:00
 -- url     : https://prove2.me/theorems/8aeef0ae-abbb-5f12-938e-23e43eb80f00

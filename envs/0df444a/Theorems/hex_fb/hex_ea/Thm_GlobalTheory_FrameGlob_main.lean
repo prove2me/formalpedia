@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ea.Thm_GlobalTheory_FrameGlob_main
 -- name    : GlobalTheory.FrameGlob.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:42:11.913797+00:00
 -- url     : https://prove2.me/theorems/fbeaf41e-754b-5f2a-9a1f-a3c72cf3b110

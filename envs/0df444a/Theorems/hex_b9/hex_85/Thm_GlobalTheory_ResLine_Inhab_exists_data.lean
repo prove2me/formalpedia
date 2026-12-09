@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_85.Thm_GlobalTheory_ResLine_Inhab_exists_data
 -- name    : GlobalTheory.ResLine.Inhab.exists_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:14:13.417068+00:00
 -- url     : https://prove2.me/theorems/b985cfb9-0461-5836-9521-bf33d7085a08

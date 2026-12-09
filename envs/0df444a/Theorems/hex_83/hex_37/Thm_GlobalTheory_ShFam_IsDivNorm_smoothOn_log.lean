@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_37.Thm_GlobalTheory_ShFam_IsDivNorm_smoothOn_log
 -- name    : GlobalTheory.ShFam.IsDivNorm.smoothOn_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:46:28.601825+00:00
 -- url     : https://prove2.me/theorems/8337ab19-92f8-58d0-9e61-1eec6d02486c

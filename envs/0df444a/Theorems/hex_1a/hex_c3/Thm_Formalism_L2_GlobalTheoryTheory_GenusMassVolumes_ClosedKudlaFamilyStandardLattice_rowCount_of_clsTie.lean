@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_c3.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_ClosedKudlaFamilyStandardLattice_rowCount_of_clsTie
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.ClosedKudlaFamilyStandardLattice.rowCount_of_clsTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:15:59.107867+00:00
 -- url     : https://prove2.me/theorems/1ac35161-d0ff-5c96-b17e-ef5ece13c04b

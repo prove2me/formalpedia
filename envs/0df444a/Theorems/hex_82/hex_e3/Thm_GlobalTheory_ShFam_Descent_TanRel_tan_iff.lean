@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e3.Thm_GlobalTheory_ShFam_Descent_TanRel_tan_iff
 -- name    : GlobalTheory.ShFam.Descent.TanRel.tan_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:51:04.611628+00:00
 -- url     : https://prove2.me/theorems/82e3e9a5-d304-5de7-841e-ef2a502ddcac

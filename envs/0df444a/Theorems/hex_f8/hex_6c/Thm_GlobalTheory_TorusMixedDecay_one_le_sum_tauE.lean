@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_6c.Thm_GlobalTheory_TorusMixedDecay_one_le_sum_tauE
 -- name    : GlobalTheory.TorusMixedDecay.one_le_sum_tauE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:47:08.916416+00:00
 -- url     : https://prove2.me/theorems/f86c6d63-3b6e-58bd-9ea6-14d1b9c31788

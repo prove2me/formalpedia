@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_15.Thm_GlobalTheory_ZeroOrInv_app_eq
 -- name    : GlobalTheory.ZeroOrInv.app_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:09:18.211381+00:00
 -- url     : https://prove2.me/theorems/5815b414-9d0b-542b-ab3a-96ab3e306ac2

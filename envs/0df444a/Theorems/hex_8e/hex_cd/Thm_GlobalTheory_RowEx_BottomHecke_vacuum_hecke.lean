@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_cd.Thm_GlobalTheory_RowEx_BottomHecke_vacuum_hecke
 -- name    : GlobalTheory.RowEx.BottomHecke.vacuum_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:06:19.224612+00:00
 -- url     : https://prove2.me/theorems/8ecd77e1-5ee3-53ab-9046-a714f4c40a96

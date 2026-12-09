@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e9.Thm_GlobalTheory_ChernReg_isRegConst_const
 -- name    : GlobalTheory.ChernReg.isRegConst_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:50:48.641258+00:00
 -- url     : https://prove2.me/theorems/58e91d1f-4b7c-57bc-97d4-5aef246a8b3a

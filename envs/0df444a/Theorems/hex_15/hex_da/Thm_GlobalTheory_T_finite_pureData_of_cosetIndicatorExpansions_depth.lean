@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_da.Thm_GlobalTheory_T_finite_pureData_of_cosetIndicatorExpansions_depth
 -- name    : GlobalTheory.T.finite_pureData_of_cosetIndicatorExpansions_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:27:28.707557+00:00
 -- url     : https://prove2.me/theorems/15da1e39-f4bd-5d57-b614-3aa807efa467

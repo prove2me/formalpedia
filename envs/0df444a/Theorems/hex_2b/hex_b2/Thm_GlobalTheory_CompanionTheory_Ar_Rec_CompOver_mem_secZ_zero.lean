@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_b2.Thm_GlobalTheory_CompanionTheory_Ar_Rec_CompOver_mem_secZ_zero
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.CompOver.mem_secZ_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:13:57.787308+00:00
 -- url     : https://prove2.me/theorems/2bb253cc-1fe9-555c-8e72-c3355b6c77d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7f.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_DN_unitDisc
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.DN.unitDisc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:05:27.002497+00:00
 -- url     : https://prove2.me/theorems/6f7f53e6-f703-54d0-bb0d-22c3dcfe6a8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_89.Thm_GlobalTheory_ShFam_CurvBound_continuousAt_leviV
 -- name    : GlobalTheory.ShFam.CurvBound.continuousAt_leviV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:42:17.809127+00:00
 -- url     : https://prove2.me/theorems/0b89c3a9-d40e-5b4e-90ee-4b86b56ffc84

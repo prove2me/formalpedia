@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_87.Thm_GlobalTheory_CompanionTheory_Clozel_scalarCurve_zero
 -- name    : GlobalTheory.CompanionTheory.Clozel.scalarCurve_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:34:53.070391+00:00
 -- url     : https://prove2.me/theorems/42873606-4fda-5d0d-b77c-4829a68e1c9a

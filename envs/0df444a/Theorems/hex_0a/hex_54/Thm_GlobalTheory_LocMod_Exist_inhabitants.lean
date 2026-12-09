@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_54.Thm_GlobalTheory_LocMod_Exist_inhabitants
 -- name    : GlobalTheory.LocMod.Exist.inhabitants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:39:53.718547+00:00
 -- url     : https://prove2.me/theorems/0a549201-a686-5d03-abeb-f139b5da0faf

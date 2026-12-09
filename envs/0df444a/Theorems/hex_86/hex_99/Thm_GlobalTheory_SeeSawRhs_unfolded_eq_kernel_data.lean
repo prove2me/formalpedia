@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_99.Thm_GlobalTheory_SeeSawRhs_unfolded_eq_kernel_data
 -- name    : GlobalTheory.SeeSawRhs.unfolded_eq_kernel_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:29:52.43914+00:00
 -- url     : https://prove2.me/theorems/86990ca0-4575-5a51-a457-4ad52beb63fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_84.Thm_GlobalTheory_EqCovol_SameSpace_covol_mul_relIndex
 -- name    : GlobalTheory.EqCovol.SameSpace.covol_mul_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:27:52.00823+00:00
 -- url     : https://prove2.me/theorems/f0841af2-74ee-5e19-83bd-e15e4c8ba8c8

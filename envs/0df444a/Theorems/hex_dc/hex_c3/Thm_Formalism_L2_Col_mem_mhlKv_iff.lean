@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c3.Thm_Formalism_L2_Col_mem_mhlKv_iff
 -- name    : Formalism.L2.Col.mem_mhlKv_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:49:43.487439+00:00
 -- url     : https://prove2.me/theorems/dcc36d85-29e6-5463-aafb-5202ff9db17c

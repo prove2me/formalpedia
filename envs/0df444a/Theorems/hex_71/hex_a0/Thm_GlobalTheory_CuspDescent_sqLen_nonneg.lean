@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a0.Thm_GlobalTheory_CuspDescent_sqLen_nonneg
 -- name    : GlobalTheory.CuspDescent.sqLen_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:17:19.453952+00:00
 -- url     : https://prove2.me/theorems/71a08970-7949-57e9-86d5-53e5a5f1eabd

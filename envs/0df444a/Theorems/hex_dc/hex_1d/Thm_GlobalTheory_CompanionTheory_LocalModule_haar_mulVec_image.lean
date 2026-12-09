@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1d.Thm_GlobalTheory_CompanionTheory_LocalModule_haar_mulVec_image
 -- name    : GlobalTheory.CompanionTheory.LocalModule.haar_mulVec_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:03:28.072495+00:00
 -- url     : https://prove2.me/theorems/dc1d872f-3a7c-505b-ba29-55c1320c473e

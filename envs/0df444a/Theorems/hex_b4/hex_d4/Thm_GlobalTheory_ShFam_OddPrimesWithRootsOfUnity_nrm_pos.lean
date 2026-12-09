@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d4.Thm_GlobalTheory_ShFam_OddPrimesWithRootsOfUnity_nrm_pos
 -- name    : GlobalTheory.ShFam.OddPrimesWithRootsOfUnity.nrm_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:49:25.955631+00:00
 -- url     : https://prove2.me/theorems/b4d46c4d-29af-5656-87e6-480d90d7fd16

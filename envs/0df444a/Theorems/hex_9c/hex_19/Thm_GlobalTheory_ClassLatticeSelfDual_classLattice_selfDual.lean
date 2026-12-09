@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_19.Thm_GlobalTheory_ClassLatticeSelfDual_classLattice_selfDual
 -- name    : GlobalTheory.ClassLatticeSelfDual.classLattice_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:15:04.693778+00:00
 -- url     : https://prove2.me/theorems/9c19c8f7-6aba-5a88-a07b-39441a7d9d23

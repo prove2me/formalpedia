@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_1b.Thm_DiscreteGroups_T1_G_CP_coord_bound
 -- name    : DiscreteGroups.T1.G.CP.coord_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:47:05.759222+00:00
 -- url     : https://prove2.me/theorems/d11bb90c-ad6e-5058-b80f-4999f1a9d161

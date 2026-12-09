@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a6.Thm_GlobalTheory_LocFrame_vec_ne_zero
 -- name    : GlobalTheory.LocFrame.vec_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:42:37.684317+00:00
 -- url     : https://prove2.me/theorems/33a6dd69-d0d8-5fbe-b0c5-39be1a3b8c03

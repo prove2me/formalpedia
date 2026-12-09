@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_dc.Thm_Formalism_L2_Col_twAn_joinCol_sub_y
 -- name    : Formalism.L2.Col.twAn_joinCol_sub_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:23:53.055175+00:00
 -- url     : https://prove2.me/theorems/dedc2234-eeaa-5c57-9963-599bed299663

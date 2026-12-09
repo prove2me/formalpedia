@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b7.Thm_GlobalTheory_ShFam_DatOf_lat_proj
 -- name    : GlobalTheory.ShFam.DatOf.lat_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:10:16.06162+00:00
 -- url     : https://prove2.me/theorems/b6b7c249-52df-549e-8437-e767a235d0b1

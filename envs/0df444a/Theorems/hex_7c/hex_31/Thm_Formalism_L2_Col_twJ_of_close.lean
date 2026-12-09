@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_31.Thm_Formalism_L2_Col_twJ_of_close
 -- name    : Formalism.L2.Col.twJ_of_close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:48:56.914569+00:00
 -- url     : https://prove2.me/theorems/7c3132b1-a922-5235-a65c-aaae18a47977

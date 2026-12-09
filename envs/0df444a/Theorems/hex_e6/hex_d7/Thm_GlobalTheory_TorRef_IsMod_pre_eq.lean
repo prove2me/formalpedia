@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d7.Thm_GlobalTheory_TorRef_IsMod_pre_eq
 -- name    : GlobalTheory.TorRef.IsMod.pre_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:50:20.415996+00:00
 -- url     : https://prove2.me/theorems/e6d7a24b-26b9-57c7-b168-cd931c3845d8

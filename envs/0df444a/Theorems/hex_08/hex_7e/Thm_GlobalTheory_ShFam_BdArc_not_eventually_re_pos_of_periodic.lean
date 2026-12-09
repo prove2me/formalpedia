@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_7e.Thm_GlobalTheory_ShFam_BdArc_not_eventually_re_pos_of_periodic
 -- name    : GlobalTheory.ShFam.BdArc.not_eventually_re_pos_of_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:44:26.435166+00:00
 -- url     : https://prove2.me/theorems/087e2e90-5b1a-5795-bf30-8f7318d3f88c

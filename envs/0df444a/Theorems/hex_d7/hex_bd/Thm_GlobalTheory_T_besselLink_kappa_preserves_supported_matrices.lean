@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_bd.Thm_GlobalTheory_T_besselLink_kappa_preserves_supported_matrices
 -- name    : GlobalTheory.T.besselLink_kappa_preserves_supported_matrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:09:06.180655+00:00
 -- url     : https://prove2.me/theorems/d7bd9527-031c-5384-b7ad-0d45a6ea6cc5

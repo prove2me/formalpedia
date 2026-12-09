@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_98.Thm_GlobalTheory_Mean4O_ReadsProj_HalfWeight_dual
 -- name    : GlobalTheory.Mean4O.ReadsProj.HalfWeight.dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:23:36.928613+00:00
 -- url     : https://prove2.me/theorems/0098752d-aab5-5aca-879c-d90b9eb41ab5

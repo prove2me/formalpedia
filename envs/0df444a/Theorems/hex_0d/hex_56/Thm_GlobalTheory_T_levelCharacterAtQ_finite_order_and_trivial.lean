@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_56.Thm_GlobalTheory_T_levelCharacterAtQ_finite_order_and_trivial
 -- name    : GlobalTheory.T.levelCharacterAtQ_finite_order_and_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:08:22.362999+00:00
 -- url     : https://prove2.me/theorems/0d560bca-3042-59dd-8c78-d1715a302f23

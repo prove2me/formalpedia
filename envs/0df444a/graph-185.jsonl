@@ -23640,28 +23640,28 @@
 {"parent": "GlobalTheory.T.split_bound_of_params", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__OneSubPhiOntoOfFilZero_780206c7eb754b4a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.split_bound_of_params", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_GaloisSideTwistedSelmerAuxiliaryPrimes", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.split_bound_of_params", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitBoundOfParamsStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsRangeRestrictEq", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_TwoSidedHeckePartnerInertPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AdjFormula", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsAdjointComp", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_LengthPosOfPosDef", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HyperspecialFixesAllChainVacuaAtInertPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_GaussianBinomialClosedForm", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_RealizationFamilyNormalOperators", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftGoodProjectorIntertwinesMatchedHecke", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SphericalOperatorsFormsOnRankSpaceNormal", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_EigenvectorAdjointIntertwinerNormalOperators", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ParamsEx", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SphericalThetaCorrespondenceInertPlaceOfHowe", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaIntertwinesMatchedOperators", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchurConstantsExistOnChainOfCuspRapidDecay", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksStage", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftTransferHeckePolySplitPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaProjectionIntertwinesLevelLifts", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_WeightCocharacterEqOfGoodPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_GoodProjectorUnitaryFormsModelLaws", "via": ["statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsRangeRestrictEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_TwoSidedHeckePartnerInertPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AdjFormula", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsAdjointComp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_LengthPosOfPosDef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HyperspecialFixesAllChainVacuaAtInertPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_GaussianBinomialClosedForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_RealizationFamilyNormalOperators", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftGoodProjectorIntertwinesMatchedHecke", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SphericalOperatorsFormsOnRankSpaceNormal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_EigenvectorAdjointIntertwinerNormalOperators", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ParamsEx", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SphericalThetaCorrespondenceInertPlaceOfHowe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaIntertwinesMatchedOperators", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchurConstantsExistOnChainOfCuspRapidDecay", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksStage", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftTransferHeckePolySplitPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaProjectionIntertwinesLevelLifts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_WeightCocharacterEqOfGoodPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.Sat.saturated", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_GoodProjectorUnitaryFormsModelLaws", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PZ.ColmezVec.ext_BK", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsKerPowDvd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PZ.ColmezVec.ext_BK", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_EvaluationPowerSeriesShiftStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PZ.ColmezVec.ext_BK", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsUnramifiedWittElementEq", "via": ["solution", "statement"]}
@@ -48854,12 +48854,12 @@
 {"parent": "GlobalTheory.Cong.AdaptLev.isCompact_of_le", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsSpanFormsNeBot_6dc011777b75f87a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Cong.AdaptLev.isCompact_of_le", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Cong.AdaptLev.isCompact_of_le", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IwahoriProjSurjective", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.localGeneration_thetaFunctions_twistPlace", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalGenerationThetaFunctionsTwistPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.T.localGeneration_thetaFunctions_twistPlace", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.localGeneration_thetaFunctions_twistPlace", "child": "Formalism.MainNotions.BridgeLemma.LocGen.span", "via": ["statement"]}
-{"parent": "GlobalTheory.T.localGeneration_thetaFunctions_twistPlace", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.localGeneration_thetaFunctions_twistPlace", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalGenerationThetaFunctionsTwistPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.localGeneration_thetaFunctions_twistPlace", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DropPlInsert", "via": ["statement"]}
+{"parent": "GlobalTheory.T.localGeneration_thetaFunctions_twistPlace", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalGenerationThetaFunctionsTwistPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.localGeneration_thetaFunctions_twistPlace", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.localGeneration_thetaFunctions_twistPlace", "child": "Formalism.MainNotions.BridgeLemma.LocGen.span", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.localGeneration_thetaFunctions_twistPlace", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.localGeneration_thetaFunctions_twistPlace", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalGenerationThetaFunctionsTwistPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.localGeneration_thetaFunctions_twistPlace", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DropPlInsert", "via": ["solution", "statement"]}
 {"parent": "BirkhoffGlobalSection.conjData_exists", "child": "BirkhoffGlobalSection_ConjInterface", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WhittakerGL2Bound.pS_le_Pn", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PartialFourierBoundSeminorm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WhittakerGL2Bound.pS_le_Pn", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerGL2BoundComplex", "via": ["solution", "statement"]}
@@ -89694,14 +89694,14 @@
 {"parent": "GlobalTheory.ProdStable.flat_of_pi", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsFiniteProductOrientedBoundedPrismsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ProdStable.flat_of_pi", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AdIPowLe", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FibreBound", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegrableBoundedMulWeightFive", "via": ["statement"]}
-{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CoeffFieldAlgClosedFunctionFieldOfTorsionDefined", "via": ["statement"]}
-{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsUnitaryOfTraceEq", "via": ["statement"]}
-{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsUnramifiedFieldFibres", "via": ["statement"]}
-{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsCoeffFieldCurveStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDatumRankOne", "via": ["statement"]}
-{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsWeightZeroSectionOfPeriodSpaceFunction", "via": ["statement"]}
-{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["statement"]}
+{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CoeffFieldAlgClosedFunctionFieldOfTorsionDefined", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsUnitaryOfTraceEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsUnramifiedFieldFibres", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsCoeffFieldCurveStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDatumRankOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsWeightZeroSectionOfPeriodSpaceFunction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DetFibre.fnAlgClosed_of_iotaOK", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CM.WeilAddLeft.unitOn_mul", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsTorsionGeneratorsRational", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CM.WeilAddLeft.unitOn_mul", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsCommVOfLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CM.WeilAddLeft.unitOn_mul", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_UnitOnInjectiveOfCommRing", "via": ["solution", "statement"]}

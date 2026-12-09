@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6e.Thm_GlobalTheory_Petersson_integrable_mul_conj
 -- name    : GlobalTheory.Petersson.integrable_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:44:39.103826+00:00
 -- url     : https://prove2.me/theorems/476eae5a-7af9-535c-9a9c-330d2be6ad2b

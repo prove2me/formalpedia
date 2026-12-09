@@ -29163,7 +29163,7 @@
 {"parent": "GlobalTheory.ShortBasisAt.exists_shortBasis", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RegXInst", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShortBasisAt.exists_shortBasis", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShortBasisAt.exists_shortBasis", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_SpanResCharNeBot", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ShortBasisAt.exists_shortBasis", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
+{"parent": "GlobalTheory.ShortBasisAt.exists_shortBasis", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShortBasisAt.exists_shortBasis", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NumericalConsequencesOfPins", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShortBasisAt.exists_shortBasis", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepRun", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShortBasisAt.exists_shortBasis", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["solution", "statement"]}

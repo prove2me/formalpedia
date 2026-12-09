@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d7.Thm_GlobalTheory_NormalBaseChange_normal_transfer
 -- name    : GlobalTheory.NormalBaseChange.normal_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:16:03.800033+00:00
 -- url     : https://prove2.me/theorems/c1d744de-7df6-53d3-9b2d-fdc71cf91753

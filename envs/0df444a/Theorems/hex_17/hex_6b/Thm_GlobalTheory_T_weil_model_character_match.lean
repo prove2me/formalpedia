@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_6b.Thm_GlobalTheory_T_weil_model_character_match
 -- name    : GlobalTheory.T.weil_model_character_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:47:35.813336+00:00
 -- url     : https://prove2.me/theorems/176bc19b-5571-5e58-be0e-2b9aa22bb881

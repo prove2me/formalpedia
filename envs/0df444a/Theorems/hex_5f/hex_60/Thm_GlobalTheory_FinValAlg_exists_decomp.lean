@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_60.Thm_GlobalTheory_FinValAlg_exists_decomp
 -- name    : GlobalTheory.FinValAlg.exists_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:22:17.391909+00:00
 -- url     : https://prove2.me/theorems/5f606a4e-7d64-5fa2-8726-2ff85b804e83

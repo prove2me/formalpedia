@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_cc.Thm_GlobalTheory_CompanionTheory_Ar_Plug_ArchimedeanSections_exists_two_emb
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.exists_two_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:35:52.286489+00:00
 -- url     : https://prove2.me/theorems/61cc452c-0bac-507a-b66c-d118cde0f91c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_4d.Thm_GlobalTheory_KeyFourth_isCombAt_blocks
 -- name    : GlobalTheory.KeyFourth.isCombAt_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:21:20.380437+00:00
 -- url     : https://prove2.me/theorems/684d0cb2-7046-5af1-9a50-faf625eb5e37

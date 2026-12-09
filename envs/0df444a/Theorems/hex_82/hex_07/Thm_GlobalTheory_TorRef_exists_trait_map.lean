@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_07.Thm_GlobalTheory_TorRef_exists_trait_map
 -- name    : GlobalTheory.TorRef.exists_trait_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:49:13.108842+00:00
 -- url     : https://prove2.me/theorems/8207dbff-83a8-58b8-bee5-ebde13b71ad8

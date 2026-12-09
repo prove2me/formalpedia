@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_57.Thm_Formalism_L2_KerInert_IntegralUnitSubstitution_ePh_eq
 -- name    : Formalism.L2.KerInert.IntegralUnitSubstitution.ePh_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:09:52.261234+00:00
 -- url     : https://prove2.me/theorems/7d572ee7-2170-53ab-8e6b-306be0d83335

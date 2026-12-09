@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_3b.Thm_GlobalTheory_Core_Rk_WeylValue_pY_weyl
 -- name    : GlobalTheory.Core.Rk.WeylValue.pY_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:34:00.441399+00:00
 -- url     : https://prove2.me/theorems/ee3b65a6-2a47-59a3-85bc-4781347b13c5

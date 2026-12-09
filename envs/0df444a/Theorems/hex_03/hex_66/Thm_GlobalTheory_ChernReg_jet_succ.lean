@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_66.Thm_GlobalTheory_ChernReg_jet_succ
 -- name    : GlobalTheory.ChernReg.jet_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:19:47.858996+00:00
 -- url     : https://prove2.me/theorems/0366999e-8ad1-5150-a78f-be35dc30862a

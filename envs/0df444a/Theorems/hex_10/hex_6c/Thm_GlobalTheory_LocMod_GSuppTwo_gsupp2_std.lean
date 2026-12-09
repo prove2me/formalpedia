@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6c.Thm_GlobalTheory_LocMod_GSuppTwo_gsupp2_std
 -- name    : GlobalTheory.LocMod.GSuppTwo.gsupp2_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:22:12.997485+00:00
 -- url     : https://prove2.me/theorems/106cee56-ec06-529d-ab53-b9bfbb593df4

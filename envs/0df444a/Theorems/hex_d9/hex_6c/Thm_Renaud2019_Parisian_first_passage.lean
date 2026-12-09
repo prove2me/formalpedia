@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_6c.Thm_Renaud2019_Parisian_first_passage
 -- name    : Renaud2019.Parisian.first_passage
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T20:00:05.721128+00:00
 -- url     : https://prove2.me/theorems/d96c3653-26fd-5295-acb3-9dca1c8a06b1

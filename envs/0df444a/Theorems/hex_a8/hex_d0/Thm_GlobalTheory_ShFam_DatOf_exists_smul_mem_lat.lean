@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d0.Thm_GlobalTheory_ShFam_DatOf_exists_smul_mem_lat
 -- name    : GlobalTheory.ShFam.DatOf.exists_smul_mem_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:49:29.787439+00:00
 -- url     : https://prove2.me/theorems/a8d06fdf-11c5-5f20-90c2-2fb95de62330

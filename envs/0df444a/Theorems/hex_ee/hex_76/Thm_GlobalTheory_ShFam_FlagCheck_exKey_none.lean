@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_76.Thm_GlobalTheory_ShFam_FlagCheck_exKey_none
 -- name    : GlobalTheory.ShFam.FlagCheck.exKey_none
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:41:33.430041+00:00
 -- url     : https://prove2.me/theorems/ee769691-c14b-53f8-9966-3566fa579302

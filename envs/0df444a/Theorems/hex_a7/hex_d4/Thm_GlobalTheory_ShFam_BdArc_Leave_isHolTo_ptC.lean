@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d4.Thm_GlobalTheory_ShFam_BdArc_Leave_isHolTo_ptC
 -- name    : GlobalTheory.ShFam.BdArc.Leave.isHolTo_ptC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:18:03.279155+00:00
 -- url     : https://prove2.me/theorems/a7d42a93-8614-5ecd-8c37-be2c42cbd890

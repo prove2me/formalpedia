@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_80.Thm_GlobalTheory_TriStep_comb_aconv_away
 -- name    : GlobalTheory.TriStep.comb_aconv_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:00:42.603304+00:00
 -- url     : https://prove2.me/theorems/4180561a-79e4-5329-8cb0-38ca29e2cb4e

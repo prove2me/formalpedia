@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_95.Thm_GlobalTheory_CompanionTheory_SwFinM_mem_latV_iff
 -- name    : GlobalTheory.CompanionTheory.SwFinM.mem_latV_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:38:08.041992+00:00
 -- url     : https://prove2.me/theorems/d99584e9-1370-5e11-8fe7-509b1645fff4

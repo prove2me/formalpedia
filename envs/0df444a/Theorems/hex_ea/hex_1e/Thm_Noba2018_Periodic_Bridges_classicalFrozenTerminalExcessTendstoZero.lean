@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_1e.Thm_Noba2018_Periodic_Bridges_classicalFrozenTerminalExcessTendstoZero
 -- name    : Noba2018.Periodic.Bridges.classicalFrozenTerminalExcessTendstoZero
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T19:59:26.899853+00:00
 -- url     : https://prove2.me/theorems/ea1e8dae-32da-5101-837d-132ef344d7f7

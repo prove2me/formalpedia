@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f0.Thm_GlobalTheory_Mean4O_ReadsProj_halfWeight_fnB
 -- name    : GlobalTheory.Mean4O.ReadsProj.halfWeight_fnB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:19:12.342665+00:00
 -- url     : https://prove2.me/theorems/b9f0b78b-c7e5-5f5e-9015-ae0eafc9845d

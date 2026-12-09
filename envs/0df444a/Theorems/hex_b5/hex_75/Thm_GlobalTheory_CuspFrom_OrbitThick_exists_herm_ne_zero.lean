@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_75.Thm_GlobalTheory_CuspFrom_OrbitThick_exists_herm_ne_zero
 -- name    : GlobalTheory.CuspFrom.OrbitThick.exists_herm_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:35:35.123156+00:00
 -- url     : https://prove2.me/theorems/b5754101-756d-5d0f-84b5-5d91a37e72c2

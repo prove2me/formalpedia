@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c6.Thm_GlobalTheory_LevPullModel_intAt_zero
 -- name    : GlobalTheory.LevPullModel.intAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:53:20.652608+00:00
 -- url     : https://prove2.me/theorems/38c6b10e-0981-5a69-bc3a-4bc24ebe32dd

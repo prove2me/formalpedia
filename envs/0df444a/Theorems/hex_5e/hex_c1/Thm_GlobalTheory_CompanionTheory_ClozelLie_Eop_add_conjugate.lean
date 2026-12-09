@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c1.Thm_GlobalTheory_CompanionTheory_ClozelLie_Eop_add_conjugate
 -- name    : GlobalTheory.CompanionTheory.ClozelLie.Eop_add_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:32:05.705519+00:00
 -- url     : https://prove2.me/theorems/5ec1238b-80f2-5076-8b7b-b787348a2f5f

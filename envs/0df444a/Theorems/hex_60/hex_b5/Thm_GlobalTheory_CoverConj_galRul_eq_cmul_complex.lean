@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b5.Thm_GlobalTheory_CoverConj_galRul_eq_cmul_complex
 -- name    : GlobalTheory.CoverConj.galRul_eq_cmul_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:11:00.057859+00:00
 -- url     : https://prove2.me/theorems/60b5b090-3f35-5c7a-97a6-c063da977280

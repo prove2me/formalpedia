@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b6.Thm_Formalism_MainNotions_ColumnSystems_Pf_genSet_le
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.genSet_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:44:32.617979+00:00
 -- url     : https://prove2.me/theorems/80b6a7b3-5426-5dcc-b524-74c4c2e310c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_4a.Thm_GlobalTheory_UnipKill_one_add_smul_vecMulVec_mulVec
 -- name    : GlobalTheory.UnipKill.one_add_smul_vecMulVec_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:18:16.669557+00:00
 -- url     : https://prove2.me/theorems/f74ab50a-c618-58e9-b9b2-5cc0fb466d6a

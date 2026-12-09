@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6b.Thm_GlobalTheory_LocM_IsFrame_push
 -- name    : GlobalTheory.LocM.IsFrame.push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:49:50.008131+00:00
 -- url     : https://prove2.me/theorems/cf6b8feb-f989-5341-a953-2dde4cbd1558

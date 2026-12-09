@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e9.Thm_P2M_GlobalTheory_MajHarnack_cs__e0c171eaf275
 -- name    : P2M_GlobalTheory_MajHarnack_cs__e0c171eaf275
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:16:36.375631+00:00
 -- url     : https://prove2.me/theorems/d0e93a38-9b57-5d23-b806-3db4b7ac628f

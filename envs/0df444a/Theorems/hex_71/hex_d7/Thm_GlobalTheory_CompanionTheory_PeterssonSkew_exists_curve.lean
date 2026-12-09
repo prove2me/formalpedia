@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d7.Thm_GlobalTheory_CompanionTheory_PeterssonSkew_exists_curve
 -- name    : GlobalTheory.CompanionTheory.PeterssonSkew.exists_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:35:10.877997+00:00
 -- url     : https://prove2.me/theorems/71d763b1-0b6a-563d-835e-7b53cab4e10f

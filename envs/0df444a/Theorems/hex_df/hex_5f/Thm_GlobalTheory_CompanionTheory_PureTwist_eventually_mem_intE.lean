@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_5f.Thm_GlobalTheory_CompanionTheory_PureTwist_eventually_mem_intE
 -- name    : GlobalTheory.CompanionTheory.PureTwist.eventually_mem_intE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:04:49.005343+00:00
 -- url     : https://prove2.me/theorems/df5f7a00-af62-5f22-8e18-2856258c8b2e

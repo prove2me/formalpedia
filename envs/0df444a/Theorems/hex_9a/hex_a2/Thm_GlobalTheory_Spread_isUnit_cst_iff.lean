@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a2.Thm_GlobalTheory_Spread_isUnit_cst_iff
 -- name    : GlobalTheory.Spread.isUnit_cst_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:53:05.071492+00:00
 -- url     : https://prove2.me/theorems/9aa21195-4220-54d1-b23a-fdf9c1f40b67

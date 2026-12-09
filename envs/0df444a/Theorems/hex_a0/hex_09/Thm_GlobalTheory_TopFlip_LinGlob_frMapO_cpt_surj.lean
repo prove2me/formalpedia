@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_09.Thm_GlobalTheory_TopFlip_LinGlob_frMapO_cpt_surj
 -- name    : GlobalTheory.TopFlip.LinGlob.frMapO_cpt_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:18:18.725733+00:00
 -- url     : https://prove2.me/theorems/a0092e52-2be4-5934-b765-a944885a0149

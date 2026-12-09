@@ -37137,16 +37137,16 @@
 {"parent": "PositivityTheory.Rg.BcB.CG.GelP.act_mem_CE", "child": "Formalism.DivisionValues.GluingInclusion.lg", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.CG.GelP.act_mem_CE", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_HeckeFubiniCompatibility_KernelDerivativeFarZero", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k4058", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.existsUnique_heckeQuotient_reducedBase", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
+{"parent": "GlobalTheory.T.existsUnique_heckeQuotient_reducedBase", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.existsUnique_heckeQuotient_reducedBase", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueHeckeQuotientReducedBase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.existsUnique_heckeQuotient_reducedBase", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.existsUnique_heckeQuotient_reducedBase", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_KerScheme", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.existsUnique_heckeQuotient_reducedBase", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueHeckeQuotientReducedBaseStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.existsUnique_heckeQuotient_reducedBase", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.existsUnique_heckeQuotient_reducedBase", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
-{"parent": "GlobalTheory.T.existsUnique_heckeQuotient_reducedBase", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.T.existsUnique_heckeQuotient_reducedBase", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.existsUnique_heckeQuotient_reducedBase", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.existsUnique_heckeQuotient_reducedBase", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.existsUnique_heckeQuotient_reducedBase", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
+{"parent": "GlobalTheory.T.existsUnique_heckeQuotient_reducedBase", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKH.Evl.rep_F", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianSelfDualLatticeSpaceFormHermitianNondeg", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKH.Evl.rep_F", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKH.Evl.rep_F", "child": "Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_InertDef", "via": ["solution", "statement"]}
@@ -50142,30 +50142,30 @@
 {"parent": "GlobalTheory.PlaneSig.hasSig_complement_plane", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaneSig.hasSig_complement_plane", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaneSig.hasSig_complement_plane", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HasSignatureComplement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_UnivChar", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_InvNatPowRpowNegHalfEvenEqPow", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExistsIsScalar", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ModulusUnramifiedCharDetHeckeDoubleCosetSplitStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUnitaryGroupCharacterOfHeckeChar", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SumHeckeIndicatorIntegralEqPrimitiveStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IdempotentMulAddOneSubInverse", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_GaloisSideTwistedSelmerAuxiliaryPrimes", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaVacuumHeckeIdentitySplitPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffHeckePolyOfComplex", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdmissibleConjugatePairPlacesEqSelfOfGoodCharsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_VacuumVectorDropAuxiliaryPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UniversalTwistedSeriesDistributionOfCompatibilit", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CardInversePrimeRepsIntegralRightMulHecke", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsUnivCharWithUnivChar", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SumUniversalDeterminantDatumCoeffEqPrimitiveStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ChosenPlacesAdmissibleGoodSetup", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_VacuumVectorDropAuxiliaryPlacesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeisenbergCombinationCommFockPolynomialVectors", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsDetRootOfDetAt", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjPlNeOfSplit", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UniversalCharSpreadCommutesWithRestrictionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ArtinMapSplitPlaceUniformiserEqFrobeniusInvStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitPlaceChartFiniteAdeleTensorLevelsStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_UnivChar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_InvNatPowRpowNegHalfEvenEqPow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExistsIsScalar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ModulusUnramifiedCharDetHeckeDoubleCosetSplitStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUnitaryGroupCharacterOfHeckeChar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SumHeckeIndicatorIntegralEqPrimitiveStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IdempotentMulAddOneSubInverse", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_GaloisSideTwistedSelmerAuxiliaryPrimes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaVacuumHeckeIdentitySplitPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffHeckePolyOfComplex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdmissibleConjugatePairPlacesEqSelfOfGoodCharsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_VacuumVectorDropAuxiliaryPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UniversalTwistedSeriesDistributionOfCompatibilit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CardInversePrimeRepsIntegralRightMulHecke", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsUnivCharWithUnivChar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SumUniversalDeterminantDatumCoeffEqPrimitiveStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ChosenPlacesAdmissibleGoodSetup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_VacuumVectorDropAuxiliaryPlacesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeisenbergCombinationCommFockPolynomialVectors", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsDetRootOfDetAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjPlNeOfSplit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UniversalCharSpreadCommutesWithRestrictionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ArtinMapSplitPlaceUniformiserEqFrobeniusInvStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DistRel.thURel_of_fullTie", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitPlaceChartFiniteAdeleTensorLevelsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_beta_limit_bdRPlus_deRhamFrame", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AcrisTorsionFreeComplete", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_beta_limit_bdRPlus_deRhamFrame", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_TwistStep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_beta_limit_bdRPlus_deRhamFrame", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DeRhamPotSemistable_a8a97212175ac1d0", "via": ["solution", "statement"]}

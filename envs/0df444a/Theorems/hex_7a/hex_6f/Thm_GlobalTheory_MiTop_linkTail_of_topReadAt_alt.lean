@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_6f.Thm_GlobalTheory_MiTop_linkTail_of_topReadAt_alt
 -- name    : GlobalTheory.MiTop.linkTail_of_topReadAt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:13:08.243393+00:00
 -- url     : https://prove2.me/theorems/7a6f80bb-616f-5de0-9bdd-b4d06f62815e

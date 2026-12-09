@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_05.Thm_GlobalTheory_LocM_Mdl_exists_chart
 -- name    : GlobalTheory.LocM.Mdl.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:46:18.92412+00:00
 -- url     : https://prove2.me/theorems/4305547b-98a9-5c98-9ab4-a96eca5f5e36

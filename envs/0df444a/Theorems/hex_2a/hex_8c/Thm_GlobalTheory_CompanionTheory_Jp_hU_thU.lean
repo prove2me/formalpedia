@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8c.Thm_GlobalTheory_CompanionTheory_Jp_hU_thU
 -- name    : GlobalTheory.CompanionTheory.Jp.hU_thU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:46:07.053094+00:00
 -- url     : https://prove2.me/theorems/2a8c3326-aa6d-552e-8dc0-e04bd22c9c38

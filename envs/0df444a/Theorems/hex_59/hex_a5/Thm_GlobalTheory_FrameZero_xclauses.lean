@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a5.Thm_GlobalTheory_FrameZero_xclauses
 -- name    : GlobalTheory.FrameZero.xclauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:06:19.686105+00:00
 -- url     : https://prove2.me/theorems/59a513d7-08bc-591a-a4c7-579217460f5c

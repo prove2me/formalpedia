@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_15.Thm_GlobalTheory_FrameConstMove_eq_add_nsmul_neg
 -- name    : GlobalTheory.FrameConstMove.eq_add_nsmul_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:16:17.210371+00:00
 -- url     : https://prove2.me/theorems/c4154c0e-423a-52ad-a945-bf07cc755209

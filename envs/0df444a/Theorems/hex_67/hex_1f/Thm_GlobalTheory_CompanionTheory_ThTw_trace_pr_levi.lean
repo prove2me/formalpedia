@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_1f.Thm_GlobalTheory_CompanionTheory_ThTw_trace_pr_levi
 -- name    : GlobalTheory.CompanionTheory.ThTw.trace_pr_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:10:16.585079+00:00
 -- url     : https://prove2.me/theorems/671fc135-2b1d-59b4-ab19-bc2fbab14418

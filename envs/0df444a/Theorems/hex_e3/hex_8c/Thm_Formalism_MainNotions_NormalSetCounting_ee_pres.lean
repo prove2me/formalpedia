@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8c.Thm_Formalism_MainNotions_NormalSetCounting_ee_pres
 -- name    : Formalism.MainNotions.NormalSetCounting.ee_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:30:12.17248+00:00
 -- url     : https://prove2.me/theorems/e38c947d-94fe-557a-adb3-7391104099b9

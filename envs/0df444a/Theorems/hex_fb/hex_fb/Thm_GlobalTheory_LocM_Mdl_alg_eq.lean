@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fb.Thm_GlobalTheory_LocM_Mdl_alg_eq
 -- name    : GlobalTheory.LocM.Mdl.alg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:50:39.689262+00:00
 -- url     : https://prove2.me/theorems/fbfb23a3-081b-558f-8538-d5f4e739f641

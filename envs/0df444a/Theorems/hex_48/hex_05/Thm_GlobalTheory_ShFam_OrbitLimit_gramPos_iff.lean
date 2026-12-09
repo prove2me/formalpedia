@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_05.Thm_GlobalTheory_ShFam_OrbitLimit_gramPos_iff
 -- name    : GlobalTheory.ShFam.OrbitLimit.gramPos_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:42:28.405998+00:00
 -- url     : https://prove2.me/theorems/4805f4f1-b9c2-5033-bca2-6703070ecc60

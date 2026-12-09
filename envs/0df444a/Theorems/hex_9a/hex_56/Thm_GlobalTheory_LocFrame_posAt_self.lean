@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_56.Thm_GlobalTheory_LocFrame_posAt_self
 -- name    : GlobalTheory.LocFrame.posAt_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:48:18.776472+00:00
 -- url     : https://prove2.me/theorems/9a562751-3b1c-5583-90c9-ff0a13151dee

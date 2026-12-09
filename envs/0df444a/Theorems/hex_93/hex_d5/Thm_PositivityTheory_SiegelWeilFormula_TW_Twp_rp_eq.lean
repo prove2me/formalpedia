@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d5.Thm_PositivityTheory_SiegelWeilFormula_TW_Twp_rp_eq
 -- name    : PositivityTheory.SiegelWeilFormula.TW.Twp.rp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:09:49.990482+00:00
 -- url     : https://prove2.me/theorems/93d529d2-ab15-5b0e-b7de-c7de54613373

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d9.Thm_GlobalTheory_CompanionTheory_Ar_Flat_CptHodge_emb_factor
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.CptHodge.emb_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:21:22.895482+00:00
 -- url     : https://prove2.me/theorems/6ed98ed5-680b-5eb8-bbd2-2cf1b17412f5

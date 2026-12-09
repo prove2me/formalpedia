@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_bb.Thm_GlobalTheory_TorRef_pullSt
 -- name    : GlobalTheory.TorRef.pullSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:49:43.973883+00:00
 -- url     : https://prove2.me/theorems/8fbbe11c-f47b-5bef-9d7e-b536cfeb2d58

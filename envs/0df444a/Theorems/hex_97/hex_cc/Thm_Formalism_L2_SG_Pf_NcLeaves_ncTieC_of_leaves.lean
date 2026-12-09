@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_cc.Thm_Formalism_L2_SG_Pf_NcLeaves_ncTieC_of_leaves
 -- name    : Formalism.L2.SG.Pf.NcLeaves.ncTieC_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:21:21.499278+00:00
 -- url     : https://prove2.me/theorems/97cc1771-a979-5ad6-83c5-bcff61fea137

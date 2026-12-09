@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_25.Thm_P2M_Formalism_MainNotions_ColumnSystems_Pf_intPol_pow__27fb2a915458
 -- name    : P2M_Formalism_MainNotions_ColumnSystems_Pf_intPol_pow__27fb2a915458
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:47:29.093493+00:00
 -- url     : https://prove2.me/theorems/7325e8eb-dbc5-534e-aac9-20e6088cb2ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e2.Thm_GlobalTheory_LocSW_law_of_mem_secArch
 -- name    : GlobalTheory.LocSW.law_of_mem_secArch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:10:28.341169+00:00
 -- url     : https://prove2.me/theorems/8fe2891c-6f4a-5abb-a17a-013f7df686ca

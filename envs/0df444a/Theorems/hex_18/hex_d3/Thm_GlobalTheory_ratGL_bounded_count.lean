@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d3.Thm_GlobalTheory_ratGL_bounded_count
 -- name    : GlobalTheory.ratGL_bounded_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:27:08.464845+00:00
 -- url     : https://prove2.me/theorems/18d3def0-57dc-53f0-893f-30f823eb47c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_36.Thm_MetricMinTest_Supplement_theorem_6_1
 -- name    : MetricMinTest.Supplement.theorem_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T02:43:25.670345+00:00
 -- url     : https://prove2.me/theorems/0436438b-7388-45da-b174-6291ca34f75c

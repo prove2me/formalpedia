@@ -23346,3 +23346,11 @@
 {"parent": "BorelGraphMissionWords", "child": "BorelGraphMissionCore", "via": ["statement"]}
 {"parent": "BorelGraphMissionDomination", "child": "BorelGraphMissionCore", "via": ["statement"]}
 {"parent": "BorelGraphMission.sharp_borel_edge_bound", "child": "BorelGraphMissionBernoulli", "via": ["solution"]}
+{"parent": "QuasiKernelBounds.forwardSetMean", "child": "QuasiKernelBoundsForward", "via": ["statement"]}
+{"parent": "QuasiKernelBounds.liftAfterDeletion", "child": "QuasiKernelBoundsCore", "via": ["statement"]}
+{"parent": "QuasiKernelBounds.spiroBounds", "child": "QuasiKernelBoundsCore", "via": ["statement"]}
+{"parent": "QuasiKernelBoundsCore", "child": "BorelGraphMissionCore", "via": ["statement"]}
+{"parent": "QuasiKernelBoundsForward", "child": "QuasiKernelBoundsCore", "via": ["statement"]}
+{"parent": "QuasiKernelBounds.eligiblePool", "child": "QuasiKernelBoundsCore", "via": ["statement"]}
+{"parent": "QuasiKernelBounds.coveringFamily", "child": "QuasiKernelBoundsCore", "via": ["statement"]}
+{"parent": "QuasiKernelBounds.iteratedLogarithmBounds", "child": "QuasiKernelBoundsCore", "via": ["statement"]}

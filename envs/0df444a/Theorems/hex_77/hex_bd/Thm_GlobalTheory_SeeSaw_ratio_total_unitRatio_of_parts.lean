@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_bd.Thm_GlobalTheory_SeeSaw_ratio_total_unitRatio_of_parts
 -- name    : GlobalTheory.SeeSaw.ratio_total_unitRatio_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:26:55.276816+00:00
 -- url     : https://prove2.me/theorems/77bdfcdb-3db2-5acc-9f50-3d5dc5b171a4

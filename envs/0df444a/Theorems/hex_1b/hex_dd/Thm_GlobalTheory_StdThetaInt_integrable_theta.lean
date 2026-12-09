@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_dd.Thm_GlobalTheory_StdThetaInt_integrable_theta
 -- name    : GlobalTheory.StdThetaInt.integrable_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:04:06.869205+00:00
 -- url     : https://prove2.me/theorems/1bdd9f50-4c0e-536c-9820-ff1dfe567060

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_6e.Thm_GlobalTheory_TorRef_SpanPos_exists_lin_of_injective
 -- name    : GlobalTheory.TorRef.SpanPos.exists_lin_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:51:02.210399+00:00
 -- url     : https://prove2.me/theorems/1a6e7dec-061f-5d4c-958d-5876bbef7f93

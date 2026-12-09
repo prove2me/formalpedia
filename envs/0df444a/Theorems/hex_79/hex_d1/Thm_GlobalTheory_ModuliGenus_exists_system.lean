@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d1.Thm_GlobalTheory_ModuliGenus_exists_system
 -- name    : GlobalTheory.ModuliGenus.exists_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:08:24.778893+00:00
 -- url     : https://prove2.me/theorems/79d18cb1-b4ea-50b8-ad41-29f736fb9378

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_96.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_ek_rat
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.ek_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:48:44.083961+00:00
 -- url     : https://prove2.me/theorems/ba96ea97-eaff-5b58-a1c3-6a84e2a47e04

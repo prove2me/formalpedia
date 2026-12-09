@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_fe.Thm_GlobalTheory_T_meanLogSupNorm_lower_bound_of_coreLaws
 -- name    : GlobalTheory.T.meanLogSupNorm_lower_bound_of_coreLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:06.25167+00:00
 -- url     : https://prove2.me/theorems/34fece00-e0c9-546c-8b16-0251c413f22e

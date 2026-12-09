@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b3.Thm_Formalism_L2_Col_twPsiQ_exists
 -- name    : Formalism.L2.Col.twPsiQ_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:01:12.264207+00:00
 -- url     : https://prove2.me/theorems/91b3ca68-f207-5347-a20c-985df6c3d36e

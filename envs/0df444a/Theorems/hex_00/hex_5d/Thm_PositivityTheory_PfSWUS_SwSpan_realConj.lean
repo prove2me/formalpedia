@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_5d.Thm_PositivityTheory_PfSWUS_SwSpan_realConj
 -- name    : PositivityTheory.PfSWUS.SwSpan.realConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:20:52.038808+00:00
 -- url     : https://prove2.me/theorems/005d61be-9142-50cf-ab3e-e556cf196466

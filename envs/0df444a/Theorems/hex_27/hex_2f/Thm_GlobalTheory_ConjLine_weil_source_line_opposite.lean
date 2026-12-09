@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2f.Thm_GlobalTheory_ConjLine_weil_source_line_opposite
 -- name    : GlobalTheory.ConjLine.weil_source_line_opposite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:32:09.242378+00:00
 -- url     : https://prove2.me/theorems/272fb605-9222-567c-8035-8977b112c76b

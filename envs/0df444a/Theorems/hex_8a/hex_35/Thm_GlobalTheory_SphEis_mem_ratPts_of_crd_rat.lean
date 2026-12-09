@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_35.Thm_GlobalTheory_SphEis_mem_ratPts_of_crd_rat
 -- name    : GlobalTheory.SphEis.mem_ratPts_of_crd_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:02:31.050624+00:00
 -- url     : https://prove2.me/theorems/8a35503f-96ad-52f1-9342-2826a2084cde

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e9.Thm_GlobalTheory_Mean4O_ReadsProj_smooth_iff
 -- name    : GlobalTheory.Mean4O.ReadsProj.smooth_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:19:57.872825+00:00
 -- url     : https://prove2.me/theorems/abe98861-f183-5196-bd50-09141e61867c

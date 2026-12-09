@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8b.Thm_GlobalTheory_GalOne_inj_of_indep
 -- name    : GlobalTheory.GalOne.inj_of_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:15:38.216782+00:00
 -- url     : https://prove2.me/theorems/458b6fcd-7cc8-5921-8e4e-1bab3c6cd2fe

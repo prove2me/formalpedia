@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_17.Thm_PositivityTheory_Rg_BcB_CG_pack_of_gel
 -- name    : PositivityTheory.Rg.BcB.CG.pack_of_gel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:43:05.396354+00:00
 -- url     : https://prove2.me/theorems/b417d410-ba13-55a8-8ec3-97a78149bafc

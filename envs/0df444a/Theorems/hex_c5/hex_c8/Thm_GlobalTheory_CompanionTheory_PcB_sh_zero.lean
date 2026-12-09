@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c8.Thm_GlobalTheory_CompanionTheory_PcB_sh_zero
 -- name    : GlobalTheory.CompanionTheory.PcB.sh_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:02:44.803209+00:00
 -- url     : https://prove2.me/theorems/c5c898f3-d65c-5c95-9182-5717380f802b

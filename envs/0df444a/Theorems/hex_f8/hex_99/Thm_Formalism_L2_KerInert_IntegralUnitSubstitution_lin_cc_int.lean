@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_99.Thm_Formalism_L2_KerInert_IntegralUnitSubstitution_lin_cc_int
 -- name    : Formalism.L2.KerInert.IntegralUnitSubstitution.lin_cc_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:09:46.375359+00:00
 -- url     : https://prove2.me/theorems/f8998eaa-8be1-5693-8eb6-26cfe6892c42

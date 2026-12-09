@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_af.Thm_Formalism_L2_Col_twAn_chArg_term
 -- name    : Formalism.L2.Col.twAn_chArg_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:20:44.087993+00:00
 -- url     : https://prove2.me/theorems/77af1f80-55a9-5582-872e-6c902edc3d8f

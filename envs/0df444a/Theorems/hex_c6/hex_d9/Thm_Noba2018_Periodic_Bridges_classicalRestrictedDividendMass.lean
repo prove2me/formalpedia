@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d9.Thm_Noba2018_Periodic_Bridges_classicalRestrictedDividendMass
 -- name    : Noba2018.Periodic.Bridges.classicalRestrictedDividendMass
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T20:01:47.093566+00:00
 -- url     : https://prove2.me/theorems/c6d9d070-6864-546a-bc0c-8fa5f76b8d55

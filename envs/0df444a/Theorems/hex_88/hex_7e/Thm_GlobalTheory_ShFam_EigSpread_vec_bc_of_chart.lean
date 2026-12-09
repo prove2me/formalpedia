@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_7e.Thm_GlobalTheory_ShFam_EigSpread_vec_bc_of_chart
 -- name    : GlobalTheory.ShFam.EigSpread.vec_bc_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:16:05.515703+00:00
 -- url     : https://prove2.me/theorems/887e75a2-536e-5a99-aa26-7d581c28292c

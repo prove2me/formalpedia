@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_28.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_CS_coe_intO
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.CS.coe_intO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:14:35.728886+00:00
 -- url     : https://prove2.me/theorems/3728eb9c-7a89-5f43-8e8e-51fa5cab3bc0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_22.Thm_GlobalTheory_CompanionTheory_PeterssonSkew_pet_mul_right
 -- name    : GlobalTheory.CompanionTheory.PeterssonSkew.pet_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:13:57.786317+00:00
 -- url     : https://prove2.me/theorems/4b22ae6c-fa01-537c-b23d-549295196202

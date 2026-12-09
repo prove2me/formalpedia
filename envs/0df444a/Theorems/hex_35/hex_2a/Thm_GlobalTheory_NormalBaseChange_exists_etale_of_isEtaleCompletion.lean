@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_2a.Thm_GlobalTheory_NormalBaseChange_exists_etale_of_isEtaleCompletion
 -- name    : GlobalTheory.NormalBaseChange.exists_etale_of_isEtaleCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:10:05.083394+00:00
 -- url     : https://prove2.me/theorems/352a61b1-14ff-5994-8136-6e3e05c0fa37

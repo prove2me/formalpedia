@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d3.Thm_GlobalTheory_UnipKill_one_add_pow_of_sq_eq_zero
 -- name    : GlobalTheory.UnipKill.one_add_pow_of_sq_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:54:43.602703+00:00
 -- url     : https://prove2.me/theorems/11d32e6c-dd45-50c1-b741-64e6ec770920

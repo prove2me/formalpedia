@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_68.Thm_GlobalTheory_CompanionTheory_AdelicHaar_exists_haar_rightInvariant
 -- name    : GlobalTheory.CompanionTheory.AdelicHaar.exists_haar_rightInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:11:22.865353+00:00
 -- url     : https://prove2.me/theorems/1d6842f9-95b1-5a8e-8480-bb67be894734

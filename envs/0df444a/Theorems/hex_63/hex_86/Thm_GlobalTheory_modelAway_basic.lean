@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_86.Thm_GlobalTheory_modelAway_basic
 -- name    : GlobalTheory.modelAway_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:16:31.219055+00:00
 -- url     : https://prove2.me/theorems/63869dbf-d4d6-5e73-b8dc-c6103cf7ebf4

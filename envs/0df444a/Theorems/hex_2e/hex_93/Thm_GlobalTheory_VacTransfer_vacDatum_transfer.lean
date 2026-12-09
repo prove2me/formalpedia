@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_93.Thm_GlobalTheory_VacTransfer_vacDatum_transfer
 -- name    : GlobalTheory.VacTransfer.vacDatum_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:18:49.367346+00:00
 -- url     : https://prove2.me/theorems/2e93a112-73c5-5e4c-b545-3935e91b1dac

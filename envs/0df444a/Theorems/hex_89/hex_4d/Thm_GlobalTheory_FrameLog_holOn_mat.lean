@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_4d.Thm_GlobalTheory_FrameLog_holOn_mat
 -- name    : GlobalTheory.FrameLog.holOn_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:41:04.744354+00:00
 -- url     : https://prove2.me/theorems/894d901a-e9df-525e-81e1-b20a84f6c05f

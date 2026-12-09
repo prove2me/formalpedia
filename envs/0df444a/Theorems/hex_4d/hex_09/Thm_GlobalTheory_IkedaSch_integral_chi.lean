@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_09.Thm_GlobalTheory_IkedaSch_integral_chi
 -- name    : GlobalTheory.IkedaSch.integral_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:18:19.047641+00:00
 -- url     : https://prove2.me/theorems/4d09ea75-3edb-51f5-8e41-4aa8dc3774bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_e1.Thm_GlobalTheory_CuspStep_nfac_flow_real
 -- name    : GlobalTheory.CuspStep.nfac_flow_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:35:21.492334+00:00
 -- url     : https://prove2.me/theorems/27e1f9ba-a07b-524e-a965-4a148f63f0cf

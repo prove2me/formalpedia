@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_13.Thm_GlobalTheory_T_exchangeCombination_moves_lastStepDatum_to_chart
 -- name    : GlobalTheory.T.exchangeCombination_moves_lastStepDatum_to_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:26:56.394995+00:00
 -- url     : https://prove2.me/theorems/88139c5f-2300-5860-8f38-92722f3e21ec

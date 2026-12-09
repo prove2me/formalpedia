@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_2b.Thm_GlobalTheory_T_mixedCoordinate_decay_realEntries
 -- name    : GlobalTheory.T.mixedCoordinate_decay_realEntries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:25:39.909931+00:00
 -- url     : https://prove2.me/theorems/802b530d-3538-5914-b998-0b8706123d5e

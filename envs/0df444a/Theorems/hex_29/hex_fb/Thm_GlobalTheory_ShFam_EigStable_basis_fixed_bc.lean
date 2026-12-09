@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_fb.Thm_GlobalTheory_ShFam_EigStable_basis_fixed_bc
 -- name    : GlobalTheory.ShFam.EigStable.basis_fixed_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:43:39.258924+00:00
 -- url     : https://prove2.me/theorems/29fbffbe-dd12-5f8a-ab40-35443cccc46d

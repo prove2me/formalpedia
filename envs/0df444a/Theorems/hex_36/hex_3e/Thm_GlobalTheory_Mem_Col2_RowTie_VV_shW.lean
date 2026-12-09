@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3e.Thm_GlobalTheory_Mem_Col2_RowTie_VV_shW
 -- name    : GlobalTheory.Mem.Col2.RowTie.VV_shW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:44:34.927883+00:00
 -- url     : https://prove2.me/theorems/363ec6cc-8bf3-5151-9be6-4a9bb51d8450

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_eb.Thm_GlobalTheory_SkewAdCover_cover
 -- name    : GlobalTheory.SkewAdCover.cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:46:10.559487+00:00
 -- url     : https://prove2.me/theorems/4debc34b-f860-528d-b85b-5fc020c9d5b4

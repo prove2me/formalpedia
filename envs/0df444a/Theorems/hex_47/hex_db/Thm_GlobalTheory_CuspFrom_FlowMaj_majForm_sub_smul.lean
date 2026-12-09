@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_db.Thm_GlobalTheory_CuspFrom_FlowMaj_majForm_sub_smul
 -- name    : GlobalTheory.CuspFrom.FlowMaj.majForm_sub_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:40:36.647416+00:00
 -- url     : https://prove2.me/theorems/47db32a7-9cec-513a-b302-db844b3fa277

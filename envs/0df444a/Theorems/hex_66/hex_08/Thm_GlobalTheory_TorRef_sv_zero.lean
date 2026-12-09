@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_08.Thm_GlobalTheory_TorRef_sv_zero
 -- name    : GlobalTheory.TorRef.sv_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:46:36.352341+00:00
 -- url     : https://prove2.me/theorems/66081c64-e3b7-56ff-b9e6-3e22880f57bb

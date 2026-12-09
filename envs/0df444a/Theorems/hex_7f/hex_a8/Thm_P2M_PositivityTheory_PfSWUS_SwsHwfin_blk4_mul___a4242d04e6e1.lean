@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a8.Thm_P2M_PositivityTheory_PfSWUS_SwsHwfin_blk4_mul___a4242d04e6e1
 -- name    : P2M_PositivityTheory_PfSWUS_SwsHwfin_blk4_mul___a4242d04e6e1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:53:06.144524+00:00
 -- url     : https://prove2.me/theorems/7fa8e0cf-b7a2-587f-a737-90f9c5c7111d

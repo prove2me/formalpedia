@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_28.Thm_GlobalTheory_T_leviSection_commute_of_fixes_isotropicColumns
 -- name    : GlobalTheory.T.leviSection_commute_of_fixes_isotropicColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:44:09.105486+00:00
 -- url     : https://prove2.me/theorems/df287d43-3615-54aa-91c8-80b4d27ce1b2

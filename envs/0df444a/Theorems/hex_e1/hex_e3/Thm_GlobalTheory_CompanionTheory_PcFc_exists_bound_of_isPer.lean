@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e3.Thm_GlobalTheory_CompanionTheory_PcFc_exists_bound_of_isPer
 -- name    : GlobalTheory.CompanionTheory.PcFc.exists_bound_of_isPer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:34:27.825161+00:00
 -- url     : https://prove2.me/theorems/e1e31301-14e8-58c6-b16f-c8b533e96c21

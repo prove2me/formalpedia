@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_cd.Thm_GlobalTheory_Asc_FBL_basePoint_spec
 -- name    : GlobalTheory.Asc.FBL.basePoint_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:34:29.60451+00:00
 -- url     : https://prove2.me/theorems/51cd99f2-4679-5d48-9ea9-370dba6c2332

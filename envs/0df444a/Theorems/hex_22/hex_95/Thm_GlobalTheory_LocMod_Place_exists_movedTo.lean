@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_95.Thm_GlobalTheory_LocMod_Place_exists_movedTo
 -- name    : GlobalTheory.LocMod.Place.exists_movedTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:23:51.747477+00:00
 -- url     : https://prove2.me/theorems/2295689a-0007-5d6c-9a58-4bcdc5901590

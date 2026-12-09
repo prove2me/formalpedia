@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_93.Thm_P2M_GlobalTheory_ShortModelTheta_ips_mul__07f5fcce64f0
 -- name    : P2M_GlobalTheory_ShortModelTheta_ips_mul__07f5fcce64f0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:44:05.860853+00:00
 -- url     : https://prove2.me/theorems/2393099c-1567-5c47-93a9-286b7747d087

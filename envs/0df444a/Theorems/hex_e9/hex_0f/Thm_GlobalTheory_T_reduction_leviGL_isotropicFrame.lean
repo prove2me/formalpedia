@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0f.Thm_GlobalTheory_T_reduction_leviGL_isotropicFrame
 -- name    : GlobalTheory.T.reduction_leviGL_isotropicFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:11:31.37235+00:00
 -- url     : https://prove2.me/theorems/e90f9c82-dd00-5955-a99c-c2289f3abcec

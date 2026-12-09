@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_24.Thm_GlobalTheory_HolArc_isAlgebraic_of_etale
 -- name    : GlobalTheory.HolArc.isAlgebraic_of_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:45:37.512521+00:00
 -- url     : https://prove2.me/theorems/02245315-0fff-5dd8-8204-68e7a8c4db15

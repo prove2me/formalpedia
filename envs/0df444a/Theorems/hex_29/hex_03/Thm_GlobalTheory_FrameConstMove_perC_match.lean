@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_03.Thm_GlobalTheory_FrameConstMove_perC_match
 -- name    : GlobalTheory.FrameConstMove.perC_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:18:07.590948+00:00
 -- url     : https://prove2.me/theorems/2903ff08-5328-5aa2-8edf-27c3ae6262a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_67.Thm_GlobalTheory_GalOne_markOver_zsmul
 -- name    : GlobalTheory.GalOne.markOver_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:46:05.240563+00:00
 -- url     : https://prove2.me/theorems/9f67ca0a-33c6-5ce0-8da7-894405e2e755

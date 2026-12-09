@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_65.Thm_GlobalTheory_Core_Rk_ThetaOf_bound_translates
 -- name    : GlobalTheory.Core.Rk.ThetaOf.bound_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:20:01.854365+00:00
 -- url     : https://prove2.me/theorems/82652642-1da6-54ff-b54b-e6353e4d2205

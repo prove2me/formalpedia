@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a4.Thm_GlobalTheory_FinPl_AllBij_ramAt_act
 -- name    : GlobalTheory.FinPl.AllBij.ramAt_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:49:49.99278+00:00
 -- url     : https://prove2.me/theorems/2ca45f26-0e6b-5905-a2ee-2928530ec4f6

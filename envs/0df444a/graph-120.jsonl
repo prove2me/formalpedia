@@ -23469,12 +23469,12 @@
 {"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ThetaKernelTestFunctionMapLinearInjectiveEquivar", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_MapFinNeg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_SymplecticCharacterRealFinitePointsMatch", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["statement"]}
+{"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SplitFinitePointMovesVacuumToProjection", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LatticeVacuaTensorCorrespondLine", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LatOEqHatA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CompletedTensorLatticeStrongApproxOpenCompact", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["statement"]}
+{"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_IsLatticeVacuumIffSignedRationalFixed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "GlobalTheory.SerreTorsion.step", "via": ["statement"]}
 {"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ThetaKernelOrthonormalFrameInDomainPeriodLinear", "via": ["solution", "statement"]}
@@ -23482,7 +23482,7 @@
 {"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AdelicZakThetaExistsUnique", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWTie", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilDatumSplitPlaceReadsThetaClassically", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "ReciprocityTheory.L2DbarEstimates.Y.hy", "via": ["statement"]}
+{"parent": "GlobalTheory.OneMapRef.SplitProj.step", "child": "ReciprocityTheory.L2DbarEstimates.Y.hy", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcDatumExists.flat_of_field", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_SecEqOfSecBCIdOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcDatumExists.flat_of_field", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsConstantEigenbasisTangentArc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcDatumExists.flat_of_field", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsNeZeroIff", "via": ["solution", "statement"]}

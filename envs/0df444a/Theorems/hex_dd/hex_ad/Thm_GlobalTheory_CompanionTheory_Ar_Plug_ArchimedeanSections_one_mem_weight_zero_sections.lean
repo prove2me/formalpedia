@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ad.Thm_GlobalTheory_CompanionTheory_Ar_Plug_ArchimedeanSections_one_mem_weight_zero_sections
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.one_mem_weight_zero_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:16:21.346887+00:00
 -- url     : https://prove2.me/theorems/ddadb26c-5231-58cb-89a1-625203d85f82

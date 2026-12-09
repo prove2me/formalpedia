@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7e.Thm_Formalism_L2_Col_twSt_chrOk
 -- name    : Formalism.L2.Col.twSt_chrOk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:19:15.166298+00:00
 -- url     : https://prove2.me/theorems/e17edbf2-c230-569b-8b0f-dcc26f856440

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_dd.Thm_GlobalTheory_ShFam_Descent_TanRel_comb_iff
 -- name    : GlobalTheory.ShFam.Descent.TanRel.comb_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:51:40.886015+00:00
 -- url     : https://prove2.me/theorems/50dd6cae-4837-5729-9199-6d24f8a35bad

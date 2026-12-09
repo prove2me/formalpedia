@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_90.Thm_GlobalTheory_FinPl_Inhab_exists_isRam
 -- name    : GlobalTheory.FinPl.Inhab.exists_isRam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:24:47.253729+00:00
 -- url     : https://prove2.me/theorems/7b908078-2daf-59d1-bd50-737ef7eae191

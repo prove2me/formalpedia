@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_56.Thm_GlobalTheory_ResLine_LowerAverage_average_lower
 -- name    : GlobalTheory.ResLine.LowerAverage.average_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:06:26.2967+00:00
 -- url     : https://prove2.me/theorems/90564ac6-e86e-59c0-9ad0-4e3429813283

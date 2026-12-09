@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_07.Thm_GlobalTheory_PairingTraceExpansion_pair_expand
 -- name    : GlobalTheory.PairingTraceExpansion.pair_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:46:13.559017+00:00
 -- url     : https://prove2.me/theorems/2d07a161-1c8f-5ab1-bfdc-dadaf052b1be

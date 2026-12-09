@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d9.Thm_GlobalTheory_T_restricted_product_integral
 -- name    : GlobalTheory.T.restricted_product_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:28:09.644388+00:00
 -- url     : https://prove2.me/theorems/67d92f6b-e243-5e05-953c-9a36ac4752cb

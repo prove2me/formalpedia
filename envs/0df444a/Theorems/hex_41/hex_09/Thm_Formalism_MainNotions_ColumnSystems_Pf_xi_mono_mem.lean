@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_09.Thm_Formalism_MainNotions_ColumnSystems_Pf_xi_mono_mem
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.xi_mono_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:29:32.069325+00:00
 -- url     : https://prove2.me/theorems/4109e9e6-7fe6-589f-95a8-e176c65da5f9

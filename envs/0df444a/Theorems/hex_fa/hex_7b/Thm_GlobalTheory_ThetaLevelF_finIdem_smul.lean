@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7b.Thm_GlobalTheory_ThetaLevelF_finIdem_smul
 -- name    : GlobalTheory.ThetaLevelF.finIdem_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:16:19.928992+00:00
 -- url     : https://prove2.me/theorems/fa7bb4e0-a667-5861-8a30-0f9124c2a45e

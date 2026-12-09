@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_68.Thm_GlobalTheory_SecGlueInt_val_ex
 -- name    : GlobalTheory.SecGlueInt.val_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:39:18.275232+00:00
 -- url     : https://prove2.me/theorems/fe685d6d-e9d3-5cd6-a0f5-c5cd7a86047d

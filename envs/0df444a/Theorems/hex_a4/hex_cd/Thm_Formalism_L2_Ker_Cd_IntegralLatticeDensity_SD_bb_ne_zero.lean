@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_cd.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SD_bb_ne_zero
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SD.bb_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:13:20.112498+00:00
 -- url     : https://prove2.me/theorems/a4cd8795-63d4-5ec1-89e4-da08cb8ad222

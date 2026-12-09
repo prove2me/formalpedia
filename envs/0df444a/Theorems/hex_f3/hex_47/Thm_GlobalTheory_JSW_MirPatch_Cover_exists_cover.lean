@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_47.Thm_GlobalTheory_JSW_MirPatch_Cover_exists_cover
 -- name    : GlobalTheory.JSW.MirPatch.Cover.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:50:49.1571+00:00
 -- url     : https://prove2.me/theorems/f3472fd3-d759-5ac6-a150-531f71b6c143

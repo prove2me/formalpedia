@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_16.Thm_GlobalTheory_IdeleAA_finPart_ex
 -- name    : GlobalTheory.IdeleAA.finPart_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:49:34.827544+00:00
 -- url     : https://prove2.me/theorems/2e161ad6-dcd4-5da1-8346-513f45a17b65

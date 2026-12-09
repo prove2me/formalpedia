@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e5.Thm_GlobalTheory_FrameLog_mat_ofMat
 -- name    : GlobalTheory.FrameLog.mat_ofMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:17:00.839062+00:00
 -- url     : https://prove2.me/theorems/cde53ba6-34f2-5c7a-a4d0-9e579faa76e3

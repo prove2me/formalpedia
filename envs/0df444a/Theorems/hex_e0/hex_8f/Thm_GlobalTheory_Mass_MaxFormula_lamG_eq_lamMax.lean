@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_8f.Thm_GlobalTheory_Mass_MaxFormula_lamG_eq_lamMax
 -- name    : GlobalTheory.Mass.MaxFormula.lamG_eq_lamMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:07:08.56503+00:00
 -- url     : https://prove2.me/theorems/e08f3414-28ec-56ff-8e5c-20ba59cbef33

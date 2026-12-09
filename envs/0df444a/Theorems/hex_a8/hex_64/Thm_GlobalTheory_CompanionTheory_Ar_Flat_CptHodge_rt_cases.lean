@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_64.Thm_GlobalTheory_CompanionTheory_Ar_Flat_CptHodge_rt_cases
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.CptHodge.rt_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:21:27.667433+00:00
 -- url     : https://prove2.me/theorems/a864b01c-2cd0-572a-96c9-92308c56ed24

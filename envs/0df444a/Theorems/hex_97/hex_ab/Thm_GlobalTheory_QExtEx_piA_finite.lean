@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ab.Thm_GlobalTheory_QExtEx_piA_finite
 -- name    : GlobalTheory.QExtEx.piA_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:41:48.238585+00:00
 -- url     : https://prove2.me/theorems/97abfee4-063c-5e38-b817-95f02cd23ddf

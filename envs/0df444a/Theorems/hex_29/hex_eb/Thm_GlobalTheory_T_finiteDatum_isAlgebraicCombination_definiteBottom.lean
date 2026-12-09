@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_eb.Thm_GlobalTheory_T_finiteDatum_isAlgebraicCombination_definiteBottom
 -- name    : GlobalTheory.T.finiteDatum_isAlgebraicCombination_definiteBottom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:48:38.913165+00:00
 -- url     : https://prove2.me/theorems/29eb866f-3889-556b-ba4b-58a2e85369ae

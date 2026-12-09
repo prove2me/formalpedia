@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a3.Thm_GlobalTheory_CuspFrom_OrbitThick_den_ne_zero
 -- name    : GlobalTheory.CuspFrom.OrbitThick.den_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:16:37.871425+00:00
 -- url     : https://prove2.me/theorems/25a310bb-cda4-5133-bd1a-dc3a8eb72897

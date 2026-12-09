@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_95.Thm_GlobalTheory_SeeSaw_commX_of_laws
 -- name    : GlobalTheory.SeeSaw.commX_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:59:37.910821+00:00
 -- url     : https://prove2.me/theorems/3e957b45-c8b9-55fb-a945-a8bfdf5a9877

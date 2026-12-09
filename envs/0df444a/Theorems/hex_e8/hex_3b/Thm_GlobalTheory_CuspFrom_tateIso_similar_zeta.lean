@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_3b.Thm_GlobalTheory_CuspFrom_tateIso_similar_zeta
 -- name    : GlobalTheory.CuspFrom.tateIso_similar_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:41:18.164175+00:00
 -- url     : https://prove2.me/theorems/e83b5c30-ec36-50df-8470-8f56065dcd31

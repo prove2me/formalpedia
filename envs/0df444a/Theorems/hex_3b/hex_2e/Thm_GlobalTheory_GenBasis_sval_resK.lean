@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2e.Thm_GlobalTheory_GenBasis_sval_resK
 -- name    : GlobalTheory.GenBasis.sval_resK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:45:56.899394+00:00
 -- url     : https://prove2.me/theorems/3b2ee6d3-ac36-5bb0-a20f-6bcc8e9bb785

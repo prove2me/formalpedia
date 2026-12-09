@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_83.Thm_GlobalTheory_T_eisenstein_line_reps_sum
 -- name    : GlobalTheory.T.eisenstein_line_reps_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:08:01.094439+00:00
 -- url     : https://prove2.me/theorems/78835065-e244-58b8-a174-923df6142504

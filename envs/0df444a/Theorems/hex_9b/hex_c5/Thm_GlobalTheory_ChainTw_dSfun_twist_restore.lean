@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c5.Thm_GlobalTheory_ChainTw_dSfun_twist_restore
 -- name    : GlobalTheory.ChainTw.dSfun_twist_restore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:50:37.145467+00:00
 -- url     : https://prove2.me/theorems/9bc5b15e-ccfc-516e-b856-9f5ff469d313

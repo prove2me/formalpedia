@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_70.Thm_GlobalTheory_LineAdd_curve_prod
 -- name    : GlobalTheory.LineAdd.curve_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:05:58.232209+00:00
 -- url     : https://prove2.me/theorems/2c7075e0-81cf-5948-89cc-1ca4c9cccf18

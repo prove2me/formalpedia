@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_62.Thm_GlobalTheory_ShFam_BdArc_Leave_block_of_span_le
 -- name    : GlobalTheory.ShFam.BdArc.Leave.block_of_span_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:47:58.542707+00:00
 -- url     : https://prove2.me/theorems/11621a44-c54d-5bef-808d-305e2916d39a

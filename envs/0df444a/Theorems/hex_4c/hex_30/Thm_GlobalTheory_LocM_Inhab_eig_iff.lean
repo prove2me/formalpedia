@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_30.Thm_GlobalTheory_LocM_Inhab_eig_iff
 -- name    : GlobalTheory.LocM.Inhab.eig_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:48:34.14935+00:00
 -- url     : https://prove2.me/theorems/4c30d5ce-35cd-5d95-a436-b12a8334e3ec

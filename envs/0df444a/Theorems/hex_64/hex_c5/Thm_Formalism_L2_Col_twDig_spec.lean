@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c5.Thm_Formalism_L2_Col_twDig_spec
 -- name    : Formalism.L2.Col.twDig_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:43:40.233059+00:00
 -- url     : https://prove2.me/theorems/64c588c3-abb3-5f8d-8e56-683c5120c42b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6c.Thm_GlobalTheory_Mem_R3_MetBase_fcoord_smul_emb
 -- name    : GlobalTheory.Mem.R3.MetBase.fcoord_smul_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:12:41.723397+00:00
 -- url     : https://prove2.me/theorems/726c4031-d033-5fa0-b5fc-893c2d1a70dd

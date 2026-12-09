@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_62.Thm_GlobalTheory_T_mixedCoordinate_origin_weilRep_target_equivariant
 -- name    : GlobalTheory.T.mixedCoordinate_origin_weilRep_target_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:11:50.728145+00:00
 -- url     : https://prove2.me/theorems/4d62126d-50f3-5810-8ed5-51d74eb1b99a

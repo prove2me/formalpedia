@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1b.Thm_GlobalTheory_ShFam_FlagCheck_Lw_weightOf
 -- name    : GlobalTheory.ShFam.FlagCheck.Lw_weightOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:38:43.033081+00:00
 -- url     : https://prove2.me/theorems/2c1bb940-d348-59f4-ad49-2508964d1108

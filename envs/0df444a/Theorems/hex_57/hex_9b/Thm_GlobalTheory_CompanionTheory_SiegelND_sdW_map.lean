@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_9b.Thm_GlobalTheory_CompanionTheory_SiegelND_sdW_map
 -- name    : GlobalTheory.CompanionTheory.SiegelND.sdW_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:07:31.725794+00:00
 -- url     : https://prove2.me/theorems/579bc15f-5d64-5970-ad31-63c4aa412157

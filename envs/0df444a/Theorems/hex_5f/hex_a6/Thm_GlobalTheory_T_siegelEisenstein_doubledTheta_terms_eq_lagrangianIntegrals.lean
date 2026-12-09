@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a6.Thm_GlobalTheory_T_siegelEisenstein_doubledTheta_terms_eq_lagrangianIntegrals
 -- name    : GlobalTheory.T.siegelEisenstein_doubledTheta_terms_eq_lagrangianIntegrals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:25:29.161452+00:00
 -- url     : https://prove2.me/theorems/5fa68e4a-8ea9-5c26-85e4-a8d71bd48f54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_0f.Thm_GlobalTheory_FrameConstMove_muVal_cast
 -- name    : GlobalTheory.FrameConstMove.muVal_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:14:31.604823+00:00
 -- url     : https://prove2.me/theorems/990fa6f0-9554-5b90-bec6-f462315862b0

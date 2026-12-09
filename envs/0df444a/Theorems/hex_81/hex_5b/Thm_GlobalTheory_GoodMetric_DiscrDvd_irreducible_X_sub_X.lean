@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_5b.Thm_GlobalTheory_GoodMetric_DiscrDvd_irreducible_X_sub_X
 -- name    : GlobalTheory.GoodMetric.DiscrDvd.irreducible_X_sub_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:47:32.904245+00:00
 -- url     : https://prove2.me/theorems/815bb615-e774-5fb0-9e28-4bf098f44449

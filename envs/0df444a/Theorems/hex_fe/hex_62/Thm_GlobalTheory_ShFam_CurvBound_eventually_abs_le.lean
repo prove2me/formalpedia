@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_62.Thm_GlobalTheory_ShFam_CurvBound_eventually_abs_le
 -- name    : GlobalTheory.ShFam.CurvBound.eventually_abs_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:19:38.799906+00:00
 -- url     : https://prove2.me/theorems/fe622e1c-7a2b-5420-a9da-c8008382e408

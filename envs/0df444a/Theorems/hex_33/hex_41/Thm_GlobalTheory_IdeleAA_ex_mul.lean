@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_41.Thm_GlobalTheory_IdeleAA_ex_mul
 -- name    : GlobalTheory.IdeleAA.ex_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:04:45.885485+00:00
 -- url     : https://prove2.me/theorems/3341643d-02a7-51ed-be9a-eb0845ed7b50

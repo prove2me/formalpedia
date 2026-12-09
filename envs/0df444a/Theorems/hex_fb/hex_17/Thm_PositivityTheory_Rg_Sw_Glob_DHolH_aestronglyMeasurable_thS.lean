@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_17.Thm_PositivityTheory_Rg_Sw_Glob_DHolH_aestronglyMeasurable_thS
 -- name    : PositivityTheory.Rg.Sw.Glob.DHolH.aestronglyMeasurable_thS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:46:27.696521+00:00
 -- url     : https://prove2.me/theorems/fb17bf7f-a326-547a-8139-6a19c79e61be

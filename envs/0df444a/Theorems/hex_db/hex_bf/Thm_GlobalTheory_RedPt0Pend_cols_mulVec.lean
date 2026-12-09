@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_bf.Thm_GlobalTheory_RedPt0Pend_cols_mulVec
 -- name    : GlobalTheory.RedPt0Pend.cols_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:45:06.156874+00:00
 -- url     : https://prove2.me/theorems/dbbf8f67-8dfb-5e86-9e5d-e36d801f85bb

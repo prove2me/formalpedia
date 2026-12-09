@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_90.Thm_GlobalTheory_ThetaScalar_continuousAt_scalar
 -- name    : GlobalTheory.ThetaScalar.continuousAt_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:54:33.824068+00:00
 -- url     : https://prove2.me/theorems/0290fd99-580c-5d16-8940-73eb5e8d807e

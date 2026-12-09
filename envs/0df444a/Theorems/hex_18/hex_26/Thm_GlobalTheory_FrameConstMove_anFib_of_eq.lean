@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_26.Thm_GlobalTheory_FrameConstMove_anFib_of_eq
 -- name    : GlobalTheory.FrameConstMove.anFib_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:36:19.359243+00:00
 -- url     : https://prove2.me/theorems/1826b1dc-95ed-57e3-af22-ffaff8f578f0

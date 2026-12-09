@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_1a.Thm_GlobalTheory_T_mixedCoordinate_poincareSum_halfWitt_eq_bump
 -- name    : GlobalTheory.T.mixedCoordinate_poincareSum_halfWitt_eq_bump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:08:37.912821+00:00
 -- url     : https://prove2.me/theorems/0b1af398-3d0e-5347-9639-58a7a8d51dbb

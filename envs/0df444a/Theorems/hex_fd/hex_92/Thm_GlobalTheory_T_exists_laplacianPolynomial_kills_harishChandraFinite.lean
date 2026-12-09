@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_92.Thm_GlobalTheory_T_exists_laplacianPolynomial_kills_harishChandraFinite
 -- name    : GlobalTheory.T.exists_laplacianPolynomial_kills_harishChandraFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:04:03.904687+00:00
 -- url     : https://prove2.me/theorems/fd920049-3fd6-524c-86ab-f7baa983fddf

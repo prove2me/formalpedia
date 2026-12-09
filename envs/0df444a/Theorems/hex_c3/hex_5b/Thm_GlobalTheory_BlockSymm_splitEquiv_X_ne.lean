@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_5b.Thm_GlobalTheory_BlockSymm_splitEquiv_X_ne
 -- name    : GlobalTheory.BlockSymm.splitEquiv_X_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:15:21.782873+00:00
 -- url     : https://prove2.me/theorems/c35ba440-c78c-5e8f-af1e-f2f09b359e2c

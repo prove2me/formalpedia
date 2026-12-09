@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_cd.Thm_GlobalTheory_EisResLineModel_hyps_inhabited
 -- name    : GlobalTheory.EisResLineModel.hyps_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:37:09.503806+00:00
 -- url     : https://prove2.me/theorems/e7cd643c-4918-5416-9616-2022267c12ab

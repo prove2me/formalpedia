@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_75.Thm_Formalism_L2_Col_decoOf_mul_dia
 -- name    : Formalism.L2.Col.decoOf_mul_dia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:44:34.584562+00:00
 -- url     : https://prove2.me/theorems/237578a6-2e54-5b69-9ec4-db77c2f3d30a

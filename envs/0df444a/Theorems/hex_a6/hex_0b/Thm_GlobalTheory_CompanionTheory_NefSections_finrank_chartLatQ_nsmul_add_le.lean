@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_0b.Thm_GlobalTheory_CompanionTheory_NefSections_finrank_chartLatQ_nsmul_add_le
 -- name    : GlobalTheory.CompanionTheory.NefSections.finrank_chartLatQ_nsmul_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:25:07.622538+00:00
 -- url     : https://prove2.me/theorems/a60b39fd-094c-536c-9b93-33bd34b4790e

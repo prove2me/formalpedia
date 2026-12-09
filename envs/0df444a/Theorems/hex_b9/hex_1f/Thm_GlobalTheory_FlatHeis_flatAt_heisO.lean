@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_1f.Thm_GlobalTheory_FlatHeis_flatAt_heisO
 -- name    : GlobalTheory.FlatHeis.flatAt_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:32:12.226576+00:00
 -- url     : https://prove2.me/theorems/b91f56a1-82bb-5cc5-99b5-04fb51dbaf82

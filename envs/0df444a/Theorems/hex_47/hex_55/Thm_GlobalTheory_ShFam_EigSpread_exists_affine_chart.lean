@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_55.Thm_GlobalTheory_ShFam_EigSpread_exists_affine_chart
 -- name    : GlobalTheory.ShFam.EigSpread.exists_affine_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:15:53.340382+00:00
 -- url     : https://prove2.me/theorems/475542ed-e796-5b81-aefa-3b2666503f4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_0e.Thm_P2M_Formalism_MainNotions_ColumnSystems_Pf_multideg_single__6c4dc673ce18
 -- name    : P2M_Formalism_MainNotions_ColumnSystems_Pf_multideg_single__6c4dc673ce18
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:49:37.280394+00:00
 -- url     : https://prove2.me/theorems/270ecda7-cbdc-5368-8ace-cd0e190e3d2f

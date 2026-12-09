@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_71.Thm_Formalism_L2_Col_twIdx_levQ_zero
 -- name    : Formalism.L2.Col.twIdx_levQ_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:20:55.051282+00:00
 -- url     : https://prove2.me/theorems/0f715c94-ef6c-5e19-a109-b434901a645f

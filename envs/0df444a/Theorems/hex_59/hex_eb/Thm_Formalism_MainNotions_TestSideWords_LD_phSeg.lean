@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_eb.Thm_Formalism_MainNotions_TestSideWords_LD_phSeg
 -- name    : Formalism.MainNotions.TestSideWords.LD_phSeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:18:07.004603+00:00
 -- url     : https://prove2.me/theorems/59eba688-9b60-5a1a-8434-912f47a035c1

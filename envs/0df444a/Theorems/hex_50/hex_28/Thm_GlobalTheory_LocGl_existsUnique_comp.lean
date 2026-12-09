@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_28.Thm_GlobalTheory_LocGl_existsUnique_comp
 -- name    : GlobalTheory.LocGl.existsUnique_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:49:27.025839+00:00
 -- url     : https://prove2.me/theorems/5028ade1-d70f-5f82-93a2-0e0fdcd18e39

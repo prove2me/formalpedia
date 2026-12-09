@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_69.Thm_GlobalTheory_FinPl_KOpen_mem_latV_iff
 -- name    : GlobalTheory.FinPl.KOpen.mem_latV_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:58:40.731662+00:00
 -- url     : https://prove2.me/theorems/53690443-af0c-531c-94b9-f2da0b974d6f

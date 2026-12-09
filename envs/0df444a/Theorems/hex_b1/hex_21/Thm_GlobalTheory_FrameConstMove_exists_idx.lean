@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_21.Thm_GlobalTheory_FrameConstMove_exists_idx
 -- name    : GlobalTheory.FrameConstMove.exists_idx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:17:12.887816+00:00
 -- url     : https://prove2.me/theorems/b121ea12-e116-5ae7-bf20-3e21f2b2072d

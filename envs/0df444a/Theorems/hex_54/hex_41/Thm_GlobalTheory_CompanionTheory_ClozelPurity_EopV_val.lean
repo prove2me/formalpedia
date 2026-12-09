@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_41.Thm_GlobalTheory_CompanionTheory_ClozelPurity_EopV_val
 -- name    : GlobalTheory.CompanionTheory.ClozelPurity.EopV_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:16:10.180849+00:00
 -- url     : https://prove2.me/theorems/544129ce-e869-5bd6-afdc-0df60c9356e3

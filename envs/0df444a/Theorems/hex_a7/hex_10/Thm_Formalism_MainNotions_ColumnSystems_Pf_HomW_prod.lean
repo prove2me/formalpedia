@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_10.Thm_Formalism_MainNotions_ColumnSystems_Pf_HomW_prod
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.HomW.prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:19:57.695879+00:00
 -- url     : https://prove2.me/theorems/a710a45b-99e4-5b24-9cf6-d11c68f19a10

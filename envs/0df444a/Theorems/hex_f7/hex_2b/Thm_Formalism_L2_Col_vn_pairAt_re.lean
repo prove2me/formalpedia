@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_2b.Thm_Formalism_L2_Col_vn_pairAt_re
 -- name    : Formalism.L2.Col.vn_pairAt_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:44:27.993519+00:00
 -- url     : https://prove2.me/theorems/f72b3a8c-24d2-5b88-8c30-cc21232afba3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c0.Thm_GlobalTheory_LocFrame_positionOne_of_unique
 -- name    : GlobalTheory.LocFrame.positionOne_of_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:46:34.010485+00:00
 -- url     : https://prove2.me/theorems/92c04262-11ce-5a4f-90c9-aeffa8ce70bb

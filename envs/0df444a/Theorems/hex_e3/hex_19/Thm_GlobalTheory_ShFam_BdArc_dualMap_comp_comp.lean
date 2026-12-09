@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_19.Thm_GlobalTheory_ShFam_BdArc_dualMap_comp_comp
 -- name    : GlobalTheory.ShFam.BdArc.dualMap_comp_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:43:16.068339+00:00
 -- url     : https://prove2.me/theorems/e319414f-cc47-5f36-8a35-d62343bc0b31

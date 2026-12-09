@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d3.Thm_GlobalTheory_DStepLev_integ_mul_level
 -- name    : GlobalTheory.DStepLev.integ_mul_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:08:12.572275+00:00
 -- url     : https://prove2.me/theorems/59d36584-f4e8-5459-802b-3ef27ce1d5ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_79.Thm_GlobalTheory_Core_Rk_WeylValue_integral_periodise
 -- name    : GlobalTheory.Core.Rk.WeylValue.integral_periodise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:37:13.68106+00:00
 -- url     : https://prove2.me/theorems/fc7924e2-7d1b-579c-965c-78aed038832b

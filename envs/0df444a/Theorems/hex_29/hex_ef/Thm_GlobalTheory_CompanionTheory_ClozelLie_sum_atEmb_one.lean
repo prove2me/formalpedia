@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ef.Thm_GlobalTheory_CompanionTheory_ClozelLie_sum_atEmb_one
 -- name    : GlobalTheory.CompanionTheory.ClozelLie.sum_atEmb_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:34:27.401273+00:00
 -- url     : https://prove2.me/theorems/29ef1711-0d99-5e78-bae7-1c6e397d1cac

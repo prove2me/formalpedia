@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f8.Thm_GlobalTheory_T_localGeneration_thetaFunctions_twistPlace
 -- name    : GlobalTheory.T.localGeneration_thetaFunctions_twistPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:15:01.977057+00:00
 -- url     : https://prove2.me/theorems/f7f80a7c-25b3-525d-8d24-3f49422189df

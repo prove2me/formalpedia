@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d2.Thm_GlobalTheory_T_coeffField_algClosed_functionField_of_torsionDefined
 -- name    : GlobalTheory.T.coeffField_algClosed_functionField_of_torsionDefined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:50:37.398055+00:00
 -- url     : https://prove2.me/theorems/2ed24172-33a7-539d-a95f-1129db501532

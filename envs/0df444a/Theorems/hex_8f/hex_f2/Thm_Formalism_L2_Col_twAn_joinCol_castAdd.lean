@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f2.Thm_Formalism_L2_Col_twAn_joinCol_castAdd
 -- name    : Formalism.L2.Col.twAn_joinCol_castAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:21:48.423275+00:00
 -- url     : https://prove2.me/theorems/8ff297aa-f061-51ce-974c-2f5d46e40009

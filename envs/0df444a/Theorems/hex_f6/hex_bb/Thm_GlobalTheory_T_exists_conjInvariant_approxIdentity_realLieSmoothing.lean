@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_bb.Thm_GlobalTheory_T_exists_conjInvariant_approxIdentity_realLieSmoothing
 -- name    : GlobalTheory.T.exists_conjInvariant_approxIdentity_realLieSmoothing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:47:25.11639+00:00
 -- url     : https://prove2.me/theorems/f6bb84c2-685d-535d-93b8-49949c37dd48

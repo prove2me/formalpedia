@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c8.Thm_GlobalTheory_SliceTwo_Growth_norm_slice_le
 -- name    : GlobalTheory.SliceTwo.Growth.norm_slice_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:26:59.653355+00:00
 -- url     : https://prove2.me/theorems/aac8b5c7-a4f1-5501-9c88-6c6bcdf83fde

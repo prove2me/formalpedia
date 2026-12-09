@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_97.Thm_GlobalTheory_expandsAt_cancel_local
 -- name    : GlobalTheory.expandsAt_cancel_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:51:18.858348+00:00
 -- url     : https://prove2.me/theorems/67975e9a-b5ac-569b-8d3c-58b158c8208d

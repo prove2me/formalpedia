@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d2.Thm_GlobalTheory_TopFlip_MeasLevel_relIndex_levCol
 -- name    : GlobalTheory.TopFlip.MeasLevel.relIndex_levCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:18:59.257152+00:00
 -- url     : https://prove2.me/theorems/8bd29e50-3011-5928-adf1-3a471f7db600

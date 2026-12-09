@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_45.Thm_GlobalTheory_BigTop_Fun_LeafMMTie_weightX_zero_bounds
 -- name    : GlobalTheory.BigTop.Fun.LeafMMTie.weightX_zero_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:40:35.350476+00:00
 -- url     : https://prove2.me/theorems/d7450403-f5d0-5741-a898-a9444ea0b804

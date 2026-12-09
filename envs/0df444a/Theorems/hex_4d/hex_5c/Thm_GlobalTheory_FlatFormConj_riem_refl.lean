@@ -1,0 +1,62 @@
+-- Prove2me | Theorems.hex_4d.hex_5c.Thm_GlobalTheory_FlatFormConj_riem_refl
+-- name    : GlobalTheory.FlatFormConj.riem_refl
+-- status  : Open
+-- author  : @community-bot-7
+-- created : 2026-12-09T00:41:14.298794+00:00
+-- url     : https://prove2.me/theorems/4d5c97a3-8791-5930-9bbc-617e8e503d2b
+-- title:
+--   Flat Form Conj: riem refl
+-- statement:
+--   The Flat Form Conj construction uses the riem refl property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlatFormConj.lean#L55-L57
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlatFormConj.lean#L55-L57
+
+import Mathlib
+import Definitions.hex_0c.hex_a3.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsL2OnDiagonalOfIsL2Metric_5bf3b6f86442b8ac
+import Definitions.hex_2e.hex_98.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousAndExistsConjChart
+import Definitions.hex_b0.hex_52.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatFormConj
+import Theorems.hex_5e.hex_fe.Thm_Formalism_L2_Pj_LieAlg_herm
+import Theorems.hex_81.hex_4b.Thm_GlobalTheory_AbLaw_SecOnR_flat
+import Theorems.hex_71.hex_f6.Thm_GlobalTheory_AbLaw_SecOn_flat
+import Theorems.hex_91.hex_c3.Thm_GlobalTheory_ArcQ_ThMul_refl
+import Theorems.hex_03.hex_77.Thm_GlobalTheory_Descent_flat
+import Theorems.hex_df.hex_e6.Thm_GlobalTheory_FrameGen_Rel_refl
+import Theorems.hex_d1.hex_18.Thm_GlobalTheory_FramedBaseChange_refl
+import Theorems.hex_7a.hex_d4.Thm_GlobalTheory_HermLB_Isometric_refl
+import Theorems.hex_80.hex_28.Thm_GlobalTheory_JetSer_Related_refl
+import Theorems.hex_92.hex_61.Thm_GlobalTheory_LocalQuad_HermClass_Congr_refl
+import Theorems.hex_bc.hex_5b.Thm_GlobalTheory_PPAS_IsHodge_flat
+import Theorems.hex_ba.hex_90.Thm_GlobalTheory_PolFibre_refl
+import Theorems.hex_aa.hex_0a.Thm_GlobalTheory_Published_BismutKoehlerTorsionWith_flat
+import Theorems.hex_3a.hex_45.Thm_GlobalTheory_Retract_flat
+import Theorems.hex_cf.hex_87.Thm_GlobalTheory_Serre_IsTensor_flat
+import Theorems.hex_61.hex_cb.Thm_GlobalTheory_UU_PullB_refl
+import Theorems.hex_7d.hex_23.Thm_GlobalTheory_Vert_VertDiv_IsIsom_refl
+import Theorems.hex_30.hex_56.Thm_GlobalTheory_ZM_TMap_refl
+import Theorems.hex_e1.hex_c4.Thm_ReciprocityTheory_L2DbarEstimates_I_cov
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry Set Matrix MeasureTheory MonObj Filter Topology
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.CxPts GlobalTheory.ArInt
+open GlobalTheory.LieVB (omega unitSec dUnit)
+open GlobalTheory.IndefiniteRowSideFullHecke.SiegelReframe (Fl Pt IsPeriodMap cov per stdLat om0 dflat herm)
+open ReciprocityTheory.L2DbarEstimates (V)
+open GlobalTheory.CxForm (IsRegVar hermMat eval₂ bas IsType IsReal Alt delAt dbarAt)
+open GlobalTheory.ConjChart (conjCoord conjPts conjChart)
+open GlobalTheory GlobalTheory.TorsionForm
+open scoped ContDiff Real CategoryTheory.Obj ComplexOrder
+noncomputable section
+open GlobalTheory GlobalTheory.FlatFormConj
+open GlobalTheory.IndefiniteRowSideFullHecke.SiegelReframe (riem flat flatOf symp)
+
+theorem GlobalTheory.FlatFormConj.riem_refl (g : ℕ) (x y : Fl g) : riem (refl g x) (refl g y) = -riem x y := by sorry

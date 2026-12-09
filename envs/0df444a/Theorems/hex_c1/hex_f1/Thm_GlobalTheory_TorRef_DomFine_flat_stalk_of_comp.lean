@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_f1.Thm_GlobalTheory_TorRef_DomFine_flat_stalk_of_comp
 -- name    : GlobalTheory.TorRef.DomFine.flat_stalk_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:10:35.745645+00:00
 -- url     : https://prove2.me/theorems/c1f1790a-8bf0-51ce-a0bf-8c20e470d011

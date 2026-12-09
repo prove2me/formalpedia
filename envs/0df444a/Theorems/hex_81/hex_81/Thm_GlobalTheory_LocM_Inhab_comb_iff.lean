@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_81.Thm_GlobalTheory_LocM_Inhab_comb_iff
 -- name    : GlobalTheory.LocM.Inhab.comb_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:08:21.012839+00:00
 -- url     : https://prove2.me/theorems/8181c9a7-98d4-50c3-a949-533305a6d8b6

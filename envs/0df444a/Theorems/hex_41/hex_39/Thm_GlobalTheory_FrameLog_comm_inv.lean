@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_39.Thm_GlobalTheory_FrameLog_comm_inv
 -- name    : GlobalTheory.FrameLog.comm_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:18:11.873132+00:00
 -- url     : https://prove2.me/theorems/4139ec5e-35eb-5240-9f9e-1607a5d8af47

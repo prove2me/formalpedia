@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_1c.Thm_GlobalTheory_TopLevelInv_vac_high_law
 -- name    : GlobalTheory.TopLevelInv.vac_high_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:15:47.562253+00:00
 -- url     : https://prove2.me/theorems/051c8446-ffc8-5ea0-a0ce-177c483f4c60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_8a.Thm_GlobalTheory_T_conjRow_eq_translatedEvaluation_cuspFormMap
 -- name    : GlobalTheory.T.conjRow_eq_translatedEvaluation_cuspFormMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:10:35.293518+00:00
 -- url     : https://prove2.me/theorems/ba8a8c1e-b202-5550-b8a0-abeec9953e5c

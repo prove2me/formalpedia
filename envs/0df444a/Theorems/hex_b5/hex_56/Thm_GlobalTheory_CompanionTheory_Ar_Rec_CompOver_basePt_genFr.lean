@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_56.Thm_GlobalTheory_CompanionTheory_Ar_Rec_CompOver_basePt_genFr
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.CompOver.basePt_genFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:37:45.126006+00:00
 -- url     : https://prove2.me/theorems/b5565bd9-a966-5607-a7f1-9d8631f314ce

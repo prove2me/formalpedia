@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ff.Thm_GlobalTheory_T_lastSeeSaw_combinations_operatorDatum
 -- name    : GlobalTheory.T.lastSeeSaw_combinations_operatorDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:28:03.76052+00:00
 -- url     : https://prove2.me/theorems/eeff0ad3-4820-5f4b-99bd-6520f0885a30

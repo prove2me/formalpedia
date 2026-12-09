@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_28.Thm_GlobalTheory_ThetaTransform_thetaTr_bij
 -- name    : GlobalTheory.ThetaTransform.thetaTr_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:55:43.327425+00:00
 -- url     : https://prove2.me/theorems/7928d59b-fe5d-5baa-92eb-f7387bdd9007

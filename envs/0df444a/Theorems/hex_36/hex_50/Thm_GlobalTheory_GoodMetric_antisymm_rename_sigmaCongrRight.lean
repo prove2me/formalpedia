@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_50.Thm_GlobalTheory_GoodMetric_antisymm_rename_sigmaCongrRight
 -- name    : GlobalTheory.GoodMetric.antisymm_rename_sigmaCongrRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:41:48.505691+00:00
 -- url     : https://prove2.me/theorems/36501781-39ca-5d91-beaa-62e921cdd94b

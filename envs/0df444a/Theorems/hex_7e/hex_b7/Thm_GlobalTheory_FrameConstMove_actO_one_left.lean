@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b7.Thm_GlobalTheory_FrameConstMove_actO_one_left
 -- name    : GlobalTheory.FrameConstMove.actO_one_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:14:25.483337+00:00
 -- url     : https://prove2.me/theorems/7eb787fe-f464-5a4f-8b13-39de9a739854

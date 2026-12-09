@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_75.Thm_GlobalTheory_T_completed_diagonal_coordinate_mem_completion_conj_AA
 -- name    : GlobalTheory.T.completed_diagonal_coordinate_mem_completion_conj_AA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:33:36.809512+00:00
 -- url     : https://prove2.me/theorems/dc7562c9-34a1-5206-a5aa-7f7bef58e9c5

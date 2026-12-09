@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_4c.Thm_GlobalTheory_SeeSaw_TupModel_exists_of_lawsT
 -- name    : GlobalTheory.SeeSaw.TupModel.exists_of_lawsT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:26:56.422646+00:00
 -- url     : https://prove2.me/theorems/734ce567-d15b-580f-98d5-1f23055d6a97

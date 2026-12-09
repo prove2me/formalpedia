@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_58.Thm_P2M_GlobalTheory_RedPt0Pend_intSpan_smul__61a1138b1b4a
 -- name    : P2M_GlobalTheory_RedPt0Pend_intSpan_smul__61a1138b1b4a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:49:07.690684+00:00
 -- url     : https://prove2.me/theorems/a258d177-2f05-59be-9bca-b99276a58664

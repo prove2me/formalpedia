@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_38.Thm_P2M_GlobalTheory_ShortModelTheta_norm_nat_one__bbb9510bf626
 -- name    : P2M_GlobalTheory_ShortModelTheta_norm_nat_one__bbb9510bf626
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:48:22.649371+00:00
 -- url     : https://prove2.me/theorems/6f38d532-f803-5d7f-b98e-9022cf7d5132

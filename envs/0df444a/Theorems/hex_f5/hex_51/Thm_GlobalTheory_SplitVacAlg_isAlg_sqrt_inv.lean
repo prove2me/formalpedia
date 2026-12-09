@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_51.Thm_GlobalTheory_SplitVacAlg_isAlg_sqrt_inv
 -- name    : GlobalTheory.SplitVacAlg.isAlg_sqrt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:21:08.361571+00:00
 -- url     : https://prove2.me/theorems/f5511ab5-cd10-5c75-90cb-cfab8e0248ce

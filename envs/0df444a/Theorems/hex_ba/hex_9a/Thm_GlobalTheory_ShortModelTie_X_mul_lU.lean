@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_9a.Thm_GlobalTheory_ShortModelTie_X_mul_lU
 -- name    : GlobalTheory.ShortModelTie.X_mul_lU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:42:59.035486+00:00
 -- url     : https://prove2.me/theorems/ba9aacd3-20ca-5758-83c3-2e9fdedabebb

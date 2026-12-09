@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_12.Thm_GlobalTheory_FrameLog_par_transvection
 -- name    : GlobalTheory.FrameLog.par_transvection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:15:43.985921+00:00
 -- url     : https://prove2.me/theorems/6212e9d7-2b08-5746-808a-a80a88572922

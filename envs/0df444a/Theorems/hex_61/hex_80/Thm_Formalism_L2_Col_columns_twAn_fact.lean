@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_80.Thm_Formalism_L2_Col_columns_twAn_fact
 -- name    : Formalism.L2.Col.columns_twAn_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:18:38.292968+00:00
 -- url     : https://prove2.me/theorems/61802f78-68f4-5b5a-8377-657a32a78779

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c4.Thm_GlobalTheory_RunJoin_archAt_of_run
 -- name    : GlobalTheory.RunJoin.archAt_of_run
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:49:55.639315+00:00
 -- url     : https://prove2.me/theorems/bdc42dd4-6b20-5b4c-85b4-42a8c740d778

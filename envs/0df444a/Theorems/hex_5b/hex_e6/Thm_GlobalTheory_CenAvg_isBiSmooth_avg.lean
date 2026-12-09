@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e6.Thm_GlobalTheory_CenAvg_isBiSmooth_avg
 -- name    : GlobalTheory.CenAvg.isBiSmooth_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:04:26.874006+00:00
 -- url     : https://prove2.me/theorems/5be6c21b-f811-5e9b-a0dd-6282a9211a46

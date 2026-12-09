@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_87.Thm_GlobalTheory_Core_Deg_AtRecord_m_eq
 -- name    : GlobalTheory.Core.Deg.AtRecord.m_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:17:47.967104+00:00
 -- url     : https://prove2.me/theorems/fa8703b1-6bbe-53f5-aa78-66710b7676aa

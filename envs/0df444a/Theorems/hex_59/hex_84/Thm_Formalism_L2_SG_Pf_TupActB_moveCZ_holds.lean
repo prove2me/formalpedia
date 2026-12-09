@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_84.Thm_Formalism_L2_SG_Pf_TupActB_moveCZ_holds
 -- name    : Formalism.L2.SG.Pf.TupActB.moveCZ_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:26:05.275514+00:00
 -- url     : https://prove2.me/theorems/5984864b-58be-58cc-b0e6-605ba04f94d4

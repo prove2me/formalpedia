@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0c.Thm_GlobalTheory_ClosedDvd_cstHom_apply
 -- name    : GlobalTheory.ClosedDvd.cstHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:46:44.420187+00:00
 -- url     : https://prove2.me/theorems/db0caba1-6d3e-507a-a4ed-4d51b3edd8d2

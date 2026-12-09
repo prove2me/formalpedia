@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_14.Thm_GlobalTheory_ShFam_CoordComp_comb_map
 -- name    : GlobalTheory.ShFam.CoordComp.comb_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:17:09.565989+00:00
 -- url     : https://prove2.me/theorems/8414589f-0362-55c9-b56a-55e8291a4809

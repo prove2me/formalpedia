@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_74.Thm_GlobalTheory_QTw_Inh_repT_mem
 -- name    : GlobalTheory.QTw.Inh.repT_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:44:06.473818+00:00
 -- url     : https://prove2.me/theorems/e174cfd3-0806-59e0-9d34-ce7085182b0a

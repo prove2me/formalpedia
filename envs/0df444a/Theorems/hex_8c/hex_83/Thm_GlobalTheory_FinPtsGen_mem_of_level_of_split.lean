@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_83.Thm_GlobalTheory_FinPtsGen_mem_of_level_of_split
 -- name    : GlobalTheory.FinPtsGen.mem_of_level_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:43:13.93806+00:00
 -- url     : https://prove2.me/theorems/8c8310e3-f5d6-5838-b96d-0be7da84d958

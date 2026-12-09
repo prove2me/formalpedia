@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_55.Thm_GlobalTheory_T_exists_unitaryAdelic_twist_diagonal_at_primes
 -- name    : GlobalTheory.T.exists_unitaryAdelic_twist_diagonal_at_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:09:39.578436+00:00
 -- url     : https://prove2.me/theorems/f655cc45-c9d2-530a-8479-f9d7d40f09a0

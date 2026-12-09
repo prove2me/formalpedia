@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ef.Thm_GlobalTheory_RowLevel_Std_isolate
 -- name    : GlobalTheory.RowLevel.Std.isolate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:45:38.410342+00:00
 -- url     : https://prove2.me/theorems/deef73c9-e478-5166-99eb-5bcc7d221d4f

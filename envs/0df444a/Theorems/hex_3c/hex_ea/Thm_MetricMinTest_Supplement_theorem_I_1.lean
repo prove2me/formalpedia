@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ea.Thm_MetricMinTest_Supplement_theorem_I_1
 -- name    : MetricMinTest.Supplement.theorem_I_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T02:51:05.732837+00:00
 -- url     : https://prove2.me/theorems/3cea399c-b4fd-451d-ac6d-267efa95b6f5

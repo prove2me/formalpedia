@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_45.Thm_GlobalTheory_LevPullModel_intAt_add
 -- name    : GlobalTheory.LevPullModel.intAt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:48:21.961047+00:00
 -- url     : https://prove2.me/theorems/f845a7e5-8f05-5d7d-93c9-c7864aef522e

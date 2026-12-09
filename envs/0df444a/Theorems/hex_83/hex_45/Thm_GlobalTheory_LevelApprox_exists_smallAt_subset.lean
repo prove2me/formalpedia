@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_45.Thm_GlobalTheory_LevelApprox_exists_smallAt_subset
 -- name    : GlobalTheory.LevelApprox.exists_smallAt_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:07:51.98356+00:00
 -- url     : https://prove2.me/theorems/83452aef-247c-5c7e-bbbb-c90bd702183f

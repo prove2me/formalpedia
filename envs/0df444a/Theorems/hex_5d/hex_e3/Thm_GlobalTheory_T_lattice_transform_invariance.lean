@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e3.Thm_GlobalTheory_T_lattice_transform_invariance
 -- name    : GlobalTheory.T.lattice_transform_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:11:54.288859+00:00
 -- url     : https://prove2.me/theorems/5de3a4f4-933a-5983-8376-5db5808928ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_3a.Thm_Formalism_L2_Col_localConstants_psi_depth_one
 -- name    : Formalism.L2.Col.localConstants_psi_depth_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:44:19.508427+00:00
 -- url     : https://prove2.me/theorems/413a0026-ce4a-5160-97f6-fea38b02b2c3

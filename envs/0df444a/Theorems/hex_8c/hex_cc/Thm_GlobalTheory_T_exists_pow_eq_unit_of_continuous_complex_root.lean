@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_cc.Thm_GlobalTheory_T_exists_pow_eq_unit_of_continuous_complex_root
 -- name    : GlobalTheory.T.exists_pow_eq_unit_of_continuous_complex_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:49:37.267125+00:00
 -- url     : https://prove2.me/theorems/8cccd37a-5716-5f89-b455-f43672de1211

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_8c.Thm_GlobalTheory_Core_Mi_exists_sBes_unscaled
 -- name    : GlobalTheory.Core.Mi.exists_sBes_unscaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:00:07.361471+00:00
 -- url     : https://prove2.me/theorems/438c60ad-bd59-533e-b83a-5f7bc4b7c402

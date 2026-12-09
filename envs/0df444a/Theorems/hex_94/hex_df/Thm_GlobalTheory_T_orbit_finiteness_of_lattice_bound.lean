@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_df.Thm_GlobalTheory_T_orbit_finiteness_of_lattice_bound
 -- name    : GlobalTheory.T.orbit_finiteness_of_lattice_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:15:27.316962+00:00
 -- url     : https://prove2.me/theorems/94df829b-8b3b-5433-a49e-8df8505167f5

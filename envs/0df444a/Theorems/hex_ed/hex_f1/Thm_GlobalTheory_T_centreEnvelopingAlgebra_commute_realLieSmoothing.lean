@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f1.Thm_GlobalTheory_T_centreEnvelopingAlgebra_commute_realLieSmoothing
 -- name    : GlobalTheory.T.centreEnvelopingAlgebra_commute_realLieSmoothing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:46:03.103568+00:00
 -- url     : https://prove2.me/theorems/edf1f55e-775d-5ce2-b2ba-da3532836eec

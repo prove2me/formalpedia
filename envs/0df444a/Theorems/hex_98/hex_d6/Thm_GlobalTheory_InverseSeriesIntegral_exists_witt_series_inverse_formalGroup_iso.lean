@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d6.Thm_GlobalTheory_InverseSeriesIntegral_exists_witt_series_inverse_formalGroup_iso
 -- name    : GlobalTheory.InverseSeriesIntegral.exists_witt_series_inverse_formalGroup_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:36:28.336489+00:00
 -- url     : https://prove2.me/theorems/98d6bc46-2420-5b29-9d23-347e8f880c88

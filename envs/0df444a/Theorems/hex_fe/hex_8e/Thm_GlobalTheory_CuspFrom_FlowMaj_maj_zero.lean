@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_8e.Thm_GlobalTheory_CuspFrom_FlowMaj_maj_zero
 -- name    : GlobalTheory.CuspFrom.FlowMaj.maj_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:16:18.373061+00:00
 -- url     : https://prove2.me/theorems/fe8e9c7f-0c69-5dfd-9b23-aaa8bfa29475

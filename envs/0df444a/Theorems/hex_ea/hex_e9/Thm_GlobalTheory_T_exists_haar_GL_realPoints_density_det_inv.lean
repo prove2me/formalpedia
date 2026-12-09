@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e9.Thm_GlobalTheory_T_exists_haar_GL_realPoints_density_det_inv
 -- name    : GlobalTheory.T.exists_haar_GL_realPoints_density_det_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:22:13.951923+00:00
 -- url     : https://prove2.me/theorems/eae98e1c-dfbe-55c4-b691-db6a66bb338b

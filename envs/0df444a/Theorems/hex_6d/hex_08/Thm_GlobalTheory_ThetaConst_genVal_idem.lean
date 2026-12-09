@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_08.Thm_GlobalTheory_ThetaConst_genVal_idem
 -- name    : GlobalTheory.ThetaConst.genVal_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:48:17.956939+00:00
 -- url     : https://prove2.me/theorems/6d08bb0c-c3e4-54b4-8558-368f0b0609aa

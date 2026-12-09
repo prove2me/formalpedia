@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c5.Thm_GlobalTheory_T_constant_term_moderate_growth
 -- name    : GlobalTheory.T.constant_term_moderate_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:29:40.89877+00:00
 -- url     : https://prove2.me/theorems/2fc58de5-08bb-577c-aa1f-fbf3078b6f48

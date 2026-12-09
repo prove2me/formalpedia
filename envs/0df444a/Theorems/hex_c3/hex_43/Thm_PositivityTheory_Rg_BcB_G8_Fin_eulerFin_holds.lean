@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_43.Thm_PositivityTheory_Rg_BcB_G8_Fin_eulerFin_holds
 -- name    : PositivityTheory.Rg.BcB.G8.Fin.eulerFin_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:27:43.743595+00:00
 -- url     : https://prove2.me/theorems/c343f9c1-c08c-5c34-8404-f45e37a4b50d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ed.Thm_Formalism_L2_Col_unipotentExtension_add_sub
 -- name    : Formalism.L2.Col.unipotentExtension_add_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:20:48.969016+00:00
 -- url     : https://prove2.me/theorems/7eed6939-d0d7-503a-bff7-92e7ec529759

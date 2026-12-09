@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a5.Thm_PositivityTheory_PfSWUS_SwMatch_inner_mul_right
 -- name    : PositivityTheory.PfSWUS.SwMatch.inner_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:52:44.628413+00:00
 -- url     : https://prove2.me/theorems/1da50a4e-ffe5-5972-afdd-63b6b1e92863

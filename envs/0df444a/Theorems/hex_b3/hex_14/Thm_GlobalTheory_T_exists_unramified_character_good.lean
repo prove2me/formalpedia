@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_14.Thm_GlobalTheory_T_exists_unramified_character_good
 -- name    : GlobalTheory.T.exists_unramified_character_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:15:11.562336+00:00
 -- url     : https://prove2.me/theorems/b3140729-5eff-50be-809f-18dc8032cc82

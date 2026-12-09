@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_84.Thm_GlobalTheory_Core_Deg_AtRecord_sfac_cast
 -- name    : GlobalTheory.Core.Deg.AtRecord.sfac_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:40:18.204106+00:00
 -- url     : https://prove2.me/theorems/798488ad-5c0a-56d4-bcea-bc61e043912a

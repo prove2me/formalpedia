@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_48.Thm_GlobalTheory_SphEis_UnipCrd_cT_inv_herm
 -- name    : GlobalTheory.SphEis.UnipCrd.cT_inv_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:11:56.079907+00:00
 -- url     : https://prove2.me/theorems/27485656-6829-598f-b233-18096a29c705

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_0c.Thm_GlobalTheory_CompanionTheory_Jp_RhoSplit_exists_rho
 -- name    : GlobalTheory.CompanionTheory.Jp.RhoSplit.exists_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:23:16.096303+00:00
 -- url     : https://prove2.me/theorems/cd0c3905-0596-5240-945f-2419abf7f9cf

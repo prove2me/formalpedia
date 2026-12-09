@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_2c.Thm_PositivityTheory_PfSWUS_SwsLstd_eventually_algebraMap_mem
 -- name    : PositivityTheory.PfSWUS.SwsLstd.eventually_algebraMap_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:54:17.220053+00:00
 -- url     : https://prove2.me/theorems/6e2cb61a-8916-5928-8673-7b75d25d8fe6

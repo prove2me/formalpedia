@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d1.Thm_GlobalTheory_Mem_Col2_RowTie_exists_cls
 -- name    : GlobalTheory.Mem.Col2.RowTie.exists_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:01:45.893708+00:00
 -- url     : https://prove2.me/theorems/4cd14a63-6d0b-5297-baa2-5cc483ea03af

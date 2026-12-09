@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d2.Thm_GlobalTheory_Mem_Col2_TopCh_frDiv_mem_GLint
 -- name    : GlobalTheory.Mem.Col2.TopCh.frDiv_mem_GLint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:40:35.477316+00:00
 -- url     : https://prove2.me/theorems/5fd28347-2671-551e-92e5-8353e3c6f367

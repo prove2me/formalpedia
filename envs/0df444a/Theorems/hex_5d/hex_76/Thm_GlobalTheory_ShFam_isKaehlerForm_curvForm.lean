@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_76.Thm_GlobalTheory_ShFam_isKaehlerForm_curvForm
 -- name    : GlobalTheory.ShFam.isKaehlerForm_curvForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:49:37.081393+00:00
 -- url     : https://prove2.me/theorems/5d76ae07-1b11-5e4d-9f2e-ee3bfc0410b5

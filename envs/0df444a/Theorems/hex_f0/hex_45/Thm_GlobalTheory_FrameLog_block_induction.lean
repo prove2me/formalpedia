@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_45.Thm_GlobalTheory_FrameLog_block_induction
 -- name    : GlobalTheory.FrameLog.block_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:35:06.869342+00:00
 -- url     : https://prove2.me/theorems/f04554a8-ff81-5f32-835b-088a07c19774

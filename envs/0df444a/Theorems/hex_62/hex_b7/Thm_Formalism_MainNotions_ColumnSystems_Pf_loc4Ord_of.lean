@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b7.Thm_Formalism_MainNotions_ColumnSystems_Pf_loc4Ord_of
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.loc4Ord_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:45:10.387088+00:00
 -- url     : https://prove2.me/theorems/62b725e5-3809-5a88-af7a-daf2a28e0396

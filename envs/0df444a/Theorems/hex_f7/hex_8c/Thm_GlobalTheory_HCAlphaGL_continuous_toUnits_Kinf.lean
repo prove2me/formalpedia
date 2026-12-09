@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_8c.Thm_GlobalTheory_HCAlphaGL_continuous_toUnits_Kinf
 -- name    : GlobalTheory.HCAlphaGL.continuous_toUnits_Kinf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:40:39.808414+00:00
 -- url     : https://prove2.me/theorems/f78c50d3-bfdc-578b-8df1-4668c3617dcc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_08.Thm_GlobalTheory_CuspFieldChange_cusp_unfBC_eq_span
 -- name    : GlobalTheory.CuspFieldChange.cusp_unfBC_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:12:40.318577+00:00
 -- url     : https://prove2.me/theorems/ed08ccb5-7c4e-56ce-a1cd-7ce50266a68f

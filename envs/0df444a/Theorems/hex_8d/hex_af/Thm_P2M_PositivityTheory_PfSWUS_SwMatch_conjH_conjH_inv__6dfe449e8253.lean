@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_af.Thm_P2M_PositivityTheory_PfSWUS_SwMatch_conjH_conjH_inv__6dfe449e8253
 -- name    : P2M_PositivityTheory_PfSWUS_SwMatch_conjH_conjH_inv__6dfe449e8253
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:53:42.383709+00:00
 -- url     : https://prove2.me/theorems/8daf0efc-a7f0-5b85-88a9-13374ba8bea1

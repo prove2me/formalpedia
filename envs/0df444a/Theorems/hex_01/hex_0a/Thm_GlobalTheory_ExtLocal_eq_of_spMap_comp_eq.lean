@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_0a.Thm_GlobalTheory_ExtLocal_eq_of_spMap_comp_eq
 -- name    : GlobalTheory.ExtLocal.eq_of_spMap_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:08:34.739342+00:00
 -- url     : https://prove2.me/theorems/010a062c-46a4-5eb3-b06d-5837636f9d6f

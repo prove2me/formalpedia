@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a7.Thm_GlobalTheory_HeckeSplitBase_heckeChar_eq_one_of_split
 -- name    : GlobalTheory.HeckeSplitBase.heckeChar_eq_one_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:40:53.951418+00:00
 -- url     : https://prove2.me/theorems/a2a7ca65-a828-5f0c-8237-2fca2ec48d3b

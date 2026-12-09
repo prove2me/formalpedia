@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e1.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_conj_mem_nilpotent_cone
 -- name    : PositivityTheory.RgUd.T.Nil.Four.Phi2.conj_mem_nilpotent_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:45:11.726189+00:00
 -- url     : https://prove2.me/theorems/08e1da3d-29f6-58eb-9f91-35460d52c749

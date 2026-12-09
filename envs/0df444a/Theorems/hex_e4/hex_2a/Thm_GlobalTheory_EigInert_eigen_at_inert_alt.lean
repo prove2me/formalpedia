@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_2a.Thm_GlobalTheory_EigInert_eigen_at_inert_alt
 -- name    : GlobalTheory.EigInert.eigen_at_inert_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:27:17.433492+00:00
 -- url     : https://prove2.me/theorems/e42a8388-ba6e-5a41-8bba-aa2bb38742be

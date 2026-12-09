@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_86.Thm_GlobalTheory_Mem_R3_MetBase_majAt_self_eq
 -- name    : GlobalTheory.Mem.R3.MetBase.majAt_self_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:37:20.812977+00:00
 -- url     : https://prove2.me/theorems/cd863545-f9ff-5e77-b529-bebfd35a9314

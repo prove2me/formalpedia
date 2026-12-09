@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_67.Thm_GlobalTheory_UnipKill_cc_intCast
 -- name    : GlobalTheory.UnipKill.cc_intCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:51:42.278729+00:00
 -- url     : https://prove2.me/theorems/aa67d781-d1b8-5eea-a312-954b20d47ea0

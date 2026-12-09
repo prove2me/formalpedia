@@ -55426,20 +55426,20 @@
 {"parent": "GlobalTheory.PlaneWitt.det_ne_zero_of_hasSig", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaneWitt.det_ne_zero_of_hasSig", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k3020", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsInertTop", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsThetaFunOOfIsVacO", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ModulusUnramifiedCharDetHeckeDoubleCosetSplit", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasInfExpMulOfIsOpenKer", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_SplitLinearModelNorm", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitEmbeddingValuedEqIntValuationInteger", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsRatConstMul", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsThetaFunOOfThetaAt", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Formalism_LocalToGlobal_IndefiniteReal_TopMult", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PtYAndItYOfPair", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_AbsCharNotUnitary", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RelIndexMatrixLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesThird", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsInertTop", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsThetaFunOOfIsVacO", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ModulusUnramifiedCharDetHeckeDoubleCosetSplit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasInfExpMulOfIsOpenKer", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_SplitLinearModelNorm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitEmbeddingValuedEqIntValuationInteger", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsRatConstMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsThetaFunOOfThetaAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Formalism_LocalToGlobal_IndefiniteReal_TopMult", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PtYAndItYOfPair", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_AbsCharNotUnitary", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RelIndexMatrixLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdeleModulus.absFin_idemSum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesThird", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k4809", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k4572", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RSUnram.torus_element_eq_torus_power_mul_compact", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnramifiedRankinSelbergLocalFactor", "via": ["solution", "statement"]}

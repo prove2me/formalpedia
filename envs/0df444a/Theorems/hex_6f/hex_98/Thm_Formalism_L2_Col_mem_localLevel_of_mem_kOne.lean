@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_98.Thm_Formalism_L2_Col_mem_localLevel_of_mem_kOne
 -- name    : Formalism.L2.Col.mem_localLevel_of_mem_kOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:18:04.751953+00:00
 -- url     : https://prove2.me/theorems/6f98f3b0-e700-5b06-8721-bede5fa7da3a

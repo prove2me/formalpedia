@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_7d.Thm_GlobalTheory_SncComponents_fromSpecStalk_mem_zeroLocus_iff
 -- name    : GlobalTheory.SncComponents.fromSpecStalk_mem_zeroLocus_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:22:27.226837+00:00
 -- url     : https://prove2.me/theorems/257de562-cd36-54b4-b891-bb9afea48211

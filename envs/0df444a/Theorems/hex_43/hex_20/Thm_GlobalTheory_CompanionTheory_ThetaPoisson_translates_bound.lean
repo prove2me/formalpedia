@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_20.Thm_GlobalTheory_CompanionTheory_ThetaPoisson_translates_bound
 -- name    : GlobalTheory.CompanionTheory.ThetaPoisson.translates_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:07:13.745289+00:00
 -- url     : https://prove2.me/theorems/432035b3-6d36-5cbd-985e-1f297f7d293d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_5f.Thm_GlobalTheory_CompanionTheory_PeterssonSkew_integral_deriv_eq_zero
 -- name    : GlobalTheory.CompanionTheory.PeterssonSkew.integral_deriv_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:33:02.752184+00:00
 -- url     : https://prove2.me/theorems/715ff8da-de92-5c28-b4e2-104e896da3af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a7.Thm_GlobalTheory_CompanionTheory_ShearGrowth_one_le_rr
 -- name    : GlobalTheory.CompanionTheory.ShearGrowth.one_le_rr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:17:53.9091+00:00
 -- url     : https://prove2.me/theorems/03a7a610-f8fe-5504-8d42-63c64627b2e2

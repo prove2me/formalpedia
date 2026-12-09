@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_77.Thm_GlobalTheory_LieMetExist_pairFn_eq
 -- name    : GlobalTheory.LieMetExist.pairFn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:13:58.392487+00:00
 -- url     : https://prove2.me/theorems/6777fbaa-8344-520c-9334-bfec0a708684

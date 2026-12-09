@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b5.Thm_GlobalTheory_ConeRearr_smul_incV_inj
 -- name    : GlobalTheory.ConeRearr.smul_incV_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:35:28.04737+00:00
 -- url     : https://prove2.me/theorems/f9b5fe90-c0f3-54d7-9f37-173ca0888d40

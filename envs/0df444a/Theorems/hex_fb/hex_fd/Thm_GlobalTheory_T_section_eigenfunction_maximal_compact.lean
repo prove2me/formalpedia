@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fd.Thm_GlobalTheory_T_section_eigenfunction_maximal_compact
 -- name    : GlobalTheory.T.section_eigenfunction_maximal_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:00:46.526277+00:00
 -- url     : https://prove2.me/theorems/fbfd3b3d-cf85-5cfd-a76c-f737f7552e41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_4c.Thm_GlobalTheory_ZeroOrInv_symplO_zero_left
 -- name    : GlobalTheory.ZeroOrInv.symplO_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:09:51.89304+00:00
 -- url     : https://prove2.me/theorems/884cf13c-9e67-5373-b07e-f00544525bb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fe.Thm_GlobalTheory_ShFam_KeyRel_evR_sameLie
 -- name    : GlobalTheory.ShFam.KeyRel.evR_sameLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:18:57.375744+00:00
 -- url     : https://prove2.me/theorems/11fe53ce-ee92-51f7-af7d-d884aa77ab93

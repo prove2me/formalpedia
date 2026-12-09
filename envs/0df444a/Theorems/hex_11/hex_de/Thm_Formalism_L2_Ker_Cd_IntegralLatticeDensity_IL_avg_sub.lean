@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_de.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_avg_sub
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IL.avg_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:05:27.16849+00:00
 -- url     : https://prove2.me/theorems/11deb743-9c39-5133-ac6d-ac75862ae3a2

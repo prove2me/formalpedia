@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_7b.Thm_GlobalTheory_FinPl_MovesSplit_mem_latV_iff_parts
 -- name    : GlobalTheory.FinPl.MovesSplit.mem_latV_iff_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:38:00.299671+00:00
 -- url     : https://prove2.me/theorems/a57b9e0c-6aad-58f5-b4a0-b2a8a0993d35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ea.Thm_GlobalTheory_MiTop_PairingL2_inner_join
 -- name    : GlobalTheory.MiTop.PairingL2.inner_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:48:34.554971+00:00
 -- url     : https://prove2.me/theorems/a9ea8977-5e60-5063-8fb4-850a30379c2b

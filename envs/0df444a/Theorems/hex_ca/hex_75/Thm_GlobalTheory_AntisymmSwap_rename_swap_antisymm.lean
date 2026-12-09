@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_75.Thm_GlobalTheory_AntisymmSwap_rename_swap_antisymm
 -- name    : GlobalTheory.AntisymmSwap.rename_swap_antisymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:38:56.06628+00:00
 -- url     : https://prove2.me/theorems/ca75efb2-8deb-5c16-be1b-24f9f7fbf607

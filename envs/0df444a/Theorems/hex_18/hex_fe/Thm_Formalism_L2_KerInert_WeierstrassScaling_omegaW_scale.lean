@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_fe.Thm_Formalism_L2_KerInert_WeierstrassScaling_omegaW_scale
 -- name    : Formalism.L2.KerInert.WeierstrassScaling.omegaW_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:46:28.247887+00:00
 -- url     : https://prove2.me/theorems/18fe4ec6-37fa-50c5-8ed6-71893def68ac

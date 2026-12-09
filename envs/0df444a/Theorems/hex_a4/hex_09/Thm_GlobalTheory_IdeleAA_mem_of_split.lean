@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_09.Thm_GlobalTheory_IdeleAA_mem_of_split
 -- name    : GlobalTheory.IdeleAA.mem_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:04:51.482329+00:00
 -- url     : https://prove2.me/theorems/a4095935-93a8-5457-b147-3a996ae9e84f

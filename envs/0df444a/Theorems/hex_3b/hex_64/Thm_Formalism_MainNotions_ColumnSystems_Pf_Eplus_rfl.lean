@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_64.Thm_Formalism_MainNotions_ColumnSystems_Pf_Eplus_rfl
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.Eplus_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:46:01.792423+00:00
 -- url     : https://prove2.me/theorems/3b646c38-929f-548d-929b-f02acaaf5492

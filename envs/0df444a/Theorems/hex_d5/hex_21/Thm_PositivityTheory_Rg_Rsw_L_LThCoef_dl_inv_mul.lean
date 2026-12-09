@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_21.Thm_PositivityTheory_Rg_Rsw_L_LThCoef_dl_inv_mul
 -- name    : PositivityTheory.Rg.Rsw.L.LThCoef.dl_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:17:35.300941+00:00
 -- url     : https://prove2.me/theorems/d5211331-ff18-500e-86c8-f617edbf7d33

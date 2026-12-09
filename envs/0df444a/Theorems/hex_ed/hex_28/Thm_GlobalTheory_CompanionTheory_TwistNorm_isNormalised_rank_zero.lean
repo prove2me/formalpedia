@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_28.Thm_GlobalTheory_CompanionTheory_TwistNorm_isNormalised_rank_zero
 -- name    : GlobalTheory.CompanionTheory.TwistNorm.isNormalised_rank_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:15:13.366517+00:00
 -- url     : https://prove2.me/theorems/ed2829e8-bad3-5203-979d-e58ff8f6ae43

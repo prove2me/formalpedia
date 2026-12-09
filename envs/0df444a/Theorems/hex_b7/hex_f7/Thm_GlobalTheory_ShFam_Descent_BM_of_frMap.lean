@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f7.Thm_GlobalTheory_ShFam_Descent_BM_of_frMap
 -- name    : GlobalTheory.ShFam.Descent.BM.of_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:49:49.290704+00:00
 -- url     : https://prove2.me/theorems/b7f72781-e56a-5d8c-86af-bca9f326846c

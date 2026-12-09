@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_5b.Thm_Formalism_MainNotions_TestSideWords_eeN_spec
 -- name    : Formalism.MainNotions.TestSideWords.eeN_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:16:09.438685+00:00
 -- url     : https://prove2.me/theorems/205bfc12-a2fa-5d16-8f42-16ad4c1d53e8

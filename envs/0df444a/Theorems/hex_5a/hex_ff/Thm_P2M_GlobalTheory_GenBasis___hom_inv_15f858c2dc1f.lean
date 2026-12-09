@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ff.Thm_P2M_GlobalTheory_GenBasis___hom_inv_15f858c2dc1f
 -- name    : P2M_GlobalTheory_GenBasis___hom_inv_15f858c2dc1f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:44:14.60841+00:00
 -- url     : https://prove2.me/theorems/5affe7a5-0674-5cc1-9625-44a515b6bd22

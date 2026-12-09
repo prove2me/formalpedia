@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_5d.Thm_Formalism_L2_Col_twAn_qpow_int
 -- name    : Formalism.L2.Col.twAn_qpow_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:14:56.630069+00:00
 -- url     : https://prove2.me/theorems/8c5dcf2b-0783-53c8-a5c9-0aa06a822a59

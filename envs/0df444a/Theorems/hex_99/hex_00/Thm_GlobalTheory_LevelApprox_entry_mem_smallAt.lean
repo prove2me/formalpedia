@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_00.Thm_GlobalTheory_LevelApprox_entry_mem_smallAt
 -- name    : GlobalTheory.LevelApprox.entry_mem_smallAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:07:38.388899+00:00
 -- url     : https://prove2.me/theorems/9900ba32-c4c3-54cb-a29d-e1ae649ea506

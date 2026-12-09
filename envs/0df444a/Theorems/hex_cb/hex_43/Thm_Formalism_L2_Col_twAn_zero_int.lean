@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_43.Thm_Formalism_L2_Col_twAn_zero_int
 -- name    : Formalism.L2.Col.twAn_zero_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:18:36.365685+00:00
 -- url     : https://prove2.me/theorems/cb439291-7896-58e2-a936-fe9f986b016d

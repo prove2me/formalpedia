@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e8.Thm_Formalism_MainNotions_TestSideWords_jointE_selfadj
 -- name    : Formalism.MainNotions.TestSideWords.jointE_selfadj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:09:06.878213+00:00
 -- url     : https://prove2.me/theorems/03e8b4bc-f722-5e30-81b2-f9a7b1093fd7

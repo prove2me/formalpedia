@@ -82050,7 +82050,7 @@
 {"parent": "GlobalTheory.Chain.exists_std_isVacVec", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Chain.exists_std_isVacVec", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__WeilRepresentationUnitaryPair_ea616377c41c0a47", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Chain.exists_std_isVacVec", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsCharFamIsVacVec", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_integral_auxiliary_cuspForms_supBound", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_integral_auxiliary_cuspForms_supBound", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_integral_auxiliary_cuspForms_supBound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsIntegralAuxiliaryCuspFormsSupBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_integral_auxiliary_cuspForms_supBound", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_SWEqSOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_integral_auxiliary_cuspForms_supBound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_NoCommonZeroSt", "via": ["solution", "statement"]}
@@ -82059,7 +82059,7 @@
 {"parent": "GlobalTheory.T.exists_integral_auxiliary_cuspForms_supBound", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_GamAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_integral_auxiliary_cuspForms_supBound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_LatOfLamSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_integral_auxiliary_cuspForms_supBound", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_TheoremZeroOfReducedInputs", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_integral_auxiliary_cuspForms_supBound", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_integral_auxiliary_cuspForms_supBound", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_integral_auxiliary_cuspForms_supBound", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_integral_auxiliary_cuspForms_supBound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_SupBoundPageRows", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEnd.Cusp.decomp", "child": "Development_WeilBound_ThetaLifts_EigenvalueEndgame_CuspidalAverages_ZariskiLocallyAffineLine", "via": ["solution", "statement"]}
@@ -84852,7 +84852,7 @@
 {"parent": "GlobalTheory.T.isFixedBasisReductionMap_conj", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GoodAtOfFixRed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isFixedBasisReductionMap_conj", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFixedBasisReductionMapConj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isFixedBasisReductionMap_conj", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFixedBasisReductionMapConjStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.runScalars_nonzero_bounded_supBound", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
+{"parent": "GlobalTheory.T.runScalars_nonzero_bounded_supBound", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runScalars_nonzero_bounded_supBound", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_SWEqSOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runScalars_nonzero_bounded_supBound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_NoCommonZeroSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runScalars_nonzero_bounded_supBound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_RunScalarsNonzeroBoundedSupBoundStatement", "via": ["solution", "statement"]}
@@ -84861,7 +84861,7 @@
 {"parent": "GlobalTheory.T.runScalars_nonzero_bounded_supBound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_LatOfLamSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runScalars_nonzero_bounded_supBound", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_TheoremZeroOfReducedInputs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runScalars_nonzero_bounded_supBound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_RunScalarsNonzeroBoundedSupBound", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.runScalars_nonzero_bounded_supBound", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
+{"parent": "GlobalTheory.T.runScalars_nonzero_bounded_supBound", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runScalars_nonzero_bounded_supBound", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runScalars_nonzero_bounded_supBound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_SupBoundPageRows", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TopSpan.avg_level", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["solution", "statement"]}

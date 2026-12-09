@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_35.Thm_GlobalTheory_KeyFourth_kch_eq_one_of_wchar
 -- name    : GlobalTheory.KeyFourth.kch_eq_one_of_wchar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:40:14.153569+00:00
 -- url     : https://prove2.me/theorems/2835d29d-27ac-5b95-9100-cebf09fb0e86

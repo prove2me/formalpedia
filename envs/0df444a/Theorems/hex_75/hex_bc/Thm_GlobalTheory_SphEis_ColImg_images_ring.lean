@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_bc.Thm_GlobalTheory_SphEis_ColImg_images_ring
 -- name    : GlobalTheory.SphEis.ColImg.images_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:04:59.982978+00:00
 -- url     : https://prove2.me/theorems/75bcddde-c512-5c7a-a9b4-b767f6cfd896

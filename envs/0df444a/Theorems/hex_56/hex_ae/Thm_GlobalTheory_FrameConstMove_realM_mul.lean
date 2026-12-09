@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ae.Thm_GlobalTheory_FrameConstMove_realM_mul
 -- name    : GlobalTheory.FrameConstMove.realM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:20:32.947097+00:00
 -- url     : https://prove2.me/theorems/56ae4075-7ff0-5704-87a5-debb1604a69e

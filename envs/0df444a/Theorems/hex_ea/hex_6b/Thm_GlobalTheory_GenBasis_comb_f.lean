@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_6b.Thm_GlobalTheory_GenBasis_comb_f
 -- name    : GlobalTheory.GenBasis.comb_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:46:34.308627+00:00
 -- url     : https://prove2.me/theorems/ea6b8c4a-7d55-5160-97ca-136ef72b2fee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0d.Thm_GlobalTheory_LocM_Inhab_sameFlag_refl
 -- name    : GlobalTheory.LocM.Inhab.sameFlag_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:13:02.668063+00:00
 -- url     : https://prove2.me/theorems/700d1be2-713c-5e37-9a33-5ab4dfabf786

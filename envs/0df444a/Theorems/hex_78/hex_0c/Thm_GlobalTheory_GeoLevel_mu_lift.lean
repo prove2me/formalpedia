@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_0c.Thm_GlobalTheory_GeoLevel_mu_lift
 -- name    : GlobalTheory.GeoLevel.mu_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:44:36.569706+00:00
 -- url     : https://prove2.me/theorems/780c8877-30ba-5b9c-9ae4-e8cf93e665ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c7.Thm_GlobalTheory_HaarR_LeftFJ_map_fibFJ
 -- name    : GlobalTheory.HaarR.LeftFJ.map_fibFJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:02:32.481579+00:00
 -- url     : https://prove2.me/theorems/4ec7d891-3b65-51ce-9dec-96fda416a41c

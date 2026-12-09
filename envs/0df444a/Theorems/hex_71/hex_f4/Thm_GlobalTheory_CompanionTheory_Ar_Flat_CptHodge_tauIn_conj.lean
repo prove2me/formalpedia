@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f4.Thm_GlobalTheory_CompanionTheory_Ar_Flat_CptHodge_tauIn_conj
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.CptHodge.tauIn_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:14:19.781795+00:00
 -- url     : https://prove2.me/theorems/71f4a339-7a38-544b-9f34-c9dffd5e4513

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_08.Thm_GlobalTheory_LevPullModel_lift_mk
 -- name    : GlobalTheory.LevPullModel.lift_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:17:40.155772+00:00
 -- url     : https://prove2.me/theorems/b308d516-1f67-5a0f-8039-d69ee33cb8b4

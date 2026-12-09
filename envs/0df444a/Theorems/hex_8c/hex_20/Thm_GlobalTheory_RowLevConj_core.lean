@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_20.Thm_GlobalTheory_RowLevConj_core
 -- name    : GlobalTheory.RowLevConj.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:53:53.147479+00:00
 -- url     : https://prove2.me/theorems/8c2070e9-b44c-512b-8437-320c3315e41f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6a.Thm_Formalism_L2_Col_tud_isOver_conj
 -- name    : Formalism.L2.Col.tud_isOver_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:11:07.088342+00:00
 -- url     : https://prove2.me/theorems/886a049c-1040-50d8-bf6f-a62e621fd175

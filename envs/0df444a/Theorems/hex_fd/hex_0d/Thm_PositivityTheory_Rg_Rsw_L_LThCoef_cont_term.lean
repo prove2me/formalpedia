@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_0d.Thm_PositivityTheory_Rg_Rsw_L_LThCoef_cont_term
 -- name    : PositivityTheory.Rg.Rsw.L.LThCoef.cont_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:18:07.313036+00:00
 -- url     : https://prove2.me/theorems/fd0def09-df6d-5b22-a5ea-1fb76e5ee7a7

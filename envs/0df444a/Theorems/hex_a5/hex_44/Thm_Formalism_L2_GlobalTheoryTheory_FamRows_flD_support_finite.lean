@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_44.Thm_Formalism_L2_GlobalTheoryTheory_FamRows_flD_support_finite
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRows.flD_support_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:18:03.492945+00:00
 -- url     : https://prove2.me/theorems/a54466d7-4825-574b-8431-dd8e6aa0ffa3

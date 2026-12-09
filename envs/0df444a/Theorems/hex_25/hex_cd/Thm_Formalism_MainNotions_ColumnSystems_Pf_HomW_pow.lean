@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_cd.Thm_Formalism_MainNotions_ColumnSystems_Pf_HomW_pow
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.HomW.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:18:43.852609+00:00
 -- url     : https://prove2.me/theorems/25cddb37-73d9-514c-9c04-4b06a72aa877

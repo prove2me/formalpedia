@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_46.Thm_GlobalTheory_T_mixedCoordinate_support_integral_at_level
 -- name    : GlobalTheory.T.mixedCoordinate_support_integral_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:49:37.823109+00:00
 -- url     : https://prove2.me/theorems/894643b2-1bb6-543f-a07e-b50cb345e65a

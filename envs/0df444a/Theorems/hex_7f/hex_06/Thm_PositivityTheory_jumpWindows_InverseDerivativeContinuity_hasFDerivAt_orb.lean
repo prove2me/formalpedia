@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_06.Thm_PositivityTheory_jumpWindows_InverseDerivativeContinuity_hasFDerivAt_orb
 -- name    : PositivityTheory.jumpWindows.InverseDerivativeContinuity.hasFDerivAt_orb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:14:07.542611+00:00
 -- url     : https://prove2.me/theorems/7f065c4c-329a-5505-bf1a-50dee3621863

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b6.Thm_GlobalTheory_DistRel_thURel_of_exportTie
 -- name    : GlobalTheory.DistRel.thURel_of_exportTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:36:04.471959+00:00
 -- url     : https://prove2.me/theorems/e5b68f6e-3d8c-55f6-8a8d-99b6f7f58719

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_13.Thm_GlobalTheory_CompanionTheory_ThTw_pr_neg_left
 -- name    : GlobalTheory.CompanionTheory.ThTw.pr_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:48:32.317785+00:00
 -- url     : https://prove2.me/theorems/0513ae22-f470-5c64-be4a-768ab296ba36

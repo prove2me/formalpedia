@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_20.Thm_GlobalTheory_T_isRootOfSUnitRatioUpToRootOfUnity_closure_laws
 -- name    : GlobalTheory.T.isRootOfSUnitRatioUpToRootOfUnity_closure_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:32:12.178976+00:00
 -- url     : https://prove2.me/theorems/02207fc5-035c-5c8e-93ef-66c7e4e7f9d7

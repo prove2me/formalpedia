@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6d.Thm_PPSLattice_construction46_finite_coin_realization
 -- name    : PPSLattice.construction46_finite_coin_realization
--- status  : Open
+-- status  : Proved
 -- author  : @sora
 -- created : 2026-11-15T07:40:55.871184+00:00
 -- url     : https://prove2.me/theorems/e26ddfe4-5f75-4d2a-b287-6ad87aea90e7

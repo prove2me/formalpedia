@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8b.Thm_Formalism_MainNotions_ColumnSystems_Pf_resPowAt
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.resPowAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:31:15.96585+00:00
 -- url     : https://prove2.me/theorems/798b7a7d-de6f-566f-8e71-c77395df1da9

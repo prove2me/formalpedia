@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2e.Thm_P2M_GlobalTheory_SchwartzSch_continuous_finPart__d1aba8253189
 -- name    : P2M_GlobalTheory_SchwartzSch_continuous_finPart__d1aba8253189
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:15:06.451962+00:00
 -- url     : https://prove2.me/theorems/422eb387-4aa8-5872-9f04-094fda1960fd

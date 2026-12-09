@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_fb.Thm_GlobalTheory_T_weilRepresentation_determines_charUnramified_splitPlace
 -- name    : GlobalTheory.T.weilRepresentation_determines_charUnramified_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:32:31.951671+00:00
 -- url     : https://prove2.me/theorems/10fb77e3-7de7-54d0-9d1d-bac5bcf0fd4f

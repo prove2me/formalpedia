@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_7b.Thm_Formalism_L2_KerInert_scale_lattice_bound
 -- name    : Formalism.L2.KerInert.scale_lattice_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:09:14.212999+00:00
 -- url     : https://prove2.me/theorems/a47b3f9e-6937-5b73-8b5f-94f7ec04e28b

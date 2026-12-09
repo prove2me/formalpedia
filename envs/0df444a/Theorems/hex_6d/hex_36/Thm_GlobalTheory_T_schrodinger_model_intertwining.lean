@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_36.Thm_GlobalTheory_T_schrodinger_model_intertwining
 -- name    : GlobalTheory.T.schrodinger_model_intertwining
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:51:37.517487+00:00
 -- url     : https://prove2.me/theorems/6d369a09-ab05-5675-8731-13dc683c8d7b

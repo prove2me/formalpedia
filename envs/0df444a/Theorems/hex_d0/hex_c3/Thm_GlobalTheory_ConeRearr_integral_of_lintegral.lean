@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c3.Thm_GlobalTheory_ConeRearr_integral_of_lintegral
 -- name    : GlobalTheory.ConeRearr.integral_of_lintegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:19:12.616856+00:00
 -- url     : https://prove2.me/theorems/d0c329c4-f2bb-5a90-9cd5-68ee4a45f0f9

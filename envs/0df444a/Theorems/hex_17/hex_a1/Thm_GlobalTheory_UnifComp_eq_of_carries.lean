@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a1.Thm_GlobalTheory_UnifComp_eq_of_carries
 -- name    : GlobalTheory.UnifComp.eq_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:49:38.273743+00:00
 -- url     : https://prove2.me/theorems/17a17634-ef75-5ae0-b2c0-0f7e7d58b5d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_00.Thm_GlobalTheory_CompanionTheory_MM_NuFin_map_neg_matrix
 -- name    : GlobalTheory.CompanionTheory.MM.NuFin.map_neg_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:34:48.083862+00:00
 -- url     : https://prove2.me/theorems/d70009d4-74f2-5c45-a489-d173882ddbbd

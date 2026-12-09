@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_61.Thm_GlobalTheory_SchwartzSch_sch_level
 -- name    : GlobalTheory.SchwartzSch.sch_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:45:43.055793+00:00
 -- url     : https://prove2.me/theorems/1d61af99-d4e2-56f0-9881-1ab839b62888

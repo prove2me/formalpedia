@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_bc.Thm_GlobalTheory_UnipKill_rk1_smul_left
 -- name    : GlobalTheory.UnipKill.rk1_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:55:15.924626+00:00
 -- url     : https://prove2.me/theorems/51bcef2b-4c66-5cb1-809e-47397bc14a41

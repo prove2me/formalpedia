@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_84.Thm_GlobalTheory_LocSW_law_of_mem_secFin
 -- name    : GlobalTheory.LocSW.law_of_mem_secFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:10:12.00573+00:00
 -- url     : https://prove2.me/theorems/4884d153-d300-59f5-bae0-a56df7956236

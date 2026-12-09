@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d0.Thm_GlobalTheory_UnipKill_transvMat_eq
 -- name    : GlobalTheory.UnipKill.transvMat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:16:46.843231+00:00
 -- url     : https://prove2.me/theorems/b6d04d59-d8f6-5f87-ae4a-e75584e67906

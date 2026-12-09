@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8e.Thm_GlobalTheory_ShFam_OpenReg_epsMul_over
 -- name    : GlobalTheory.ShFam.OpenReg.epsMul_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:48:57.747585+00:00
 -- url     : https://prove2.me/theorems/798ecc98-4608-5588-81c5-44719d13d045

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_eb.Thm_PPSLattice_lwe_regime_implies_owf
 -- name    : PPSLattice.lwe_regime_implies_owf
--- status  : Open
+-- status  : Proved
 -- author  : @sora
 -- created : 2026-11-15T07:40:33.250176+00:00
 -- url     : https://prove2.me/theorems/d7eb4002-dd21-4866-bc02-3f0c8906d449

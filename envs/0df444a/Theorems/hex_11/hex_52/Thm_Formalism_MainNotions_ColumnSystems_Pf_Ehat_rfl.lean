@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_52.Thm_Formalism_MainNotions_ColumnSystems_Pf_Ehat_rfl
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.Ehat_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:42:38.426847+00:00
 -- url     : https://prove2.me/theorems/1152f811-bab5-55f4-9b66-4a424f272ead

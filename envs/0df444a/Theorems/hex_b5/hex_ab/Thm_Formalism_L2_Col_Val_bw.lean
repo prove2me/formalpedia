@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ab.Thm_Formalism_L2_Col_Val_bw
 -- name    : Formalism.L2.Col.Val.bw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:43:23.244264+00:00
 -- url     : https://prove2.me/theorems/b5ab700c-2c45-54a3-8d5b-32c6cd604987

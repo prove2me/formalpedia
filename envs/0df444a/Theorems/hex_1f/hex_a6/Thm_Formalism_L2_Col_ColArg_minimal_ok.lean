@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a6.Thm_Formalism_L2_Col_ColArg_minimal_ok
 -- name    : Formalism.L2.Col.ColArg.minimal_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:27:37.066482+00:00
 -- url     : https://prove2.me/theorems/1fa6bb8b-c3fe-5d97-b72b-618948b6833e

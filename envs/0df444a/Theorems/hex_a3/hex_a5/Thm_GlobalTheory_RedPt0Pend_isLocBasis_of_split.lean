@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a5.Thm_GlobalTheory_RedPt0Pend_isLocBasis_of_split
 -- name    : GlobalTheory.RedPt0Pend.isLocBasis_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:45:08.816027+00:00
 -- url     : https://prove2.me/theorems/a3a597c2-7d55-5cf7-b8c1-2b99b999d3da

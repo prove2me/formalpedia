@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_5d.Thm_GlobalTheory_GoodMetric_rootDiscr_ne_zero
 -- name    : GlobalTheory.GoodMetric.rootDiscr_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:18:36.754972+00:00
 -- url     : https://prove2.me/theorems/335df2de-b58c-5a23-894e-23f499e573d2

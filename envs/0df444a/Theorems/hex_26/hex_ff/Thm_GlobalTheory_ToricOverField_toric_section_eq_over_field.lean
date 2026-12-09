@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ff.Thm_GlobalTheory_ToricOverField_toric_section_eq_over_field
 -- name    : GlobalTheory.ToricOverField.toric_section_eq_over_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:57:14.024343+00:00
 -- url     : https://prove2.me/theorems/26ff0eab-bdfe-5363-ba4a-3b33c86f5a6a

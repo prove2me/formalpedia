@@ -85455,7 +85455,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Relay.kleiman_input_nef_ample_section_count", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_TargetSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Relay.kleiman_input_nef_ample_section_count", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_GenericPointSectionHypotheses", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Relay.kleiman_input_nef_ample_section_count", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsFieldSubalgebraSelf", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.kleiman_input_nef_ample_section_count", "child": "P2M_UpperTheory_Reformulated_B_DYla1_main__4c524b73bdcb", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.kleiman_input_nef_ample_section_count", "child": "P2M_UpperTheory_Reformulated_B_DYla1_main__4c524b73bdcb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Relay.kleiman_input_nef_ample_section_count", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_KleimanInputNefAmpleSectionCount", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Relay.kleiman_input_nef_ample_section_count", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_KTwins", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Relay.kleiman_input_nef_ample_section_count", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsKodairaGeneric", "via": ["solution", "statement"]}

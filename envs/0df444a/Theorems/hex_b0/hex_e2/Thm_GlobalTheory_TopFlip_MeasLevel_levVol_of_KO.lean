@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e2.Thm_GlobalTheory_TopFlip_MeasLevel_levVol_of_KO
 -- name    : GlobalTheory.TopFlip.MeasLevel.levVol_of_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:51:46.908283+00:00
 -- url     : https://prove2.me/theorems/b0e22561-0c07-5fe1-b24e-9bc177c5e34a

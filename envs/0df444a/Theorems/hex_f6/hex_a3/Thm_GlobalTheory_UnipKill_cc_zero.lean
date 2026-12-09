@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a3.Thm_GlobalTheory_UnipKill_cc_zero
 -- name    : GlobalTheory.UnipKill.cc_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:16:03.253517+00:00
 -- url     : https://prove2.me/theorems/f6a3521c-456d-5e9e-8964-d3311614af14

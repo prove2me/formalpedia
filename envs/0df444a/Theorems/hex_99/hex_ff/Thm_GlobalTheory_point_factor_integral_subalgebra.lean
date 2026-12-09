@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ff.Thm_GlobalTheory_point_factor_integral_subalgebra
 -- name    : GlobalTheory.point_factor_integral_subalgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:47:53.693064+00:00
 -- url     : https://prove2.me/theorems/99ff38c1-38ed-5c0e-babe-d814c53aef7b

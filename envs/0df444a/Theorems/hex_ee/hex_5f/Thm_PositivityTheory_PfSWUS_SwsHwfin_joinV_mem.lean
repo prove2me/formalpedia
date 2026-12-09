@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_5f.Thm_PositivityTheory_PfSWUS_SwsHwfin_joinV_mem
 -- name    : PositivityTheory.PfSWUS.SwsHwfin.joinV_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:52:00.585383+00:00
 -- url     : https://prove2.me/theorems/ee5f1368-55c0-5545-8192-b7f64d965419

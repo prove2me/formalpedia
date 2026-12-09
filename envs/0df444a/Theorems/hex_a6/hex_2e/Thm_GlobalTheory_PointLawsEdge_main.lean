@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_2e.Thm_GlobalTheory_PointLawsEdge_main
 -- name    : GlobalTheory.PointLawsEdge.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:45:07.205317+00:00
 -- url     : https://prove2.me/theorems/a62e7b26-e007-536a-9632-b08ae7d37763

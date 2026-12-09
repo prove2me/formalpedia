@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_1b.Thm_GlobalTheory_ShFam_OrbitLimit_det_extend
 -- name    : GlobalTheory.ShFam.OrbitLimit.det_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:44:09.817209+00:00
 -- url     : https://prove2.me/theorems/101bfcf4-8e88-537d-a15c-7b9eebe9456c

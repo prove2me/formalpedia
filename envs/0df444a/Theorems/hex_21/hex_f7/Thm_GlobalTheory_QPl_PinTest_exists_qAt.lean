@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f7.Thm_GlobalTheory_QPl_PinTest_exists_qAt
 -- name    : GlobalTheory.QPl.PinTest.exists_qAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:34:48.05313+00:00
 -- url     : https://prove2.me/theorems/21f7b623-8fe0-51c9-af59-ffe982e0372a

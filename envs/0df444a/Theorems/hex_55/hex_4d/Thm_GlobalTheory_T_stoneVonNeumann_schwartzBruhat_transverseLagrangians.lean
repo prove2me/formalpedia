@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_4d.Thm_GlobalTheory_T_stoneVonNeumann_schwartzBruhat_transverseLagrangians
 -- name    : GlobalTheory.T.stoneVonNeumann_schwartzBruhat_transverseLagrangians
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:08:31.937409+00:00
 -- url     : https://prove2.me/theorems/554ddce7-8be2-502b-a0fd-bfb1354d9287

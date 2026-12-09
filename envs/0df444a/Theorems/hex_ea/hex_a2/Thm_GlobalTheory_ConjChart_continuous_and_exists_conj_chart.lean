@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_a2.Thm_GlobalTheory_ConjChart_continuous_and_exists_conj_chart
 -- name    : GlobalTheory.ConjChart.continuous_and_exists_conj_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:17:51.029469+00:00
 -- url     : https://prove2.me/theorems/eaa22add-88e1-5f3a-a33b-09776360e13c

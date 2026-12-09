@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_00.Thm_GlobalTheory_DiscChar_eq_of_hasSpehComp
 -- name    : GlobalTheory.DiscChar.eq_of_hasSpehComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:06:02.779728+00:00
 -- url     : https://prove2.me/theorems/51008f0b-ebfc-5714-9d16-d55de9afa1b5

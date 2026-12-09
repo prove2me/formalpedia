@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a3.Thm_Formalism_L2_Col_Val_rat
 -- name    : Formalism.L2.Col.Val.rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:41:11.962483+00:00
 -- url     : https://prove2.me/theorems/2ca33885-e36a-5e6a-ac97-54df1f0a3336

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_5e.Thm_GlobalTheory_CompanionTheory_PcFc_continuous_adjMx
 -- name    : GlobalTheory.CompanionTheory.PcFc.continuous_adjMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:37:08.190188+00:00
 -- url     : https://prove2.me/theorems/925ead4b-5838-5d22-8621-45f95ead0a72

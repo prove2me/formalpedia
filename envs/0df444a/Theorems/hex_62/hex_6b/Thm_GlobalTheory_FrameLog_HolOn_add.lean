@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6b.Thm_GlobalTheory_FrameLog_HolOn_add
 -- name    : GlobalTheory.FrameLog.HolOn.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:16:35.73217+00:00
 -- url     : https://prove2.me/theorems/626b0116-08c3-54fe-9743-9f5f233369aa

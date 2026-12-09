@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c7.Thm_GlobalTheory_CompanionTheory_PureTwist_mul_mem_intE
 -- name    : GlobalTheory.CompanionTheory.PureTwist.mul_mem_intE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:05:18.832189+00:00
 -- url     : https://prove2.me/theorems/ccc750d1-8b2a-568e-989f-8b0c91d7cdad

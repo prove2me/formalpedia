@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8d.Thm_GlobalTheory_Koecher_fj_le_slice
 -- name    : GlobalTheory.Koecher.fj_le_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:42:50.360654+00:00
 -- url     : https://prove2.me/theorems/988da1f2-9f70-5185-87ba-1d4ba461c8f3

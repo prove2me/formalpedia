@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_60.Thm_GlobalTheory_TorRef_basis_thr_iff
 -- name    : GlobalTheory.TorRef.basis_thr_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:15:08.921889+00:00
 -- url     : https://prove2.me/theorems/696009da-faf2-5f92-945e-95cfe421e8ee

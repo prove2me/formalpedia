@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_88.Thm_GlobalTheory_FinPl_emb_mem_grpAt
 -- name    : GlobalTheory.FinPl.emb_mem_grpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:10:50.547956+00:00
 -- url     : https://prove2.me/theorems/8d88fab9-aadb-595f-91a0-0d797b274de1

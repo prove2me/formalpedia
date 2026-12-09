@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a0.Thm_PositivityTheory_PfSWUS_SwMatch_integrable_map_hermTo
 -- name    : PositivityTheory.PfSWUS.SwMatch.integrable_map_hermTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:55:37.766481+00:00
 -- url     : https://prove2.me/theorems/96a033b8-699a-5ec8-b8de-bfdce56c6a8d

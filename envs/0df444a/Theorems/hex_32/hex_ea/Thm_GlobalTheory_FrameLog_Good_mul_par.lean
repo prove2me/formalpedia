@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ea.Thm_GlobalTheory_FrameLog_Good_mul_par
 -- name    : GlobalTheory.FrameLog.Good.mul_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:18:05.303915+00:00
 -- url     : https://prove2.me/theorems/32ea9059-5d97-5929-b1bf-99bf407ce279

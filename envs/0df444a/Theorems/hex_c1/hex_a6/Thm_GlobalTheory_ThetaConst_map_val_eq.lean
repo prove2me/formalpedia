@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a6.Thm_GlobalTheory_ThetaConst_map_val_eq
 -- name    : GlobalTheory.ThetaConst.map_val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:49:55.208764+00:00
 -- url     : https://prove2.me/theorems/c1a68266-7255-52a1-81c9-6c6a204cc6e4

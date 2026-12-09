@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_9e.Thm_GlobalTheory_BlockSymm_rename_chernRootsOver
 -- name    : GlobalTheory.BlockSymm.rename_chernRootsOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:37:50.780459+00:00
 -- url     : https://prove2.me/theorems/6b9eefba-751c-55c5-9789-852f76866665

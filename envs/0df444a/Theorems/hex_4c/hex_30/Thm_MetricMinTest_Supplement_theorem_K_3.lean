@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_30.Thm_MetricMinTest_Supplement_theorem_K_3
 -- name    : MetricMinTest.Supplement.theorem_K_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T02:53:21.828194+00:00
 -- url     : https://prove2.me/theorems/4c3073e8-18ab-4cc9-9155-8db4ceeef122

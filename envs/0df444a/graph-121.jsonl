@@ -55998,7 +55998,7 @@
 {"parent": "GlobalTheory.AdTh.VacLine.vac_reads", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OrthonormalFrameReadingEqConjugateDatumThetaStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.VacLine.vac_reads", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenMapTranspose", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.VacLine.vac_reads", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LatOEqHatA", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AdTh.VacLine.vac_reads", "child": "Formalism.L2.Host.Frame.sqrtMinusD", "via": ["statement"]}
+{"parent": "GlobalTheory.AdTh.VacLine.vac_reads", "child": "Formalism.L2.Host.Frame.sqrtMinusD", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.VacLine.vac_reads", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LatticeVacuaTensorCorrespondLine", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.VacLine.vac_reads", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_CmHostUnitAddConjEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.VacLine.vac_reads", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_PerCEmb", "via": ["solution", "statement"]}

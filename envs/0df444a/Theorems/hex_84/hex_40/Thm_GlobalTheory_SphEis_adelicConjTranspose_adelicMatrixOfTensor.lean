@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_40.Thm_GlobalTheory_SphEis_adelicConjTranspose_adelicMatrixOfTensor
 -- name    : GlobalTheory.SphEis.adelicConjTranspose_adelicMatrixOfTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:47:34.324436+00:00
 -- url     : https://prove2.me/theorems/84405c43-bc97-5385-8de6-98e719178126

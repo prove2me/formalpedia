@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e7.Thm_GlobalTheory_BotMatch_vac_acts
 -- name    : GlobalTheory.BotMatch.vac_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:48:16.726576+00:00
 -- url     : https://prove2.me/theorems/f7e71171-1e0a-5377-a63c-a9f3f08c17fb

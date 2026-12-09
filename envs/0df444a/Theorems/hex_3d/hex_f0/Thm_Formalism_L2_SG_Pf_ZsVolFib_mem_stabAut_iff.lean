@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f0.Thm_Formalism_L2_SG_Pf_ZsVolFib_mem_stabAut_iff
 -- name    : Formalism.L2.SG.Pf.ZsVolFib.mem_stabAut_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:26:44.263021+00:00
 -- url     : https://prove2.me/theorems/3df057ff-e996-5c3c-8065-ed18f2db8632

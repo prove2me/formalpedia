@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1f.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_FL_sum_tau_trace
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.sum_tau_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:42:31.383095+00:00
 -- url     : https://prove2.me/theorems/7c1f31ec-859d-5498-bbb2-fe89a3a5d177

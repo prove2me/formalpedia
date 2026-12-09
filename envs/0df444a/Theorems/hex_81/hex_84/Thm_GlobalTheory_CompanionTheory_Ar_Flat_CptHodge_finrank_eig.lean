@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_84.Thm_GlobalTheory_CompanionTheory_Ar_Flat_CptHodge_finrank_eig
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.CptHodge.finrank_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:17:50.114522+00:00
 -- url     : https://prove2.me/theorems/8184d1ae-a759-5ebe-9836-25f2c7624932

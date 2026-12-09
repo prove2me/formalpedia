@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_35.Thm_Formalism_L2_Col_oneIdx_ok_closed
 -- name    : Formalism.L2.Col.oneIdx_ok_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:06:32.417888+00:00
 -- url     : https://prove2.me/theorems/43357a53-5d29-505e-9471-138d8a82a2ab

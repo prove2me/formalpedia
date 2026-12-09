@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d0.Thm_GlobalTheory_MajHarnack_span_nonneg
 -- name    : GlobalTheory.MajHarnack.span_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:40:33.893753+00:00
 -- url     : https://prove2.me/theorems/46d0e578-bac0-5d10-9b82-6f3036d36bb5

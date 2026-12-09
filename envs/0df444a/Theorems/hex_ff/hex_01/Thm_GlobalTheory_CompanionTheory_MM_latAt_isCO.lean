@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_01.Thm_GlobalTheory_CompanionTheory_MM_latAt_isCO
 -- name    : GlobalTheory.CompanionTheory.MM.latAt_isCO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:48:12.771747+00:00
 -- url     : https://prove2.me/theorems/ff015f68-5faf-5e3e-b09e-caacc98929e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_52.Thm_GlobalTheory_MiTop_PairingL2_op_col
 -- name    : GlobalTheory.MiTop.PairingL2.op_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:09:01.599512+00:00
 -- url     : https://prove2.me/theorems/38520e55-ebf9-5365-ab09-0577335e73bb

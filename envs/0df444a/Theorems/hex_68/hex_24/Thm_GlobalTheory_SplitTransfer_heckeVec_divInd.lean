@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_24.Thm_GlobalTheory_SplitTransfer_heckeVec_divInd
 -- name    : GlobalTheory.SplitTransfer.heckeVec_divInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:44:22.069502+00:00
 -- url     : https://prove2.me/theorems/68249567-bc56-5f3c-affd-0604cc900485

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4e.Thm_GlobalTheory_T_lowestVector_evaluation_identifies_levelRows_conj
 -- name    : GlobalTheory.T.lowestVector_evaluation_identifies_levelRows_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:27:11.223416+00:00
 -- url     : https://prove2.me/theorems/5e4ece01-dd3d-5191-8221-9cfacf4a4e3c

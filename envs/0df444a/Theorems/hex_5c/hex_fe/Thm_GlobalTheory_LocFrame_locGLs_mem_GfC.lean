@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_fe.Thm_GlobalTheory_LocFrame_locGLs_mem_GfC
 -- name    : GlobalTheory.LocFrame.locGLs_mem_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:45:46.116479+00:00
 -- url     : https://prove2.me/theorems/5cfe82c5-212c-54e3-b20f-657058172b81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a6.Thm_GlobalTheory_SmallVac_heisS_box_gen
 -- name    : GlobalTheory.SmallVac.heisS_box_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:46:14.172827+00:00
 -- url     : https://prove2.me/theorems/23a6348f-da1f-56ed-a56f-6df10ac58ce6

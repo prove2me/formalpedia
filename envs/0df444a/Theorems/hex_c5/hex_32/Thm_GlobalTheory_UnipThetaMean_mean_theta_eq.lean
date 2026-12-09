@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_32.Thm_GlobalTheory_UnipThetaMean_mean_theta_eq
 -- name    : GlobalTheory.UnipThetaMean.mean_theta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:27:39.582636+00:00
 -- url     : https://prove2.me/theorems/c5321de9-16d5-518a-87d6-6c6b08cae89f

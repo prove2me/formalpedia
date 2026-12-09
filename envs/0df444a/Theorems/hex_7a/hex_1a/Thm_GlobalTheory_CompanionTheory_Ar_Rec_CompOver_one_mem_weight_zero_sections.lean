@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_1a.Thm_GlobalTheory_CompanionTheory_Ar_Rec_CompOver_one_mem_weight_zero_sections
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.CompOver.one_mem_weight_zero_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:19:09.71124+00:00
 -- url     : https://prove2.me/theorems/7a1a680b-c51c-5574-bd2d-2400b5eb0178

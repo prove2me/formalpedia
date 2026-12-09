@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_19.Thm_Formalism_L2_Col_xx1_add_sub_xx1_single_eq_dite
 -- name    : Formalism.L2.Col.xx1_add_sub_xx1_single_eq_dite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:18:40.833606+00:00
 -- url     : https://prove2.me/theorems/9519b883-45b0-55df-be09-0af29c345d1c

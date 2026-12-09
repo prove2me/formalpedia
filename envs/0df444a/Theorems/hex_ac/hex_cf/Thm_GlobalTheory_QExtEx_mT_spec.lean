@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_cf.Thm_GlobalTheory_QExtEx_mT_spec
 -- name    : GlobalTheory.QExtEx.mT_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:48:16.563107+00:00
 -- url     : https://prove2.me/theorems/accfe0f8-09ef-5f94-b6a1-a1c55c26a09c

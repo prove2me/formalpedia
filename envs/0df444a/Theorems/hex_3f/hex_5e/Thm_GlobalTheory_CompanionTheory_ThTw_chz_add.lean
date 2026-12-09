@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_5e.Thm_GlobalTheory_CompanionTheory_ThTw_chz_add
 -- name    : GlobalTheory.CompanionTheory.ThTw.chz_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:49:34.074289+00:00
 -- url     : https://prove2.me/theorems/3f5e198e-4e03-56e5-8919-8769bed7dbad

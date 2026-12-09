@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_61.Thm_PositivityTheory_ThKW_AdelicSchwartzProperties_proj_facts
 -- name    : PositivityTheory.ThKW.AdelicSchwartzProperties.proj_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:09:53.698711+00:00
 -- url     : https://prove2.me/theorems/1a61e979-0428-5edb-84e2-b67fe4f9c418

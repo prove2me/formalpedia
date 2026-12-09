@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b4.Thm_GlobalTheory_SecondBaseChar_st_ne
 -- name    : GlobalTheory.SecondBaseChar.st_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:47:09.027643+00:00
 -- url     : https://prove2.me/theorems/65b4830f-2540-5ee0-99e1-30afbb2dd6c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_85.Thm_GlobalTheory_Koecher_exists_ne
 -- name    : GlobalTheory.Koecher.exists_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:49:45.184178+00:00
 -- url     : https://prove2.me/theorems/af85cc30-c248-5ef1-8993-b877e22af801

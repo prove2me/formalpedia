@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_00.Thm_GlobalTheory_LocM_Inhab_exists_lvl
 -- name    : GlobalTheory.LocM.Inhab.exists_lvl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:09:02.38665+00:00
 -- url     : https://prove2.me/theorems/ba00412d-e1d4-5abf-9429-ef1e0764b609

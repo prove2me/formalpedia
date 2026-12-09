@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d4.Thm_AgnGaussTomo_Supplement_theorem_5_1
 -- name    : AgnGaussTomo.Supplement.theorem_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-22T05:01:52.141424+00:00
 -- url     : https://prove2.me/theorems/52d4a0b3-0b40-40f2-bf5c-04830015fab1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_bd.Thm_GlobalTheory_SplitOnto_exists_of_local
 -- name    : GlobalTheory.SplitOnto.exists_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:29:45.955344+00:00
 -- url     : https://prove2.me/theorems/f9bdaa66-8be1-5f04-8005-435583c67df7

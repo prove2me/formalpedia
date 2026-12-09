@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_76.Thm_GlobalTheory_DistRel_thURel_of_fullTie
 -- name    : GlobalTheory.DistRel.thURel_of_fullTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:34:57.806481+00:00
 -- url     : https://prove2.me/theorems/1f76abd7-ff9a-5d8a-b1a8-12144f8fb88e

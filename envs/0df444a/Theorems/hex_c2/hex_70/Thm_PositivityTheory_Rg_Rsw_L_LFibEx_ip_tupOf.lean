@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_70.Thm_PositivityTheory_Rg_Rsw_L_LFibEx_ip_tupOf
 -- name    : PositivityTheory.Rg.Rsw.L.LFibEx.ip_tupOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:52:35.267727+00:00
 -- url     : https://prove2.me/theorems/c2709869-e06f-5f09-b150-fe923f43b048

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_77.Thm_Formalism_L2_Col_unipotentExtension_freeCoord
 -- name    : Formalism.L2.Col.unipotentExtension_freeCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:18:29.486573+00:00
 -- url     : https://prove2.me/theorems/e2772663-f930-5c96-b7e0-f827bb6767ab

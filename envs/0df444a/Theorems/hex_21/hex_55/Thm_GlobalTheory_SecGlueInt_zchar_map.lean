@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_55.Thm_GlobalTheory_SecGlueInt_zchar_map
 -- name    : GlobalTheory.SecGlueInt.zchar_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:18:26.877351+00:00
 -- url     : https://prove2.me/theorems/21550822-8009-5eec-809e-f8c63b53dbaf

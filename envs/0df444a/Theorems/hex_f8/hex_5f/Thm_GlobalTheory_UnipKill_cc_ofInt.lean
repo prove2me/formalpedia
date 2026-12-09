@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_5f.Thm_GlobalTheory_UnipKill_cc_ofInt
 -- name    : GlobalTheory.UnipKill.cc_ofInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:44:34.22156+00:00
 -- url     : https://prove2.me/theorems/f85f6b63-99c6-5ded-8577-71774fc4bfc2

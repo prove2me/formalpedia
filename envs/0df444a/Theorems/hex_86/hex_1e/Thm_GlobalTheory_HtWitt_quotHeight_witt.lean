@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_1e.Thm_GlobalTheory_HtWitt_quotHeight_witt
 -- name    : GlobalTheory.HtWitt.quotHeight_witt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:46:58.923817+00:00
 -- url     : https://prove2.me/theorems/861e01a0-655f-5600-847d-8a7741c5e4b0

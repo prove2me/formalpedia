@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_27.Thm_GlobalTheory_HCAlphaGL_kavg_one
 -- name    : GlobalTheory.HCAlphaGL.kavg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:45:19.757363+00:00
 -- url     : https://prove2.me/theorems/87270cc2-97a4-5a4c-9de7-dd3eaa7444db

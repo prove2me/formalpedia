@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_46.Thm_GlobalTheory_T_shift_unipotent_levi_commutator
 -- name    : GlobalTheory.T.shift_unipotent_levi_commutator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:55:09.795971+00:00
 -- url     : https://prove2.me/theorems/ea46bf00-2285-5825-8966-d8b574c340b8

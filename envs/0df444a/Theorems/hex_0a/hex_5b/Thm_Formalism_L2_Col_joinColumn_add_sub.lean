@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_5b.Thm_Formalism_L2_Col_joinColumn_add_sub
 -- name    : Formalism.L2.Col.joinColumn_add_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:20:42.048481+00:00
 -- url     : https://prove2.me/theorems/0a5bb56c-c843-5653-8afc-a3a580254755

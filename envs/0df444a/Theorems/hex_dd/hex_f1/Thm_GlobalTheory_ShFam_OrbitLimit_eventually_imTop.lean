@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f1.Thm_GlobalTheory_ShFam_OrbitLimit_eventually_imTop
 -- name    : GlobalTheory.ShFam.OrbitLimit.eventually_imTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:17:41.660233+00:00
 -- url     : https://prove2.me/theorems/ddf183b9-edf3-5989-a55a-148d733cd707

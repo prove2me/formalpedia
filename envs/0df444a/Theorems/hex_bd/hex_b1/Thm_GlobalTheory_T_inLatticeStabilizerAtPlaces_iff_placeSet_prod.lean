@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_b1.Thm_GlobalTheory_T_inLatticeStabilizerAtPlaces_iff_placeSet_prod
 -- name    : GlobalTheory.T.inLatticeStabilizerAtPlaces_iff_placeSet_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:26:42.380404+00:00
 -- url     : https://prove2.me/theorems/bdb1672c-1b35-5db1-931f-c027e4a650b9

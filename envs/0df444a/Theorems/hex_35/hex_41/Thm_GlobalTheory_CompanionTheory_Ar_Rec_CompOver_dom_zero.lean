@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_41.Thm_GlobalTheory_CompanionTheory_Ar_Rec_CompOver_dom_zero
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.CompOver.dom_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:20:20.344821+00:00
 -- url     : https://prove2.me/theorems/3541728a-0cd9-5f6c-9b0f-de87dddf2112

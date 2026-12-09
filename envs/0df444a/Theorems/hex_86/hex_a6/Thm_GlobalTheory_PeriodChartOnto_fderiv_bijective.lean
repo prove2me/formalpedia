@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a6.Thm_GlobalTheory_PeriodChartOnto_fderiv_bijective
 -- name    : GlobalTheory.PeriodChartOnto.fderiv_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:09:01.929568+00:00
 -- url     : https://prove2.me/theorems/86a6a092-ff7f-57ab-9919-d119dc7fb1bb

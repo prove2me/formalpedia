@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_94.Thm_GlobalTheory_SphEis_unipRad_inf_fixG
 -- name    : GlobalTheory.SphEis.unipRad_inf_fixG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:07:38.690637+00:00
 -- url     : https://prove2.me/theorems/cf9432a2-9ecf-50d2-a5c1-b2aec41e6124

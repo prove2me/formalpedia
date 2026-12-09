@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_37.Thm_GlobalTheory_CuspFrom_OrbitThick_finite_of_maj_le
 -- name    : GlobalTheory.CuspFrom.OrbitThick.finite_of_maj_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:35:54.629902+00:00
 -- url     : https://prove2.me/theorems/f637f523-5455-53e1-9a19-a37b987710cf

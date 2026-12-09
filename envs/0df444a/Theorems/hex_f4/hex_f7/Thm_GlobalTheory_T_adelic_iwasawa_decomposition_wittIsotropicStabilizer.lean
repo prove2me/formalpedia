@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f7.Thm_GlobalTheory_T_adelic_iwasawa_decomposition_wittIsotropicStabilizer
 -- name    : GlobalTheory.T.adelic_iwasawa_decomposition_wittIsotropicStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:38:49.506185+00:00
 -- url     : https://prove2.me/theorems/f4f7d605-3970-5278-9b37-5fa41d3966a9

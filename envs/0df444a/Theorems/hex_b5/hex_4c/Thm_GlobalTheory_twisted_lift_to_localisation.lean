@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4c.Thm_GlobalTheory_twisted_lift_to_localisation
 -- name    : GlobalTheory.twisted_lift_to_localisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:48:18.923104+00:00
 -- url     : https://prove2.me/theorems/b54cdb60-6e0a-5f62-820b-256106234d97

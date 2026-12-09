@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_3f.Thm_GlobalTheory_ZeroOrInv_twoT_comm
 -- name    : GlobalTheory.ZeroOrInv.twoT_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:10:02.898799+00:00
 -- url     : https://prove2.me/theorems/3d3fd36e-b504-5c5f-8d76-28e11024b2b0

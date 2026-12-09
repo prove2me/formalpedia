@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_23.Thm_GlobalTheory_LocM_FrameBC_full_iff
 -- name    : GlobalTheory.LocM.FrameBC.full_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:50:41.348514+00:00
 -- url     : https://prove2.me/theorems/d2234364-dbde-562c-b694-71e0a3c1f049

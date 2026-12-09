@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_57.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IO_semiChar_of_ne_zero
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.semiChar_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:06:21.314314+00:00
 -- url     : https://prove2.me/theorems/895714e2-110a-582e-8152-83130fa071b4

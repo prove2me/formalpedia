@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e2.Thm_GlobalTheory_WeilLinA_isUnitaryChar_inv
 -- name    : GlobalTheory.WeilLinA.isUnitaryChar_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:20:53.111589+00:00
 -- url     : https://prove2.me/theorems/4be22a5e-b66b-5731-ba75-a29f95abaf69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_42.Thm_GlobalTheory_T_pair_adapted_plane_compatible
 -- name    : GlobalTheory.T.pair_adapted_plane_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:30:15.58557+00:00
 -- url     : https://prove2.me/theorems/4b42a422-fd13-5945-b223-c6a99618ddc5

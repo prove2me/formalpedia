@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b8.Thm_GlobalTheory_FrameLog_par_of_upper
 -- name    : GlobalTheory.FrameLog.par_of_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:17:12.114391+00:00
 -- url     : https://prove2.me/theorems/f6b896ab-8c52-58a5-9616-7abdcef90ce0

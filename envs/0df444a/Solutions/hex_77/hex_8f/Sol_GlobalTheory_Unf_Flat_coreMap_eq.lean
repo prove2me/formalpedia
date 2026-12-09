@@ -1,0 +1,48 @@
+-- Prove2me | solution 1 for GlobalTheory.Unf.Flat.coreMap_eq
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-09T01:17:58.900566+00:00
+-- url     : https://prove2.me/submissions/c39ca461-3a87-49f4-8824-b11858a573f8
+
+import Definitions.hex_7b.hex_f1.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam
+import Definitions.hex_aa.hex_01.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum
+import Definitions.hex_e4.hex_33.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction
+import Definitions.hex_25.hex_92.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence
+import Definitions.hex_9e.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaOfHeisenbergIntertwinerBoundedAtZeroStatement
+import Definitions.hex_be.hex_68.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatMapIntertwinesCoreHeisenbergOperatorsStatement
+import Definitions.hex_f5.hex_52.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatMapIntegrableAndBoundedLinearFormStatement
+import Definitions.hex_49.hex_72.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsArchEquivEq
+import Definitions.hex_28.hex_73.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatThetaMapsConvergeThetaFunctions
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR.Datum MeasureTheory IsDedekindDomain NumberField Matrix
+open GlobalTheory.MixModel GlobalTheory.MixPer GlobalTheory.Grow
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.Unf
+noncomputable section
+open GlobalTheory GlobalTheory.Unf GlobalTheory.Unf.Flat
+variable {D : D7}
+theorem solution {V V₀ W W₀ : HSp D} {ρ σ : ℕ} (dV : HypDec V V₀ ρ) (dW : HypDec W W₀ σ) :
+    ⇑(coreMap dV dW) = fun w => (dW.j0 * w) * dV.p0 := by
+  try intros
+  first
+  | rfl
+  | omega
+  | ring
+  | norm_num
+  | decide
+  | simp
+  | simp_all
+  | (norm_cast; first | omega | ring | simp_all)
+  | (simp_all; first | omega | ring | norm_num)
+  | (ext; simp_all)
+  | grind
+  | aesop
+  | (try unfold coreMap; try unfold dW.j0; try unfold dV.p0; first | rfl | omega | ring | norm_num | simp_all | grind)

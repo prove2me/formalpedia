@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ac.Thm_Formalism_L2_Col_fv_rho_prV
 -- name    : Formalism.L2.Col.fv_rho_prV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:17:14.178903+00:00
 -- url     : https://prove2.me/theorems/e9ac6aa9-ae67-5472-b940-04804022afac

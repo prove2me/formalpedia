@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_67.Thm_GlobalTheory_Mass_PrimMeanRow_vInv_E
 -- name    : GlobalTheory.Mass.PrimMeanRow.vInv_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:01:39.163951+00:00
 -- url     : https://prove2.me/theorems/1e67dcc3-e256-5542-a972-bb9637e362c0

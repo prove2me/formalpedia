@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_cd.Thm_GlobalTheory_KeyFourth_card_frame_index
 -- name    : GlobalTheory.KeyFourth.card_frame_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:16:56.876028+00:00
 -- url     : https://prove2.me/theorems/28cd75aa-bf21-5575-94f1-a0220e09c1c4

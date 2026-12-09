@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_bf.Thm_GlobalTheory_MiTop_servedQ_of_bot_alt
 -- name    : GlobalTheory.MiTop.servedQ_of_bot_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:50:02.017017+00:00
 -- url     : https://prove2.me/theorems/65bf6297-7f10-5ae8-b072-63fd1100df67

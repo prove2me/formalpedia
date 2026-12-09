@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_1e.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SD_stdH_eq
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SD.stdH_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:12:41.874233+00:00
 -- url     : https://prove2.me/theorems/4d1e95ea-4e43-5a2d-8d21-17cb9a43570d

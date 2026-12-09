@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c3.Thm_GlobalTheory_LocFrame_IsRule_source
 -- name    : GlobalTheory.LocFrame.IsRule.source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:45:25.804337+00:00
 -- url     : https://prove2.me/theorems/4dc3ab96-2f13-5962-8b87-59afbcb75088

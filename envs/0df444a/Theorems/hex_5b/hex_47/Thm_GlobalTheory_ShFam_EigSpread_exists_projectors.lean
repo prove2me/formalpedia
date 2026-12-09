@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_47.Thm_GlobalTheory_ShFam_EigSpread_exists_projectors
 -- name    : GlobalTheory.ShFam.EigSpread.exists_projectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:18:02.4489+00:00
 -- url     : https://prove2.me/theorems/5b47d314-6b2d-536a-a3df-15b5988edf0f

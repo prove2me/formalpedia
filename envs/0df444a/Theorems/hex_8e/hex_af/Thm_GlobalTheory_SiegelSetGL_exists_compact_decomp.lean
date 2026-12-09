@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_af.Thm_GlobalTheory_SiegelSetGL_exists_compact_decomp
 -- name    : GlobalTheory.SiegelSetGL.exists_compact_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:06:31.077284+00:00
 -- url     : https://prove2.me/theorems/8eafd4a8-2579-57ff-94b7-edac987c794a

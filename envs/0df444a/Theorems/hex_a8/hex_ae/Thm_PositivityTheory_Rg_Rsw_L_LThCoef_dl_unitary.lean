@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ae.Thm_PositivityTheory_Rg_Rsw_L_LThCoef_dl_unitary
 -- name    : PositivityTheory.Rg.Rsw.L.LThCoef.dl_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:15:10.016076+00:00
 -- url     : https://prove2.me/theorems/a8ae197a-78f7-5cc9-abb8-47ecd47e1b77

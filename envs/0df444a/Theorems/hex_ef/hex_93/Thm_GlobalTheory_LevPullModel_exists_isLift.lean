@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_93.Thm_GlobalTheory_LevPullModel_exists_isLift
 -- name    : GlobalTheory.LevPullModel.exists_isLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:42:49.177739+00:00
 -- url     : https://prove2.me/theorems/ef933fb8-a433-54b0-a095-fc753972ab6b

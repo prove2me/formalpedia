@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d1.Thm_GlobalTheory_XCharBF_adelicTraceChar_differentGen_conj_integral_tmul
 -- name    : GlobalTheory.XCharBF.adelicTraceChar_differentGen_conj_integral_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:12:56.711038+00:00
 -- url     : https://prove2.me/theorems/8fd137b5-f1a0-5d81-a5f5-a6257fffc292

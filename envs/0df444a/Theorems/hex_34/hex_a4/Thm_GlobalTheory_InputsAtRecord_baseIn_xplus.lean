@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a4.Thm_GlobalTheory_InputsAtRecord_baseIn_xplus
 -- name    : GlobalTheory.InputsAtRecord.baseIn_xplus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:44:26.374722+00:00
 -- url     : https://prove2.me/theorems/34a44401-1d85-5845-b631-6e32dce8d197

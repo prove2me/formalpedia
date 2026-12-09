@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_db.Thm_GlobalTheory_Mean4O_ReadsProj_halfWeight_locPot
 -- name    : GlobalTheory.Mean4O.ReadsProj.halfWeight_locPot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:20:31.504482+00:00
 -- url     : https://prove2.me/theorems/6fdb19b0-649f-5386-909e-1655b932ea5f

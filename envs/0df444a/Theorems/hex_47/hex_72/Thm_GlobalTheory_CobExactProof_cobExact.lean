@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_72.Thm_GlobalTheory_CobExactProof_cobExact
 -- name    : GlobalTheory.CobExactProof.cobExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:34:01.524164+00:00
 -- url     : https://prove2.me/theorems/47726069-44d3-5718-82c6-20b4345feb91

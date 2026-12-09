@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a0.Thm_GlobalTheory_MajHarnack_real_bound
 -- name    : GlobalTheory.MajHarnack.real_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:45:14.081536+00:00
 -- url     : https://prove2.me/theorems/58a0a780-8175-5db4-a7b8-2c3898dcf403

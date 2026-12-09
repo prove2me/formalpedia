@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_49.Thm_GlobalTheory_PairingTraceExpansion_pair_eq_trace
 -- name    : GlobalTheory.PairingTraceExpansion.pair_eq_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:45:31.450271+00:00
 -- url     : https://prove2.me/theorems/1e4988df-131c-5d7e-a1fc-962b6999f00d

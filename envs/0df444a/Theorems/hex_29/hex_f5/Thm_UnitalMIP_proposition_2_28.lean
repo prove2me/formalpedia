@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f5.Thm_UnitalMIP_proposition_2_28
 -- name    : UnitalMIP.proposition_2_28
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T10:40:54.848121+00:00
 -- url     : https://prove2.me/theorems/29f5463e-927d-41f5-b4a7-16ff313a284f

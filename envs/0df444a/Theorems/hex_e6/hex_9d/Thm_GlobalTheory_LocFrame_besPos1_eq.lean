@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_9d.Thm_GlobalTheory_LocFrame_besPos1_eq
 -- name    : GlobalTheory.LocFrame.besPos1_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:47:55.075405+00:00
 -- url     : https://prove2.me/theorems/e69ded4e-774b-5993-be13-6b06fb6ada70

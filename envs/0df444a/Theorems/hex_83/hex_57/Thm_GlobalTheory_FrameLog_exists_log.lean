@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_57.Thm_GlobalTheory_FrameLog_exists_log
 -- name    : GlobalTheory.FrameLog.exists_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:39:48.650508+00:00
 -- url     : https://prove2.me/theorems/835748a8-6261-54b0-b5a8-246fc0ce9697

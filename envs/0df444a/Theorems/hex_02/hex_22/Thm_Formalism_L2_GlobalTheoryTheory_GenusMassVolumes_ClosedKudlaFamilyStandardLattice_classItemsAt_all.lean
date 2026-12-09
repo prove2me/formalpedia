@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_22.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_ClosedKudlaFamilyStandardLattice_classItemsAt_all
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.ClosedKudlaFamilyStandardLattice.classItemsAt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:22:03.316191+00:00
 -- url     : https://prove2.me/theorems/02222bfb-44e4-5854-9738-1b24c927d566

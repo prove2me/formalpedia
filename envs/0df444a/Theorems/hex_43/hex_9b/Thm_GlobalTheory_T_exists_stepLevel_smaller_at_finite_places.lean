@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_9b.Thm_GlobalTheory_T_exists_stepLevel_smaller_at_finite_places
 -- name    : GlobalTheory.T.exists_stepLevel_smaller_at_finite_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:09:17.670478+00:00
 -- url     : https://prove2.me/theorems/439b6bad-c251-505f-8640-064b044499f3

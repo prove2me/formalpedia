@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d3.Thm_GlobalTheory_ClosedDvd_not_isUnit_cst
 -- name    : GlobalTheory.ClosedDvd.not_isUnit_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:38:01.314164+00:00
 -- url     : https://prove2.me/theorems/86d3938e-64a7-50ac-97ec-50061bf345ea

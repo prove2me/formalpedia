@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a1.Thm_GlobalTheory_QExtEx_repT_mem
 -- name    : GlobalTheory.QExtEx.repT_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:42:13.85848+00:00
 -- url     : https://prove2.me/theorems/12a1c4d1-66ad-5ed7-9e17-db0bbc8f050a

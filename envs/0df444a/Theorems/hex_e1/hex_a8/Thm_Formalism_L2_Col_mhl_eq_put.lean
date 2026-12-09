@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a8.Thm_Formalism_L2_Col_mhl_eq_put
 -- name    : Formalism.L2.Col.mhl_eq_put
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:14:22.873052+00:00
 -- url     : https://prove2.me/theorems/e1a899f0-bae0-5da8-abc9-e982c48cddb4

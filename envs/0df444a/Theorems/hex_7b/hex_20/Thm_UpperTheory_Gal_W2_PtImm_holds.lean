@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_20.Thm_UpperTheory_Gal_W2_PtImm_holds
 -- name    : UpperTheory.Gal.W2.PtImm_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:32:14.892203+00:00
 -- url     : https://prove2.me/theorems/7b20ae17-4ad6-501a-a0f1-ef1022ea488b

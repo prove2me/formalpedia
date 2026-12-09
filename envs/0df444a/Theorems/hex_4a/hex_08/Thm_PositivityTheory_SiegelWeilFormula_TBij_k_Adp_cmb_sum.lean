@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_08.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_cmb_sum
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.cmb_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:14:47.20638+00:00
 -- url     : https://prove2.me/theorems/4a083cc9-070e-53d7-8016-020f9756f7ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_8b.Thm_GlobalTheory_ResidueEisenstein_slab_subset
 -- name    : GlobalTheory.ResidueEisenstein.slab_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:41:40.714628+00:00
 -- url     : https://prove2.me/theorems/e48b5b6d-f169-5ca5-bd51-73ee40aa8263

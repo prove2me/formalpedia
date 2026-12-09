@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b1.Thm_Formalism_L2_Col_put_mem_kOne_of_not_over
 -- name    : Formalism.L2.Col.put_mem_kOne_of_not_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:14:55.605171+00:00
 -- url     : https://prove2.me/theorems/41b15ef8-7944-5aed-8931-dd4f2b9b60db

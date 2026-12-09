@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_7e.Thm_GlobalTheory_CompanionTheory_FJE_exists_chv_ne_one
 -- name    : GlobalTheory.CompanionTheory.FJE.exists_chv_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:05:28.693975+00:00
 -- url     : https://prove2.me/theorems/d77e507b-051e-5481-9ae6-cf41aaed530c

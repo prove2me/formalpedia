@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f9.Thm_GlobalTheory_TopFlip_LinGlob_at_of_isHalf
 -- name    : GlobalTheory.TopFlip.LinGlob.at_of_isHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:14:34.168709+00:00
 -- url     : https://prove2.me/theorems/d4f998c2-5da6-5acf-88b9-055a389e53e7

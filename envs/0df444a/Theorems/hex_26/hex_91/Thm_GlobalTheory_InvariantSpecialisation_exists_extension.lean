@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_91.Thm_GlobalTheory_InvariantSpecialisation_exists_extension
 -- name    : GlobalTheory.InvariantSpecialisation.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:14:01.837847+00:00
 -- url     : https://prove2.me/theorems/26918e26-2631-5982-a63b-5977976b236d

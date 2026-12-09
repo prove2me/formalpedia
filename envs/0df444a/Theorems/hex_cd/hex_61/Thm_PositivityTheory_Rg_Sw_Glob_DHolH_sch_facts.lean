@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_61.Thm_PositivityTheory_Rg_Sw_Glob_DHolH_sch_facts
 -- name    : PositivityTheory.Rg.Sw.Glob.DHolH.sch_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:11:58.498883+00:00
 -- url     : https://prove2.me/theorems/cd618678-8535-557d-bb3e-c985ce781440

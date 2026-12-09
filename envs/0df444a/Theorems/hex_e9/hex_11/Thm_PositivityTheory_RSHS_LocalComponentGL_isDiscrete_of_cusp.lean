@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_11.Thm_PositivityTheory_RSHS_LocalComponentGL_isDiscrete_of_cusp
 -- name    : PositivityTheory.RSHS.LocalComponentGL.isDiscrete_of_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:52:06.722819+00:00
 -- url     : https://prove2.me/theorems/e9111de3-83a5-5a1c-882b-32ea4d0faa5b

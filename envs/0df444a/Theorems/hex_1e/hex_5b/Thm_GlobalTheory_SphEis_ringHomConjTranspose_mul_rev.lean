@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_5b.Thm_GlobalTheory_SphEis_ringHomConjTranspose_mul_rev
 -- name    : GlobalTheory.SphEis.ringHomConjTranspose_mul_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:44:05.039761+00:00
 -- url     : https://prove2.me/theorems/1e5b7293-15a1-5b25-89a4-e4426686d426

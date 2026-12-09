@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c7.Thm_GlobalTheory_CuspFrom_PeriodTriple_exists_isExp_of_rank_zero
 -- name    : GlobalTheory.CuspFrom.PeriodTriple.exists_isExp_of_rank_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:36:39.532319+00:00
 -- url     : https://prove2.me/theorems/e5c728d1-93ee-5a24-9f0b-e5ceec258545

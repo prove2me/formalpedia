@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_5c.Thm_GlobalTheory_TorRef_gw_tri_eq
 -- name    : GlobalTheory.TorRef.gw_tri_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:19:01.500911+00:00
 -- url     : https://prove2.me/theorems/595cc50d-daaf-5f8f-9511-590b1a5e2bcf

@@ -31943,7 +31943,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.GeoDeg.ChartMin.chartIdeal_mono", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PrimeIsMaximalOfIsFractionRing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SiegelFamilyNumberField.exists_sFam_numberField", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_TheoremOfCubePolAbelianScheme", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SiegelFamilyNumberField.exists_sFam_numberField", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsQProjOverBaseChangeAndFiniteRestrict", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SiegelFamilyNumberField.exists_sFam_numberField", "child": "GlobalTheory.IsGradedMap.pi", "via": ["statement"]}
+{"parent": "GlobalTheory.SiegelFamilyNumberField.exists_sFam_numberField", "child": "GlobalTheory.IsGradedMap.pi", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SiegelFamilyNumberField.exists_sFam_numberField", "child": "Development_AbelianVarietyTheory_Statements_FundamentalDomains_AtOfNumberField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SiegelFamilyNumberField.exists_sFam_numberField", "child": "Development_AbelianVarietyTheory_Statements_ThetaLevelCharacters_MemThetaLevelCharDimZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SiegelFamilyNumberField.exists_sFam_numberField", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_NonemptySiegelFamilyOverArithmeticBaseStatement", "via": ["solution", "statement"]}

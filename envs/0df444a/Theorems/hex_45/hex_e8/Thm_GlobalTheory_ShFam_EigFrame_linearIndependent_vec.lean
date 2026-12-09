@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e8.Thm_GlobalTheory_ShFam_EigFrame_linearIndependent_vec
 -- name    : GlobalTheory.ShFam.EigFrame.linearIndependent_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:49:09.669191+00:00
 -- url     : https://prove2.me/theorems/45e88997-5e85-5519-bc64-986beac7bb10

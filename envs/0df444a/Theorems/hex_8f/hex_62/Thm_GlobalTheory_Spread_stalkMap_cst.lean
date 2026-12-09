@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_62.Thm_GlobalTheory_Spread_stalkMap_cst
 -- name    : GlobalTheory.Spread.stalkMap_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:54:12.072688+00:00
 -- url     : https://prove2.me/theorems/8f62f9c2-a384-5a16-842c-c163d39d9b66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_2b.Thm_GlobalTheory_T_pnorm_le_exp_neg_of_mem_SS_of_isIso
 -- name    : GlobalTheory.T.pnorm_le_exp_neg_of_mem_SS_of_isIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:49:33.826861+00:00
 -- url     : https://prove2.me/theorems/392b46f4-27db-5d2a-9e2d-20fb3df99fea

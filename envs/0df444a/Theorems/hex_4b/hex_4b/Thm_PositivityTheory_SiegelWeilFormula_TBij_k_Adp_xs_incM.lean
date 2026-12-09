@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4b.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_xs_incM
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.xs_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:53:57.343707+00:00
 -- url     : https://prove2.me/theorems/4b4b14c5-042a-5d15-a5cb-6c1e253d5a2f

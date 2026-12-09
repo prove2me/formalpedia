@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_58.Thm_GlobalTheory_T_lintegral_leadingMinorFlagDensity_posDef
 -- name    : GlobalTheory.T.lintegral_leadingMinorFlagDensity_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:11:08.630709+00:00
 -- url     : https://prove2.me/theorems/3a58d228-f099-53cd-b8de-dcbbc09ebb15

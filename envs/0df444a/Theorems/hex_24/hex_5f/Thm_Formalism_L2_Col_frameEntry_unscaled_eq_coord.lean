@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5f.Thm_Formalism_L2_Col_frameEntry_unscaled_eq_coord
 -- name    : Formalism.L2.Col.frameEntry_unscaled_eq_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:19:02.808094+00:00
 -- url     : https://prove2.me/theorems/245ff3cb-0ef4-5822-a14d-ab7e118f0063

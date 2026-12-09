@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b2.Thm_GlobalTheory_T_exists_flag_dual_basis_selfDualLatticeAtPlace
 -- name    : GlobalTheory.T.exists_flag_dual_basis_selfDualLatticeAtPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:21:56.979779+00:00
 -- url     : https://prove2.me/theorems/30b252ce-8f98-5de8-938c-ad19b08155f1

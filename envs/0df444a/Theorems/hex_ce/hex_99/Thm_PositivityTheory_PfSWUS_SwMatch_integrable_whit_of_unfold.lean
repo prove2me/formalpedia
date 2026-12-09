@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_99.Thm_PositivityTheory_PfSWUS_SwMatch_integrable_whit_of_unfold
 -- name    : PositivityTheory.PfSWUS.SwMatch.integrable_whit_of_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:48:49.94632+00:00
 -- url     : https://prove2.me/theorems/ce99a72a-2629-5cb7-9b4a-f6f947a02b5e

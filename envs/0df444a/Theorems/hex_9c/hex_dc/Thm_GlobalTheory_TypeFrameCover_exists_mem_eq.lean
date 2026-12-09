@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_dc.Thm_GlobalTheory_TypeFrameCover_exists_mem_eq
 -- name    : GlobalTheory.TypeFrameCover.exists_mem_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:14:24.408298+00:00
 -- url     : https://prove2.me/theorems/9cdc7c44-d526-5736-89b6-2fea3173bda2

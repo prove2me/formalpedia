@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_4b.Thm_GlobalTheory_CompanionTheory_SetCell_setC
 -- name    : GlobalTheory.CompanionTheory.SetCell.setC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:01:29.733373+00:00
 -- url     : https://prove2.me/theorems/3c4b73ae-8879-5211-a40b-899711c837f0

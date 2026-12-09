@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_9f.Thm_Formalism_L2_Col_fv_prV_pullV
 -- name    : Formalism.L2.Col.fv_prV_pullV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:17:32.672456+00:00
 -- url     : https://prove2.me/theorems/8c9f4beb-cacd-53ad-8a94-63a01832e456

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_9d.Thm_GlobalTheory_CompanionTheory_CapelliTrace_evU_prod_lin
 -- name    : GlobalTheory.CompanionTheory.CapelliTrace.evU_prod_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:34:20.656486+00:00
 -- url     : https://prove2.me/theorems/ee9d5829-26a0-5cf1-98dc-718a0230640d

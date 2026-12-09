@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_28.Thm_GlobalTheory_CuspDescent_card_le_of_class
 -- name    : GlobalTheory.CuspDescent.card_le_of_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:20:47.103794+00:00
 -- url     : https://prove2.me/theorems/58286f97-076d-5069-81e8-0f7e93d54639

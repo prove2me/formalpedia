@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_0d.Thm_GlobalTheory_Spread_exists_closedFibre_of_generic
 -- name    : GlobalTheory.Spread.exists_closedFibre_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:52:08.568848+00:00
 -- url     : https://prove2.me/theorems/0e0d70bc-592b-56a1-89fd-fdb63ca44acd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d0.Thm_GlobalTheory_WeilSumScalar_opB_heisO
 -- name    : GlobalTheory.WeilSumScalar.opB_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:13:53.290924+00:00
 -- url     : https://prove2.me/theorems/0dd0390e-90e6-5581-a4ed-eca99134d796

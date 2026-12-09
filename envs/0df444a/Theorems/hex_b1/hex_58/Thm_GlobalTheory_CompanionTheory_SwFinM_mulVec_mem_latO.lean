@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_58.Thm_GlobalTheory_CompanionTheory_SwFinM_mulVec_mem_latO
 -- name    : GlobalTheory.CompanionTheory.SwFinM.mulVec_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:05:40.832348+00:00
 -- url     : https://prove2.me/theorems/b15838d8-e337-5300-8d32-fc457eef5fa8

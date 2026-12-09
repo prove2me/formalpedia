@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_91.Thm_P2M_GlobalTheory_GLFin_Inhab_exists_isDirac__15f68a5ac4e6
 -- name    : P2M_GlobalTheory_GLFin_Inhab_exists_isDirac__15f68a5ac4e6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:43:28.44612+00:00
 -- url     : https://prove2.me/theorems/e3913b26-26ae-5f6d-b886-3d0f573a0e21

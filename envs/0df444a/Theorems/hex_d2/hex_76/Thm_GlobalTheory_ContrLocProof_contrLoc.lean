@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_76.Thm_GlobalTheory_ContrLocProof_contrLoc
 -- name    : GlobalTheory.ContrLocProof.contrLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:15:58.001837+00:00
 -- url     : https://prove2.me/theorems/d2764354-86f7-5720-b276-a8516c8fd02b

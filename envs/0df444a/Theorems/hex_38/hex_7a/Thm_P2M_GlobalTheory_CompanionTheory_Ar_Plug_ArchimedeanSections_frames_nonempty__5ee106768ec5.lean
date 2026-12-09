@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7a.Thm_P2M_GlobalTheory_CompanionTheory_Ar_Plug_ArchimedeanSections_frames_nonempty__5ee106768ec5
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_Plug_ArchimedeanSections_frames_nonempty__5ee106768ec5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:54:52.916199+00:00
 -- url     : https://prove2.me/theorems/387a53f8-a4dd-5f15-863d-72581691b734

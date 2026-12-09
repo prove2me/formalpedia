@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b7.Thm_GlobalTheory_AutGrowth_smoothing_rt_Kinf
 -- name    : GlobalTheory.AutGrowth.smoothing_rt_Kinf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:45:51.401798+00:00
 -- url     : https://prove2.me/theorems/cbb73e06-3480-57dc-8fa0-06465b5f462c

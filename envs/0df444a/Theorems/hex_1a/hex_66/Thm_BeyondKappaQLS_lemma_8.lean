@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_66.Thm_BeyondKappaQLS_lemma_8
 -- name    : BeyondKappaQLS.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:27:45.064875+00:00
 -- url     : https://prove2.me/theorems/1a664536-c48f-5362-acbf-45843907ebf8

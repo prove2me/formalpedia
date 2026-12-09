@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6d.Thm_GlobalTheory_T_cuspForm_integral_arc_section_equalChar
 -- name    : GlobalTheory.T.cuspForm_integral_arc_section_equalChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:12:42.095478+00:00
 -- url     : https://prove2.me/theorems/606d48be-7804-5118-a409-9c38f7b09ea2

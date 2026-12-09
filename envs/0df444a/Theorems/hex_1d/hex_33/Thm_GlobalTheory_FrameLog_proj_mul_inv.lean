@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_33.Thm_GlobalTheory_FrameLog_proj_mul_inv
 -- name    : GlobalTheory.FrameLog.proj_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:18:56.513339+00:00
 -- url     : https://prove2.me/theorems/1d33e3c6-8bc4-5eb6-bcab-e75980ef0723

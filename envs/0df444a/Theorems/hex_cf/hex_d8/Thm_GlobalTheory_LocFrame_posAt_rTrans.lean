@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d8.Thm_GlobalTheory_LocFrame_posAt_rTrans
 -- name    : GlobalTheory.LocFrame.posAt_rTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:48:46.51028+00:00
 -- url     : https://prove2.me/theorems/cfd86a88-76e9-5135-9403-0c92dd91a608

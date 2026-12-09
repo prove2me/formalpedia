@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_49.Thm_GlobalTheory_CompanionTheory_PureTwist_eventually_const
 -- name    : GlobalTheory.CompanionTheory.PureTwist.eventually_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:04:13.591497+00:00
 -- url     : https://prove2.me/theorems/5d49bb11-480b-59c7-bbcb-fbd350c5fcea

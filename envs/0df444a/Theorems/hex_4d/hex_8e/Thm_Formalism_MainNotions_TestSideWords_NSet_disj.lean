@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_8e.Thm_Formalism_MainNotions_TestSideWords_NSet_disj
 -- name    : Formalism.MainNotions.TestSideWords.NSet_disj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:29:08.729054+00:00
 -- url     : https://prove2.me/theorems/4d8efbad-dc25-5d97-a5bc-a5eea29d6ade

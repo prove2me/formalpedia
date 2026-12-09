@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_36.Thm_GlobalTheory_ShFam_GradedDiv_diag_mul
 -- name    : GlobalTheory.ShFam.GradedDiv.diag_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:22:29.355669+00:00
 -- url     : https://prove2.me/theorems/ca36df95-65c4-516b-a2a6-238b7d1a859a

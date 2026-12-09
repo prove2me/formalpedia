@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_fe.Thm_GlobalTheory_MiTop_PairingL2_exists_eval
 -- name    : GlobalTheory.MiTop.PairingL2.exists_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:45:59.183477+00:00
 -- url     : https://prove2.me/theorems/cafe54e0-534d-5746-84ef-a1bcc39f53b5

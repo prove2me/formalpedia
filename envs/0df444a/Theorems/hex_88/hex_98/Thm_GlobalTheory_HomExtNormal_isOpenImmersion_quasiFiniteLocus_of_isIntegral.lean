@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_98.Thm_GlobalTheory_HomExtNormal_isOpenImmersion_quasiFiniteLocus_of_isIntegral
 -- name    : GlobalTheory.HomExtNormal.isOpenImmersion_quasiFiniteLocus_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:12:43.594793+00:00
 -- url     : https://prove2.me/theorems/8898c884-9ee4-5817-8dfa-85868e85f915

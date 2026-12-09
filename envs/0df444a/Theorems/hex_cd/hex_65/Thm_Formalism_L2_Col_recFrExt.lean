@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_65.Thm_Formalism_L2_Col_recFrExt
 -- name    : Formalism.L2.Col.recFrExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:42:38.630017+00:00
 -- url     : https://prove2.me/theorems/cd65820f-ea1b-5b37-b2ab-48613bc05984

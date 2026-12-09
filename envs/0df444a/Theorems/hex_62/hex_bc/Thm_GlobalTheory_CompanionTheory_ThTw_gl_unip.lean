@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_bc.Thm_GlobalTheory_CompanionTheory_ThTw_gl_unip
 -- name    : GlobalTheory.CompanionTheory.ThTw.gl_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:04:28.308485+00:00
 -- url     : https://prove2.me/theorems/62bc529f-3f4f-5089-93f7-af5ada631f6a

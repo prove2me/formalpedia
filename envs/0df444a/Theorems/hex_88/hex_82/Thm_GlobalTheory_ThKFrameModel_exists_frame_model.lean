@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_82.Thm_GlobalTheory_ThKFrameModel_exists_frame_model
 -- name    : GlobalTheory.ThKFrameModel.exists_frame_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:29:45.757522+00:00
 -- url     : https://prove2.me/theorems/88827755-0f91-5a9e-85f7-45e2a74c4c98

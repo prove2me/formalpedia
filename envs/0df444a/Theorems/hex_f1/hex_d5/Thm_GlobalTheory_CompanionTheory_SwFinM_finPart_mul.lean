@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d5.Thm_GlobalTheory_CompanionTheory_SwFinM_finPart_mul
 -- name    : GlobalTheory.CompanionTheory.SwFinM.finPart_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:38:06.370759+00:00
 -- url     : https://prove2.me/theorems/f1d5b0d8-d119-5523-989f-e8bb01696c78

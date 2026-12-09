@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_df.Thm_GlobalTheory_T_flatMaps_heisenbergTranslation_law
 -- name    : GlobalTheory.T.flatMaps_heisenbergTranslation_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:40:43.095778+00:00
 -- url     : https://prove2.me/theorems/cedfadc6-e92d-545a-ae49-37992f777513

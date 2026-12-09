@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_2d.Thm_GlobalTheory_ChernReg_jet_zero
 -- name    : GlobalTheory.ChernReg.jet_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:15:25.34104+00:00
 -- url     : https://prove2.me/theorems/b52df610-f83d-5b34-9298-af24d01b19d8

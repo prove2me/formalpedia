@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_bd.Thm_Formalism_L2_GlobalTheoryTheory_ColOpen_vandN_hcSeq_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.ColOpen.vandN_hcSeq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:58:44.749804+00:00
 -- url     : https://prove2.me/theorems/72bded3d-8937-5cf9-aa46-f118efd16172

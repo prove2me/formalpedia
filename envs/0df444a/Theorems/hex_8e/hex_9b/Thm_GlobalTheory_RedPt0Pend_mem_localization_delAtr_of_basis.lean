@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_9b.Thm_GlobalTheory_RedPt0Pend_mem_localization_delAtr_of_basis
 -- name    : GlobalTheory.RedPt0Pend.mem_localization_delAtr_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:42:41.093385+00:00
 -- url     : https://prove2.me/theorems/8e9bd848-89db-5a33-91d6-f1b3b7cbf846

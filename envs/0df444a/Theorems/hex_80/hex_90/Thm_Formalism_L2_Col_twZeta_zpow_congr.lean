@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_90.Thm_Formalism_L2_Col_twZeta_zpow_congr
 -- name    : Formalism.L2.Col.twZeta_zpow_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:58:31.685786+00:00
 -- url     : https://prove2.me/theorems/8090476e-1c6f-5fca-ac60-5fc262d85ff4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_52.Thm_GlobalTheory_CompanionTheory_Ar_Rec_CompOver_rdU_apply
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.CompOver.rdU_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:17:15.466479+00:00
 -- url     : https://prove2.me/theorems/73527137-7b48-54e6-8002-c99703a77d3b

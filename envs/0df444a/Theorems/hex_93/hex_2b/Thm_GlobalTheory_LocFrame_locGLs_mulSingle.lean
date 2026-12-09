@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_2b.Thm_GlobalTheory_LocFrame_locGLs_mulSingle
 -- name    : GlobalTheory.LocFrame.locGLs_mulSingle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:48:01.789214+00:00
 -- url     : https://prove2.me/theorems/932b037e-6ce4-5a66-95a3-26c988410406

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_79.Thm_GlobalTheory_CompanionTheory_FJE_sh_mul_nzx
 -- name    : GlobalTheory.CompanionTheory.FJE.sh_mul_nzx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:04:53.659818+00:00
 -- url     : https://prove2.me/theorems/ea797136-48e2-5401-94d6-e2eb9b57a2ae

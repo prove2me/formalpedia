@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_3a.Thm_GlobalTheory_ShFam_BdArc_Leave_imTop_neBot
 -- name    : GlobalTheory.ShFam.BdArc.Leave.imTop_neBot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:42:17.615764+00:00
 -- url     : https://prove2.me/theorems/403a71e9-d469-5c39-a757-9fd07ee45a0a

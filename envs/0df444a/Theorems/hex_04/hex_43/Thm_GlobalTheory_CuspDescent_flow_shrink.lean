@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_43.Thm_GlobalTheory_CuspDescent_flow_shrink
 -- name    : GlobalTheory.CuspDescent.flow_shrink
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:39:56.838242+00:00
 -- url     : https://prove2.me/theorems/044394b4-12dd-550d-97d9-bde795e54554

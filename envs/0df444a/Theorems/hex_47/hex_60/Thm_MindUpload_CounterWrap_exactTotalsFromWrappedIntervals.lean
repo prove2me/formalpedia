@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_60.Thm_MindUpload_CounterWrap_exactTotalsFromWrappedIntervals
 -- name    : MindUpload.CounterWrap.exactTotalsFromWrappedIntervals
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-08T22:30:47.422355+00:00
 -- url     : https://prove2.me/theorems/47601775-1c58-5a88-8a50-85d178609844

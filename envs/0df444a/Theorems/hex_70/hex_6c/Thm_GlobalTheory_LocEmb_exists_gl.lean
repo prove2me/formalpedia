@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6c.Thm_GlobalTheory_LocEmb_exists_gl
 -- name    : GlobalTheory.LocEmb.exists_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:21:19.511578+00:00
 -- url     : https://prove2.me/theorems/706c5eea-ccf3-525b-9da9-7e5297e25ddd

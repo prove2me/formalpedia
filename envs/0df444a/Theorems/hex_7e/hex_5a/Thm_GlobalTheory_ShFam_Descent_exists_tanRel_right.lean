@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_5a.Thm_GlobalTheory_ShFam_Descent_exists_tanRel_right
 -- name    : GlobalTheory.ShFam.Descent.exists_tanRel_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:50:47.026641+00:00
 -- url     : https://prove2.me/theorems/7e5a5a3b-be5a-5792-8348-de2acb1d2a4e

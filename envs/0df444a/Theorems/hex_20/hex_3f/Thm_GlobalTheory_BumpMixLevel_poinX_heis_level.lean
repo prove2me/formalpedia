@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_3f.Thm_GlobalTheory_BumpMixLevel_poinX_heis_level
 -- name    : GlobalTheory.BumpMixLevel.poinX_heis_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T05:46:07.999877+00:00
 -- url     : https://prove2.me/theorems/203f2696-390c-55dd-b941-a826efd07751

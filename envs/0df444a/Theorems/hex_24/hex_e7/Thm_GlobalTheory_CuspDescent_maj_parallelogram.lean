@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e7.Thm_GlobalTheory_CuspDescent_maj_parallelogram
 -- name    : GlobalTheory.CuspDescent.maj_parallelogram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:39:27.521887+00:00
 -- url     : https://prove2.me/theorems/24e70d1d-e82d-568d-844b-74fdfca7969f

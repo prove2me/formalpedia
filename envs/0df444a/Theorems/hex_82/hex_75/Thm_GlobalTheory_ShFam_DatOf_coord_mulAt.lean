@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_75.Thm_GlobalTheory_ShFam_DatOf_coord_mulAt
 -- name    : GlobalTheory.ShFam.DatOf.coord_mulAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:09:17.305488+00:00
 -- url     : https://prove2.me/theorems/8275d4bf-6f5d-560c-95a0-fd26f763f5d2

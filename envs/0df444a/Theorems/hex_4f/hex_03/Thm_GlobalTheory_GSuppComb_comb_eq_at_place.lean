@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_03.Thm_GlobalTheory_GSuppComb_comb_eq_at_place
 -- name    : GlobalTheory.GSuppComb.comb_eq_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:19:33.222894+00:00
 -- url     : https://prove2.me/theorems/4f036bcc-2734-58cb-b8df-df2b0a6d9a0c

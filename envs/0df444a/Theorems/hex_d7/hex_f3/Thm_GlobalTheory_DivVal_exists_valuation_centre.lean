@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f3.Thm_GlobalTheory_DivVal_exists_valuation_centre
 -- name    : GlobalTheory.DivVal.exists_valuation_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:12:18.858408+00:00
 -- url     : https://prove2.me/theorems/d7f3831a-d2b1-5ff5-a0f4-d3265f044cff

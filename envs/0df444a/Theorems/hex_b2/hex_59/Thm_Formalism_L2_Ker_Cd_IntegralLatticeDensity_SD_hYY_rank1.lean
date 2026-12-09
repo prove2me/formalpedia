@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_59.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SD_hYY_rank1
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SD.hYY_rank1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:20:43.931382+00:00
 -- url     : https://prove2.me/theorems/b25954d6-2664-59c1-a879-ac3e70e4fcd3

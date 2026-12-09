@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_24.Thm_GlobalTheory_ShFam_IsDivNorm_exists_ball_lipschitz
 -- name    : GlobalTheory.ShFam.IsDivNorm.exists_ball_lipschitz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:42:00.47815+00:00
 -- url     : https://prove2.me/theorems/2a24b49f-65b3-56f1-b8ac-0968bac85222

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3b.Thm_GlobalTheory_SphEis_UnipCrd_gr_sub_right
 -- name    : GlobalTheory.SphEis.UnipCrd.gr_sub_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:16:01.731561+00:00
 -- url     : https://prove2.me/theorems/de3bb9c1-4099-554b-bf26-cc95c176db99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a3.Thm_PositivityTheory_Rg_Rsw_L_cutLow
 -- name    : PositivityTheory.Rg.Rsw.L.cutLow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:10:35.67753+00:00
 -- url     : https://prove2.me/theorems/3aa31e13-5280-5d4c-8f49-9a6f9e25b864

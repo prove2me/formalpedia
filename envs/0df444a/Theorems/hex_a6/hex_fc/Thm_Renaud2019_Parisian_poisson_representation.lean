@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_fc.Thm_Renaud2019_Parisian_poisson_representation
 -- name    : Renaud2019.Parisian.poisson_representation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T19:59:52.870262+00:00
 -- url     : https://prove2.me/theorems/a6fc6e8c-1de0-5a4d-a1b6-aad14d325332

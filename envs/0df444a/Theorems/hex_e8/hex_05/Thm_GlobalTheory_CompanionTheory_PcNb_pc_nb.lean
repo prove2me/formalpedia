@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_05.Thm_GlobalTheory_CompanionTheory_PcNb_pc_nb
 -- name    : GlobalTheory.CompanionTheory.PcNb.pc_nb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:04:24.513719+00:00
 -- url     : https://prove2.me/theorems/e8051e0b-8fe9-5cee-a081-8f7f0cf79425

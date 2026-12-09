@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_13.Thm_P2M_GlobalTheory_CompanionTheory_Ar_Plug_ArchimedeanSections_rdU_eq_of_reads__811af7f843ed
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_Plug_ArchimedeanSections_rdU_eq_of_reads__811af7f843ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:15:24.741909+00:00
 -- url     : https://prove2.me/theorems/ae133de2-bf1a-57e1-bb32-276468c9d0a8

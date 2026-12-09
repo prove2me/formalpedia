@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_15.Thm_GlobalTheory_PtDeg_fibre_iso_frame
 -- name    : GlobalTheory.PtDeg.fibre_iso_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:46:41.594924+00:00
 -- url     : https://prove2.me/theorems/32150570-822c-536a-ab31-9d873bb29d0d

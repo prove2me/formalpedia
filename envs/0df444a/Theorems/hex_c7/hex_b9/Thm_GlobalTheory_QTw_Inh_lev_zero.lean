@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b9.Thm_GlobalTheory_QTw_Inh_lev_zero
 -- name    : GlobalTheory.QTw.Inh.lev_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:40:17.985486+00:00
 -- url     : https://prove2.me/theorems/c7b9e3de-9552-5f6a-b8aa-4a77b3752ac2

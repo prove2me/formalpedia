@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ee.Thm_GlobalTheory_T_exists_unimodular_basis_selfDual_lattice_at_place
 -- name    : GlobalTheory.T.exists_unimodular_basis_selfDual_lattice_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:07:59.917137+00:00
 -- url     : https://prove2.me/theorems/bdee6219-23f0-5279-bdd0-10b51a507e17

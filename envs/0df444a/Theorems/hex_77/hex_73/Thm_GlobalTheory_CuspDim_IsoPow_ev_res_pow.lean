@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_73.Thm_GlobalTheory_CuspDim_IsoPow_ev_res_pow
 -- name    : GlobalTheory.CuspDim.IsoPow.ev_res_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:20:24.588493+00:00
 -- url     : https://prove2.me/theorems/7773712a-b8a3-5d8d-853a-0fc252685215

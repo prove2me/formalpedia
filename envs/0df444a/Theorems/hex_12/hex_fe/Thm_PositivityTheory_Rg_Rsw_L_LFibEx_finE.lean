@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_fe.Thm_PositivityTheory_Rg_Rsw_L_LFibEx_finE
 -- name    : PositivityTheory.Rg.Rsw.L.LFibEx.finE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:51:18.200512+00:00
 -- url     : https://prove2.me/theorems/12fea53f-3116-51c5-84bf-2d5cecb34239

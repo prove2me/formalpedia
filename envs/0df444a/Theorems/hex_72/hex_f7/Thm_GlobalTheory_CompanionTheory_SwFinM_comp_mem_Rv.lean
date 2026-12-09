@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f7.Thm_GlobalTheory_CompanionTheory_SwFinM_comp_mem_Rv
 -- name    : GlobalTheory.CompanionTheory.SwFinM.comp_mem_Rv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:06:44.445481+00:00
 -- url     : https://prove2.me/theorems/72f783e7-6304-5685-bf69-e2a4fcb234ef

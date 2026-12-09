@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c9.Thm_GlobalTheory_ChernReg_measurable_cutoff
 -- name    : GlobalTheory.ChernReg.measurable_cutoff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:14:55.186288+00:00
 -- url     : https://prove2.me/theorems/3ec9b197-256d-5570-a4e8-05033947f1b7

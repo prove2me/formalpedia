@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e2.Thm_GlobalTheory_GenBasis_fromGen_snd
 -- name    : GlobalTheory.GenBasis.fromGen_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:20:25.715223+00:00
 -- url     : https://prove2.me/theorems/9fe2ed12-9b72-543b-874f-fd14a16ea873

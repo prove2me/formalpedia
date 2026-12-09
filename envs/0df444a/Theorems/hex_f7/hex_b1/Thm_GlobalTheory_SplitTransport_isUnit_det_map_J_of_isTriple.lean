@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b1.Thm_GlobalTheory_SplitTransport_isUnit_det_map_J_of_isTriple
 -- name    : GlobalTheory.SplitTransport.isUnit_det_map_J_of_isTriple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:15:20.009241+00:00
 -- url     : https://prove2.me/theorems/f7b19e9f-76b9-5e27-8fb2-386b1d7ea91c

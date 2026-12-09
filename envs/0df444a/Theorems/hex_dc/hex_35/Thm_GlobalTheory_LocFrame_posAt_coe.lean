@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_35.Thm_GlobalTheory_LocFrame_posAt_coe
 -- name    : GlobalTheory.LocFrame.posAt_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:12:39.851806+00:00
 -- url     : https://prove2.me/theorems/dc3551f9-7dc4-5f9c-850b-6e5fb5ddf231

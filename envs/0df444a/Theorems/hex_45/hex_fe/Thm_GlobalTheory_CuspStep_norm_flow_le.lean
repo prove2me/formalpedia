@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_fe.Thm_GlobalTheory_CuspStep_norm_flow_le
 -- name    : GlobalTheory.CuspStep.norm_flow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:39:12.340399+00:00
 -- url     : https://prove2.me/theorems/45fea27a-9e13-5108-88bc-834a0da75762

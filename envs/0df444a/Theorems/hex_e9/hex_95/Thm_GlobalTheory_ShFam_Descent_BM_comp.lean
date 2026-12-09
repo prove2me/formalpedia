@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_95.Thm_GlobalTheory_ShFam_Descent_BM_comp
 -- name    : GlobalTheory.ShFam.Descent.BM.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:47:53.818839+00:00
 -- url     : https://prove2.me/theorems/e9952567-ef78-5c2a-abba-e2b7ecff0b0d

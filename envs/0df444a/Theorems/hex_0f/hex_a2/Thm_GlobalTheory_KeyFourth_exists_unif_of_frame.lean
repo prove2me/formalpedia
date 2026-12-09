@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a2.Thm_GlobalTheory_KeyFourth_exists_unif_of_frame
 -- name    : GlobalTheory.KeyFourth.exists_unif_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:45:44.182941+00:00
 -- url     : https://prove2.me/theorems/0fa2ce59-64fc-5da1-b40d-1e65453db62e

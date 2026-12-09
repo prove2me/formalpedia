@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_0b.Thm_GlobalTheory_HCAlphaGL_continuous_translate
 -- name    : GlobalTheory.HCAlphaGL.continuous_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:44:53.16721+00:00
 -- url     : https://prove2.me/theorems/180b851f-9f2f-5e09-ba1d-c6a60856c5cb

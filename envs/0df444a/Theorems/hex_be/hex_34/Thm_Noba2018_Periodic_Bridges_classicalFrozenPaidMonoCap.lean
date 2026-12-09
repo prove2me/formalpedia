@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_34.Thm_Noba2018_Periodic_Bridges_classicalFrozenPaidMonoCap
 -- name    : Noba2018.Periodic.Bridges.classicalFrozenPaidMonoCap
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T20:01:10.876348+00:00
 -- url     : https://prove2.me/theorems/be346756-787c-50e0-a053-96969f16514e

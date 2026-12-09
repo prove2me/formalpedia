@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_db.Thm_GlobalTheory_CuspDim_IsoPow_res_res
 -- name    : GlobalTheory.CuspDim.IsoPow.res_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:18:13.79924+00:00
 -- url     : https://prove2.me/theorems/e7dbf852-ae57-5308-b159-f2c387410da0

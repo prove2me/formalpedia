@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_44.Thm_GlobalTheory_NormRatio_eq_top_of_eq_conj
 -- name    : GlobalTheory.NormRatio.eq_top_of_eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:12:43.002202+00:00
 -- url     : https://prove2.me/theorems/bd446c75-fa4c-5f00-a84f-7ca5cff86561

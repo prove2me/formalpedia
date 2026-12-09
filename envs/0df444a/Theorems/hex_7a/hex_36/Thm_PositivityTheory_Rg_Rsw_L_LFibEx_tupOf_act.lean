@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_36.Thm_PositivityTheory_Rg_Rsw_L_LFibEx_tupOf_act
 -- name    : PositivityTheory.Rg.Rsw.L.LFibEx.tupOf_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:47:13.55902+00:00
 -- url     : https://prove2.me/theorems/7a369629-f204-5b6e-933b-3fa4ed1e21ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_68.Thm_GlobalTheory_CompanionTheory_ThTw_rat_quad
 -- name    : GlobalTheory.CompanionTheory.ThTw.rat_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:08:34.512233+00:00
 -- url     : https://prove2.me/theorems/ca683985-56bd-5f53-b892-1768f68b227e

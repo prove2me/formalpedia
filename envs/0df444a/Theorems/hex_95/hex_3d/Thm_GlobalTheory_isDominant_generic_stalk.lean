@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3d.Thm_GlobalTheory_isDominant_generic_stalk
 -- name    : GlobalTheory.isDominant_generic_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:19:29.116139+00:00
 -- url     : https://prove2.me/theorems/953d6b44-1600-57dc-b02b-66a72fe4f694

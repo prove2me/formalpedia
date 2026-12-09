@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_8a.Thm_PositivityTheory_PfSWUS_SwsHwfin_mapMatrix_blk4
 -- name    : PositivityTheory.PfSWUS.SwsHwfin.mapMatrix_blk4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:48:05.614838+00:00
 -- url     : https://prove2.me/theorems/368a797c-3159-5b2f-bcf5-f51ba7be91e1

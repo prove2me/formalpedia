@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_0e.Thm_GlobalTheory_QPl_PinTest_pin_ne_zero
 -- name    : GlobalTheory.QPl.PinTest.pin_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:38:33.68633+00:00
 -- url     : https://prove2.me/theorems/3f0eddbf-ca52-523f-8cf2-1ee8efb5317d

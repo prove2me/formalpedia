@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a1.Thm_GlobalTheory_InputsAtRecord_genOK_refill
 -- name    : GlobalTheory.InputsAtRecord.genOK_refill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:22:25.694927+00:00
 -- url     : https://prove2.me/theorems/19a1a10f-7dfe-5207-8c45-c1d1db83b456

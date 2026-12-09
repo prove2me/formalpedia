@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_9d.Thm_GlobalTheory_FixedConj_core0
 -- name    : GlobalTheory.FixedConj.core0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:25:51.438372+00:00
 -- url     : https://prove2.me/theorems/709df3fe-c413-5fcd-b038-a5425e7fb0c0

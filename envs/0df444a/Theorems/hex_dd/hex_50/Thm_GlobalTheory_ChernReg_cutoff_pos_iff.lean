@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_50.Thm_GlobalTheory_ChernReg_cutoff_pos_iff
 -- name    : GlobalTheory.ChernReg.cutoff_pos_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:15:25.38543+00:00
 -- url     : https://prove2.me/theorems/dd50ef9a-d546-53c4-8f4f-74759cf65a00

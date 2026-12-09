@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_08.Thm_Formalism_L2_SG_Pf_TupActB_cong_at_pair
 -- name    : Formalism.L2.SG.Pf.TupActB.cong_at_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:26:18.241055+00:00
 -- url     : https://prove2.me/theorems/e8080fe2-60ea-5d45-9b57-a75147d9fa01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_27.Thm_GlobalTheory_TypeFrameCover_typePrime_eq
 -- name    : GlobalTheory.TypeFrameCover.typePrime_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:13:18.731739+00:00
 -- url     : https://prove2.me/theorems/82273a9e-dce0-513a-ba9e-e530e1d380aa

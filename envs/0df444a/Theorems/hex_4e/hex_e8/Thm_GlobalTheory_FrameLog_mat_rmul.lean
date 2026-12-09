@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e8.Thm_GlobalTheory_FrameLog_mat_rmul
 -- name    : GlobalTheory.FrameLog.mat_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:17:47.837757+00:00
 -- url     : https://prove2.me/theorems/4ee8c7a3-3be1-5789-a58e-3ed1e598333b

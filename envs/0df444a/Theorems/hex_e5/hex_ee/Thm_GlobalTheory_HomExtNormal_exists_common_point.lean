@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ee.Thm_GlobalTheory_HomExtNormal_exists_common_point
 -- name    : GlobalTheory.HomExtNormal.exists_common_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:47:27.683583+00:00
 -- url     : https://prove2.me/theorems/e5eef5bf-6f26-58a6-9662-18e2469cf069

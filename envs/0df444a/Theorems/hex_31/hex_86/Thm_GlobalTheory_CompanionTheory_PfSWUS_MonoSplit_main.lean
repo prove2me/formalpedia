@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_86.Thm_GlobalTheory_CompanionTheory_PfSWUS_MonoSplit_main
 -- name    : GlobalTheory.CompanionTheory.PfSWUS.MonoSplit.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:40:06.695426+00:00
 -- url     : https://prove2.me/theorems/31864e58-82e1-5bc3-822f-c155af465eba

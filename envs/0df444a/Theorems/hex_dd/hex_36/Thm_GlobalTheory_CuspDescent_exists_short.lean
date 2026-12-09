@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_36.Thm_GlobalTheory_CuspDescent_exists_short
 -- name    : GlobalTheory.CuspDescent.exists_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:18:10.515828+00:00
 -- url     : https://prove2.me/theorems/dd36e382-fcd9-5874-b688-453cf200f37d

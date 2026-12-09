@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_85.Thm_GlobalTheory_CompanionTheory_Ar_Plug_ArchimedeanSections_rdU_apply
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.rdU_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:39:13.986021+00:00
 -- url     : https://prove2.me/theorems/c085efb3-2832-5414-b94c-1fde244a3fbd

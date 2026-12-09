@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c6.Thm_GlobalTheory_T_flatMap_besselToFourierJacobi_localModel
 -- name    : GlobalTheory.T.flatMap_besselToFourierJacobi_localModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:16:28.078116+00:00
 -- url     : https://prove2.me/theorems/f3c6a680-3eba-5264-9eba-97d6a7e6c774

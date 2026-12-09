@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_39.Thm_GlobalTheory_SplitTransport_om_right
 -- name    : GlobalTheory.SplitTransport.om_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:49:27.752989+00:00
 -- url     : https://prove2.me/theorems/2a3991ed-403e-5ea9-a90a-cb8429b6fcd2

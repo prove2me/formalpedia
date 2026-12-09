@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_2e.Thm_GlobalTheory_ProjCore_proj_mem_latCore
 -- name    : GlobalTheory.ProjCore.proj_mem_latCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:06:17.218479+00:00
 -- url     : https://prove2.me/theorems/812e17eb-fc8b-5130-bcc2-0158f3f522e5

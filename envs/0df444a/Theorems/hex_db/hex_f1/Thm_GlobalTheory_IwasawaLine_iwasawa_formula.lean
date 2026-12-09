@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f1.Thm_GlobalTheory_IwasawaLine_iwasawa_formula
 -- name    : GlobalTheory.IwasawaLine.iwasawa_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:20:49.266325+00:00
 -- url     : https://prove2.me/theorems/dbf15594-65d9-54c6-8312-52c58bb298ea

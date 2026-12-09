@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_02.Thm_GlobalTheory_LocFrame_weilChar_piW
 -- name    : GlobalTheory.LocFrame.weilChar_piW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:50:04.404408+00:00
 -- url     : https://prove2.me/theorems/7b022375-2f7d-58a6-972c-6982eceaf7b7

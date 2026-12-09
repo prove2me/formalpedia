@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_5e.Thm_GlobalTheory_ResLine_iwasawaHeight_isHt
 -- name    : GlobalTheory.ResLine.iwasawaHeight_isHt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:08:15.360698+00:00
 -- url     : https://prove2.me/theorems/155e5191-5ed3-52df-8fa6-77034775ad1d

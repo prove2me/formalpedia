@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_5f.Thm_PositivityTheory_PfSWUS_SwsHwfin_nu2_eq_modu
 -- name    : PositivityTheory.PfSWUS.SwsHwfin.nu2_eq_modu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:48:46.044189+00:00
 -- url     : https://prove2.me/theorems/bb5f9d71-f9b5-56c8-856f-eb8db8e79398

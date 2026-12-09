@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_78.Thm_Formalism_L2_SG_Pf_stepNormOneG_holds
 -- name    : Formalism.L2.SG.Pf.stepNormOneG_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:26:05.663152+00:00
 -- url     : https://prove2.me/theorems/cf7825c5-3858-5e70-b499-54f47e2f2c12

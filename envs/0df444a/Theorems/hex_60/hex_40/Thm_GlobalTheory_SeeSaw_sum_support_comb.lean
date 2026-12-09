@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_40.Thm_GlobalTheory_SeeSaw_sum_support_comb
 -- name    : GlobalTheory.SeeSaw.sum_support_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:44:52.181357+00:00
 -- url     : https://prove2.me/theorems/604046e1-0b32-5704-bede-07706855f518

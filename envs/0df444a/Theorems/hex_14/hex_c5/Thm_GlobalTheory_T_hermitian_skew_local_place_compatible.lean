@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c5.Thm_GlobalTheory_T_hermitian_skew_local_place_compatible
 -- name    : GlobalTheory.T.hermitian_skew_local_place_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:29:05.660805+00:00
 -- url     : https://prove2.me/theorems/14c5a195-2601-5a01-b580-7104f4343ad5

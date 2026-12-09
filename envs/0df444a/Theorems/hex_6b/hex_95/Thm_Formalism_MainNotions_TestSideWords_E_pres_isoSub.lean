@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_95.Thm_Formalism_MainNotions_TestSideWords_E_pres_isoSub
 -- name    : Formalism.MainNotions.TestSideWords.E_pres_isoSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:57:27.915527+00:00
 -- url     : https://prove2.me/theorems/6b955a3f-9f3f-5b44-8375-9d29ea60060a

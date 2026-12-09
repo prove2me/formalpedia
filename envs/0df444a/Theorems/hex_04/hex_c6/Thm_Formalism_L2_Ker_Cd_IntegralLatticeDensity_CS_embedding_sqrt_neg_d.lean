@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c6.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_CS_embedding_sqrt_neg_d
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.CS.embedding_sqrt_neg_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:17:44.006037+00:00
 -- url     : https://prove2.me/theorems/04c63f3f-d1d0-5a54-8d3e-a29e31ab6bfe

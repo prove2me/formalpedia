@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_d9.Thm_GlobalTheory_ResLine_LeviFacts_levi_facts
 -- name    : GlobalTheory.ResLine.LeviFacts.levi_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:25:03.632184+00:00
 -- url     : https://prove2.me/theorems/0fd9019d-d116-5742-b2bb-8b238a3f2bd5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a9.Thm_GlobalTheory_T_isCompact_level_height_scales_isotropicFrame
 -- name    : GlobalTheory.T.isCompact_level_height_scales_isotropicFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:44:26.925029+00:00
 -- url     : https://prove2.me/theorems/98a9d0a6-dd4f-5e1c-b9a9-8dfa5a62af5d

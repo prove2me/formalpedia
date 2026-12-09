@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e3.Thm_GlobalTheory_T_config_a_stabilizer_integral_converges
 -- name    : GlobalTheory.T.config_a_stabilizer_integral_converges
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:25:34.206997+00:00
 -- url     : https://prove2.me/theorems/a3e34dfd-565d-5f53-9e37-c7608ff35575

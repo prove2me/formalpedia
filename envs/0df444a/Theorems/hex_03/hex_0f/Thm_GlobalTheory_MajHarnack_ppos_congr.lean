@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0f.Thm_GlobalTheory_MajHarnack_ppos_congr
 -- name    : GlobalTheory.MajHarnack.ppos_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:41:00.631957+00:00
 -- url     : https://prove2.me/theorems/030f9244-b21c-5958-af4a-8f29f8164b49

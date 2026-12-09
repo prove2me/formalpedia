@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_00.Thm_GlobalTheory_ResLine_lintegral_two_step_unfolding
 -- name    : GlobalTheory.ResLine.lintegral_two_step_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:11:59.051151+00:00
 -- url     : https://prove2.me/theorems/570060fb-14d2-5527-97d2-ca2b39b81bd8

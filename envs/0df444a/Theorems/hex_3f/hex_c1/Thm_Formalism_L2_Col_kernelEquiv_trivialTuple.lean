@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c1.Thm_Formalism_L2_Col_kernelEquiv_trivialTuple
 -- name    : Formalism.L2.Col.kernelEquiv_trivialTuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:36:28.232009+00:00
 -- url     : https://prove2.me/theorems/3fc1964b-6626-560b-b876-b05a85376227

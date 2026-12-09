@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e3.Thm_GlobalTheory_CuspStep_half_plane_bound
 -- name    : GlobalTheory.CuspStep.half_plane_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:39:15.212485+00:00
 -- url     : https://prove2.me/theorems/5ce35f48-a63f-5961-ad65-cfec77d2ba6f

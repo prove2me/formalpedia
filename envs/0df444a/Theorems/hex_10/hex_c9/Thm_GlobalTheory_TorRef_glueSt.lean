@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c9.Thm_GlobalTheory_TorRef_glueSt
 -- name    : GlobalTheory.TorRef.glueSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:48:49.80349+00:00
 -- url     : https://prove2.me/theorems/10c93858-9458-576b-ac74-79a367f640d3

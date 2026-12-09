@@ -29266,9 +29266,9 @@
 {"parent": "GlobalTheory.LiftAdjointBlock.range_adjoint_le", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ClassPresExtMemExtBijIsom", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftAdjointBlock.range_adjoint_le", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftTransferHeckePolySplitPrimeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftAdjointBlock.range_adjoint_le", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftLevelsGoodPrimesProperties", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LiftAdjointBlock.range_adjoint_le", "child": "Formalism.L2.Col.LocOp.adjoint", "via": ["statement"]}
+{"parent": "GlobalTheory.LiftAdjointBlock.range_adjoint_le", "child": "Formalism.L2.Col.LocOp.adjoint", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftAdjointBlock.range_adjoint_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinRepApply", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LiftAdjointBlock.range_adjoint_le", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
+{"parent": "GlobalTheory.LiftAdjointBlock.range_adjoint_le", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftAdjointBlock.range_adjoint_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RangeAdjointThetaLiftLeBlockEigenspaceSpan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftAdjointBlock.range_adjoint_le", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_FamilySplitOperatorsEqLabelOperatorsModels", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftAdjointBlock.range_adjoint_le", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
@@ -37695,7 +37695,7 @@
 {"parent": "GlobalTheory.SplitCoordModel.bijOn_and_om_linear", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsInvariantForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCoordModel.bijOn_and_om_linear", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchrodingerModelIsometryHalfLatticeVolumeOneStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCoordModel.bijOn_and_om_linear", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_OmPlaceModelLinear", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitCoordModel.bijOn_and_om_linear", "child": "GlobalTheory.PlaceModelSum.IsOrthSum.idem", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitCoordModel.bijOn_and_om_linear", "child": "GlobalTheory.PlaceModelSum.IsOrthSum.idem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCoordModel.bijOn_and_om_linear", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsIntOv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCoordModel.bijOn_and_om_linear", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RestrictedTensorBasePointNormSq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCoordModel.bijOn_and_om_linear", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralMulConjSelf", "via": ["solution", "statement"]}
@@ -64476,21 +64476,21 @@
 {"parent": "GlobalTheory.BCT.IntUnitConj.main", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventuallyUnitaryConjOfSameEllipticCharpolyInert", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.IntUnitConj.main", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsUnifAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.IntUnitConj.main", "child": "GlobalTheory.MatrixEntryBound.main", "via": ["solution", "statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Membership_Supplement_dirTensorPow", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Membership_Uncontrolled", "via": ["statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Membership_Supplement_dirTensorPow", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Membership_Uncontrolled", "via": ["solution", "statement"]}
 {"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Membership_gatesRev", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Example_qex", "via": ["statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Example_qex", "via": ["solution", "statement"]}
 {"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Membership_gates12", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Membership_readFp", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QAlgorithms_Defs_Circuit", "via": ["statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Membership_readFp", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QAlgorithms_Defs_Circuit", "via": ["solution", "statement"]}
 {"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "Section5Verified_Section5OrientationDecision", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "Section5Verified_Section5MixedQEXMeasurement", "via": ["statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "Section5Verified_Section5MixedQEXMeasurement", "via": ["solution", "statement"]}
 {"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "Section5Verified_Section5OrientationAmplification", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Membership_Supplement_ForwardOnly", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "Section5Verified_Section5OrientationLayout", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "HKOT23_PureTomography", "via": ["statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Membership_Supplement_ForwardOnly", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "Section5Verified_Section5OrientationLayout", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "HKOT23_PureTomography", "via": ["solution", "statement"]}
 {"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Membership_Supplement_probMixed", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Membership_Supplement_padDensity", "via": ["statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Membership_Supplement_padDensity", "via": ["solution", "statement"]}
 {"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QuantumLTF_Membership_Supplement_IsStateOnSpan", "via": ["statement"]}
 {"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks", "child": "QAlgorithms_Defs_MatrixDistances", "via": ["statement"]}
 {"parent": "GlobalTheory.DoubledPlaneEmb.coef_mul_self", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsDblOf", "via": ["solution", "statement"]}

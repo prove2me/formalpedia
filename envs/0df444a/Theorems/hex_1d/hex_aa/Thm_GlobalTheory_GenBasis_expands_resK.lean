@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_aa.Thm_GlobalTheory_GenBasis_expands_resK
 -- name    : GlobalTheory.GenBasis.expands_resK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:47:27.44942+00:00
 -- url     : https://prove2.me/theorems/1daa4738-2733-5e1b-b53e-986ed73af6c6

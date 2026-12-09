@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0e.Thm_Formalism_L2_Col_hd_red_surjective
 -- name    : Formalism.L2.Col.hd_red_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:43:09.943233+00:00
 -- url     : https://prove2.me/theorems/4c0e3179-831f-51dd-9f8d-18197ef01257

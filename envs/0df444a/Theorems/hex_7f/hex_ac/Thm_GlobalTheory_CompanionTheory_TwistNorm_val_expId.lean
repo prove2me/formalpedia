@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ac.Thm_GlobalTheory_CompanionTheory_TwistNorm_val_expId
 -- name    : GlobalTheory.CompanionTheory.TwistNorm.val_expId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:15:54.268291+00:00
 -- url     : https://prove2.me/theorems/7facd2af-db7a-5c8f-b9cc-3136f077b970

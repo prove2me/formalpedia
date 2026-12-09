@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_30.Thm_GlobalTheory_T_evalAll_and_norm_eq_one_of_conjVec
 -- name    : GlobalTheory.T.evalAll_and_norm_eq_one_of_conjVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:15:52.719593+00:00
 -- url     : https://prove2.me/theorems/26307378-6ce0-5079-8790-2dde6045b03a

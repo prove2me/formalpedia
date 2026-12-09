@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_42.Thm_GlobalTheory_ChernReg_polMat_form
 -- name    : GlobalTheory.ChernReg.polMat_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:20:10.413876+00:00
 -- url     : https://prove2.me/theorems/a5422e2c-f4ca-5c78-b109-0debf0b92710

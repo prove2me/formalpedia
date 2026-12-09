@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_54.Thm_GlobalTheory_T_theta_of_heisenberg_intertwiner_bounded_at_zero
 -- name    : GlobalTheory.T.theta_of_heisenberg_intertwiner_bounded_at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:57:35.267941+00:00
 -- url     : https://prove2.me/theorems/f6541f1d-dcef-5532-9657-52c4fbf05aa1

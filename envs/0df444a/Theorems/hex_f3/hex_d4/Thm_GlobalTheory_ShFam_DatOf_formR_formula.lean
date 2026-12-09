@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d4.Thm_GlobalTheory_ShFam_DatOf_formR_formula
 -- name    : GlobalTheory.ShFam.DatOf.formR_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:08:24.476465+00:00
 -- url     : https://prove2.me/theorems/f3d4d733-e2c3-5603-908f-c87a509d2f34

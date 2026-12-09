@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f6.Thm_GlobalTheory_LieMetExist_smC_of_holoOn
 -- name    : GlobalTheory.LieMetExist.smC_of_holoOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:43:25.969139+00:00
 -- url     : https://prove2.me/theorems/48f6eea3-7f27-51f4-bc28-a737a65050ce

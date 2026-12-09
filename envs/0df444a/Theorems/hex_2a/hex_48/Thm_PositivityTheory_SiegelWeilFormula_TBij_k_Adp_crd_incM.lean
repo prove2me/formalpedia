@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_48.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_crd_incM
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.crd_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:16:07.907845+00:00
 -- url     : https://prove2.me/theorems/2a482814-4736-5b26-b3df-3373439b44fd

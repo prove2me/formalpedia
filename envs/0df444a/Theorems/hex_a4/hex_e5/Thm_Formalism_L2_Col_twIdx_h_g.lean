@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e5.Thm_Formalism_L2_Col_twIdx_h_g
 -- name    : Formalism.L2.Col.twIdx_h_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:13:57.917744+00:00
 -- url     : https://prove2.me/theorems/a4e54bfc-62db-5610-88c9-7b9bf8e7caec

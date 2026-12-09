@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_41.Thm_GlobalTheory_MajHarnack_cross_mulVec
 -- name    : GlobalTheory.MajHarnack.cross_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:18:42.376089+00:00
 -- url     : https://prove2.me/theorems/c84149f7-fe4b-5914-aa49-dd1e7023bee7

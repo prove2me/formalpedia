@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e0.Thm_GlobalTheory_FinPl_AllBij_sum_rep_eq
 -- name    : GlobalTheory.FinPl.AllBij.sum_rep_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:51:03.766124+00:00
 -- url     : https://prove2.me/theorems/c8e05414-7009-52d7-b337-71a25875c0aa

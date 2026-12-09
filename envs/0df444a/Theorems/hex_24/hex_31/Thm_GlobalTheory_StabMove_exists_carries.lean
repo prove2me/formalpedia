@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_31.Thm_GlobalTheory_StabMove_exists_carries
 -- name    : GlobalTheory.StabMove.exists_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:23:42.291035+00:00
 -- url     : https://prove2.me/theorems/243112a9-b90a-5668-9c2e-d1c8784bc428

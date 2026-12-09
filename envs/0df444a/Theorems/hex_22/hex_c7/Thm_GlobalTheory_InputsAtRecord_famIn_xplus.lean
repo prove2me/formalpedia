@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c7.Thm_GlobalTheory_InputsAtRecord_famIn_xplus
 -- name    : GlobalTheory.InputsAtRecord.famIn_xplus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:48:25.400055+00:00
 -- url     : https://prove2.me/theorems/22c7ba8d-9778-5c03-9b69-e1d8c7d390bf

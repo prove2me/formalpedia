@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_74.Thm_GlobalTheory_Core_Rk_OntoDer_exists_summable_bound
 -- name    : GlobalTheory.Core.Rk.OntoDer.exists_summable_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:16:39.466956+00:00
 -- url     : https://prove2.me/theorems/837436f0-6981-53e2-ac78-a4ae3e82011a

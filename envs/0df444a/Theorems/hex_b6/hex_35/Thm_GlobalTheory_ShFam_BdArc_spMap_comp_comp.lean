@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_35.Thm_GlobalTheory_ShFam_BdArc_spMap_comp_comp
 -- name    : GlobalTheory.ShFam.BdArc.spMap_comp_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:16:37.93923+00:00
 -- url     : https://prove2.me/theorems/b635d9b6-ff18-5557-8d80-9d4890767bc3

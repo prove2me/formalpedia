@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_cb.Thm_GlobalTheory_GelfandKazhdanHerm_exists_invariant_hermitian
 -- name    : GlobalTheory.GelfandKazhdanHerm.exists_invariant_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:16:20.137084+00:00
 -- url     : https://prove2.me/theorems/d4cb0ce7-5763-5b15-8a10-007b31673c45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c2.Thm_Formalism_MainNotions_TestSideWords_nsStep_of
 -- name    : Formalism.MainNotions.TestSideWords.nsStep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:58:35.163959+00:00
 -- url     : https://prove2.me/theorems/2fc28bd2-2501-56aa-ad85-8ef9d7d4c161

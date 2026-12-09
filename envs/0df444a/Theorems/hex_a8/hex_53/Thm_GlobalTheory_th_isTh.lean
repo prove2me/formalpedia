@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_53.Thm_GlobalTheory_th_isTh
 -- name    : GlobalTheory.th_isTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:09:43.649628+00:00
 -- url     : https://prove2.me/theorems/a85329c1-2609-5b22-9969-7f2a2514b391

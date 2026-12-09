@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4e.Thm_GlobalTheory_ShFam_OrbitLimit_span_col
 -- name    : GlobalTheory.ShFam.OrbitLimit.span_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:45:32.478479+00:00
 -- url     : https://prove2.me/theorems/f04ec3c0-ba7f-56f7-badc-ca77aaae8beb

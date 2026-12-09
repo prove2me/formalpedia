@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_34.Thm_GlobalTheory_QTw_Inh_piA_finite
 -- name    : GlobalTheory.QTw.Inh.piA_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:38:38.656172+00:00
 -- url     : https://prove2.me/theorems/ef34ebe7-1a3f-590c-a223-c2a5935d55ba

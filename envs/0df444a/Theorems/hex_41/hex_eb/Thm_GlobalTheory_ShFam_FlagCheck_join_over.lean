@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_eb.Thm_GlobalTheory_ShFam_FlagCheck_join_over
 -- name    : GlobalTheory.ShFam.FlagCheck.join_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:43:17.418226+00:00
 -- url     : https://prove2.me/theorems/41eb608b-6d28-5bf0-97af-14b1b5c8d1ab

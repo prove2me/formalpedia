@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_9e.Thm_GlobalTheory_SecondBaseChar_val_le_of_mem_inv
 -- name    : GlobalTheory.SecondBaseChar.val_le_of_mem_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:06:22.25049+00:00
 -- url     : https://prove2.me/theorems/cc9e571d-7f0a-5a6d-aaaf-47528d37b1ed

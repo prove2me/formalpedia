@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c7.Thm_Formalism_L2_Col_twAn_lam_mem
 -- name    : Formalism.L2.Col.twAn_lam_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:16:23.530312+00:00
 -- url     : https://prove2.me/theorems/ffc746f0-182d-5c7f-8490-1ecd882ee482

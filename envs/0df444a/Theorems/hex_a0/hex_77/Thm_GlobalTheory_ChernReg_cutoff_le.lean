@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_77.Thm_GlobalTheory_ChernReg_cutoff_le
 -- name    : GlobalTheory.ChernReg.cutoff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:19:21.334218+00:00
 -- url     : https://prove2.me/theorems/a0775187-08b2-5911-a148-588a63e48baf

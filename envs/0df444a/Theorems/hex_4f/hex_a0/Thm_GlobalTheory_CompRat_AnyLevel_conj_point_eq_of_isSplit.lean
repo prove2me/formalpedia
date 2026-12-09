@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a0.Thm_GlobalTheory_CompRat_AnyLevel_conj_point_eq_of_isSplit
 -- name    : GlobalTheory.CompRat.AnyLevel.conj_point_eq_of_isSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:17:09.009801+00:00
 -- url     : https://prove2.me/theorems/4fa070b8-6aee-5c88-a4aa-fe304e7676da
