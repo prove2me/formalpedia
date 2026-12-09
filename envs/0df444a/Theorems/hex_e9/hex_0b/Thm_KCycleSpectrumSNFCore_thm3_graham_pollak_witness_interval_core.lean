@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0b.Thm_KCycleSpectrumSNFCore_thm3_graham_pollak_witness_interval_core
 -- name    : KCycleSpectrumSNFCore.thm3_graham_pollak_witness_interval_core
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T16:43:32.744095+00:00
 -- url     : https://prove2.me/theorems/e90b560c-72f9-58ed-84bf-2c7609d77dc5

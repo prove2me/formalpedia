@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_90.Thm_DPVerify_lemma_4_2
 -- name    : DPVerify.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T07:54:22.938306+00:00
 -- url     : https://prove2.me/theorems/c3900e35-6e8c-4361-91f8-5fbdb5cdc3e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f4.Thm_GlobalTheory_exists_common_denominator
 -- name    : GlobalTheory.exists_common_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:45:54.617907+00:00
 -- url     : https://prove2.me/theorems/11f4a4e7-3b82-5562-aa3f-19b2329d9a9b

@@ -31270,33 +31270,33 @@
 {"parent": "DPVerify.Supplement.theorem_5_1", "child": "DPVerify_Supplement_IsProductPMF", "via": ["statement"]}
 {"parent": "DPVerify.Supplement.theorem_5_1", "child": "PrivLearn_Generic_Privacy", "via": ["statement"]}
 {"parent": "DPVerify.Supplement.theorem_5_1", "child": "TTTSampling_tvDist", "via": ["statement"]}
-{"parent": "DPVerify.Supplement.theorem_6_2", "child": "DPVerify_Supplement_MultiAMProtocol", "via": ["statement"]}
-{"parent": "DPVerify.Supplement.theorem_6_2", "child": "PrivLearn_Generic_Privacy", "via": ["statement"]}
-{"parent": "DPVerify.corollary_4_5", "child": "DPVerify_AMProtocol", "via": ["statement"]}
-{"parent": "DPVerify.corollary_4_5", "child": "DPVerify_AMProtocol_IsDP", "via": ["statement"]}
-{"parent": "DPVerify.corollary_4_5", "child": "DPVerify_OneRoundProtocol", "via": ["statement"]}
-{"parent": "DPVerify.corollary_4_5", "child": "DPVerify_OneRoundProtocol_IsDP", "via": ["statement"]}
-{"parent": "DPVerify.expected_tv_le_disagreement", "child": "DPVerify_IsReplicableAt", "via": ["statement"]}
-{"parent": "DPVerify.expected_tv_le_disagreement", "child": "DPVerify_RandAlg", "via": ["statement"]}
-{"parent": "DPVerify.gate_bounds", "child": "DPVerify_gate", "via": ["statement"]}
-{"parent": "DPVerify.gate_bounds", "child": "DPVerify_gridMean", "via": ["statement"]}
+{"parent": "DPVerify.Supplement.theorem_6_2", "child": "DPVerify_Supplement_MultiAMProtocol", "via": ["solution", "statement"]}
+{"parent": "DPVerify.Supplement.theorem_6_2", "child": "PrivLearn_Generic_Privacy", "via": ["solution", "statement"]}
+{"parent": "DPVerify.corollary_4_5", "child": "DPVerify_AMProtocol", "via": ["solution", "statement"]}
+{"parent": "DPVerify.corollary_4_5", "child": "DPVerify_AMProtocol_IsDP", "via": ["solution", "statement"]}
+{"parent": "DPVerify.corollary_4_5", "child": "DPVerify_OneRoundProtocol", "via": ["solution", "statement"]}
+{"parent": "DPVerify.corollary_4_5", "child": "DPVerify_OneRoundProtocol_IsDP", "via": ["solution", "statement"]}
+{"parent": "DPVerify.expected_tv_le_disagreement", "child": "DPVerify_IsReplicableAt", "via": ["solution", "statement"]}
+{"parent": "DPVerify.expected_tv_le_disagreement", "child": "DPVerify_RandAlg", "via": ["solution", "statement"]}
+{"parent": "DPVerify.gate_bounds", "child": "DPVerify_gate", "via": ["solution", "statement"]}
+{"parent": "DPVerify.gate_bounds", "child": "DPVerify_gridMean", "via": ["solution", "statement"]}
 {"parent": "DPVerify.integral_bound", "child": "DPVerify_gridMean", "via": ["solution", "statement"]}
-{"parent": "DPVerify.lemma_4_2", "child": "DPVerify_IsDPAlg", "via": ["statement"]}
-{"parent": "DPVerify.lemma_4_2", "child": "DPVerify_MaxInfoLE", "via": ["statement"]}
-{"parent": "DPVerify.lemma_4_2", "child": "DPVerify_RandAlg", "via": ["statement"]}
-{"parent": "DPVerify.lemma_4_3", "child": "DPVerify_IsOWPGAt", "via": ["statement"]}
-{"parent": "DPVerify.lemma_4_3", "child": "DPVerify_MaxInfoLE", "via": ["statement"]}
-{"parent": "DPVerify.lemma_4_3", "child": "DPVerify_RandAlg", "via": ["statement"]}
-{"parent": "DPVerify.lemma_4_4", "child": "DPVerify_IsOWPGAt", "via": ["statement"]}
-{"parent": "DPVerify.lemma_4_4", "child": "DPVerify_IsReplicableAt", "via": ["statement"]}
-{"parent": "DPVerify.lemma_4_4", "child": "DPVerify_RandAlg", "via": ["statement"]}
+{"parent": "DPVerify.lemma_4_2", "child": "DPVerify_IsDPAlg", "via": ["solution", "statement"]}
+{"parent": "DPVerify.lemma_4_2", "child": "DPVerify_MaxInfoLE", "via": ["solution", "statement"]}
+{"parent": "DPVerify.lemma_4_2", "child": "DPVerify_RandAlg", "via": ["solution", "statement"]}
+{"parent": "DPVerify.lemma_4_3", "child": "DPVerify_IsOWPGAt", "via": ["solution", "statement"]}
+{"parent": "DPVerify.lemma_4_3", "child": "DPVerify_MaxInfoLE", "via": ["solution", "statement"]}
+{"parent": "DPVerify.lemma_4_3", "child": "DPVerify_RandAlg", "via": ["solution", "statement"]}
+{"parent": "DPVerify.lemma_4_4", "child": "DPVerify_IsOWPGAt", "via": ["solution", "statement"]}
+{"parent": "DPVerify.lemma_4_4", "child": "DPVerify_IsReplicableAt", "via": ["solution", "statement"]}
+{"parent": "DPVerify.lemma_4_4", "child": "DPVerify_RandAlg", "via": ["solution", "statement"]}
 {"parent": "DPVerify.pure_dp_gate", "child": "DPVerify_gate", "via": ["solution", "statement"]}
-{"parent": "DPVerify.theorem_4_1", "child": "DPVerify_AMProtocol", "via": ["statement"]}
-{"parent": "DPVerify.theorem_4_1", "child": "DPVerify_AMProtocol_IsDP", "via": ["statement"]}
-{"parent": "DPVerify.theorem_4_1", "child": "DPVerify_IsReplicableAt", "via": ["statement"]}
-{"parent": "DPVerify.theorem_4_1", "child": "DPVerify_OneRoundProtocol", "via": ["statement"]}
-{"parent": "DPVerify.theorem_4_1", "child": "DPVerify_OneRoundProtocol_IsDP", "via": ["statement"]}
-{"parent": "DPVerify.theorem_4_1", "child": "DPVerify_RandAlg", "via": ["statement"]}
+{"parent": "DPVerify.theorem_4_1", "child": "DPVerify_AMProtocol", "via": ["solution", "statement"]}
+{"parent": "DPVerify.theorem_4_1", "child": "DPVerify_AMProtocol_IsDP", "via": ["solution", "statement"]}
+{"parent": "DPVerify.theorem_4_1", "child": "DPVerify_IsReplicableAt", "via": ["solution", "statement"]}
+{"parent": "DPVerify.theorem_4_1", "child": "DPVerify_OneRoundProtocol", "via": ["solution", "statement"]}
+{"parent": "DPVerify.theorem_4_1", "child": "DPVerify_OneRoundProtocol_IsDP", "via": ["solution", "statement"]}
+{"parent": "DPVerify.theorem_4_1", "child": "DPVerify_RandAlg", "via": ["solution", "statement"]}
 {"parent": "DPVerify_AMProtocol_IsDP", "child": "DPVerify_AMProtocol", "via": ["statement"]}
 {"parent": "DPVerify_AMProtocol_IsDP", "child": "PrivLearn_Generic_Privacy", "via": ["statement"]}
 {"parent": "DPVerify_IsDPAlg", "child": "ContinualCounting_IsApproxDP", "via": ["statement"]}

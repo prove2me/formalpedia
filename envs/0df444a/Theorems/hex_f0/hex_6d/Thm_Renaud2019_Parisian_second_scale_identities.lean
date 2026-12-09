@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6d.Thm_Renaud2019_Parisian_second_scale_identities
 -- name    : Renaud2019.Parisian.second_scale_identities
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T20:01:20.341187+00:00
 -- url     : https://prove2.me/theorems/f06d4465-e664-5a6f-b8c9-8df89609a315

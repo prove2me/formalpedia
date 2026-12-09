@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_11.Thm_GlobalTheory_GalLift_Assembly_norm_chi
 -- name    : GlobalTheory.GalLift.Assembly.norm_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:10:18.586655+00:00
 -- url     : https://prove2.me/theorems/5d11a39c-9fde-5ca7-98a2-e51ddfc0c134

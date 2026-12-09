@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_44.Thm_PriceQualityService_Surplus_proposition_8
 -- name    : PriceQualityService.Surplus.proposition_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T19:19:33.975957+00:00
 -- url     : https://prove2.me/theorems/a1447ba2-522d-4041-b597-f00a57be102d

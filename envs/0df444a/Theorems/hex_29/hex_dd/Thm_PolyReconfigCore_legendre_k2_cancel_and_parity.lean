@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_dd.Thm_PolyReconfigCore_legendre_k2_cancel_and_parity
 -- name    : PolyReconfigCore.legendre_k2_cancel_and_parity
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T23:19:12.158059+00:00
 -- url     : https://prove2.me/theorems/29dd1d5d-67aa-5e99-9a57-36d0c29dad2e

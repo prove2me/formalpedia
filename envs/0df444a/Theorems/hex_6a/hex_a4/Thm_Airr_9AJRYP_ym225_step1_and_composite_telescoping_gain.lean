@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a4.Thm_Airr_9AJRYP_ym225_step1_and_composite_telescoping_gain
 -- name    : Airr_9AJRYP.ym225_step1_and_composite_telescoping_gain
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T10:43:39.277227+00:00
 -- url     : https://prove2.me/theorems/6aa45c7f-392d-5460-ac72-9e5229842284

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_8d.Thm_Renaud2019_Parisian_Bridges_positiveShiftAverageContDiff
 -- name    : Renaud2019.Parisian.Bridges.positiveShiftAverageContDiff
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T01:18:59.019591+00:00
 -- url     : https://prove2.me/theorems/9b8df379-6378-5c78-bb25-1ff23fbb1389

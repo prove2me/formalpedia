@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f1.Thm_Renaud2019_Parisian_negative_initial
 -- name    : Renaud2019.Parisian.negative_initial
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T20:00:29.706295+00:00
 -- url     : https://prove2.me/theorems/28f1f48b-2a23-5830-a3a6-17a64ca78d8c

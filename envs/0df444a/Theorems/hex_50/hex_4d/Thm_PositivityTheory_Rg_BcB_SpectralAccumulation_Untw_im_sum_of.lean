@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_4d.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Untw_im_sum_of
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Untw.im_sum_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:42:34.099717+00:00
 -- url     : https://prove2.me/theorems/504d34de-ebd1-59cb-882a-8bbbed3a89ba

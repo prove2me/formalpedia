@@ -69880,7 +69880,7 @@
 {"parent": "PriceQualityService.Surplus.optimal_profit_order", "child": "PriceQualityService_Surplus_Problems", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Surplus.proposition_5", "child": "PriceQualityService_Surplus_ConsumerSurplus", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Surplus.proposition_5", "child": "PriceQualityService_Surplus_Problems", "via": ["solution", "statement"]}
-{"parent": "PriceQualityService.Surplus.proposition_8", "child": "PriceQualityService_Surplus_Problems", "via": ["statement"]}
+{"parent": "PriceQualityService.Surplus.proposition_8", "child": "PriceQualityService_Surplus_Problems", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Uniform.drdt", "child": "PriceQualityService_Uniform_Reduction", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Uniform.equation_24", "child": "PriceQualityService_Joint_Model", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Uniform.equation_24", "child": "PriceQualityService_Uniform_Reduction", "via": ["solution", "statement"]}
@@ -69888,8 +69888,8 @@
 {"parent": "PriceQualityService.Uniform.numerator_deriv_nonneg", "child": "PriceQualityService_Uniform_Reduction", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Uniform.root_quasiconvex", "child": "PriceQualityService_Uniform_Reduction", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Uniform.y_convex", "child": "PriceQualityService_Uniform_Reduction", "via": ["solution", "statement"]}
-{"parent": "PriceQualityService.optimal_uniform_iff_yValue", "child": "PriceQualityService_IsOptimalUniform", "via": ["statement"]}
-{"parent": "PriceQualityService.optimal_uniform_iff_yValue", "child": "PriceQualityService_yValue", "via": ["statement"]}
+{"parent": "PriceQualityService.optimal_uniform_iff_yValue", "child": "PriceQualityService_IsOptimalUniform", "via": ["solution", "statement"]}
+{"parent": "PriceQualityService.optimal_uniform_iff_yValue", "child": "PriceQualityService_yValue", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.price_optimized_profit", "child": "PriceQualityService_netValue", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.price_optimized_profit", "child": "PriceQualityService_optPrice", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.price_optimized_profit", "child": "PriceQualityService_profit", "via": ["solution", "statement"]}
@@ -97145,7 +97145,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.trivial_amplification", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.trivial_and_limits", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.two_state_fidelity", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P40.universal_not", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P40.universal_not", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P41.admissible_rate_entropy_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P41", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P41.common_limit_convex_domination", "child": "QAlgorithms_Papers_Independent_Extend50_P41", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P41.commuting_optimal_equalities", "child": "QAlgorithms_Papers_Independent_Extend50_P41", "via": ["statement"]}

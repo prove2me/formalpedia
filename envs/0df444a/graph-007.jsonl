@@ -51072,8 +51072,8 @@
 {"parent": "F3SubsetSum.Supplement.theorem_1_11", "child": "F3SubsetSum_MachineCodes", "via": ["statement"]}
 {"parent": "F3SubsetSum.Supplement.theorem_1_11", "child": "F3SubsetSum_Supplement_SubsetSumQ", "via": ["statement"]}
 {"parent": "F3SubsetSum.Supplement.theorem_1_11", "child": "HMBinPacking_OutputsWithin", "via": ["statement"]}
-{"parent": "F3SubsetSum.Supplement.theorem_2_3", "child": "F3SubsetSum_QuotientAlgebra", "via": ["statement"]}
-{"parent": "F3SubsetSum.Supplement.theorem_2_3", "child": "F3SubsetSum_Supplement_DegreeOfRegularity", "via": ["statement"]}
+{"parent": "F3SubsetSum.Supplement.theorem_2_3", "child": "F3SubsetSum_QuotientAlgebra", "via": ["solution", "statement"]}
+{"parent": "F3SubsetSum.Supplement.theorem_2_3", "child": "F3SubsetSum_Supplement_DegreeOfRegularity", "via": ["solution", "statement"]}
 {"parent": "F3SubsetSum.claim_4_14", "child": "F3SubsetSum_SampleImage", "via": ["solution", "statement"]}
 {"parent": "F3SubsetSum.claim_4_14", "child": "F3SubsetSum_SymbolicRank", "via": ["solution", "statement"]}
 {"parent": "F3SubsetSum.claim_4_14", "child": "F3SubsetSum_TruncatedRing", "via": ["statement"]}

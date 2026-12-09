@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5b.Thm_GlobalTheory_algInt_dvd_nonzero_intCast
 -- name    : GlobalTheory.algInt_dvd_nonzero_intCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:50:00.019169+00:00
 -- url     : https://prove2.me/theorems/5d5bc34c-8451-5c56-b4f8-b67a06c6cf0a

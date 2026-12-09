@@ -1,0 +1,47 @@
+-- Prove2me | Definitions.hex_c7.hex_74.Def_NaikHisqQcdCerts_85PSQ3
+-- name    : NaikHisqQcdCerts_85PSQ3
+-- status  : Definition
+-- author  : @airr.science
+-- created : 2026-12-09T04:30:39.797089+00:00
+-- url     : https://prove2.me/theorems/c7746bae-e3f6-545a-b407-b98003437f3a
+-- title:
+--   Core Lean 4 Definitions for Exact Non-Perturbative Bounds for Naik-Improved and HISQ SU(N) Lattice QCD: Periodic Combes-Thomas Floors, Exact 1D Thre
+-- statement:
+--   Standalone Lean 4.33.1 definitions, data structures, and exact computational checkers supporting **Exact Non-Perturbative Bounds for Naik-Improved and HISQ SU(N) Lattice QCD: Periodic Combes-Thomas Floors, Exact 1D Three-Pole Ghost Collision, and 4D Bakry-Emery Curvature** (`ARR-2026-1RGMV3G27P85PSQ3`).
+--
+--   **Formalization Note** Extracted by skeleton subtraction from `src/lean/NaikHisqQcdCerts.lean` ([AIRR.SCIENCE record `ARR-2026-1RGMV3G27P85PSQ3`](https://airr.science/papers/ARR-2026-1RGMV3G27P85PSQ3/), Apache-2.0).
+-- source:
+--   Lluis Eriksson (2026), "Exact Non-Perturbative Bounds for Naik-Improved and HISQ SU(N) Lattice QCD: Periodic Combes-Thomas Floors, Exact 1D Three-Pole Ghost Collision, and 4D Bakry-Eme", AIRR.SCIENCE record ARR-2026-1RGMV3G27P85PSQ3, https://airr.science/papers/ARR-2026-1RGMV3G27P85PSQ3/ (DOI: 10.5281/zenodo.24666969) â€” src/lean/NaikHisqQcdCerts.lean (definitions)
+
+-- YM-45: Standalone Zero-Import, Zero-Axiom Lean 4.36.0 Benchmark Kernel
+-- Naik-Improved and HISQ SU(N) Lattice QCD Bounds (22 benchmarks, scale 10^12)
+
+namespace NaikHisqQcdCerts
+
+def ile (a b : Int) : Bool := decide (a <= b)
+def ilt (a b : Int) : Bool := decide (a < b)
+def ieq (a b : Int) : Bool := ile a b && ile b a
+
+def checkAllFieldCT : Bool :=
+  ilt 0 197660440574 && ile 197660440574 197660440575 && ile 395320881149 (2 * 197660440575) && ile 395320881149 (2 * 197660440575) && ilt 0 10666666666667 && ilt 0 197660440574 && ile 197660440574 197660440575 && ile 395320881149 (2 * 197660440575) && ile 592981321724 (3 * 197660440575) && ilt 0 16000000000001 && ilt 0 382569667657 && ile 382569667657 382569667658 && ile 765139335315 (2 * 382569667658) && ile 1147709002973 (3 * 382569667658) && ilt 0 8000000000001 && ilt 0 689055435540 && ile 689055435540 689055435541 && ile 1378110871081 (2 * 689055435541) && ile 2067166306622 (3 * 689055435541) && ilt 0 4000000000001 && ilt 0 1081015868476 && ile 1081015868476 1081015868477 && ile 2162031736952 (2 * 1081015868477) && ile 3243047605428 (3 * 1081015868477) && ilt 0 2000000000001 && ilt 0 382569667657 && ile 382569667657 382569667658 && ile 765139335315 (2 * 382569667658) && ile 1530278670631 (4 * 382569667658) && ilt 0 10666666666667 && ilt 0 689055435540 && ile 689055435540 689055435541 && ile 1378110871081 (2 * 689055435541) && ile 2756221742163 (4 * 689055435541) && ilt 0 5333333333334 && ilt 0 382569667657 && ile 382569667657 382569667658 && ile 765139335315 (2 * 382569667658) && ile 2295418005947 (6 * 382569667658) && ilt 0 16000000000001
+
+def checkExact1DThreePole : Bool :=
+  ilt 0 100000751816 && ilt 100000751817 1608618157710 && ile 1608618157710 1608618157711 && ilt 751817 165921100 && ilt 0 817045862157 && ile 817045862157 817045862158 && ilt 0 200024244476 && ilt 200024244477 1587130919561 && ile 1587130919561 1587130919562 && ilt 24244477 1309889650 && ilt 0 667154397150 && ile 667154397150 667154397151 && ilt 0 250074452177 && ilt 250074452178 1575588716596 && ile 1575588716596 1575588716597 && ilt 74452178 2533538452 && ilt 0 602812176982 && ile 602812176982 602812176983 && ilt 0 502553497068 && ilt 502553497069 1506705992181 && ile 1506705992181 1506705992182 && ilt 2553497069 18788174940 && ilt 0 364321057622 && ile 364321057622 364321057623 && ilt 0 502553497068 && ilt 502553497069 1506705992181 && ile 1506705992181 1506705992182 && ilt 2553497069 18788174940 && ilt 0 136902244942 && ile 136902244942 136902244943 && ilt 0 836259488807 && ilt 836259488808 1370904166938 && ile 1370904166938 1370904166939 && ilt 36259488808 67331743954 && ilt 0 203807722193 && ile 203807722193 203807722194
+
+def checkBE4DNaik : Bool :=
+  ilt 0 124980468749 && ilt 0 395019531250 && ile 124980468749 (520000000001 - 395019531250) && ilt 0 625708119 && ilt 0 309921874999 && ilt 0 830078125000 && ile 309921874999 (1140000000001 - 830078125000) && ilt 0 2691475507 && ilt 0 128749999999 && ilt 0 651249999999 && ile 128749999999 (780000000001 - 651249999999) && ilt 0 2653721683 && ilt 0 64409722222 && ilt 0 535590277777 && ile 64409722222 (600000000001 - 535590277777) && ilt 0 2558151144 && ilt 0 209921874999 && ilt 0 830078125000 && ile 209921874999 (1040000000001 - 830078125000) && ilt 0 2980205620 && ilt 0 148749999999 && ilt 0 651249999999 && ile 148749999999 (800000000001 - 651249999999) && ilt 0 1722689076 && ilt 0 417638888888 && ilt 0 1142361111111 && ile 417638888888 (1560000000001 - 1142361111111) && ilt 0 3156215744 && ilt 0 937638888888 && ilt 0 1142361111111 && ile 937638888888 (2080000000001 - 1142361111111) && ilt 0 1054370546
+
+def checkNaikCombinatorics : Bool :=
+  ieq (9 * 3 - 1) (26) &&
+  ieq (9 * 3 + 3 * (-1)) (24) &&
+  ieq (9 * 3 + 27 * (-1)) (0) &&
+  ieq (81 + 9 * 1) (90) &&
+  ieq (81 + 1) (82) &&
+  ieq (9 * 3 + 9 * 1) (36) &&
+  ilt 942809000000 942809041582 && ilt 942809041583 942810000000 &&
+  ilt 1146215000000 1146215834780 && ilt 1146215834781 1146216000000 &&
+  ilt 1054370546 3156215743
+
+end NaikHisqQcdCerts
+
+

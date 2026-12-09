@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ae.Thm_PolyReconfigCore_basic_2d_switch_xray_invariant
 -- name    : PolyReconfigCore.basic_2d_switch_xray_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T23:18:57.583819+00:00
 -- url     : https://prove2.me/theorems/6eae876e-7833-500f-88e2-f940af7abe7e

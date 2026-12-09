@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e7.Thm_Renaud2019_Parisian_lemma1V2
 -- name    : Renaud2019.Parisian.lemma1V2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T23:57:47.241419+00:00
 -- url     : https://prove2.me/theorems/99e732ae-1f9f-5a4b-99c9-1061f43b3941

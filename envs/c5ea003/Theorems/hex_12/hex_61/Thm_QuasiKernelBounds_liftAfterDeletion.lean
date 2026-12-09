@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_61.Thm_QuasiKernelBounds_liftAfterDeletion
 -- name    : QuasiKernelBounds.liftAfterDeletion
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-09T01:35:31.631002+00:00
 -- url     : https://prove2.me/theorems/12617598-25e2-5bb3-aba4-a6fab79b4406

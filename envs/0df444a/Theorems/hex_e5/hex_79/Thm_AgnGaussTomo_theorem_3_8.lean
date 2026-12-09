@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_79.Thm_AgnGaussTomo_theorem_3_8
 -- name    : AgnGaussTomo.theorem_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T20:23:40.209998+00:00
 -- url     : https://prove2.me/theorems/e579a281-4c2d-4a04-ab9c-a057dc84c1a0

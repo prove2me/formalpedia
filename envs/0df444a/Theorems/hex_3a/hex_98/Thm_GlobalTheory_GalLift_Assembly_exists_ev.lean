@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_98.Thm_GlobalTheory_GalLift_Assembly_exists_ev
 -- name    : GlobalTheory.GalLift.Assembly.exists_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:38:15.46617+00:00
 -- url     : https://prove2.me/theorems/3a986bd9-cd7f-5aa3-a7f8-47ec194ff25c

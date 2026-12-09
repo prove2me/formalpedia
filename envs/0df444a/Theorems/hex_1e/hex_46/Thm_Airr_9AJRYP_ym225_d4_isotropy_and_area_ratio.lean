@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_46.Thm_Airr_9AJRYP_ym225_d4_isotropy_and_area_ratio
 -- name    : Airr_9AJRYP.ym225_d4_isotropy_and_area_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T10:44:36.36533+00:00
 -- url     : https://prove2.me/theorems/1e46f2bc-2abd-529f-94aa-3bd754c79feb

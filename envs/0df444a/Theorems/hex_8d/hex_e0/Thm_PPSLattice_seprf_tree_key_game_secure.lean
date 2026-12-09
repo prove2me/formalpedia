@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e0.Thm_PPSLattice_seprf_tree_key_game_secure
 -- name    : PPSLattice.seprf_tree_key_game_secure
--- status  : Open
+-- status  : Proved
 -- author  : @studer
 -- created : 2026-12-08T22:02:31.08623+00:00
 -- url     : https://prove2.me/theorems/8de0e0f7-9e93-5ec4-8204-08752b9f02a6

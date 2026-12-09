@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b0.Thm_Renaud2019_Parisian_proposition2
 -- name    : Renaud2019.Parisian.proposition2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T20:02:13.515963+00:00
 -- url     : https://prove2.me/theorems/c3b02f2a-4e73-5234-b33f-9a4df0467f2d

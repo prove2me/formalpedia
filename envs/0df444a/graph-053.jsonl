@@ -58192,7 +58192,7 @@
 {"parent": "levy_foundations_public_canonical_prokhorov_from_tilted_tightness", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["solution", "statement"]}
 {"parent": "levy_foundations_public_canonical_prokhorov_from_tilted_tightness", "child": "levy_foundations_public_prob_topup_normalises", "via": ["solution"]}
 {"parent": "levy_foundations_public_canonical_prokhorov_from_tilted_tightness", "child": "levy_foundations_public_tilted_cofinal_mass_sequence", "via": ["solution"]}
-{"parent": "levy_foundations_public_canonical_tilted_measure", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["statement"]}
+{"parent": "levy_foundations_public_canonical_tilted_measure", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["solution", "statement"]}
 {"parent": "levy_foundations_public_cnd_levyKhintchine_formula", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["solution", "statement"]}
 {"parent": "levy_foundations_public_cnd_levyKhintchine_formula", "child": "levy_foundations_public_psi_decomposition_of_semigroup", "via": ["solution"]}
 {"parent": "levy_foundations_public_finite_measure_untilting", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["statement"]}

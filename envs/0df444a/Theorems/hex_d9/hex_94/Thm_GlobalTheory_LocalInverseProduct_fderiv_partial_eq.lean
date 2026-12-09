@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_94.Thm_GlobalTheory_LocalInverseProduct_fderiv_partial_eq
 -- name    : GlobalTheory.LocalInverseProduct.fderiv_partial_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:37:25.091501+00:00
 -- url     : https://prove2.me/theorems/d99420ff-07fa-5dcf-b01d-f3079bc0a9af

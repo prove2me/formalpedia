@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_53.Thm_GlobalTheory_PairingVecMulVec_mul_vecMulVec_mul_transpose
 -- name    : GlobalTheory.PairingVecMulVec.mul_vecMulVec_mul_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:36:46.066917+00:00
 -- url     : https://prove2.me/theorems/1453f6c9-6e14-5d8d-be3d-512b19b934b8

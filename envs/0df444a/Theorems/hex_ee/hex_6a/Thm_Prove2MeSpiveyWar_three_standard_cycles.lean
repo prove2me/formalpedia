@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_6a.Thm_Prove2MeSpiveyWar_three_standard_cycles
 -- name    : Prove2MeSpiveyWar.three_standard_cycles
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T04:06:31.726485+00:00
 -- url     : https://prove2.me/theorems/ee6aefe6-744f-5df4-bf64-bdf5eb731e7d

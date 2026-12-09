@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for Renaud2019.Parisian.theorem1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-09T00:03:16.30198+00:00
 -- url     : https://prove2.me/submissions/889615b7-e309-4700-abbb-df8cfccfe392
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_d1.hex_d2.Thm_Renaud2019_Parisian_proposition1
 import Theorems.hex_c3.hex_b0.Thm_Renaud2019_Parisian_proposition2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_fb.Thm_MindUpload_JointReadoutBudget_exactEnergyForTwoEqualReadoutShifts
 -- name    : MindUpload.JointReadoutBudget.exactEnergyForTwoEqualReadoutShifts
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-09T00:48:28.963515+00:00
 -- url     : https://prove2.me/theorems/dafb4ff1-7a70-51cd-8008-7f4c995ae995

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_7a.Thm_GlobalTheory_LinWSplit_sum_four_swap_pairs_alt
 -- name    : GlobalTheory.LinWSplit.sum_four_swap_pairs_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:37:23.842083+00:00
 -- url     : https://prove2.me/theorems/ff7a32e1-c7c8-55bb-97a2-d4eee28de628

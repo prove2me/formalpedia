@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_3c.Thm_QuantumFunctionalEstimation_Master_Supplement_rank_moments
 -- name    : QuantumFunctionalEstimation.Master.Supplement.rank_moments
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:11:12.81926+00:00
 -- url     : https://prove2.me/theorems/2b3cc7cf-76c9-49b4-b961-a83e8da4239b

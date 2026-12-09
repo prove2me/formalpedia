@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Renaud2019.Parisian.generator_above
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-09T00:02:21.26985+00:00
 -- url     : https://prove2.me/submissions/3493e2a5-8010-4aae-b018-1b8704fa0c94
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_71.hex_7c.Thm_Renaud2019_Parisian_Bridges_riskRootScaleDomain
 import Theorems.hex_ae.hex_7f.Thm_Renaud2019_Parisian_Bridges_expWeightedScalePrimitive

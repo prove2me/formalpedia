@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_80.Thm_QuasiKernelBounds_coveringFamily
 -- name    : QuasiKernelBounds.coveringFamily
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-09T01:36:18.118956+00:00
 -- url     : https://prove2.me/theorems/bf80988f-d339-5804-865e-ae32d86f2ebe

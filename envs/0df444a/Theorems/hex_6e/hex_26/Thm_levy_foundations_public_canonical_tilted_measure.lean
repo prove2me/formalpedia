@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_26.Thm_levy_foundations_public_canonical_tilted_measure
 -- name    : levy_foundations_public_canonical_tilted_measure
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-10T13:19:44.443048+00:00
 -- url     : https://prove2.me/theorems/6e26c384-f7ac-4691-84e8-bd9ac4f66049

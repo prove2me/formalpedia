@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_0b.Thm_Renaud2019_Parisian_main_resultsV2
 -- name    : Renaud2019.Parisian.main_resultsV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T23:57:55.291549+00:00
 -- url     : https://prove2.me/theorems/f70bb920-605e-5a07-881e-ffc4301e3385

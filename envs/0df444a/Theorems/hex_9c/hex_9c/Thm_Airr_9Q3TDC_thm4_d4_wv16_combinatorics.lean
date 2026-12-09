@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_9c.Thm_Airr_9Q3TDC_thm4_d4_wv16_combinatorics
 -- name    : Airr_9Q3TDC.thm4_d4_wv16_combinatorics
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T16:55:12.671502+00:00
 -- url     : https://prove2.me/theorems/9c9c92ee-295a-5d11-9b0b-12b0a7a880e8

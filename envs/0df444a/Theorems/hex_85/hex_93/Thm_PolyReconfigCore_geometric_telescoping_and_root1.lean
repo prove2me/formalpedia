@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_93.Thm_PolyReconfigCore_geometric_telescoping_and_root1
 -- name    : PolyReconfigCore.geometric_telescoping_and_root1
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T23:19:06.119343+00:00
 -- url     : https://prove2.me/theorems/85937809-f6ac-5bf6-bec2-95468ee8e4cb

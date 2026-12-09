@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8d.Thm_GlobalTheory_LineDerivSplit_sum_listSum
 -- name    : GlobalTheory.LineDerivSplit.sum_listSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:09:58.162523+00:00
 -- url     : https://prove2.me/theorems/fa8da162-b31e-5c49-9922-777d8cbf3c29

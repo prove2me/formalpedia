@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c4.Thm_F3SubsetSum_Supplement_theorem_2_3
 -- name    : F3SubsetSum.Supplement.theorem_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T10:31:35.742576+00:00
 -- url     : https://prove2.me/theorems/74c464d6-77d2-4544-8d28-08bd1c78dd88

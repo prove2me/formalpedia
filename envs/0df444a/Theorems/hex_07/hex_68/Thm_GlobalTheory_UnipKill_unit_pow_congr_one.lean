@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_68.Thm_GlobalTheory_UnipKill_unit_pow_congr_one
 -- name    : GlobalTheory.UnipKill.unit_pow_congr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:48:24.280239+00:00
 -- url     : https://prove2.me/theorems/0768e9d2-dacf-5d10-b2d7-c21e750cea83

@@ -15989,7 +15989,7 @@
 {"parent": "GlobalTheory.CompanionTheory.PcB.reduce", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_HeckeEta", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.PcB.reduce", "child": "GlobalTheory.CompanionTheory.FourierN.blk4_map_alt", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.PcB.reduce", "child": "GlobalTheory.VolPairExists.mat_injective", "via": ["statement"]}
-{"parent": "Prove2MeSpiveyWar.three_standard_cycles", "child": "Prove2MeSpiveyWar", "via": ["statement"]}
+{"parent": "Prove2MeSpiveyWar.three_standard_cycles", "child": "Prove2MeSpiveyWar", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LieLocFrame.exists_isBasis_near", "child": "ReciprocityTheory.ChartRestriction.G.Chart.tan_ext", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LieLocFrame.exists_isBasis_near", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LieLocFrame.exists_isBasis_near", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}

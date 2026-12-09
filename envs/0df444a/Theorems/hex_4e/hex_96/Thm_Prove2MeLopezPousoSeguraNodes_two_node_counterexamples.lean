@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_96.Thm_Prove2MeLopezPousoSeguraNodes_two_node_counterexamples
 -- name    : Prove2MeLopezPousoSeguraNodes.two_node_counterexamples
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:16:55.436497+00:00
 -- url     : https://prove2.me/theorems/4e96982b-c367-526a-a8ed-3ed494620575

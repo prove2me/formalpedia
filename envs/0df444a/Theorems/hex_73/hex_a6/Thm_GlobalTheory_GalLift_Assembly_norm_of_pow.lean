@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a6.Thm_GlobalTheory_GalLift_Assembly_norm_of_pow
 -- name    : GlobalTheory.GalLift.Assembly.norm_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:10:10.786803+00:00
 -- url     : https://prove2.me/theorems/73a69f3a-a1e0-54d5-9023-c052d17443bc

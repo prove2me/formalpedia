@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Renaud2019.Parisian.zero_discount_counterexample
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-09T00:01:36.401867+00:00
 -- url     : https://prove2.me/submissions/2571a091-a378-4ec2-b228-a3edce98b24c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_d1.hex_d2.Thm_Renaud2019_Parisian_proposition1
 import Theorems.hex_6f.hex_5a.Thm_Renaud2019_Parisian_Bridges_secondScaleBasic

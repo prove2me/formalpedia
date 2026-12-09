@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_7c.Thm_Prove2MeMeylenderThalmaierTruncatedSquare_better_near_boundary
 -- name    : Prove2MeMeylenderThalmaierTruncatedSquare.better_near_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:16:51.817847+00:00
 -- url     : https://prove2.me/theorems/d67cec67-1701-53b8-a2d2-231edcf8b9fa

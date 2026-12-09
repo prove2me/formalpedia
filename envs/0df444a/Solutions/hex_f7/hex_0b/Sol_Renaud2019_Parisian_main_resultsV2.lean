@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Renaud2019.Parisian.main_resultsV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-09T00:06:06.908381+00:00
 -- url     : https://prove2.me/submissions/4677d8a5-83a4-4ea2-8418-d44db4de20a1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_61.hex_39.Thm_Renaud2019_Parisian_occupation_discount
 import Theorems.hex_a6.hex_fc.Thm_Renaud2019_Parisian_poisson_representation

@@ -24956,7 +24956,7 @@
 {"parent": "QuantumFunctionalEstimation.Master.Supplement.power_moments", "child": "QuantumFunctionalEstimation_Master_Supplement_Rates", "via": ["statement"]}
 {"parent": "QuantumFunctionalEstimation.Master.Supplement.rank_lower_bound", "child": "QuantumFunctionalEstimation_Master_Supplement_Approximation", "via": ["statement"]}
 {"parent": "QuantumFunctionalEstimation.Master.Supplement.rank_lower_bound", "child": "QuantumFunctionalEstimation_Master_Supplement_Rates", "via": ["statement"]}
-{"parent": "QuantumFunctionalEstimation.Master.Supplement.rank_moments", "child": "QuantumFunctionalEstimation_Master_Supplement_Approximation", "via": ["statement"]}
+{"parent": "QuantumFunctionalEstimation.Master.Supplement.rank_moments", "child": "QuantumFunctionalEstimation_Master_Supplement_Approximation", "via": ["solution", "statement"]}
 {"parent": "QuantumFunctionalEstimation.Master.Supplement.rank_moments", "child": "QuantumFunctionalEstimation_Master_Supplement_Rates", "via": ["statement"]}
 {"parent": "QuantumFunctionalEstimation.Master.Supplement.rank_transfer", "child": "QuantumFunctionalEstimation_Master_Supplement_Approximation", "via": ["statement"]}
 {"parent": "QuantumFunctionalEstimation.Master.Supplement.rank_transfer", "child": "QuantumFunctionalEstimation_Master_Supplement_Rates", "via": ["statement"]}

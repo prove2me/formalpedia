@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c4.Thm_QuasiKernelBounds_forwardSetMean
 -- name    : QuasiKernelBounds.forwardSetMean
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-09T01:36:00.196222+00:00
 -- url     : https://prove2.me/theorems/41c4155f-f081-5afc-bd90-a81a07f988f1

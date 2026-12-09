@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e1.Thm_Renaud2019_Parisian_generator_harmonicV2
 -- name    : Renaud2019.Parisian.generator_harmonicV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T23:57:40.176693+00:00
 -- url     : https://prove2.me/theorems/d0e1951b-76f4-5588-b5b8-7777d807a125

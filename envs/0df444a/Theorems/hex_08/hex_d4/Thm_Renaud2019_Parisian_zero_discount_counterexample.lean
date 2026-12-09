@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d4.Thm_Renaud2019_Parisian_zero_discount_counterexample
 -- name    : Renaud2019.Parisian.zero_discount_counterexample
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T20:03:18.249407+00:00
 -- url     : https://prove2.me/theorems/08d4f0a9-57e7-524f-bdf8-67093e976af2

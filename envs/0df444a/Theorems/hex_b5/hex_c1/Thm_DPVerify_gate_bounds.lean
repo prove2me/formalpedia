@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c1.Thm_DPVerify_gate_bounds
 -- name    : DPVerify.gate_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T07:53:23.587068+00:00
 -- url     : https://prove2.me/theorems/b5c10587-fcfa-41ae-8e05-b5c45078c698

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_64.Thm_MetricMinTest_Supplement_theorem_5_1
 -- name    : MetricMinTest.Supplement.theorem_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T02:42:44.386199+00:00
 -- url     : https://prove2.me/theorems/5464cb71-01dd-457e-8267-531f2831b0e2

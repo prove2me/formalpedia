@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fe.Thm_DPVerify_Supplement_theorem_6_2
 -- name    : DPVerify.Supplement.theorem_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T03:58:26.37402+00:00
 -- url     : https://prove2.me/theorems/0afe1944-5e7e-4a9a-ad09-30d08ba47ebd

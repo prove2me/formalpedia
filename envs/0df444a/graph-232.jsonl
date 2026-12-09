@@ -67802,9 +67802,9 @@
 {"parent": "GlobalTheory.IsoOrthLocB.eq_zero_of_det", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinRel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IsoOrthLocB.eq_zero_of_det", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsotropicOrbitOrthogonalAtPlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IsoOrthLocB.eq_zero_of_det", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianTensorSkewHermitianLatticeOpenCompact", "via": ["solution", "statement"]}
-{"parent": "Helfgott.etaStarExpSum_continuous_book", "child": "Helfgott_ArcCounting", "via": ["statement"]}
-{"parent": "Helfgott.etaStarExpSum_continuous_book", "child": "Helfgott_Smoothings", "via": ["statement"]}
-{"parent": "Helfgott.etaStarExpSum_continuous_book", "child": "Helfgott_WeightedCounting", "via": ["statement"]}
+{"parent": "Helfgott.etaStarExpSum_continuous_book", "child": "Helfgott_ArcCounting", "via": ["solution", "statement"]}
+{"parent": "Helfgott.etaStarExpSum_continuous_book", "child": "Helfgott_Smoothings", "via": ["solution", "statement"]}
+{"parent": "Helfgott.etaStarExpSum_continuous_book", "child": "Helfgott_WeightedCounting", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchInputs.decay_threshold", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_MarginsOfGaps", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchInputs.decay_threshold", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsBaseEmbeddingReadingForms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchInputs.decay_threshold", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_LiftIndexPowFourLeDegree", "via": ["solution", "statement"]}

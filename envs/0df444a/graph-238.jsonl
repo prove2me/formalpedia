@@ -87644,7 +87644,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4593", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2489", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4813", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "KCycleSpectrumSNFCore.thm3_graham_pollak_witness_interval_core", "child": "KCycleSpectrumSNFCore_82Y85R", "via": ["statement"]}
+{"parent": "KCycleSpectrumSNFCore.thm3_graham_pollak_witness_interval_core", "child": "KCycleSpectrumSNFCore_82Y85R", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4899", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "RobustLindbladLearn.corollary_3_12", "child": "RobustLindbladLearn_Protocol", "via": ["statement"]}
 {"parent": "RobustLindbladLearn.corollary_3_12", "child": "RobustLindbladLearn_Cost", "via": ["statement"]}

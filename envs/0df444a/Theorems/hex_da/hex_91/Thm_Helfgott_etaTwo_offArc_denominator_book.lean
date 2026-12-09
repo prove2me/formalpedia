@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_91.Thm_Helfgott_etaTwo_offArc_denominator_book
 -- name    : Helfgott.etaTwo_offArc_denominator_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-09T01:28:10.019379+00:00
 -- url     : https://prove2.me/theorems/da9107a3-a63f-5869-bae0-1900547abd9c

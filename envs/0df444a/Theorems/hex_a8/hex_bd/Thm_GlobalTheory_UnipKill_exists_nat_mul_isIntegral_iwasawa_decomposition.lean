@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_bd.Thm_GlobalTheory_UnipKill_exists_nat_mul_isIntegral_iwasawa_decomposition
 -- name    : GlobalTheory.UnipKill.exists_nat_mul_isIntegral_iwasawa_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:45:09.025583+00:00
 -- url     : https://prove2.me/theorems/a8bda9b5-0c6b-59e0-aadc-cfdfbdb1f8d1

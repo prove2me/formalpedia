@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d0.Thm_Airr_9AJRYP_ym225_d4_z4_dispersion_ratio_bounds
 -- name    : Airr_9AJRYP.ym225_d4_z4_dispersion_ratio_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T10:57:33.371151+00:00
 -- url     : https://prove2.me/theorems/32d09363-dbab-54ee-bc18-0af741b4781f

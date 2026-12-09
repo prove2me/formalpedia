@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_9a.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Untw_prod_cancel
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Untw.prod_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:42:12.909486+00:00
 -- url     : https://prove2.me/theorems/6c9a99e5-0a08-568c-bbe1-c6751e0556e6

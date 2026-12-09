@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_5c.Thm_Renaud2019_Parisian_theorem1
 -- name    : Renaud2019.Parisian.theorem1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T20:03:05.11317+00:00
 -- url     : https://prove2.me/theorems/cc5ca28f-43ae-5a1e-850f-f384168ede1d

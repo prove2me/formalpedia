@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_aa.Thm_Helfgott_etaStarExpSum_continuous_book
 -- name    : Helfgott.etaStarExpSum_continuous_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T02:35:06.286021+00:00
 -- url     : https://prove2.me/theorems/1baa8473-2e1f-59cb-9032-53ed10a5fa59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_65.Thm_Renaud2019_Parisian_generator_above
 -- name    : Renaud2019.Parisian.generator_above
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T20:02:37.749723+00:00
 -- url     : https://prove2.me/theorems/39659521-9b83-5c00-8bda-b400b41edf3c

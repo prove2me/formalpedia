@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_fe.Thm_KCycleSpectrumSNFCore_thm4_finite_exact_certificates
 -- name    : KCycleSpectrumSNFCore.thm4_finite_exact_certificates
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T16:46:16.291079+00:00
 -- url     : https://prove2.me/theorems/aafe2460-06ec-5663-8f59-ccb87928fd44

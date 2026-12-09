@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_53.Thm_Helfgott_gxbook_antitoneOn_book
 -- name    : Helfgott.gxbook_antitoneOn_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-09T01:28:02.652022+00:00
 -- url     : https://prove2.me/theorems/54530df8-5ec8-53fd-ac33-cefd8ccc3fae

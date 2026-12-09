@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_38.Thm_PositivityTheory_Rg_Rs_SatakeHermitian_herm_of_star
 -- name    : PositivityTheory.Rg.Rs.SatakeHermitian.herm_of_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:44:56.069974+00:00
 -- url     : https://prove2.me/theorems/7c386ab4-37c8-50b5-9b31-5427153fbaac

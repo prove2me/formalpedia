@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f2.Thm_QuasiKernelBounds_eligiblePool
 -- name    : QuasiKernelBounds.eligiblePool
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-09T01:36:09.455954+00:00
 -- url     : https://prove2.me/theorems/1ef2c7b0-66fa-5f40-a0c6-b3741598e64a

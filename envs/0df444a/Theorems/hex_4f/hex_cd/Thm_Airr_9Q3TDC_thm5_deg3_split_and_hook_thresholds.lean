@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_cd.Thm_Airr_9Q3TDC_thm5_deg3_split_and_hook_thresholds
 -- name    : Airr_9Q3TDC.thm5_deg3_split_and_hook_thresholds
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T16:55:49.876319+00:00
 -- url     : https://prove2.me/theorems/4fcd9f65-7eed-5a58-a9a0-962f7fad80c6

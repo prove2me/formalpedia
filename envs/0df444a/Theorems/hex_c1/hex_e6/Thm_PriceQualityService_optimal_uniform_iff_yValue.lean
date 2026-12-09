@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e6.Thm_PriceQualityService_optimal_uniform_iff_yValue
 -- name    : PriceQualityService.optimal_uniform_iff_yValue
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:41:39.594535+00:00
 -- url     : https://prove2.me/theorems/c1e6c476-e0cd-4717-a79e-fd781497f363

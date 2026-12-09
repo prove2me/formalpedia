@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_fe.Thm_Airr_9AJRYP_ym225_b2_frechet_sensitivity_dominance
 -- name    : Airr_9AJRYP.ym225_b2_frechet_sensitivity_dominance
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T11:02:53.264688+00:00
 -- url     : https://prove2.me/theorems/4bfe3d49-7497-5453-9caf-d75f64a0ba1b
