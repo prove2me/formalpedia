@@ -6442,7 +6442,7 @@
 {"parent": "GlobalTheory.RawSpan.idCover_psiTie", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ShortValTotOfPinned", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RawSpan.idCover_psiTie", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ChartIndependenceUnconditional", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RawSpan.idCover_psiTie", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_EvaluationLemmaForNablaLevels", "via": ["solution", "statement"]}
-{"parent": "Noba2021.generator_integrable", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
+{"parent": "Noba2021.generator_integrable", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CuspFamilyCompare.gtTanR_of_dsDiv", "child": "Development_AbelianVarietyTheory_Proofs_ThetaLawProofs_DualNumberRingHomExt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CuspFamilyCompare.gtTanR_of_dsDiv", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_PolBaseChangeOfRelAmpleLocal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CuspFamilyCompare.gtTanR_of_dsDiv", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_IsSmulPtSmulPt", "via": ["solution", "statement"]}
@@ -40313,7 +40313,7 @@
 {"parent": "GlobalTheory.T.isAlgWeightF_weightTensorDualRepOfEmbeddings", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isAlgWeightF_weightTensorDualRepOfEmbeddings", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IncludeLInjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isAlgWeightF_weightTensorDualRepOfEmbeddings", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsAlgWeightFWeightTensorDualRepOfEmbeddings", "via": ["solution", "statement"]}
-{"parent": "Noba2021.remark3_4", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
+{"parent": "Noba2021.remark3_4", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "Formalism_LocalToGlobal_GenusGluing_GenusApproximation_LocalAdelicEquivHolds", "child": "Formalism_LocalToGlobal_GenusGluing_GenusApproximation_GenusApproximationProofs_AsmOfMemComplF", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_GenusGluing_GenusApproximation_LocalAdelicEquivHolds", "child": "Formalism_LocalToGlobal_GenusGluing_GenusApproximation_GenusApproximationProofs_GlueSmulSame", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_GenusGluing_GenusApproximation_LocalAdelicEquivHolds", "child": "Formalism_LocalToGlobal_Columns_RecLevelHost", "via": ["statement"]}
@@ -40400,7 +40400,7 @@
 {"parent": "GlobalTheory.OrbitSum.muF_ball_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_MulSgnMatMulConjTranspose", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.LocOrbCut.int_of_mem", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_LocOrbCut", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.LocOrbCut.int_of_mem", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_LocOrbSumPf", "via": ["solution", "statement"]}
-{"parent": "Noba2021.lemma5_6", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
+{"parent": "Noba2021.lemma5_6", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TorsExist.torsVal_unique", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionValueLineBundleSection", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TorsExist.torsVal_unique", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsIsoAppTopOfIsPullbackOfSurjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TorsExist.torsVal_unique", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_GlobalFnsHolds", "via": ["solution", "statement"]}
@@ -59062,7 +59062,7 @@
 {"parent": "GlobalTheory.T.acris_eq_zero_or_eq_zero_of_mul_eq_zero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AcrisMulEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.acris_eq_zero_or_eq_zero_of_mul_eq_zero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AcrisMulEqZeroStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.acris_eq_zero_or_eq_zero_of_mul_eq_zero", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsGauss", "via": ["solution", "statement"]}
-{"parent": "Noba2021.lemma5_5", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
+{"parent": "Noba2021.lemma5_5", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChartMult.posPart_eq_dot", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_LminorSubmatrixCastSucc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChartMult.posPart_eq_dot", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChartMult.posPart_eq_dot", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_UnifOfSpaceEq", "via": ["solution", "statement"]}

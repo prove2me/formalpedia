@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_dc.Thm_ScatPoly_Construction_kernels_R_T
 -- name    : ScatPoly.Construction.kernels_R_T
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T19:16:52.977174+00:00
 -- url     : https://prove2.me/theorems/9adc6c1f-dd02-490e-adc1-18617099995d

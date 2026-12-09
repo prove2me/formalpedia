@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumLTF.Membership.Supplement.compile_tomography_orientation
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-03T18:01:04.31105+00:00
 -- url     : https://prove2.me/submissions/a75aa059-a0c9-4a74-aace-629b320c9793
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_dc.hex_78.Def_QAlgorithms_Defs_Circuit

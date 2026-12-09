@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_29.Thm_KedlayaUmans_Multimodular_theorem_4_4_coefficient_bound
 -- name    : KedlayaUmans.Multimodular.theorem_4_4_coefficient_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:48:15.648991+00:00
 -- url     : https://prove2.me/theorems/e22960b0-4b47-4747-b515-3eea14c8332f

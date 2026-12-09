@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_fd.Thm_Aliev2026_no_polynomial_profiles
 -- name    : Aliev2026.no_polynomial_profiles
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T08:09:24.145383+00:00
 -- url     : https://prove2.me/theorems/e1fd9849-15fa-5451-933f-0fbda855e6c7

@@ -90756,7 +90756,7 @@
 {"parent": "GlobalTheory.AdSpan.ReVec.L_lat", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SymplecticFormOnHomsReframeHomMatrixStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdSpan.ReVec.L_lat", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemCompletedLatticeReframeHomMatrixIffStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdSpan.ReVec.L_lat", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsFockVacuumAtReframeFunctionOnHomsStatement", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.TieSign.thetaV_mulAE", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FiniteAdeleStrongApproximationModNat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.TieSign.thetaV_mulAE", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ThetaIdentityOfMapsAll", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.TieSign.thetaV_mulAE", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CexpTwoPiINegInvNatSmulAddStar", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_4b.Thm_QuantumLTF_Membership_Supplement_compile_tomography_orientation_output_law
 -- name    : QuantumLTF.Membership.Supplement.compile_tomography_orientation_output_law
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-03T17:54:13.790322+00:00
 -- url     : https://prove2.me/theorems/d04bf091-32ce-5dc9-b4fa-688d0153dd18

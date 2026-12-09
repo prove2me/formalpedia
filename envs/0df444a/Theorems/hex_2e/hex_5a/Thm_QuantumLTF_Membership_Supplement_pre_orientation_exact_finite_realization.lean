@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_5a.Thm_QuantumLTF_Membership_Supplement_pre_orientation_exact_finite_realization
 -- name    : QuantumLTF.Membership.Supplement.pre_orientation_exact_finite_realization
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-09T11:31:04.910877+00:00
 -- url     : https://prove2.me/theorems/2e5aa136-d164-5eac-bba7-0d357c95fe31

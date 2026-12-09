@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_8c.Thm_SchedSurvey_OPmtn_join_schedule_optimal
 -- name    : SchedSurvey.OPmtn.join_schedule_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T08:57:43.662242+00:00
 -- url     : https://prove2.me/theorems/1f8cd24d-939e-4d5d-9276-8aae1ba37837

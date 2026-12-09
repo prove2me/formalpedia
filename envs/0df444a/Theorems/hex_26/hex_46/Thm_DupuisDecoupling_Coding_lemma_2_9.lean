@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_46.Thm_DupuisDecoupling_Coding_lemma_2_9
 -- name    : DupuisDecoupling.Coding.lemma_2_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T12:52:06.215476+00:00
 -- url     : https://prove2.me/theorems/26468ebd-a7d6-5561-9996-742da06b0d85

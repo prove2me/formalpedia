@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_c7.Thm_BB5_skelet10_nonhalting
 -- name    : BB5.skelet10_nonhalting
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-11-22T13:50:33.470276+00:00
 -- url     : https://prove2.me/theorems/e6c747a0-4bda-44e7-8132-553193bf1da4

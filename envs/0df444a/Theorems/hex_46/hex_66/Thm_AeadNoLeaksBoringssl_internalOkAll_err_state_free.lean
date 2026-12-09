@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_66.Thm_AeadNoLeaksBoringssl_internalOkAll_err_state_free
 -- name    : AeadNoLeaksBoringssl.internalOkAll_err_state_free
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-08T22:57:03.647023+00:00
 -- url     : https://prove2.me/theorems/46666059-1dbb-5257-90c9-1558b9fdd5be

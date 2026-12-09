@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_60.Thm_AeadNoLeaksBoringssl_internalOkAll_ERR_put_error
 -- name    : AeadNoLeaksBoringssl.internalOkAll_ERR_put_error
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-08T22:57:14.925529+00:00
 -- url     : https://prove2.me/theorems/a76085c6-ad02-5c9d-a1e5-96069d154a1f

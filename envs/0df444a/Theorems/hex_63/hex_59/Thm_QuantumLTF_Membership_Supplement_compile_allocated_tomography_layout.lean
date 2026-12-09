@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_59.Thm_QuantumLTF_Membership_Supplement_compile_allocated_tomography_layout
 -- name    : QuantumLTF.Membership.Supplement.compile_allocated_tomography_layout
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-04T10:20:04.597612+00:00
 -- url     : https://prove2.me/theorems/6359837a-38a7-5a9a-b62d-8558d2db554a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_23.Thm_Noba2021_candidate_properties
 -- name    : Noba2021.candidate_properties
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:32:44.96473+00:00
 -- url     : https://prove2.me/theorems/5d23c29c-febd-5c06-a30a-efceba6b74a7

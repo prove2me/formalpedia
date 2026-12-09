@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e7.Thm_Kyprianou_Ch10_Levy_probe_fourierBochner_import
 -- name    : Kyprianou.Ch10.Levy.probe_fourierBochner_import
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-07T03:41:51.741428+00:00
 -- url     : https://prove2.me/theorems/f5e7f019-088b-54e1-b0e1-cdc519e53e07

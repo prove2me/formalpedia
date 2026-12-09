@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_b1.Thm_QuantumLTF_Membership_Supplement_compile_allocated_pre_orientation_amplitudes
 -- name    : QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-09T00:48:58.835289+00:00
 -- url     : https://prove2.me/theorems/7fb19e27-149b-510b-ae4e-bc99d8b6a17a

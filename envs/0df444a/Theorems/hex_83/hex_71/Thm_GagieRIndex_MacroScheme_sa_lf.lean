@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_71.Thm_GagieRIndex_MacroScheme_sa_lf
 -- name    : GagieRIndex.MacroScheme.sa_lf
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:26:38.657984+00:00
 -- url     : https://prove2.me/theorems/8371555f-780f-472b-b881-e8a095f4ba43

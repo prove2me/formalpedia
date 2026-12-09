@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-09T00:50:50.461224+00:00
 -- url     : https://prove2.me/submissions/f8236998-f531-4146-b1aa-78358209413c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_7f.hex_b1.Thm_QuantumLTF_Membership_Supplement_compile_allocated_pre_orientation_amplitudes
 import Mathlib

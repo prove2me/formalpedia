@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_de.Thm_Noba2021_barrier_perturbation
 -- name    : Noba2021.barrier_perturbation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:32:56.119478+00:00
 -- url     : https://prove2.me/theorems/dfde2280-7aa7-549d-ad61-30b48e7ede4f

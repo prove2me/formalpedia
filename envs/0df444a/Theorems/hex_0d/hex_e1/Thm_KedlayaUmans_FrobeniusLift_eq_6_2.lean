@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e1.Thm_KedlayaUmans_FrobeniusLift_eq_6_2
 -- name    : KedlayaUmans.FrobeniusLift.eq_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:49:35.156785+00:00
 -- url     : https://prove2.me/theorems/0de1ed59-05bd-4a8c-8ca1-bd32a3423f43

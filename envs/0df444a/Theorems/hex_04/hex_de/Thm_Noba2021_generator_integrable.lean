@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_de.Thm_Noba2021_generator_integrable
 -- name    : Noba2021.generator_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:30:05.912241+00:00
 -- url     : https://prove2.me/theorems/04de4c6a-1908-5e97-bac0-675c20d413b1

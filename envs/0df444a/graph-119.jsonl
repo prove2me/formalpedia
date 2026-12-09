@@ -4666,7 +4666,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.GQ.projected_block_lower_sum", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CoordinateCommuteRaisingConstant", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.GQ.projected_block_lower_sum", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAGQQSSFSS", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.GQ.projected_block_lower_sum", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_NormalFormOrderZeroOfParts", "via": ["solution", "statement"]}
-{"parent": "Noba2021.candidate_properties", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
+{"parent": "Noba2021.candidate_properties", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.tempered_K_finite_coefficients", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_DiscreteSeriesCharacter", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.tempered_K_finite_coefficients", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TemperedKFiniteCoefficients", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.tempered_K_finite_coefficients", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_IrreducibleUnitaryAdmissible", "via": ["solution", "statement"]}
@@ -62304,7 +62304,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ContinuousGaloisOrbitWittTensorLatticeWeakTopolo", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsWeakTopologyWittTiltTensor", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ContinuousGaloisOrbitWittTensorLatticeWeakTopolo", "child": "Formalism_SharpRestriction_LevelLetterCocycles_UsedLocalConclusion", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ContinuousGaloisOrbitWittTensorLatticeWeakTopolo", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ZlTowerGen", "via": ["statement"]}
-{"parent": "Noba2021.lemma5_4", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
+{"parent": "Noba2021.lemma5_4", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KapRed.redFn_conj", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SubOneIffEntries", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KapRed.redFn_conj", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PlaceCoverProd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KapRed.redFn_conj", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowLevelMatch", "via": ["solution", "statement"]}

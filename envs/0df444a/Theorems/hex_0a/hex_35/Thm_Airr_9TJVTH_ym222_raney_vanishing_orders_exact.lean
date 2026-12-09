@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_35.Thm_Airr_9TJVTH_ym222_raney_vanishing_orders_exact
 -- name    : Airr_9TJVTH.ym222_raney_vanishing_orders_exact
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T10:16:14.856081+00:00
 -- url     : https://prove2.me/theorems/0a352255-e038-5627-848d-238ca6d2e231

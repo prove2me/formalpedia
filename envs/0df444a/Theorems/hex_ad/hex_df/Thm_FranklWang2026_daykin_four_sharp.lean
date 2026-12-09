@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_df.Thm_FranklWang2026_daykin_four_sharp
 -- name    : FranklWang2026.daykin_four_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:51:34.606226+00:00
 -- url     : https://prove2.me/theorems/addff7ae-c2a3-5871-9906-b968d76be1d2

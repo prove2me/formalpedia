@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_07.Thm_Chemla2026_pure_nash
 -- name    : Chemla2026.pure_nash
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:59:04.155958+00:00
 -- url     : https://prove2.me/theorems/1407e34d-bd62-53c3-ab90-d629d5dbc385

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_37.Thm_DupuisDecoupling_Coding_lemma_2_11
 -- name    : DupuisDecoupling.Coding.lemma_2_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T12:52:02.498934+00:00
 -- url     : https://prove2.me/theorems/0a3708c1-caf5-5a7f-9fb7-83250115d9d7

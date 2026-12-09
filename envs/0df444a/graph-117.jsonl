@@ -72677,7 +72677,7 @@
 {"parent": "GlobalTheory.LvT.Built.KerExt.ext_evM", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HermitianLatticeChartFamilyLawBasis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LvT.Built.KerExt.ext_evM", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_KerIsTerm", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_k0621", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Noba2021.lemma5_3", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
+{"parent": "Noba2021.lemma5_3", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CurveField.exists_coeff_curveOver", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_PermutesRefl", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CurveField.exists_coeff_curveOver", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsCoeffCurveOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CurveField.exists_coeff_curveOver", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllUniformizationLawsHold", "via": ["solution", "statement"]}
@@ -92833,7 +92833,7 @@
 {"parent": "Formalism.L2.SG.PoincareAmplitudeLowerBounds.gSplitAll_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_WuDecayAll", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.PoincareAmplitudeLowerBounds.gSplitAll_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_TypedFinal", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.PoincareAmplitudeLowerBounds.gSplitAll_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_TheoremSRecursion", "via": ["solution", "statement"]}
-{"parent": "Noba2021.lemma3_2", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
+{"parent": "Noba2021.lemma3_2", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.GrpCount.card_unitri", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PinsCardIndexRanks", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.GrpCount.card_unitri", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipotentDoubleCosetCellFiniteDisjointIUnion", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemSupportComp", "via": ["statement"]}

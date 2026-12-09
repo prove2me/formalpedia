@@ -99731,7 +99731,7 @@
 {"parent": "PositivityTheory.Rg.Sw.Glob.DerOneCH.compAt_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsAtTauChart", "via": ["statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.DerOneCH.compAt_mul", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_DerOneSt", "via": ["statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.DerOneCH.compAt_mul", "child": "GlobalTheory.WeilVacMove.compAt_mul", "via": ["statement"]}
-{"parent": "AeadNoLeaksBoringssl.internalOkAll_thread_local_destructor", "child": "AeadNoLeaksBoringssl_Spec", "via": ["statement"]}
+{"parent": "AeadNoLeaksBoringssl.internalOkAll_thread_local_destructor", "child": "AeadNoLeaksBoringssl_Spec", "via": ["solution", "statement"]}
 {"parent": "Formalism_LocalToGlobal_HilbertRowConditions_AllJoin", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PlaceDegreeData", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_HilbertRowConditions_AllJoin", "child": "Formalism_LocalToGlobal_GlobalTheory_IrreducibleOfCountSizes", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_HilbertRowConditions_AllJoin", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_DstarEq", "via": ["statement"]}

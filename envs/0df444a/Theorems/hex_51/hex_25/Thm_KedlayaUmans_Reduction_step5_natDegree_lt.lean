@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_25.Thm_KedlayaUmans_Reduction_step5_natDegree_lt
 -- name    : KedlayaUmans.Reduction.step5_natDegree_lt
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:47:52.925122+00:00
 -- url     : https://prove2.me/theorems/51252999-e6b7-48d7-b9c7-dd1c84f7e3aa

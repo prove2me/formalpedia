@@ -55550,29 +55550,29 @@
 {"parent": "KeatingSnaith.cue_logAbsZ_variance_asymptotics", "child": "keating_snaith_cue", "via": ["statement"]}
 {"parent": "KeatingSnaith.keating_snaith_joint_clt", "child": "keating_snaith_cue", "via": ["solution", "statement"]}
 {"parent": "KeatingSnaith.selberg_morris_one", "child": "keating_snaith_cue", "via": ["statement"]}
-{"parent": "KedlayaUmans.FrobeniusLift.eq_6_1", "child": "KedlayaUmans_FrobeniusLift_LiftProject", "via": ["statement"]}
-{"parent": "KedlayaUmans.FrobeniusLift.eq_6_1", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["statement"]}
-{"parent": "KedlayaUmans.FrobeniusLift.eq_6_2", "child": "KedlayaUmans_FrobeniusLift_LiftProject", "via": ["statement"]}
-{"parent": "KedlayaUmans.FrobeniusLift.eq_6_2", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["statement"]}
+{"parent": "KedlayaUmans.FrobeniusLift.eq_6_1", "child": "KedlayaUmans_FrobeniusLift_LiftProject", "via": ["solution", "statement"]}
+{"parent": "KedlayaUmans.FrobeniusLift.eq_6_1", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["solution", "statement"]}
+{"parent": "KedlayaUmans.FrobeniusLift.eq_6_2", "child": "KedlayaUmans_FrobeniusLift_LiftProject", "via": ["solution", "statement"]}
+{"parent": "KedlayaUmans.FrobeniusLift.eq_6_2", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["solution", "statement"]}
 {"parent": "KedlayaUmans.FrobeniusLift.eta_properties", "child": "KedlayaUmans_FrobeniusLift_LiftProject", "via": ["solution", "statement"]}
 {"parent": "KedlayaUmans.FrobeniusLift.eta_properties", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["solution", "statement"]}
-{"parent": "KedlayaUmans.FrobeniusLift.frobenius_congruence", "child": "KedlayaUmans_FrobeniusLift_LiftProject", "via": ["statement"]}
-{"parent": "KedlayaUmans.FrobeniusLift.frobenius_congruence", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["statement"]}
+{"parent": "KedlayaUmans.FrobeniusLift.frobenius_congruence", "child": "KedlayaUmans_FrobeniusLift_LiftProject", "via": ["solution", "statement"]}
+{"parent": "KedlayaUmans.FrobeniusLift.frobenius_congruence", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["solution", "statement"]}
 {"parent": "KedlayaUmans.FrobeniusLift.lemma_6_1", "child": "KedlayaUmans_FrobeniusLift_LiftProject", "via": ["solution", "statement"]}
 {"parent": "KedlayaUmans.FrobeniusLift.lemma_6_1", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["solution", "statement"]}
-{"parent": "KedlayaUmans.FrobeniusLift.no_reduction", "child": "KedlayaUmans_FrobeniusLift_LiftProject", "via": ["statement"]}
-{"parent": "KedlayaUmans.FrobeniusLift.no_reduction", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["statement"]}
-{"parent": "KedlayaUmans.Multimodular.lemma_2_4", "child": "KedlayaUmans_Multimodular_Algorithm", "via": ["statement"]}
-{"parent": "KedlayaUmans.Multimodular.theorem_4_2", "child": "KedlayaUmans_Multimodular_Algorithm", "via": ["statement"]}
-{"parent": "KedlayaUmans.Multimodular.theorem_4_2_magnitude_bound", "child": "KedlayaUmans_Multimodular_Algorithm", "via": ["statement"]}
-{"parent": "KedlayaUmans.Multimodular.theorem_4_4_coefficient_bound", "child": "KedlayaUmans_Multimodular_Algorithm", "via": ["statement"]}
-{"parent": "KedlayaUmans.Multimodular.theorem_4_4_coefficient_bound", "child": "KedlayaUmans_Multimodular_ExtensionRing", "via": ["statement"]}
-{"parent": "KedlayaUmans.Multimodular.theorem_4_4_polynomials_coincide", "child": "KedlayaUmans_Multimodular_Algorithm", "via": ["statement"]}
-{"parent": "KedlayaUmans.Multimodular.theorem_4_4_polynomials_coincide", "child": "KedlayaUmans_Multimodular_ExtensionRing", "via": ["statement"]}
-{"parent": "KedlayaUmans.Reduction.correctness_congruence", "child": "KedlayaUmans_Reduction_Algorithm", "via": ["statement"]}
+{"parent": "KedlayaUmans.FrobeniusLift.no_reduction", "child": "KedlayaUmans_FrobeniusLift_LiftProject", "via": ["solution", "statement"]}
+{"parent": "KedlayaUmans.FrobeniusLift.no_reduction", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["solution", "statement"]}
+{"parent": "KedlayaUmans.Multimodular.lemma_2_4", "child": "KedlayaUmans_Multimodular_Algorithm", "via": ["solution", "statement"]}
+{"parent": "KedlayaUmans.Multimodular.theorem_4_2", "child": "KedlayaUmans_Multimodular_Algorithm", "via": ["solution", "statement"]}
+{"parent": "KedlayaUmans.Multimodular.theorem_4_2_magnitude_bound", "child": "KedlayaUmans_Multimodular_Algorithm", "via": ["solution", "statement"]}
+{"parent": "KedlayaUmans.Multimodular.theorem_4_4_coefficient_bound", "child": "KedlayaUmans_Multimodular_Algorithm", "via": ["solution", "statement"]}
+{"parent": "KedlayaUmans.Multimodular.theorem_4_4_coefficient_bound", "child": "KedlayaUmans_Multimodular_ExtensionRing", "via": ["solution", "statement"]}
+{"parent": "KedlayaUmans.Multimodular.theorem_4_4_polynomials_coincide", "child": "KedlayaUmans_Multimodular_Algorithm", "via": ["solution", "statement"]}
+{"parent": "KedlayaUmans.Multimodular.theorem_4_4_polynomials_coincide", "child": "KedlayaUmans_Multimodular_ExtensionRing", "via": ["solution", "statement"]}
+{"parent": "KedlayaUmans.Reduction.correctness_congruence", "child": "KedlayaUmans_Reduction_Algorithm", "via": ["solution", "statement"]}
 {"parent": "KedlayaUmans.Reduction.inverse_kronecker", "child": "KedlayaUmans_Reduction_Psi", "via": ["solution", "statement"]}
 {"parent": "KedlayaUmans.Reduction.psi_injOn", "child": "KedlayaUmans_Reduction_Psi", "via": ["solution", "statement"]}
-{"parent": "KedlayaUmans.Reduction.step5_natDegree_lt", "child": "KedlayaUmans_Reduction_Algorithm", "via": ["statement"]}
+{"parent": "KedlayaUmans.Reduction.step5_natDegree_lt", "child": "KedlayaUmans_Reduction_Algorithm", "via": ["solution", "statement"]}
 {"parent": "KedlayaUmans_FrobeniusLift_LiftProject", "child": "KedlayaUmans_FrobeniusLift_Setup", "via": ["statement"]}
 {"parent": "KedlayaUmans_Multimodular_ExtensionRing", "child": "KedlayaUmans_Multimodular_Algorithm", "via": ["statement"]}
 {"parent": "KedlayaUmans_Reduction_Algorithm", "child": "KedlayaUmans_Reduction_PolyOps", "via": ["statement"]}
@@ -75630,8 +75630,8 @@
 {"parent": "Kyprianou.Ch05.renewalLocalFiniteFromGrowth", "child": "Kyprianou_Ch05_RenewalMeasure", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch05.renewalMeanPos", "child": "Kyprianou_Ch05_RenewalEpochProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch05.renewalMeanPos", "child": "Kyprianou_Ch05_RenewalMeasure", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch05.renewalNonexplosion", "child": "Kyprianou_Ch05_RenewalEpochProcess", "via": ["statement"]}
-{"parent": "Kyprianou.Ch05.renewalNonexplosion", "child": "Kyprianou_Ch05_RenewalMeasure", "via": ["statement"]}
+{"parent": "Kyprianou.Ch05.renewalNonexplosion", "child": "Kyprianou_Ch05_RenewalEpochProcess", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch05.renewalNonexplosion", "child": "Kyprianou_Ch05_RenewalMeasure", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch05.renewalPotentialSubtractOriginV1", "child": "Kyprianou.Ch05.classicalRenewalTheoremV2", "via": ["solution"]}
 {"parent": "Kyprianou.Ch05.renewalPotentialSubtractOriginV1", "child": "Kyprianou.Ch05.renewalLocalFiniteFromGrowth", "via": ["solution"]}
 {"parent": "Kyprianou.Ch05.renewalPotentialSubtractOriginV1", "child": "Kyprianou_Ch05_KilledSubordinatorPotential", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_55.Thm_SchedSurvey_O2_fig_5_1_blocks_feasible
 -- name    : SchedSurvey.O2.fig_5_1_blocks_feasible
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T08:48:22.599309+00:00
 -- url     : https://prove2.me/theorems/a255e982-6b5b-4f35-ab68-a4429b6fbd56

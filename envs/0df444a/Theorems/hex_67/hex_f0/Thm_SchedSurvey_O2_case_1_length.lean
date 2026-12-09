@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f0.Thm_SchedSurvey_O2_case_1_length
 -- name    : SchedSurvey.O2.case_1_length
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T08:48:32.308984+00:00
 -- url     : https://prove2.me/theorems/67f0050a-a510-49f2-a514-54b1c8c2ee1c

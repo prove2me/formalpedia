@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_26.Thm_KedlayaUmans_Multimodular_theorem_4_2
 -- name    : KedlayaUmans.Multimodular.theorem_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:47:16.13411+00:00
 -- url     : https://prove2.me/theorems/c0267652-c39f-4937-902a-7100b536f193

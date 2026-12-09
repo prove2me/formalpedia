@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_72.Thm_Noba2021_exit_continuity
 -- name    : Noba2021.exit_continuity
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:29:40.517616+00:00
 -- url     : https://prove2.me/theorems/dd720d18-0604-5fd5-8c35-048b82505757

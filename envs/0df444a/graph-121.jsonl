@@ -8531,7 +8531,7 @@
 {"parent": "Formalism.L2.SG.Pf.VolPinAsm.conjW_up", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_VolumeDictionaryLuDecomposition", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IndefiniteRowSideFullHecke.HolomorphicParabolicSmoothFunctions.isLevel_top", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_UniformModerateGrowthLevel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IndefiniteRowSideFullHecke.HolomorphicParabolicSmoothFunctions.isLevel_top", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksDefs", "via": ["solution", "statement"]}
-{"parent": "Noba2021.generator_continuous", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
+{"parent": "Noba2021.generator_continuous", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.TE.matT_apply", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_ThetaLocalEquivalence_AtZeroCompProdX", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.TE.matT_apply", "child": "Formalism_LocalToGlobal_KernelLattices_ThEquiv", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.TE.matT_apply", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
@@ -64755,7 +64755,7 @@
 {"parent": "P2M_GlobalTheory_VB_Sub_cokernel___app_eq_zero_iff_d25d49db9efb", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LineBundleGlobalSectionsDimCongrPicardClass", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_VB_Sub_cokernel___app_eq_zero_iff_d25d49db9efb", "child": "GlobalTheory.Cartier.resG_self", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_VB_Sub_cokernel___app_eq_zero_iff_d25d49db9efb", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_IsFiniteLengthOfIsArtinianRingAnnihilator", "via": ["solution", "statement"]}
-{"parent": "Noba2021.theorem5_1", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
+{"parent": "Noba2021.theorem5_1", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.ColAd.Near.right", "child": "GlobalTheory.Mem.Col2.PtExist.mat_mulVec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.ColAd.Near.right", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ValuedLtOfMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.ColAd.Near.right", "child": "Formalism_LocalToGlobal_Columns_RecLevelTop", "via": ["solution", "statement"]}

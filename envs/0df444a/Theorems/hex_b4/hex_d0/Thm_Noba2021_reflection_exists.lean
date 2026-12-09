@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d0.Thm_Noba2021_reflection_exists
 -- name    : Noba2021.reflection_exists
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:31:17.928284+00:00
 -- url     : https://prove2.me/theorems/b4d0d5e5-c430-5769-8197-e20290ab33b8

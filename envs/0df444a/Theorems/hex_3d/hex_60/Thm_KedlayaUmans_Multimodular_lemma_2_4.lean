@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_60.Thm_KedlayaUmans_Multimodular_lemma_2_4
 -- name    : KedlayaUmans.Multimodular.lemma_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:47:12.132157+00:00
 -- url     : https://prove2.me/theorems/3d602c71-3ae2-4896-9cf0-d2e1c5771fb4

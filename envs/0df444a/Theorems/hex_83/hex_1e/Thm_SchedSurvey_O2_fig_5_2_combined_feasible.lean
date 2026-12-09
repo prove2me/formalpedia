@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_1e.Thm_SchedSurvey_O2_fig_5_2_combined_feasible
 -- name    : SchedSurvey.O2.fig_5_2_combined_feasible
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T08:48:31.534166+00:00
 -- url     : https://prove2.me/theorems/831eaade-a910-43c2-a754-79423a74a6cf

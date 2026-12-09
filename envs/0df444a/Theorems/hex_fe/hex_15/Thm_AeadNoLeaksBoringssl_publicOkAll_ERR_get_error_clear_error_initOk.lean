@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_15.Thm_AeadNoLeaksBoringssl_publicOkAll_ERR_get_error_clear_error_initOk
 -- name    : AeadNoLeaksBoringssl.publicOkAll_ERR_get_error_clear_error_initOk
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-08T22:57:30.188278+00:00
 -- url     : https://prove2.me/theorems/fe154d3c-bf4a-5ea4-8d3c-b5452e62aae3

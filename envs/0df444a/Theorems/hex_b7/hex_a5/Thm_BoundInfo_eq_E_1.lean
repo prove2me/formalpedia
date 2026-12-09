@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a5.Thm_BoundInfo_eq_E_1
 -- name    : BoundInfo.eq_E_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T04:21:37.110897+00:00
 -- url     : https://prove2.me/theorems/b7a5071b-b088-56d0-b168-f3be0af0ba90

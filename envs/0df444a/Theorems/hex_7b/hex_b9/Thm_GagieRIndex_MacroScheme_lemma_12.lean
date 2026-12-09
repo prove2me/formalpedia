@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b9.Thm_GagieRIndex_MacroScheme_lemma_12
 -- name    : GagieRIndex.MacroScheme.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:26:53.339989+00:00
 -- url     : https://prove2.me/theorems/7bb9790e-6b3d-4995-aaa4-af5620e983cc

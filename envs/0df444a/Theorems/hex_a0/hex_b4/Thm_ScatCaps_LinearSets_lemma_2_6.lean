@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b4.Thm_ScatCaps_LinearSets_lemma_2_6
 -- name    : ScatCaps.LinearSets.lemma_2_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T21:08:59.376229+00:00
 -- url     : https://prove2.me/theorems/a0b49bd3-dd4e-4156-ba76-48d303d7b639

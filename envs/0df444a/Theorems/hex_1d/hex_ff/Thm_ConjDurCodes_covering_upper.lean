@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ff.Thm_ConjDurCodes_covering_upper
 -- name    : ConjDurCodes.covering_upper
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-09T07:11:26.869037+00:00
 -- url     : https://prove2.me/theorems/1dfff248-2f33-5bf0-a48a-3de3c53e223c

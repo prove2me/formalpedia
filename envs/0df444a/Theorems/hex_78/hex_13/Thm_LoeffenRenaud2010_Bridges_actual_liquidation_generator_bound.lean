@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_13.Thm_LoeffenRenaud2010_Bridges_actual_liquidation_generator_bound
 -- name    : LoeffenRenaud2010.Bridges.actual_liquidation_generator_bound
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:14:04.249204+00:00
 -- url     : https://prove2.me/theorems/781397b5-dcfb-5bd9-a20a-d75e178b5c7d

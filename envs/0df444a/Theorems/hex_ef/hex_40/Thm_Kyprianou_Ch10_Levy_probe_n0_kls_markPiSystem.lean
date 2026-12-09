@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_40.Thm_Kyprianou_Ch10_Levy_probe_n0_kls_markPiSystem
 -- name    : Kyprianou.Ch10.Levy.probe_n0_kls_markPiSystem
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-07T07:23:00.838398+00:00
 -- url     : https://prove2.me/theorems/ef40eb69-0408-55b3-af74-94a81f9fd8f1

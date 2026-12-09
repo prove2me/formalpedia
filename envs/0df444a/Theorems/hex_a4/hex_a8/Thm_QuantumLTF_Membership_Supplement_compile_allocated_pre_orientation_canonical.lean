@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a8.Thm_QuantumLTF_Membership_Supplement_compile_allocated_pre_orientation_canonical
 -- name    : QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_canonical
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-06T01:15:49.739375+00:00
 -- url     : https://prove2.me/theorems/a4a84b45-228d-56ef-8e9b-90986c1995fc

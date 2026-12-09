@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for LoeffenRenaud2010.Bridges.actual_optimal_barrier_verification_data
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-08T13:29:17.761809+00:00
 -- url     : https://prove2.me/submissions/ad2a323d-80a2-465d-b8f1-9ebabb9a7085
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_51.hex_5d.Thm_LoeffenRenaud2010_Bridges_actual_scale_positive_derivative
 import Theorems.hex_38.hex_01.Thm_LoeffenRenaud2010_Bridges_log_convex_compact_lipschitz

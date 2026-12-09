@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b3.Thm_SchedSurvey_OPmtn_finite_termination
 -- name    : SchedSurvey.OPmtn.finite_termination
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T08:57:27.151995+00:00
 -- url     : https://prove2.me/theorems/92b344d1-75bd-4894-b569-b189780361b1

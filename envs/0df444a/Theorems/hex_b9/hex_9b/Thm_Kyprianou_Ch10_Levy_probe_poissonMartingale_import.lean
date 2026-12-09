@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_9b.Thm_Kyprianou_Ch10_Levy_probe_poissonMartingale_import
 -- name    : Kyprianou.Ch10.Levy.probe_poissonMartingale_import
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-07T03:40:15.45673+00:00
 -- url     : https://prove2.me/theorems/b99bfcd3-6666-54ec-8c85-7266f7568526

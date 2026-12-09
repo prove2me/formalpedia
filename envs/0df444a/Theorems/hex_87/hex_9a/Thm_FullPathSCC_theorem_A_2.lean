@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_9a.Thm_FullPathSCC_theorem_A_2
 -- name    : FullPathSCC.theorem_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-05T20:23:17.474287+00:00
 -- url     : https://prove2.me/theorems/879ac428-9e42-4dee-9160-b36e9db1d882

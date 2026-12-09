@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_04.Thm_BoundInfo_lemma_E_1
 -- name    : BoundInfo.lemma_E_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T04:21:33.082406+00:00
 -- url     : https://prove2.me/theorems/570457f6-4361-5201-b370-2e624f8b57ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_93.Thm_KedlayaUmans_Reduction_correctness_congruence
 -- name    : KedlayaUmans.Reduction.correctness_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:47:46.69458+00:00
 -- url     : https://prove2.me/theorems/74935c39-f9e7-4965-bccd-8672a655dc7a

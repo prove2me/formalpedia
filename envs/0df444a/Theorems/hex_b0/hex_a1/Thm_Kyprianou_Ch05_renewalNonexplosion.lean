@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a1.Thm_Kyprianou_Ch05_renewalNonexplosion
 -- name    : Kyprianou.Ch05.renewalNonexplosion
--- status  : Open
+-- status  : Proved
 -- author  : @DAGA
 -- created : 2026-11-26T03:06:12.868004+00:00
 -- url     : https://prove2.me/theorems/b0a15864-6795-4781-a895-9882c40b1efb

@@ -55485,13 +55485,13 @@
 {"parent": "ScatPoly.Construction.kernels_L_M", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
 {"parent": "ScatPoly.Construction.kernels_L_M", "child": "ScatPoly_Construction_Model", "via": ["statement"]}
 {"parent": "ScatPoly.Construction.kernels_R_T", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatPoly.Construction.kernels_R_T", "child": "ScatPoly_Construction_Model", "via": ["statement"]}
-{"parent": "ScatPoly.Construction.lemma_3_4", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatPoly.Construction.lemma_3_4", "child": "ScatPoly_Construction_Model", "via": ["statement"]}
+{"parent": "ScatPoly.Construction.kernels_R_T", "child": "ScatPoly_Construction_Model", "via": ["solution", "statement"]}
+{"parent": "ScatPoly.Construction.lemma_3_4", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatPoly.Construction.lemma_3_4", "child": "ScatPoly_Construction_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.proposition_3_2", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
 {"parent": "ScatPoly.Construction.proposition_3_2", "child": "ScatPoly_Construction_Model", "via": ["statement"]}
-{"parent": "ScatPoly.Construction.proposition_3_3", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatPoly.Construction.proposition_3_3", "child": "ScatPoly_Construction_Model", "via": ["statement"]}
+{"parent": "ScatPoly.Construction.proposition_3_3", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatPoly.Construction.proposition_3_3", "child": "ScatPoly_Construction_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.proposition_3_5", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.proposition_3_5", "child": "ScatPoly_Construction_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.proposition_3_6", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
@@ -56025,21 +56025,21 @@
 {"parent": "SchedComplexity_TotalCompletion_Knapsack", "child": "ProjSchedTW_Complexity_Encoding", "via": ["statement"]}
 {"parent": "SchedComplexity_TotalCompletion_Knapsack", "child": "SchedComplexity_Tardiness_Knapsack", "via": ["statement"]}
 {"parent": "SchedComplexity_TotalCompletion_SingleMachine", "child": "ProjSchedTW_Complexity_Encoding", "via": ["statement"]}
-{"parent": "SchedSurvey.O2.case_1_length", "child": "SchedSurvey_O2_Model", "via": ["statement"]}
-{"parent": "SchedSurvey.O2.case_2_length", "child": "SchedSurvey_O2_Model", "via": ["statement"]}
+{"parent": "SchedSurvey.O2.case_1_length", "child": "SchedSurvey_O2_Model", "via": ["solution", "statement"]}
+{"parent": "SchedSurvey.O2.case_2_length", "child": "SchedSurvey_O2_Model", "via": ["solution", "statement"]}
 {"parent": "SchedSurvey.O2.exists_r_l", "child": "SchedSurvey_O2_Model", "via": ["solution", "statement"]}
-{"parent": "SchedSurvey.O2.fig_5_1_blocks_feasible", "child": "SchedSurvey_O2_Model", "via": ["statement"]}
-{"parent": "SchedSurvey.O2.fig_5_2_combined_feasible", "child": "SchedSurvey_O2_Model", "via": ["statement"]}
+{"parent": "SchedSurvey.O2.fig_5_1_blocks_feasible", "child": "SchedSurvey_O2_Model", "via": ["solution", "statement"]}
+{"parent": "SchedSurvey.O2.fig_5_2_combined_feasible", "child": "SchedSurvey_O2_Model", "via": ["solution", "statement"]}
 {"parent": "SchedSurvey.O2.makespan_lower_bound", "child": "SchedSurvey_O2_Model", "via": ["solution", "statement"]}
-{"parent": "SchedSurvey.O2.symmetric_case", "child": "SchedSurvey_O2_Model", "via": ["statement"]}
+{"parent": "SchedSurvey.O2.symmetric_case", "child": "SchedSurvey_O2_Model", "via": ["solution", "statement"]}
 {"parent": "SchedSurvey.O2.two_machine_open_shop_optimal", "child": "SchedSurvey_O2_Model", "via": ["solution", "statement"]}
-{"parent": "SchedSurvey.OPmtn.delta_step", "child": "SchedSurvey_OPmtn_Model", "via": ["statement"]}
-{"parent": "SchedSurvey.OPmtn.exists_decrementing_set", "child": "SchedSurvey_OPmtn_Model", "via": ["statement"]}
-{"parent": "SchedSurvey.OPmtn.finite_termination", "child": "SchedSurvey_OPmtn_Model", "via": ["statement"]}
-{"parent": "SchedSurvey.OPmtn.join_schedule_optimal", "child": "SchedSurvey_OPmtn_Model", "via": ["statement"]}
+{"parent": "SchedSurvey.OPmtn.delta_step", "child": "SchedSurvey_OPmtn_Model", "via": ["solution", "statement"]}
+{"parent": "SchedSurvey.OPmtn.exists_decrementing_set", "child": "SchedSurvey_OPmtn_Model", "via": ["solution", "statement"]}
+{"parent": "SchedSurvey.OPmtn.finite_termination", "child": "SchedSurvey_OPmtn_Model", "via": ["solution", "statement"]}
+{"parent": "SchedSurvey.OPmtn.join_schedule_optimal", "child": "SchedSurvey_OPmtn_Model", "via": ["solution", "statement"]}
 {"parent": "SchedSurvey.OPmtn.lower_bound", "child": "SchedSurvey_OPmtn_Model", "via": ["solution", "statement"]}
 {"parent": "SchedSurvey.OPmtn.max_delta_pos", "child": "SchedSurvey_OPmtn_Model", "via": ["statement"]}
-{"parent": "SchedSurvey.OPmtn.partial_schedule_valid", "child": "SchedSurvey_OPmtn_Model", "via": ["statement"]}
+{"parent": "SchedSurvey.OPmtn.partial_schedule_valid", "child": "SchedSurvey_OPmtn_Model", "via": ["solution", "statement"]}
 {"parent": "SchedSurvey.OPmtn.preemptive_open_shop_optimal", "child": "SchedSurvey_OPmtn_Model", "via": ["solution", "statement"]}
 {"parent": "ScheduledQueue.Diffusion.corollary_1", "child": "ScheduledQueue.Diffusion.donsker_limit", "via": ["solution"]}
 {"parent": "ScheduledQueue.Diffusion.corollary_1", "child": "ScheduledQueue.Diffusion.op_reduction", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_56.Thm_GlobalTheory_UnipKill_isUStab_one
 -- name    : GlobalTheory.UnipKill.isUStab_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:48:05.034321+00:00
 -- url     : https://prove2.me/theorems/8056197c-7924-5f9a-941c-b55f274896f8

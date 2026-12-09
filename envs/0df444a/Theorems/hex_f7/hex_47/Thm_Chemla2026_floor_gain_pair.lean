@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_47.Thm_Chemla2026_floor_gain_pair
 -- name    : Chemla2026.floor_gain_pair
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:57:42.784853+00:00
 -- url     : https://prove2.me/theorems/f7474117-efaf-52bd-b0ab-58c826cf6506

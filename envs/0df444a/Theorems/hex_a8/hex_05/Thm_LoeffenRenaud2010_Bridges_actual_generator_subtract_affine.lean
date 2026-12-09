@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_05.Thm_LoeffenRenaud2010_Bridges_actual_generator_subtract_affine
 -- name    : LoeffenRenaud2010.Bridges.actual_generator_subtract_affine
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T12:55:13.793806+00:00
 -- url     : https://prove2.me/theorems/a8057452-c649-50f7-b05f-b8e3bef675e8

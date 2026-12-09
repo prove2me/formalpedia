@@ -1,0 +1,21 @@
+-- Prove2me | Theorems.hex_3a.hex_11.Thm_ProportionalBipartite_propLower_le_one_of_lt_2k
+-- name    : ProportionalBipartite.propLower_le_one_of_lt_2k
+-- status  : Proved
+-- author  : @airr.science
+-- created : 2026-12-09T14:39:49.761365+00:00
+-- url     : https://prove2.me/theorems/3a110c0f-b9f6-5756-991a-50f1f0ac9a2c
+-- title:
+--   Prop Lower le one of lt 2k: Helper: integer division monotonicity
+-- statement:
+--   Helper: integer division monotonicity.
+--
+--   **Formalization Note** Standalone Lean 4.33.1 theorem `ProportionalBipartite.propLower_le_one_of_lt_2k` from `src/lean/ProportionalBipartiteCore.lean` (`ARR-2026-4ZFPQVH4AF96180M`, Apache-2.0).
+-- source:
+--   Lluis Eriksson (2026), "Equal-2-Valuation Pinch Obstructions and Sharp Alternating-Shift Upper Bounds for the Proportional Choice Number of Complete Bipartite Graphs", AIRR.SCIENCE record ARR-2026-4ZFPQVH4AF96180M, https://airr.science/papers/ARR-2026-4ZFPQVH4AF96180M/ (DOI: 10.5281/zenodo.24731671) â€” src/lean/ProportionalBipartiteCore.lean#L33-L39
+
+import Definitions.hex_5c.hex_27.Def_ProportionalBipartiteCore_96180M
+
+open ProportionalBipartite ProportionalBipartite.PinchParams PinchParams
+
+theorem ProportionalBipartite.propLower_le_one_of_lt_2k {eta k : Nat} (h : eta < 2 * k) :
+    propLower eta k ≤ 1 := by sorry

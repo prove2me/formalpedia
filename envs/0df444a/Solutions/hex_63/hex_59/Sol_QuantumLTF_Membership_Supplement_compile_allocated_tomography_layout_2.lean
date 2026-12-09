@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for QuantumLTF.Membership.Supplement.compile_allocated_tomography_layout
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-06T12:11:02.541938+00:00
 -- url     : https://prove2.me/submissions/67ba63cb-be0f-4f56-b925-753ce0f8779d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_dc.hex_78.Def_QAlgorithms_Defs_Circuit

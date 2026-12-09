@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f1.Thm_SelfTestG5_eq_A_9
 -- name    : SelfTestG5.eq_A_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T03:37:20.660767+00:00
 -- url     : https://prove2.me/theorems/8df116a1-f904-59d8-b012-412a6eec0689

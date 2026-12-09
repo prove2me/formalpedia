@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5b.Thm_Airr_9TJVTH_ym222_riccati_casimir_matching
 -- name    : Airr_9TJVTH.ym222_riccati_casimir_matching
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T10:17:00.828881+00:00
 -- url     : https://prove2.me/theorems/6e5bde1a-7970-5f6f-b6a2-984fcf9d437d

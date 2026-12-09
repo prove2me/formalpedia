@@ -5570,7 +5570,7 @@
 {"parent": "Formalism.L2.SG.Pf.AllRowsKCRT.fmat_mkG", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_AllRowsOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.AllRowsKCRT.fmat_mkG", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_LatDictZGlueA", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.AllRowsKCRT.fmat_mkG", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_AllRowsKCRT", "via": ["solution", "statement"]}
-{"parent": "Noba2021.reflection_exists", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
+{"parent": "Noba2021.reflection_exists", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdelicU.SplitFrame.lamHat_eq", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_MemLatHatIffOfSupport", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdelicU.SplitFrame.lamHat_eq", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_GLintEqKOAndPrincEqKOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BChain.mul_xi_mem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AinfSquareZeroFrameReflTransGenCyclicChain", "via": ["solution", "statement"]}
@@ -11741,7 +11741,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Comps.exists_typeFn", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Comps.exists_typeFn", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenericPointsFiniteNonempty", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Comps.exists_typeFn", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_CardComapMulFinsumEqFinsumFibres", "via": ["solution", "statement"]}
-{"parent": "Noba2021.lemma4_3", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
+{"parent": "Noba2021.lemma4_3", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.NcReal.JX.covolRef_of_steps", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_NcRealXLeb", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.NcReal.JX.covolRef_of_steps", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_NcRealXCR", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PeriodRingUniversalPropertyStatement", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_AcrisKummerUnits_ValuationOfValuationModSquare", "via": ["statement"]}
@@ -94740,7 +94740,7 @@
 {"parent": "GlobalTheory.LeviWeightChart.nmat_hasDerivAt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfM", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviWeightChart.nmat_hasDerivAt", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FirstMinimumInvariantContinuousPosOnFrames", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviWeightChart.nmat_hasDerivAt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GramChartSubFormEntryLe", "via": ["solution", "statement"]}
-{"parent": "Noba2021.finite_first_moment", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
+{"parent": "Noba2021.finite_first_moment", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.hsVecR_apply", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSELeib", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.hsVecR_apply", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSEPairAtDeriv", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeStandardTwist", "child": "Formalism_LocalToGlobal_NormalizedHeckeFactors_HeckeStdTwOfStd", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_eb.Thm_GagieRIndex_Locate_run_free
 -- name    : GagieRIndex.Locate.run_free
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:22:53.8197+00:00
 -- url     : https://prove2.me/theorems/8eeb269c-3f35-4502-8580-f98e4df2c79a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_81.Thm_SchedSurvey_OPmtn_exists_decrementing_set
 -- name    : SchedSurvey.OPmtn.exists_decrementing_set
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T08:55:15.469098+00:00
 -- url     : https://prove2.me/theorems/0c81eddc-354d-4d2b-bb59-c15aa59fac86

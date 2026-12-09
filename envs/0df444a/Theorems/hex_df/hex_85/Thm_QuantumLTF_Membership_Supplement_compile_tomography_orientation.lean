@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_85.Thm_QuantumLTF_Membership_Supplement_compile_tomography_orientation
 -- name    : QuantumLTF.Membership.Supplement.compile_tomography_orientation
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-03T17:08:34.32766+00:00
 -- url     : https://prove2.me/theorems/df851542-2681-590b-9d59-cb45012f812e

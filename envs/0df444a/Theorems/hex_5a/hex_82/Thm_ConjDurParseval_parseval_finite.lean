@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_82.Thm_ConjDurParseval_parseval_finite
 -- name    : ConjDurParseval.parseval_finite
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-09T07:08:06.067886+00:00
 -- url     : https://prove2.me/theorems/5a82d33c-79ee-5725-8e38-0dd6b129b786

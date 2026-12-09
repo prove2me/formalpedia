@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_42.Thm_ScatPoly_Construction_lemma_3_4
 -- name    : ScatPoly.Construction.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T19:17:17.125444+00:00
 -- url     : https://prove2.me/theorems/734263a4-6481-40b1-9e9d-047d079f760f

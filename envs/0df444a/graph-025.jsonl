@@ -9527,7 +9527,7 @@
 {"parent": "NonconvexDRS_Tight_Setting", "child": "NonconvexDRS_DRS_Setting", "via": ["statement"]}
 {"parent": "NonconvexSaddle.PGDVar.lemma_19", "child": "NonconvexSaddle_PGDVar_Setting", "via": ["solution", "statement"]}
 {"parent": "NonconvexSaddle.PGDVar.lemma_20", "child": "NonconvexSaddle_PGDVar_Setting", "via": ["statement"]}
-{"parent": "NonconvexSaddle.PGDVar.lemma_21", "child": "NonconvexSaddle_PGDVar_Setting", "via": ["statement"]}
+{"parent": "NonconvexSaddle.PGDVar.lemma_21", "child": "NonconvexSaddle_PGDVar_Setting", "via": ["solution", "statement"]}
 {"parent": "NonconvexSaddle.PGDVar.lemma_22", "child": "NonconvexSaddle_PGDVar_Setting", "via": ["statement"]}
 {"parent": "NonconvexSaddle.PGDVar.theorem_18", "child": "NonconvexSaddle_PGDVar_Algorithm4", "via": ["statement"]}
 {"parent": "NonconvexSaddle.PGDVar.theorem_18", "child": "NonconvexSaddle_PGDVar_Setting", "via": ["statement"]}

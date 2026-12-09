@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_32.Thm_MindUpload_PooledLesions_pooledAblationCompatibility
 -- name    : MindUpload.PooledLesions.pooledAblationCompatibility
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-09T08:35:13.308212+00:00
 -- url     : https://prove2.me/theorems/4932ae21-8163-5fea-ae8c-c45c4a2fff05

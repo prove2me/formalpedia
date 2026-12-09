@@ -78296,7 +78296,7 @@
 {"parent": "ApproxHolevo.lemma_III_10", "child": "ApproxHolevo_Channels", "via": ["statement"]}
 {"parent": "SymBreakQGT.lemma_B_2", "child": "SymBreakQGT_Basic", "via": ["statement"]}
 {"parent": "SymBreakQGT.lemma_B_2", "child": "SymBreakQGT_Cutoff", "via": ["statement"]}
-{"parent": "LoeffenRenaud2010.Bridges.actual_affine_exterior_generator_integrable", "child": "LoeffenRenaud2010_Model", "via": ["statement"]}
+{"parent": "LoeffenRenaud2010.Bridges.actual_affine_exterior_generator_integrable", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "ParSparseBlossom.theorem_S35", "child": "ParSparseBlossom_Parameters", "via": ["statement"]}
 {"parent": "ParSparseBlossom.theorem_S35", "child": "ParSparseBlossom_ParallelDecoder", "via": ["statement"]}
 {"parent": "ParSparseBlossom.theorem_S35", "child": "ParSparseBlossom_SurfaceCode", "via": ["statement"]}
@@ -81110,7 +81110,7 @@
 {"parent": "BrandaoWitnessEnt.eq_51", "child": "BrandaoWitnessEnt_Multipartite", "via": ["statement"]}
 {"parent": "BHPRindler.eq_86_88", "child": "BHPRindler_SymRep", "via": ["statement"]}
 {"parent": "LangSilvermanConjecture.statement", "child": "LangSilvermanConjecture_Statement", "via": ["statement"]}
-{"parent": "LoeffenRenaud2010.Bridges.actual_liquidation_generator_bound", "child": "LoeffenRenaud2010_Model", "via": ["statement"]}
+{"parent": "LoeffenRenaud2010.Bridges.actual_liquidation_generator_bound", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "GaussConstCopies.lemma_6_2", "child": "GaussConstCopies_Boson", "via": ["statement"]}
 {"parent": "SymBreakQGT.lemma_J_35", "child": "SymBreakQGT_Basic", "via": ["statement"]}
 {"parent": "SymBreakQGT.lemma_J_35", "child": "SymBreakQGT_QLAN", "via": ["statement"]}
@@ -81124,7 +81124,7 @@
 {"parent": "EPRPhase.lemma_7", "child": "EPRPhase_Complexity", "via": ["statement"]}
 {"parent": "PauliPureTomo.lemma_4", "child": "PauliPureTomo_condState", "via": ["statement"]}
 {"parent": "ClassGroupsAndFields.statement", "child": "ClassGroupsAndFields_Statement", "via": ["statement"]}
-{"parent": "LoeffenRenaud2010.Bridges.actual_generator_subtract_affine", "child": "LoeffenRenaud2010_Model", "via": ["statement"]}
+{"parent": "LoeffenRenaud2010.Bridges.actual_generator_subtract_affine", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "RenyiNonaddAllP.corollary_IV_2", "child": "RenyiNonaddAllP_Antisym", "via": ["statement"]}
 {"parent": "RenyiNonaddAllP.corollary_IV_2", "child": "QFairEx_kronMap", "via": ["statement"]}
 {"parent": "RenyiNonaddAllP.corollary_IV_2", "child": "SuperaddPerm_QuantumBasics", "via": ["statement"]}
@@ -86399,7 +86399,7 @@
 {"parent": "RobustLindbladLearn.theorem_8_3", "child": "RobustLindbladLearn_Geometry", "via": ["statement"]}
 {"parent": "HarrowThesis.Resources.lemma_1_36", "child": "HarrowThesis_Resources_AsymRes", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4822", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "LoeffenRenaud2010.Bridges.actual_clipped_discounted_dividends_limit", "child": "LoeffenRenaud2010_Model", "via": ["statement"]}
+{"parent": "LoeffenRenaud2010.Bridges.actual_clipped_discounted_dividends_limit", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "TomamichelThesis_UCR_BasisChoice", "child": "WildeQIT_partialTrace", "via": ["statement"]}
 {"parent": "TomamichelThesis_UCR_BasisChoice", "child": "TomamichelThesis_UCR_Measurements", "via": ["statement"]}
 {"parent": "TomamichelThesis_UCR_BasisChoice", "child": "TomamichelThesis_UCR_Operators", "via": ["statement"]}

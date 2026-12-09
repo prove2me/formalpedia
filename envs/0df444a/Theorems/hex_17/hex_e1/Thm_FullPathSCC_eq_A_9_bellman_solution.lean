@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e1.Thm_FullPathSCC_eq_A_9_bellman_solution
 -- name    : FullPathSCC.eq_A_9_bellman_solution
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-05T20:23:15.476197+00:00
 -- url     : https://prove2.me/theorems/17e11947-6c51-4b1c-965a-d163938f5d2f

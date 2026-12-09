@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_04.Thm_Airr_9TJVTH_ym222_d4_z4_combinatorial_identities
 -- name    : Airr_9TJVTH.ym222_d4_z4_combinatorial_identities
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T10:16:08.632788+00:00
 -- url     : https://prove2.me/theorems/d404f5c4-1f78-5948-9165-b733b57eb866

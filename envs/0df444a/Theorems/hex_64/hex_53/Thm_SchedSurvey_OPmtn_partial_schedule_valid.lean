@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_53.Thm_SchedSurvey_OPmtn_partial_schedule_valid
 -- name    : SchedSurvey.OPmtn.partial_schedule_valid
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T08:57:18.845979+00:00
 -- url     : https://prove2.me/theorems/645386c7-5c5b-488f-ba80-a518571e468e

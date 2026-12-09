@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_34.Thm_Noba2021_generator_continuous
 -- name    : Noba2021.generator_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:30:30.908856+00:00
 -- url     : https://prove2.me/theorems/7e34aca7-74ce-5ced-9568-a682094e8d24

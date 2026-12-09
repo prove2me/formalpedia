@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_48.Thm_Airr_9TJVTH_ym222_d4_geometric_boost_bounds
 -- name    : Airr_9TJVTH.ym222_d4_geometric_boost_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T10:17:06.520985+00:00
 -- url     : https://prove2.me/theorems/8a4858d4-8676-570e-9ea9-3b798fd772d8

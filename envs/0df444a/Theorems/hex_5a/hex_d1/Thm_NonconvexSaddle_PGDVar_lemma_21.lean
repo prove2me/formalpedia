@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d1.Thm_NonconvexSaddle_PGDVar_lemma_21
 -- name    : NonconvexSaddle.PGDVar.lemma_21
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T06:10:58.605522+00:00
 -- url     : https://prove2.me/theorems/5ad1591e-d0da-47a8-8e23-51dc9222fff1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9b.Thm_GlobalTheory_UnipKill_isUStab_pow
 -- name    : GlobalTheory.UnipKill.isUStab_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:47:49.603849+00:00
 -- url     : https://prove2.me/theorems/529b98d4-4cec-5b66-94af-5d4aef9e41ef

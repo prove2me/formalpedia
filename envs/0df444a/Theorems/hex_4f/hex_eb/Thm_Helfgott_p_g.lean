@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_eb.Thm_Helfgott_p_g
 -- name    : Helfgott.p_g
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-09T11:43:56.877298+00:00
 -- url     : https://prove2.me/theorems/4febc6d4-d3fc-5314-b703-df5653668160

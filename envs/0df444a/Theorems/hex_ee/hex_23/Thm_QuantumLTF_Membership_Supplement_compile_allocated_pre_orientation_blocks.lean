@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_23.Thm_QuantumLTF_Membership_Supplement_compile_allocated_pre_orientation_blocks
 -- name    : QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-06T01:17:19.032155+00:00
 -- url     : https://prove2.me/theorems/ee23bb70-0346-5de3-8cfd-2577f551031b

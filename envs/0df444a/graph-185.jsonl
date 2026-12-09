@@ -56317,18 +56317,18 @@
 {"parent": "HKOT23.rational_seeded_basis_batch", "child": "WildeQIT_traceNorm", "via": ["statement"]}
 {"parent": "HKOT23.rational_seeded_basis_batch", "child": "IncoherentPurity_Adaptive_Analytic", "via": ["statement"]}
 {"parent": "HKOT23.rational_seeded_basis_batch", "child": "IncoherentPurity_Adaptive_Estimators", "via": ["statement"]}
-{"parent": "HKOT23.rational_seeded_basis_batch", "child": "HKOT23Verified_Def_HKOT23_MeasuredEnsembles", "via": ["statement"]}
-{"parent": "HKOT23.rational_seeded_basis_batch", "child": "Section5Verified_Section5IntegerSpectralBridge", "via": ["statement"]}
-{"parent": "HKOT23.rational_seeded_basis_batch", "child": "HKOT23Verified_HKOT23HaarReference", "via": ["statement"]}
+{"parent": "HKOT23.rational_seeded_basis_batch", "child": "HKOT23Verified_Def_HKOT23_MeasuredEnsembles", "via": ["solution", "statement"]}
+{"parent": "HKOT23.rational_seeded_basis_batch", "child": "Section5Verified_Section5IntegerSpectralBridge", "via": ["solution", "statement"]}
+{"parent": "HKOT23.rational_seeded_basis_batch", "child": "HKOT23Verified_HKOT23HaarReference", "via": ["solution", "statement"]}
 {"parent": "HKOT23.rational_seeded_basis_batch", "child": "QuantumLTF_Membership_gatesRev", "via": ["statement"]}
 {"parent": "HKOT23.rational_seeded_basis_batch", "child": "QuantumLTF_Membership_Supplement_measChannelOut", "via": ["statement"]}
 {"parent": "HKOT23.rational_seeded_basis_batch", "child": "QuantumLTF_Membership_Supplement_padKet", "via": ["statement"]}
 {"parent": "HKOT23.rational_seeded_basis_batch", "child": "HKOT23_BornMoments", "via": ["statement"]}
 {"parent": "HKOT23.rational_seeded_basis_batch", "child": "QuantumLTF_Membership_gates12", "via": ["statement"]}
-{"parent": "HKOT23.rational_seeded_basis_batch", "child": "HKOT23_PureTomography", "via": ["statement"]}
+{"parent": "HKOT23.rational_seeded_basis_batch", "child": "HKOT23_PureTomography", "via": ["solution", "statement"]}
 {"parent": "HKOT23.rational_seeded_basis_batch", "child": "Section5Verified_Section5PowerColumnRecovery", "via": ["statement"]}
 {"parent": "HKOT23.rational_seeded_basis_batch", "child": "QAlgorithms_Defs_MatrixDistances", "via": ["statement"]}
-{"parent": "HKOT23.rational_seeded_basis_batch", "child": "HKOT23_TPEContraction", "via": ["statement"]}
+{"parent": "HKOT23.rational_seeded_basis_batch", "child": "HKOT23_TPEContraction", "via": ["solution", "statement"]}
 {"parent": "HKOT23.rational_seeded_basis_batch", "child": "HKOT23_MomentEstimator", "via": ["statement"]}
 {"parent": "HKOT23.rational_seeded_basis_batch", "child": "QuantumLTF_Membership_Uncontrolled", "via": ["statement"]}
 {"parent": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_AutEta", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}

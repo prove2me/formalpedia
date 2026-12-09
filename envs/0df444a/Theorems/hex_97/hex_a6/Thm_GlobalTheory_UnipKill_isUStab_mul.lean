@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a6.Thm_GlobalTheory_UnipKill_isUStab_mul
 -- name    : GlobalTheory.UnipKill.isUStab_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:47:44.589855+00:00
 -- url     : https://prove2.me/theorems/97a6a344-bfe8-5273-894a-c9ede41ab54c

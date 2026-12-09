@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_20.Thm_DynApproxIdx_Main_lemma_6_1
 -- name    : DynApproxIdx.Main.lemma_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:53:06.515342+00:00
 -- url     : https://prove2.me/theorems/3d20ec04-07ff-4840-9c7a-2296ab835dc1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_de.Thm_BoundInfo_eq_D_8
 -- name    : BoundInfo.eq_D_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T04:21:33.034369+00:00
 -- url     : https://prove2.me/theorems/98de41ee-f695-5d13-aac2-89fc8af62b6a

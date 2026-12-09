@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_12.Thm_ConjDurCodes_covering_radius_two
 -- name    : ConjDurCodes.covering_radius_two
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-09T07:11:48.972945+00:00
 -- url     : https://prove2.me/theorems/c5120d98-205b-53c0-90f0-c518ff08de02

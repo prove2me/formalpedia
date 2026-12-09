@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_0d.Thm_KedlayaUmans_FrobeniusLift_frobenius_congruence
 -- name    : KedlayaUmans.FrobeniusLift.frobenius_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:49:27.237852+00:00
 -- url     : https://prove2.me/theorems/480dabcf-a507-4f15-849e-a36114903739

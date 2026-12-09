@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_45.Thm_KedlayaUmans_Multimodular_theorem_4_4_polynomials_coincide
 -- name    : KedlayaUmans.Multimodular.theorem_4_4_polynomials_coincide
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:48:20.435318+00:00
 -- url     : https://prove2.me/theorems/f945e69a-cfda-46a8-839a-bc1e1c240a8e

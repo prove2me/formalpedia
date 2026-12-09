@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_52.Thm_Aliev2026_wild_identity
 -- name    : Aliev2026.wild_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T08:07:30.366195+00:00
 -- url     : https://prove2.me/theorems/8c525bac-5647-5ece-9285-e7c8bfea931a

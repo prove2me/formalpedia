@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_46.Thm_AeadNoLeaksBoringssl_internalOkAll_thread_local_destructor
 -- name    : AeadNoLeaksBoringssl.internalOkAll_thread_local_destructor
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-08T22:57:44.184136+00:00
 -- url     : https://prove2.me/theorems/2346f9a1-9002-5195-b3ea-f3554469e46d

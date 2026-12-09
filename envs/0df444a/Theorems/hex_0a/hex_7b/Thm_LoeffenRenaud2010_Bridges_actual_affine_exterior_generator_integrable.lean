@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_7b.Thm_LoeffenRenaud2010_Bridges_actual_affine_exterior_generator_integrable
 -- name    : LoeffenRenaud2010.Bridges.actual_affine_exterior_generator_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T13:27:23.590871+00:00
 -- url     : https://prove2.me/theorems/0a7b5356-f3c1-5241-9f82-e20295ee732b

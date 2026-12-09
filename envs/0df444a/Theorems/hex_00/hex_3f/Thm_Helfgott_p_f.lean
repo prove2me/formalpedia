@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_3f.Thm_Helfgott_p_f
 -- name    : Helfgott.p_f
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-09T11:44:07.873334+00:00
 -- url     : https://prove2.me/theorems/003ff9cb-a27b-5a3f-99a3-7446133a6076

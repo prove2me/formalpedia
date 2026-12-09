@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7a.Thm_Airr_9TJVTH_pair_sum_bound
 -- name    : Airr_9TJVTH.pair_sum_bound
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T10:17:12.644398+00:00
 -- url     : https://prove2.me/theorems/8c7a0d04-6221-5d36-93f8-cb5421da77f1

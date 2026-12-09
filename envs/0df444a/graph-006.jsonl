@@ -56198,8 +56198,8 @@
 {"parent": "DyckAlgebra.thetaPre_generator", "child": "DyckAlgebra.AqtAction.apply_one", "via": ["solution"]}
 {"parent": "DyckAlgebra.thetaPre_generator", "child": "RequestProject_Aqt_Theta", "via": ["solution", "statement"]}
 {"parent": "DyckAlgebra.thetaPre_generator", "child": "RequestProject_Aqt_ThetaDescent", "via": ["solution", "statement"]}
-{"parent": "DynApproxIdx.Main.claim_7_9", "child": "DynApproxIdx_Main_Periodic", "via": ["statement"]}
-{"parent": "DynApproxIdx.Main.claim_7_9", "child": "PMEdits_Main_Strings", "via": ["statement"]}
+{"parent": "DynApproxIdx.Main.claim_7_9", "child": "DynApproxIdx_Main_Periodic", "via": ["solution", "statement"]}
+{"parent": "DynApproxIdx.Main.claim_7_9", "child": "PMEdits_Main_Strings", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.fact_7_6", "child": "PMEdits_Main_Strings", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.fact_7_7", "child": "DynApproxIdx_Main_Strings", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.fact_7_7", "child": "PMEdits_Main_Strings", "via": ["solution", "statement"]}
@@ -56214,11 +56214,11 @@
 {"parent": "DynApproxIdx.Main.lemma_7_2", "child": "DynApproxIdx_Main_Strings", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.lemma_7_2", "child": "HammingSumset729_Approximation_Strings", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.lemma_7_2", "child": "PMEdits_Main_Strings", "via": ["solution", "statement"]}
-{"parent": "DynApproxIdx.Main.lemma_7_5", "child": "DynApproxIdx_Main_Periodic", "via": ["statement"]}
-{"parent": "DynApproxIdx.Main.lemma_7_5", "child": "HammingSumset729_Approximation_Strings", "via": ["statement"]}
-{"parent": "DynApproxIdx.Main.lemma_7_5", "child": "PMEdits_Main_Strings", "via": ["statement"]}
-{"parent": "DynApproxIdx.Main.lemma_7_8", "child": "DynApproxIdx_Main_Periodic", "via": ["statement"]}
-{"parent": "DynApproxIdx.Main.lemma_7_8", "child": "PMEdits_Main_Strings", "via": ["statement"]}
+{"parent": "DynApproxIdx.Main.lemma_7_5", "child": "DynApproxIdx_Main_Periodic", "via": ["solution", "statement"]}
+{"parent": "DynApproxIdx.Main.lemma_7_5", "child": "HammingSumset729_Approximation_Strings", "via": ["solution", "statement"]}
+{"parent": "DynApproxIdx.Main.lemma_7_5", "child": "PMEdits_Main_Strings", "via": ["solution", "statement"]}
+{"parent": "DynApproxIdx.Main.lemma_7_8", "child": "DynApproxIdx_Main_Periodic", "via": ["solution", "statement"]}
+{"parent": "DynApproxIdx.Main.lemma_7_8", "child": "PMEdits_Main_Strings", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.theorem_1_1", "child": "DynApproxIdx_Main_Index", "via": ["statement"]}
 {"parent": "DynApproxIdx.Main.theorem_1_1", "child": "DynApproxIdx_Main_Run", "via": ["statement"]}
 {"parent": "DynApproxIdx.Main.theorem_1_1", "child": "DynApproxIdx_Main_Strings", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8f.Thm_BB5_finned2_nonhalting
 -- name    : BB5.finned2_nonhalting
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-11-22T13:57:50.017817+00:00
 -- url     : https://prove2.me/theorems/e88fb9e0-a09b-4f79-a670-ab98edb9932c

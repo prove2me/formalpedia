@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_41.Thm_DupuisDecoupling_Coding_lemma_2_8
 -- name    : DupuisDecoupling.Coding.lemma_2_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T12:52:21.188815+00:00
 -- url     : https://prove2.me/theorems/f241bcd3-19f3-5011-b8ac-e567c23e03fd

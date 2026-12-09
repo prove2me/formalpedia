@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_05.Thm_Noba2021_lemma5_5
 -- name    : Noba2021.lemma5_5
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:35:08.037207+00:00
 -- url     : https://prove2.me/theorems/0905a140-f5b2-556e-bbdb-61151d9450aa

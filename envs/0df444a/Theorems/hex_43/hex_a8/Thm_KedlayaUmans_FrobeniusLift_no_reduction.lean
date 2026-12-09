@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a8.Thm_KedlayaUmans_FrobeniusLift_no_reduction
 -- name    : KedlayaUmans.FrobeniusLift.no_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:49:35.672306+00:00
 -- url     : https://prove2.me/theorems/43a8cdfd-cead-4dc9-a3ec-50db44fd9910

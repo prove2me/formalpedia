@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_90.Thm_DynApproxIdx_Main_lemma_7_8
 -- name    : DynApproxIdx.Main.lemma_7_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:52:11.727308+00:00
 -- url     : https://prove2.me/theorems/a390b6d8-23ca-4e26-a315-c7faaef18d34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_02.Thm_ConjDurCodes_covering_sharp
 -- name    : ConjDurCodes.covering_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-09T07:11:37.545597+00:00
 -- url     : https://prove2.me/theorems/0702a2fb-be01-5a0d-a303-367ef767d2ed

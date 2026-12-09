@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_67.Thm_Airr_9TJVTH_ym222_universal_cauchy_schwarz
 -- name    : Airr_9TJVTH.ym222_universal_cauchy_schwarz
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T10:17:18.492668+00:00
 -- url     : https://prove2.me/theorems/c8679e1d-c312-578d-acf9-b7d306289da7

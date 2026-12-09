@@ -16064,7 +16064,7 @@
 {"parent": "LinearPathTuran.Exact.bound_1", "child": "LinearPathTuran_Exact_Setting", "via": ["statement"]}
 {"parent": "LinearPathTuran.Exact.claim_3", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["statement"]}
 {"parent": "LinearPathTuran.Exact.claim_3", "child": "LinearPathTuran_Exact_Setting", "via": ["statement"]}
-{"parent": "LinearPathTuran.Exact.constructions", "child": "LinearPathTuran_Exact_Setting", "via": ["statement"]}
+{"parent": "LinearPathTuran.Exact.constructions", "child": "LinearPathTuran_Exact_Setting", "via": ["solution", "statement"]}
 {"parent": "LinearPathTuran.Exact.corollary_3_7", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["statement"]}
 {"parent": "LinearPathTuran.Exact.lemma_3_1", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["statement"]}
 {"parent": "LinearPathTuran.Exact.lemma_3_3", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8f.Thm_FranklWang2026_brace_daykin
 -- name    : FranklWang2026.brace_daykin
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:52:20.573222+00:00
 -- url     : https://prove2.me/theorems/ae8fb841-79bd-5945-bf48-176a06f35612

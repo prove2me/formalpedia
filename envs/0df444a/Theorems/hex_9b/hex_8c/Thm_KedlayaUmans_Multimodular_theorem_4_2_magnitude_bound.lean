@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_8c.Thm_KedlayaUmans_Multimodular_theorem_4_2_magnitude_bound
 -- name    : KedlayaUmans.Multimodular.theorem_4_2_magnitude_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:47:08.245451+00:00
 -- url     : https://prove2.me/theorems/9b8ceedb-298b-450a-b3b4-9be4c565d0dd

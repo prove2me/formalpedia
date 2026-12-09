@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_0b.Thm_LoeffenRenaud2010_Bridges_actual_clipped_discounted_dividends_limit
 -- name    : LoeffenRenaud2010.Bridges.actual_clipped_discounted_dividends_limit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T14:27:58.096481+00:00
 -- url     : https://prove2.me/theorems/230b06a3-65a8-52ca-93e5-3efabbc4bd79

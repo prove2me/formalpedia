@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d7.Thm_DynApproxIdx_Main_claim_7_9
 -- name    : DynApproxIdx.Main.claim_7_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:52:32.022051+00:00
 -- url     : https://prove2.me/theorems/5fd7c12a-4f89-4e76-ae56-da24e6d204ec

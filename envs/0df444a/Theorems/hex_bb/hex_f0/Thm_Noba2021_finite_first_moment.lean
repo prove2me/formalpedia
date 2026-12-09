@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f0.Thm_Noba2021_finite_first_moment
 -- name    : Noba2021.finite_first_moment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:29:00.214572+00:00
 -- url     : https://prove2.me/theorems/bbf0ec07-4859-5d3e-b9ff-37d89670c9e2

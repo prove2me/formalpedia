@@ -20969,25 +20969,25 @@
 {"parent": "FullLevelTate_DrinfeldSpecialization", "child": "DrinfeldCurve_TateRep", "via": ["statement"]}
 {"parent": "FullLevelTate_DrinfeldSpecialization", "child": "FullLevelTate_Datum", "via": ["statement"]}
 {"parent": "FullLevelTate_IsoHom", "child": "FullLevelTate_Datum", "via": ["statement"]}
-{"parent": "FullPathSCC.boundedness", "child": "FullPathSCC_Model", "via": ["statement"]}
-{"parent": "FullPathSCC.boundedness", "child": "FullPathSCC_Model_fullPathUtility", "via": ["statement"]}
-{"parent": "FullPathSCC.boundedness", "child": "FullPathSCC_Model_obj", "via": ["statement"]}
-{"parent": "FullPathSCC.eq_A_10_verification", "child": "FullPathSCC_Model", "via": ["statement"]}
-{"parent": "FullPathSCC.eq_A_10_verification", "child": "FullPathSCC_Model_fullPathUtility", "via": ["statement"]}
-{"parent": "FullPathSCC.eq_A_10_verification", "child": "FullPathSCC_Model_obj", "via": ["statement"]}
-{"parent": "FullPathSCC.eq_A_11_shift", "child": "FullPathSCC_Model", "via": ["statement"]}
-{"parent": "FullPathSCC.eq_A_11_shift", "child": "FullPathSCC_Model_fullPathUtility", "via": ["statement"]}
-{"parent": "FullPathSCC.eq_A_11_shift", "child": "FullPathSCC_Model_obj", "via": ["statement"]}
-{"parent": "FullPathSCC.eq_A_9_bellman_solution", "child": "FullPathSCC_Model", "via": ["statement"]}
-{"parent": "FullPathSCC.eq_A_9_bellman_solution", "child": "FullPathSCC_Model_fullPathUtility", "via": ["statement"]}
-{"parent": "FullPathSCC.eq_A_9_bellman_solution", "child": "FullPathSCC_Model_obj", "via": ["statement"]}
-{"parent": "FullPathSCC.full_path_recursion_model", "child": "FullPathSCC_Model", "via": ["statement"]}
-{"parent": "FullPathSCC.full_path_recursion_model", "child": "FullPathSCC_Model_fullPathUtility", "via": ["statement"]}
-{"parent": "FullPathSCC.full_path_recursion_model", "child": "FullPathSCC_Model_obj", "via": ["statement"]}
-{"parent": "FullPathSCC.prop_A_1", "child": "FullPathSCC_continuationUtility", "via": ["statement"]}
-{"parent": "FullPathSCC.theorem_A_2", "child": "FullPathSCC_Model", "via": ["statement"]}
-{"parent": "FullPathSCC.theorem_A_2", "child": "FullPathSCC_Model_fullPathUtility", "via": ["statement"]}
-{"parent": "FullPathSCC.theorem_A_2", "child": "FullPathSCC_Model_obj", "via": ["statement"]}
+{"parent": "FullPathSCC.boundedness", "child": "FullPathSCC_Model", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.boundedness", "child": "FullPathSCC_Model_fullPathUtility", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.boundedness", "child": "FullPathSCC_Model_obj", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.eq_A_10_verification", "child": "FullPathSCC_Model", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.eq_A_10_verification", "child": "FullPathSCC_Model_fullPathUtility", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.eq_A_10_verification", "child": "FullPathSCC_Model_obj", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.eq_A_11_shift", "child": "FullPathSCC_Model", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.eq_A_11_shift", "child": "FullPathSCC_Model_fullPathUtility", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.eq_A_11_shift", "child": "FullPathSCC_Model_obj", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.eq_A_9_bellman_solution", "child": "FullPathSCC_Model", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.eq_A_9_bellman_solution", "child": "FullPathSCC_Model_fullPathUtility", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.eq_A_9_bellman_solution", "child": "FullPathSCC_Model_obj", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.full_path_recursion_model", "child": "FullPathSCC_Model", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.full_path_recursion_model", "child": "FullPathSCC_Model_fullPathUtility", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.full_path_recursion_model", "child": "FullPathSCC_Model_obj", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.prop_A_1", "child": "FullPathSCC_continuationUtility", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.theorem_A_2", "child": "FullPathSCC_Model", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.theorem_A_2", "child": "FullPathSCC_Model_fullPathUtility", "via": ["solution", "statement"]}
+{"parent": "FullPathSCC.theorem_A_2", "child": "FullPathSCC_Model_obj", "via": ["solution", "statement"]}
 {"parent": "FullPathSCC_Model_fullPathUtility", "child": "FullPathSCC_Model", "via": ["statement"]}
 {"parent": "FullPathSCC_Model_obj", "child": "FullPathSCC_Model", "via": ["statement"]}
 {"parent": "FullPriceTime.lemma_4_1", "child": "FullPriceTime_IsOptimalPlan", "via": ["solution", "statement"]}
@@ -39379,20 +39379,20 @@
 {"parent": "GagieRIndex.Kmers.sampled_card", "child": "GagieRIndex_Locate_Core", "via": ["solution", "statement"]}
 {"parent": "GagieRIndex.Kmers.sampled_character", "child": "GagieRIndex_Locate_Core", "via": ["solution", "statement"]}
 {"parent": "GagieRIndex.Kmers.suffix_range", "child": "GagieRIndex_Locate_Core", "via": ["solution", "statement"]}
-{"parent": "GagieRIndex.Locate.lemma_12", "child": "GagieRIndex_Locate_Arrays", "via": ["statement"]}
-{"parent": "GagieRIndex.Locate.lemma_14", "child": "GagieRIndex_Locate_Arrays", "via": ["statement"]}
-{"parent": "GagieRIndex.Locate.lemma_14", "child": "GagieRIndex_Locate_Phrases", "via": ["statement"]}
+{"parent": "GagieRIndex.Locate.lemma_12", "child": "GagieRIndex_Locate_Arrays", "via": ["solution", "statement"]}
+{"parent": "GagieRIndex.Locate.lemma_14", "child": "GagieRIndex_Locate_Arrays", "via": ["solution", "statement"]}
+{"parent": "GagieRIndex.Locate.lemma_14", "child": "GagieRIndex_Locate_Phrases", "via": ["solution", "statement"]}
 {"parent": "GagieRIndex.Locate.lemma_3_identity", "child": "GagieRIndex_Locate_Phrases", "via": ["solution", "statement"]}
-{"parent": "GagieRIndex.Locate.run_free", "child": "GagieRIndex_Locate_Phrases", "via": ["statement"]}
+{"parent": "GagieRIndex.Locate.run_free", "child": "GagieRIndex_Locate_Phrases", "via": ["solution", "statement"]}
 {"parent": "GagieRIndex.Locate.sa_lf", "child": "GagieRIndex_Locate_Core", "via": ["statement"]}
 {"parent": "GagieRIndex.MacroScheme.bms_size", "child": "GagieRIndex_MacroScheme_Arrays", "via": ["solution", "statement"]}
 {"parent": "GagieRIndex.MacroScheme.bms_size", "child": "GagieRIndex_MacroScheme_BMS", "via": ["solution", "statement"]}
-{"parent": "GagieRIndex.MacroScheme.lemma_12", "child": "GagieRIndex_MacroScheme_Arrays", "via": ["statement"]}
-{"parent": "GagieRIndex.MacroScheme.lemma_16", "child": "GagieRIndex_MacroScheme_Arrays", "via": ["statement"]}
-{"parent": "GagieRIndex.MacroScheme.lemma_17", "child": "GagieRIndex_MacroScheme_Arrays", "via": ["statement"]}
-{"parent": "GagieRIndex.MacroScheme.lemma_17", "child": "GagieRIndex_MacroScheme_BMS", "via": ["statement"]}
+{"parent": "GagieRIndex.MacroScheme.lemma_12", "child": "GagieRIndex_MacroScheme_Arrays", "via": ["solution", "statement"]}
+{"parent": "GagieRIndex.MacroScheme.lemma_16", "child": "GagieRIndex_MacroScheme_Arrays", "via": ["solution", "statement"]}
+{"parent": "GagieRIndex.MacroScheme.lemma_17", "child": "GagieRIndex_MacroScheme_Arrays", "via": ["solution", "statement"]}
+{"parent": "GagieRIndex.MacroScheme.lemma_17", "child": "GagieRIndex_MacroScheme_BMS", "via": ["solution", "statement"]}
 {"parent": "GagieRIndex.MacroScheme.lf_single_cycle", "child": "GagieRIndex_MacroScheme_Arrays", "via": ["statement"]}
-{"parent": "GagieRIndex.MacroScheme.sa_lf", "child": "GagieRIndex_MacroScheme_Arrays", "via": ["statement"]}
+{"parent": "GagieRIndex.MacroScheme.sa_lf", "child": "GagieRIndex_MacroScheme_Arrays", "via": ["solution", "statement"]}
 {"parent": "GagieRIndex_Kmers_Smers", "child": "GagieRIndex_Locate_Core", "via": ["statement"]}
 {"parent": "GagieRIndex_Locate_Arrays", "child": "GagieRIndex_Locate_Core", "via": ["statement"]}
 {"parent": "GagieRIndex_Locate_Phrases", "child": "GagieRIndex_Locate_Core", "via": ["statement"]}

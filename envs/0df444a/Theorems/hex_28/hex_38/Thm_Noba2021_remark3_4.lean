@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_38.Thm_Noba2021_remark3_4
 -- name    : Noba2021.remark3_4
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:32:23.468493+00:00
 -- url     : https://prove2.me/theorems/28386389-ce9d-5fe1-b804-4d2ae96dc0ff

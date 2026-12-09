@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f0.Thm_Noba2021_reserve_perturbation
 -- name    : Noba2021.reserve_perturbation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:34:00.578319+00:00
 -- url     : https://prove2.me/theorems/daf0763f-92b2-5267-b3b1-06e196af3240

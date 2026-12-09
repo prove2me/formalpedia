@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f0.Thm_GagieRIndex_Locate_lemma_12
 -- name    : GagieRIndex.Locate.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:22:47.233107+00:00
 -- url     : https://prove2.me/theorems/57f00b25-b91b-4a48-8e0a-8c6b2272a9d9

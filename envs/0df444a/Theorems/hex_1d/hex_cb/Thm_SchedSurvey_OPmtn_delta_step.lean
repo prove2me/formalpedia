@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_cb.Thm_SchedSurvey_OPmtn_delta_step
 -- name    : SchedSurvey.OPmtn.delta_step
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T08:56:43.43199+00:00
 -- url     : https://prove2.me/theorems/1dcbd262-3c3c-4167-8276-ebc3e17f9979

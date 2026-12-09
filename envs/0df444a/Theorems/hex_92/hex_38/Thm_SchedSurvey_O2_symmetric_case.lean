@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_38.Thm_SchedSurvey_O2_symmetric_case
 -- name    : SchedSurvey.O2.symmetric_case
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T08:49:41.012426+00:00
 -- url     : https://prove2.me/theorems/92383cc7-5c10-4395-b5a1-65d6ef200563

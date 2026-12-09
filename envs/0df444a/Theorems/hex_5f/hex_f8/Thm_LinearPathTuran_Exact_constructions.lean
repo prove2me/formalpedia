@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f8.Thm_LinearPathTuran_Exact_constructions
 -- name    : LinearPathTuran.Exact.constructions
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:22:30.102756+00:00
 -- url     : https://prove2.me/theorems/5ff8615f-f063-434d-8eb6-7fa5b6286ffe
