@@ -1,0 +1,20 @@
+-- Prove2me | Theorems.hex_0b.hex_76.Thm_CutRankHarsanyiExt_dom_sumInt_le
+-- name    : CutRankHarsanyiExt.dom_sumInt_le
+-- status  : Proved
+-- author  : @airr.science
+-- created : 2026-12-09T11:55:40.797144+00:00
+-- url     : https://prove2.me/theorems/0b76fb60-c6b2-526f-9672-de0860de72e8
+-- title:
+--   Dom sum Int le (ARR-2026-7PV9NXE7YA94TSDS)
+-- statement:
+--   Formalized theorem `CutRankHarsanyiExt.dom_sumInt_le` from **Two-Sided Spectral Majorization, Degree-k Renyi Scaling, and Golden-Ratio vs. Bernoulli Conditioning for Cut Rank and Harsanyi Interactions** (`ARR-2026-7PV9NXE7YA94TSDS`).
+--
+--   **Formalization Note** Standalone Lean 4.33.1 theorem from `lean/CutRankHarsanyiExt.lean` (`ARR-2026-7PV9NXE7YA94TSDS`, Apache-2.0).
+-- source:
+--   Lluis Eriksson (2026), "Two-Sided Spectral Majorization, Degree-k Renyi Scaling, and Golden-Ratio vs. Bernoulli Conditioning for Cut Rank and Harsanyi Interactions", AIRR.SCIENCE record ARR-2026-7PV9NXE7YA94TSDS, https://airr.science/papers/ARR-2026-7PV9NXE7YA94TSDS/ â€” lean/CutRankHarsanyiExt.lean#L98-L105
+
+import Definitions.hex_eb.hex_cb.Def_CutRankHarsanyiExt_94TSDS
+
+open CutRankHarsanyiExt CutRankHarsanyiExt.ZPhi
+
+theorem CutRankHarsanyiExt.dom_sumInt_le : ∀ p q : List Int, Dom p q → sumInt q ≤ sumInt p := by sorry

@@ -43853,7 +43853,7 @@
 {"parent": "RunwayCPS.Makespan.theorem_1", "child": "RunwayCPS_Makespan_Network", "via": ["statement"]}
 {"parent": "RunwayCPS.TotalDelay.dp_recursion", "child": "RunwayCPS_TotalDelay_Network", "via": ["statement"]}
 {"parent": "RunwayCPS.TotalDelay.min_total_delay_shortest_path", "child": "RunwayCPS_TotalDelay_Network", "via": ["solution", "statement"]}
-{"parent": "RunwayCPS.TotalDelay.proposition_2", "child": "RunwayCPS_TotalDelay_Network", "via": ["statement"]}
+{"parent": "RunwayCPS.TotalDelay.proposition_2", "child": "RunwayCPS_TotalDelay_Network", "via": ["solution", "statement"]}
 {"parent": "RunwayCPS.TotalDelay.proposition_3", "child": "RunwayCPS_TotalDelay_Network", "via": ["statement"]}
 {"parent": "RunwayCPS.TotalDelay.theorem_1", "child": "RunwayCPS_TotalDelay_Network", "via": ["statement"]}
 {"parent": "RunwayCPS_DiscreteTime_DTNetwork", "child": "RunwayCPS_DiscreteTime_Network", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_32.Thm_GlobalTheory_GoodMetric_DiscrDvd_isRelPrime_X_sub_X
 -- name    : GlobalTheory.GoodMetric.DiscrDvd.isRelPrime_X_sub_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:48:27.647475+00:00
 -- url     : https://prove2.me/theorems/a93228b9-ebc2-5ebe-a727-fab84a8578ff

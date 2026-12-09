@@ -82482,7 +82482,7 @@
 {"parent": "GlobalTheory.RowLatTransport.mem_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_NGData", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLatTransport.mem_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LocalUnimodularHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLatTransport.mem_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["solution", "statement"]}
-{"parent": "Noba2021.finite_extrema", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
+{"parent": "Noba2021.finite_extrema", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.star_idemOf_coeff_eq_self", "child": "Formalism_LocalToGlobal_IndefiniteReal_CutTuples2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.star_idemOf_coeff_eq_self", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IdemOfCoeffRealStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.star_idemOf_coeff_eq_self", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinRepApply", "via": ["solution", "statement"]}

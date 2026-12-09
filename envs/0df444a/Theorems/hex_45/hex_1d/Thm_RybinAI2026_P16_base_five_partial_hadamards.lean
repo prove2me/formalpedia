@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_1d.Thm_RybinAI2026_P16_base_five_partial_hadamards
 -- name    : RybinAI2026.P16.base_five_partial_hadamards
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-09-06T16:41:44.78539+00:00
 -- url     : https://prove2.me/theorems/451d0978-6cf4-43de-993b-6b911d6fc396

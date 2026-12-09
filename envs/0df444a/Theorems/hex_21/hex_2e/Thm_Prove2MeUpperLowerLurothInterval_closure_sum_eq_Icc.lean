@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_2e.Thm_Prove2MeUpperLowerLurothInterval_closure_sum_eq_Icc
 -- name    : Prove2MeUpperLowerLurothInterval.closure_sum_eq_Icc
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-09T10:16:30.066888+00:00
 -- url     : https://prove2.me/theorems/212e42ef-3383-5ce5-91b5-5213ed438b84

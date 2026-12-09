@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HKOT23.rounded_decoder_for_rational_seeded_batch
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-08T19:08:58.031496+00:00
 -- url     : https://prove2.me/submissions/46476885-e368-463d-82f0-1c5f2b7e32cc
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_98.hex_0c.Thm_section5_boolean_list_compile
 import Theorems.hex_85.hex_82.Thm_section5_affine_copy_circuit

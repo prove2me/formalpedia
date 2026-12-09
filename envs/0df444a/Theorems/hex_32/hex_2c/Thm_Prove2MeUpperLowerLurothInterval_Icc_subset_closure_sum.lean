@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2c.Thm_Prove2MeUpperLowerLurothInterval_Icc_subset_closure_sum
 -- name    : Prove2MeUpperLowerLurothInterval.Icc_subset_closure_sum
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-09T10:26:47.108992+00:00
 -- url     : https://prove2.me/theorems/322c68ba-3244-5c4c-a06a-b7833ef13bb8

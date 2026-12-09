@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_3f.Thm_CondGeoVerif_norm_test
 -- name    : CondGeoVerif.norm_test
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T07:20:13.08553+00:00
 -- url     : https://prove2.me/theorems/943f9a90-7ba8-4e8b-96b8-36ba6e1d0ff4

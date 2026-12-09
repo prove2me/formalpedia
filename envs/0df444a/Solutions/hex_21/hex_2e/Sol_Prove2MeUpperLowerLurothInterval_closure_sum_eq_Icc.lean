@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Prove2MeUpperLowerLurothInterval.closure_sum_eq_Icc
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-09T10:27:30.860507+00:00
 -- url     : https://prove2.me/submissions/7a827576-673f-49a9-9438-65f4e1924f72
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_38.hex_21.Def_Prove2MeUpperLowerLurothInterval
 import Theorems.hex_63.hex_a2.Thm_Prove2MeUpperLowerLurothInterval_closure_sum_subset_Icc

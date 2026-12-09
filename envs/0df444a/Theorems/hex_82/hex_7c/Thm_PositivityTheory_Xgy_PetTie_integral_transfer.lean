@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_7c.Thm_PositivityTheory_Xgy_PetTie_integral_transfer
 -- name    : PositivityTheory.Xgy.PetTie.integral_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:47:52.502228+00:00
 -- url     : https://prove2.me/theorems/827c28b6-4125-52c9-b731-1a7191ca1a1f

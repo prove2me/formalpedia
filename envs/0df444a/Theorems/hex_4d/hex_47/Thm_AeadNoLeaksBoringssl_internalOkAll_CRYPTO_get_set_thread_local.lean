@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_47.Thm_AeadNoLeaksBoringssl_internalOkAll_CRYPTO_get_set_thread_local
 -- name    : AeadNoLeaksBoringssl.internalOkAll_CRYPTO_get_set_thread_local
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-08T22:56:53.877681+00:00
 -- url     : https://prove2.me/theorems/4d47263f-06b7-543c-a7eb-46d37979ed26

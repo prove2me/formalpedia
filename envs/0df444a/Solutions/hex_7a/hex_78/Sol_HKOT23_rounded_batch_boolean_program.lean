@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HKOT23.rounded_batch_boolean_program
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-09T00:58:00.651369+00:00
 -- url     : https://prove2.me/submissions/dbf7119c-0f0f-40a7-a253-7ad6556d1c2d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_94.hex_b3.Def_QuantumLTF_Membership_fpVal
 import Definitions.hex_6b.hex_d9.Def_Section5Verified_HermiteWordCircuit

@@ -51066,9 +51066,9 @@
 {"parent": "EzeunalaJiangKS_Signing_ScalarData", "child": "EzeunalaJiangKS_Signing_FaceCalculus", "via": ["statement"]}
 {"parent": "EzeunalaJiangKS_Signing_ScalarData", "child": "EzeunalaJiangKS_Signing_Linearization", "via": ["statement"]}
 {"parent": "EzeunalaJiangKS_Signing_Weights", "child": "EzeunalaJiangKS_Signing_MatrixData", "via": ["statement"]}
-{"parent": "F3SubsetSum.Supplement.theorem_1_10", "child": "F3SubsetSum_MachineCodes", "via": ["statement"]}
-{"parent": "F3SubsetSum.Supplement.theorem_1_10", "child": "F3SubsetSum_Supplement_SubsetSumQ", "via": ["statement"]}
-{"parent": "F3SubsetSum.Supplement.theorem_1_10", "child": "HMBinPacking_OutputsWithin", "via": ["statement"]}
+{"parent": "F3SubsetSum.Supplement.theorem_1_10", "child": "F3SubsetSum_MachineCodes", "via": ["solution", "statement"]}
+{"parent": "F3SubsetSum.Supplement.theorem_1_10", "child": "F3SubsetSum_Supplement_SubsetSumQ", "via": ["solution", "statement"]}
+{"parent": "F3SubsetSum.Supplement.theorem_1_10", "child": "HMBinPacking_OutputsWithin", "via": ["solution", "statement"]}
 {"parent": "F3SubsetSum.Supplement.theorem_1_11", "child": "F3SubsetSum_MachineCodes", "via": ["solution", "statement"]}
 {"parent": "F3SubsetSum.Supplement.theorem_1_11", "child": "F3SubsetSum_Supplement_SubsetSumQ", "via": ["solution", "statement"]}
 {"parent": "F3SubsetSum.Supplement.theorem_1_11", "child": "HMBinPacking_OutputsWithin", "via": ["solution", "statement"]}

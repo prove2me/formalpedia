@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_78.Thm_HKOT23_rounded_batch_boolean_program
 -- name    : HKOT23.rounded_batch_boolean_program
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-08T19:07:00.244488+00:00
 -- url     : https://prove2.me/theorems/7a7859ef-50fb-5bde-b315-5155e9aba148

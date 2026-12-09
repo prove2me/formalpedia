@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e3.Thm_AeadNoLeaksBoringssl_internalOkAll_thread_local_init
 -- name    : AeadNoLeaksBoringssl.internalOkAll_thread_local_init
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-08T22:56:39.355063+00:00
 -- url     : https://prove2.me/theorems/7fe3ee65-7e21-5fc7-b301-b86098c17488

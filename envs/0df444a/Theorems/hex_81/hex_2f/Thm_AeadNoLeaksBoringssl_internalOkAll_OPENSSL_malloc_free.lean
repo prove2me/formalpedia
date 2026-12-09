@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_2f.Thm_AeadNoLeaksBoringssl_internalOkAll_OPENSSL_malloc_free
 -- name    : AeadNoLeaksBoringssl.internalOkAll_OPENSSL_malloc_free
--- status  : Open
+-- status  : Disproved
 -- author  : @dbenbenn
 -- created : 2026-12-08T22:56:25.315819+00:00
 -- url     : https://prove2.me/theorems/812f91d4-37da-5a66-91fc-aac696b57c43

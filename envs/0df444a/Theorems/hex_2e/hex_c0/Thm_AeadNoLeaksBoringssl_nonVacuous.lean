@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c0.Thm_AeadNoLeaksBoringssl_nonVacuous
 -- name    : AeadNoLeaksBoringssl.nonVacuous
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-08T22:58:37.42285+00:00
 -- url     : https://prove2.me/theorems/2ec050e8-17ef-51a6-8a73-6f8d4d3add71

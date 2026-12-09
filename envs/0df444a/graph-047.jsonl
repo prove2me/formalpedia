@@ -56460,7 +56460,7 @@
 {"parent": "SubdetDiameter.Polytope.volume_expansion", "child": "SubdetDiameter_Polytope_model", "via": ["statement"]}
 {"parent": "SubdetDiameter_Polytope_model", "child": "FirstOrderOpt_ConvexTheory_normalCone", "via": ["statement"]}
 {"parent": "SubdetDiameter_Polytope_model", "child": "Hirsch_model", "via": ["statement"]}
-{"parent": "SubexpPermanent.Main.corollary_4_13", "child": "SubexpPermanent_Main_Subgradient", "via": ["statement"]}
+{"parent": "SubexpPermanent.Main.corollary_4_13", "child": "SubexpPermanent_Main_Subgradient", "via": ["solution", "statement"]}
 {"parent": "SubexpPermanent.Main.fact_4_10", "child": "SubexpPermanent_Main_Objective", "via": ["statement"]}
 {"parent": "SubexpPermanent.Main.fact_4_10", "child": "SubexpPermanent_Main_Subgradient", "via": ["statement"]}
 {"parent": "SubexpPermanent.Main.fact_4_3", "child": "SubexpPermanent_Main_Matchings", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2c.Thm_Helfgott_phi_integrals_book
 -- name    : Helfgott.phi_integrals_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-07T14:09:30.503338+00:00
 -- url     : https://prove2.me/theorems/6d2c66e4-e809-5aad-b74c-b2e3ac565b29

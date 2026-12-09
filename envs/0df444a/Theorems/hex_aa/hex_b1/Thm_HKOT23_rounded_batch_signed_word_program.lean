@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b1.Thm_HKOT23_rounded_batch_signed_word_program
 -- name    : HKOT23.rounded_batch_signed_word_program
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-09T00:56:48.198521+00:00
 -- url     : https://prove2.me/theorems/aab1baa8-5654-5592-ad62-239f428070cd

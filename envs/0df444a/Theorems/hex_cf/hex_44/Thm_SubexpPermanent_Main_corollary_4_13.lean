@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_44.Thm_SubexpPermanent_Main_corollary_4_13
 -- name    : SubexpPermanent.Main.corollary_4_13
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:01:26.837757+00:00
 -- url     : https://prove2.me/theorems/cf44fc6a-1de8-413f-9fa1-f62d429d7932

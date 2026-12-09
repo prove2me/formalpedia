@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c3.Thm_AeadNoLeaksBoringssl_netLog_of_runOk
 -- name    : AeadNoLeaksBoringssl.netLog_of_runOk
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-08T22:58:48.723808+00:00
 -- url     : https://prove2.me/theorems/98c35cf5-1d28-54f9-a7d8-f591e7ab1b0e

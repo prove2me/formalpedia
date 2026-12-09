@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1b.Thm_HKOT23_rounded_decoder_for_rational_seeded_batch
 -- name    : HKOT23.rounded_decoder_for_rational_seeded_batch
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-06T12:12:59.437685+00:00
 -- url     : https://prove2.me/theorems/2c1bdd7d-abdc-564f-a9e8-333e997d98a9

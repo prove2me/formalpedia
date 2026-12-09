@@ -47146,7 +47146,7 @@
 {"parent": "GlobalTheory.Mem.Col2.TrueColsTest.later", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExistsHypJetsAll", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TrueColsTest.later", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TrueColumnChainsSatisfyConditions", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k0648", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Helfgott.phi_integrals_book", "child": "Helfgott_Smoothings", "via": ["statement"]}
+{"parent": "Helfgott.phi_integrals_book", "child": "Helfgott_Smoothings", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JacBridge.Geom.colQ_map", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DiagFirstApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JacBridge.Geom.colQ_map", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LogAbsEEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JacBridge.Geom.colQ_map", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}

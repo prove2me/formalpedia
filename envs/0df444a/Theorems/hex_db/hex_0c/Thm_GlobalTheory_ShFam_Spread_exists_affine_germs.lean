@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0c.Thm_GlobalTheory_ShFam_Spread_exists_affine_germs
 -- name    : GlobalTheory.ShFam.Spread.exists_affine_germs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:11:44.806316+00:00
 -- url     : https://prove2.me/theorems/db0cb1cc-c161-57de-bf95-8e6a39ebfb08

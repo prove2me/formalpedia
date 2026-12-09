@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b0.Thm_CondGeoVerif_theorem_3_1
 -- name    : CondGeoVerif.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T07:40:46.218198+00:00
 -- url     : https://prove2.me/theorems/e4b0f9ef-8764-46e2-b01f-e947e53cc4f7

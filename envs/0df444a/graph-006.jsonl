@@ -56209,11 +56209,11 @@
 {"parent": "DynApproxIdx.Main.lemma_6_1", "child": "DynApproxIdx_Main_Oracle", "via": ["statement"]}
 {"parent": "DynApproxIdx.Main.lemma_6_1", "child": "DynApproxIdx_Main_Run", "via": ["statement"]}
 {"parent": "DynApproxIdx.Main.lemma_6_1", "child": "DynBrooks_Machine", "via": ["statement"]}
-{"parent": "DynApproxIdx.Main.lemma_7_1", "child": "DynApproxIdx_Main_Strings", "via": ["statement"]}
-{"parent": "DynApproxIdx.Main.lemma_7_1", "child": "PMEdits_Main_Strings", "via": ["statement"]}
-{"parent": "DynApproxIdx.Main.lemma_7_2", "child": "DynApproxIdx_Main_Strings", "via": ["statement"]}
-{"parent": "DynApproxIdx.Main.lemma_7_2", "child": "HammingSumset729_Approximation_Strings", "via": ["statement"]}
-{"parent": "DynApproxIdx.Main.lemma_7_2", "child": "PMEdits_Main_Strings", "via": ["statement"]}
+{"parent": "DynApproxIdx.Main.lemma_7_1", "child": "DynApproxIdx_Main_Strings", "via": ["solution", "statement"]}
+{"parent": "DynApproxIdx.Main.lemma_7_1", "child": "PMEdits_Main_Strings", "via": ["solution", "statement"]}
+{"parent": "DynApproxIdx.Main.lemma_7_2", "child": "DynApproxIdx_Main_Strings", "via": ["solution", "statement"]}
+{"parent": "DynApproxIdx.Main.lemma_7_2", "child": "HammingSumset729_Approximation_Strings", "via": ["solution", "statement"]}
+{"parent": "DynApproxIdx.Main.lemma_7_2", "child": "PMEdits_Main_Strings", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.lemma_7_5", "child": "DynApproxIdx_Main_Periodic", "via": ["statement"]}
 {"parent": "DynApproxIdx.Main.lemma_7_5", "child": "HammingSumset729_Approximation_Strings", "via": ["statement"]}
 {"parent": "DynApproxIdx.Main.lemma_7_5", "child": "PMEdits_Main_Strings", "via": ["statement"]}

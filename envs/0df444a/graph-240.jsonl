@@ -7572,7 +7572,7 @@
 {"parent": "GlobalTheory.TensorScalarOne.exists_theta_ne_zero_at_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryAdelicCharacterTrivialRatAndSplit", "via": ["statement"]}
 {"parent": "GlobalTheory.TensorScalarOne.exists_theta_ne_zero_at_zero", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsDetInt", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k4788", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "AeadNoLeaksBoringssl.internalOkAll_CRYPTO_get_set_thread_local", "child": "AeadNoLeaksBoringssl_Spec", "via": ["statement"]}
+{"parent": "AeadNoLeaksBoringssl.internalOkAll_CRYPTO_get_set_thread_local", "child": "AeadNoLeaksBoringssl_Spec", "via": ["solution", "statement"]}
 {"parent": "PIT.permanent_requires_superpolynomial_circuit_size", "child": "PIT_StraightLineCircuit", "via": ["statement"]}
 {"parent": "PIT.permanent_requires_superpolynomial_circuit_size", "child": "PIT_Permanent", "via": ["statement"]}
 {"parent": "GlobalTheory.FlatFormConj.riem_refl", "child": "GlobalTheory.Published.BismutKoehlerTorsionWith.flat", "via": ["statement"]}
@@ -9010,7 +9010,7 @@
 {"parent": "Formalism_LocalToGlobal_Columns_ChainTwAll", "child": "Formalism_LocalToGlobal_Columns_ChainTwPsi", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4082", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4157", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "AeadNoLeaksBoringssl.nonVacuous", "child": "AeadNoLeaksBoringssl_Spec", "via": ["statement"]}
+{"parent": "AeadNoLeaksBoringssl.nonVacuous", "child": "AeadNoLeaksBoringssl_Spec", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3695", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.entB_allIntB", "child": "Formalism_LocalToGlobal_KernelLattices_MatrixKernelDiamondCommutation", "via": ["statement"]}
 {"parent": "Formalism.L2.Ker.entB_allIntB", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_ColInst", "via": ["statement"]}
@@ -9907,7 +9907,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3737", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3698", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k4492", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "AeadNoLeaksBoringssl.internalOkAll_OPENSSL_malloc_free", "child": "AeadNoLeaksBoringssl_Spec", "via": ["statement"]}
+{"parent": "AeadNoLeaksBoringssl.internalOkAll_OPENSSL_malloc_free", "child": "AeadNoLeaksBoringssl_Spec", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4110", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4265", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TrueCx.FlatConst.exists_key_four", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ThetaKeyRuleTriangularFrameChangeFourthPower", "via": ["statement"]}
@@ -11944,7 +11944,7 @@
 {"parent": "Formalism.L2.Col.mhl_ker_phi", "child": "Formalism_LocalToGlobal_Columns_TiedUpDnLoc", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.mhl_ker_phi", "child": "Formalism_LocalToGlobal_Columns_MtHeckeLoc", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.mhl_ker_phi", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_LatticeBasisExistsHolds", "via": ["statement"]}
-{"parent": "AeadNoLeaksBoringssl.netLog_of_stepsOk", "child": "AeadNoLeaksBoringssl_Spec", "via": ["statement"]}
+{"parent": "AeadNoLeaksBoringssl.netLog_of_stepsOk", "child": "AeadNoLeaksBoringssl_Spec", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3732", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.twZr_chr", "child": "Formalism_LocalToGlobal_Columns_ChainTwMain", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.twZr_chr", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
@@ -15632,7 +15632,7 @@
 {"parent": "GlobalTheory.HypPair.linOm_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecMapApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HypPair.linOm_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LagCoIsotropic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HypPair.linOm_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLocallyConstantLinOm", "via": ["solution", "statement"]}
-{"parent": "AeadNoLeaksBoringssl.netLog_of_runOk", "child": "AeadNoLeaksBoringssl_Spec", "via": ["statement"]}
+{"parent": "AeadNoLeaksBoringssl.netLog_of_runOk", "child": "AeadNoLeaksBoringssl_Spec", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3829", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3750", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4301", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -18094,14 +18094,14 @@
 {"parent": "GlobalTheory.HypPair.linOm_mem", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecMapApply", "via": ["statement"]}
 {"parent": "GlobalTheory.HypPair.linOm_mem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LagCoIsotropic", "via": ["statement"]}
 {"parent": "GlobalTheory.HypPair.linOm_mem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLocallyConstantLinOm", "via": ["statement"]}
-{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "Section5Verified_HermiteArithmetic", "via": ["statement"]}
-{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "HKOT23_PureTomography", "via": ["statement"]}
-{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "Section5Verified_HermiteWordCircuit", "via": ["statement"]}
-{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "Section5Verified_Section5IntegerSpectralBridge", "via": ["statement"]}
-{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "QAlgorithms_Defs_Classical", "via": ["statement"]}
-{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "QAlgorithms_Defs_SchurUnitaryEnsembles", "via": ["statement"]}
-{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "Section5Verified_Section5PowerColumnRecovery", "via": ["statement"]}
-{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "HKOT23_MomentEstimator", "via": ["statement"]}
+{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "Section5Verified_HermiteArithmetic", "via": ["solution", "statement"]}
+{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "HKOT23_PureTomography", "via": ["solution", "statement"]}
+{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "Section5Verified_HermiteWordCircuit", "via": ["solution", "statement"]}
+{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "Section5Verified_Section5IntegerSpectralBridge", "via": ["solution", "statement"]}
+{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "QAlgorithms_Defs_Classical", "via": ["solution", "statement"]}
+{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "QAlgorithms_Defs_SchurUnitaryEnsembles", "via": ["solution", "statement"]}
+{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "Section5Verified_Section5PowerColumnRecovery", "via": ["solution", "statement"]}
+{"parent": "HKOT23.rounded_batch_signed_word_program", "child": "HKOT23_MomentEstimator", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4241", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3851", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.flagRelativeTangentTopChern_dvd_of_differences_dvd", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__MumfordProportionality_1c657ce3df292e7e", "via": ["statement"]}
@@ -21156,16 +21156,16 @@
 {"parent": "PositivityTheory.jumpWindows.PSmo.val_eq_prod", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.Tri.prod", "via": ["statement"]}
 {"parent": "FMS1.maxRunningTime_cycleGraph", "child": "FMS1_MaxRunningTime", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4057", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "Section5Verified_Section5MixedQEXMeasurement", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "QuantumLTF_Membership_Supplement_padDensity", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "HKOT23_PureTomography", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "QuantumLTF_Membership_readFp", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "QuantumLTF_Membership_Supplement_dirTensorPow", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "QuantumLTF_Membership_Supplement_ForwardOnly", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "Section5Verified_Section5OrientationLayout", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "QAlgorithms_Defs_Circuit", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "QuantumLTF_Example_qex", "via": ["statement"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "QuantumLTF_Membership_Uncontrolled", "via": ["statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "Section5Verified_Section5MixedQEXMeasurement", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "QuantumLTF_Membership_Supplement_padDensity", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "HKOT23_PureTomography", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "QuantumLTF_Membership_readFp", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "QuantumLTF_Membership_Supplement_dirTensorPow", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "QuantumLTF_Membership_Supplement_ForwardOnly", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "Section5Verified_Section5OrientationLayout", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "QAlgorithms_Defs_Circuit", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "QuantumLTF_Example_qex", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation_amplitudes", "child": "QuantumLTF_Membership_Uncontrolled", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3492", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4476", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k4485", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -21427,7 +21427,7 @@
 {"parent": "GlobalTheory.PairingVecMulVec.map_vecMulVec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSplitPlaceAdelicMatrixGivenComponentsStatement", "via": ["statement"]}
 {"parent": "GlobalTheory.PairingVecMulVec.map_vecMulVec", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k4944", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "AeadNoLeaksBoringssl.internalOkAll_thread_local_init", "child": "AeadNoLeaksBoringssl_Spec", "via": ["statement"]}
+{"parent": "AeadNoLeaksBoringssl.internalOkAll_thread_local_init", "child": "AeadNoLeaksBoringssl_Spec", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4576", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CuspFrom.exists_genIdent", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_OneArc", "via": ["statement"]}
 {"parent": "GlobalTheory.CuspFrom.exists_genIdent", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModuliFiniteSurjectiveOverGenericFamily", "via": ["statement"]}

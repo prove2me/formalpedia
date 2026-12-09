@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_6a.Thm_GlobalTheory_HorizontalChange_eventually_eq_of_rat
 -- name    : GlobalTheory.HorizontalChange.eventually_eq_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:41:17.372169+00:00
 -- url     : https://prove2.me/theorems/6a6a89fb-00f4-54db-9545-db9d16cb0469

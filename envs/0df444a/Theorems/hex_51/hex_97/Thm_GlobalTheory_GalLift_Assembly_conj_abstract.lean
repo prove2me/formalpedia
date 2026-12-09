@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_97.Thm_GlobalTheory_GalLift_Assembly_conj_abstract
 -- name    : GlobalTheory.GalLift.Assembly.conj_abstract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:38:09.199568+00:00
 -- url     : https://prove2.me/theorems/51975308-e393-53cb-8927-c429233335c6

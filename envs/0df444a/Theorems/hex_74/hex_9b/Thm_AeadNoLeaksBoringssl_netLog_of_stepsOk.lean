@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_9b.Thm_AeadNoLeaksBoringssl_netLog_of_stepsOk
 -- name    : AeadNoLeaksBoringssl.netLog_of_stepsOk
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-08T22:58:59.632043+00:00
 -- url     : https://prove2.me/theorems/749b069b-c67e-5d1a-9409-95c3020a3a55

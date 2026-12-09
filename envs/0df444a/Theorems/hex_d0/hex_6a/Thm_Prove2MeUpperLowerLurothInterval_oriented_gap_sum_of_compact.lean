@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_6a.Thm_Prove2MeUpperLowerLurothInterval_oriented_gap_sum_of_compact
 -- name    : Prove2MeUpperLowerLurothInterval.oriented_gap_sum_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-09T10:29:19.882683+00:00
 -- url     : https://prove2.me/theorems/d06a5aee-bd4a-5005-b623-20b9b869e5f2

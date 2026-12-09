@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_be.Thm_GlobalTheory_PartialDetSmooth_partialDet_contDiffOn
 -- name    : GlobalTheory.PartialDetSmooth.partialDet_contDiffOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:34:13.896096+00:00
 -- url     : https://prove2.me/theorems/34be8823-084f-506e-b420-d3f50c5e9032

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_38.Thm_Noba2021_finite_extrema
 -- name    : Noba2021.finite_extrema
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:31:42.293587+00:00
 -- url     : https://prove2.me/theorems/0b381aeb-aaf3-5670-a05d-1051be8325a6
