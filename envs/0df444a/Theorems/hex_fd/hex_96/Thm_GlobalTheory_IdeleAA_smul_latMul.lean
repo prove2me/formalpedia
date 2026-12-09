@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_96.Thm_GlobalTheory_IdeleAA_smul_latMul
 -- name    : GlobalTheory.IdeleAA.smul_latMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:06:02.572753+00:00
 -- url     : https://prove2.me/theorems/fd966199-1e52-5911-ba7a-8a6c9706ffcf

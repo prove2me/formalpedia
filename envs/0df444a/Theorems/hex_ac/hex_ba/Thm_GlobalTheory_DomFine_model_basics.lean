@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ba.Thm_GlobalTheory_DomFine_model_basics
 -- name    : GlobalTheory.DomFine.model_basics
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:36:55.925341+00:00
 -- url     : https://prove2.me/theorems/acba6e35-27f8-55bf-bedc-e16c05469147

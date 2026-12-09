@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7c.Thm_GlobalTheory_ConjPeriodChart_conj_form
 -- name    : GlobalTheory.ConjPeriodChart.conj_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:31:39.845945+00:00
 -- url     : https://prove2.me/theorems/397c3bc7-1a62-5316-8e7b-92e3b60ef303

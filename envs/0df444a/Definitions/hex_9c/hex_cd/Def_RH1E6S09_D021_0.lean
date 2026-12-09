@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_cd.Def_RH1E6S09_D021_0
 -- name    : RH1E6S09_D021_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T09:06:55.991187+00:00
 -- url     : https://prove2.me/theorems/9ccdb0b3-3080-4ebb-b946-97966d7cf225
 -- title:

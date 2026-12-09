@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_0f.Thm_PositivityTheory_Xgy_PetTie_bound_hol
 -- name    : PositivityTheory.Xgy.PetTie.bound_hol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:45:28.513514+00:00
 -- url     : https://prove2.me/theorems/210f943f-f027-50c1-ae56-3485a16d5ce8

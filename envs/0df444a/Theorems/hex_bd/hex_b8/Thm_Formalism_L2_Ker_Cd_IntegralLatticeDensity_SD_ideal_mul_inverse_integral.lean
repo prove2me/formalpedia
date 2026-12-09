@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_b8.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SD_ideal_mul_inverse_integral
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SD.ideal_mul_inverse_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:21:11.740064+00:00
 -- url     : https://prove2.me/theorems/bdb89a70-c6e2-51ca-af1c-4824fdd7666a

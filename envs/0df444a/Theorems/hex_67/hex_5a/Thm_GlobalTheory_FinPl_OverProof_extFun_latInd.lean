@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_5a.Thm_GlobalTheory_FinPl_OverProof_extFun_latInd
 -- name    : GlobalTheory.FinPl.OverProof.extFun_latInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:33:43.326976+00:00
 -- url     : https://prove2.me/theorems/675a2379-e913-50ec-84d2-6e50bcc0d78d

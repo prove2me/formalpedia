@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_94.Thm_RH1E6S11_group_044
 -- name    : RH1E6S11.group_044
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T05:05:40.816989+00:00
 -- url     : https://prove2.me/theorems/a394f940-d2a0-4013-ba09-e848f035b19d
 -- title:

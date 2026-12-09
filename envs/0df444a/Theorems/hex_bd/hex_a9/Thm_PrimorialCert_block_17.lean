@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_a9.Thm_PrimorialCert_block_17
 -- name    : PrimorialCert.block_17
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:23:42.117503+00:00
 -- url     : https://prove2.me/theorems/bda96c0d-1bae-4f56-aa8d-d4129f6c0065
 -- title:

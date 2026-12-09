@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f4.Thm_PositivityTheory_Xgy_PetTie_ipAll_eq
 -- name    : PositivityTheory.Xgy.PetTie.ipAll_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:46:20.266578+00:00
 -- url     : https://prove2.me/theorems/c2f46c48-e529-5096-b54e-bfb0287b5ac3

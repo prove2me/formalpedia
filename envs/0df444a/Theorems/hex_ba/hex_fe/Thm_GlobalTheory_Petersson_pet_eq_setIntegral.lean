@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_fe.Thm_GlobalTheory_Petersson_pet_eq_setIntegral
 -- name    : GlobalTheory.Petersson.pet_eq_setIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:44:39.210485+00:00
 -- url     : https://prove2.me/theorems/bafe0bb0-65d2-5bff-bb34-c869778a578b

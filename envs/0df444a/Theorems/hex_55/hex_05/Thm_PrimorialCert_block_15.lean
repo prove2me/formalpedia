@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_05.Thm_PrimorialCert_block_15
 -- name    : PrimorialCert.block_15
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:23:38.240652+00:00
 -- url     : https://prove2.me/theorems/550506db-9418-4224-86e4-ecb53d89656a
 -- title:

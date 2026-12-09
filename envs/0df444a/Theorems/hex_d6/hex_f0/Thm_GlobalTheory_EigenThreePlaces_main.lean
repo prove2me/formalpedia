@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f0.Thm_GlobalTheory_EigenThreePlaces_main
 -- name    : GlobalTheory.EigenThreePlaces.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:30:11.738744+00:00
 -- url     : https://prove2.me/theorems/d6f09967-d1bf-548e-be66-779528425e18

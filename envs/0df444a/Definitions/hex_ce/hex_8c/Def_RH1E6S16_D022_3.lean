@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_8c.Def_RH1E6S16_D022_3
 -- name    : RH1E6S16_D022_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T15:18:15.150635+00:00
 -- url     : https://prove2.me/theorems/ce8c4f5b-36b1-40f0-9915-67ed11851317
 -- title:

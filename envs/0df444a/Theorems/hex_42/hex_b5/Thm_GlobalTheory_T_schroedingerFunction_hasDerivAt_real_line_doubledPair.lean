@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b5.Thm_GlobalTheory_T_schroedingerFunction_hasDerivAt_real_line_doubledPair
 -- name    : GlobalTheory.T.schroedingerFunction_hasDerivAt_real_line_doubledPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:29:14.147278+00:00
 -- url     : https://prove2.me/theorems/42b50947-ab18-542d-8c3c-2e6fd45b7079

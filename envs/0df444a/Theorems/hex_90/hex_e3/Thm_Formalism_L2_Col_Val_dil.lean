@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e3.Thm_Formalism_L2_Col_Val_dil
 -- name    : Formalism.L2.Col.Val.dil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:44:23.578027+00:00
 -- url     : https://prove2.me/theorems/90e33572-6d43-5dca-9040-d6f994173251

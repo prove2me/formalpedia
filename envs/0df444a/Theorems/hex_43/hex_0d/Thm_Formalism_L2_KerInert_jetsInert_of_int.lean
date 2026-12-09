@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_0d.Thm_Formalism_L2_KerInert_jetsInert_of_int
 -- name    : Formalism.L2.KerInert.jetsInert_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:05:00.68274+00:00
 -- url     : https://prove2.me/theorems/430d1d11-c42c-5675-81d3-4be4764a4a54

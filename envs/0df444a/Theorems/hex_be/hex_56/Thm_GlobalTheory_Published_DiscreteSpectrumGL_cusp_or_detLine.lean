@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_56.Thm_GlobalTheory_Published_DiscreteSpectrumGL_cusp_or_detLine
 -- name    : GlobalTheory.Published.DiscreteSpectrumGL.cusp_or_detLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:05:43.213095+00:00
 -- url     : https://prove2.me/theorems/be560596-4ab5-58b1-abcc-c1cac33f7a23

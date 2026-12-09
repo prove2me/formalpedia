@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6e.Thm_GlobalTheory_GeoLevel_geoAct_of_eqAt
 -- name    : GlobalTheory.GeoLevel.geoAct_of_eqAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:04:44.052383+00:00
 -- url     : https://prove2.me/theorems/396e5369-5511-5cee-ac10-35821f28106f

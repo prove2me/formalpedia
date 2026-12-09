@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_84.Thm_GlobalTheory_CenAvg_om_avg
 -- name    : GlobalTheory.CenAvg.om_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:05:22.748013+00:00
 -- url     : https://prove2.me/theorems/7b8465c2-85e9-5866-b715-d47962d78d48

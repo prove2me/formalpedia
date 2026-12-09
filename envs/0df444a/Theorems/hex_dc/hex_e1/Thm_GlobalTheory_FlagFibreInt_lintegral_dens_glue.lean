@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e1.Thm_GlobalTheory_FlagFibreInt_lintegral_dens_glue
 -- name    : GlobalTheory.FlagFibreInt.lintegral_dens_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:50:29.901045+00:00
 -- url     : https://prove2.me/theorems/dce1b7da-aaa4-5538-87b6-78ab8ed57f86

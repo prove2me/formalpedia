@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c9.Thm_GlobalTheory_GalLift_Assembly_sign_at_base_place_eq_embedding
 -- name    : GlobalTheory.GalLift.Assembly.sign_at_base_place_eq_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:11:02.076322+00:00
 -- url     : https://prove2.me/theorems/5bc963b4-55fb-5891-b9b2-261c319df545

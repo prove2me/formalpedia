@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_2b.Thm_GlobalTheory_FrameLog_keeps_par
 -- name    : GlobalTheory.FrameLog.keeps_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:39:46.388907+00:00
 -- url     : https://prove2.me/theorems/a42b62d8-2c74-583a-9c28-2852a3eec396

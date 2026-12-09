@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ba.Thm_GlobalTheory_LineDerivSplit_pure_listSum
 -- name    : GlobalTheory.LineDerivSplit.pure_listSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:08:55.87824+00:00
 -- url     : https://prove2.me/theorems/7aba6a0f-df83-5519-8dca-ae42afe3de87

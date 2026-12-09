@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_bb.Thm_GlobalTheory_T_fourierJacobi_constant_term_eq_zero_of_flow_line
 -- name    : GlobalTheory.T.fourierJacobi_constant_term_eq_zero_of_flow_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:07:18.21652+00:00
 -- url     : https://prove2.me/theorems/bdbbf904-e200-5512-a6dc-2591802c83ce

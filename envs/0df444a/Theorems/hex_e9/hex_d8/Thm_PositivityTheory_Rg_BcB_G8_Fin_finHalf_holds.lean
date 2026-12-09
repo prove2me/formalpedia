@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d8.Thm_PositivityTheory_Rg_BcB_G8_Fin_finHalf_holds
 -- name    : PositivityTheory.Rg.BcB.G8.Fin.finHalf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:26:45.37725+00:00
 -- url     : https://prove2.me/theorems/e9d856bb-d7ab-529f-97e5-748ec5b8ed6a

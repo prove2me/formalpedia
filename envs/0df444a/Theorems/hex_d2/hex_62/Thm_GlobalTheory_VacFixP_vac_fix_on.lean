@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_62.Thm_GlobalTheory_VacFixP_vac_fix_on
 -- name    : GlobalTheory.VacFixP.vac_fix_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:44:28.661578+00:00
 -- url     : https://prove2.me/theorems/d2628335-215c-5cfa-98d5-ed7242d6ffb2

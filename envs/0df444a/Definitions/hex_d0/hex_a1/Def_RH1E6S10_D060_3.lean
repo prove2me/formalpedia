@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_a1.Def_RH1E6S10_D060_3
 -- name    : RH1E6S10_D060_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T01:39:42.27812+00:00
 -- url     : https://prove2.me/theorems/d0a14704-9025-4896-81c1-ace54c4e839e
 -- title:

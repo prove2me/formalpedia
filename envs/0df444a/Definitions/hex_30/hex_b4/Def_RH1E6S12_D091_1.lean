@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_b4.Def_RH1E6S12_D091_1
 -- name    : RH1E6S12_D091_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T17:42:47.214516+00:00
 -- url     : https://prove2.me/theorems/30b43e39-8c35-4810-9e20-913a1baaa373
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_7e.Thm_GlobalTheory_T_smallModel_thetaTransform_injective_products
 -- name    : GlobalTheory.T.smallModel_thetaTransform_injective_products
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:48:38.913824+00:00
 -- url     : https://prove2.me/theorems/d17e238e-8fff-591a-a92f-ec70716ee02e

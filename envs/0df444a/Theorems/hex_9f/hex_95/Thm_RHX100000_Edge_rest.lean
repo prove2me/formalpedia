@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_95.Thm_RHX100000_Edge_rest
 -- name    : RHX100000.Edge.rest
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T22:48:53.26178+00:00
 -- url     : https://prove2.me/theorems/9f953164-5d03-45fb-a5e5-c1bec85c09e3
 -- title:

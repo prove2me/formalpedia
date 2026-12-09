@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_14.Thm_GlobalTheory_QTw_Inh_isOneComb_zero
 -- name    : GlobalTheory.QTw.Inh.isOneComb_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:41:05.299941+00:00
 -- url     : https://prove2.me/theorems/c414fdac-1d61-59ad-b518-98324cb073eb

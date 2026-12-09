@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d2.Thm_Chemla2026_construction
 -- name    : Chemla2026.construction
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:58:29.063032+00:00
 -- url     : https://prove2.me/theorems/4ad27c7d-2b4a-5614-b80b-fdfb5478f46e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8e.Thm_GlobalTheory_T_besselBasePoint_isUnfoldingBasePoint_spec
 -- name    : GlobalTheory.T.besselBasePoint_isUnfoldingBasePoint_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:32:04.069611+00:00
 -- url     : https://prove2.me/theorems/c98eac2d-736a-5b11-940c-9d0821a39ac2

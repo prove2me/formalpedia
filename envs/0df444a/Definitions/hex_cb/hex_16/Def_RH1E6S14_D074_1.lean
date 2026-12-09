@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_16.Def_RH1E6S14_D074_1
 -- name    : RH1E6S14_D074_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T06:38:43.759024+00:00
 -- url     : https://prove2.me/theorems/cb164772-af29-4cb3-b5fc-9e70bebd4776
 -- title:

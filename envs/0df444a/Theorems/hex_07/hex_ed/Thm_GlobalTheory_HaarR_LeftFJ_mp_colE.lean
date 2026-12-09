@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ed.Thm_GlobalTheory_HaarR_LeftFJ_mp_colE
 -- name    : GlobalTheory.HaarR.LeftFJ.mp_colE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:03:06.889585+00:00
 -- url     : https://prove2.me/theorems/07eddb07-d9d5-594d-a0f3-962435bb5c68

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_ad.Def_RH1E6S12_D007_1
 -- name    : RH1E6S12_D007_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T07:43:27.197632+00:00
 -- url     : https://prove2.me/theorems/23ad053c-afff-416b-8f7f-7af1c9626aa1
 -- title:

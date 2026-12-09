@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_fb.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SD_one_mem_ideal_mul_inverse
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SD.one_mem_ideal_mul_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:20:19.81872+00:00
 -- url     : https://prove2.me/theorems/e9fbdc06-4eb9-58fb-a616-e63f4cf48e18

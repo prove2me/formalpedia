@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_64.Def_RH1E6S09_D074_0
 -- name    : RH1E6S09_D074_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T14:47:16.984842+00:00
 -- url     : https://prove2.me/theorems/ab64e265-71d4-4e1f-b2c6-1980582f06f2
 -- title:

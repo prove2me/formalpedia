@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_20.Def_RH1E6S14_D053_3
 -- name    : RH1E6S14_D053_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T05:33:36.641288+00:00
 -- url     : https://prove2.me/theorems/cd207ca3-b196-4c5c-bca9-47bdd06199ff
 -- title:

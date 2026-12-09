@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_07.Def_RH1E6S02_D010_0
 -- name    : RH1E6S02_D010_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T02:27:54.259715+00:00
 -- url     : https://prove2.me/theorems/400769fc-1f4a-44ed-a28b-2f73e553b706
 -- title:

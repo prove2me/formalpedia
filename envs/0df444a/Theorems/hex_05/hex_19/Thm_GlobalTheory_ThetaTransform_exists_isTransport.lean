@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_19.Thm_GlobalTheory_ThetaTransform_exists_isTransport
 -- name    : GlobalTheory.ThetaTransform.exists_isTransport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:55:45.457099+00:00
 -- url     : https://prove2.me/theorems/0519b534-4a74-58c9-96d2-9f5840792280

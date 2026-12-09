@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_7a.Def_DusartCertData_0
 -- name    : DusartCertData_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:34:05.155758+00:00
 -- url     : https://prove2.me/theorems/1d7a605f-dc8f-4dec-8f1e-abb6ce450e11
 -- title:

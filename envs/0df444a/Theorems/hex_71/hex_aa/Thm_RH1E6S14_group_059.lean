@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_aa.Thm_RH1E6S14_group_059
 -- name    : RH1E6S14.group_059
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T05:51:36.385166+00:00
 -- url     : https://prove2.me/theorems/71aa1296-6daa-43b0-ba9a-126378d8e58d
 -- title:

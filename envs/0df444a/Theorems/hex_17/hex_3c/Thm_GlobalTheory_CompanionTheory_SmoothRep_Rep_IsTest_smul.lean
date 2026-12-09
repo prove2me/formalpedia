@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_3c.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_IsTest_smul
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.IsTest.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:08:18.356255+00:00
 -- url     : https://prove2.me/theorems/173cf7c9-afba-5220-b007-24606a291f70

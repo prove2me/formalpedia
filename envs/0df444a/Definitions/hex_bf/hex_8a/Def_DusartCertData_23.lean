@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_8a.Def_DusartCertData_23
 -- name    : DusartCertData_23
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:33:17.79963+00:00
 -- url     : https://prove2.me/theorems/bf8a4045-c684-425c-9634-7df2109c30b3
 -- title:

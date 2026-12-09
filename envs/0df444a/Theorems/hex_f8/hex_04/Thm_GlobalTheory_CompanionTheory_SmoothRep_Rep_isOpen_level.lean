@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_04.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_isOpen_level
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.isOpen_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:29:43.144875+00:00
 -- url     : https://prove2.me/theorems/f804e295-8e63-5eba-b124-1e182f8f444d

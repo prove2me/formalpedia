@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_af.Thm_P2M_GlobalTheory_DatumFourier_thetaVector_eq_sum_heisenberg_of_core_five__cb3d98b6ca86
 -- name    : P2M_GlobalTheory_DatumFourier_thetaVector_eq_sum_heisenberg_of_core_five__cb3d98b6ca86
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:39:51.897904+00:00
 -- url     : https://prove2.me/theorems/7caffc03-385f-5821-b3b5-c89aab383907

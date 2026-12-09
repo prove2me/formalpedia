@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_35.Thm_Aliev2026_smoothness_problem_negative
 -- name    : Aliev2026.smoothness_problem_negative
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T08:06:35.187064+00:00
 -- url     : https://prove2.me/theorems/36355073-57a5-526d-b76b-3410fd9405f0

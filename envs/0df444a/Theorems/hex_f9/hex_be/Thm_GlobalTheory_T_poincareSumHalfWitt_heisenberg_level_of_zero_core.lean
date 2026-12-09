@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_be.Thm_GlobalTheory_T_poincareSumHalfWitt_heisenberg_level_of_zero_core
 -- name    : GlobalTheory.T.poincareSumHalfWitt_heisenberg_level_of_zero_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:13:19.105376+00:00
 -- url     : https://prove2.me/theorems/f9be3d2b-97c9-54f1-9f80-b2a8a5a40d0a

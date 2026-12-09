@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_38.Thm_Formalism_L2_Col_localLevel_le_kOne
 -- name    : Formalism.L2.Col.localLevel_le_kOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:18:03.672566+00:00
 -- url     : https://prove2.me/theorems/6a3870ef-bc15-5976-926c-27a31a720cb3

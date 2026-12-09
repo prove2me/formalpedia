@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_75.Thm_GlobalTheory_KeyFourth_rule_frBor
 -- name    : GlobalTheory.KeyFourth.rule_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:17:18.401744+00:00
 -- url     : https://prove2.me/theorems/a17551b3-97cd-5a4f-bf27-7dfa679a8e17

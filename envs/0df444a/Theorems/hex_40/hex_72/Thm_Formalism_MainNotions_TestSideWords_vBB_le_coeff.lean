@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_72.Thm_Formalism_MainNotions_TestSideWords_vBB_le_coeff
 -- name    : Formalism.MainNotions.TestSideWords.vBB_le_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:34:09.705181+00:00
 -- url     : https://prove2.me/theorems/4072f787-9166-5324-9535-3c4c0af227fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ef.Thm_GlobalTheory_Mem_Col2_TopPtModel_exists_topPt
 -- name    : GlobalTheory.Mem.Col2.TopPtModel.exists_topPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:43:28.484585+00:00
 -- url     : https://prove2.me/theorems/08ef23be-78fa-5e79-b4b4-ee6b9c643b75

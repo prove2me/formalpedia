@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for HlawkaSchatten.DiagonalConstruction.campaign_cutoff32
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:21:19.144234+00:00
 -- url     : https://prove2.me/submissions/2d248eb1-4938-4dee-8392-df24d2c70f2f
 

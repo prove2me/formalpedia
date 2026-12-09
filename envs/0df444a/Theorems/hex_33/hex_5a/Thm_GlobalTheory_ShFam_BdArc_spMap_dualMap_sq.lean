@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_5a.Thm_GlobalTheory_ShFam_BdArc_spMap_dualMap_sq
 -- name    : GlobalTheory.ShFam.BdArc.spMap_dualMap_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:40:31.42068+00:00
 -- url     : https://prove2.me/theorems/335a465b-4c9f-52fa-b64b-d6a4cbe8450c

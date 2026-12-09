@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f6.Thm_GlobalTheory_CompanionTheory_SwFinM_isCO_map
 -- name    : GlobalTheory.CompanionTheory.SwFinM.isCO_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:33:24.978922+00:00
 -- url     : https://prove2.me/theorems/36f6684f-a968-5ed4-80ad-de89623cc029

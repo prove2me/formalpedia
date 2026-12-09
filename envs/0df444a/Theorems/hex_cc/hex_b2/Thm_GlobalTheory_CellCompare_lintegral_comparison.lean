@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b2.Thm_GlobalTheory_CellCompare_lintegral_comparison
 -- name    : GlobalTheory.CellCompare.lintegral_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:02:12.262357+00:00
 -- url     : https://prove2.me/theorems/ccb2f7e5-0ba6-567a-97fa-478854c18e97

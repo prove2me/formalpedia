@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a0.Thm_GlobalTheory_FinPl_Inhab_exists_selfDual_isLat
 -- name    : GlobalTheory.FinPl.Inhab.exists_selfDual_isLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:26:24.821488+00:00
 -- url     : https://prove2.me/theorems/5ea019a3-57bb-5b2a-964d-740381d1e727

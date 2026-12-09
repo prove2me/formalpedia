@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_0d.Thm_GlobalTheory_T_wittFrameLevi_normalizes_radical_properties
 -- name    : GlobalTheory.T.wittFrameLevi_normalizes_radical_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:44:31.732092+00:00
 -- url     : https://prove2.me/theorems/000d7c6e-42bb-5fab-9550-4c7d03df7c03

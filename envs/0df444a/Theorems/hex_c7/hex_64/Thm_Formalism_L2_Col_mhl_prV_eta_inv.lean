@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_64.Thm_Formalism_L2_Col_mhl_prV_eta_inv
 -- name    : Formalism.L2.Col.mhl_prV_eta_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:04:48.330957+00:00
 -- url     : https://prove2.me/theorems/c76421a3-0856-5c03-8467-812cbb38c8c5

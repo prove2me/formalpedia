@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_e6.Def_PrimorialCertData_63
 -- name    : PrimorialCertData_63
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:20:23.985578+00:00
 -- url     : https://prove2.me/theorems/26e63077-143a-4c0d-a67e-a025c50bfcdd
 -- title:

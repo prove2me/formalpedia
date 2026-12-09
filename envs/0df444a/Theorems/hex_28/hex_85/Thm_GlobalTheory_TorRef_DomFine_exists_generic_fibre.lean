@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_85.Thm_GlobalTheory_TorRef_DomFine_exists_generic_fibre
 -- name    : GlobalTheory.TorRef.DomFine.exists_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:14:11.834641+00:00
 -- url     : https://prove2.me/theorems/2885dd3c-b719-5dbe-96b3-563657e9f14f

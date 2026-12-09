@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f0.Thm_PositivityTheory_Rg_BcB_CG_pack_of_C
 -- name    : PositivityTheory.Rg.BcB.CG.pack_of_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:24:24.265133+00:00
 -- url     : https://prove2.me/theorems/70f00776-e5f5-5bb5-89df-e38c288bcbac

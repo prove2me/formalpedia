@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_37.Thm_GlobalTheory_PtId_exact_identity_ofPre
 -- name    : GlobalTheory.PtId.exact_identity_ofPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:37:00.323598+00:00
 -- url     : https://prove2.me/theorems/88376a2e-abe0-5450-b88e-1edd48ef52ae

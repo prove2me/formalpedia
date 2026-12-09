@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_0c.Thm_GlobalTheory_CompanionTheory_SiegelND_whit_eq_coefN
 -- name    : GlobalTheory.CompanionTheory.SiegelND.whit_eq_coefN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:23:42.747575+00:00
 -- url     : https://prove2.me/theorems/f70c9ab0-e340-5ce2-aba4-69ccfeec7a68

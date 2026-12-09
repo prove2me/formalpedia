@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for HlawkaSchatten.DiagonalCutoff32.coarse32
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:21:16.886783+00:00
 -- url     : https://prove2.me/submissions/d5944a03-85b4-4962-b146-4e6c7e7e50c7
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e7.Thm_Formalism_L2_SG_Pf_ZsVolFib_img_quot
 -- name    : Formalism.L2.SG.Pf.ZsVolFib.img_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:09:24.91101+00:00
 -- url     : https://prove2.me/theorems/a4e71086-d908-5476-9bd1-5d10111ccc5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c4.Thm_GlobalTheory_KilledFinCentre_centre_orbit_finite
 -- name    : GlobalTheory.KilledFinCentre.centre_orbit_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:31:55.493946+00:00
 -- url     : https://prove2.me/theorems/c5c4cc04-f510-58e4-acb8-738df1eece50

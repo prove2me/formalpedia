@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_50.Def_RH1E6S17_D008_0
 -- name    : RH1E6S17_D008_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T19:56:54.679156+00:00
 -- url     : https://prove2.me/theorems/fe50aa49-a4f1-461d-9e12-fd204f139d84
 -- title:

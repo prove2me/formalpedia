@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_51.Thm_Ramsey55_ramsey_lower_bound
 -- name    : Ramsey55.ramsey_lower_bound
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:37:50.081979+00:00
 -- url     : https://prove2.me/theorems/1051ed5e-ef29-48bd-a258-0c1bc3e96c24
 -- title:

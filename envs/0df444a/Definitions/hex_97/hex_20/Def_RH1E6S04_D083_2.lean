@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_20.Def_RH1E6S04_D083_2
 -- name    : RH1E6S04_D083_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T12:00:59.968187+00:00
 -- url     : https://prove2.me/theorems/9720d512-5e40-4d49-99e4-0d2c2d663def
 -- title:

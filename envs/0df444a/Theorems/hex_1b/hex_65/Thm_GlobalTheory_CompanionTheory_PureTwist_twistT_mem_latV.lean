@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_65.Thm_GlobalTheory_CompanionTheory_PureTwist_twistT_mem_latV
 -- name    : GlobalTheory.CompanionTheory.PureTwist.twistT_mem_latV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:05:30.904162+00:00
 -- url     : https://prove2.me/theorems/1b65f7ae-78c1-579b-b6fa-d8b601f045fa

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_8b.Def_RH1E6S16_D066_0
 -- name    : RH1E6S16_D066_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T18:01:17.171791+00:00
 -- url     : https://prove2.me/theorems/4e8b0f71-3fe5-4472-b1fc-c6373110790f
 -- title:

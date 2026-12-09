@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_ce.Def_RH1E6S12_D005_2
 -- name    : RH1E6S12_D005_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T07:37:39.495443+00:00
 -- url     : https://prove2.me/theorems/40ce6e8c-43ca-4ba8-8808-2c0e3b6a8a6a
 -- title:

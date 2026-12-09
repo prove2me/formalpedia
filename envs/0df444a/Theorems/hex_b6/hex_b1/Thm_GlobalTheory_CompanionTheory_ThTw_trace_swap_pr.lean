@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b1.Thm_GlobalTheory_CompanionTheory_ThTw_trace_swap_pr
 -- name    : GlobalTheory.CompanionTheory.ThTw.trace_swap_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:10:20.054664+00:00
 -- url     : https://prove2.me/theorems/b6b126ff-9615-566f-a60b-9f03aedec877

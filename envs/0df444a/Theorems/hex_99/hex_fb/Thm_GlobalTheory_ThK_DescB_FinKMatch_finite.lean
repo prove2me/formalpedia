@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_fb.Thm_GlobalTheory_ThK_DescB_FinKMatch_finite
 -- name    : GlobalTheory.ThK.DescB.FinKMatch.finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:26:39.177928+00:00
 -- url     : https://prove2.me/theorems/99fb71ad-e1f1-532a-943d-3b96d7ecb66f

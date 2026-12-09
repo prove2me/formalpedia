@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_98.Thm_GlobalTheory_T_exists_selfDual_stabilizer_with_prescribed_splitPlace_matrices
 -- name    : GlobalTheory.T.exists_selfDual_stabilizer_with_prescribed_splitPlace_matrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:46:48.941777+00:00
 -- url     : https://prove2.me/theorems/2d981051-f3e2-5a51-a485-990253307280

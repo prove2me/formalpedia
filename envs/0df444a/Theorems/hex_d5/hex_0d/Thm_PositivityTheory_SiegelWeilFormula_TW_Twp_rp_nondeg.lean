@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_0d.Thm_PositivityTheory_SiegelWeilFormula_TW_Twp_rp_nondeg
 -- name    : PositivityTheory.SiegelWeilFormula.TW.Twp.rp_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:14:57.707649+00:00
 -- url     : https://prove2.me/theorems/d50d4e52-a478-5500-9147-4e4205f9ac99

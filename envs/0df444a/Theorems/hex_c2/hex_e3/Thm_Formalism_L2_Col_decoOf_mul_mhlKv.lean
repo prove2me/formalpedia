@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e3.Thm_Formalism_L2_Col_decoOf_mul_mhlKv
 -- name    : Formalism.L2.Col.decoOf_mul_mhlKv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:15:00.044784+00:00
 -- url     : https://prove2.me/theorems/c2e3de2d-1202-54fc-a6ad-e1f7cae756f5

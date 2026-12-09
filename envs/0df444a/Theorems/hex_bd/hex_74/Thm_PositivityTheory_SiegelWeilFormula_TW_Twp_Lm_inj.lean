@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_74.Thm_PositivityTheory_SiegelWeilFormula_TW_Twp_Lm_inj
 -- name    : PositivityTheory.SiegelWeilFormula.TW.Twp.Lm_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:14:48.132403+00:00
 -- url     : https://prove2.me/theorems/bd74e72d-9b97-5d1b-b58b-758789bf50f0

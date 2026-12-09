@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_95.Thm_GlobalTheory_CurveDictionary_curveDict_of_inputs
 -- name    : GlobalTheory.CurveDictionary.curveDict_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:20:47.861568+00:00
 -- url     : https://prove2.me/theorems/3095fa8d-7daa-59b7-b7f1-c3070af4ff1a

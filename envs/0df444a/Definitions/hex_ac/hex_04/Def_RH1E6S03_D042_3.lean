@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_04.Def_RH1E6S03_D042_3
 -- name    : RH1E6S03_D042_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T06:45:51.385232+00:00
 -- url     : https://prove2.me/theorems/ac04fa01-b52d-412c-bfd1-9aea43cc928d
 -- title:

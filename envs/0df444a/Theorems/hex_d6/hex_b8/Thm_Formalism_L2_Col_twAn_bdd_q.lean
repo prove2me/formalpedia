@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b8.Thm_Formalism_L2_Col_twAn_bdd_q
 -- name    : Formalism.L2.Col.twAn_bdd_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:16:10.799405+00:00
 -- url     : https://prove2.me/theorems/d6b8993b-16d1-5186-a007-52ffb6d83afd

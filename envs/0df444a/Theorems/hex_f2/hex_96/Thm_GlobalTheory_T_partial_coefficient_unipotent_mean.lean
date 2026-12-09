@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_96.Thm_GlobalTheory_T_partial_coefficient_unipotent_mean
 -- name    : GlobalTheory.T.partial_coefficient_unipotent_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:16:21.312089+00:00
 -- url     : https://prove2.me/theorems/f296c324-fbbc-5479-8008-16f1cfea7843

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KernelRamsey.noClique_sound
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:45:04.557437+00:00
 -- url     : https://prove2.me/submissions/c86f931c-e2a8-4ae4-92ce-c1f8ee9efdce
 

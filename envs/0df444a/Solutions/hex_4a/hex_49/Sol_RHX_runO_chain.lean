@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX.runO_chain
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:50:17.135099+00:00
 -- url     : https://prove2.me/submissions/2348cf26-3ef7-42dd-97fa-bf423df1ff59
 

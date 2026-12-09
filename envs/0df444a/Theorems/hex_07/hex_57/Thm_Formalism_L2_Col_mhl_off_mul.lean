@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_57.Thm_Formalism_L2_Col_mhl_off_mul
 -- name    : Formalism.L2.Col.mhl_off_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:04:43.923235+00:00
 -- url     : https://prove2.me/theorems/07570b52-5cf5-52c9-a180-4d6031c8ef8a

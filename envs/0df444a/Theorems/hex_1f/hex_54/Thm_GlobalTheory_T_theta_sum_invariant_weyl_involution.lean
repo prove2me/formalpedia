@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_54.Thm_GlobalTheory_T_theta_sum_invariant_weyl_involution
 -- name    : GlobalTheory.T.theta_sum_invariant_weyl_involution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:13:50.847081+00:00
 -- url     : https://prove2.me/theorems/1f54ab12-ec3d-53a3-a943-ae505dd82f6c

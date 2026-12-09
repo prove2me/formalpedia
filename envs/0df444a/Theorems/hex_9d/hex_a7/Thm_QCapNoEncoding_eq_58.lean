@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a7.Thm_QCapNoEncoding_eq_58
 -- name    : QCapNoEncoding.eq_58
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:39:39.838029+00:00
 -- url     : https://prove2.me/theorems/9da71006-3a5c-5cdf-a3af-696e8058d7cb

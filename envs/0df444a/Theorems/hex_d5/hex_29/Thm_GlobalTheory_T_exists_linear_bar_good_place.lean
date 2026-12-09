@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_29.Thm_GlobalTheory_T_exists_linear_bar_good_place
 -- name    : GlobalTheory.T.exists_linear_bar_good_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:48:54.950264+00:00
 -- url     : https://prove2.me/theorems/d529d77f-71c0-58f1-a03d-9386f92584cd

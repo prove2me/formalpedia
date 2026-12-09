@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a3.Thm_GlobalTheory_LevPullModel_nontrivial_laQ
 -- name    : GlobalTheory.LevPullModel.nontrivial_laQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:44:42.175061+00:00
 -- url     : https://prove2.me/theorems/33a3a104-31b1-5e76-be9a-5fcfb62770cc

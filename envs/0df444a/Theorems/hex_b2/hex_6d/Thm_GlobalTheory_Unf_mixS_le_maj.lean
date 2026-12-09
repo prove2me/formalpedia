@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6d.Thm_GlobalTheory_Unf_mixS_le_maj
 -- name    : GlobalTheory.Unf.mixS_le_maj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:05:44.540054+00:00
 -- url     : https://prove2.me/theorems/b26d2d4b-5c50-5cef-a56e-0b7d0cb79dfd

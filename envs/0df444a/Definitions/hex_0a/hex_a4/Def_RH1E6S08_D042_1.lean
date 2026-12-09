@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_a4.Def_RH1E6S08_D042_1
 -- name    : RH1E6S08_D042_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T05:57:54.317792+00:00
 -- url     : https://prove2.me/theorems/0aa4586d-f1a1-445a-b1bd-e9ac6ccb070c
 -- title:

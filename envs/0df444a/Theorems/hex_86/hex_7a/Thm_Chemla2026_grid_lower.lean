@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_7a.Thm_Chemla2026_grid_lower
 -- name    : Chemla2026.grid_lower
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:59:15.127523+00:00
 -- url     : https://prove2.me/theorems/867aa0be-fb93-587f-a9e3-8ac5bfd25b07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ad.Thm_GlobalTheory_CompanionTheory_Ar_Rec_CompOver_exists_fn
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.CompOver.exists_fn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:38:39.36601+00:00
 -- url     : https://prove2.me/theorems/a2adf6d3-bfdb-54c2-a07f-4310d3dff438

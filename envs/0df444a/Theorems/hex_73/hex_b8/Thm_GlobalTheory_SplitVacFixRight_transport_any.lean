@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b8.Thm_GlobalTheory_SplitVacFixRight_transport_any
 -- name    : GlobalTheory.SplitVacFixRight.transport_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:34:21.38382+00:00
 -- url     : https://prove2.me/theorems/73b870d5-3358-5c57-b754-15786c5d1b52

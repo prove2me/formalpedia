@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_8c.Thm_GlobalTheory_LineAdd_deriv_prod_lines
 -- name    : GlobalTheory.LineAdd.deriv_prod_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:07:06.180936+00:00
 -- url     : https://prove2.me/theorems/218c9465-5a3a-5a9c-ab4f-dcc78e965c11

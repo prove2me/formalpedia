@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_22.Thm_GlobalTheory_HypPair_trB_mulVec
 -- name    : GlobalTheory.HypPair.trB_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:08:09.028653+00:00
 -- url     : https://prove2.me/theorems/f3226401-78d3-5e0c-85b5-9ae7c6d75f04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1e.Thm_GlobalTheory_IkedaSch_integral_series
 -- name    : GlobalTheory.IkedaSch.integral_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:19:29.575347+00:00
 -- url     : https://prove2.me/theorems/d91e8615-db91-5386-9ef4-018afb72bb67

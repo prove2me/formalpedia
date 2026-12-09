@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_44.Def_RH1E6S03_D060_0
 -- name    : RH1E6S03_D060_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T07:25:00.957512+00:00
 -- url     : https://prove2.me/theorems/3c448c39-0e1c-4d04-8506-783cb1258114
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a2.Thm_P2M_GlobalTheory_Unf_DoubleSum_absSum__le_7a812f2ff3fb
 -- name    : P2M_GlobalTheory_Unf_DoubleSum_absSum__le_7a812f2ff3fb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:31:02.47123+00:00
 -- url     : https://prove2.me/theorems/9aa21653-cae7-5a63-8927-c35e7bd4d651

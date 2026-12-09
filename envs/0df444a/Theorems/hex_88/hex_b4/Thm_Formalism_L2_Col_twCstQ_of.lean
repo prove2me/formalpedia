@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b4.Thm_Formalism_L2_Col_twCstQ_of
 -- name    : Formalism.L2.Col.twCstQ_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:44:02.91787+00:00
 -- url     : https://prove2.me/theorems/88b4bddd-83ad-539c-937a-6af2c12b5965

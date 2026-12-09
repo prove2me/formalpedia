@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for HlawkaSchatten.DiagonalCutoff32.envelope_certificate_sound
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:21:13.451238+00:00
 -- url     : https://prove2.me/submissions/ac08e0b7-7162-49cd-bac0-a54b14bbf7db
 

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_f6.Def_RH1E6S08_D062_2
 -- name    : RH1E6S08_D062_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T06:55:12.235177+00:00
 -- url     : https://prove2.me/theorems/66f6fa55-a4ab-4814-969a-0c80de277c78
 -- title:

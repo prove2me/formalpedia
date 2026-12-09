@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_48.Thm_GlobalTheory_Mem_Col2_TopCh_mem_topU_iff
 -- name    : GlobalTheory.Mem.Col2.TopCh.mem_topU_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:15:18.068721+00:00
 -- url     : https://prove2.me/theorems/944869e3-731b-5ce1-ad48-598d3ea1a466

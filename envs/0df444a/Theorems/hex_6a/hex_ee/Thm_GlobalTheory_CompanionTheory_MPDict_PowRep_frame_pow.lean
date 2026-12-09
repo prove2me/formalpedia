@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ee.Thm_GlobalTheory_CompanionTheory_MPDict_PowRep_frame_pow
 -- name    : GlobalTheory.CompanionTheory.MPDict.PowRep.frame_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:27:18.275132+00:00
 -- url     : https://prove2.me/theorems/6aeecf24-7bc9-5cfb-9457-06b280ae0754

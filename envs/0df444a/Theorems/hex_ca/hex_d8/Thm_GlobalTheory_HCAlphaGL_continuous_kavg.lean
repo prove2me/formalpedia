@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d8.Thm_GlobalTheory_HCAlphaGL_continuous_kavg
 -- name    : GlobalTheory.HCAlphaGL.continuous_kavg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:44:50.313419+00:00
 -- url     : https://prove2.me/theorems/cad8837e-1113-5c2f-87ef-dd2138385b28

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_89.Def_RH1E6S00_D040_1
 -- name    : RH1E6S00_D040_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-19T22:06:15.001875+00:00
 -- url     : https://prove2.me/theorems/278972cc-50eb-4f90-be7b-806b42736949
 -- title:

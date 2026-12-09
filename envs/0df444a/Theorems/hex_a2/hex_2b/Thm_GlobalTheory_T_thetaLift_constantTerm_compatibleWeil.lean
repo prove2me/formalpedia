@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_2b.Thm_GlobalTheory_T_thetaLift_constantTerm_compatibleWeil
 -- name    : GlobalTheory.T.thetaLift_constantTerm_compatibleWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T13:41:56.167995+00:00
 -- url     : https://prove2.me/theorems/a22b4f61-cbe5-5e40-9bb1-8a11d286d9e0

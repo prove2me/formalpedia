@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_95.Thm_GlobalTheory_DeRham_redMor_constMor
 -- name    : GlobalTheory.DeRham.redMor_constMor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:12:32.798393+00:00
 -- url     : https://prove2.me/theorems/5595699e-ec47-5e01-8e0b-e5ca63cca8f6

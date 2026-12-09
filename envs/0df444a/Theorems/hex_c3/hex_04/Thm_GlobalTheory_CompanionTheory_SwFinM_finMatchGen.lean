@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_04.Thm_GlobalTheory_CompanionTheory_SwFinM_finMatchGen
 -- name    : GlobalTheory.CompanionTheory.SwFinM.finMatchGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:28:31.536626+00:00
 -- url     : https://prove2.me/theorems/c30434a5-2713-5ecc-a177-f713c8939d2a

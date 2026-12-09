@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_3e.Thm_GlobalTheory_T_exists_local_section_flat_preimmersion
 -- name    : GlobalTheory.T.exists_local_section_flat_preimmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:51:08.399036+00:00
 -- url     : https://prove2.me/theorems/af3e0394-9f7b-5bb6-938c-564e574fa9b8

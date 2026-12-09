@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b8.Thm_GlobalTheory_Unf_Flat_coreMap_finPart
 -- name    : GlobalTheory.Unf.Flat.coreMap_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:45:44.789022+00:00
 -- url     : https://prove2.me/theorems/95b8d16a-b238-5ea3-a53e-d5c2085f4ee1

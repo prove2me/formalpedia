@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_43.Def_RH1E6S02_D048_1
 -- name    : RH1E6S02_D048_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T03:49:31.979485+00:00
 -- url     : https://prove2.me/theorems/5e43c1dd-8c4d-4db0-a605-87fc57556da7
 -- title:

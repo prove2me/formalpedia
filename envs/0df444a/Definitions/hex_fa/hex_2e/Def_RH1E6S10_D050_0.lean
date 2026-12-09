@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_2e.Def_RH1E6S10_D050_0
 -- name    : RH1E6S10_D050_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T01:09:20.32906+00:00
 -- url     : https://prove2.me/theorems/fa2e6b3a-88bc-48bf-a5a6-af8f2aa29c66
 -- title:

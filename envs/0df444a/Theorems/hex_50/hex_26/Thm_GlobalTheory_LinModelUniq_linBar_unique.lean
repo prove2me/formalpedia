@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_26.Thm_GlobalTheory_LinModelUniq_linBar_unique
 -- name    : GlobalTheory.LinModelUniq.linBar_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:12:35.948292+00:00
 -- url     : https://prove2.me/theorems/5026eb53-41ae-5fec-980c-f56f0c30319b

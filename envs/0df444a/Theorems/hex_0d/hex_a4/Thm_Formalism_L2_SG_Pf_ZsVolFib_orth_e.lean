@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a4.Thm_Formalism_L2_SG_Pf_ZsVolFib_orth_e
 -- name    : Formalism.L2.SG.Pf.ZsVolFib.orth_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:29:12.873652+00:00
 -- url     : https://prove2.me/theorems/0da4cfac-d985-5609-8f06-5d0bfc52cebe

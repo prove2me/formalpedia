@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c9.Thm_GlobalTheory_LevPullModel_eq_of_congMod
 -- name    : GlobalTheory.LevPullModel.eq_of_congMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:47:32.5157+00:00
 -- url     : https://prove2.me/theorems/66c968ab-9aeb-5a02-82da-0fb59c439ea6

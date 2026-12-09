@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ed.Thm_GlobalTheory_T_basis_generic_extends_sections
 -- name    : GlobalTheory.T.basis_generic_extends_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:35:24.140876+00:00
 -- url     : https://prove2.me/theorems/f8ed7d80-39c3-518c-ad1e-59b06ee53e88

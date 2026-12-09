@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_48.Thm_GlobalTheory_FinPl_OverProof_isLatVac_add
 -- name    : GlobalTheory.FinPl.OverProof.isLatVac_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:30:10.781696+00:00
 -- url     : https://prove2.me/theorems/a048d16f-00a6-5a68-b6d8-15f70252b480

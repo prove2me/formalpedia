@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_14.Thm_RH1E6S06_group_035
 -- name    : RH1E6S06.group_035
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T18:41:40.66444+00:00
 -- url     : https://prove2.me/theorems/4d14c87b-f77a-43cf-abb9-f406f4c2f2a0
 -- title:

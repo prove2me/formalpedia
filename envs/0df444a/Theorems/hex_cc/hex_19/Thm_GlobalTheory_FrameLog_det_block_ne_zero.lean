@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_19.Thm_GlobalTheory_FrameLog_det_block_ne_zero
 -- name    : GlobalTheory.FrameLog.det_block_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:40:11.27032+00:00
 -- url     : https://prove2.me/theorems/cc193bb2-1516-5865-bda0-485ed25cc5cb

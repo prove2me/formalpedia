@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_aa.Def_RH1E6S12_D090_0
 -- name    : RH1E6S12_D090_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T17:39:37.362083+00:00
 -- url     : https://prove2.me/theorems/37aa5d5b-c0bf-4580-9551-4eb65789202b
 -- title:

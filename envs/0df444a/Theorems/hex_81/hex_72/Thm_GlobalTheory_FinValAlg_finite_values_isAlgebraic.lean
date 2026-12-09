@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_72.Thm_GlobalTheory_FinValAlg_finite_values_isAlgebraic
 -- name    : GlobalTheory.FinValAlg.finite_values_isAlgebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:23:52.12141+00:00
 -- url     : https://prove2.me/theorems/81724530-da46-5a79-9333-9e6d47a017e6

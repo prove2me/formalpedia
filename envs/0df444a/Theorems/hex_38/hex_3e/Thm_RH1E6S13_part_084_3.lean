@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_3e.Thm_RH1E6S13_part_084_3
 -- name    : RH1E6S13.part_084_3
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T01:54:00.649171+00:00
 -- url     : https://prove2.me/theorems/383e1ee3-da13-4efd-a59b-87403b118e76
 -- title:

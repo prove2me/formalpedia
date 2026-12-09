@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_84.Thm_GlobalTheory_CompanionTheory_WeilMaj_schwartz_col_bound
 -- name    : GlobalTheory.CompanionTheory.WeilMaj.schwartz_col_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:31:06.90204+00:00
 -- url     : https://prove2.me/theorems/7184dec3-f3de-5078-962c-8f2a3e74a0b3

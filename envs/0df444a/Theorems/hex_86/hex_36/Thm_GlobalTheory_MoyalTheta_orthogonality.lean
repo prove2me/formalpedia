@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_36.Thm_GlobalTheory_MoyalTheta_orthogonality
 -- name    : GlobalTheory.MoyalTheta.orthogonality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:27:31.771+00:00
 -- url     : https://prove2.me/theorems/8636f120-debe-522f-86f0-b2a56238ac3a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_41.Thm_HlawkaSchatten_DiagonalCutoff32_envelope_certificate_sound
 -- name    : HlawkaSchatten.DiagonalCutoff32.envelope_certificate_sound
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:19:50.618312+00:00
 -- url     : https://prove2.me/theorems/064193fe-17bd-4bee-95dd-4367c73750a0
 -- title:

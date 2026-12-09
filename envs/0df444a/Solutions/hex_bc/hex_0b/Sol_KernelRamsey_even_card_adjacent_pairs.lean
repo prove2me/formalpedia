@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KernelRamsey.even_card_adjacent_pairs
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:29:14.855614+00:00
 -- url     : https://prove2.me/submissions/8db2bdfe-7fa8-4abd-a662-f21ee8c63bab
 

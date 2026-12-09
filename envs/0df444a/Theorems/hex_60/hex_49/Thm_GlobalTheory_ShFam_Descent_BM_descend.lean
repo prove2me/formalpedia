@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_49.Thm_GlobalTheory_ShFam_Descent_BM_descend
 -- name    : GlobalTheory.ShFam.Descent.BM.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:50:31.167919+00:00
 -- url     : https://prove2.me/theorems/60490b7b-a06a-59d0-9cb0-d9c19e1c847b

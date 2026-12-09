@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_81.Thm_PositivityTheory_Rg_Sw_Glob_DerOneCH_diff_entry
 -- name    : PositivityTheory.Rg.Sw.Glob.DerOneCH.diff_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:44:16.025636+00:00
 -- url     : https://prove2.me/theorems/7981576a-083b-5882-8d18-da287235547c

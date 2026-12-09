@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_07.Thm_GlobalTheory_ShFam_OpenReg_eig_iff
 -- name    : GlobalTheory.ShFam.OpenReg.eig_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:49:28.929488+00:00
 -- url     : https://prove2.me/theorems/9d073da0-0212-547d-8bac-45b58bebf59d

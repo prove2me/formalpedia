@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_31.Thm_Formalism_L2_Col_fv_tieL
 -- name    : Formalism.L2.Col.fv_tieL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:13:47.226521+00:00
 -- url     : https://prove2.me/theorems/5e312fa5-1d83-57e5-aa52-717c269c7dcf

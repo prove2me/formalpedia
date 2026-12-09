@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2c.Thm_GlobalTheory_TwBridge_isGL_int_of_bdd
 -- name    : GlobalTheory.TwBridge.isGL_int_of_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:39:38.363199+00:00
 -- url     : https://prove2.me/theorems/e72c291b-1a7d-55f1-a66e-b96690d469fd

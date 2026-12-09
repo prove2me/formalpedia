@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_92.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_CS_dual_of_basis
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.CS.dual_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:20:04.024489+00:00
 -- url     : https://prove2.me/theorems/2c92a28e-e6d6-5f39-a685-ff3f11f1e238

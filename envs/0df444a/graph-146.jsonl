@@ -33844,7 +33844,7 @@
 {"parent": "Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.cjT_zero", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_CjTFromBlocks", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.cjT_zero", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_StabIntPfL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.RegSum.reg_of_isTranslSum", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_VtMoveSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkIntegral.RegSum.reg_of_isTranslSum", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
+{"parent": "GlobalTheory.HkIntegral.RegSum.reg_of_isTranslSum", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.RegSum.reg_of_isTranslSum", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_VGeIffExtended", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.RegSum.reg_of_isTranslSum", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_ThetaNuPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.RegSum.reg_of_isTranslSum", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsTranslSum", "via": ["solution", "statement"]}

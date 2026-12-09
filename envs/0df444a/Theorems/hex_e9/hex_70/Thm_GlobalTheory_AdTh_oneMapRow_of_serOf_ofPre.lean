@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_70.Thm_GlobalTheory_AdTh_oneMapRow_of_serOf_ofPre
 -- name    : GlobalTheory.AdTh.oneMapRow_of_serOf_ofPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:31:28.805587+00:00
 -- url     : https://prove2.me/theorems/e9704414-8c38-5669-94b8-93671d8209f6

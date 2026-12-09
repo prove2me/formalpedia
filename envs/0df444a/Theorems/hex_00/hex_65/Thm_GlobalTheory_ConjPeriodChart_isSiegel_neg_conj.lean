@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_65.Thm_GlobalTheory_ConjPeriodChart_isSiegel_neg_conj
 -- name    : GlobalTheory.ConjPeriodChart.isSiegel_neg_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:39:36.750119+00:00
 -- url     : https://prove2.me/theorems/0065c810-3be1-5a5d-a854-b95fdfa4fe9b

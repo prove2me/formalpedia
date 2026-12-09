@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for HlawkaSchatten.DiagonalCutoff.cutoff50
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T12:11:17.487665+00:00
 -- url     : https://prove2.me/submissions/d330f0b8-1e2d-4dd2-b245-cc01401f2e4d
 

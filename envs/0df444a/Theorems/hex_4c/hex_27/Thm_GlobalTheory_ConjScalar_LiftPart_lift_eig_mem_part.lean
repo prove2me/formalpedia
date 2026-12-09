@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_27.Thm_GlobalTheory_ConjScalar_LiftPart_lift_eig_mem_part
 -- name    : GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:27.619897+00:00
 -- url     : https://prove2.me/theorems/4c27069c-ac3e-5a71-a6c9-669bd619f4c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_91.Thm_GlobalTheory_ThetaConst_exists_tauValAt
 -- name    : GlobalTheory.ThetaConst.exists_tauValAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:49:07.699661+00:00
 -- url     : https://prove2.me/theorems/669174a8-ee84-56ce-b138-cfb6f56a41e6

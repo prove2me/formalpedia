@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_72.Thm_GlobalTheory_DblSplitForm_botR_joinR
 -- name    : GlobalTheory.DblSplitForm.botR_joinR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:31:19.088908+00:00
 -- url     : https://prove2.me/theorems/4272d5b9-8b36-5c63-8f20-e343c634248f

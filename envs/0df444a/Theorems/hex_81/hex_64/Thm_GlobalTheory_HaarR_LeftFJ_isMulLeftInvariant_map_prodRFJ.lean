@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_64.Thm_GlobalTheory_HaarR_LeftFJ_isMulLeftInvariant_map_prodRFJ
 -- name    : GlobalTheory.HaarR.LeftFJ.isMulLeftInvariant_map_prodRFJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:03:50.45356+00:00
 -- url     : https://prove2.me/theorems/8164092a-dd88-52da-a49e-300fe492fa5b

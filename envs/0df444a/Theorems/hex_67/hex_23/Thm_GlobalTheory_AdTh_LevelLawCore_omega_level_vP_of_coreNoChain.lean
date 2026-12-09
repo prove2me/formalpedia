@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_23.Thm_GlobalTheory_AdTh_LevelLawCore_omega_level_vP_of_coreNoChain
 -- name    : GlobalTheory.AdTh.LevelLawCore.omega_level_vP_of_coreNoChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:21:24.157657+00:00
 -- url     : https://prove2.me/theorems/672344d6-11be-5f42-b189-cce82aa1b13e

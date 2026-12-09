@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_bb.Thm_GlobalTheory_Fam_FamInhab_rowOf_same
 -- name    : GlobalTheory.Fam.FamInhab.rowOf_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:13:56.510303+00:00
 -- url     : https://prove2.me/theorems/ebbb7c52-04fe-5a76-b574-3c7da09f7aa7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ba.Thm_GlobalTheory_HCFct_slice2_autForm
 -- name    : GlobalTheory.HCFct.slice2_autForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:08:58.298889+00:00
 -- url     : https://prove2.me/theorems/a7ba1f3d-e607-50ee-b0e9-dff857e19f2a

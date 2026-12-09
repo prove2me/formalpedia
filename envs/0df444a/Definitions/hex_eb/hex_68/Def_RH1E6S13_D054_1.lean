@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_68.Def_RH1E6S13_D054_1
 -- name    : RH1E6S13_D054_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T23:47:54.897069+00:00
 -- url     : https://prove2.me/theorems/eb6863ec-416e-4db1-88b9-b169db340b2b
 -- title:

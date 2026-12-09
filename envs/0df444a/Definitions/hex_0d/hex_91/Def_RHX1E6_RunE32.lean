@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_91.Def_RHX1E6_RunE32
 -- name    : RHX1E6_RunE32
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T03:34:09.299173+00:00
 -- url     : https://prove2.me/theorems/0d914069-e936-4fd1-804b-45406dcf069e
 -- title:

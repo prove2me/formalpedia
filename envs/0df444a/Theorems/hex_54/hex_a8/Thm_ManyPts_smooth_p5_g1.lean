@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_a8.Thm_ManyPts_smooth_p5_g1
 -- name    : ManyPts.smooth_p5_g1
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-12-06T02:45:01.043705+00:00
 -- url     : https://prove2.me/theorems/54a860e8-13fa-5bc3-9859-9ec0c3b37153
 -- title:

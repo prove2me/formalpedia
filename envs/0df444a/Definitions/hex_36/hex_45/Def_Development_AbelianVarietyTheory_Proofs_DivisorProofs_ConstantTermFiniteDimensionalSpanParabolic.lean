@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_36.hex_45.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConstantTermFiniteDimensionalSpanParabolic
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConstantTermFiniteDimensionalSpanParabolic
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-12-09T17:47:15.915799+00:00
+-- url     : https://prove2.me/theorems/364520b6-decb-5ef7-a968-6b5593b6ff4c
+-- title:
+--   Constant Term Finite Dimensional Span Parabolic
+-- statement:
+--   Definitions and structural lemmas for Constant Term Finite Dimensional Span Parabolic, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ConstantTermFiniteDimensionalSpanParabolic.lean
+
+import Mathlib
+import Definitions.hex_c4.hex_bf.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CentralNilGL
+import Definitions.hex_19.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BlkEquivInl
+import Definitions.hex_5c.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarishChandraCapelliUniformDiagonalBlocksStatement
+import Definitions.hex_5d.hex_48.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConstantTermAutomorphicFormIntegral
+import Definitions.hex_d3.hex_c8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralFundamentalDomainUnipotent
+import Definitions.hex_26.hex_d4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CapelliKilledSmoothFunctionCentreOrbitFiniteDimeStatement
+import Definitions.hex_cd.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviSliceSmoothAndMatrixUnitActionStatement
+import Definitions.hex_01.hex_17.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MatrixUnitOpUpperBlockLeviEqZeroStatement
+import Definitions.hex_af.hex_01.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviRestrictionVanishingPreservedByOperatorStatement
+import Definitions.hex_39.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EopPreservesLeftUnipotentInvarianceStatement
+import Definitions.hex_1f.hex_64.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConstantTermCenterActionSmoothFormStatement
+import Definitions.hex_94.hex_97.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AevalQuantumDeterminantIntertwiningStatement
+import Definitions.hex_27.hex_29.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RightTranslateHarishChandraFiniteFormPropertiesStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField MeasureTheory GlobalTheory.CuspRep
+namespace GlobalTheory.SliceTwoCentre
+end GlobalTheory.SliceTwoCentre
+end
+
+

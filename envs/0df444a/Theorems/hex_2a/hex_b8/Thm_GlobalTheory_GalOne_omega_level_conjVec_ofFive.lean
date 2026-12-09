@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b8.Thm_GlobalTheory_GalOne_omega_level_conjVec_ofFive
 -- name    : GlobalTheory.GalOne.omega_level_conjVec_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:35:04.920705+00:00
 -- url     : https://prove2.me/theorems/2ab8efa3-6e08-5025-8d17-aab90125d30d

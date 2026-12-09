@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KernelRamsey.ram2_step
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:47:00.476206+00:00
 -- url     : https://prove2.me/submissions/4aaddc95-e79f-43c1-b50f-54cfe2a592ab
 

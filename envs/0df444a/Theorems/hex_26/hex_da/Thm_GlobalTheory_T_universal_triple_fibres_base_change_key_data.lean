@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_da.Thm_GlobalTheory_T_universal_triple_fibres_base_change_key_data
 -- name    : GlobalTheory.T.universal_triple_fibres_base_change_key_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:12:17.969024+00:00
 -- url     : https://prove2.me/theorems/26dad171-6590-5cc9-87eb-45f78400fc9f

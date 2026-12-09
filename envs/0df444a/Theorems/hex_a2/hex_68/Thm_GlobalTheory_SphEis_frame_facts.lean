@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_68.Thm_GlobalTheory_SphEis_frame_facts
 -- name    : GlobalTheory.SphEis.frame_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:46:53.184669+00:00
 -- url     : https://prove2.me/theorems/a268ea18-e62c-561c-a100-e63c11e111c8

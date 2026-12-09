@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_7d.Thm_P2M_GlobalTheory_TorRef_effCartier_comap_of_disjoint__0a392e5e6806
 -- name    : P2M_GlobalTheory_TorRef_effCartier_comap_of_disjoint__0a392e5e6806
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:15:16.003719+00:00
 -- url     : https://prove2.me/theorems/eb7dde67-4648-55c5-81a0-611d1f5c893f

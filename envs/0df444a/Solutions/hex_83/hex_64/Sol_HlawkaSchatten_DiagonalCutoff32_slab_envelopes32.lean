@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for HlawkaSchatten.DiagonalCutoff32.slab_envelopes32
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:21:16.231216+00:00
 -- url     : https://prove2.me/submissions/30b5bba1-3494-4196-9480-a3273b3581d8
 

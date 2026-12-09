@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5d.Thm_GlobalTheory_SplitVacFixRight_siegel_eigen_eq_one_any
 -- name    : GlobalTheory.SplitVacFixRight.siegel_eigen_eq_one_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:33:53.320094+00:00
 -- url     : https://prove2.me/theorems/5b5d0801-3e82-5f39-9682-97ba4f9c6dbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ec.Thm_Formalism_L2_KerInert_IntegralUnitSubstitution_unitSubstLoc_of
 -- name    : Formalism.L2.KerInert.IntegralUnitSubstitution.unitSubstLoc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:09:59.779952+00:00
 -- url     : https://prove2.me/theorems/33ec361c-9db9-575c-8f50-8ce5773b7739

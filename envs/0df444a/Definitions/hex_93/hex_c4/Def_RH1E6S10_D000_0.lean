@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_c4.Def_RH1E6S10_D000_0
 -- name    : RH1E6S10_D000_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T16:47:20.829902+00:00
 -- url     : https://prove2.me/theorems/93c4bd18-fa67-4d49-927d-0ae6f2b80c9a
 -- title:

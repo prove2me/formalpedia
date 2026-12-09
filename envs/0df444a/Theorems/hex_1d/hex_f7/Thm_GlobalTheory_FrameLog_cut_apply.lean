@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_f7.Thm_GlobalTheory_FrameLog_cut_apply
 -- name    : GlobalTheory.FrameLog.cut_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:16:36.361471+00:00
 -- url     : https://prove2.me/theorems/1df73ab7-656f-564c-a094-a0edb1e96036

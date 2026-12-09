@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_b0.Thm_GlobalTheory_T_fockVacuumEquations_transfer_schroedingerDatum
 -- name    : GlobalTheory.T.fockVacuumEquations_transfer_schroedingerDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:52:26.54543+00:00
 -- url     : https://prove2.me/theorems/e2b0f97c-2c1b-55d5-92f2-85f85091ff05

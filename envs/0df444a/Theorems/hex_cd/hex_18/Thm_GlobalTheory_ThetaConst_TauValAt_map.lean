@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_18.Thm_GlobalTheory_ThetaConst_TauValAt_map
 -- name    : GlobalTheory.ThetaConst.TauValAt.map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:51:03.775034+00:00
 -- url     : https://prove2.me/theorems/cd18bc0c-5c04-5c48-8492-5bd9c386e3ac

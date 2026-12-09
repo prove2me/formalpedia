@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_6f.Thm_GlobalTheory_T_exists_harishChandra_reproducing_function_GLinfinity
 -- name    : GlobalTheory.T.exists_harishChandra_reproducing_function_GLinfinity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:05:46.875159+00:00
 -- url     : https://prove2.me/theorems/986f97ce-e916-5ef8-a287-fc82250eba79

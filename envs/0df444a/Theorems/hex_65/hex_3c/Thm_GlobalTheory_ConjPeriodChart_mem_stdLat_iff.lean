@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3c.Thm_GlobalTheory_ConjPeriodChart_mem_stdLat_iff
 -- name    : GlobalTheory.ConjPeriodChart.mem_stdLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:37:51.952515+00:00
 -- url     : https://prove2.me/theorems/653c2a43-50fb-539b-9907-fe394c7e95cd

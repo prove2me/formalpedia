@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_04.Thm_PrimorialCert_block_40
 -- name    : PrimorialCert.block_40
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:12:29.130835+00:00
 -- url     : https://prove2.me/theorems/db046add-68af-4ff8-9b2b-0a392ac7afee
 -- title:

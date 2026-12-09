@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_5c.Def_RH1E6S12_D074_3
 -- name    : RH1E6S12_D074_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T16:53:28.678229+00:00
 -- url     : https://prove2.me/theorems/705cd8e4-2aea-49cf-8902-3a5e9cc8c213
 -- title:

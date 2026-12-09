@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_31.Def_RHX1E6_RunE54
 -- name    : RHX1E6_RunE54
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T06:03:33.970896+00:00
 -- url     : https://prove2.me/theorems/df31a00a-b794-4473-a8d5-e37662d5c70a
 -- title:

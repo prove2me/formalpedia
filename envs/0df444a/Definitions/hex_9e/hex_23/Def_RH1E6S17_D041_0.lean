@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_23.Def_RH1E6S17_D041_0
 -- name    : RH1E6S17_D041_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T21:51:58.201548+00:00
 -- url     : https://prove2.me/theorems/9e2330e6-c856-4d0c-8acd-939e3ea3e8c8
 -- title:

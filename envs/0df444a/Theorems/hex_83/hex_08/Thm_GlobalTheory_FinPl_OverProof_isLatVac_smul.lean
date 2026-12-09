@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_08.Thm_GlobalTheory_FinPl_OverProof_isLatVac_smul
 -- name    : GlobalTheory.FinPl.OverProof.isLatVac_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:30:46.393897+00:00
 -- url     : https://prove2.me/theorems/8308febb-8a5f-536d-8e92-eb8d403587db

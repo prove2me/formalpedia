@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX1000000.Run.C04.blk2
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T08:40:16.748963+00:00
 -- url     : https://prove2.me/submissions/89a3d861-76c3-41d3-aef1-203117b93058
 

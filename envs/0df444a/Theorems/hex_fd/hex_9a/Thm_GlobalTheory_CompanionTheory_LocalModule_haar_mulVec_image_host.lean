@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_9a.Thm_GlobalTheory_CompanionTheory_LocalModule_haar_mulVec_image_host
 -- name    : GlobalTheory.CompanionTheory.LocalModule.haar_mulVec_image_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:03:48.948477+00:00
 -- url     : https://prove2.me/theorems/fd9a57ab-28f9-579e-a639-795a865a4b5a

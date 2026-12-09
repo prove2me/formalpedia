@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5f.Thm_GlobalTheory_KSRing_ksRow_exists_lieComb_ring
 -- name    : GlobalTheory.KSRing.ksRow_exists_lieComb_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:35:12.694799+00:00
 -- url     : https://prove2.me/theorems/ed5fc743-6cf5-57b4-8180-fb76f3d3121f

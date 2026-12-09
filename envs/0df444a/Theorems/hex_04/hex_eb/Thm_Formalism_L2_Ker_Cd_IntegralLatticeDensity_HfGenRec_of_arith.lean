@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_eb.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_HfGenRec_of_arith
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.HfGenRec_of_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:42:30.324659+00:00
 -- url     : https://prove2.me/theorems/04eb3732-b10d-5e0b-836d-3db884b46145

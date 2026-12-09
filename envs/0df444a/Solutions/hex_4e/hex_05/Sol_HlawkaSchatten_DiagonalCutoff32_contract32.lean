@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for HlawkaSchatten.DiagonalCutoff32.contract32
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:21:17.614976+00:00
 -- url     : https://prove2.me/submissions/d75400b0-5a0e-4167-8192-7fd299469c2e
 

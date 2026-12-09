@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_22.Thm_DiscreteGroups_T1_G_CP_cp_core
 -- name    : DiscreteGroups.T1.G.CP.cp_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:50:03.915355+00:00
 -- url     : https://prove2.me/theorems/ba221d54-9cba-53d3-a06f-c15b20d46fc5

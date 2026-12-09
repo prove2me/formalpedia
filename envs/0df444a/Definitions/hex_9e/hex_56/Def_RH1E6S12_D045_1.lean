@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_56.Def_RH1E6S12_D045_1
 -- name    : RH1E6S12_D045_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T09:33:33.239635+00:00
 -- url     : https://prove2.me/theorems/9e56ef30-9b20-4602-bddc-fd81f4962117
 -- title:

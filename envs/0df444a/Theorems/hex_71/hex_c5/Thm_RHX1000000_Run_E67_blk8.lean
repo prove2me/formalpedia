@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_c5.Thm_RHX1000000_Run_E67_blk8
 -- name    : RHX1000000.Run.E67.blk8
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T07:37:12.828968+00:00
 -- url     : https://prove2.me/theorems/71c5b008-58a8-4db2-9c05-23e0063d6d57
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_43.Thm_PositivityTheory_UnitarySelfGeneration_GF_hm_diag
 -- name    : PositivityTheory.UnitarySelfGeneration.GF.hm_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:09:33.715818+00:00
 -- url     : https://prove2.me/theorems/a743c300-a469-586f-b9df-c6ecc8cef319

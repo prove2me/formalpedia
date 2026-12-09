@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ff.Thm_GlobalTheory_CplDead_xiCpl1_eq_zero_of_frames
 -- name    : GlobalTheory.CplDead.xiCpl1_eq_zero_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:21:52.359635+00:00
 -- url     : https://prove2.me/theorems/dcff911e-09a0-57ce-a2b5-c1ba2be6745e

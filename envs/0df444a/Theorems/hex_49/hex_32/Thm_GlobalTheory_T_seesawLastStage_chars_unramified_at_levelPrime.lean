@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_32.Thm_GlobalTheory_T_seesawLastStage_chars_unramified_at_levelPrime
 -- name    : GlobalTheory.T.seesawLastStage_chars_unramified_at_levelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:11:07.33767+00:00
 -- url     : https://prove2.me/theorems/4932f1fa-77ae-53fb-a410-454439233d83

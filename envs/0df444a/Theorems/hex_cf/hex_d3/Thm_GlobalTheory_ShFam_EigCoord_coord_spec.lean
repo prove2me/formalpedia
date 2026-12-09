@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d3.Thm_GlobalTheory_ShFam_EigCoord_coord_spec
 -- name    : GlobalTheory.ShFam.EigCoord.coord_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:20:14.896509+00:00
 -- url     : https://prove2.me/theorems/cfd31e0c-15b8-597f-81a7-46bf25d78d1b

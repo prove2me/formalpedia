@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_11.Thm_RH1E6S17_seg
 -- name    : RH1E6S17.seg
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:44:35.973945+00:00
 -- url     : https://prove2.me/theorems/6611868f-bb73-4108-b2a1-150be26b8314
 -- title:

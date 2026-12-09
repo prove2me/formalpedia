@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_94.Def_RH1E6S17_D020_0
 -- name    : RH1E6S17_D020_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T20:34:29.140541+00:00
 -- url     : https://prove2.me/theorems/da94a290-695e-40a8-82ef-25adeea0eb97
 -- title:

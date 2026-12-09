@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_cc.Thm_GlobalTheory_CompanionTheory_MM_LatStd_latAt_eq_latO
 -- name    : GlobalTheory.CompanionTheory.MM.LatStd.latAt_eq_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:01:34.705536+00:00
 -- url     : https://prove2.me/theorems/2bcc623e-3f0d-5b88-8be7-2be23647b9f0

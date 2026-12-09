@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f2.Thm_Formalism_L2_SG_Pf_TupActB_cong_glob_pair
 -- name    : Formalism.L2.SG.Pf.TupActB.cong_glob_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:28:51.120128+00:00
 -- url     : https://prove2.me/theorems/99f2e4b1-4a53-5577-9be9-6325e5f68fb0

@@ -1,0 +1,94 @@
+-- Prove2me | solution 1 for GlobalTheory.PlaceTensor.splitModelAdj
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-09T18:42:25.024479+00:00
+-- url     : https://prove2.me/submissions/653777d1-3f3a-45fc-9ebd-95319c50006a
+
+import Mathlib
+import Definitions.hex_a2.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_RestrictedTensorBasePointNormSq
+import Definitions.hex_04.hex_97.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_AeZeroOfSmall
+import Definitions.hex_99.hex_35.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralMulConjSelf
+import Definitions.hex_ee.hex_8d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeisThetaLaws
+import Definitions.hex_84.hex_63.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_PureTensorLIntertwine
+import Definitions.hex_c8.hex_76.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_HasDerivAtZeroAndIsTheta
+import Definitions.hex_be.hex_83.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaInnerProductHermitianStatement
+import Definitions.hex_0c.hex_27.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContinuousMeanSquareNormWeilRepSubStatement
+import Definitions.hex_b3.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVacuaLocalFactorsStableHeisenbergAwayStatement
+import Definitions.hex_49.hex_34.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_LocalFactorStableUnitaryGroupsAtPlaceStatement
+import Definitions.hex_c5.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsUniquePureTensorRestrictedFamilyStatement
+import Definitions.hex_3e.hex_ca.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergOperatorPureTensorPlaceByPlaceStatement
+import Definitions.hex_a6.hex_5c.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilRepActsOnPureTensorsPlacewiseStatement
+import Definitions.hex_ba.hex_44.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergTranslatesSpanDenseThetaFunctionsStatement
+import Definitions.hex_c5.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsPureTensorBaseVectorAndLocalFactorStatement
+import Definitions.hex_82.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_PureTensorInnerProductEqFinprodLocalInnerProductStatement
+import Definitions.hex_e2.hex_85.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_CmAdeleIdempotentOfPlacePropertiesStatement
+import Definitions.hex_f8.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitPlaceMatrixCoordinateOnHalfStatement
+import Definitions.hex_63.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitIdempotentBaseFunctionIdentityStatement
+import Definitions.hex_79.hex_2e.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchrodingerModelCoordinatesBijOnAndWeilLinearStatement
+import Definitions.hex_b7.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchrodingerModelIsometryHalfLatticeVolumeOneStatement
+import Definitions.hex_d4.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitPlaceAdjointMatrixIsCoordinateEquivariantStatement
+import Definitions.hex_8a.hex_77.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVacuumMaximalCompactCharacterRealPlaceStatement
+import Definitions.hex_dc.hex_af.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVectorsInnerEqFockInnerProductMulNormStatement
+import Definitions.hex_b3.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_MaximalCompactActsOnFockVectorsBySubstitutionStatement
+import Definitions.hex_18.hex_26.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVacuumMatrixCoefficientEvenStatement
+import Definitions.hex_89.hex_54.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsWeilDatumOneParameterGeneratorCommutatorsStatement
+import Definitions.hex_bc.hex_fc.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockOperatorActsByNoncompactQuadraticOpsStatement
+import Definitions.hex_07.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitPlaceThetaLatticeHalvesSelfDualFramesStatement
+import Definitions.hex_10.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_InertPlaceStabilizersFixWeilLatticeVacuumStatement
+import Definitions.hex_8f.hex_13.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitPlaceLatticeStabilisersFixWeilVacuumStatement
+import Definitions.hex_fe.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVectorsPureTensorsStatement
+import Definitions.hex_76.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_DefiniteThetaLiftLocalVectorStatement
+import Definitions.hex_65.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaChainStepVectorLocalPureTensorStatement
+import Definitions.hex_92.hex_07.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_DerivEqZeroOfEven
+import Theorems.hex_e6.hex_b4.Thm_GlobalTheory_PlaceTensor_cA_cA
+import Theorems.hex_92.hex_42.Thm_GlobalTheory_PlaceTensor_isSplitIdem_cA
+import Theorems.hex_e4.hex_cf.Thm_Formalism_BasicNotions_D7_NuFull_rank
+import Theorems.hex_09.hex_b1.Thm_Formalism_L2_Theta_cA_cA
+import Theorems.hex_a8.hex_f7.Thm_Formalism_MainNotions_Lnk_Mod_he
+import Theorems.hex_9c.hex_06.Thm_GlobalTheory_AdjVecLocal_isSplitIdem_cA
+import Theorems.hex_a2.hex_9c.Thm_GlobalTheory_DualPairCheck_cA_cA
+import Theorems.hex_d4.hex_9e.Thm_GlobalTheory_IndefiniteRowSideFullHecke_SymplecticTensorMeasures_cA_cA
+import Theorems.hex_ec.hex_2a.Thm_GlobalTheory_LatVac_cA_cA
+import Theorems.hex_4f.hex_e4.Thm_GlobalTheory_MovedIdem_cA_cA
+import Theorems.hex_91.hex_5f.Thm_GlobalTheory_PlaceModelSum_IsOrthSum_idem
+import Theorems.hex_fb.hex_f7.Thm_GlobalTheory_PlaceModelSum_isSplitIdem_cA
+import Theorems.hex_13.hex_ab.Thm_GlobalTheory_PlaceTensor_onHalfAdj_eq_pull
+import Theorems.hex_6d.hex_9f.Thm_GlobalTheory_RootExch_cA_cA
+import Theorems.hex_ee.hex_6d.Thm_GlobalTheory_SplitCentral_cA_cA
+import Theorems.hex_d7.hex_71.Thm_GlobalTheory_SplitDualLat_cA_cA
+import Theorems.hex_c5.hex_b7.Thm_GlobalTheory_SplitOnto_cA_cA
+import Theorems.hex_66.hex_c2.Thm_GlobalTheory_T_schrodingerModel_coordinates_bijOn_and_weil_linear
+import Theorems.hex_53.hex_2a.Thm_GlobalTheory_T_schrodingerModel_halfLatticeVolume_mul_inner_eq_inner
+import Theorems.hex_b2.hex_c4.Thm_GlobalTheory_T_splitPlaceAdjointMatrix_isCoordinate_equivariant
+import Theorems.hex_30.hex_63.Thm_GlobalTheory_T_split_idempotent_base_function_identity
+import Theorems.hex_2f.hex_0c.Thm_GlobalTheory_VacInert_cA_cA
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR.Datum MeasureTheory IsDedekindDomain NumberField Matrix GlobalTheory.IndefiniteRowSideFullHecke.RestrictedTensorSplitting
+open scoped TensorProduct ComplexOrder
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.PlaceTensor
+namespace GlobalTheory.PlaceTensor
+theorem _root_.solution (D : D7) : SplitModelAdj D := by
+  intro ψ θ S T χS χT om sS sT ΛS ΛT f₀ μ 𝓕 hW hB hμ v φ e he BS BT
+  have hC := GlobalTheory.T.splitPlaceAdjointMatrix_isCoordinate_equivariant D S T ΛS ΛT hB.2.2.1 hB.2.2.2.1 v φ e he BS BT
+  have hs : IsSplitIdem D (cA D e) := isSplitIdem_cA he.1 he.2.1
+  have hsum : cA D e + cA D (cA D e) = idem D (.inl v) := by
+    rw [cA_cA he.2.1, add_comm]
+    exact he.2.1
+  refine ⟨(GlobalTheory.T.split_idempotent_base_function_identity D ψ θ S T sS sT ΛS ΛT f₀ hB v (cA D e) hs hsum).1, fun Tm hTm => ?_⟩
+  have M := GlobalTheory.T.schrodingerModel_coordinates_bijOn_and_weil_linear D ψ θ S T χS χT om sS sT ΛS ΛT f₀ μ 𝓕 hW hB hμ v e (cA D e) he.1 he.2.1 (Or.inr rfl)
+    S.rank T.rank (adjCo φ S T BS BT) hC.1 Tm hTm
+  rw [onHalfAdj_eq_pull]
+  exact ⟨M.1, fun ν hν => GlobalTheory.T.schrodingerModel_halfLatticeVolume_mul_inner_eq_inner D ψ θ S T sS sT ΛS ΛT f₀ μ 𝓕 hB hμ v (cA D e) hs S.rank T.rank
+    (adjCo φ S T BS BT) hC.1 Tm hTm ν hν, fun g h hg hh x y hx hy Φ hΦ =>
+    M.2 g h hg hh x y hx hy (grpCo φ T BT h) (grpCo φ S BS g) (fun t => hC.2 g h t) Φ hΦ⟩
+end GlobalTheory.PlaceTensor

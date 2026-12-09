@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_84.Thm_P2M_PositivityTheory_ThKW_NormModulusHeisenberg_mfac_pos__65c50f66f5fb
 -- name    : P2M_PositivityTheory_ThKW_NormModulusHeisenberg_mfac_pos__65c50f66f5fb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:09:26.100575+00:00
 -- url     : https://prove2.me/theorems/2484c7bf-ab7e-5cb1-89df-a7eda1453916

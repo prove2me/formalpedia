@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_d2.Def_RH1E6S15_D000_3
 -- name    : RH1E6S15_D000_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T07:44:06.905385+00:00
 -- url     : https://prove2.me/theorems/add26d73-65e6-4ca8-9ad5-87f35f764109
 -- title:

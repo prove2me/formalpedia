@@ -99880,7 +99880,7 @@
 {"parent": "GlobalTheory.UU.unif_assembly", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.unif_assembly", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsUniqueSamePt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.unif_assembly", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UU.unif_assembly", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.gen", "via": ["statement"]}
+{"parent": "GlobalTheory.UU.unif_assembly", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.gen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.unif_assembly", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UnifAssembly", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.unif_assembly", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.unif_assembly", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsUniformisationOfFunctionalEquationDegreeOnStatement", "via": ["solution", "statement"]}

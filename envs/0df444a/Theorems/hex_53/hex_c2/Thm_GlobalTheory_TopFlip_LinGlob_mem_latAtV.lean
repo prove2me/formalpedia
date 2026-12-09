@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_c2.Thm_GlobalTheory_TopFlip_LinGlob_mem_latAtV
 -- name    : GlobalTheory.TopFlip.LinGlob.mem_latAtV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:18:17.874371+00:00
 -- url     : https://prove2.me/theorems/53c225b2-7f76-5e93-9740-6cb536e94520

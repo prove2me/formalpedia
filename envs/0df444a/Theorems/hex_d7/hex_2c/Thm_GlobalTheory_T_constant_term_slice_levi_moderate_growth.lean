@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_2c.Thm_GlobalTheory_T_constant_term_slice_levi_moderate_growth
 -- name    : GlobalTheory.T.constant_term_slice_levi_moderate_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:10:34.918976+00:00
 -- url     : https://prove2.me/theorems/d72c43ac-95b0-51a7-9a88-29fc6f9f0e89

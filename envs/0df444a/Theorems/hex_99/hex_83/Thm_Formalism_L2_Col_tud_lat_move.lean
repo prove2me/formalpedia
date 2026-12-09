@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_83.Thm_Formalism_L2_Col_tud_lat_move
 -- name    : Formalism.L2.Col.tud_lat_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:05:49.798518+00:00
 -- url     : https://prove2.me/theorems/99830afe-5575-5345-a1ac-fa5e6fa05800

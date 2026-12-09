@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_d4.Def_RH1E6S07_D076_0
 -- name    : RH1E6S07_D076_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T02:28:05.116119+00:00
 -- url     : https://prove2.me/theorems/dcd4c79e-f7b7-4944-a69f-0f6ff9cff111
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_88.Thm_Formalism_L2_Col_mhl_loc_mem_St
 -- name    : Formalism.L2.Col.mhl_loc_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:04:47.797561+00:00
 -- url     : https://prove2.me/theorems/5188f20d-ae97-571a-bdc7-2438d65b84b1

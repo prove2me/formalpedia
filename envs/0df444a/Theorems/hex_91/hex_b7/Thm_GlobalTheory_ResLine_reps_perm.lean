@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b7.Thm_GlobalTheory_ResLine_reps_perm
 -- name    : GlobalTheory.ResLine.reps_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:06:30.50377+00:00
 -- url     : https://prove2.me/theorems/91b777ee-37ca-5f49-aca9-f11efb16f81e

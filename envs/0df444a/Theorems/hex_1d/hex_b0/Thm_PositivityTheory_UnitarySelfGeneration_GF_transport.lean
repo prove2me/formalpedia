@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b0.Thm_PositivityTheory_UnitarySelfGeneration_GF_transport
 -- name    : PositivityTheory.UnitarySelfGeneration.GF.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:44:26.376495+00:00
 -- url     : https://prove2.me/theorems/1db0b32e-b64a-53d4-ac11-8430fe1ab74c

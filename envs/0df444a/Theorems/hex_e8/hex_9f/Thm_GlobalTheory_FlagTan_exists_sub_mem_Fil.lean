@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_9f.Thm_GlobalTheory_FlagTan_exists_sub_mem_Fil
 -- name    : GlobalTheory.FlagTan.exists_sub_mem_Fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:12:26.907105+00:00
 -- url     : https://prove2.me/theorems/e89f9fb0-8415-562b-b016-0b0d98917080

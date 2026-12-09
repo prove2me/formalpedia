@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_3e.Thm_QRHLittlewood_littlewood_lower_explicit
 -- name    : QRHLittlewood.littlewood_lower_explicit
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:35:38.212978+00:00
 -- url     : https://prove2.me/theorems/673e32ad-c6f9-47ff-abc6-02fa566c823d
 -- title:

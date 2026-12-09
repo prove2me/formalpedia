@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_19.Thm_GlobalTheory_CoinvIrr_coinvariants_irreducible
 -- name    : GlobalTheory.CoinvIrr.coinvariants_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:50:25.023556+00:00
 -- url     : https://prove2.me/theorems/be193221-7ea7-5483-8fcf-5bc2c323d743

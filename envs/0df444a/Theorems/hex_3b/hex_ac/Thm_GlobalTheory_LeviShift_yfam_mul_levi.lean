@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ac.Thm_GlobalTheory_LeviShift_yfam_mul_levi
 -- name    : GlobalTheory.LeviShift.yfam_mul_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:03:52.564034+00:00
 -- url     : https://prove2.me/theorems/3baceb1c-595d-5686-8e87-640bfd964595

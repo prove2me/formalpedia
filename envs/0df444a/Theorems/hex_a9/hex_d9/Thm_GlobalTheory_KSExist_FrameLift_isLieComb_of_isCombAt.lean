@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d9.Thm_GlobalTheory_KSExist_FrameLift_isLieComb_of_isCombAt
 -- name    : GlobalTheory.KSExist.FrameLift.isLieComb_of_isCombAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:12:52.577996+00:00
 -- url     : https://prove2.me/theorems/a9d95aab-8196-54bb-b446-d1948668fa66

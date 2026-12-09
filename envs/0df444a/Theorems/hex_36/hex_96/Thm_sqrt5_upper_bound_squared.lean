@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_96.Thm_sqrt5_upper_bound_squared
 -- name    : sqrt5_upper_bound_squared
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T12:35:57.711803+00:00
 -- url     : https://prove2.me/theorems/3696b103-294a-4df4-8370-224c4fb41541
 -- statement:

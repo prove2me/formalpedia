@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_43.Thm_Formalism_L2_Ker_cOf_topB
 -- name    : Formalism.L2.Ker.cOf_topB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:07:50.676426+00:00
 -- url     : https://prove2.me/theorems/eb439f28-857c-5957-90d5-cd0ca17ce126

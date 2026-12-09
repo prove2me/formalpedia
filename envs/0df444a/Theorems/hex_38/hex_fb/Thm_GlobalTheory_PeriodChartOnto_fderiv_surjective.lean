@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fb.Thm_GlobalTheory_PeriodChartOnto_fderiv_surjective
 -- name    : GlobalTheory.PeriodChartOnto.fderiv_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:07:24.759088+00:00
 -- url     : https://prove2.me/theorems/38fbe3e9-5e75-5790-b208-10ebfc619e2d

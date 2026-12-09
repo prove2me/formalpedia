@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_ae.Thm_RH1E6S11_part_072_2
 -- name    : RH1E6S11.part_072_2
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T06:25:03.586069+00:00
 -- url     : https://prove2.me/theorems/caae9a35-0222-4056-bb9a-aa2a487d94eb
 -- title:

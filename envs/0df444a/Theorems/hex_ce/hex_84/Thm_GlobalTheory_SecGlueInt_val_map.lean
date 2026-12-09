@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_84.Thm_GlobalTheory_SecGlueInt_val_map
 -- name    : GlobalTheory.SecGlueInt.val_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:42:28.314059+00:00
 -- url     : https://prove2.me/theorems/ce8402a6-f028-52eb-b3bc-0ce4d7318d2a

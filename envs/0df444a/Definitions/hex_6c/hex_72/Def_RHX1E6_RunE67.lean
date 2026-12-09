@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_72.Def_RHX1E6_RunE67
 -- name    : RHX1E6_RunE67
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T07:23:45.013046+00:00
 -- url     : https://prove2.me/theorems/6c72943c-969f-4212-b30a-0c5d1d006a6e
 -- title:

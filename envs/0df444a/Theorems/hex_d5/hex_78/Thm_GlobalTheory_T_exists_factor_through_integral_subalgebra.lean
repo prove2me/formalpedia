@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_78.Thm_GlobalTheory_T_exists_factor_through_integral_subalgebra
 -- name    : GlobalTheory.T.exists_factor_through_integral_subalgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:38:05.786185+00:00
 -- url     : https://prove2.me/theorems/d578f159-529e-55d6-8ddc-d4267c44db7d

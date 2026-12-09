@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_21.Thm_PositivityTheory_UnitarySelfGeneration_YValComp_exists_alg_pt
 -- name    : PositivityTheory.UnitarySelfGeneration.YValComp.exists_alg_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:48:48.81188+00:00
 -- url     : https://prove2.me/theorems/0f210b33-d82c-5343-ba15-9ff9cce2db3e

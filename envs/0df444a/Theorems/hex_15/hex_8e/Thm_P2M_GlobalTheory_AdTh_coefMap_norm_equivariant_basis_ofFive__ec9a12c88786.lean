@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_8e.Thm_P2M_GlobalTheory_AdTh_coefMap_norm_equivariant_basis_ofFive__ec9a12c88786
 -- name    : P2M_GlobalTheory_AdTh_coefMap_norm_equivariant_basis_ofFive__ec9a12c88786
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:39:06.669798+00:00
 -- url     : https://prove2.me/theorems/158e1de9-bfd2-5595-a6b6-3382032abee7

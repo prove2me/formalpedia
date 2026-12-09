@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_d2.Def_RH1E6S04_D004_2
 -- name    : RH1E6S04_D004_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T08:31:22.933042+00:00
 -- url     : https://prove2.me/theorems/96d2600c-0f06-48c3-b693-1329c3e9d939
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_aa.Thm_PoincareFormalization_simplyConnected_sphericalSpaceForm_sdiffeomorph
 -- name    : PoincareFormalization.simplyConnected_sphericalSpaceForm_sdiffeomorph
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-11-24T20:41:19.943662+00:00
 -- url     : https://prove2.me/theorems/f0aabe6c-8754-46e3-95d8-25cff06b8675

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KernelRamsey.exact_34
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T18:02:28.24164+00:00
 -- url     : https://prove2.me/submissions/9bfed16a-39fe-4a7f-84b9-1f922c203283
 

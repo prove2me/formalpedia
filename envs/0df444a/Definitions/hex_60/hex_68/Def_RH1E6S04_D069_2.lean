@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_68.Def_RH1E6S04_D069_2
 -- name    : RH1E6S04_D069_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T10:58:35.439567+00:00
 -- url     : https://prove2.me/theorems/60683598-abd8-4622-97c9-eeecdfec61a5
 -- title:

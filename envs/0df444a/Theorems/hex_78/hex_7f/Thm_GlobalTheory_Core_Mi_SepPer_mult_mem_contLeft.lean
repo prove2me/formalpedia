@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_7f.Thm_GlobalTheory_Core_Mi_SepPer_mult_mem_contLeft
 -- name    : GlobalTheory.Core.Mi.SepPer.mult_mem_contLeft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:07:31.449734+00:00
 -- url     : https://prove2.me/theorems/787f3b5a-bb8e-586e-90bb-3033fd3fef30

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_27.Thm_RHX_slabOK_of
 -- name    : RHX.slabOK_of
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T19:49:52.343857+00:00
 -- url     : https://prove2.me/theorems/3c2703ba-a03c-487c-b1fd-9e2717b27f33
 -- title:

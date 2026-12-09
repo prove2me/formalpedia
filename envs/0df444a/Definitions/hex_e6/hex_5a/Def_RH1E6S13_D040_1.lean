@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_5a.Def_RH1E6S13_D040_1
 -- name    : RH1E6S13_D040_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T22:47:22.969495+00:00
 -- url     : https://prove2.me/theorems/e65aee6c-83ae-4109-902b-9b541bb0c922
 -- title:

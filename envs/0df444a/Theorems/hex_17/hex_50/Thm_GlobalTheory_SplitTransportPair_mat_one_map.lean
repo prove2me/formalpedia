@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_50.Thm_GlobalTheory_SplitTransportPair_mat_one_map
 -- name    : GlobalTheory.SplitTransportPair.mat_one_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:13:27.336233+00:00
 -- url     : https://prove2.me/theorems/1750e37e-5fc9-536d-bc05-ee17cd3adb8f

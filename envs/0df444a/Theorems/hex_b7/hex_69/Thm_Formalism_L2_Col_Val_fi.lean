@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_69.Thm_Formalism_L2_Col_Val_fi
 -- name    : Formalism.L2.Col.Val.fi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:43:45.541642+00:00
 -- url     : https://prove2.me/theorems/b769c3be-c126-5c92-982e-f0bc95c8bcf6

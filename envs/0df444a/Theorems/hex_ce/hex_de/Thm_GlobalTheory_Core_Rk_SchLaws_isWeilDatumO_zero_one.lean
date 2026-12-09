@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_de.Thm_GlobalTheory_Core_Rk_SchLaws_isWeilDatumO_zero_one
 -- name    : GlobalTheory.Core.Rk.SchLaws.isWeilDatumO_zero_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:40:26.951458+00:00
 -- url     : https://prove2.me/theorems/cede2f39-4fc5-521a-b20c-176e852259ff

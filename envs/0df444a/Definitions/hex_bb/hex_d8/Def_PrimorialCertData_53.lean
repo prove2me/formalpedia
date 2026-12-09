@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_d8.Def_PrimorialCertData_53
 -- name    : PrimorialCertData_53
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:20:03.605244+00:00
 -- url     : https://prove2.me/theorems/bbd8af97-f014-4c78-a46a-565038a2392e
 -- title:

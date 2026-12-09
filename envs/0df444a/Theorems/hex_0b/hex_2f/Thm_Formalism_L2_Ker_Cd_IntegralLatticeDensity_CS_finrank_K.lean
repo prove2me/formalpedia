@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_2f.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_CS_finrank_K
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.CS.finrank_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:11:01.603171+00:00
 -- url     : https://prove2.me/theorems/0b2fa837-b34d-58c1-b441-531c9f742693

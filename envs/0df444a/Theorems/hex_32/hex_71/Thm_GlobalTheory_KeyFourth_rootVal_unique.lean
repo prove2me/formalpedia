@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_71.Thm_GlobalTheory_KeyFourth_rootVal_unique
 -- name    : GlobalTheory.KeyFourth.rootVal_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:46:15.63033+00:00
 -- url     : https://prove2.me/theorems/32715808-2a5f-5dd4-bbc4-75b8fa666742

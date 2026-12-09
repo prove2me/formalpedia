@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.KappaOffDiagonal.kloostermanDiagonal_of_type
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-09T17:37:53.548642+00:00
+-- url     : https://prove2.me/submissions/59c05380-c19c-4adc-be7b-49c38296cc76
+
+import Mathlib
+import Definitions.hex_12.hex_a1.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_KloostermanDiagonalOfConditions
+import Definitions.hex_42.hex_c2.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_CovolumeSpans
+import Definitions.hex_d7.hex_d3.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_RelevantSetZeroGNotIdentity
+import Definitions.hex_f8.hex_de.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_IsIdentityOfEqualFlags
+import Definitions.hex_1b.hex_19.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_MainEqHolds
+import Definitions.hex_3a.hex_05.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedVolumeStatements_FullExistsTiedHolds
+import Definitions.hex_b1.hex_fb.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_KloostermanDiagonalOfType
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_02.hex_b0.Thm_Formalism_L2_SG_Closed_FoldOKC_outright
+import Theorems.hex_b1.hex_fb.Thm_Formalism_L2_SG_Closed_OOIntAllC_outright
+import Theorems.hex_63.hex_09.Thm_Formalism_L2_SG_KappaOffDiagonal_DelC_holds
+import Theorems.hex_1e.hex_ab.Thm_Formalism_L2_SG_KappaOffDiagonal_IrrVecC_holds
+import Theorems.hex_73.hex_45.Thm_Formalism_L2_SG_KappaOffDiagonal_JPosC_holds
+import Theorems.hex_d2.hex_eb.Thm_Formalism_L2_SG_KappaOffDiagonal_kloostermanDiagonal_of_typeCond
+import Theorems.hex_f9.hex_05.Thm_Formalism_L2_SG_Pf_normExpDegC_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.KappaOffDiagonal
+namespace Formalism.L2.SG.KappaOffDiagonal
+theorem _root_.solution (hTy : TypeC) : Formalism.L2.SG.RowsConc.KppDiagC :=
+  kloostermanDiagonal_of_typeCond Formalism.L2.SG.Closed.FoldOKC_outright Formalism.L2.SG.Closed.OOIntAllC_outright IrrVecC_holds JPosC_holds hTy
+    DelC_holds Formalism.L2.SG.Pf.normExpDegC_holds
+end Formalism.L2.SG.KappaOffDiagonal

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b1.Thm_GlobalTheory_KSExist_FrameLift_eig_iff
 -- name    : GlobalTheory.KSExist.FrameLift.eig_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:07:36.249469+00:00
 -- url     : https://prove2.me/theorems/bfb129f1-7f60-5121-b00c-a2fb01d4ce11

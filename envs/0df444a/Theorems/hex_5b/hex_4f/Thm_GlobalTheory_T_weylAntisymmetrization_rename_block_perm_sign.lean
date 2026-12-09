@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4f.Thm_GlobalTheory_T_weylAntisymmetrization_rename_block_perm_sign
 -- name    : GlobalTheory.T.weylAntisymmetrization_rename_block_perm_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:38:35.465051+00:00
 -- url     : https://prove2.me/theorems/5b4f53a2-7984-5d3c-9353-46678850942f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ea.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IO_term_out
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.term_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:05:00.822605+00:00
 -- url     : https://prove2.me/theorems/09ea475e-6eb3-5eb3-a3ff-794b74b855ed

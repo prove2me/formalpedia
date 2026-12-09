@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d6.Thm_GlobalTheory_SncComponents_exists_compList_effCartier
 -- name    : GlobalTheory.SncComponents.exists_compList_effCartier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:21:21.977889+00:00
 -- url     : https://prove2.me/theorems/add6055f-f8b9-5830-b056-9df2aa4a8ffe

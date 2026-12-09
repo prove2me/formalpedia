@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_ff.Def_RH1E6S12_D055_3
 -- name    : RH1E6S12_D055_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T10:05:52.162808+00:00
 -- url     : https://prove2.me/theorems/91ff83a8-54f3-4743-b9b6-8a06c41087b4
 -- title:

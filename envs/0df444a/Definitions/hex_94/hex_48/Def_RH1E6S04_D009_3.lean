@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_48.Def_RH1E6S04_D009_3
 -- name    : RH1E6S04_D009_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T08:41:28.990193+00:00
 -- url     : https://prove2.me/theorems/94482114-4180-4bd7-9159-0d6d7cd49934
 -- title:

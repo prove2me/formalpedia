@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_92.Thm_PositivityTheory_RgJS_NormExponentLemmas_unr
 -- name    : PositivityTheory.RgJS.NormExponentLemmas.unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:05:23.23321+00:00
 -- url     : https://prove2.me/theorems/5c92b44e-cf32-53b0-b9b3-fc33be5ad668

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_70.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IO_La_index_finite
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.La_index_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:06:13.584861+00:00
 -- url     : https://prove2.me/theorems/da707e25-a561-524c-b655-20d751c9e8fa

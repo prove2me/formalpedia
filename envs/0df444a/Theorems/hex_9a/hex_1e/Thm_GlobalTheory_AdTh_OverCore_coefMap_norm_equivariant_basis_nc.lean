@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_1e.Thm_GlobalTheory_AdTh_OverCore_coefMap_norm_equivariant_basis_nc
 -- name    : GlobalTheory.AdTh.OverCore.coefMap_norm_equivariant_basis_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:25:51.038366+00:00
 -- url     : https://prove2.me/theorems/9a1eefdf-5b1a-5578-a9a9-8ec2a5266128

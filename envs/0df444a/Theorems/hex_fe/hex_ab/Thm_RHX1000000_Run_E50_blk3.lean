@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_ab.Thm_RHX1000000_Run_E50_blk3
 -- name    : RHX1000000.Run.E50.blk3
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T05:42:08.611463+00:00
 -- url     : https://prove2.me/theorems/feab2424-af1a-4a3f-974c-1e81127b256e
 -- title:

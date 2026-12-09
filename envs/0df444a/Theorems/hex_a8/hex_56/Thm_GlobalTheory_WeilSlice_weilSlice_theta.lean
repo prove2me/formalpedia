@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_56.Thm_GlobalTheory_WeilSlice_weilSlice_theta
 -- name    : GlobalTheory.WeilSlice.weilSlice_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:33:42.04312+00:00
 -- url     : https://prove2.me/theorems/a856f9e4-1666-5599-a2b0-fc91a80d4835

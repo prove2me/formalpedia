@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_d6.Def_PrimorialCertData_16
 -- name    : PrimorialCertData_16
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:18:50.344898+00:00
 -- url     : https://prove2.me/theorems/15d6fe5e-74f7-45f3-8183-e242803aa454
 -- title:

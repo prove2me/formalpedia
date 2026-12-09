@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_78.Thm_PositivityTheory_Rg_Rs_Re_regInt_of_le
 -- name    : PositivityTheory.Rg.Rs.Re.regInt_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:47:38.59591+00:00
 -- url     : https://prove2.me/theorems/a778f62a-7028-5209-b246-b6b09c5b2401

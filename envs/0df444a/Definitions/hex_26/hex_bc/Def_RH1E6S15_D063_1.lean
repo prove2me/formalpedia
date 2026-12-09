@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_bc.Def_RH1E6S15_D063_1
 -- name    : RH1E6S15_D063_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T11:38:29.306783+00:00
 -- url     : https://prove2.me/theorems/26bc5eea-7d96-4316-9781-c2acfa146192
 -- title:

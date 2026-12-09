@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_29.Thm_RH1E6S05_part_068_1
 -- name    : RH1E6S05.part_068_1
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T15:58:28.784218+00:00
 -- url     : https://prove2.me/theorems/ca294f6b-713f-4b40-acec-62c623973cfa
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_2c.Thm_GlobalTheory_OneMapRef_ClassScalar_class_lattice_scalar_ofFive
 -- name    : GlobalTheory.OneMapRef.ClassScalar.class_lattice_scalar_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:38:46.670299+00:00
 -- url     : https://prove2.me/theorems/3f2c14c2-5f37-514d-a9de-34fcc5fa1d10

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_9c.Def_RH1E6S14_D015_3
 -- name    : RH1E6S14_D015_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T03:20:08.395149+00:00
 -- url     : https://prove2.me/theorems/bc9c828f-c820-4495-a85a-df97911adcf4
 -- title:

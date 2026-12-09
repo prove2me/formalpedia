@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4b.Thm_GlobalTheory_LinWSplit_pairM_comm
 -- name    : GlobalTheory.LinWSplit.pairM_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:38:15.405711+00:00
 -- url     : https://prove2.me/theorems/fd4b3ed6-0074-5f38-98c1-54d6b32c5810

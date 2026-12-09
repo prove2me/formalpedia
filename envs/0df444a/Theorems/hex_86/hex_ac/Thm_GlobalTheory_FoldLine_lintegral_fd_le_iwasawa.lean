@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ac.Thm_GlobalTheory_FoldLine_lintegral_fd_le_iwasawa
 -- name    : GlobalTheory.FoldLine.lintegral_fd_le_iwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:11:06.748121+00:00
 -- url     : https://prove2.me/theorems/86ac8ea7-1292-5176-a443-9bc99cd8b7db

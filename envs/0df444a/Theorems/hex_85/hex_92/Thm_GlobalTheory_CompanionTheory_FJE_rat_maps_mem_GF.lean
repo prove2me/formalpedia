@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_92.Thm_GlobalTheory_CompanionTheory_FJE_rat_maps_mem_GF
 -- name    : GlobalTheory.CompanionTheory.FJE.rat_maps_mem_GF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:01:54.201872+00:00
 -- url     : https://prove2.me/theorems/8592a536-bb84-5110-b850-b03fe7381fa5

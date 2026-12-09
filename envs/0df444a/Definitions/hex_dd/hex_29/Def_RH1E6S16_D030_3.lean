@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_29.Def_RH1E6S16_D030_3
 -- name    : RH1E6S16_D030_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T15:45:46.722327+00:00
 -- url     : https://prove2.me/theorems/dd299240-9657-47de-a025-82d3b6142765
 -- title:

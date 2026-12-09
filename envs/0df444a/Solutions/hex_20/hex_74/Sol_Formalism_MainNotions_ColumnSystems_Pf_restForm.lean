@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.ColumnSystems.Pf.restForm
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-09T17:38:01.587597+00:00
+-- url     : https://prove2.me/submissions/3d6ac280-4826-4c3b-a6ee-7ecc55fcbf4f
+
+import Definitions.hex_51.hex_ee.Def_Formalism_SharpRestriction_GrowthBounds_BinomialRatio
+import Definitions.hex_ad.hex_28.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_SegFormZeroRight
+import Definitions.hex_d0.hex_b9.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_TestFlat
+import Definitions.hex_5d.hex_19.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_Beyond44OfRestRawTail
+import Definitions.hex_e7.hex_13.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_PairedLiftAtOfIdentity
+import Definitions.hex_fe.hex_81.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_GTheta
+import Definitions.hex_15.hex_3e.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_OPlusAtOf
+import Definitions.hex_fe.hex_c3.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_KeyOne
+import Definitions.hex_40.hex_ba.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_KeyMinorDvd
+import Definitions.hex_18.hex_52.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_PsiRes0Ne
+import Definitions.hex_41.hex_9a.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_BFFinal
+import Definitions.hex_9c.hex_98.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity
+import Theorems.hex_76.hex_40.Thm_Formalism_MainNotions_ColumnSystems_Pf_restForm_of_oplus
+import Theorems.hex_7d.hex_53.Thm_Formalism_MainNotions_ColumnSystems_Pf_restOPlus
+import Theorems.hex_e2.hex_48.Thm_Formalism_MainNotions_G_GLWeightTheory_lemma_five_two_first_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.ColumnSystems Formalism.MainNotions.ColumnSystems.Pf
+open Formalism.MainNotions.G
+namespace Formalism.MainNotions.ColumnSystems.Pf
+theorem _root_.solution (D : Formalism.BasicNotions.D7) : RestForm :=
+  restForm_of_oplus (Formalism.MainNotions.G.GLWeightTheory.lemma_five_two_first_holds D) restOPlus
+end Formalism.MainNotions.ColumnSystems.Pf

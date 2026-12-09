@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_8c.Thm_GlobalTheory_VacDatum_vacDatum_exists
 -- name    : GlobalTheory.VacDatum.vacDatum_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:49:00.622711+00:00
 -- url     : https://prove2.me/theorems/c28c8ca5-0fc9-5c07-819a-273e6e33dd69

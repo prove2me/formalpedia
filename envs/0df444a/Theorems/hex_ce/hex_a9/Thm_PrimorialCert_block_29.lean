@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_a9.Thm_PrimorialCert_block_29
 -- name    : PrimorialCert.block_29
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:24:05.971822+00:00
 -- url     : https://prove2.me/theorems/cea9cd29-03cb-494e-8892-045f1341d72c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bc.Thm_Formalism_L2_Ker_unitV_congrB
 -- name    : Formalism.L2.Ker.unitV_congrB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:04:58.290693+00:00
 -- url     : https://prove2.me/theorems/64bc16d0-df8c-5cbf-b6e9-0f32ccc5aef9

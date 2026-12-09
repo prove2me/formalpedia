@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_8a.Def_PrimorialCertData_19
 -- name    : PrimorialCertData_19
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:18:57.190196+00:00
 -- url     : https://prove2.me/theorems/f08a2a90-0753-479b-9dde-f2d413a185b3
 -- title:

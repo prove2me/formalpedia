@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_74.Thm_PrimorialCert_block_54
 -- name    : PrimorialCert.block_54
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:24:54.729682+00:00
 -- url     : https://prove2.me/theorems/d674c4dd-335a-4dbf-9ff7-5b8b9b6fe5e2
 -- title:

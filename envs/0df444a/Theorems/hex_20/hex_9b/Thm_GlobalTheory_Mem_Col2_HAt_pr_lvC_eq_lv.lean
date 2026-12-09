@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_9b.Thm_GlobalTheory_Mem_Col2_HAt_pr_lvC_eq_lv
 -- name    : GlobalTheory.Mem.Col2.HAt.pr_lvC_eq_lv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:05:28.173111+00:00
 -- url     : https://prove2.me/theorems/209b1bf0-eec5-5e38-8497-50720891c6a8

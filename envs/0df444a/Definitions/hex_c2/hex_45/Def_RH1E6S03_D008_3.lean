@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_45.Def_RH1E6S03_D008_3
 -- name    : RH1E6S03_D008_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T05:32:03.487874+00:00
 -- url     : https://prove2.me/theorems/c245b7e0-75ac-4290-9737-8e8d997725b5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e4.Thm_GlobalTheory_CompanionTheory_Clozel_eigen_along_splitCentre
 -- name    : GlobalTheory.CompanionTheory.Clozel.eigen_along_splitCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:16:44.124091+00:00
 -- url     : https://prove2.me/theorems/92e4b457-de2e-51b7-9891-bed52a7a52bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_3c.Thm_GlobalTheory_ConjDeriv_conjCoord_coordVec
 -- name    : GlobalTheory.ConjDeriv.conjCoord_coordVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:32:39.505863+00:00
 -- url     : https://prove2.me/theorems/8c3c743a-7ed0-5b40-b1a2-73403c5dfe8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_0a.Thm_GlobalTheory_T_exists_thetaLift_linearMap_cuspFormMultiplicity
 -- name    : GlobalTheory.T.exists_thetaLift_linearMap_cuspFormMultiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:13:24.152437+00:00
 -- url     : https://prove2.me/theorems/1b0a4bc3-fdd9-5f6b-9fce-f9eb65cb9780

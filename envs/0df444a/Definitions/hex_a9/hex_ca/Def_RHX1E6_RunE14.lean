@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_ca.Def_RHX1E6_RunE14
 -- name    : RHX1E6_RunE14
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T01:46:45.480983+00:00
 -- url     : https://prove2.me/theorems/a9ca170c-a9ac-4a05-854e-1ab938cda4c6
 -- title:

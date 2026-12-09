@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_11.Thm_GlobalTheory_CompanionTheory_ShearGrowth_exists_shear_bound
 -- name    : GlobalTheory.CompanionTheory.ShearGrowth.exists_shear_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:39:41.629703+00:00
 -- url     : https://prove2.me/theorems/de11292f-7c2b-5c6f-b08e-b8e96ed730fc

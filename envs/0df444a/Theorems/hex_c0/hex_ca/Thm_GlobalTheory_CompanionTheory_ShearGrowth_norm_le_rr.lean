@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ca.Thm_GlobalTheory_CompanionTheory_ShearGrowth_norm_le_rr
 -- name    : GlobalTheory.CompanionTheory.ShearGrowth.norm_le_rr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:40:03.508504+00:00
 -- url     : https://prove2.me/theorems/c0cafcfa-e5c2-56e8-ae53-4603209d7d14

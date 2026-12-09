@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f8.Thm_GlobalTheory_UnipKill_hypRot_smul_mem
 -- name    : GlobalTheory.UnipKill.hypRot_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:42:10.340306+00:00
 -- url     : https://prove2.me/theorems/6df86a44-df6d-5ef7-9e58-7d7a8f963bd2

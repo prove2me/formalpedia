@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_d9.Def_RH1E6S04_D050_3
 -- name    : RH1E6S04_D050_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T10:15:53.29343+00:00
 -- url     : https://prove2.me/theorems/35d97a10-7f7b-4aa7-ac33-3025c51d064a
 -- title:

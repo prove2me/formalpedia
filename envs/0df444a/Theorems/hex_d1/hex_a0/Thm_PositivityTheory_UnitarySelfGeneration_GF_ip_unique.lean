@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a0.Thm_PositivityTheory_UnitarySelfGeneration_GF_ip_unique
 -- name    : PositivityTheory.UnitarySelfGeneration.GF.ip_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:47:48.568256+00:00
 -- url     : https://prove2.me/theorems/d1a0e222-e362-5347-9abe-799f52480f25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_fb.Thm_GlobalTheory_Mean4O_ReadsProj_HalfWeight_zp
 -- name    : GlobalTheory.Mean4O.ReadsProj.HalfWeight.zp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:17:06.057626+00:00
 -- url     : https://prove2.me/theorems/69fb9ce1-10af-510c-8163-0f0f91b4d872

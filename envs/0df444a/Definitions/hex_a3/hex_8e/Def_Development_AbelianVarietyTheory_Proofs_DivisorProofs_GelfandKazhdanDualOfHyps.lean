@@ -1,0 +1,39 @@
+-- Prove2me | Definitions.hex_a3.hex_8e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GelfandKazhdanDualOfHyps
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_GelfandKazhdanDualOfHyps
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-09T18:47:14.980722+00:00
+-- url     : https://prove2.me/theorems/a38e5ddc-d711-5a3a-ae17-7712e5401416
+-- title:
+--   Gelfand Kazhdan Dual Of Hyps
+-- statement:
+--   Definitions and structural lemmas for Gelfand Kazhdan Dual Of Hyps, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GelfandKazhdanDualOfHyps.lean
+
+import Mathlib
+import Definitions.hex_d8.hex_d9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__GelfandKazhdanDual_95b1c2ca7179b087
+import Definitions.hex_ca.hex_df.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StrongMultiplicityOne_59bf7b91776426f4
+import Definitions.hex_6b.hex_3a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspDiscreteDecompositionGL_cc6f76c3b871ab14
+import Definitions.hex_a3.hex_4c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsSpanFormsNeBot_6dc011777b75f87a
+import Definitions.hex_57.hex_1e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsNormalisedOfIsDiscrete_4716b443fa233e01
+import Definitions.hex_29.hex_37.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57
+import Definitions.hex_e7.hex_c5.Def_Development_AbelianVarietyTheory_Definitions_Divisors_LineOppositeParabolicUnitaryLeviSectionEq
+import Definitions.hex_ac.hex_ce.Def_Development_AbelianVarietyTheory_Definitions_Foundations_IsSatVecUOfIsSphericalU
+import Definitions.hex_c3.hex_f9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__NotPairedId_4a8da4550ff712ff
+import Definitions.hex_e3.hex_83.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleModuleDetDiagUnitsPosIdele
+import Definitions.hex_9b.hex_92.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTwistCuspidalTrivialOnSplitCentreStatement
+import Definitions.hex_12.hex_40.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspRepPairedWithItselfStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.L2.Host GlobalTheory.CuspRep GlobalTheory.ContraPair
+namespace GlobalTheory.GelfandKazhdanTop
+end GlobalTheory.GelfandKazhdanTop
+
+

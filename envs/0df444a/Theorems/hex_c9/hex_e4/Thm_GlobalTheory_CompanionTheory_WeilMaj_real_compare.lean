@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e4.Thm_GlobalTheory_CompanionTheory_WeilMaj_real_compare
 -- name    : GlobalTheory.CompanionTheory.WeilMaj.real_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:26:27.608477+00:00
 -- url     : https://prove2.me/theorems/c9e47f60-44e5-57d5-8bfd-653ce0e2dbe0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7f.Thm_GlobalTheory_PlaceThetaVal_isThetaFunO_placeModel_apply
 -- name    : GlobalTheory.PlaceThetaVal.isThetaFunO_placeModel_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:31:24.376014+00:00
 -- url     : https://prove2.me/theorems/fa7f3106-95ca-53e1-8c0c-55c699d0a0a8

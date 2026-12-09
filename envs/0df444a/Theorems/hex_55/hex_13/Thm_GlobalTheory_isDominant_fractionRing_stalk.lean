@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_13.Thm_GlobalTheory_isDominant_fractionRing_stalk
 -- name    : GlobalTheory.isDominant_fractionRing_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:19:32.162484+00:00
 -- url     : https://prove2.me/theorems/551383ed-7670-57ca-8589-d9648a9ecfac

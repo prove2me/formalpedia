@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_91.Thm_Formalism_L2_Col_twZrExt_inX
 -- name    : Formalism.L2.Col.twZrExt_inX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:05:54.513949+00:00
 -- url     : https://prove2.me/theorems/5b9138ba-53bb-5885-b9e1-21dec699d2d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d4.Thm_GlobalTheory_ChernReg_rho_eq
 -- name    : GlobalTheory.ChernReg.rho_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:15:22.948521+00:00
 -- url     : https://prove2.me/theorems/86d4f547-f042-5939-80ae-2a1a72fd3267

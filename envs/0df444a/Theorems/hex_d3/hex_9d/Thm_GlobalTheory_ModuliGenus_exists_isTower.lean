@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_9d.Thm_GlobalTheory_ModuliGenus_exists_isTower
 -- name    : GlobalTheory.ModuliGenus.exists_isTower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:07:45.420321+00:00
 -- url     : https://prove2.me/theorems/d39de12b-9f33-56cd-9ddd-617c1b5c1c28

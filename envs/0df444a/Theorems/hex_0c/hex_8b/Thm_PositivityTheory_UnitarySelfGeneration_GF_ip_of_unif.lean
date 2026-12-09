@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_8b.Thm_PositivityTheory_UnitarySelfGeneration_GF_ip_of_unif
 -- name    : PositivityTheory.UnitarySelfGeneration.GF.ip_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:43:00.653592+00:00
 -- url     : https://prove2.me/theorems/0c8b8111-099b-5a25-880c-b580ff9744df

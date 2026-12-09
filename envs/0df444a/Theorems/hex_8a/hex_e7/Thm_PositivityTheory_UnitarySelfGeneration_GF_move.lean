@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e7.Thm_PositivityTheory_UnitarySelfGeneration_GF_move
 -- name    : PositivityTheory.UnitarySelfGeneration.GF.move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:11:32.484625+00:00
 -- url     : https://prove2.me/theorems/8ae7d93a-b1f5-5914-8644-b7af0eabcbdc

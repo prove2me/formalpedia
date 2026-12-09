@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TaoFivePrimes.rh_verified_block_1e4_1e5
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-19T02:08:26.198031+00:00
 -- url     : https://prove2.me/submissions/52ee9862-c8d1-42bc-a32e-0884df30ce51
 

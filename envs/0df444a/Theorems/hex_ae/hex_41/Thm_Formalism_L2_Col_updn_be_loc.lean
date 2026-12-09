@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_41.Thm_Formalism_L2_Col_updn_be_loc
 -- name    : Formalism.L2.Col.updn_be_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:45:35.028996+00:00
 -- url     : https://prove2.me/theorems/ae41add2-a699-51da-b868-685681f00c7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_53.Thm_GlobalTheory_AdelicSplit_rightInv_restr
 -- name    : GlobalTheory.AdelicSplit.rightInv_restr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:22:04.592879+00:00
 -- url     : https://prove2.me/theorems/ea53eb83-25a4-5094-b09a-dbe0c598fa26

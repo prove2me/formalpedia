@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_15.Thm_GlobalTheory_ConjPeriodChart_conj_comp_inj
 -- name    : GlobalTheory.ConjPeriodChart.conj_comp_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:30:01.355221+00:00
 -- url     : https://prove2.me/theorems/0b154c90-8260-5ef2-8157-6c1fa00c09bf

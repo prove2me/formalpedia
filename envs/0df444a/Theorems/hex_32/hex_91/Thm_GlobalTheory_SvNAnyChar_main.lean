@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_91.Thm_GlobalTheory_SvNAnyChar_main
 -- name    : GlobalTheory.SvNAnyChar.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:48:26.489568+00:00
 -- url     : https://prove2.me/theorems/32915716-7130-5f3e-a650-5a1631e18205

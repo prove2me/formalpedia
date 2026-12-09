@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_48.Def_RH1E6S16_D044_0
 -- name    : RH1E6S16_D044_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T16:37:20.248125+00:00
 -- url     : https://prove2.me/theorems/5648f951-b45a-4ddd-84e1-7469aabf5dec
 -- title:

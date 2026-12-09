@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX.edgeRest_of
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T22:51:27.127683+00:00
 -- url     : https://prove2.me/submissions/58705bdc-23ad-423e-85d9-2334fa8ada5e
 

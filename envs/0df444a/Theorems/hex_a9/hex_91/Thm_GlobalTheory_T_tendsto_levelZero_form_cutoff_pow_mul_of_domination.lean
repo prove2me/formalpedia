@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_91.Thm_GlobalTheory_T_tendsto_levelZero_form_cutoff_pow_mul_of_domination
 -- name    : GlobalTheory.T.tendsto_levelZero_form_cutoff_pow_mul_of_domination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:10:54.029407+00:00
 -- url     : https://prove2.me/theorems/a9913b96-8e47-5b7e-abdd-5700d0772d82

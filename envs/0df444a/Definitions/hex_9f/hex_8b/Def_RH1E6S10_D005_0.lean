@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_8b.Def_RH1E6S10_D005_0
 -- name    : RH1E6S10_D005_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T17:21:05.794394+00:00
 -- url     : https://prove2.me/theorems/9f8b64f1-30d0-4212-b655-af046f2d58c7
 -- title:

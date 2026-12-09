@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_99.Thm_Formalism_L2_Ker_intAt_zeroB
 -- name    : Formalism.L2.Ker.intAt_zeroB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:06:44.60151+00:00
 -- url     : https://prove2.me/theorems/479921ce-9234-5353-9e7e-84d22404224e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_14.Thm_GlobalTheory_T_thetaFunction_determined_by_mixedCoordinates
 -- name    : GlobalTheory.T.thetaFunction_determined_by_mixedCoordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:23:28.680575+00:00
 -- url     : https://prove2.me/theorems/6214c57e-076b-5a48-9418-d8a04fcc647e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_03.Def_PrimorialCertData_34
 -- name    : PrimorialCertData_34
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:26.859542+00:00
 -- url     : https://prove2.me/theorems/19034817-32c8-4f9e-a7d5-bdbd248c2c46
 -- title:

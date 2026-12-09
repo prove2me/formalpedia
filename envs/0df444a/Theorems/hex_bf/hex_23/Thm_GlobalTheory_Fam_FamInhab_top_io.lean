@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_23.Thm_GlobalTheory_Fam_FamInhab_top_io
 -- name    : GlobalTheory.Fam.FamInhab.top_io
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:41:18.095026+00:00
 -- url     : https://prove2.me/theorems/bf23ed91-c1de-5e08-9537-25f649db2478

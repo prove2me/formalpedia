@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_37.Thm_RamanujanPetersson_CurveCoh_curve_les_and_frob_equivariant
 -- name    : RamanujanPetersson.CurveCoh.curve_les_and_frob_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @Nickrobbins95
 -- created : 2026-12-09T16:40:59.071256+00:00
 -- url     : https://prove2.me/theorems/ba37891b-0a32-5c1c-8c5a-017c1340a61b

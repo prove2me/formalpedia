@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_aa.Def_RH1E6S17_D056_3
 -- name    : RH1E6S17_D056_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T22:45:23.699296+00:00
 -- url     : https://prove2.me/theorems/90aa0069-2ba6-4603-b909-3406f9b65e69
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_e5.Thm_Formalism_L2_Col_mhl_intAt_iff_of_prV
 -- name    : Formalism.L2.Col.mhl_intAt_iff_of_prV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:06:11.366159+00:00
 -- url     : https://prove2.me/theorems/b2e5c756-eebf-5821-bc29-97313ca721a1

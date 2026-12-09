@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_48.Thm_P2M_GlobalTheory_AdTh_MovedDatum_moved_datum_ofFive__bbc9204f7d17
 -- name    : P2M_GlobalTheory_AdTh_MovedDatum_moved_datum_ofFive__bbc9204f7d17
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:42:52.334465+00:00
 -- url     : https://prove2.me/theorems/7e48a949-ef18-5952-b681-f70c86f4c285

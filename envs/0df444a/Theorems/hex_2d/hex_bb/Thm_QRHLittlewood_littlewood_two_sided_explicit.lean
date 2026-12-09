@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_bb.Thm_QRHLittlewood_littlewood_two_sided_explicit
 -- name    : QRHLittlewood.littlewood_two_sided_explicit
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:35:29.293823+00:00
 -- url     : https://prove2.me/theorems/2dbb992a-be63-4d58-a323-7a935d48a1ae
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c8.Thm_GlobalTheory_FinPl_mulVec_sec
 -- name    : GlobalTheory.FinPl.mulVec_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:35:59.545854+00:00
 -- url     : https://prove2.me/theorems/36c893b8-975c-5ec7-8ec4-6e3bd29e2dd6

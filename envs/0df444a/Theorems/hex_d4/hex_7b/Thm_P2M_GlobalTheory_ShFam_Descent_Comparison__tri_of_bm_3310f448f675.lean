@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_7b.Thm_P2M_GlobalTheory_ShFam_Descent_Comparison__tri_of_bm_3310f448f675
 -- name    : P2M_GlobalTheory_ShFam_Descent_Comparison__tri_of_bm_3310f448f675
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:46:03.219681+00:00
 -- url     : https://prove2.me/theorems/d47b20f2-a793-59b9-854a-3b0563523cb4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_14.Thm_GlobalTheory_ThetaConst_exists_gen_val_ne_zero
 -- name    : GlobalTheory.ThetaConst.exists_gen_val_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:19:16.654483+00:00
 -- url     : https://prove2.me/theorems/f1147b72-de18-56f8-8d7b-5ab20c628e41

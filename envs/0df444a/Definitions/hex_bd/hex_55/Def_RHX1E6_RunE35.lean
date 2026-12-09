@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_55.Def_RHX1E6_RunE35
 -- name    : RHX1E6_RunE35
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T03:56:40.2768+00:00
 -- url     : https://prove2.me/theorems/bd559b4e-6add-4051-8a02-dd8840985b45
 -- title:

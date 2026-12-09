@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_48.Thm_GlobalTheory_SplitTransportPair_exists_SB_zero
 -- name    : GlobalTheory.SplitTransportPair.exists_SB_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:12:33.013626+00:00
 -- url     : https://prove2.me/theorems/d0485c73-72b2-5dc0-8f56-7ea4023015e6

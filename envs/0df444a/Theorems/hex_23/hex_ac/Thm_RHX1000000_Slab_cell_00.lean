@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_ac.Thm_RHX1000000_Slab_cell_00
 -- name    : RHX1000000.Slab.cell_00
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T08:15:34.719498+00:00
 -- url     : https://prove2.me/theorems/23acb780-7651-4cac-826f-15d0e3a70260
 -- title:

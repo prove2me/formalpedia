@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_78.Thm_DynBrooks_lower_sparse_bank_program
 -- name    : DynBrooks.lower_sparse_bank_program
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T13:43:45.024178+00:00
 -- url     : https://prove2.me/theorems/91780f44-efbe-58cc-84c7-5610f8eb14ca

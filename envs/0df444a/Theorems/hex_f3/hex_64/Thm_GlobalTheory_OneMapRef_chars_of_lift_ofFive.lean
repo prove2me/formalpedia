@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_64.Thm_GlobalTheory_OneMapRef_chars_of_lift_ofFive
 -- name    : GlobalTheory.OneMapRef.chars_of_lift_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:13:39.054084+00:00
 -- url     : https://prove2.me/theorems/f36419a6-cffb-53fb-9380-779d54f31573

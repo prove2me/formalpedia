@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f6.Thm_Formalism_L2_Col_twFin_bdd
 -- name    : Formalism.L2.Col.twFin_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:44:06.130568+00:00
 -- url     : https://prove2.me/theorems/3ff68302-5d39-5507-b134-a946b4a2c06f

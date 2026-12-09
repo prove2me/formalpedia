@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_35.Thm_PositivityTheory_Rg_Sw_Glob_DerOneCH_comp_oneP
 -- name    : PositivityTheory.Rg.Sw.Glob.DerOneCH.comp_oneP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:39:03.691132+00:00
 -- url     : https://prove2.me/theorems/1035b20c-0e9f-5bbd-87e4-758ea0884ac2

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_f2.Thm_HlawkaSchatten_DiagonalCutoff32_scalar_window32
 -- name    : HlawkaSchatten.DiagonalCutoff32.scalar_window32
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:19:55.627602+00:00
 -- url     : https://prove2.me/theorems/9bf2147a-5bfb-4608-98df-4ae448f55641
 -- title:

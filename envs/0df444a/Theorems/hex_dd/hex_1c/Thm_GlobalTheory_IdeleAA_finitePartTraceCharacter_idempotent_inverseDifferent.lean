@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_1c.Thm_GlobalTheory_IdeleAA_finitePartTraceCharacter_idempotent_inverseDifferent
 -- name    : GlobalTheory.IdeleAA.finitePartTraceCharacter_idempotent_inverseDifferent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:05:02.458308+00:00
 -- url     : https://prove2.me/theorems/dd1c49f5-e68b-55bb-a7a6-a5b749de5bdc

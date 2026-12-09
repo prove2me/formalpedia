@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_06.Thm_ScatCaps_LinearSets_proposition_2_7
 -- name    : ScatCaps.LinearSets.proposition_2_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T21:08:50.19898+00:00
 -- url     : https://prove2.me/theorems/db067fd3-e88d-4946-9b1b-b97ed8072daf

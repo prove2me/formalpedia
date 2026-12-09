@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_49.Def_RH1E6S17_D044_2
 -- name    : RH1E6S17_D044_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T22:04:40.588615+00:00
 -- url     : https://prove2.me/theorems/fe49b31e-17e4-4760-ac84-67a0c0ad7f51
 -- title:

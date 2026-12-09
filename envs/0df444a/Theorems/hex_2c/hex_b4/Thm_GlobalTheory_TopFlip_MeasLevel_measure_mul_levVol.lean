@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b4.Thm_GlobalTheory_TopFlip_MeasLevel_measure_mul_levVol
 -- name    : GlobalTheory.TopFlip.MeasLevel.measure_mul_levVol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:48:09.185598+00:00
 -- url     : https://prove2.me/theorems/2cb46c44-a749-547f-885b-e73b892ca746

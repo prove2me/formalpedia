@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_45.Thm_GlobalTheory_QTw_Inh_chT_finite
 -- name    : GlobalTheory.QTw.Inh.chT_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:37:36.430866+00:00
 -- url     : https://prove2.me/theorems/6f451c5a-59bc-5b65-bbc4-1d43a1f5d58c

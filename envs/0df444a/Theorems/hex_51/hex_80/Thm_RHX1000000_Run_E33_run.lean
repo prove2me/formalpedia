@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_80.Thm_RHX1000000_Run_E33_run
 -- name    : RHX1000000.Run.E33.run
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T03:56:36.092922+00:00
 -- url     : https://prove2.me/theorems/51800521-ac05-45f3-b2c0-ecbb52fcfbcb
 -- title:

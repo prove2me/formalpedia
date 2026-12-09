@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_49.Def_RH1E6S15_D043_0
 -- name    : RH1E6S15_D043_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T10:20:58.893879+00:00
 -- url     : https://prove2.me/theorems/5649701f-78ac-4035-9c77-aa8630a40e53
 -- title:

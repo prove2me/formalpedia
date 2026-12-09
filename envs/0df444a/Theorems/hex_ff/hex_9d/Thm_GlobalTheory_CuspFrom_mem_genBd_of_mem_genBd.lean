@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_9d.Thm_GlobalTheory_CuspFrom_mem_genBd_of_mem_genBd
 -- name    : GlobalTheory.CuspFrom.mem_genBd_of_mem_genBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:41:45.193288+00:00
 -- url     : https://prove2.me/theorems/ff9dd744-84e5-56e8-8fb7-998d51bf516f

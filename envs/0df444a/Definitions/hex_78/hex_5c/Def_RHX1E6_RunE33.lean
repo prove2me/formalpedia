@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_5c.Def_RHX1E6_RunE33
 -- name    : RHX1E6_RunE33
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T03:34:10.915074+00:00
 -- url     : https://prove2.me/theorems/785c5971-5c5d-49a1-9302-f859297cfc0b
 -- title:

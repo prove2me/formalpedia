@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_53.Def_RH1E6S10_D044_2
 -- name    : RH1E6S10_D044_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T00:52:41.277571+00:00
 -- url     : https://prove2.me/theorems/5e535d7e-6c08-49cb-af98-b7833f8c0386
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_06.Thm_GlobalTheory_T_exists_right_haar_measure
 -- name    : GlobalTheory.T.exists_right_haar_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:07:52.645604+00:00
 -- url     : https://prove2.me/theorems/eb067e2b-171d-574c-8edc-dd2f8b893775

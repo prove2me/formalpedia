@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c2.Thm_GlobalTheory_JSW_MirPatch_exists_eq_on_mirS_of_slices
 -- name    : GlobalTheory.JSW.MirPatch.exists_eq_on_mirS_of_slices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:06:49.670481+00:00
 -- url     : https://prove2.me/theorems/36c246e5-5ca9-5d46-ba4d-e0dab7b87e62

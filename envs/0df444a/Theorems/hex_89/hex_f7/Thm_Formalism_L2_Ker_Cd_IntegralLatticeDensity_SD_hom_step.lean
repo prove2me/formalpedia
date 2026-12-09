@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f7.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SD_hom_step
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SD.hom_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:21:35.146592+00:00
 -- url     : https://prove2.me/theorems/89f71d8f-bf09-539d-b13e-4aaf7dd046f6

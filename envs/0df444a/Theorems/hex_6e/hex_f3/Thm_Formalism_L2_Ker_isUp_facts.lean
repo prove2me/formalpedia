@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f3.Thm_Formalism_L2_Ker_isUp_facts
 -- name    : Formalism.L2.Ker.isUp_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:08:03.492022+00:00
 -- url     : https://prove2.me/theorems/6ef3cdfe-1d39-53d5-a8ce-e5430706b7ea

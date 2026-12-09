@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_05.Thm_HlawkaSchatten_DiagonalCutoff32_contract32
 -- name    : HlawkaSchatten.DiagonalCutoff32.contract32
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:19:50.127321+00:00
 -- url     : https://prove2.me/theorems/4e05427b-74d9-4e61-8d14-a52384a5ca10
 -- title:

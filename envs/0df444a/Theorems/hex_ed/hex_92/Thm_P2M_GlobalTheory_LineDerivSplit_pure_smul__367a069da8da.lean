@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_92.Thm_P2M_GlobalTheory_LineDerivSplit_pure_smul__367a069da8da
 -- name    : P2M_GlobalTheory_LineDerivSplit_pure_smul__367a069da8da
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:09:24.709397+00:00
 -- url     : https://prove2.me/theorems/ed92a2e7-9543-5889-94a1-61af4c44497f

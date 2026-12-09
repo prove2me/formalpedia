@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ad.Thm_Formalism_L2_Col_twPsiQ_eq
 -- name    : Formalism.L2.Col.twPsiQ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:00:35.987122+00:00
 -- url     : https://prove2.me/theorems/bdaddc52-24d1-5f2d-9d70-ba5838422c32

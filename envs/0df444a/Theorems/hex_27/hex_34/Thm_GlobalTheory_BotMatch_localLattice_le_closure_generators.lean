@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_34.Thm_GlobalTheory_BotMatch_localLattice_le_closure_generators
 -- name    : GlobalTheory.BotMatch.localLattice_le_closure_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:03:11.257421+00:00
 -- url     : https://prove2.me/theorems/27342c7d-d60e-5031-a921-a1801d2c1d86

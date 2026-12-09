@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_31.Thm_GlobalTheory_TypeFrameCover_typeFrame_cover
 -- name    : GlobalTheory.TypeFrameCover.typeFrame_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:14:52.144786+00:00
 -- url     : https://prove2.me/theorems/0a31350a-c623-52fd-ae83-12ca6853ce15

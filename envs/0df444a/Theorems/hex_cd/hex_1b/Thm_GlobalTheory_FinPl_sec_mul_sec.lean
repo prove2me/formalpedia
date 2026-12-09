@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_1b.Thm_GlobalTheory_FinPl_sec_mul_sec
 -- name    : GlobalTheory.FinPl.sec_mul_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:36:13.867471+00:00
 -- url     : https://prove2.me/theorems/cd1b4d99-9090-532f-bdb2-d24f73c4703d

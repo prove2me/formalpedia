@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_36.Thm_GlobalTheory_LinWSplit_locCo_surj
 -- name    : GlobalTheory.LinWSplit.locCo_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:11:52.89296+00:00
 -- url     : https://prove2.me/theorems/8036f57e-0e0c-52aa-8dae-5a802b9c5e41

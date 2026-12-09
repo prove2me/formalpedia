@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_cd.Thm_GlobalTheory_Unf_FlatForm_enorm_flatFun_le
 -- name    : GlobalTheory.Unf.FlatForm.enorm_flatFun_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:14:21.735344+00:00
 -- url     : https://prove2.me/theorems/e5cdb845-72b3-5ab1-a0e2-9d795fe9c171

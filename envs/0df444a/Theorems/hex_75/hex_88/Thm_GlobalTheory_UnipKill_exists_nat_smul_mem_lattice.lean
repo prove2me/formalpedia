@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_88.Thm_GlobalTheory_UnipKill_exists_nat_smul_mem_lattice
 -- name    : GlobalTheory.UnipKill.exists_nat_smul_mem_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:45:01.698577+00:00
 -- url     : https://prove2.me/theorems/7588e88b-26eb-530e-8411-f2a25cad8972

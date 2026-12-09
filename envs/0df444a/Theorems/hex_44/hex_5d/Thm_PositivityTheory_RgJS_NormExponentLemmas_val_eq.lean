@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_5d.Thm_PositivityTheory_RgJS_NormExponentLemmas_val_eq
 -- name    : PositivityTheory.RgJS.NormExponentLemmas.val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:44:33.662115+00:00
 -- url     : https://prove2.me/theorems/445d4b8d-b525-5714-9697-c7169d5362bd

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_ce.Thm_QRHLittlewood_completedLFunction_bounded_strip
 -- name    : QRHLittlewood.completedLFunction_bounded_strip
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T15:43:54.741125+00:00
 -- url     : https://prove2.me/theorems/b6ce161f-d51b-4289-9fe3-d7cc1cbb005c
 -- title:

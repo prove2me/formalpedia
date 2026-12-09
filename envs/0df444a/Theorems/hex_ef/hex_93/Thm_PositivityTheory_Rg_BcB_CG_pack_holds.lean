@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_93.Thm_PositivityTheory_Rg_BcB_CG_pack_holds
 -- name    : PositivityTheory.Rg.BcB.CG.pack_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:50:26.076703+00:00
 -- url     : https://prove2.me/theorems/ef93317f-745c-5716-a33e-3d333d87f018

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a6.Thm_GlobalTheory_Spread_cst_fromSpecStalk
 -- name    : GlobalTheory.Spread.cst_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:51:39.74428+00:00
 -- url     : https://prove2.me/theorems/0aa63553-b160-5a64-8c8e-22aab68ce235

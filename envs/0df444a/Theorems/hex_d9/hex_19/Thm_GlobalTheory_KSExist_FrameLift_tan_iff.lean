@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_19.Thm_GlobalTheory_KSExist_FrameLift_tan_iff
 -- name    : GlobalTheory.KSExist.FrameLift.tan_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:12:31.205687+00:00
 -- url     : https://prove2.me/theorems/d919d23d-eb4b-5558-b8af-8a889aff074b

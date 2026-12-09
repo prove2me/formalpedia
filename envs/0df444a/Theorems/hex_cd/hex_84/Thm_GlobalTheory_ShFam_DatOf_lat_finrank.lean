@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_84.Thm_GlobalTheory_ShFam_DatOf_lat_finrank
 -- name    : GlobalTheory.ShFam.DatOf.lat_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:08:36.154147+00:00
 -- url     : https://prove2.me/theorems/cd84c8e9-59c4-52d1-b11c-e2a779da3aa5

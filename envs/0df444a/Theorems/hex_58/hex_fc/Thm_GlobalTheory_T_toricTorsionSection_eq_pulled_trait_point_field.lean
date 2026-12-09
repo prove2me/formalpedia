@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_fc.Thm_GlobalTheory_T_toricTorsionSection_eq_pulled_trait_point_field
 -- name    : GlobalTheory.T.toricTorsionSection_eq_pulled_trait_point_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:00:03.961769+00:00
 -- url     : https://prove2.me/theorems/58fc4442-3b89-5172-808d-b7c541f8d57a

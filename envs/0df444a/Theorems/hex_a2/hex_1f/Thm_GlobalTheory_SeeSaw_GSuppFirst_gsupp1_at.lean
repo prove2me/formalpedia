@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1f.Thm_GlobalTheory_SeeSaw_GSuppFirst_gsupp1_at
 -- name    : GlobalTheory.SeeSaw.GSuppFirst.gsupp1_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:09:29.869918+00:00
 -- url     : https://prove2.me/theorems/a21ff74d-ee3e-5eb9-8507-65879622213b

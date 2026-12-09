@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_df.Thm_GlobalTheory_TensorScalarOne_suppAt_emb
 -- name    : GlobalTheory.TensorScalarOne.suppAt_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:05:53.145071+00:00
 -- url     : https://prove2.me/theorems/badff9d0-5060-56ce-b2c6-aea8338d7be3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f2.Thm_GlobalTheory_HypPair_actC_apply
 -- name    : GlobalTheory.HypPair.actC_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:08:53.138491+00:00
 -- url     : https://prove2.me/theorems/27f233cf-1122-57bb-a883-041946a78c6e

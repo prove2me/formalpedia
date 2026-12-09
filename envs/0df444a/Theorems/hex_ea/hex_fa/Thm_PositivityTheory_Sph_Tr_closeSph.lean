@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_fa.Thm_PositivityTheory_Sph_Tr_closeSph
 -- name    : PositivityTheory.Sph.Tr.closeSph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:24:59.529894+00:00
 -- url     : https://prove2.me/theorems/eafa4733-5e5f-571d-8b48-821a754e89ac

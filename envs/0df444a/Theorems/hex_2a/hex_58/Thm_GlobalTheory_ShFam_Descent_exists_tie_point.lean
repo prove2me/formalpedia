@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_58.Thm_GlobalTheory_ShFam_Descent_exists_tie_point
 -- name    : GlobalTheory.ShFam.Descent.exists_tie_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:49:12.864309+00:00
 -- url     : https://prove2.me/theorems/2a585bb0-1acd-543f-8b71-f87675af6714

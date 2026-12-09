@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ec.Thm_DiscreteGroups_T1_G_Top_ae
 -- name    : DiscreteGroups.T1.G.Top_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:09:18.808781+00:00
 -- url     : https://prove2.me/theorems/27ec1d42-817c-5a36-9da8-ee13569501e0

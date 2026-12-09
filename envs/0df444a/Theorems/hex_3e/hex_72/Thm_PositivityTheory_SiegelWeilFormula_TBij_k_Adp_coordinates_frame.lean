@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_72.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_coordinates_frame
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.coordinates_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:11:50.471707+00:00
 -- url     : https://prove2.me/theorems/3e727746-443b-54fc-b84e-60e8334fe5ea

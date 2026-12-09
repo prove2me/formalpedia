@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a7.Thm_GlobalTheory_T_thetaFunction_levelType_mem_span_translates
 -- name    : GlobalTheory.T.thetaFunction_levelType_mem_span_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:30:12.814376+00:00
 -- url     : https://prove2.me/theorems/6da74d7d-0f63-52a4-8718-d9f3528e0fff

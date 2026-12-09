@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_22.Thm_DynBrooks_build_changing_bank_writes
 -- name    : DynBrooks.build_changing_bank_writes
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T16:36:40.174969+00:00
 -- url     : https://prove2.me/theorems/3b22805b-80fb-511b-bfbd-d96f949181fd

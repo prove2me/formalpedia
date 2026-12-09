@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_97.Thm_GlobalTheory_ZeroOrInv_comp_part
 -- name    : GlobalTheory.ZeroOrInv.comp_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:07:03.097781+00:00
 -- url     : https://prove2.me/theorems/5597dd84-5af5-5778-908f-55b2bddbc5d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_8b.Thm_GlobalTheory_T_hasDerivAt_heisenberg_thetaSeries
 -- name    : GlobalTheory.T.hasDerivAt_heisenberg_thetaSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:26:11.819846+00:00
 -- url     : https://prove2.me/theorems/928b07f8-1e1a-5f56-bb49-1209df2fac6b

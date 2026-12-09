@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_15.hex_56.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EisensteinConstantTermSetting
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_EisensteinConstantTermSetting
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-09T17:53:34.40445+00:00
+-- url     : https://prove2.me/theorems/15568eaa-93a9-5a3e-8198-e8da1f9ba38f
+-- title:
+--   Eisenstein Constant Term Setting
+-- statement:
+--   Definitions and structural lemmas for Eisenstein Constant Term Setting, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EisensteinConstantTermSetting.lean
+
+import Mathlib
+import Definitions.hex_52.hex_3c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian
+import Definitions.hex_03.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone
+import Definitions.hex_e6.hex_08.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EisAtMinusRho
+import Definitions.hex_12.hex_af.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoreConcl
+import Definitions.hex_c9.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTransv
+import Definitions.hex_99.hex_33.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTransversalForIsotropicColumnStatement
+import Definitions.hex_b4.hex_fa.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipotentInvariantFunctionExpansionStatement
+import Definitions.hex_25.hex_d1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EisensteinConstantTermRationalUnipotentStatement
+import Definitions.hex_61.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipotentRadicalHaarIntegralConstantStatement
+import Definitions.hex_2d.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EisensteinSettingHeightContinuousStatement
+import Definitions.hex_eb.hex_60.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DirichletSeriesIntegralHolomorphicStatement
+import Definitions.hex_7d.hex_81.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EisensteinSeriesFunctionalBoundStatement
+import Definitions.hex_71.hex_d2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EisensteinLineSumUnipotentInvariantStatement
+import Definitions.hex_f5.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EisensteinConstantTermFormulaStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped TensorProduct NNReal Matrix
+open NumberField MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.AdelicU GlobalTheory.SiegelSet GlobalTheory.EisRes
+open GlobalTheory.Doubling (absE)
+end
+
+

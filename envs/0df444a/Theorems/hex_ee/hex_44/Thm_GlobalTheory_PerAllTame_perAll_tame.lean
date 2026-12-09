@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_44.Thm_GlobalTheory_PerAllTame_perAll_tame
 -- name    : GlobalTheory.PerAllTame.perAll_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:02:13.631818+00:00
 -- url     : https://prove2.me/theorems/ee444e21-27df-5f42-9bab-543666485d06

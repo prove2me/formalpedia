@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_13.Def_PrimorialCertData_3
 -- name    : PrimorialCertData_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:18:23.35407+00:00
 -- url     : https://prove2.me/theorems/ed13cdef-3a0c-45c5-804a-e6ff19573be5
 -- title:

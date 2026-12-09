@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b6.Thm_GlobalTheory_CompanionTheory_MPDict_PowRep_res_blockUnit
 -- name    : GlobalTheory.CompanionTheory.MPDict.PowRep.res_blockUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:29:56.92306+00:00
 -- url     : https://prove2.me/theorems/e8b68ec2-fa60-5fd4-98c3-745c6e8a2851

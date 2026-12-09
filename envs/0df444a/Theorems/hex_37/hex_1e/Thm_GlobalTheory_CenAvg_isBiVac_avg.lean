@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_1e.Thm_GlobalTheory_CenAvg_isBiVac_avg
 -- name    : GlobalTheory.CenAvg.isBiVac_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:02:59.280243+00:00
 -- url     : https://prove2.me/theorems/371e17ed-31fd-515b-8968-4d1eba037ef5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_ad.Def_PrimorialCertData_57
 -- name    : PrimorialCertData_57
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:20:11.455937+00:00
 -- url     : https://prove2.me/theorems/07add3b9-193a-404c-b4fd-fc77c01d1dfe
 -- title:

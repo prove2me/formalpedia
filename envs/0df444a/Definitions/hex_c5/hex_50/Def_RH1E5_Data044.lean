@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_50.Def_RH1E5_Data044
 -- name    : RH1E5_Data044
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T21:28:14.264597+00:00
 -- url     : https://prove2.me/theorems/c550b8c2-096c-4df0-83fd-4553e53750fa
 -- title:

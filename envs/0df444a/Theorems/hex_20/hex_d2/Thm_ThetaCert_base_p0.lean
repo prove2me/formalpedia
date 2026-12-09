@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_d2.Thm_ThetaCert_base_p0
 -- name    : ThetaCert.base_p0
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T23:44:25.80039+00:00
 -- url     : https://prove2.me/theorems/20d21acd-3e8e-4234-b4e4-c10241d64e56
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_b4.Thm_KernelRamsey_nbhd_lt
 -- name    : KernelRamsey.nbhd_lt
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:26:52.089071+00:00
 -- url     : https://prove2.me/theorems/4fb43fd8-af07-4a86-80d6-b89d0e599a3a
 -- title:

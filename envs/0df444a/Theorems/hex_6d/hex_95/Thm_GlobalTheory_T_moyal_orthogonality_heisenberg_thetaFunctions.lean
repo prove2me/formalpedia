@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_95.Thm_GlobalTheory_T_moyal_orthogonality_heisenberg_thetaFunctions
 -- name    : GlobalTheory.T.moyal_orthogonality_heisenberg_thetaFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:09:51.584371+00:00
 -- url     : https://prove2.me/theorems/6d95f004-de4e-58a2-89ca-bc0836ffe5e9

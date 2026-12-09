@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f0.Thm_GlobalTheory_HCAlphaEll_commute_lie_of_mem
 -- name    : GlobalTheory.HCAlphaEll.commute_lie_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:33:07.701204+00:00
 -- url     : https://prove2.me/theorems/84f03d48-4a36-5735-9747-93dc2e6f10c2

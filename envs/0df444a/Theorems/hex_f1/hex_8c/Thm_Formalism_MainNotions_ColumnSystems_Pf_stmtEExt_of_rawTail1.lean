@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_8c.Thm_Formalism_MainNotions_ColumnSystems_Pf_stmtEExt_of_rawTail1
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.stmtEExt_of_rawTail1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:50:26.266048+00:00
 -- url     : https://prove2.me/theorems/f18c0b60-4e92-570e-a90b-4506a0006c15

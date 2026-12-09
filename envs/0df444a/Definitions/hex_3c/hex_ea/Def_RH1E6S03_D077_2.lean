@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_ea.Def_RH1E6S03_D077_2
 -- name    : RH1E6S03_D077_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T08:06:34.831036+00:00
 -- url     : https://prove2.me/theorems/3ceac8fe-a17b-40d7-a4aa-4b01c384d2f7
 -- title:

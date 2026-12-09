@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d8.Thm_GlobalTheory_th_isTh_lev
 -- name    : GlobalTheory.th_isTh_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:14:08.014617+00:00
 -- url     : https://prove2.me/theorems/65d84d75-4c6e-59da-8921-ae4830d6bee4

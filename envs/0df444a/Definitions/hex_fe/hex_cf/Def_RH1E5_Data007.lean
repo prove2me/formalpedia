@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_cf.Def_RH1E5_Data007
 -- name    : RH1E5_Data007
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T19:57:36.188869+00:00
 -- url     : https://prove2.me/theorems/fecf92bc-7dd9-45a8-b2e6-4d637d8c01f6
 -- title:

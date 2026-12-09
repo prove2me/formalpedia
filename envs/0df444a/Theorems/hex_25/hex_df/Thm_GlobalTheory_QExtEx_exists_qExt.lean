@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_df.Thm_GlobalTheory_QExtEx_exists_qExt
 -- name    : GlobalTheory.QExtEx.exists_qExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:47:49.713966+00:00
 -- url     : https://prove2.me/theorems/25dfd339-ce5d-528a-9b72-15b044cf7381

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_18.Def_RHX1E6_RunE34
 -- name    : RHX1E6_RunE34
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T03:56:33.530591+00:00
 -- url     : https://prove2.me/theorems/5f18959f-f56b-45c7-a6ac-ee8d2b325e4b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_82.Thm_GlobalTheory_T_linear_bar_intertwiner_exists
 -- name    : GlobalTheory.T.linear_bar_intertwiner_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:39:32.30681+00:00
 -- url     : https://prove2.me/theorems/6c82f584-ae7b-523b-8d42-53200ec6cda6

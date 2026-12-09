@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_6d.Thm_Formalism_L2_Col_MhlUnif_nonempty
 -- name    : Formalism.L2.Col.MhlUnif.nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:05:40.162759+00:00
 -- url     : https://prove2.me/theorems/996d7a19-88fe-5825-ac07-7c36f51b4435

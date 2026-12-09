@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_b2.Thm_GlobalTheory_SplitCartanGen_supp_mem_closure
 -- name    : GlobalTheory.SplitCartanGen.supp_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:11:26.296974+00:00
 -- url     : https://prove2.me/theorems/bdb2444d-a39e-5e32-a45b-302235beb0b1

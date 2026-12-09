@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_88.Thm_GlobalTheory_FlatFormConj_conjPt_invol
 -- name    : GlobalTheory.FlatFormConj.conjPt_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:33:46.795069+00:00
 -- url     : https://prove2.me/theorems/4e88d10c-b1fc-523b-9a2e-b05cae03b14d

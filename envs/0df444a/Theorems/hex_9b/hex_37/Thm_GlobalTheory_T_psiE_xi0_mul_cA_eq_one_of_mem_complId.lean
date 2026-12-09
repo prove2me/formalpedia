@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_37.Thm_GlobalTheory_T_psiE_xi0_mul_cA_eq_one_of_mem_complId
 -- name    : GlobalTheory.T.psiE_xi0_mul_cA_eq_one_of_mem_complId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:52:45.337237+00:00
 -- url     : https://prove2.me/theorems/9b376e16-87a8-58d5-a09e-1654afe11fc8

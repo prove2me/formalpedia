@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f6.Thm_Formalism_L2_Ker_reduction_det_congr
 -- name    : Formalism.L2.Ker.reduction_det_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:08:01.717188+00:00
 -- url     : https://prove2.me/theorems/aaf62b85-756d-5597-8fde-8e384557a068

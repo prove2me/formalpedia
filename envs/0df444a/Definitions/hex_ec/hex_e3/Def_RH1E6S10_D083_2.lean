@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_e3.Def_RH1E6S10_D083_2
 -- name    : RH1E6S10_D083_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T02:41:41.681748+00:00
 -- url     : https://prove2.me/theorems/ece3d339-05f8-4a6c-9fff-d2ad711c4693
 -- title:

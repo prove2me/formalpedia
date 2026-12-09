@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_dc.Thm_GlobalTheory_Core_Mi_SepPer_norm_psiBes
 -- name    : GlobalTheory.Core.Mi.SepPer.norm_psiBes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:06:38.396283+00:00
 -- url     : https://prove2.me/theorems/e6dccbc6-b920-5615-80b3-f5dbe3de8647

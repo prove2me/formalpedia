@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_88.Thm_GlobalTheory_NFJetProof_jetCl_of_choice
 -- name    : GlobalTheory.NFJetProof.jetCl_of_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:12:25.485712+00:00
 -- url     : https://prove2.me/theorems/73886b78-f2df-555d-8475-056bf1537334

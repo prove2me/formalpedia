@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_5e.Def_RH1E6S10_D023_2
 -- name    : RH1E6S10_D023_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T22:18:46.739771+00:00
 -- url     : https://prove2.me/theorems/cb5ecb17-07c3-44fc-92bb-4be9118a55e8
 -- title:

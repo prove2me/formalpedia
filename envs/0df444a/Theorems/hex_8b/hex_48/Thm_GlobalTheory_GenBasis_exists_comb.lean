@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_48.Thm_GlobalTheory_GenBasis_exists_comb
 -- name    : GlobalTheory.GenBasis.exists_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:46:05.309638+00:00
 -- url     : https://prove2.me/theorems/8b485792-1249-5bb7-9bd5-7a08bd99f10f

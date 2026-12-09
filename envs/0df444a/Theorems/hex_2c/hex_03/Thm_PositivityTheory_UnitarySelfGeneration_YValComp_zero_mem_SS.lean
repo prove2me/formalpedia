@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_03.Thm_PositivityTheory_UnitarySelfGeneration_YValComp_zero_mem_SS
 -- name    : PositivityTheory.UnitarySelfGeneration.YValComp.zero_mem_SS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:45:13.202341+00:00
 -- url     : https://prove2.me/theorems/2c03a25b-3709-5f52-a856-efbdc25113de

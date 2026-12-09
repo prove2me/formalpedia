@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_8d.Def_RHX1E6_RunE11
 -- name    : RHX1E6_RunE11
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T01:46:36.338199+00:00
 -- url     : https://prove2.me/theorems/738d8401-608c-4166-9277-f069913bef99
 -- title:

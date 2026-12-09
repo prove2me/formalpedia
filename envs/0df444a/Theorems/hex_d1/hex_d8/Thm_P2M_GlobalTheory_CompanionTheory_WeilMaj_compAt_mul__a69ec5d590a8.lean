@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d8.Thm_P2M_GlobalTheory_CompanionTheory_WeilMaj_compAt_mul__a69ec5d590a8
 -- name    : P2M_GlobalTheory_CompanionTheory_WeilMaj_compAt_mul__a69ec5d590a8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:40:11.511851+00:00
 -- url     : https://prove2.me/theorems/d1d8207f-f625-5ea2-ac91-a7c3b6ec1970

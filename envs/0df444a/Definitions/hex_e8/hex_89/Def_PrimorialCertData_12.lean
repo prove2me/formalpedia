@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_89.Def_PrimorialCertData_12
 -- name    : PrimorialCertData_12
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:18:44.401877+00:00
 -- url     : https://prove2.me/theorems/e889c6ba-3838-490c-85f2-d1b0989b4a5e
 -- title:

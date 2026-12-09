@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_40.Thm_RH1E6S16_part_058_3
 -- name    : RH1E6S16.part_058_3
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T17:37:54.126113+00:00
 -- url     : https://prove2.me/theorems/dc4069ab-43f9-45ce-af34-361f6472b747
 -- title:

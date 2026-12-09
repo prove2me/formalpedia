@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_96.Def_RH1E6S03_D079_3
 -- name    : RH1E6S03_D079_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T08:11:37.134728+00:00
 -- url     : https://prove2.me/theorems/ca96d197-095e-49ef-92e6-5fd061f46c04
 -- title:

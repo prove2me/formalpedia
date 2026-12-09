@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_52.Thm_GlobalTheory_KSExist_FrameLift_one_comp
 -- name    : GlobalTheory.KSExist.FrameLift.one_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:12:12.769925+00:00
 -- url     : https://prove2.me/theorems/cb52a17d-da36-5ce8-8510-9f8eaa58d55f

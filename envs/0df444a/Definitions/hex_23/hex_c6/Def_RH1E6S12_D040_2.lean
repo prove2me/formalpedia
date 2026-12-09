@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_c6.Def_RH1E6S12_D040_2
 -- name    : RH1E6S12_D040_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T09:18:35.422464+00:00
 -- url     : https://prove2.me/theorems/23c690cb-cf75-4f5e-93e0-fc407b4478c1
 -- title:

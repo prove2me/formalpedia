@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c8.Thm_PositivityTheory_jumpWindows_PSmo_sameSat_twist
 -- name    : PositivityTheory.jumpWindows.PSmo.sameSat_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:44:42.217536+00:00
 -- url     : https://prove2.me/theorems/fac8c01f-fba4-5703-ae22-2e860ce8adeb

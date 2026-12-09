@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_dc.Def_RH1E6S14_D042_1
 -- name    : RH1E6S14_D042_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T04:56:34.980127+00:00
 -- url     : https://prove2.me/theorems/addc2156-30f8-49a7-8e22-6a6d10e9e880
 -- title:

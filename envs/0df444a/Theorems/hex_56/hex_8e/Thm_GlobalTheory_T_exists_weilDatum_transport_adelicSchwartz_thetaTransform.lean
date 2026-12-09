@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_8e.Thm_GlobalTheory_T_exists_weilDatum_transport_adelicSchwartz_thetaTransform
 -- name    : GlobalTheory.T.exists_weilDatum_transport_adelicSchwartz_thetaTransform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:03:47.719803+00:00
 -- url     : https://prove2.me/theorems/568e767c-4c60-5abc-94ab-37bb3e66332c

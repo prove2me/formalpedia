@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_36.Thm_GlobalTheory_LocMod_SuppFirst_gsupp1
 -- name    : GlobalTheory.LocMod.SuppFirst.gsupp1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:22:25.800487+00:00
 -- url     : https://prove2.me/theorems/8b36773a-5f96-51d4-8961-f8bb64cfcf1d

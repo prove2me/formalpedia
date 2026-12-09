@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f4.Thm_GlobalTheory_SeeSaw_LocTarget_target_law
 -- name    : GlobalTheory.SeeSaw.LocTarget.target_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:14:46.874661+00:00
 -- url     : https://prove2.me/theorems/00f4c416-b167-57d8-9355-6b9a9215f2ed

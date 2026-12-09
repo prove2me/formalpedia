@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_c2.Thm_ThetaCert_base
 -- name    : ThetaCert.base
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T23:35:53.211978+00:00
 -- url     : https://prove2.me/theorems/75c2d07d-adb9-4c86-9766-8a3fe000870e
 -- title:

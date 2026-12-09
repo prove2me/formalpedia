@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_36.Thm_GlobalTheory_CompHS_exists_ext_of_dense_local
 -- name    : GlobalTheory.CompHS.exists_ext_of_dense_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:31:08.426471+00:00
 -- url     : https://prove2.me/theorems/92364791-291d-5406-9c1c-411d226120a4

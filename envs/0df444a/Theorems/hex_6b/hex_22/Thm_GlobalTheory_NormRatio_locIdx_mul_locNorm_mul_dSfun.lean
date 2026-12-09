@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_22.Thm_GlobalTheory_NormRatio_locIdx_mul_locNorm_mul_dSfun
 -- name    : GlobalTheory.NormRatio.locIdx_mul_locNorm_mul_dSfun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:07:31.980914+00:00
 -- url     : https://prove2.me/theorems/6b223f2b-a21e-5961-9d29-8b816dbe770b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_02.Thm_GlobalTheory_Fam_FamInhab_rankY
 -- name    : GlobalTheory.Fam.FamInhab.rankY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:33:51.816101+00:00
 -- url     : https://prove2.me/theorems/d00272f9-a825-565b-bf98-4b626487f6ab

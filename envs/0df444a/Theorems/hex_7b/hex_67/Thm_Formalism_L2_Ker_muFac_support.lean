@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_67.Thm_Formalism_L2_Ker_muFac_support
 -- name    : Formalism.L2.Ker.muFac_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:05:48.636101+00:00
 -- url     : https://prove2.me/theorems/7b67d603-ca64-5084-a066-a8b0565ae9f2

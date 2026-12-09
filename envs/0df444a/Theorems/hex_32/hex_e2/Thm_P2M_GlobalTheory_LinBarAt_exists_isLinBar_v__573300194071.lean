@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_e2.Thm_P2M_GlobalTheory_LinBarAt_exists_isLinBar_v__573300194071
 -- name    : P2M_GlobalTheory_LinBarAt_exists_isLinBar_v__573300194071
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:15:14.140549+00:00
 -- url     : https://prove2.me/theorems/32e2681b-ae4b-5102-a973-6d94bbb7883e

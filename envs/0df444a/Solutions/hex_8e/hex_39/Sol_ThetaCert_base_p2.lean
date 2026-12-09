@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for ThetaCert.base_p2
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T23:52:33.296433+00:00
 -- url     : https://prove2.me/submissions/3a75bbd1-75b9-4678-8817-960c9374953c
 

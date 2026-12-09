@@ -13094,18 +13094,18 @@
 {"parent": "GlobalTheory.LogFlatLam.exists_lam", "child": "Development_AbelianVarietyTheory_CrystallinePeriods_RingIface", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LogFlatLam.exists_lam", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsEquivariantLogSemistableToDeRham", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LogFlatLam.exists_lam", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BdRPlusIsDomainBdRIsField", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ConjScalarThm", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaFormEigenMemSinglePartStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConjugateSplittingUnramifiedHyperspecialFixStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConjugateDatumLiftJointEigenspaceIntoOnePart", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SphericalThetaCorrespondenceInertPlaceOfHoweStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaVacuumHeckeIdentitySplitPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConjugateThetaLiftMatchedHeckeCombinationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "GlobalTheory.ArcPull.IsFibreIso.fam", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Formalism_LocalToGlobal_JointCharacters_LocEMulLocE", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CardKerSubspacesAndHeckePolyOfConvolution", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingsExistRow", "via": ["statement"]}
+{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ConjScalarThm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaFormEigenMemSinglePartStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConjugateSplittingUnramifiedHyperspecialFixStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConjugateDatumLiftJointEigenspaceIntoOnePart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SphericalThetaCorrespondenceInertPlaceOfHoweStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaVacuumHeckeIdentitySplitPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConjugateThetaLiftMatchedHeckeCombinationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "GlobalTheory.ArcPull.IsFibreIso.fam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Formalism_LocalToGlobal_JointCharacters_LocEMulLocE", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CardKerSubspacesAndHeckePolyOfConvolution", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.LiftPart.lift_eig_mem_part", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingsExistRow", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompHS_Ready_mem_lattice__2d35e674227e", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompHS_Ready_mem_lattice__2d35e674227e", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompHS_Ready_mem_lattice__2d35e674227e", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_BarCompSubsetClosure", "via": ["solution", "statement"]}

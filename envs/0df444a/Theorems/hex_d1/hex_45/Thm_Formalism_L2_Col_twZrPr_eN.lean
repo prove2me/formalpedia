@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_45.Thm_Formalism_L2_Col_twZrPr_eN
 -- name    : Formalism.L2.Col.twZrPr_eN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:05:48.629919+00:00
 -- url     : https://prove2.me/theorems/d1450f31-370b-5c8b-b9e1-f9dd520b3485

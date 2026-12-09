@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_3e.Def_RH1E6S15_D076_1
 -- name    : RH1E6S15_D076_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T12:34:10.769202+00:00
 -- url     : https://prove2.me/theorems/ff3e26e9-9439-44dd-9d01-3c6520cb4dac
 -- title:

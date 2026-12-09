@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_50.Def_RH1E6S10_D034_2
 -- name    : RH1E6S10_D034_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T22:46:16.808398+00:00
 -- url     : https://prove2.me/theorems/ba50c43a-60e2-443f-a620-b1a858ee2fa4
 -- title:

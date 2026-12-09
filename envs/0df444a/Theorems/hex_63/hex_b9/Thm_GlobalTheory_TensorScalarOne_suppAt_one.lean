@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b9.Thm_GlobalTheory_TensorScalarOne_suppAt_one
 -- name    : GlobalTheory.TensorScalarOne.suppAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:06:36.026418+00:00
 -- url     : https://prove2.me/theorems/63b9e5db-5818-5dbf-9835-9818b328db81

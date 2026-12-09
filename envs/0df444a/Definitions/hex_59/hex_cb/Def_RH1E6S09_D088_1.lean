@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_cb.Def_RH1E6S09_D088_1
 -- name    : RH1E6S09_D088_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T16:39:43.104379+00:00
 -- url     : https://prove2.me/theorems/59cb1af3-ee05-4c0e-ab4b-600aa3b4d8bc
 -- title:

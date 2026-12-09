@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ac.Thm_GlobalTheory_FlagFibre_inter_OmF
 -- name    : GlobalTheory.FlagFibre.inter_OmF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:13:06.532532+00:00
 -- url     : https://prove2.me/theorems/7aac2e25-1653-5e6c-90d0-923f8f3880d6

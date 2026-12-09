@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_e1.Def_RH1E6S00_D024_3
 -- name    : RH1E6S00_D024_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-19T21:33:54.442816+00:00
 -- url     : https://prove2.me/theorems/cee11954-85cc-41c0-acf1-56211ae7789b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_90.Thm_GlobalTheory_T_heisenberg_character_bilinear_laws
 -- name    : GlobalTheory.T.heisenberg_character_bilinear_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:49:31.050106+00:00
 -- url     : https://prove2.me/theorems/6b90144f-bfd3-5af0-aec8-f819a413e527

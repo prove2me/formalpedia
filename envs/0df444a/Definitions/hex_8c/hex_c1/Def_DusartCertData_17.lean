@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_c1.Def_DusartCertData_17
 -- name    : DusartCertData_17
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:33:54.594758+00:00
 -- url     : https://prove2.me/theorems/8cc1a426-787e-4552-b22b-3288b445da89
 -- title:

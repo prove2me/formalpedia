@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_36.Def_RHX1E6_RunC09
 -- name    : RHX1E6_RunC09
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T08:51:11.059856+00:00
 -- url     : https://prove2.me/theorems/e036214a-9c04-4b61-b02c-76001b0dce07
 -- title:

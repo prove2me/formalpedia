@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_ad.Thm_RH1E6S08_part_052_0
 -- name    : RH1E6S08.part_052_0
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T06:27:53.95571+00:00
 -- url     : https://prove2.me/theorems/caad4a1a-1a8a-4162-9e85-cdba208232b8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_f9.Def_RH1E6S04_D005_2
 -- name    : RH1E6S04_D005_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T08:31:39.533995+00:00
 -- url     : https://prove2.me/theorems/66f93686-9fac-4fb2-b0f4-2d5d0f113307
 -- title:

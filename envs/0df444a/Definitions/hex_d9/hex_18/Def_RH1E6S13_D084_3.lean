@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_18.Def_RH1E6S13_D084_3
 -- name    : RH1E6S13_D084_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T01:53:52.419776+00:00
 -- url     : https://prove2.me/theorems/d9184851-d1b2-438b-b299-3075a17c9700
 -- title:

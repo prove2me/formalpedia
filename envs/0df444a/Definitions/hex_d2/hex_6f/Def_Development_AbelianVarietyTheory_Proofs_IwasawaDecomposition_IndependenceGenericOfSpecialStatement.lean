@@ -1,0 +1,31 @@
+-- Prove2me | Definitions.hex_d2.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IndependenceGenericOfSpecialStatement
+-- name    : Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IndependenceGenericOfSpecialStatement
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-09T17:43:12.652656+00:00
+-- url     : https://prove2.me/theorems/d26fea79-d4ad-50f4-9edf-140e9847f531
+-- title:
+--   Independence Generic Of Special Statement
+-- statement:
+--   Definitions and structural lemmas for Independence Generic Of Special Statement, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/IndependenceGenericOfSpecialStatement.lean
+
+import Mathlib
+import Definitions.hex_23.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IndependenceGenericOfSpecial
+import Mathlib
+import Definitions.hex_43.hex_df.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HomExtNormalSt
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits IsLocalRing
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.LN GlobalTheory.TorRef
+open scoped CategoryTheory.Obj
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_46.Thm_GlobalTheory_T_function_field_alg_closed_level
 -- name    : GlobalTheory.T.function_field_alg_closed_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T13:30:06.367759+00:00
 -- url     : https://prove2.me/theorems/6d46a1ed-6e7a-5dae-83a8-3886a145cc30

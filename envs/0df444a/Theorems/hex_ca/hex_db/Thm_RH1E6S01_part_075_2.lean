@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_db.Thm_RH1E6S01_part_075_2
 -- name    : RH1E6S01.part_075_2
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T01:56:47.353173+00:00
 -- url     : https://prove2.me/theorems/cadbee44-50b7-4204-8298-c71e80a0a6e0
 -- title:

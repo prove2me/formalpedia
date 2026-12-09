@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ed.Thm_GlobalTheory_CuspLimit_fj_zero_eq_zero_of_line
 -- name    : GlobalTheory.CuspLimit.fj_zero_eq_zero_of_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:35:17.081414+00:00
 -- url     : https://prove2.me/theorems/e0ed87f4-c298-54bd-8b40-81b8febec4a2

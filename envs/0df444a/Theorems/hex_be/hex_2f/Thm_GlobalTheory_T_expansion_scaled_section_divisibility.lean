@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_2f.Thm_GlobalTheory_T_expansion_scaled_section_divisibility
 -- name    : GlobalTheory.T.expansion_scaled_section_divisibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:38:50.200451+00:00
 -- url     : https://prove2.me/theorems/be2f668a-be4c-557b-88ee-36fa3a7bd86d

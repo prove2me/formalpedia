@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_bb.Thm_GlobalTheory_LinWSplit_piW_incl
 -- name    : GlobalTheory.LinWSplit.piW_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:11:23.748652+00:00
 -- url     : https://prove2.me/theorems/58bb25b9-60f8-5418-b602-0133cb278490

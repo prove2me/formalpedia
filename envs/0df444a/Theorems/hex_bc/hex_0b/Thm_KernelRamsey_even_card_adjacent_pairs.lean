@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_0b.Thm_KernelRamsey_even_card_adjacent_pairs
 -- name    : KernelRamsey.even_card_adjacent_pairs
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:27:18.413781+00:00
 -- url     : https://prove2.me/theorems/bc0bb858-4bbb-4539-8cde-a2c5d0a5336e
 -- title:

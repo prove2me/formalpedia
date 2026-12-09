@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_33.Thm_GlobalTheory_UnipKill_eq_zero_of_herm
 -- name    : GlobalTheory.UnipKill.eq_zero_of_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:16:58.782285+00:00
 -- url     : https://prove2.me/theorems/0033566e-99cc-552d-a1aa-b7adcec38a21

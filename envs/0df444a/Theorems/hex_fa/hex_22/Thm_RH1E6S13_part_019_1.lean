@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_22.Thm_RH1E6S13_part_019_1
 -- name    : RH1E6S13.part_019_1
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T19:48:42.252643+00:00
 -- url     : https://prove2.me/theorems/fa223cd9-bb2e-4c2b-b389-6d7f830335f4
 -- title:

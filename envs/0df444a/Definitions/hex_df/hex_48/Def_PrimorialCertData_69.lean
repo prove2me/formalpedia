@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_48.Def_PrimorialCertData_69
 -- name    : PrimorialCertData_69
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:20:34.2765+00:00
 -- url     : https://prove2.me/theorems/df4854b9-b867-4ac5-a0ac-21db250fcc03
 -- title:

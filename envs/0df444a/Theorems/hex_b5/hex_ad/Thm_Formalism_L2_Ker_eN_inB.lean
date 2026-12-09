@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ad.Thm_Formalism_L2_Ker_eN_inB
 -- name    : Formalism.L2.Ker.eN_inB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:08:06.821906+00:00
 -- url     : https://prove2.me/theorems/b5ad392c-c33a-5239-a2e3-a719a5716905

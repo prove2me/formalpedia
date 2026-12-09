@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_76.Def_RH1E6S09_D072_2
 -- name    : RH1E6S09_D072_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T14:37:53.777635+00:00
 -- url     : https://prove2.me/theorems/4776e068-fcaa-4f65-a638-bb935d415b18
 -- title:

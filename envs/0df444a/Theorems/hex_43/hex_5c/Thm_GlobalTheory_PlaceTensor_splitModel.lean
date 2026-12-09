@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_5c.Thm_GlobalTheory_PlaceTensor_splitModel
 -- name    : GlobalTheory.PlaceTensor.splitModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:48:08.376568+00:00
 -- url     : https://prove2.me/theorems/435ca9f5-1469-51d8-bfc1-984ee66a6da7

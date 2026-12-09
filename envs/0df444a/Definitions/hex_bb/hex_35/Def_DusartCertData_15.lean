@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_35.Def_DusartCertData_15
 -- name    : DusartCertData_15
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:33:56.839901+00:00
 -- url     : https://prove2.me/theorems/bb359dd7-d426-4da1-90a8-4309ed243f16
 -- title:

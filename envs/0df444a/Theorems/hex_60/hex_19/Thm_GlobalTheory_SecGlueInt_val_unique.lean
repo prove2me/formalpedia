@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_19.Thm_GlobalTheory_SecGlueInt_val_unique
 -- name    : GlobalTheory.SecGlueInt.val_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:39:58.795744+00:00
 -- url     : https://prove2.me/theorems/6019f61d-4c57-5609-a7a3-a18f355fbca5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_40.Thm_Formalism_L2_Col_mhlPhi_surj
 -- name    : Formalism.L2.Col.mhlPhi_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:05:36.848574+00:00
 -- url     : https://prove2.me/theorems/33406014-cf13-54dd-890c-cb64f0bf6896

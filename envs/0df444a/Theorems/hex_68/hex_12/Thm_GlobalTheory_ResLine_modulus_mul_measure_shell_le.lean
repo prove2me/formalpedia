@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_12.Thm_GlobalTheory_ResLine_modulus_mul_measure_shell_le
 -- name    : GlobalTheory.ResLine.modulus_mul_measure_shell_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:05:09.114941+00:00
 -- url     : https://prove2.me/theorems/68122a67-6665-52e4-8da0-5d3c7a10dc0d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_38.Def_RH1E6S14_D030_3
 -- name    : RH1E6S14_D030_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T04:12:15.519808+00:00
 -- url     : https://prove2.me/theorems/ac38158a-4c36-410b-b317-8f4d31581cd8
 -- title:

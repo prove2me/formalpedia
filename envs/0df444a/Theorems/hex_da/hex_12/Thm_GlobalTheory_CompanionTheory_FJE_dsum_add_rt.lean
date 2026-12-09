@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_12.Thm_GlobalTheory_CompanionTheory_FJE_dsum_add_rt
 -- name    : GlobalTheory.CompanionTheory.FJE.dsum_add_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:02:26.134186+00:00
 -- url     : https://prove2.me/theorems/da128469-7fc3-59bf-ac29-a236976df523

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_92.Thm_UpperTheory_Lit_Rallis_T_thetaFunctions_open_level_complete_sobolev
 -- name    : UpperTheory.Lit.Rallis.T.thetaFunctions_open_level_complete_sobolev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:49:55.008068+00:00
 -- url     : https://prove2.me/theorems/4a9292d6-de18-518e-8f4d-4179d2e843f1

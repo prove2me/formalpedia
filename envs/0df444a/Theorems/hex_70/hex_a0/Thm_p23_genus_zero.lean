@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_a0.Thm_p23_genus_zero
 -- name    : p23_genus_zero
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T13:53:23.171542+00:00
 -- url     : https://prove2.me/theorems/70a014f0-a61b-4a70-8d83-499d72d38fce
 -- statement:

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Dusart.chebyshev_theta_k2
 -- status  : SKETCH_ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T21:58:24.252385+00:00
 -- url     : https://prove2.me/submissions/876fdeb2-a225-45df-93d2-e16cfeb53a9f
 -- note    : a sketch -- it imports a theorem that is still Open,

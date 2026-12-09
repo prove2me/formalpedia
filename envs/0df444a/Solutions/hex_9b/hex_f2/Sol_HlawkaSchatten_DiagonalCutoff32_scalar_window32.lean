@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for HlawkaSchatten.DiagonalCutoff32.scalar_window32
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:21:12.626278+00:00
 -- url     : https://prove2.me/submissions/87d29e3e-f7f2-4ee3-88d1-344f87b4101d
 

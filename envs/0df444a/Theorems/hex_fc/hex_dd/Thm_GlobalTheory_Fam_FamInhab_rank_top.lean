@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_dd.Thm_GlobalTheory_Fam_FamInhab_rank_top
 -- name    : GlobalTheory.Fam.FamInhab.rank_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:35:56.078682+00:00
 -- url     : https://prove2.me/theorems/fcddc108-64be-598e-8998-d060805964c2

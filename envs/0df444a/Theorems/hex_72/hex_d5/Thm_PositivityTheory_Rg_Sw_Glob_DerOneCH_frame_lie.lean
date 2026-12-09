@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d5.Thm_PositivityTheory_Rg_Sw_Glob_DerOneCH_frame_lie
 -- name    : PositivityTheory.Rg.Sw.Glob.DerOneCH.frame_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:44:50.621644+00:00
 -- url     : https://prove2.me/theorems/72d59422-9b49-5dc0-a59a-fc673e29ad40

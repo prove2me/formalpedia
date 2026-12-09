@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f8.Thm_GlobalTheory_integral_comp_mul_eq_integral_mul_indicator_jacobian
 -- name    : GlobalTheory.integral_comp_mul_eq_integral_mul_indicator_jacobian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:42:58.932667+00:00
 -- url     : https://prove2.me/theorems/74f8079b-1a2e-5bfc-bc94-bbe393abc74c

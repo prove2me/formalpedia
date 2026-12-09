@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_0e.Thm_GlobalTheory_CenAvgOne_isThetaFunction_average_compactFamily_weilTranslates
 -- name    : GlobalTheory.CenAvgOne.isThetaFunction_average_compactFamily_weilTranslates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:51:16.156347+00:00
 -- url     : https://prove2.me/theorems/770e5502-d2d1-5a0e-bd31-02cba35bdba8

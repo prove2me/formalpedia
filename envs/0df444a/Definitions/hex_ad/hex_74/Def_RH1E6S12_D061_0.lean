@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_74.Def_RH1E6S12_D061_0
 -- name    : RH1E6S12_D061_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T10:20:26.1796+00:00
 -- url     : https://prove2.me/theorems/ad74e33b-a74b-41c4-8e20-d3c70707533b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_93.Thm_GlobalTheory_RunLat_latAt_and_spanAt_of_hypC
 -- name    : GlobalTheory.RunLat.latAt_and_spanAt_of_hypC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:42:08.528217+00:00
 -- url     : https://prove2.me/theorems/7c938264-8693-5a19-a4ef-4bb59b3f79a1

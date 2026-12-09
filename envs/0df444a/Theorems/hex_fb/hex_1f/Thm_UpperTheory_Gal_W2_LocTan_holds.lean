@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_1f.Thm_UpperTheory_Gal_W2_LocTan_holds
 -- name    : UpperTheory.Gal.W2.LocTan_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:31:47.861314+00:00
 -- url     : https://prove2.me/theorems/fb1fdea2-a88c-558c-b9b5-8db05ac4f0cc

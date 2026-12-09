@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_4c.Thm_Formalism_L2_Ker_kerOf_congr
 -- name    : Formalism.L2.Ker.kerOf_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:07:29.401649+00:00
 -- url     : https://prove2.me/theorems/264c10dc-a026-506b-80dd-f1b63752fb6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_61.Thm_Formalism_L2_Ker_coupling_index_scaled_mem_local
 -- name    : Formalism.L2.Ker.coupling_index_scaled_mem_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:07:15.50679+00:00
 -- url     : https://prove2.me/theorems/04613e16-7c95-527b-ae39-bcf50c14d72a

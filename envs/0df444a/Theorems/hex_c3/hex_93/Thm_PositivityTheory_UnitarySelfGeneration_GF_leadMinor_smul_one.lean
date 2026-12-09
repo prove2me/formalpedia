@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_93.Thm_PositivityTheory_UnitarySelfGeneration_GF_leadMinor_smul_one
 -- name    : PositivityTheory.UnitarySelfGeneration.GF.leadMinor_smul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:48:00.402749+00:00
 -- url     : https://prove2.me/theorems/c3931a5e-bb32-5f5c-a0bd-6a39cd5d9f18

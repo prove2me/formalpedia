@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KernelRamsey.nonnbr_false
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:45:10.293206+00:00
 -- url     : https://prove2.me/submissions/d7456469-0997-4c70-8ade-8db945b313d2
 

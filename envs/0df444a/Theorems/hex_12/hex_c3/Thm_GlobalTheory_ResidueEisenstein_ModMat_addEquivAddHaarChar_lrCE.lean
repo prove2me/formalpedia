@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c3.Thm_GlobalTheory_ResidueEisenstein_ModMat_addEquivAddHaarChar_lrCE
 -- name    : GlobalTheory.ResidueEisenstein.ModMat.addEquivAddHaarChar_lrCE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:09:39.186959+00:00
 -- url     : https://prove2.me/theorems/12c380b5-16b3-55d1-9961-4e6ed8e01fac

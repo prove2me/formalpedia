@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_c8.Def_RH1E6S14_D045_0
 -- name    : RH1E6S14_D045_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T05:05:28.265385+00:00
 -- url     : https://prove2.me/theorems/24c84eae-8bef-47f7-8d17-bf9d01c084f2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_92.Thm_GlobalTheory_LocM_exists_isTrans_id
 -- name    : GlobalTheory.LocM.exists_isTrans_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:48:59.740749+00:00
 -- url     : https://prove2.me/theorems/3d9273d0-3286-51af-b106-2d8ecd24928d

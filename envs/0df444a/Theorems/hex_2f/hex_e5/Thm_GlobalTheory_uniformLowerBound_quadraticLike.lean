@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e5.Thm_GlobalTheory_uniformLowerBound_quadraticLike
 -- name    : GlobalTheory.uniformLowerBound_quadraticLike
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:44:40.819027+00:00
 -- url     : https://prove2.me/theorems/2fe5d24e-b54c-5709-91f2-8757ff0458be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_67.Thm_GlobalTheory_CompanionTheory_MM_NuFin_local_haar_GL_image_eq_absValue_det
 -- name    : GlobalTheory.CompanionTheory.MM.NuFin.local_haar_GL_image_eq_absValue_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:40:00.664758+00:00
 -- url     : https://prove2.me/theorems/8c67328e-e133-5491-9fb9-197d9fe4863a

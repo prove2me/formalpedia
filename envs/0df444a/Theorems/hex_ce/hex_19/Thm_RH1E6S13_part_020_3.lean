@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_19.Thm_RH1E6S13_part_020_3
 -- name    : RH1E6S13.part_020_3
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T19:51:56.619862+00:00
 -- url     : https://prove2.me/theorems/ce191784-e6bb-40c8-b02c-34b1f4bd0150
 -- title:

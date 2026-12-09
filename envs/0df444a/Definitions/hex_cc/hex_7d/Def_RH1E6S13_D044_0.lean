@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_7d.Def_RH1E6S13_D044_0
 -- name    : RH1E6S13_D044_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T23:03:39.700798+00:00
 -- url     : https://prove2.me/theorems/cc7d3762-056c-4c3a-af6a-42717d18d4b1
 -- title:

@@ -1,0 +1,60 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Rsw.Cell.muCell
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-09T17:39:45.290195+00:00
+-- url     : https://prove2.me/submissions/6375428b-eddd-45a8-9e01-2a3ffabd8ea7
+
+import Definitions.hex_fd.hex_46.Def_Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_HermitianCellMeasures_MuCellOf
+import Definitions.hex_0b.hex_06.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousDivRp
+import Definitions.hex_0c.hex_11.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousSmulQuot
+import Definitions.hex_f1.hex_6a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NullCOfInvM
+import Definitions.hex_2a.hex_6f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CellFormulaOfInvM
+import Definitions.hex_90.hex_55.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArtinianFields
+import Definitions.hex_d5.hex_4e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousOnTau
+import Definitions.hex_77.hex_02.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PtMulComplSelf
+import Definitions.hex_32.hex_f4.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteBadScalar
+import Definitions.hex_ab.hex_d6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RingHomMulSubEqZero
+import Definitions.hex_2b.hex_93.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MatrixEqBlockDecomposition
+import Definitions.hex_47.hex_7c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NpowHalfAddHalf
+import Definitions.hex_15.hex_3a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsClosedHermSMx
+import Definitions.hex_ca.hex_92.Def_Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_HermitianCellMeasures_MuCellTop
+import Theorems.hex_d9.hex_8e.Thm_Formalism_CyclotomicNorms_Sqf_decomp
+import Theorems.hex_c6.hex_44.Thm_Formalism_FG_InvIntVAux_decomp
+import Theorems.hex_2e.hex_3f.Thm_Formalism_L2_Pj_riesz
+import Theorems.hex_5b.hex_12.Thm_Formalism_LT_InvIntP_decomp
+import Theorems.hex_1d.hex_49.Thm_GlobalTheory_CompanionTheory_CellDecomp_decomp
+import Theorems.hex_f1.hex_29.Thm_GlobalTheory_CompanionTheory_CellFew_fewC
+import Theorems.hex_9a.hex_81.Thm_GlobalTheory_CompanionTheory_CellTop_cellAlg
+import Theorems.hex_72.hex_c4.Thm_GlobalTheory_CompanionTheory_MoveCell_move_of_unitCrit
+import Theorems.hex_0b.hex_3d.Thm_GlobalTheory_CompanionTheory_RswCellInv_invM
+import Theorems.hex_2f.hex_04.Thm_GlobalTheory_CompanionTheory_RswCell_NullCompl_nullC_of_invM
+import Theorems.hex_81.hex_25.Thm_GlobalTheory_CompanionTheory_RswCell_cellFormula_of_invM
+import Theorems.hex_25.hex_6d.Thm_GlobalTheory_CompanionTheory_RswCell_riesz
+import Theorems.hex_3c.hex_70.Thm_GlobalTheory_CompanionTheory_RswTop_topC
+import Theorems.hex_3c.hex_4b.Thm_GlobalTheory_CompanionTheory_SetCell_setC
+import Theorems.hex_8a.hex_f4.Thm_GlobalTheory_CompanionTheory_SmallRatCell_smallRat
+import Theorems.hex_29.hex_53.Thm_GlobalTheory_CompanionTheory_UnitCell_unitCrit
+import Theorems.hex_4d.hex_5f.Thm_GlobalTheory_EtaProduct_decomp
+import Theorems.hex_98.hex_6b.Thm_GlobalTheory_IdemModTwo_SplitAt_decomp
+import Theorems.hex_f2.hex_fe.Thm_GlobalTheory_LGrp_LeviDatum_decomp
+import Theorems.hex_13.hex_ad.Thm_GlobalTheory_UnitarySwap_SelfDual_decomp
+import Theorems.hex_5a.hex_9f.Thm_PositivityTheory_Rg_Rsw_Cell_muCell_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Rsw PositivityTheory.Rg.Rsw.Cell
+open PositivityTheory.Rg.Rsw PositivityTheory.Rg.Rsw.L
+namespace PositivityTheory.Rg.Rsw.Cell
+theorem _root_.solution : HtExist → IdemEx → MuCell := fun hH hI =>
+  have hU := GlobalTheory.CompanionTheory.UnitCell.unitCrit hI
+  have hA := GlobalTheory.CompanionTheory.CellTop.cellAlg hI
+  muCell_of GlobalTheory.CompanionTheory.RswCell.riesz (GlobalTheory.CompanionTheory.RswCell.NullCompl.nullC_of_invM GlobalTheory.CompanionTheory.RswCellInv.invM) (GlobalTheory.CompanionTheory.RswCell.cellFormula_of_invM GlobalTheory.CompanionTheory.RswCellInv.invM) hA (GlobalTheory.CompanionTheory.CellDecomp.decomp hI)
+    (GlobalTheory.CompanionTheory.CellFew.fewC hI hU (GlobalTheory.CompanionTheory.MoveCell.move_of_unitCrit hU) (GlobalTheory.CompanionTheory.SmallRatCell.smallRat hI) hA) (GlobalTheory.CompanionTheory.SetCell.setC hH) GlobalTheory.CompanionTheory.RswTop.topC
+end PositivityTheory.Rg.Rsw.Cell

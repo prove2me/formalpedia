@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_2c.Thm_AlgebraicGeometry_isIntegral_pullback_of_isAlgClosed
 -- name    : AlgebraicGeometry.isIntegral_pullback_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @Nickrobbins95
 -- created : 2026-12-09T16:40:15.671171+00:00
 -- url     : https://prove2.me/theorems/e42c2b07-117b-5abe-9f9b-ff4aea03f2fe

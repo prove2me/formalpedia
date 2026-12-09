@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_c8.Def_RH1E6S10_D060_2
 -- name    : RH1E6S10_D060_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T01:37:15.801821+00:00
 -- url     : https://prove2.me/theorems/94c8cf52-3231-46b7-9e56-958d8bb565cb
 -- title:

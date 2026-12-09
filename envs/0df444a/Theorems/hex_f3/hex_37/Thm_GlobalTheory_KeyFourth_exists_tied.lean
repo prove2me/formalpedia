@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_37.Thm_GlobalTheory_KeyFourth_exists_tied
 -- name    : GlobalTheory.KeyFourth.exists_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:17:20.310368+00:00
 -- url     : https://prove2.me/theorems/f33761b9-afd3-53cf-8bc9-3ae931f4f143

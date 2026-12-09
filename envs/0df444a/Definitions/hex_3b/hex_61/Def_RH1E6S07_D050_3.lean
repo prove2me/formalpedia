@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_61.Def_RH1E6S07_D050_3
 -- name    : RH1E6S07_D050_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T01:16:43.618516+00:00
 -- url     : https://prove2.me/theorems/3b612d6f-f556-4824-a0f4-00bc89aa96be
 -- title:

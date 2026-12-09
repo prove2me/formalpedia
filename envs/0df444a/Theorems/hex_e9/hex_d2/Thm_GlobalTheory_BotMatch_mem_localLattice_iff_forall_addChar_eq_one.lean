@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d2.Thm_GlobalTheory_BotMatch_mem_localLattice_iff_forall_addChar_eq_one
 -- name    : GlobalTheory.BotMatch.mem_localLattice_iff_forall_addChar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:05:03.141392+00:00
 -- url     : https://prove2.me/theorems/e9d201dd-1140-50c8-a551-2392512de73d

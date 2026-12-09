@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_25.Def_RH1E5_Data004
 -- name    : RH1E5_Data004
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T19:50:08.692533+00:00
 -- url     : https://prove2.me/theorems/6425ea92-9867-400a-91f3-8e934c133b34
 -- title:

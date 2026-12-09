@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_08.Thm_GlobalTheory_FinPl_RatioStep_ratio_int
 -- name    : GlobalTheory.FinPl.RatioStep.ratio_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:02:10.130163+00:00
 -- url     : https://prove2.me/theorems/a308504a-72a6-5f56-acb1-f1a0a205a845

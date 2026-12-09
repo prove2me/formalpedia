@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_35.Def_RH1E6S13_D006_0
 -- name    : RH1E6S13_D006_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T18:00:43.998582+00:00
 -- url     : https://prove2.me/theorems/ca35566a-39f1-49c0-a6b1-b24c001dd520
 -- title:

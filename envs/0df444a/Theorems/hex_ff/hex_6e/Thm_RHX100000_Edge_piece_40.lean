@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_6e.Thm_RHX100000_Edge_piece_40
 -- name    : RHX100000.Edge.piece_40
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T22:48:48.530826+00:00
 -- url     : https://prove2.me/theorems/ff6ee9f7-6f99-4e71-8e23-ed2073777d38
 -- title:

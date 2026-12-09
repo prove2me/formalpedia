@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for QRHLittlewood.rademacher_convexity
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T15:37:17.373935+00:00
 -- url     : https://prove2.me/submissions/f718a0ac-3740-4aa6-b032-d4f4c3bc02e1
 

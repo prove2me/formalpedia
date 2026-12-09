@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_26.Thm_GlobalTheory_T_fourierJacobi_bessel_flatMap_unipotent_law
 -- name    : GlobalTheory.T.fourierJacobi_bessel_flatMap_unipotent_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:31:29.105616+00:00
 -- url     : https://prove2.me/theorems/222616d8-28f6-5ad2-975f-92eeef572ec3

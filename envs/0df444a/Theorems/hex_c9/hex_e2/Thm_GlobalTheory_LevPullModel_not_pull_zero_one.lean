@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e2.Thm_GlobalTheory_LevPullModel_not_pull_zero_one
 -- name    : GlobalTheory.LevPullModel.not_pull_zero_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:55:35.63922+00:00
 -- url     : https://prove2.me/theorems/c9e23db2-2f78-5b0b-a4ee-fb9a75163d3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d4.Thm_Formalism_MainNotions_TestSideWords_memAt_iff
 -- name    : Formalism.MainNotions.TestSideWords.memAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:31:40.455829+00:00
 -- url     : https://prove2.me/theorems/cad4a62f-a059-56eb-84e3-97a30281a2f0

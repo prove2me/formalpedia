@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_35.Def_RHX_Edge1000000Data
 -- name    : RHX_Edge1000000Data
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:44:30.516841+00:00
 -- url     : https://prove2.me/theorems/9e35856a-8ccb-46a8-bafc-f2eb129ca307
 -- title:

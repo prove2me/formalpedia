@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_6c.Thm_ShortPathDequant_proposition_3_4
 -- name    : ShortPathDequant.proposition_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:21:56.015647+00:00
 -- url     : https://prove2.me/theorems/bd6c1256-228a-5335-8821-a430ededf4fe

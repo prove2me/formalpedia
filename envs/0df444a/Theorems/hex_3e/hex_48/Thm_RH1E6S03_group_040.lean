@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_48.Thm_RH1E6S03_group_040
 -- name    : RH1E6S03.group_040
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T06:43:16.889001+00:00
 -- url     : https://prove2.me/theorems/3e48d48b-c5ae-4b71-90d1-d56f71784117
 -- title:

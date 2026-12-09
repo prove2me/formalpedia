@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_0b.Def_RHX1E6_RunE29
 -- name    : RHX1E6_RunE29
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T02:54:48.132705+00:00
 -- url     : https://prove2.me/theorems/7b0b3d85-c720-403a-9e94-7d0f7a0a2ff4
 -- title:

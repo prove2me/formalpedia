@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX.stoBeq_eq
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:50:10.883882+00:00
 -- url     : https://prove2.me/submissions/ea718950-fb05-4f60-bcac-341f3f1db3b9
 

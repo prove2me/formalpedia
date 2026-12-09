@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_ce.Def_RH1E6S06_D005_3
 -- name    : RH1E6S06_D005_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T17:25:36.942052+00:00
 -- url     : https://prove2.me/theorems/58ce7261-850f-4474-acef-e819ffcfe350
 -- title:

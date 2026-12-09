@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_68.Def_GraphColoring
 -- name    : GraphColoring
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:24:48.825041+00:00
 -- url     : https://prove2.me/theorems/50688edd-e8ae-4f12-8384-b9daf5f5f0fe
 -- title:

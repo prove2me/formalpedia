@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d9.Thm_Formalism_L2_Col_localization_globalLattice_mul_of_not_isOver
 -- name    : Formalism.L2.Col.localization_globalLattice_mul_of_not_isOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:04:49.055344+00:00
 -- url     : https://prove2.me/theorems/34d91961-5ef4-5383-9c38-e27ae4dc6a76

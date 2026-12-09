@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f9.Thm_GlobalTheory_SphEis_UnipCrd_gr_add_left
 -- name    : GlobalTheory.SphEis.UnipCrd.gr_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:21:37.129964+00:00
 -- url     : https://prove2.me/theorems/cbf94369-5d86-5336-9f32-e0c7461a95af

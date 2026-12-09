@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_53.Thm_Formalism_MainNotions_TestSideWords_vBB_add
 -- name    : Formalism.MainNotions.TestSideWords.vBB_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:32:16.872757+00:00
 -- url     : https://prove2.me/theorems/e05345e2-ed33-59d1-87db-ca546fa7a483

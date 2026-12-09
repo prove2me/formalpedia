@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_5e.Thm_GlobalTheory_Mem_Col2_TC_clsP_tie
 -- name    : GlobalTheory.Mem.Col2.TC.clsP_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:49:26.551433+00:00
 -- url     : https://prove2.me/theorems/d15e8a11-cf03-59f0-90bc-ec0b9287071e

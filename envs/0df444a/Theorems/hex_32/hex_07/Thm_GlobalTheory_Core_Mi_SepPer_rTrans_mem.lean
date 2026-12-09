@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_07.Thm_GlobalTheory_Core_Mi_SepPer_rTrans_mem
 -- name    : GlobalTheory.Core.Mi.SepPer.rTrans_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:38:12.562007+00:00
 -- url     : https://prove2.me/theorems/32076ff0-ee12-5f01-9f4a-014843955f0c

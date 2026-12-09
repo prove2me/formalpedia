@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_af.Thm_P2M_Formalism_L2_Ker_mem_localization_of_smul_mem__6538a4e135d8
 -- name    : P2M_Formalism_L2_Ker_mem_localization_of_smul_mem__6538a4e135d8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:38:57.183499+00:00
 -- url     : https://prove2.me/theorems/bdaf1d72-e5aa-5e17-8f7c-cefa2a23374e

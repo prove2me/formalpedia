@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ab.Thm_Formalism_MainNotions_NormalSetCounting_jproj_eq
 -- name    : Formalism.MainNotions.NormalSetCounting.jproj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:30:31.481498+00:00
 -- url     : https://prove2.me/theorems/efab37c6-7a1c-5b5a-942a-323a93ae97e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_9b.Thm_Formalism_L2_Ker_cols_topB
 -- name    : Formalism.L2.Ker.cols_topB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:06:17.891487+00:00
 -- url     : https://prove2.me/theorems/4e9b2c80-d9f8-5214-b934-c37557f3529f

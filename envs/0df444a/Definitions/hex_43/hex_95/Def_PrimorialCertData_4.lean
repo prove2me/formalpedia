@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_95.Def_PrimorialCertData_4
 -- name    : PrimorialCertData_4
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:18:25.755265+00:00
 -- url     : https://prove2.me/theorems/43957524-b960-456d-8056-3dc75db03cbf
 -- title:

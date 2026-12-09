@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_12.Thm_PositivityTheory_Rg_Rsw_L_LThCoef_tsum_co_ne_top
 -- name    : PositivityTheory.Rg.Rsw.L.LThCoef.tsum_co_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:13:06.525635+00:00
 -- url     : https://prove2.me/theorems/2212c53b-ca83-54cc-b528-a7f87d5d8bf2

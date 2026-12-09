@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_6c.Thm_ScatCaps_Caps_lemma_2_8
 -- name    : ScatCaps.Caps.lemma_2_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T22:05:09.703734+00:00
 -- url     : https://prove2.me/theorems/526c1c0b-53f0-48f8-889f-d2c4f6b93286

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_5e.Thm_GlobalTheory_BlockSymm_splitEquiv_rename_update
 -- name    : GlobalTheory.BlockSymm.splitEquiv_rename_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:33:21.400165+00:00
 -- url     : https://prove2.me/theorems/ef5e4255-585e-5c34-aeb3-29f9161ed200

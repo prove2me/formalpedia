@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_34.Thm_GlobalTheory_GoodMetric_PolyRep_lie_sum_C_mul_X
 -- name    : GlobalTheory.GoodMetric.PolyRep.lie_sum_C_mul_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:33:17.616291+00:00
 -- url     : https://prove2.me/theorems/8034020c-2968-5602-bcf1-46f4a6754894

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_5b.Thm_GlobalTheory_CenAvg_isBiTheta_avg
 -- name    : GlobalTheory.CenAvg.isBiTheta_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:03:22.826344+00:00
 -- url     : https://prove2.me/theorems/425bac54-a3b5-501a-b8a2-96496b4df872

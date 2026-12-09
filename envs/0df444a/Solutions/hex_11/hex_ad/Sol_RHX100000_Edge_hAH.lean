@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX100000.Edge.hAH
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-19T01:50:13.518497+00:00
 -- url     : https://prove2.me/submissions/fbaba8eb-7930-4961-b286-04e6e9472ba8
 

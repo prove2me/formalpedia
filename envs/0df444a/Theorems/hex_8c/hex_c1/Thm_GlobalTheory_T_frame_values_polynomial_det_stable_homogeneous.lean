@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c1.Thm_GlobalTheory_T_frame_values_polynomial_det_stable_homogeneous
 -- name    : GlobalTheory.T.frame_values_polynomial_det_stable_homogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:00:09.84228+00:00
 -- url     : https://prove2.me/theorems/8cc1cbc2-3420-5213-bfb7-748506d1a73e

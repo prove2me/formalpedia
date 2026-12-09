@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_88.Thm_DynApproxIdx_Main_fact_8_3
 -- name    : DynApproxIdx.Main.fact_8_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:52:57.331204+00:00
 -- url     : https://prove2.me/theorems/758804b2-e598-4c77-a628-b17280821ac2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f6.Thm_GlobalTheory_T_periodSpaces_fixed_by_cmCurveTorsionFixingAutomorphism
 -- name    : GlobalTheory.T.periodSpaces_fixed_by_cmCurveTorsionFixingAutomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:34:04.158621+00:00
 -- url     : https://prove2.me/theorems/fff6840b-c18b-5334-960b-ab5d320cec45

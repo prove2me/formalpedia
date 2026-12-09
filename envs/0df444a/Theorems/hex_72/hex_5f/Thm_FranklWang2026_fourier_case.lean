@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5f.Thm_FranklWang2026_fourier_case
 -- name    : FranklWang2026.fourier_case
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:54:20.524201+00:00
 -- url     : https://prove2.me/theorems/725fb866-1535-5b80-8c00-8956c50ccf11

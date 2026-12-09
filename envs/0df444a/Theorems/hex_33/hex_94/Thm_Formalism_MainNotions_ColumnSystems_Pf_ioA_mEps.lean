@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_94.Thm_Formalism_MainNotions_ColumnSystems_Pf_ioA_mEps
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ioA_mEps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:26:08.667497+00:00
 -- url     : https://prove2.me/theorems/3394af33-2085-554c-a98e-5d914ebe6b41

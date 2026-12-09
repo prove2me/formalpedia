@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_00.Thm_Formalism_L2_Ker_funLeft_basis_mem_std_lattice
 -- name    : Formalism.L2.Ker.funLeft_basis_mem_std_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:06:32.001937+00:00
 -- url     : https://prove2.me/theorems/1e008968-051b-5053-9de2-f1de2d8732ca

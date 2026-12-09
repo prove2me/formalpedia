@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_57.Thm_GlobalTheory_SncComponents_effCartier_of_mem_comps
 -- name    : GlobalTheory.SncComponents.effCartier_of_mem_comps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:43:52.726767+00:00
 -- url     : https://prove2.me/theorems/7e579485-0e5a-55ef-878f-a52a9f3ed8c0

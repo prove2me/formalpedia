@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_95.Def_RH1E6S12_D080_3
 -- name    : RH1E6S12_D080_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T17:10:52.076371+00:00
 -- url     : https://prove2.me/theorems/4c953a28-e982-4841-9674-693389bafbd5
 -- title:

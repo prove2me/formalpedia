@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_bf.Thm_PositivityTheory_Xgy_PetTie_meas_prd
 -- name    : PositivityTheory.Xgy.PetTie.meas_prd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:48:42.708606+00:00
 -- url     : https://prove2.me/theorems/febfac38-8604-561c-b6ab-b07e9030edac

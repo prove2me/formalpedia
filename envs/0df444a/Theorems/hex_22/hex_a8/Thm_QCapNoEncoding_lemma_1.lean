@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a8.Thm_QCapNoEncoding_lemma_1
 -- name    : QCapNoEncoding.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:39:40.647262+00:00
 -- url     : https://prove2.me/theorems/22a8d2a4-da0e-564f-a5c9-2cbe0695645e

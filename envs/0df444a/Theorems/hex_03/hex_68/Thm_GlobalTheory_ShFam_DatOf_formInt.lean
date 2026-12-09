@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_68.Thm_GlobalTheory_ShFam_DatOf_formInt
 -- name    : GlobalTheory.ShFam.DatOf.formInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:12:16.983958+00:00
 -- url     : https://prove2.me/theorems/03683ff1-9a6e-54b1-b740-4f6f1bdce132

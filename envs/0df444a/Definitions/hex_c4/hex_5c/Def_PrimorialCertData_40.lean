@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_5c.Def_PrimorialCertData_40
 -- name    : PrimorialCertData_40
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:12:02.66392+00:00
 -- url     : https://prove2.me/theorems/c45c0a07-97de-4691-96e7-916822d89bb4
 -- title:

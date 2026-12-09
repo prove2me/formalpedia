@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c1.Thm_Formalism_L2_Col_mhl_pullV_mul
 -- name    : Formalism.L2.Col.mhl_pullV_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:04:47.679885+00:00
 -- url     : https://prove2.me/theorems/3ec15ef8-0a44-58da-8154-930deecfa60b

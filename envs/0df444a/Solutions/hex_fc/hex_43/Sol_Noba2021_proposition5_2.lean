@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Noba2021.proposition5_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-09T16:18:14.974362+00:00
 -- url     : https://prove2.me/submissions/e36d3001-bb1d-4765-95e1-44484c8f1ffc
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_6c.hex_32.Def_Noba2021_DoubleBarrier_Model
 import Theorems.hex_10.hex_96.Thm_Noba2021_verification_finite

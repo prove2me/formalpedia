@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ed.Thm_GlobalTheory_ShFam_OpenReg_comb_iff
 -- name    : GlobalTheory.ShFam.OpenReg.comb_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:51:14.58796+00:00
 -- url     : https://prove2.me/theorems/6eedf29a-1ef0-5e41-a8af-9261b2c98e94

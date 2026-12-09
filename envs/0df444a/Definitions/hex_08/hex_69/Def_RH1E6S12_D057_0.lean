@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_69.Def_RH1E6S12_D057_0
 -- name    : RH1E6S12_D057_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T10:08:56.787216+00:00
 -- url     : https://prove2.me/theorems/08693e62-9b75-4ffd-b305-aa2273e901ec
 -- title:

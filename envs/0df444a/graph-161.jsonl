@@ -47386,12 +47386,12 @@
 {"parent": "GlobalTheory.RunIn.thetaInputs_rec", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsShortSpanThetaTieOfScalars", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.thetaInputs_rec", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_SupBoundPageRows", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.thetaInputs_rec", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ShortThetaSeriesSpanCuspFormsWeightStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RunIn.thetaInputs_rec", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
+{"parent": "GlobalTheory.RunIn.thetaInputs_rec", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.thetaInputs_rec", "child": "Formalism_LocalRingCardinality_CoeNeZeroOfNotMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.thetaInputs_rec", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_NoCommonZeroSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.thetaInputs_rec", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_TheoremZeroOfReducedInputs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.thetaInputs_rec", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_SizePageRowsOfSizePageAtStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RunIn.thetaInputs_rec", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
+{"parent": "GlobalTheory.RunIn.thetaInputs_rec", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.thetaInputs_rec", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ScaledThetaLatticeGeneratorsNoCommonZeroStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.thetaInputs_rec", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_AdmissibleModuleIffLatticeQuotients", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.thetaInputs_rec", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_LiftIndexPowFourLeDegree", "via": ["solution", "statement"]}

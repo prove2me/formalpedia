@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_43.Def_RH1E6S09_D009_0
 -- name    : RH1E6S09_D009_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T08:34:18.345991+00:00
 -- url     : https://prove2.me/theorems/8543c27a-e022-4835-9109-8a72de26b298
 -- title:

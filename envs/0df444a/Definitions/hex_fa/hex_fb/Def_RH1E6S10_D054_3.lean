@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_fb.Def_RH1E6S10_D054_3
 -- name    : RH1E6S10_D054_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T01:23:00.505449+00:00
 -- url     : https://prove2.me/theorems/fafbb9cc-4036-4a78-b880-80c66d1aaa50
 -- title:

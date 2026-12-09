@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e9.Thm_GlobalTheory_LocM_Inhab_frame_of_frPt
 -- name    : GlobalTheory.LocM.Inhab.frame_of_frPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:06:17.019492+00:00
 -- url     : https://prove2.me/theorems/b6e977ae-706e-5bea-8bde-e5b4d8721a83

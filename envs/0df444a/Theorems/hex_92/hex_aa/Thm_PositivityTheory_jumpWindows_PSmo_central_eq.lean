@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_aa.Thm_PositivityTheory_jumpWindows_PSmo_central_eq
 -- name    : PositivityTheory.jumpWindows.PSmo.central_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:45:42.765067+00:00
 -- url     : https://prove2.me/theorems/92aa9f5c-2b68-52a3-a1fa-8f380ad0c610

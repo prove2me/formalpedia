@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ef.Thm_GlobalTheory_LevPullModel_lift_unique
 -- name    : GlobalTheory.LevPullModel.lift_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:50:33.813986+00:00
 -- url     : https://prove2.me/theorems/51efaa82-67b2-5185-a0b4-52f53766f493

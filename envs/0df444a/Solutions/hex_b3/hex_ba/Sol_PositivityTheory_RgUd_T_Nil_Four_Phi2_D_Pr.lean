@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for PositivityTheory.RgUd.T.Nil.Four.Phi2.D_Pr
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-09T17:37:44.099478+00:00
+-- url     : https://prove2.me/submissions/5b28c71a-a3ae-456f-8855-98fe9de61a26
+
+import Definitions.hex_28.hex_5a.Def_Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_CompactOrbits_NilpotentOrbits_FourierTransforms_CompP
+import Definitions.hex_48.hex_56.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsBoxInvariantSnd
+import Definitions.hex_82.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLocallyConstantAddChar
+import Definitions.hex_17.hex_97.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_PadicIsNonarchimedeanLocalField
+import Definitions.hex_9f.hex_3f.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AddCharConductorIntegersContinuousNeOneStatement
+import Definitions.hex_b9.hex_51.Def_Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_CompactOrbits_NilpotentOrbits_FourierTransforms_EInjective
+import Theorems.hex_ec.hex_3e.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_D_E
+import Theorems.hex_47.hex_69.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_G_det
+import Theorems.hex_c9.hex_e8.Thm_GlobalTheory_IsSymplecticBasisOfType_isUnit
+import Theorems.hex_40.hex_f8.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_Base0_G_det
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix MeasureTheory GroundTheory.Automorphic.Whittaker GlobalTheory.SplitWeil
+open PositivityTheory PositivityTheory.RgUd PositivityTheory.RgUd.T PositivityTheory.RgUd.T.Nil PositivityTheory.RgUd.T.Nil.Four PositivityTheory.RgUd.T.Nil.Four.Phi2
+open PositivityTheory.RgUd.T PositivityTheory.RgUd.T.Nil
+variable {k : Type} [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k] {n : ℕ}
+  (Z : Subalgebra k (Matrix (Fin n) (Fin n) k))
+variable {Z}
+variable (Z)
+variable {Z}
+omit [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k]
+namespace PositivityTheory.RgUd.T.Nil.Four.Phi2
+theorem _root_.solution (hZ : CR Z) (h : Hyp Z) (x : Matrix (Fin n) (Fin n) k) : D Z (Pr Z x) = D Z x := by
+  rw [Pr, D_E, mulVec_mulVec, mul_nonsing_inv _ (Ne.isUnit (G_det hZ h)), one_mulVec]
+end PositivityTheory.RgUd.T.Nil.Four.Phi2

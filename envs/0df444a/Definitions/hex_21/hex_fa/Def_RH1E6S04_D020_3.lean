@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_fa.Def_RH1E6S04_D020_3
 -- name    : RH1E6S04_D020_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T09:08:31.775726+00:00
 -- url     : https://prove2.me/theorems/21faa04d-7eb2-4160-9b33-fa43087fdf74
 -- title:

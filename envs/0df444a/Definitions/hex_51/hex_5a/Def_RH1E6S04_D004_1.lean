@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_5a.Def_RH1E6S04_D004_1
 -- name    : RH1E6S04_D004_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T08:31:15.625185+00:00
 -- url     : https://prove2.me/theorems/515a6f72-26f6-4aa7-9e59-46ac6c999a44
 -- title:

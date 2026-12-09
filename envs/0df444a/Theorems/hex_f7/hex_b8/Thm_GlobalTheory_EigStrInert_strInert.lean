@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b8.Thm_GlobalTheory_EigStrInert_strInert
 -- name    : GlobalTheory.EigStrInert.strInert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:14:02.292327+00:00
 -- url     : https://prove2.me/theorems/f7b8a421-e141-592f-8ad7-a04da489eed1

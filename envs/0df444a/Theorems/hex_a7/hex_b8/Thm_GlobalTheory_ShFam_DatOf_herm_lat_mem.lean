@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b8.Thm_GlobalTheory_ShFam_DatOf_herm_lat_mem
 -- name    : GlobalTheory.ShFam.DatOf.herm_lat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:09:45.551078+00:00
 -- url     : https://prove2.me/theorems/a7b813d2-d3a1-532e-90a1-caf0462ebc38

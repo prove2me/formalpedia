@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_62.Def_RH1E6S04_D070_0
 -- name    : RH1E6S04_D070_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T11:00:57.47308+00:00
 -- url     : https://prove2.me/theorems/e7627cbe-6b75-4d0c-b95a-5c676e7b0291
 -- title:

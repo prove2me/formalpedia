@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_5c.Thm_GlobalTheory_Spread_dvd_of_dvd_near_closedFibre
 -- name    : GlobalTheory.Spread.dvd_of_dvd_near_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:52:00.864559+00:00
 -- url     : https://prove2.me/theorems/5f5c63a8-5268-5142-9c6e-d73cb489bd2c

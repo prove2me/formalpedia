@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_49.Thm_GlobalTheory_ShFam_CarriesAt_Par_diag_ne
 -- name    : GlobalTheory.ShFam.CarriesAt.Par.diag_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:07:40.925381+00:00
 -- url     : https://prove2.me/theorems/7b4977c1-2215-5179-8186-6731a0acf708

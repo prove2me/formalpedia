@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c3.Thm_PositivityTheory_UnitarySelfGeneration_GF_valAt_unique
 -- name    : PositivityTheory.UnitarySelfGeneration.GF.valAt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:45:27.587888+00:00
 -- url     : https://prove2.me/theorems/29c36acf-0353-51b7-a54d-64916a2a9351

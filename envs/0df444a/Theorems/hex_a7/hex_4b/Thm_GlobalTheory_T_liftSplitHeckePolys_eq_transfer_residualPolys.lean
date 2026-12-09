@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_4b.Thm_GlobalTheory_T_liftSplitHeckePolys_eq_transfer_residualPolys
 -- name    : GlobalTheory.T.liftSplitHeckePolys_eq_transfer_residualPolys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:30:26.315138+00:00
 -- url     : https://prove2.me/theorems/a74b1bd8-e85e-5844-a553-2ab4aea95cf1

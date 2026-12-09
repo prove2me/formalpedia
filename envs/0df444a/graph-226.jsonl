@@ -4145,18 +4145,18 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HaarInfiniteGLLtTopOfInfiniteGLHaarMeasureLtTop", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
 {"parent": "GlobalTheory.JacHom.jacS_mul_levi", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WittExtensionHomMulEmbeddedAnisotropic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JacHom.jacS_mul_levi", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittSmallGroupEmbeddingMemPointwiseStabilizerIso", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeOrbitProjectorEigen", "via": ["statement"]}
-{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelActionMemCuspForms", "via": ["statement"]}
-{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_MemSuppOnIffIdemMulOfNatural", "via": ["statement"]}
-{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelMoveEigenlatticeSlopeDefinite", "via": ["statement"]}
-{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelActionPreservesIntegralCuspForms", "via": ["statement"]}
-{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LiftLaSpec", "via": ["statement"]}
-{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_EigLatLe", "via": ["statement"]}
-{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCuspOnRestrict", "via": ["statement"]}
-{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ISupIndepRangeInc", "via": ["statement"]}
-{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsUniqueFramedPointMoveUniversalTriple", "via": ["statement"]}
-{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Formalism_LocalToGlobal_ProjectiveLattices_SpMapAlgHomId", "via": ["statement"]}
-{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsOpenImmersionOfSection", "via": ["statement"]}
+{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeOrbitProjectorEigen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelActionMemCuspForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_MemSuppOnIffIdemMulOfNatural", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelMoveEigenlatticeSlopeDefinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelActionPreservesIntegralCuspForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LiftLaSpec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_EigLatLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCuspOnRestrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ISupIndepRangeInc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsUniqueFramedPointMoveUniversalTriple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Formalism_LocalToGlobal_ProjectiveLattices_SpMapAlgHomId", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefPt.OrbitGeo.exists_mulAction", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsOpenImmersionOfSection", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeSplitGen.FinF.ev_inc", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitLocF", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeSplitGen.FinF.ev_inc", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsIsPrimeIdemOfComp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeSplitGen.FinF.ev_inc", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFinPartEqOneMulInvMemSplitCongruenceIdeles", "via": ["solution", "statement"]}
@@ -42013,14 +42013,14 @@
 {"parent": "GlobalTheory.Unf.TransvDec.prod_jY", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnitaryTransvectionEqLeviUnipotentProduct", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unf.TransvDec.prod_jY", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unf.TransvDec.prod_jY", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SobContId", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_RallisInnerProduct_ExistsCommonLevelSobolevBoundWeilCompact", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DRhoSumAndSobOLe", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_CovolOneIntegralAdd", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_EqZeroOfLintegralEqZero", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralNormSqEqToL2", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaFunctionHeisenbergWordSupLeLevelPow", "via": ["statement"]}
+{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SobContId", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_RallisInnerProduct_ExistsCommonLevelSobolevBoundWeilCompact", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DRhoSumAndSobOLe", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_CovolOneIntegralAdd", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_EqZeroOfLintegralEqZero", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralNormSqEqToL2", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.ThetaComplete.complete", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaFunctionHeisenbergWordSupLeLevelPow", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k1933", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.ae_zero_count_eq_intersection", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.ae_zero_count_eq_intersection", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsPresents_abafc9138d90d841", "via": ["solution", "statement"]}

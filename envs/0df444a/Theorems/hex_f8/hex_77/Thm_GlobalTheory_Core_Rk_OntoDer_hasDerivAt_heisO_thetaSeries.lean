@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_77.Thm_GlobalTheory_Core_Rk_OntoDer_hasDerivAt_heisO_thetaSeries
 -- name    : GlobalTheory.Core.Rk.OntoDer.hasDerivAt_heisO_thetaSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:16:26.982001+00:00
 -- url     : https://prove2.me/theorems/f8770875-ed67-5b02-8b0c-8bccb1e8352b

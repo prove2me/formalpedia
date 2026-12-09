@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c8.Thm_PositivityTheory_Rg_BcB_E_E3_centeig_trace_eq
 -- name    : PositivityTheory.Rg.BcB.E.E3.centeig.trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:43:18.468095+00:00
 -- url     : https://prove2.me/theorems/ccc83708-8f1d-533d-88c6-549b73e817d1

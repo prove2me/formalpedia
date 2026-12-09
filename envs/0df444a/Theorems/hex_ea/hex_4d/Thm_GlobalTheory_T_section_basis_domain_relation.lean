@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_4d.Thm_GlobalTheory_T_section_basis_domain_relation
 -- name    : GlobalTheory.T.section_basis_domain_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:38:26.714705+00:00
 -- url     : https://prove2.me/theorems/ea4d3381-450d-5175-bbd4-1ecb34b6d87e

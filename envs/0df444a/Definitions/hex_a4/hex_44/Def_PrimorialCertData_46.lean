@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_44.Def_PrimorialCertData_46
 -- name    : PrimorialCertData_46
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:47.70737+00:00
 -- url     : https://prove2.me/theorems/a4443ec0-adf9-45b6-ad10-8212a3efc56f
 -- title:

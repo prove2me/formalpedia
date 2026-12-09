@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_43.Thm_GlobalTheory_GoodMetric_RepBundle_lift_mem
 -- name    : GlobalTheory.GoodMetric.RepBundle.lift_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:37:37.823312+00:00
 -- url     : https://prove2.me/theorems/3c43d1b8-1a32-512e-8db8-84ef141eb063

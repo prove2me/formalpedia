@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b7.Thm_GlobalTheory_T_log_coordinates_exponent_is_coboundary
 -- name    : GlobalTheory.T.log_coordinates_exponent_is_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:36:01.932623+00:00
 -- url     : https://prove2.me/theorems/5cb76cd9-340b-544b-ab10-1f2114ce8052

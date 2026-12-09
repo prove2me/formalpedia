@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e8.Thm_GlobalTheory_Mem_Col2_DnLat_ok_dn_extF
 -- name    : GlobalTheory.Mem.Col2.DnLat.ok_dn_extF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:32:29.222415+00:00
 -- url     : https://prove2.me/theorems/39e8e84f-49ac-5519-9ff7-152771cf7457

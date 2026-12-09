@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c2.Thm_GlobalTheory_T_stdDecoratedLattice_rightTranslate_levelQ
 -- name    : GlobalTheory.T.stdDecoratedLattice_rightTranslate_levelQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:43:42.027048+00:00
 -- url     : https://prove2.me/theorems/00c24e30-c2ed-5860-be14-75cad836dad9

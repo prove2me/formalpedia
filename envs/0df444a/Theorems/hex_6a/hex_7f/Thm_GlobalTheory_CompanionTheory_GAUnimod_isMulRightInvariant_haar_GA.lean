@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7f.Thm_GlobalTheory_CompanionTheory_GAUnimod_isMulRightInvariant_haar_GA
 -- name    : GlobalTheory.CompanionTheory.GAUnimod.isMulRightInvariant_haar_GA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:51:34.099632+00:00
 -- url     : https://prove2.me/theorems/6a7f21b1-b263-57a9-91b0-4363548c0642

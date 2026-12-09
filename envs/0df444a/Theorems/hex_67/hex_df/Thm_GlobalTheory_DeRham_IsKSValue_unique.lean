@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_df.Thm_GlobalTheory_DeRham_IsKSValue_unique
 -- name    : GlobalTheory.DeRham.IsKSValue.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:07:58.723376+00:00
 -- url     : https://prove2.me/theorems/67df6673-da8d-5c3b-b9e2-3bc7de5c4717

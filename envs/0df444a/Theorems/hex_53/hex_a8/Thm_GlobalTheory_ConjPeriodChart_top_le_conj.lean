@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a8.Thm_GlobalTheory_ConjPeriodChart_top_le_conj
 -- name    : GlobalTheory.ConjPeriodChart.top_le_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:13:35.002474+00:00
 -- url     : https://prove2.me/theorems/53a8d021-235c-5b03-a5c0-bad5e2fee3f4

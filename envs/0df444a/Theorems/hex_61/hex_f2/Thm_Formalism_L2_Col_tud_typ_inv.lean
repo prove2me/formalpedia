@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f2.Thm_Formalism_L2_Col_tud_typ_inv
 -- name    : Formalism.L2.Col.tud_typ_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:49:17.789305+00:00
 -- url     : https://prove2.me/theorems/61f25109-07f6-560c-ae43-29ad5463c753

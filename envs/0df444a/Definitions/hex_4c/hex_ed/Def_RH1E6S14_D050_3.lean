@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_ed.Def_RH1E6S14_D050_3
 -- name    : RH1E6S14_D050_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T05:24:27.050332+00:00
 -- url     : https://prove2.me/theorems/4ced5a16-6138-40b9-a70a-652b6cf0e578
 -- title:

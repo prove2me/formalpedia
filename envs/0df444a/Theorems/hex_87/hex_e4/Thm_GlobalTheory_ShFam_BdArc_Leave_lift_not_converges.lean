@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e4.Thm_GlobalTheory_ShFam_BdArc_Leave_lift_not_converges
 -- name    : GlobalTheory.ShFam.BdArc.Leave.lift_not_converges
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:40:41.070516+00:00
 -- url     : https://prove2.me/theorems/87e4dd91-65f6-5158-adb3-69bb2db5bcff

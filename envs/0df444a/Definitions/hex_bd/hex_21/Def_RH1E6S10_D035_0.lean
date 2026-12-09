@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_21.Def_RH1E6S10_D035_0
 -- name    : RH1E6S10_D035_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T22:48:59.606175+00:00
 -- url     : https://prove2.me/theorems/bd21aece-8b7b-457a-aae0-e93b5bd2ef19
 -- title:

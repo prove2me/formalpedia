@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynBrooks.lower_sparse_bank_program
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-09T14:27:47.979751+00:00
 -- url     : https://prove2.me/submissions/5111e2c2-ea4a-40a3-aebe-ebe4a1755b73
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_df.hex_b5.Thm_DynBrooks_compile_packed_bank_steps
 import Theorems.hex_20.hex_41.Thm_DynBrooks_bank_step_encoding_online

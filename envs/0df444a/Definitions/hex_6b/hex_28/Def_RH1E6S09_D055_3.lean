@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_28.Def_RH1E6S09_D055_3
 -- name    : RH1E6S09_D055_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T10:42:50.510693+00:00
 -- url     : https://prove2.me/theorems/6b284ab5-0558-4406-b421-9e79b43a328a
 -- title:

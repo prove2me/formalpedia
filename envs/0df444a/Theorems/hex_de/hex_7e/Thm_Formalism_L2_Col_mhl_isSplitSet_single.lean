@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_7e.Thm_Formalism_L2_Col_mhl_isSplitSet_single
 -- name    : Formalism.L2.Col.mhl_isSplitSet_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:04:47.010483+00:00
 -- url     : https://prove2.me/theorems/de7eaf4e-169e-5c15-9948-241a86b40db3

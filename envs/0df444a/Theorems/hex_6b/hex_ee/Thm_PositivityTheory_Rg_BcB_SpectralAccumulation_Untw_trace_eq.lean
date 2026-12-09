@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ee.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Untw_trace_eq
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Untw.trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:44:09.560739+00:00
 -- url     : https://prove2.me/theorems/6beee824-ce96-59ce-a910-e29845e71e5e

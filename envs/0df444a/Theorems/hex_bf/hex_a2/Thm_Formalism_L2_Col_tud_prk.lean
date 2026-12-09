@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a2.Thm_Formalism_L2_Col_tud_prk
 -- name    : Formalism.L2.Col.tud_prk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:48:05.509529+00:00
 -- url     : https://prove2.me/theorems/bfa2213f-6abb-58a9-9229-b89828b81fe0

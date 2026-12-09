@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_cd.Thm_P2M_GlobalTheory_AdTh_VecFock_vec_fock_ofFive__5c95e0757d55
 -- name    : P2M_GlobalTheory_AdTh_VecFock_vec_fock_ofFive__5c95e0757d55
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:39:02.45679+00:00
 -- url     : https://prove2.me/theorems/b2cd066b-a5dd-585c-ad43-6d74651157ce

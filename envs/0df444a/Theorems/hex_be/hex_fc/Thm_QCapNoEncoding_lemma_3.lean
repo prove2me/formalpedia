@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_fc.Thm_QCapNoEncoding_lemma_3
 -- name    : QCapNoEncoding.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:39:34.023209+00:00
 -- url     : https://prove2.me/theorems/befc399c-a236-52a6-8859-cf659e0cd599

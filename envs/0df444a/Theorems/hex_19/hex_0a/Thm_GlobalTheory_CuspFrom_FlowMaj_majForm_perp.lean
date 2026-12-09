@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_0a.Thm_GlobalTheory_CuspFrom_FlowMaj_majForm_perp
 -- name    : GlobalTheory.CuspFrom.FlowMaj.majForm_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:19:23.6016+00:00
 -- url     : https://prove2.me/theorems/190a8b89-30a3-5004-9cde-75037466d45f

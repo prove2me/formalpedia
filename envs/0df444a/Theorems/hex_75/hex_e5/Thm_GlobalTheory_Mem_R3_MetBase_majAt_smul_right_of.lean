@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e5.Thm_GlobalTheory_Mem_R3_MetBase_majAt_smul_right_of
 -- name    : GlobalTheory.Mem.R3.MetBase.majAt_smul_right_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:35:58.503432+00:00
 -- url     : https://prove2.me/theorems/75e5ee93-df3a-5b61-bb91-dd2d63f9b6ed

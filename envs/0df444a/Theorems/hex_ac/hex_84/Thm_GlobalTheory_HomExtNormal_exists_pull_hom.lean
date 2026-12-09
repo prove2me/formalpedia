@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_84.Thm_GlobalTheory_HomExtNormal_exists_pull_hom
 -- name    : GlobalTheory.HomExtNormal.exists_pull_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:49:21.07298+00:00
 -- url     : https://prove2.me/theorems/ac84946d-663a-5550-9f00-d4bfc935e734

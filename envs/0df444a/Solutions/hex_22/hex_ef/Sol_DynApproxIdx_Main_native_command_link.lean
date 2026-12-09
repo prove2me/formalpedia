@@ -1,0 +1,713 @@
+-- Prove2me | solution 1 for DynApproxIdx.Main.native_command_link
+-- status  : ACCEPTED   (prove)
+-- author  : @jonas
+-- created : 2026-12-09T18:23:02.201709+00:00
+-- url     : https://prove2.me/submissions/5cf8127e-0271-4fd4-95f1-c4b45260318e
+
+import Definitions.hex_00.hex_89.Def_DynApproxIdx_Main_CommandLink
+
+namespace DynApproxIdx.Main.RangeTree.RAM
+open DynBrooks
+
+@[simp] theorem length_code (b : Block) (pc : ℕ) : (b.code pc).length = b.size := by
+  induction b generalizing pc <;> simp [Block.code, Block.size, *] <;> omega
+
+theorem At.left {P x y : Program} {pc} (h : At P pc (x ++ y)) : At P pc x := by
+  intro i hi
+  rw [h i (by simp; omega), List.getElem?_append_left hi]
+
+theorem At.right {P x y : Program} {pc} (h : At P pc (x ++ y)) : At P (pc+x.length) y := by
+  intro i hi
+  rw [Nat.add_assoc, h (x.length+i) (by simp [hi]), List.getElem?_append_right (by omega)]
+  simp
+
+theorem At.head {P : Program} {pc op rest} (h : At P pc (op :: rest)) : P[pc]? = some op := by
+  simpa using h 0 (by simp)
+
+theorem At.tail {P : Program} {pc op rest} (h : At P pc (op :: rest)) : At P (pc+1) rest := by
+  exact At.right (x := [op]) h
+
+private theorem branch_parts {P : Program} {r pc} {x y : Block}
+    (h : At P pc ((Block.branch r x y).code pc)) :
+    P[pc]? = some (.bltz r (pc+2+y.size)) ∧ At P (pc+1) (y.code (pc+1)) ∧
+    P[pc+1+y.size]? = some (.jmp (pc+(2+x.size+y.size))) ∧
+    At P (pc+2+y.size) (x.code (pc+2+y.size)) := by
+  simp only [Block.code, List.append_assoc, List.singleton_append] at h
+  have tail := h.tail
+  have after := tail.right
+  simp only [length_code] at after
+  refine ⟨h.head, tail.left, after.head, ?_⟩
+  convert after.tail using 1; omega
+
+private theorem loop_parts {P : Program} {r pc} {x : Block}
+    (h : At P pc ((Block.loop r x).code pc)) :
+    P[pc]? = some (.bltz r (pc+2)) ∧ P[pc+1]? = some (.jmp (pc+(3+x.size))) ∧
+    At P (pc+2) (x.code (pc+2)) ∧ P[pc+2+x.size]? = some (.jmp pc) := by
+  simp only [Block.code, List.cons_append, List.nil_append] at h
+  have tail := h.tail.tail
+  refine ⟨h.head, h.tail.head, tail.left, ?_⟩
+  simpa using tail.right.head
+
+theorem run_add {w} (P : Program) (ω : ℕ → BitVec w) (st : Config w) (t u : ℕ) :
+    run P ω st (t+u) = run P ω (run P ω st t) u := by
+  rw [Nat.add_comm t u, run, Function.iterate_add_apply]
+  rfl
+
+private theorem prim_sound {P : Program} {w} (ω : ℕ → BitVec w) (st : Config w) (op : Prim)
+    {t : State w} (hp : P[st.pc]? = some op.instr) (he : op.eval (view st) = some t) :
+    (step P ω st).pc = st.pc+1 ∧ view (step P ω st) = t := by
+  cases op <;> simp only [Prim.instr] at hp <;> simp only [step, hp, BitVec.or_self]
+  all_goals first
+    | exact ⟨rfl, Option.some.inj he⟩
+    | exact ⟨rfl, (Option.some.inj (show some _ = some t from he))⟩
+    | cases hi : st.input <;> simp [Prim.eval, view, hi] at he ⊢ <;> first | exact he | (subst t; exact ⟨rfl, rfl⟩)
+
+private theorem jump_step {P : Program} {w} {ω : ℕ → BitVec w} {st : Config w} {dest}
+    (h : P[st.pc]? = some (.jmp dest)) : step P ω st = {st with pc := dest} := by
+  rw [step, h]
+
+theorem Exec.sound {w} {b : Block} {s t : State w} {n} (h : Exec b s n t) :
+    ∀ (P : Program) (ω : ℕ → BitVec w) (pc : ℕ) (st : Config w),
+      At P pc (b.code pc) → st.pc = pc → view st = s →
+      (run P ω st n).pc = pc+b.size ∧ view (run P ω st n) = t := by
+  induction h with
+  | skip => intro P ω pc st ha hpc hv; exact ⟨hpc,hv⟩
+  | @prim op s t ok =>
+    intro P ω pc st ha hpc hv
+    have := prim_sound ω st op (hpc ▸ ha.head) (hv ▸ ok)
+    simpa [run, hpc, Block.size] using this
+  | @seq x y s u t m n left right ihx ihy =>
+    intro P ω pc st ha hpc hv
+    obtain ⟨px, vx⟩ := ihx P ω pc st ha.left hpc hv
+    have py := ihy P ω (pc+x.size) _ (by simpa using ha.right) px vx
+    simpa only [run_add, Block.size, Nat.add_assoc] using py
+  | @yes r x y s t n test next ih =>
+    intro P ω pc st ha hpc hv
+    obtain ⟨head, _, _, hx⟩ := branch_parts ha
+    have ht : (st.mem r).msb = true := by simpa [← hv, view] using test
+    have hs : step P ω st = {st with pc := pc+2+y.size} := by simp [step, hpc, head, ht]
+    have hn := ih P ω _ (step P ω st) hx (by simp [hs]) (by simpa [hs, view] using hv)
+    rw [run_add]
+    change (run P ω (step P ω st) n).pc = _ ∧ _
+    exact ⟨hn.1.trans (by simp [Block.size]; omega), hn.2⟩
+  | @no r x y s t n test next ih =>
+    intro P ω pc st ha hpc hv
+    obtain ⟨head, hy, ret, _⟩ := branch_parts ha
+    have ht : (st.mem r).msb = false := by simpa [← hv, view] using test
+    have hs : step P ω st = {st with pc := pc+1} := by simp [step, hpc, head, ht]
+    obtain ⟨pn,vn⟩ := ih P ω _ (step P ω st) hy (by simp [hs]) (by simpa [hs, view] using hv)
+    rw [run_add, run_add]
+    change (step P ω (run P ω (step P ω st) n)).pc = _ ∧ view (step P ω (run P ω (step P ω st) n)) = _
+    rw [jump_step (pn ▸ ret)]
+    exact ⟨rfl, vn⟩
+  | @stop r x s test =>
+    intro P ω pc st ha hpc hv
+    obtain ⟨head, jump, _, _⟩ := loop_parts ha
+    have ht : (st.mem r).msb = false := by simpa [← hv, view] using test
+    change (step P ω (step P ω st)).pc = _ ∧ view (step P ω (step P ω st)) = _
+    have hs : step P ω st = {st with pc := pc+1} := by simp [step, hpc, head, ht]
+    rw [hs, jump_step jump]
+    exact ⟨rfl, hv⟩
+  | @more r x s u t m n test body rest ihb ihr =>
+    intro P ω pc st ha hpc hv
+    obtain ⟨head, _, hx, ret⟩ := loop_parts ha
+    have ht : (st.mem r).msb = true := by simpa [← hv, view] using test
+    have hs : step P ω st = {st with pc := pc+2} := by simp [step, hpc, head, ht]
+    obtain ⟨pn,vn⟩ := ihb P ω _ (step P ω st) hx (by simp [hs]) (by simpa [hs, view] using hv)
+    let mid := run P ω (step P ω st) m
+    have hj : step P ω mid = {mid with pc := pc} := jump_step (pn ▸ ret)
+    have next := ihr P ω pc (step P ω mid) ha (by simp [hj]) (by simpa [hj, view] using vn)
+    rw [run_add, run_add, run_add]
+    exact next
+
+end DynApproxIdx.Main.RangeTree.RAM
+
+namespace DynApproxIdx.Main.RangeTree.RAM
+
+/-- Deterministic execution of loop-free code; loops are handled by induction on their runs. -/
+def straight {w : ℕ} : Block → State w → Option (State w)
+  | .skip, s => some s
+  | .prim p, s => p.eval s
+  | .seq x y, s => (straight x s).bind (straight y)
+  | .branch r x y, s => if (s.mem r).msb then straight x s else straight y s
+  | .loop _ _, _ => none
+
+theorem straight_exec {w} {b : Block} {s t : State w} (h : straight b s = some t) :
+    ∃ n ≤ b.size, Exec b s n t := by
+  induction b generalizing s t with
+  | skip => cases h; exact ⟨0, le_rfl, .skip _⟩
+  | prim op => exact ⟨1, le_rfl, .prim h⟩
+  | seq a b ia ib =>
+    change (straight a s).bind _ = some t at h
+    obtain ⟨u, hu, ht⟩ := Option.bind_eq_some_iff.mp h
+    obtain ⟨m, hm, he⟩ := ia hu
+    obtain ⟨n, hn, hf⟩ := ib ht
+    exact ⟨m+n, Nat.add_le_add hm hn, .seq he hf⟩
+  | branch r x y ix iy =>
+    cases ht : (s.mem r).msb with
+    | true =>
+      obtain ⟨n,hn,he⟩ := ix (by simpa [straight, ht] using h)
+      exact ⟨1+n, by simp [Block.size]; omega, .yes ht he⟩
+    | false =>
+      obtain ⟨n,hn,he⟩ := iy (by simpa [straight, ht] using h)
+      exact ⟨1+n+1, by simp [Block.size]; omega, .no ht he⟩
+  | loop => cases h
+
+structure Frame {w : ℕ} (r : ℕ) (s t : State w) : Prop where
+  mem : ∀ i, Outside r i → t.mem i = s.mem i
+  input : t.input = s.input
+  output : t.output = s.output
+
+theorem Frame.refl {w} (r) (s : State w) : Frame r s s := ⟨fun _ _ => rfl, rfl, rfl⟩
+theorem Frame.trans {w r} {s u t : State w} (h : Frame r s u) (j : Frame r u t) : Frame r s t :=
+  ⟨fun i hi => (j.mem i hi).trans (h.mem i hi), j.input.trans h.input, j.output.trans h.output⟩
+theorem Frame.lower {w r r'} {s t : State w} (h : Frame r s t) (le : r' ≤ r) : Frame r' s t :=
+  ⟨fun i hi => h.mem i (hi.imp (fun h => h.trans_le le) id), h.input, h.output⟩
+
+@[simp] theorem put_here {w} (s : State w) (r) (x : BitVec w) : (put s r x).mem r = x := by simp [put]
+theorem put_away {w} (s : State w) (r i) (x : BitVec w) (h : i ≠ r) : (put s r x).mem i = s.mem i := by
+  simp [put, Function.update_of_ne h]
+
+theorem framePut {w} (s : State w) {r i} (v : BitVec w) (h₁ : r ≤ i) (h₂ : i < 128) :
+    Frame r s (put s i v) :=
+  ⟨fun j hj => put_away _ _ _ _ (by rcases hj with hj | hj <;> omega), rfl, rfl⟩
+
+/-- Expressions only use registers from r through r + need - 1. -/
+
+theorem Expr.need_pos (e : Expr) : 0 < e.need := by
+  induction e <;> simp [Expr.need, *]
+
+
+theorem Frame.agrees {w r} {s t : State w} (f : Frame r s t) (hr : 64 ≤ r) {m} (h : Agrees s m) :
+    Agrees t m := fun i hi => (congrArg BitVec.toNat ((f.lower hr).mem i hi)).trans (h i hi)
+
+def Op.valid (w x y : ℕ) : Op → Prop
+  | .sub => 2*x < 2^w ∧ 2*y < 2^w
+  | .pair => 2*x < 2^w ∧ 2*y < 2^w ∧ Nat.pair x y < 2^w
+  | .min => 2*x < 2^w ∧ 2*y < 2^w
+  | op => op.nat x y < 2^w
+
+def Expr.valid (w : ℕ) (m : ℕ → ℕ) : Expr → Prop
+  | .lit n => n < 2^w
+  | .reg i => Outside 64 i
+  | .load a => a.valid w m ∧ Outside 64 (a.eval m)
+  | .bin op a b => a.valid w m ∧ b.valid w m ∧ op.valid w (a.eval m) (b.eval m)
+
+/-- The choice of word width leaves all compared operands in the lower unsigned half. -/
+theorem sub_sign {w} (x y : BitVec w) (hx : 2*x.toNat < 2^w) (hy : 2*y.toNat < 2^w) :
+    (x-y).msb = decide (x.toNat < y.toNat) := by
+  apply Bool.eq_iff_iff.mpr
+  rw [BitVec.msb_eq_true_iff_two_mul_ge, decide_eq_true_eq]
+  by_cases lt : x.toNat < y.toNat
+  · rw [BitVec.toNat_sub_of_lt (show x < y from lt)]
+    omega
+  · rw [BitVec.toNat_sub_of_le (show y ≤ x from Nat.le_of_not_gt lt)]
+    omega
+
+private theorem const_eval {w} (s : State w) (r n : ℕ) (hr : r+1 < 128) :
+    ∃ t, straight (constCode r n) s = some t ∧ t.mem r = BitVec.ofNat w n ∧ Frame r s t := by
+  rw [constCode]
+  split
+  next hz =>
+    subst n
+    exact ⟨_,rfl,by simp,framePut s _ (le_refl r) (by omega)⟩
+  split
+  next ho =>
+    subst n
+    exact ⟨_,rfl,by simp,framePut s _ (le_refl r) (by omega)⟩
+  next hz ho =>
+    obtain ⟨u, hu, hv, hf⟩ := const_eval s r (n/2) hr
+    let twice := put u r (u.mem r + u.mem r)
+    have htwo : twice.mem r = BitVec.ofNat w (n/2 + n/2) := by
+      simp only [twice, put_here, hv, BitVec.ofNat_add]
+    have ft := hf.trans (framePut u (u.mem r + u.mem r) (le_refl r) (by omega))
+    by_cases hbit : n%2=1
+    · let one := put twice (r+1) 1
+      refine ⟨put one r (one.mem r + one.mem (r+1)), ?_, ?_, ?_⟩
+      · simp [straight, hu, hbit, Prim.eval, twice, one]
+      · rw [put_here, show one.mem r = twice.mem r from put_away twice (r+1) r 1 (by omega), htwo,
+          show one.mem (r+1) = 1 from put_here ..]
+        have eq : n = n/2+n/2+1 := by omega
+        conv_rhs => rw [eq]
+        simp [BitVec.ofNat_add]
+      · exact (ft.trans (framePut twice 1 (by omega) hr)).trans (framePut one _ (le_refl r) (by omega))
+    · refine ⟨twice, ?_, ?_, ft⟩
+      · simp [straight, hu, hbit, Prim.eval, twice]
+      · rw [htwo]; congr 1; omega
+termination_by n
+decreasing_by omega
+
+private def Op.word {w} (op : Op) (x y : BitVec w) : BitVec w :=
+  match op with
+  | .add => x+y | .sub => if (x-y).msb then 0 else x-y
+  | .mul => x*y | .div => x.udiv y | .mod => x.umod y
+  | .min => if (x-y).msb then x else y
+  | .pair => if (x-y).msb then y*y+x else (x*x+x)+y
+
+private theorem straight_op {w} (s : State w) (r : ℕ) (op : Op) (room : r+2 < 128) :
+    ∃ t, straight (op.emit r) s = some t ∧ t.mem r = op.word (s.mem r) (s.mem (r+1)) ∧ Frame r s t := by
+  cases op <;> try exact ⟨_,rfl,put_here ..,framePut s _ (le_refl r) (by omega)⟩
+  all_goals
+    cases h : (s.mem r - s.mem (r+1)).msb <;>
+      simp only [Op.emit, seqs, List.foldr, straight, Prim.eval, Option.bind_some, put_here, h,
+        Bool.false_eq_true, if_false, if_true, Op.word] <;>
+      refine ⟨_, rfl, ?_, ?_⟩
+  all_goals simp [put]
+  all_goals
+    refine ⟨?_, rfl, rfl⟩
+    intro i hi
+    have h₀ : i ≠ r := by rcases hi with h | h <;> omega
+    have h₂ : i ≠ r+2 := by rcases hi with h | h <;> omega
+    simp [Function.update_of_ne, h₀, h₂]
+
+private theorem nat_op {w} (x y : BitVec w) (op : Op) (valid : op.valid w x.toNat y.toNat) :
+    (op.word x y).toNat = op.nat x.toNat y.toNat := by
+  cases op with
+  | sub =>
+    rw [Op.word, sub_sign _ _ valid.1 valid.2]
+    by_cases h : x.toNat < y.toNat
+    · simp [h, Op.nat, Nat.sub_eq_zero_of_le h.le]
+    · simp [h, Op.nat, BitVec.toNat_sub_of_le (show y ≤ x from Nat.le_of_not_gt h)]
+  | add => exact (BitVec.toNat_add ..).trans (Nat.mod_eq_of_lt valid)
+  | mul => exact (BitVec.toNat_mul ..).trans (Nat.mod_eq_of_lt valid)
+  | div => exact BitVec.toNat_udiv
+  | mod => exact BitVec.toNat_umod
+  | min =>
+    rw [Op.word, sub_sign _ _ valid.1 valid.2]
+    by_cases h : x.toNat < y.toNat <;> simp [h, Op.nat, Nat.min_def] <;> omega
+  | pair =>
+    obtain ⟨hx,hy,hv⟩ := valid
+    simp only [Op.word, sub_sign _ _ hx hy, decide_eq_true_eq, Op.nat]
+    rw [Nat.pair] at hv ⊢
+    split <;> simp_all [BitVec.toNat_add, BitVec.toNat_mul, Nat.mod_add_mod] <;> exact Nat.mod_eq_of_lt hv
+
+theorem expr_eval {w} (e : Expr) (m : ℕ → ℕ) (valid : e.valid w m) (r : ℕ)
+    (lo : 64 ≤ r) (hi : r+e.need ≤ 128) (s : State w) (ha : Agrees s m) :
+    ∃ t, straight (e.emit r) s = some t ∧ (t.mem r).toNat = e.eval m ∧ Frame r s t := by
+  induction e generalizing r s with
+  | lit n =>
+    obtain ⟨t, ht, hv, hf⟩ := const_eval s r n (by simp [Expr.need] at hi; omega)
+    exact ⟨t,ht,by rw [hv, BitVec.toNat_ofNat, Nat.mod_eq_of_lt valid]; rfl,hf⟩
+  | reg i =>
+    refine ⟨_, rfl, ?_, framePut s _ (le_refl r) (by simp [Expr.need] at hi; omega)⟩
+    rw [put_here]
+    exact ha i valid
+  | load a ih =>
+    obtain ⟨u, hu, hv, hf⟩ := ih valid.1 r lo hi s ha
+    refine ⟨put u r (u.mem (u.mem r).toNat), ?_, ?_, ?_⟩
+    · simp [Expr.emit, straight, hu, Prim.eval]
+    · rw [put_here, hv]; exact hf.agrees lo ha _ valid.2
+    · exact hf.trans (framePut u _ (le_refl r) (by have := a.need_pos; change r+a.need ≤ 128 at hi; omega))
+  | bin op a b ia ib =>
+    change r+max 3 (max a.need (b.need+1)) ≤ 128 at hi
+    obtain ⟨u, hu, hx, fu⟩ := ia valid.1 r lo (by omega) s ha
+    obtain ⟨v, hv, hy, fv⟩ := ib valid.2.1 (r+1) (by omega) (by omega) u (fu.agrees lo ha)
+    obtain ⟨t, ht, hz, ft⟩ := straight_op v r op (by omega)
+    have hx' : (v.mem r).toNat = a.eval m := by rw [fv.mem r (Or.inl (by omega)), hx]
+    refine ⟨t, ?_, ?_, (fu.trans (fv.lower (by omega))).trans ft⟩
+    · simp [Expr.emit, straight, hu, hv, ht]
+    · rw [hz, nat_op, hx', hy]; rfl
+      simpa only [hx', hy] using valid.2.2
+
+end DynApproxIdx.Main.RangeTree.RAM
+
+namespace DynApproxIdx.Main.RangeTree.RAM
+
+
+theorem Matches.frame {w r} {s : NatState} {u v : State w} (m : Matches s u) (f : Frame r u v)
+    (lo : 64 ≤ r) : Matches s v :=
+  ⟨f.agrees lo m.mem, f.input.trans m.input, f.output.trans m.output⟩
+
+theorem Matches.put {w} {s : NatState} {v : State w} (m : Matches s v) (i : ℕ) (x : BitVec w) :
+    Matches (s.put i x.toNat) (put v i x) := by
+  refine ⟨?_,m.input,m.output⟩
+  intro j hj
+  by_cases eq : j=i
+  · subst j; simp [NatState.put]
+  · rw [put_away v i j x eq]; simpa [NatState.put, Function.update_of_ne eq] using m.mem j hj
+
+def CompareOK (w : ℕ) (s : NatState) (a b : Expr) : Prop :=
+  a.valid w s.mem ∧ b.valid w s.mem ∧ 2*a.eval s.mem < 2^w ∧ 2*b.eval s.mem < 2^w
+
+/-- Natural-number semantics with explicit arithmetic and address preconditions.
+One tick is charged per assignment or input/output operation and per guard evaluation. -/
+abbrev NEval (w : ℕ) := Executes (fun s e => e.valid w s.mem) (CompareOK w) (fun x => x < 2^w)
+
+/-- Static register disjointness. Each test and each two-argument store evaluates
+its second operand starting at 65 in order to preserve register 64. -/
+
+private theorem cmp_run {w} {s : NatState} {v : State w} {a b : Expr} (m : Matches s v)
+    (ok : CompareOK w s a b) (room : 64+a.need ≤ 128 ∧ 65+b.need ≤ 128) :
+    ∃ n u, n ≤ (testCode a b).size ∧ Exec (testCode a b) v n u ∧ Matches s u ∧
+      (u.mem 64).msb = decide (a.eval s.mem < b.eval s.mem) := by
+  obtain ⟨u, hu, hx, fu⟩ := expr_eval a _ ok.1 64 (by decide) room.1 v m.mem
+  obtain ⟨z, hz, hy, fz⟩ := expr_eval b _ ok.2.1 65 (by decide) room.2 u ((m.frame fu (by decide)).mem)
+  have he : straight (testCode a b) v = some (put z 64 (z.mem 64 - z.mem 65)) := by
+    simp [testCode, straight, hu, hz, Prim.eval]
+  obtain ⟨n,hn,hex⟩ := straight_exec he
+  have hx' : (z.mem 64).toNat = a.eval s.mem := by rw [fz.mem 64 (Or.inl (by decide)), hx]
+  refine ⟨n,_,hn,hex, ((m.frame fu (by decide)).frame fz (by decide)).frame
+    (framePut z _ (le_refl 64) (by decide)) (le_refl 64), ?_⟩
+  rw [put_here, sub_sign, hx', hy]
+  · rw [hx']; exact ok.2.2.1
+  · rw [hy]; exact ok.2.2.2
+
+private theorem seq_inv {w} {a b : Block} {s t : State w} {n} (h : Exec (.seq a b) s n t) :
+    ∃ i j u, n = i+j ∧ Exec a s i u ∧ Exec b u j t := by
+  cases h with
+  | seq ha hb => exact ⟨_,_,_,rfl,ha,hb⟩
+
+/-- A fixed command has constant overhead per source tick, independent of the data,
+word size, surrounding code, and number of loop iterations. -/
+theorem NEval.compile {w c s t n} (he : NEval w c s n t) (room : c.room) (K : ℕ)
+    (budget : c.emit.size + 2 ≤ K) (v : State w) (hm : Matches s v) :
+    ∃ k z, k ≤ K*n ∧ Exec c.emit v k z ∧ Matches t z := by
+  induction he generalizing v with
+  | skip => exact ⟨0,v,by simp,.skip _,hm⟩
+  | @set r e s ok =>
+    obtain ⟨u,hu,hv,fu⟩ := expr_eval e _ ok 64 (by decide) room.2 v hm.mem
+    obtain ⟨k,hk,hx⟩ := straight_exec hu
+    refine ⟨k+1,put u r (u.mem 64), ?_, .seq hx (.prim rfl), ?_⟩
+    · simp [Cmd.emit,Block.size] at budget; omega
+    · simpa only [hv] using (hm.frame fu (by decide)).put r (u.mem 64)
+  | @store a e s ha ext ok =>
+    obtain ⟨u,hu,ax,fu⟩ := expr_eval a _ ha 64 (by decide) room.1 v hm.mem
+    obtain ⟨z,hz,ex,fz⟩ := expr_eval e _ ok 65 (by decide) room.2 u ((hm.frame fu (by decide)).mem)
+    obtain ⟨k,hk,hx⟩ := straight_exec hu
+    obtain ⟨j,hj,hy⟩ := straight_exec hz
+    have ax' : (z.mem 64).toNat = a.eval s.mem := by rw [fz.mem 64 (Or.inl (by decide)), ax]
+    refine ⟨k+(j+1), put z (z.mem 64).toNat (z.mem 65), ?_, .seq hx (.seq hy (.prim rfl)), ?_⟩
+    · simp [Cmd.emit,Block.size] at budget; omega
+    · rw [ax']
+      simpa only [ex] using (((hm.frame fu (by decide)).frame fz (by decide)).put (a.eval s.mem) (z.mem 65))
+  | @read r s x xs hx bound =>
+    have hv : v.input = x :: xs := hm.input.trans hx
+    let word := BitVec.ofNat w x
+    have hw : word.toNat = x := by simp [word, Nat.mod_eq_of_lt bound]
+    let z := {put v r word with input := xs}
+    refine ⟨1,z,by simp [Cmd.emit,Block.size] at budget; omega,.prim ?_, ?_⟩
+    · simp [Prim.eval, hv, z, word]
+    · have h := (hm.put r word).mem
+      rw [hw] at h
+      exact ⟨h,rfl,hm.output⟩
+  | @write e s ok =>
+    obtain ⟨u,hu,hv,fu⟩ := expr_eval e _ ok 64 (by decide) room v hm.mem
+    obtain ⟨k,hk,hx⟩ := straight_exec hu
+    have mu := hm.frame fu (by decide)
+    exact ⟨k+1,_,by simp [Cmd.emit,Block.size] at budget; omega,.seq hx (.prim rfl),
+      mu.mem, mu.input, by simp [hv, mu.output]⟩
+  | @seq a b s u t m n left right ia ib =>
+    simp only [Cmd.emit, Block.size] at budget
+    obtain ⟨i,z,hi,hx,hz⟩ := ia room.1 (by omega) v hm
+    obtain ⟨j,q,hj,hy,hq⟩ := ib room.2 (by omega) z hz
+    exact ⟨i+j,q, by rw [Nat.mul_add]; omega,.seq hx hy,hq⟩
+  | @yes a b x y s n t ok test step ih =>
+    simp only [Cmd.emit, Block.size] at budget
+    obtain ⟨i,z,hi,hc,hz,cmp⟩ := cmp_run hm ok room.1
+    obtain ⟨j,q,hj,hy,hq⟩ := ih room.2.1 (by omega) z hz
+    exact ⟨i+(1+j),q,by rw [Nat.mul_add, Nat.mul_one]; omega,
+      .seq hc (.yes (by simpa [test] using cmp) hy),hq⟩
+  | @no a b x y s n t ok test step ih =>
+    simp only [Cmd.emit, Block.size] at budget
+    obtain ⟨i,z,hi,hc,hz,cmp⟩ := cmp_run hm ok room.1
+    obtain ⟨j,q,hj,hy,hq⟩ := ih room.2.2 (by omega) z hz
+    exact ⟨i+(1+j+1),q,by rw [Nat.mul_add, Nat.mul_one]; omega,
+      .seq hc (.no (by simpa [Nat.not_lt.mpr test] using cmp) hy),hq⟩
+  | @stop a b x s ok test =>
+    simp only [Cmd.emit, Block.size] at budget
+    obtain ⟨i,z,hi,hc,hz,cmp⟩ := cmp_run hm ok room.1
+    exact ⟨i+2,z,by omega,.seq hc (.stop (by simpa [Nat.not_lt.mpr test] using cmp)),hz⟩
+  | @more a b x s u t m n ok test body rest ib ir =>
+    obtain ⟨i,z,hi,hc,hz,cmp⟩ := cmp_run hm ok room.1
+    obtain ⟨j,v',hj,hb,hv'⟩ := ib room.2 (by simp only [Cmd.emit, Block.size] at budget; omega) z hz
+    obtain ⟨k,q,hk,hr,hq⟩ := ir room budget v' hv'
+    obtain ⟨g,f,mid,eq,hg,hl⟩ := seq_inv hr
+    refine ⟨i+(1+(j+g)+1+f),q,?_, .seq hc (.more (by simpa [test] using cmp) (.seq hb hg) hl),hq⟩
+    simp only [Cmd.emit, Block.size] at budget
+    rw [Nat.mul_add, Nat.mul_add, Nat.mul_one]
+    omega
+
+end DynApproxIdx.Main.RangeTree.RAM
+
+namespace DynApproxIdx.Main.RangeTree.RAM
+
+/-- Only literal, register, and loaded data values have to fit under R. An address
+computed transiently by nested pairings may be much larger. -/
+
+private theorem degree_pos (e : Expr) : 0 < e.degree := by induction e <;> simp [Expr.degree, *]
+
+private theorem op_bound (op : Op) {x y p : ℕ} (hp : 2 ≤ p) (hx : x < p) (hy : y < p) :
+    op.nat x y < p^2 := by
+  have large : p ≤ p^2 := by nlinarith
+  cases op with
+  | add => dsimp [Op.nat]; nlinarith [Nat.mul_le_mul_right p hp]
+  | sub => exact (Nat.sub_le ..).trans_lt (hx.trans_le large)
+  | mul => dsimp [Op.nat]; rw [pow_two]; exact Nat.mul_lt_mul_of_le_of_lt (by omega) hy (by omega)
+  | div => exact (Nat.div_le_self ..).trans_lt (hx.trans_le large)
+  | mod => exact (Nat.mod_le ..).trans_lt (hx.trans_le large)
+  | min => exact (min_le_left ..).trans_lt (hx.trans_le large)
+  | pair => exact (Nat.pair_lt_max_add_one_sq x y).trans_le (Nat.pow_le_pow_left (by omega) _)
+
+theorem Expr.small_bound {R m} (e : Expr) (hR : 2 ≤ R) (h : e.small R m) :
+    e.eval m < R^e.degree := by
+  have one_le (k : ℕ) (hk : 0 < k) : R ≤ R^k := by
+    simpa using Nat.pow_le_pow_right (by omega : 0 < R) (show 1 ≤ k by omega)
+  induction e with
+  | lit n => simpa [eval, degree, small] using h
+  | reg r => simpa [eval, degree] using h.2
+  | load a ia => exact h.2.2.trans_le (one_le _ (degree_pos a))
+  | bin op a b ia ib =>
+    let k := max a.degree b.degree
+    have am : a.degree ≤ k := le_max_left ..; have bm : b.degree ≤ k := le_max_right ..
+    have bound := op_bound op (hR.trans (one_le k ((degree_pos a).trans_le am)))
+      ((ia h.1).trans_le (Nat.pow_le_pow_right (by omega) am))
+      ((ib h.2).trans_le (Nat.pow_le_pow_right (by omega) bm))
+    simpa [eval,degree,k, ← pow_mul, Nat.mul_comm] using bound
+
+theorem Expr.fits {R w m} (e : Expr) (hR : 2 ≤ R) (h : e.small R m)
+    (wide : R^(e.degree+1) ≤ 2^w) :
+    e.valid w m ∧ 2*e.eval m < 2^w := by
+  have bounds (x : Expr) (small : x.small R m) (deg : x.degree ≤ e.degree) :
+      2*x.eval m < 2^w := by
+    have h₁ := (x.small_bound hR small).trans_le (Nat.pow_le_pow_right (by omega) deg)
+    rw [pow_succ] at wide
+    exact (Nat.mul_lt_mul_of_pos_left h₁ (by decide : 0<2)).trans_le
+      ((by nlinarith [Nat.mul_le_mul_right (R^e.degree) hR] : 2*R^e.degree ≤ R^e.degree * R).trans wide)
+  refine ⟨?_,bounds _ h le_rfl⟩
+  induction e with
+  | lit n => have := bounds _ h le_rfl; change n < 2^w; change 2*n < _ at this; omega
+  | reg i => exact h.1
+  | load a ia =>
+    have ⟨ha, he, _⟩ := h
+    exact ⟨ia ha wide (fun x hx d => bounds x hx d), he⟩
+  | bin op a b ia ib =>
+    have da : a.degree ≤ (Expr.bin op a b).degree := by simp [degree]; omega
+    have db : b.degree ≤ (Expr.bin op a b).degree := by simp [degree]; omega
+    have va := ia h.1 ((Nat.pow_le_pow_right (by omega) (Nat.succ_le_succ da)).trans wide)
+      (fun x hx d => bounds x hx (d.trans da))
+    have vb := ib h.2 ((Nat.pow_le_pow_right (by omega) (Nat.succ_le_succ db)).trans wide)
+      (fun x hx d => bounds x hx (d.trans db))
+    have smallResult := bounds _ h le_rfl
+    change 2*op.nat _ _ < _ at smallResult
+    have result : op.nat (a.eval m) (b.eval m) < 2^w := by omega
+    have xa := bounds a h.1 da; have xb := bounds b h.2 db
+    exact ⟨va,vb,by cases op <;> first | exact ⟨xa,xb,result⟩ | exact ⟨xa,xb⟩ | exact result⟩
+
+
+theorem BEval.to_words {R w c s n t} (run : BEval R c s n t) (hR : 2 ≤ R)
+    (wide : R^(c.degree+1) ≤ 2^w) : NEval w c s n t := by
+  have lower {j k : ℕ} (d : j ≤ k) (hw : R^(k+1) ≤ 2^w) : R^(j+1) ≤ 2^w :=
+    (Nat.pow_le_pow_right (by omega) (Nat.succ_le_succ d)).trans hw
+  have cmp {s : NatState} {a b : Expr} {k} (ok : a.small R s.mem ∧ b.small R s.mem)
+      (ha : a.degree ≤ k) (hb : b.degree ≤ k) (hw : R^(k+1) ≤ 2^w) : CompareOK w s a b := by
+    obtain ⟨va,ra⟩ := a.fits hR ok.1 (lower ha hw)
+    obtain ⟨vb,rb⟩ := b.fits hR ok.2 (lower hb hw)
+    exact ⟨va,vb,ra,rb⟩
+  induction run with
+  | skip => exact .skip _
+  | @set r e s ok => exact .set (e.fits hR ok wide).1
+  | @store a e s ha ext ok =>
+    exact .store (a.fits hR ha (lower (le_max_left ..) wide)).1 ext
+      (e.fits hR ok (lower (le_max_right ..) wide)).1
+  | read hx bound =>
+    apply Executes.read hx
+    apply lt_of_lt_of_le bound
+    exact (show R ≤ R^(1+1) by simp [pow_succ]; nlinarith [Nat.mul_le_mul_right R hR]).trans wide
+  | @write e s ok => exact .write (e.fits hR ok wide).1
+  | seq _ _ ia ib => exact .seq (ia (lower (le_max_left ..) wide)) (ib (lower (le_max_right ..) wide))
+  | yes ok test _ ih =>
+    exact .yes (cmp ok ((le_max_left ..).trans (le_max_left ..)) ((le_max_right ..).trans (le_max_left ..)) wide)
+      test (ih (lower ((le_max_left ..).trans (le_max_right ..)) wide))
+  | no ok test _ ih =>
+    exact .no (cmp ok ((le_max_left ..).trans (le_max_left ..)) ((le_max_right ..).trans (le_max_left ..)) wide)
+      test (ih (lower ((le_max_right ..).trans (le_max_right ..)) wide))
+  | stop ok test =>
+    exact .stop (cmp ok ((le_max_left ..).trans (le_max_left ..)) ((le_max_right ..).trans (le_max_left ..)) wide) test
+  | more ok test _ _ ib ir =>
+    exact .more (cmp ok ((le_max_left ..).trans (le_max_left ..)) ((le_max_right ..).trans (le_max_left ..)) wide)
+      test (ib (lower (le_max_right ..) wide)) (ir wide)
+
+theorem cap_ge (σ : ℕ) : 128 < cap σ := by
+  have := Nat.pow_le_pow_left (show 3 ≤ σ+3 by omega) 8
+  norm_num at this
+  exact lt_of_lt_of_le (by decide : 128 < 6561) this
+
+theorem cap_fits (c : Cmd) {σ w : ℕ}
+    (wide : (8*(c.degree+1))*Nat.clog 2 (σ+3) ≤ w) :
+    (cap σ)^(c.degree+1) ≤ 2^w := by
+  have base := Nat.le_pow_clog (b := 2) (by decide) (σ+3)
+  rw [cap, ← pow_mul]
+  calc
+    _ ≤ (2 ^ Nat.clog 2 (σ+3)) ^ (8*(c.degree+1)) := Nat.pow_le_pow_left base _
+    _ ≤ _ := by rw [← pow_mul, Nat.mul_comm]; exact Nat.pow_le_pow_right (by decide) wide
+
+end DynApproxIdx.Main.RangeTree.RAM
+namespace DynApproxIdx.Main.RangeTree.RAM
+open DynBrooks
+private def Inside {w : ℕ} (P : Program) (ω : ℕ → BitVec w) (lo hi : ℕ) (s : Config w) (n : ℕ) :=
+  ∀ j, j<n → lo ≤ (run P ω s j).pc ∧ (run P ω s j).pc < hi
+private theorem inside_expand {w : ℕ} {P : Program} {ω : ℕ → BitVec w} {lo hi lo' hi' n} {s : Config w}
+    (h : Inside P ω lo hi s n) (l : lo' ≤ lo) (r : hi ≤ hi') : Inside P ω lo' hi' s n :=
+  fun i hx => ⟨le_trans l (h i hx).1,lt_of_lt_of_le (h i hx).2 r⟩
+private theorem inside_cat {w : ℕ} {P : Program} {ω : ℕ → BitVec w} {lo hi m n} {s : Config w}
+    (a : Inside P ω lo hi s m) (b : Inside P ω lo hi (run P ω s m) n) : Inside P ω lo hi s (m+n) := by
+  intro i hi'
+  by_cases left : i < m
+  · exact a i left
+  · have eq : i=m+(i-m) := by omega
+    rw [eq,run_add];exact b (i-m) (by omega)
+private theorem inside_one {w : ℕ} {P : Program} {ω : ℕ → BitVec w} {lo hi} {s : Config w}
+    (l : lo ≤ s.pc) (r : s.pc < hi) : Inside P ω lo hi s 1 := by
+  intro i h
+  have z : i=0 := by omega
+  subst i;exact ⟨l,r⟩
+private theorem bounded_control {w b s t n} (h : @Exec w b s n t) :
+    ∀ (P : Program) (ω : ℕ → BitVec w) pc (st : Config w), At P pc (b.code pc) → st.pc=pc → view st=s →
+      Inside P ω pc (pc+b.size) st n := by
+  induction h with
+  | skip => intro P ω pc st ha hpc hv i h;omega
+  | @prim op s t ok => intro P ω pc st ha hpc hv;apply inside_one <;> simp [hpc,Block.size]
+  | @seq x y s u t m n left right ix iy =>
+    intro P ω pc st ha hpc hv
+    obtain ⟨p,v⟩ := left.sound P ω pc st ha.left hpc hv
+    apply inside_cat
+    · exact inside_expand (ix P ω pc st ha.left hpc hv) le_rfl (by simp [Block.size] <;> omega)
+    · exact inside_expand (iy P ω (pc+x.size) _ (by simpa using ha.right) p v) (by omega) (by simp [Block.size] <;> omega)
+  | @yes r x y s t n test next ih =>
+    intro P ω pc st ha hpc hv
+    obtain ⟨head,_,_,hx⟩ := branch_parts ha
+    have chk : (st.mem r).msb=true := by simpa [←hv,view] using test
+    have hs : step P ω st={st with pc:=pc+2+y.size} := by simp [step,hpc,head,chk]
+    apply inside_cat (inside_one (le_of_eq hpc.symm) (by simp [hpc,Block.size] <;> omega))
+    exact inside_expand (ih P ω _ (step P ω st) hx (by simp [hs]) (by simpa [hs,view] using hv)) (by omega) (by simp [Block.size] <;> omega)
+  | @no r x y s t n test next ih =>
+    intro P ω pc st ha hpc hv
+    obtain ⟨head,hy,ret,_⟩ := branch_parts ha
+    have chk : (st.mem r).msb=false := by simpa [←hv,view] using test
+    have hs : step P ω st={st with pc:=pc+1} := by simp [step,hpc,head,chk]
+    obtain ⟨pn,_⟩ := next.sound P ω _ (step P ω st) hy (by simp [hs]) (by simpa [hs,view] using hv)
+    apply inside_cat
+    · apply inside_cat (inside_one (le_of_eq hpc.symm) (by simp [hpc,Block.size] <;> omega))
+      exact inside_expand (ih P ω _ (step P ω st) hy (by simp [hs]) (by simpa [hs,view] using hv)) (by omega) (by simp [Block.size] <;> omega)
+    · rw [run_add];apply inside_one
+      · change pc ≤ (run P ω (step P ω st) n).pc;omega
+      · change (run P ω (step P ω st) n).pc < _;simp [Block.size] <;> omega
+  | @stop r x s test =>
+    intro P ω pc st ha hpc hv
+    obtain ⟨head,jump,_,_⟩ := loop_parts ha
+    have chk : (st.mem r).msb=false := by simpa [←hv,view] using test
+    have hs : step P ω st={st with pc:=pc+1} := by simp [step,hpc,head,chk]
+    apply inside_cat (m:=1) (n:=1) (inside_one (le_of_eq hpc.symm) (by simp [hpc,Block.size] <;> omega))
+    apply inside_one
+    · change pc ≤ (step P ω st).pc;rw [hs];simp
+    · change (step P ω st).pc < _;rw [hs];simp [Block.size] <;> omega
+  | @more r x s u t m n test body rest ib ir =>
+    intro P ω pc st ha hpc hv
+    obtain ⟨head,_,hx,ret⟩ := loop_parts ha
+    have chk : (st.mem r).msb=true := by simpa [←hv,view] using test
+    have hs : step P ω st={st with pc:=pc+2} := by simp [step,hpc,head,chk]
+    let mid := run P ω (step P ω st) m
+    obtain ⟨pn,vn⟩ := body.sound P ω _ (step P ω st) hx (by simp [hs]) (by simpa [hs,view] using hv)
+    change mid.pc=_ at pn
+    have hj : step P ω mid={mid with pc:=pc} := jump_step (pn ▸ ret)
+    apply inside_cat
+    · apply inside_cat
+      · apply inside_cat (inside_one (le_of_eq hpc.symm) (by simp [hpc,Block.size] <;> omega))
+        exact inside_expand (ib P ω _ (step P ω st) hx (by simp [hs]) (by simpa [hs,view] using hv)) (by omega) (by simp [Block.size] <;> omega)
+      · rw [run_add];apply inside_one
+        · change pc ≤ mid.pc;omega
+        · change mid.pc < _;simp [Block.size] <;> omega
+    · rw [run_add,run_add]
+      exact ir P ω pc (step P ω mid) ha (by simp [hj]) (by simpa [hj,view,mid] using vn)
+private theorem no_coin (b : Block) (pc r : ℕ) : Instr.coin r∉b.code pc := by
+  induction b generalizing pc with
+  | skip => simp [Block.code]
+  | prim p => cases p <;> simp [Block.code,Prim.instr]
+  | seq a b ia ib => simp [Block.code,ia,ib]
+  | branch _ a b ia ib => simp [Block.code,ia,ib]
+  | loop _ a ia => simp [Block.code,ia]
+set_option maxHeartbeats 1500000 in
+private theorem next_cells {w : ℕ} (P : Program) (ω : ℕ → BitVec w) (s : Config w) :
+    usedCells (step P ω s) ≤ usedCells s+1 := by
+  have one (i : ℕ) (v : BitVec w) :
+      usedCells (s.assign i v) ≤ usedCells s+1 := by
+    refine le_trans (Set.encard_le_encard (show {j : ℕ | (s.assign i v).mem j≠0} ⊆ insert i {j : ℕ | s.mem j≠0} from ?_)) (Set.encard_insert_le _ _)
+    intro j h
+    by_cases e : j=i
+    · simp [e]
+    · apply Set.mem_insert_of_mem;simpa [Config.assign,Function.update_of_ne e] using h
+  have persist (t : Config w) (e : t.mem=s.mem) : usedCells t ≤ usedCells s+1 := by simp [usedCells,e]
+  cases a : P[s.pc]? with
+  | none => simpa [step,a] using persist s rfl
+  | some op =>
+    cases op <;> simp only [step,a]
+    all_goals first | apply one | apply persist _ rfl | (split <;> first | apply one | exact persist _ rfl)
+
+private theorem run_cells {w : ℕ} (P : Program) (ω : ℕ → BitVec w) (s : Config w) (i : ℕ) :
+    usedCells (run P ω s i) ≤ usedCells s+i := by
+  induction i with
+  | zero => simp [run]
+  | succ i ih =>
+    rw [run_add]
+    change usedCells (step P ω _) ≤ _
+    exact (next_cells P ω _).trans (by simpa only [Nat.cast_succ,←add_assoc] using add_le_add_left ih 1)
+private theorem coin_stays {w : ℕ} (P : Program) (ω : ℕ → BitVec w) (s : Config w)
+    (n : ∀ r, P[s.pc]?≠some (.coin r)) : (step P ω s).coinPos=s.coinPos := by
+  cases h : P[s.pc]? with
+  | none => simp [step,h]
+  | some op =>
+    cases op <;> simp only [step,h]
+    all_goals first | rfl | (split <;> rfl) | exact False.elim (n _ h)
+private theorem constant_coins {w b s t n} (trace : @Exec w b s n t)
+    (P : Program) (ω : ℕ → BitVec w) pc (st : Config w) (code : At P pc (b.code pc)) (entry : st.pc=pc) (v : view st=s) :
+    ∀ j ≤ n, (run P ω st j).coinPos=st.coinPos := by
+  have inside := bounded_control trace P ω pc st code entry v
+  intro j
+  induction j with
+  | zero => intro _;rfl
+  | succ i ih =>
+    intro bound
+    let current := run P ω st i
+    obtain ⟨lo,hi⟩ := inside i (by omega)
+    change pc ≤ current.pc at lo;change current.pc < pc+b.size at hi
+    have cand := code (current.pc-pc) (by rw [length_code];omega)
+    rw [show pc+(current.pc-pc)=current.pc by omega] at cand
+    have nc (r : ℕ) (h : P[current.pc]?=some (.coin r)) : False :=
+      no_coin b pc r (List.mem_of_getElem? (cand.symm.trans h))
+    rw [run_add];change (step P ω current).coinPos=_
+    exact (coin_stays P ω current nc).trans (ih (by omega))
+private theorem early {w b s t n} (trace : @Exec w b s n t)
+    (P : Program) (ω : ℕ → BitVec w) pc (st : Config w) (code : At P pc (b.code pc)) (entry : st.pc=pc) (v : view st=s) :
+    ∀ j, j<n → ¬IsCompleted P (run P ω st j) := by
+  intro j h done
+  let mid := run P ω st j
+  obtain ⟨⟨r,fetch⟩,empty⟩ := done
+  have fixed : step P ω mid=mid := by change P[mid.pc]?=some (.read r) at fetch;change mid.input=[] at empty;rw [step,fetch,empty]
+  have same (i : ℕ) : run P ω mid i=mid := by
+    induction i with
+    | zero => rfl
+    | succ i ih => rw [run_add,ih];exact fixed
+  have eq := same (n-j)
+  change run P ω (run P ω st j) (n-j)=_ at eq
+  rw [←run_add,show j+(n-j)=n by omega] at eq
+  have exit := (trace.sound P ω pc st code entry v).1
+  have last := (bounded_control trace P ω pc st code entry v j h).2
+  rw [eq] at exit;change mid.pc < _ at last;omega
+end DynApproxIdx.Main.RangeTree.RAM
+open DynApproxIdx.Main DynApproxIdx.Main.RangeTree.RAM DynBrooks
+theorem solution (cmd : Cmd) (room : cmd.room) (σ w : ℕ)
+    (wide : (8*(cmd.degree+1))*Nat.clog 2 (σ+3) ≤ w)
+    (s t : NatState) (n : ℕ) (trace : BEval (cap σ) cmd s n t) (P : Program)
+    (ω : ℕ → BitVec w) (pc : ℕ) (c : Config w) (entry : c.pc=pc)
+    (code : At P pc (cmd.emit.code pc)) (start : Matches s (view c)) :
+    ∃ k, k ≤ (cmd.emit.size+2)*n ∧ (run P ω c k).pc=pc+cmd.emit.size ∧
+      Matches t (view (run P ω c k)) ∧
+      (∀ j, j<k → pc ≤ (run P ω c j).pc ∧ (run P ω c j).pc < pc+cmd.emit.size ∧ ¬ IsCompleted P (run P ω c j)) ∧
+      ∀ j ≤ k, (run P ω c j).coinPos=c.coinPos ∧ usedCells (run P ω c j) ≤ usedCells c+j := by
+  have e := trace.to_words (w:=w) (by have := cap_ge σ;omega) (cap_fits _ wide)
+  obtain ⟨k,z,time,h,m⟩ := e.compile room (cmd.emit.size+2) le_rfl _ start
+  obtain ⟨out,viewEq⟩ := h.sound P ω pc c code entry rfl
+  refine ⟨k,time,out,viewEq ▸ m,?_,fun j hj => ⟨constant_coins h P ω pc c code entry rfl j hj,run_cells P ω c j⟩⟩
+  intro j hj
+  obtain ⟨a,b⟩ := bounded_control h P ω pc c code entry rfl j hj
+  exact ⟨a,b,early h P ω pc c code entry rfl j hj⟩

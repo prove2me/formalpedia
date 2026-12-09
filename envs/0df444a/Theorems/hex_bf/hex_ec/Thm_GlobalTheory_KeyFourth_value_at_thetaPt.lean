@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ec.Thm_GlobalTheory_KeyFourth_value_at_thetaPt
 -- name    : GlobalTheory.KeyFourth.value_at_thetaPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:46:20.868131+00:00
 -- url     : https://prove2.me/theorems/bfec7e7f-7db7-5151-8636-d27d0617eb82

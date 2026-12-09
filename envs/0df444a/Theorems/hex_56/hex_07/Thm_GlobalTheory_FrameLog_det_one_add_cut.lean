@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_07.Thm_GlobalTheory_FrameLog_det_one_add_cut
 -- name    : GlobalTheory.FrameLog.det_one_add_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:16:12.830161+00:00
 -- url     : https://prove2.me/theorems/5607798d-4186-56ae-b974-236dc512f9e9

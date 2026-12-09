@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_88.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SD_rank_one_mem_hom_lattice
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SD.rank_one_mem_hom_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:20:53.554176+00:00
 -- url     : https://prove2.me/theorems/e0888714-2aec-58e9-acae-ad5890b5c520

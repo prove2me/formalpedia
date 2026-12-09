@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c6.Thm_GlobalTheory_Published_discreteSpectrumGLTwo_of
 -- name    : GlobalTheory.Published.discreteSpectrumGLTwo_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:05:53.48336+00:00
 -- url     : https://prove2.me/theorems/2bc6375c-fedc-504c-80a3-dfdf9027acfd

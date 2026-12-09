@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_79.Thm_GlobalTheory_CompanionTheory_CTFin_MonicCofin_exists_finiteDimensional_sub_mem
 -- name    : GlobalTheory.CompanionTheory.CTFin.MonicCofin.exists_finiteDimensional_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:28:38.397945+00:00
 -- url     : https://prove2.me/theorems/5e799d81-b7c4-5afa-be4e-fe15985580cc

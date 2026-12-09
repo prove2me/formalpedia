@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e4.Thm_GlobalTheory_TorusMixedDecay_coord_le
 -- name    : GlobalTheory.TorusMixedDecay.coord_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:50:20.723291+00:00
 -- url     : https://prove2.me/theorems/f6e487d0-efbb-541d-ab98-3cfc096ef36c

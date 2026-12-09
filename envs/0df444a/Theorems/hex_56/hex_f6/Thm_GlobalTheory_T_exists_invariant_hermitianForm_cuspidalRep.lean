@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f6.Thm_GlobalTheory_T_exists_invariant_hermitianForm_cuspidalRep
 -- name    : GlobalTheory.T.exists_invariant_hermitianForm_cuspidalRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:32:30.281616+00:00
 -- url     : https://prove2.me/theorems/56f634b4-f61f-58d6-93b6-e30cdef811e3

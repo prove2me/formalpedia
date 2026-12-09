@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_af.Thm_Dusart_chebyshev_theta_k2
 -- name    : Dusart.chebyshev_theta_k2
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T21:33:22.072084+00:00
 -- url     : https://prove2.me/theorems/e4af78fd-cb92-428c-ac7b-1afa1eeb4e3e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e1.Thm_Noba2021_lemma5_7
 -- name    : Noba2021.lemma5_7
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:36:12.95925+00:00
 -- url     : https://prove2.me/theorems/87e15d72-b7a3-5e72-bd45-095189510bb3

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_37.Thm_DusartCert_run_10
 -- name    : DusartCert.run_10
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:37:09.858977+00:00
 -- url     : https://prove2.me/theorems/74374d5d-c3ee-4b77-8686-4e742246c2d5
 -- title:

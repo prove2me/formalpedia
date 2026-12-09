@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_91.Def_RHX1E6_RunE18
 -- name    : RHX1E6_RunE18
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T02:25:45.13562+00:00
 -- url     : https://prove2.me/theorems/8591f78e-bdbe-4d99-a3b6-c4366f122392
 -- title:

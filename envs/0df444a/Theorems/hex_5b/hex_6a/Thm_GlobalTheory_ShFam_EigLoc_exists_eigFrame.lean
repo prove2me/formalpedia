@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_6a.Thm_GlobalTheory_ShFam_EigLoc_exists_eigFrame
 -- name    : GlobalTheory.ShFam.EigLoc.exists_eigFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:47:33.137142+00:00
 -- url     : https://prove2.me/theorems/5b6a7b2a-3856-5dee-b886-239e16fa1908

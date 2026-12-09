@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_c5.Def_RH1E6S04_D030_0
 -- name    : RH1E6S04_D030_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T09:28:32.234587+00:00
 -- url     : https://prove2.me/theorems/25c5b16a-cfa3-45ea-8d0e-d8ab4d17dff0
 -- title:

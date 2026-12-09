@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_59.Thm_GlobalTheory_OneMapRef_FactsLat_facts_lat_ofFive
 -- name    : GlobalTheory.OneMapRef.FactsLat.facts_lat_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:10:28.69438+00:00
 -- url     : https://prove2.me/theorems/38596b6e-b101-56f9-8f75-d79b1f9af8ae

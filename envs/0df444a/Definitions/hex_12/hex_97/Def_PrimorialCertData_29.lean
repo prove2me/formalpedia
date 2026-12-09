@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_97.Def_PrimorialCertData_29
 -- name    : PrimorialCertData_29
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:16.747641+00:00
 -- url     : https://prove2.me/theorems/1297226e-a7a0-43fc-8854-4d7d9d0411fc
 -- title:

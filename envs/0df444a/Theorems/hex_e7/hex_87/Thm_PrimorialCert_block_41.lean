@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_87.Thm_PrimorialCert_block_41
 -- name    : PrimorialCert.block_41
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:24:28.830401+00:00
 -- url     : https://prove2.me/theorems/e7871c1d-5abd-41a2-91c6-163640f92101
 -- title:

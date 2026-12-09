@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_18.Thm_GlobalTheory_ToricTorsionCompare_toric_torsion_eq_restrict
 -- name    : GlobalTheory.ToricTorsionCompare.toric_torsion_eq_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T08:07:30.453137+00:00
 -- url     : https://prove2.me/theorems/bb188156-8705-5329-a4b0-73d0fe1c42ed

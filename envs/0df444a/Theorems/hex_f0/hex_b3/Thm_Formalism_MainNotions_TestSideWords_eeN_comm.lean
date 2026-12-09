@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b3.Thm_Formalism_MainNotions_TestSideWords_eeN_comm
 -- name    : Formalism.MainNotions.TestSideWords.eeN_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:15:43.201187+00:00
 -- url     : https://prove2.me/theorems/f0b36b87-5100-5cb6-a890-8ddafcc575d7

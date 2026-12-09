@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_1a.Def_PrimorialCertData_26
 -- name    : PrimorialCertData_26
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:10.332559+00:00
 -- url     : https://prove2.me/theorems/9c1a65e2-67d5-4c63-8a98-d22bf7631ec9
 -- title:

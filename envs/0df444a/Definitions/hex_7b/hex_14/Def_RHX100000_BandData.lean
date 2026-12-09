@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_14.Def_RHX100000_BandData
 -- name    : RHX100000_BandData
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T19:30:28.353942+00:00
 -- url     : https://prove2.me/theorems/7b144f32-f142-4d8a-b56f-7b06a483ab2e
 -- title:

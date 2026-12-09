@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d5.Thm_GlobalTheory_CompanionTheory_MM_LowerRows_lower_image
 -- name    : GlobalTheory.CompanionTheory.MM.LowerRows.lower_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:04:21.363152+00:00
 -- url     : https://prove2.me/theorems/67d52d2a-a9dc-5712-aaa3-bda03af535a4

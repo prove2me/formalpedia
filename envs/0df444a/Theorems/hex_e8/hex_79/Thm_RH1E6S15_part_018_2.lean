@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_79.Thm_RH1E6S15_part_018_2
 -- name    : RH1E6S15.part_018_2
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T08:50:12.075964+00:00
 -- url     : https://prove2.me/theorems/e8798f91-272e-4c92-b438-0024190e55d8
 -- title:

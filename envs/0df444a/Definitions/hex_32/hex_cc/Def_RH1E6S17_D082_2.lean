@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_cc.Def_RH1E6S17_D082_2
 -- name    : RH1E6S17_D082_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:08:59.751624+00:00
 -- url     : https://prove2.me/theorems/32cc2840-30b4-4d62-89c6-081e5da2e30a
 -- title:

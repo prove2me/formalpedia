@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_11.Thm_GlobalTheory_IntFam_TermLift_gB_trT
 -- name    : GlobalTheory.IntFam.TermLift.gB_trT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:31:34.05551+00:00
 -- url     : https://prove2.me/theorems/b8115313-8b1a-587f-8ee0-0917822b4fa7

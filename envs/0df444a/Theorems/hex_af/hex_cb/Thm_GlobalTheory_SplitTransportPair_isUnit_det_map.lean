@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_cb.Thm_GlobalTheory_SplitTransportPair_isUnit_det_map
 -- name    : GlobalTheory.SplitTransportPair.isUnit_det_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:08:57.34441+00:00
 -- url     : https://prove2.me/theorems/afcb6872-afd3-5186-b9e6-2374a2e21a49

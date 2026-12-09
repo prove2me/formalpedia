@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for DusartCert.run_6
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:45:21.841912+00:00
 -- url     : https://prove2.me/submissions/6864a4db-7fa1-4fe7-89ad-127309fd1a9d
 

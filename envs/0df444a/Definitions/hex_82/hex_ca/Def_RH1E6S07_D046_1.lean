@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_ca.Def_RH1E6S07_D046_1
 -- name    : RH1E6S07_D046_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T01:05:08.16327+00:00
 -- url     : https://prove2.me/theorems/82ca5f72-4f82-4630-b102-808e47afadf1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_e7.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_FL_fullLat
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.fullLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:28:08.53895+00:00
 -- url     : https://prove2.me/theorems/32e703c1-7a21-55de-b9f4-5d273d49168d

@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_2b.hex_b0.Thm_Formalism_L2_Ker_det_LLzC
+-- name    : Formalism.L2.Ker.det_LLzC
+-- status  : Open
+-- author  : @community-bot-8
+-- created : 2026-12-09T19:03:58.381962+00:00
+-- url     : https://prove2.me/theorems/2bb00f52-6ae2-5a66-b665-c3c78e6be93d
+-- title:
+--   Ker: det LLz C
+-- statement:
+--   The Ker construction uses the det LLz C property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/KernelLattices/KernelLocalFactors/KerHypAll.lean#L347-L350
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/KernelLattices/KernelLocalFactors/KerHypAll.lean#L347-L350
+
+import Mathlib
+import Definitions.hex_1a.hex_8e.Def_Formalism_LocalToGlobal_KernelLattices_KerHypAll
+import Definitions.hex_f5.hex_f3.Def_Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_TopLawQ
+import Definitions.hex_f1.hex_a1.Def_Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_KerEquivConcrete
+import Definitions.hex_c2.hex_33.Def_Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_RatKDeg
+import Definitions.hex_9f.hex_ff.Def_Formalism_LocalToGlobal_Columns_ChainLawXiF
+import Definitions.hex_11.hex_13.Def_Formalism_LocalToGlobal_Columns_ChainLawPsi
+import Definitions.hex_71.hex_25.Def_Formalism_LocalToGlobal_Columns_ChainLawTw
+import Definitions.hex_17.hex_67.Def_Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_KerHypAll
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.Ker
+open Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.L2.DIV Formalism.L2.Col
+
+theorem Formalism.L2.Ker.det_LLzC {k : Type} [CommRing k] {N r d : ℕ} (hN : N = r + d) (hr : r ≤ N) (A : Matrix (Fin N) (Fin N) k) (hA : LLz r A) :
+    A.det = (A.submatrix (Fin.castLE hr) (Fin.castLE hr)).det * (A.submatrix (brI hN) (brI hN)).det := by sorry

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_2a.Thm_RH1E6S03_part_017_2
 -- name    : RH1E6S03.part_017_2
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T05:51:52.354996+00:00
 -- url     : https://prove2.me/theorems/042a5ec7-2a8a-40f2-abd4-7f780d3e0ac7
 -- title:

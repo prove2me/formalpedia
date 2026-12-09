@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_94.Def_RH1E6S07_D000_2
 -- name    : RH1E6S07_D000_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T22:50:46.266018+00:00
 -- url     : https://prove2.me/theorems/96948c4f-60ed-429b-ade2-4871910c0dcf
 -- title:

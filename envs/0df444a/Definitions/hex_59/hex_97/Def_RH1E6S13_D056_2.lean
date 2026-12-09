@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_97.Def_RH1E6S13_D056_2
 -- name    : RH1E6S13_D056_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T23:56:56.261806+00:00
 -- url     : https://prove2.me/theorems/59973a0b-0c93-4460-9ab4-88898f75d1ee
 -- title:

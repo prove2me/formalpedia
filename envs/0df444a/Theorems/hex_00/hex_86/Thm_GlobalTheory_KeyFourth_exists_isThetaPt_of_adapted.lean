@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_86.Thm_GlobalTheory_KeyFourth_exists_isThetaPt_of_adapted
 -- name    : GlobalTheory.KeyFourth.exists_isThetaPt_of_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:33:41.423074+00:00
 -- url     : https://prove2.me/theorems/008675a9-5ae3-535e-be87-0b3fdb03b513

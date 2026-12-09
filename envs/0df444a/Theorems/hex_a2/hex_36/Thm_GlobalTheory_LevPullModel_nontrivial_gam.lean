@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_36.Thm_GlobalTheory_LevPullModel_nontrivial_gam
 -- name    : GlobalTheory.LevPullModel.nontrivial_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:54:37.517171+00:00
 -- url     : https://prove2.me/theorems/a236827b-9086-554c-815d-c10da05f5354

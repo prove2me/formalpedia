@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a5.Thm_GlobalTheory_T_unit_vector_rows_conjugate
 -- name    : GlobalTheory.T.unit_vector_rows_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:11:39.834387+00:00
 -- url     : https://prove2.me/theorems/9da59ea2-a7ff-531c-8535-be3d994179bf

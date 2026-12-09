@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_9f.Thm_GlobalTheory_CellDec_ChangeVar_countable_NE
 -- name    : GlobalTheory.CellDec.ChangeVar.countable_NE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:23:28.579386+00:00
 -- url     : https://prove2.me/theorems/369f724f-aeed-526d-a02e-b5209f290063

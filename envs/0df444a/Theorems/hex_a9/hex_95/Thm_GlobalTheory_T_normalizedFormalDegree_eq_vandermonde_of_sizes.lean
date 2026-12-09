@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_95.Thm_GlobalTheory_T_normalizedFormalDegree_eq_vandermonde_of_sizes
 -- name    : GlobalTheory.T.normalizedFormalDegree_eq_vandermonde_of_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:44:54.137729+00:00
 -- url     : https://prove2.me/theorems/a9957fab-0ce7-535f-87ad-18d15bca18a7

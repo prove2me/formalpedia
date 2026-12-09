@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_f3.Thm_RH1E5_group_016
 -- name    : RH1E5.group_016
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T20:22:50.550705+00:00
 -- url     : https://prove2.me/theorems/96f3babf-e15e-402d-9308-ba1119c14169
 -- title:

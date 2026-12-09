@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d5.Thm_GlobalTheory_FinPl_OverProof_rd_bounded
 -- name    : GlobalTheory.FinPl.OverProof.rd_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:34:12.912192+00:00
 -- url     : https://prove2.me/theorems/2cd5ec2e-e4fb-5ba6-a045-318ca15eeb06

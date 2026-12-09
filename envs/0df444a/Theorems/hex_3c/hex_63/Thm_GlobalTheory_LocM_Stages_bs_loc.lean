@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_63.Thm_GlobalTheory_LocM_Stages_bs_loc
 -- name    : GlobalTheory.LocM.Stages.bs_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:32:14.522396+00:00
 -- url     : https://prove2.me/theorems/3c63dd8a-a8e9-58f5-b8a1-e769f518d4f9

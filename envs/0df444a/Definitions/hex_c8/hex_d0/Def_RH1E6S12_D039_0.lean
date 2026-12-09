@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_d0.Def_RH1E6S12_D039_0
 -- name    : RH1E6S12_D039_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T09:15:45.564346+00:00
 -- url     : https://prove2.me/theorems/c8d06185-2ba8-4e85-91d4-1a7466b8bd3d
 -- title:

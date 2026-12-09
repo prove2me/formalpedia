@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_93.Thm_RH1E6S11_part_018_1
 -- name    : RH1E6S11.part_018_1
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T03:49:37.095645+00:00
 -- url     : https://prove2.me/theorems/ea9341ef-ce2a-4c00-a1de-cd952c7454fb
 -- title:

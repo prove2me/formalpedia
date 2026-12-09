@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_81.Thm_GlobalTheory_RowLevel_Std_std_target
 -- name    : GlobalTheory.RowLevel.Std.std_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:06:25.234196+00:00
 -- url     : https://prove2.me/theorems/08814842-311f-5871-9ac2-8d8ef2eb3063

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_35.Thm_GlobalTheory_CellDec_ChangeVar_secondCountable_GA_chv
 -- name    : GlobalTheory.CellDec.ChangeVar.secondCountable_GA_chv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:26:30.033821+00:00
 -- url     : https://prove2.me/theorems/1835444f-b654-5a5f-a945-48cb46addb07

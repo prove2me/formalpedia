@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_79.Thm_GlobalTheory_PolAdjoint_isChern_linComb
 -- name    : GlobalTheory.PolAdjoint.isChern_linComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:35:22.749676+00:00
 -- url     : https://prove2.me/theorems/597943f5-68c4-5e53-b30b-5895521060ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_83.Thm_GlobalTheory_CompanionTheory_PcFc_continuous_bT
 -- name    : GlobalTheory.CompanionTheory.PcFc.continuous_bT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:36:27.750095+00:00
 -- url     : https://prove2.me/theorems/04838575-bb13-5719-9de0-d415f19ccfe6

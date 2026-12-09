@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f1.Thm_Chemla2026_grid_frontier_bounds
 -- name    : Chemla2026.grid_frontier_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:56:26.13569+00:00
 -- url     : https://prove2.me/theorems/ccf1b857-e671-5492-bc93-70e2f6d785d0

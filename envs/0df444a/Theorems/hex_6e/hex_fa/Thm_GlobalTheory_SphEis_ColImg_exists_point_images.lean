@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_fa.Thm_GlobalTheory_SphEis_ColImg_exists_point_images
 -- name    : GlobalTheory.SphEis.ColImg.exists_point_images
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:02:09.975841+00:00
 -- url     : https://prove2.me/theorems/6efaffa4-b71e-51b4-ae3f-78d5a80988bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_38.Thm_GlobalTheory_T_fourierBesselThetaIntegrand_isUnfoldingTheta
 -- name    : GlobalTheory.T.fourierBesselThetaIntegrand_isUnfoldingTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:44:35.642523+00:00
 -- url     : https://prove2.me/theorems/693820bf-df4c-544c-91bd-2bcd7e1ed86e

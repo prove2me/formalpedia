@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_da.Thm_HurewiczSketchV2_hurewicz_injective_of_reduced_cw
 -- name    : HurewiczSketchV2.hurewicz_injective_of_reduced_cw
--- status  : Open
+-- status  : Disproved
 -- author  : @loader3229
 -- created : 2026-11-26T10:01:57.907346+00:00
 -- url     : https://prove2.me/theorems/bdda5384-911b-53fc-ad1a-f0c3e9aaa0da

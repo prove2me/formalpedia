@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_5f.Def_KernelRamsey_Mask
 -- name    : KernelRamsey_Mask
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:26:36.2886+00:00
 -- url     : https://prove2.me/theorems/705f06df-0a5e-4c17-880e-2003cc49ef12
 -- title:

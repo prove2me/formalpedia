@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_d9.Thm_GlobalTheory_ClassScalarValueCore_class_scalar_value_core_nc
 -- name    : GlobalTheory.ClassScalarValueCore.class_scalar_value_core_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:26:36.774916+00:00
 -- url     : https://prove2.me/theorems/16d90d74-a42b-5be6-a311-d5ea42942925

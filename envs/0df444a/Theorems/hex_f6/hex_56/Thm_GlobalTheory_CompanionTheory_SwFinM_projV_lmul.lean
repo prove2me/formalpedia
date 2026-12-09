@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_56.Thm_GlobalTheory_CompanionTheory_SwFinM_projV_lmul
 -- name    : GlobalTheory.CompanionTheory.SwFinM.projV_lmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:43:40.840853+00:00
 -- url     : https://prove2.me/theorems/f65644a7-d6f1-50d8-af72-985d2336a396

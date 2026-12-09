@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_76.Thm_GlobalTheory_FinPl_OverProof_symplO_off_eq_zero
 -- name    : GlobalTheory.FinPl.OverProof.symplO_off_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:38:27.357708+00:00
 -- url     : https://prove2.me/theorems/0676cd57-b837-50aa-8407-9dd6983cefac

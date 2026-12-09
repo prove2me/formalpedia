@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_70.Thm_KernelRamsey_bound_r66_c3
 -- name    : KernelRamsey.bound_r66_c3
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T17:58:06.155277+00:00
 -- url     : https://prove2.me/theorems/a070e2c8-2002-40f9-a8fc-08f4334a2348
 -- title:

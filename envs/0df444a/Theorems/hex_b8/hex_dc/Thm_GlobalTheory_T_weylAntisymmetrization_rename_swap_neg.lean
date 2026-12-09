@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_dc.Thm_GlobalTheory_T_weylAntisymmetrization_rename_swap_neg
 -- name    : GlobalTheory.T.weylAntisymmetrization_rename_swap_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:43:39.013641+00:00
 -- url     : https://prove2.me/theorems/b8dcf1bd-6d0f-5307-80bf-6d57f18fe485

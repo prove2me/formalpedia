@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_69.Def_RH1E6S12_D033_0
 -- name    : RH1E6S12_D033_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T08:58:08.625972+00:00
 -- url     : https://prove2.me/theorems/ff69abcc-26c4-4d79-a09f-373393f922b7
 -- title:

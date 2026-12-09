@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_cc.Thm_GlobalTheory_FlagDimSum_dim_add_sum_choose
 -- name    : GlobalTheory.FlagDimSum.dim_add_sum_choose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:19:59.282568+00:00
 -- url     : https://prove2.me/theorems/1bccc411-8b06-5300-8939-ded5cd23f912

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_ef.Thm_RH1E6S10_group_037
 -- name    : RH1E6S10.group_037
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T22:57:25.869019+00:00
 -- url     : https://prove2.me/theorems/54ef4365-4040-471a-a114-89418848ed75
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_66.Def_RH1E6S04_D038_3
 -- name    : RH1E6S04_D038_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T09:48:25.090684+00:00
 -- url     : https://prove2.me/theorems/ec66a19f-10ce-41de-bc8f-e14879d07720
 -- title:

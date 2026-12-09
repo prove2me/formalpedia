@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_15.Def_RH1E6S07_D045_3
 -- name    : RH1E6S07_D045_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T01:02:27.759674+00:00
 -- url     : https://prove2.me/theorems/7c157da6-b29d-4a13-9856-046789ccefaf
 -- title:

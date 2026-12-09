@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_bf.Thm_Formalism_MainNotions_ColumnSystems_Pf_loc4Res_of_line
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.loc4Res_of_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:28:31.237854+00:00
 -- url     : https://prove2.me/theorems/68bfe17d-b8e6-5970-9784-4d88f4e371a5

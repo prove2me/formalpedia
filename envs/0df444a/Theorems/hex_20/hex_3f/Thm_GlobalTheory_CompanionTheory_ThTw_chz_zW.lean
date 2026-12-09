@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_3f.Thm_GlobalTheory_CompanionTheory_ThTw_chz_zW
 -- name    : GlobalTheory.CompanionTheory.ThTw.chz_zW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:12:41.181126+00:00
 -- url     : https://prove2.me/theorems/203f7bd6-7972-53e3-9229-3ff6a537af86

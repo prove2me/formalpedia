@@ -55453,32 +55453,32 @@
 {"parent": "ScarceTesting.PerfectTest.proposition_2_ii", "child": "ScarceTesting_PerfectTest_Setting", "via": ["solution", "statement"]}
 {"parent": "ScarceTesting.PerfectTest.simplified_objective", "child": "ScarceTesting_PerfectTest_Setting", "via": ["solution", "statement"]}
 {"parent": "ScatCaps.Caps.baer_subplane", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
-{"parent": "ScatCaps.Caps.lemma_2_8", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
+{"parent": "ScatCaps.Caps.lemma_2_8", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
 {"parent": "ScatCaps.Caps.lemma_4_5", "child": "ScatCaps_Caps_Model", "via": ["solution", "statement"]}
 {"parent": "ScatCaps.Caps.lemma_4_6", "child": "ScatCaps_Caps_Model", "via": ["solution", "statement"]}
 {"parent": "ScatCaps.Caps.parabola_translation_cap", "child": "ScatCaps_Caps_Model", "via": ["solution", "statement"]}
-{"parent": "ScatCaps.Caps.proposition_2_9", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
+{"parent": "ScatCaps.Caps.proposition_2_9", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
 {"parent": "ScatCaps.Caps.proposition_4_3", "child": "ScatCaps_Caps_Model", "via": ["solution", "statement"]}
 {"parent": "ScatCaps.Caps.proposition_4_3", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
-{"parent": "ScatCaps.Caps.proposition_4_7", "child": "ScatCaps_Caps_Model", "via": ["statement"]}
-{"parent": "ScatCaps.Caps.proposition_4_7", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatCaps.Caps.theorem_1_3", "child": "ScatCaps_Caps_Model", "via": ["statement"]}
-{"parent": "ScatCaps.Caps.theorem_2_10", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
+{"parent": "ScatCaps.Caps.proposition_4_7", "child": "ScatCaps_Caps_Model", "via": ["solution", "statement"]}
+{"parent": "ScatCaps.Caps.proposition_4_7", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatCaps.Caps.theorem_1_3", "child": "ScatCaps_Caps_Model", "via": ["solution", "statement"]}
+{"parent": "ScatCaps.Caps.theorem_2_10", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
 {"parent": "ScatCaps.Caps.theorem_4_2", "child": "ScatCaps_Caps_Model", "via": ["solution", "statement"]}
 {"parent": "ScatCaps.Caps.translation_cap_bound", "child": "ScatCaps_Caps_Model", "via": ["solution", "statement"]}
 {"parent": "ScatCaps.LinearSets.baer_subplane", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
-{"parent": "ScatCaps.LinearSets.lemma_2_6", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatCaps.LinearSets.lemma_2_8", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
+{"parent": "ScatCaps.LinearSets.lemma_2_6", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatCaps.LinearSets.lemma_2_8", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
 {"parent": "ScatCaps.LinearSets.line_example", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
-{"parent": "ScatCaps.LinearSets.proposition_2_1", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatCaps.LinearSets.proposition_2_2", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatCaps.LinearSets.proposition_2_7", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatCaps.LinearSets.proposition_2_9", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatCaps.LinearSets.theorem_1_2", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatCaps.LinearSets.theorem_2_10", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatCaps.LinearSets.theorem_2_3", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatCaps.LinearSets.theorem_2_4", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatCaps.LinearSets.theorem_2_5", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
+{"parent": "ScatCaps.LinearSets.proposition_2_1", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatCaps.LinearSets.proposition_2_2", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatCaps.LinearSets.proposition_2_7", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatCaps.LinearSets.proposition_2_9", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatCaps.LinearSets.theorem_1_2", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatCaps.LinearSets.theorem_2_10", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatCaps.LinearSets.theorem_2_3", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatCaps.LinearSets.theorem_2_4", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatCaps.LinearSets.theorem_2_5", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
 {"parent": "ScatCaps.LinearSets.theorem_3_1", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.images_L_M", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
 {"parent": "ScatPoly.Construction.images_L_M", "child": "ScatPoly_Construction_Model", "via": ["statement"]}

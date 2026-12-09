@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_eb.Thm_RH1E6S04_group_044
 -- name    : RH1E6S04.group_044
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T10:03:32.015171+00:00
 -- url     : https://prove2.me/theorems/f2eb21a0-3cac-445e-b4d2-5e411834c619
 -- title:

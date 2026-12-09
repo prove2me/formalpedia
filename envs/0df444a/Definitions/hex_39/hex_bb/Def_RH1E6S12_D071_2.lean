@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_bb.Def_RH1E6S12_D071_2
 -- name    : RH1E6S12_D071_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T16:44:45.570526+00:00
 -- url     : https://prove2.me/theorems/39bb278c-15c3-402b-b2bd-cdbce77e53b1
 -- title:

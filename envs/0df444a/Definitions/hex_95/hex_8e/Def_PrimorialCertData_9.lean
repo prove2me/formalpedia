@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_8e.Def_PrimorialCertData_9
 -- name    : PrimorialCertData_9
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:18:36.563772+00:00
 -- url     : https://prove2.me/theorems/958eb11b-26bc-4d6b-a4c6-26a222710c23
 -- title:

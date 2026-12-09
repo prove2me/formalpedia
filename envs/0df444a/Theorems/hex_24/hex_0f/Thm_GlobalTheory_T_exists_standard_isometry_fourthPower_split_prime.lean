@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_0f.Thm_GlobalTheory_T_exists_standard_isometry_fourthPower_split_prime
 -- name    : GlobalTheory.T.exists_standard_isometry_fourthPower_split_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:07:58.392015+00:00
 -- url     : https://prove2.me/theorems/240f6630-f63e-56dd-97ac-ac9330ccdb36

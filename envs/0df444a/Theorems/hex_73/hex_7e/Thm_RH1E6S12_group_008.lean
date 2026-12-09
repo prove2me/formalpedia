@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_7e.Thm_RH1E6S12_group_008
 -- name    : RH1E6S12.group_008
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T07:48:52.424058+00:00
 -- url     : https://prove2.me/theorems/737e4e35-5782-4261-89ef-9a7a2e5cb9eb
 -- title:

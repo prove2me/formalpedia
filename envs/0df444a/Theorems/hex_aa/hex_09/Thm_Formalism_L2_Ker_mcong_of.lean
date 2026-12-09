@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_09.Thm_Formalism_L2_Ker_mcong_of
 -- name    : Formalism.L2.Ker.mcong_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:06:05.01678+00:00
 -- url     : https://prove2.me/theorems/aa0990d9-fe1e-59b7-a001-924d3a8b7329

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_cb.Def_RH1E6S11_D014_1
 -- name    : RH1E6S11_D014_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T03:38:17.615865+00:00
 -- url     : https://prove2.me/theorems/64cb3f0b-aad0-447d-aa05-1e982aeb5f9b
 -- title:

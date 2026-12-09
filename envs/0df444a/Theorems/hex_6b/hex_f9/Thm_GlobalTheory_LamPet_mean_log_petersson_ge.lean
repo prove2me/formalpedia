@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f9.Thm_GlobalTheory_LamPet_mean_log_petersson_ge
 -- name    : GlobalTheory.LamPet.mean_log_petersson_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:10:34.784699+00:00
 -- url     : https://prove2.me/theorems/6bf9e21e-d1af-52d6-ae71-26d02b0250a7

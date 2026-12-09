@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_41.Thm_GlobalTheory_IntFam_CoordPow_pull_unit
 -- name    : GlobalTheory.IntFam.CoordPow.pull_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:13:36.402194+00:00
 -- url     : https://prove2.me/theorems/9b412327-0ac4-537c-a2d2-62271ca4183f

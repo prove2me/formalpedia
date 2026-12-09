@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d6.Thm_Formalism_L2_SG_Pf_rowMainEqC_of_fam
 -- name    : Formalism.L2.SG.Pf.rowMainEqC_of_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:27:23.569133+00:00
 -- url     : https://prove2.me/theorems/3ed67915-a7bd-59fb-9e0c-dc40d5cbdaca

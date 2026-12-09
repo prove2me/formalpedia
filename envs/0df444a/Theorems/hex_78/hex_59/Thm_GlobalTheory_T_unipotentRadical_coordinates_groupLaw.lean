@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_59.Thm_GlobalTheory_T_unipotentRadical_coordinates_groupLaw
 -- name    : GlobalTheory.T.unipotentRadical_coordinates_groupLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:47:49.814785+00:00
 -- url     : https://prove2.me/theorems/7859e457-0a39-50a7-87e1-dd7bfac48658

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_32.Thm_GlobalTheory_Core_exists_ptVal_at
 -- name    : GlobalTheory.Core.exists_ptVal_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:03:35.85923+00:00
 -- url     : https://prove2.me/theorems/46321f87-cc69-5f55-8c8a-1b63a84b2f89

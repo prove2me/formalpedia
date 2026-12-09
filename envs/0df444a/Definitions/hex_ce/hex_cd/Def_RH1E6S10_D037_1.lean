@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_cd.Def_RH1E6S10_D037_1
 -- name    : RH1E6S10_D037_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T22:54:31.529094+00:00
 -- url     : https://prove2.me/theorems/cecddef2-1e48-41b7-aee8-5f7923a3de61
 -- title:

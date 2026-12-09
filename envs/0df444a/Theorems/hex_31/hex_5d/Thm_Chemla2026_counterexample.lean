@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_5d.Thm_Chemla2026_counterexample
 -- name    : Chemla2026.counterexample
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:56:38.886252+00:00
 -- url     : https://prove2.me/theorems/315d2f24-7b02-5260-a355-1510bd0df2e8

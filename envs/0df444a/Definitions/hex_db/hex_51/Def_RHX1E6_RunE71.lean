@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_51.Def_RHX1E6_RunE71
 -- name    : RHX1E6_RunE71
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T07:39:43.300936+00:00
 -- url     : https://prove2.me/theorems/db51c248-7f3f-4518-8087-b59bf13b1c86
 -- title:

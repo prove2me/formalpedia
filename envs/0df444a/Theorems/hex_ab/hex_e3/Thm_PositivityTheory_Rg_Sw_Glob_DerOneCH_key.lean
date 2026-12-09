@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e3.Thm_PositivityTheory_Rg_Sw_Glob_DerOneCH_key
 -- name    : PositivityTheory.Rg.Sw.Glob.DerOneCH.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:07:49.554247+00:00
 -- url     : https://prove2.me/theorems/abe362eb-67cd-5023-873a-255a98401aea

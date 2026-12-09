@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_b9.Def_PrimorialCertData_25
 -- name    : PrimorialCertData_25
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:08.357137+00:00
 -- url     : https://prove2.me/theorems/a6b9aa23-9650-49b2-a3d8-d1f79496b495
 -- title:

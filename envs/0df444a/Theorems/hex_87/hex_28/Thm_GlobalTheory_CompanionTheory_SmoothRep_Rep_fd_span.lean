@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_28.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_fd_span
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.fd_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:29:06.810901+00:00
 -- url     : https://prove2.me/theorems/87284027-a650-57bb-94b2-5beca2d31dd7

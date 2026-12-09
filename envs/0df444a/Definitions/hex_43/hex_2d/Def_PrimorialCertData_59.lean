@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_2d.Def_PrimorialCertData_59
 -- name    : PrimorialCertData_59
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:20:15.57547+00:00
 -- url     : https://prove2.me/theorems/432d6d5f-8def-47db-bc6c-114cc85372ac
 -- title:

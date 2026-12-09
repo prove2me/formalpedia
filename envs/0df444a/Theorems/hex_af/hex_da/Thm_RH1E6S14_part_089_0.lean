@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_da.Thm_RH1E6S14_part_089_0
 -- name    : RH1E6S14.part_089_0
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T07:31:33.842687+00:00
 -- url     : https://prove2.me/theorems/afda3013-fd81-4c20-bf7b-de86f60b8932
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_9c.Def_PrimorialCertData_47
 -- name    : PrimorialCertData_47
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:51.993229+00:00
 -- url     : https://prove2.me/theorems/079c02b1-afae-4749-963d-c7c7a5ae653c
 -- title:

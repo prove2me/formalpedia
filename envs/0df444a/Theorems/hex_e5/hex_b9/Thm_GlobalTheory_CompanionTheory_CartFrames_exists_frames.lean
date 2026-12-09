@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b9.Thm_GlobalTheory_CompanionTheory_CartFrames_exists_frames
 -- name    : GlobalTheory.CompanionTheory.CartFrames.exists_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:04:14.083009+00:00
 -- url     : https://prove2.me/theorems/e5b9e4f9-0798-538f-93d7-3bc276723984

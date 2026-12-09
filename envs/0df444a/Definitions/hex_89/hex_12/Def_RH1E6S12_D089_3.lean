@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_12.Def_RH1E6S12_D089_3
 -- name    : RH1E6S12_D089_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T17:37:08.830043+00:00
 -- url     : https://prove2.me/theorems/89126df6-2d7b-4bd1-8bfd-4cbd9fc30487
 -- title:

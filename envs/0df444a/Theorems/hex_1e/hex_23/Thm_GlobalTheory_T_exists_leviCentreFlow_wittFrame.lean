@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_23.Thm_GlobalTheory_T_exists_leviCentreFlow_wittFrame
 -- name    : GlobalTheory.T.exists_leviCentreFlow_wittFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:06:11.880703+00:00
 -- url     : https://prove2.me/theorems/1e236948-32f3-56fc-8caa-70bc2369b01f

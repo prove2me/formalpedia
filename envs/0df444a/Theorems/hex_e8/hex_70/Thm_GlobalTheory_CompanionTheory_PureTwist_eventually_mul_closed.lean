@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_70.Thm_GlobalTheory_CompanionTheory_PureTwist_eventually_mul_closed
 -- name    : GlobalTheory.CompanionTheory.PureTwist.eventually_mul_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:03:07.181586+00:00
 -- url     : https://prove2.me/theorems/e8708178-af65-595b-835e-590eaa2f8c1a

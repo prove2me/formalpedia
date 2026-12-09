@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_bc.Thm_GlobalTheory_FinPl_MovesPl_moves_of_places
 -- name    : GlobalTheory.FinPl.MovesPl.moves_of_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:07:09.368751+00:00
 -- url     : https://prove2.me/theorems/16bca3e5-2ed9-55f1-8d56-7bd34985a23d

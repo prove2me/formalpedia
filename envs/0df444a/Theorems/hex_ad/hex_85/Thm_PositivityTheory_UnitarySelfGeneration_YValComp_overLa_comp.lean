@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_85.Thm_PositivityTheory_UnitarySelfGeneration_YValComp_overLa_comp
 -- name    : PositivityTheory.UnitarySelfGeneration.YValComp.overLa_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:47:53.682353+00:00
 -- url     : https://prove2.me/theorems/ad85935c-c34a-5333-9a61-f4b3b2de1bf4

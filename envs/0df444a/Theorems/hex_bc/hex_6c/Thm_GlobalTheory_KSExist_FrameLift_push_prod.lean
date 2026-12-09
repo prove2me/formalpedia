@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6c.Thm_GlobalTheory_KSExist_FrameLift_push_prod
 -- name    : GlobalTheory.KSExist.FrameLift.push_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:11:44.942799+00:00
 -- url     : https://prove2.me/theorems/bc6cad48-af37-5bee-851c-ae8035a083cb

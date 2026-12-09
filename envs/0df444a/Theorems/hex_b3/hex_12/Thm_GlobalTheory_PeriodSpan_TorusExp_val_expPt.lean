@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_12.Thm_GlobalTheory_PeriodSpan_TorusExp_val_expPt
 -- name    : GlobalTheory.PeriodSpan.TorusExp.val_expPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:11:37.980462+00:00
 -- url     : https://prove2.me/theorems/b312cd36-208b-5171-9012-5c4a5e3f8edf

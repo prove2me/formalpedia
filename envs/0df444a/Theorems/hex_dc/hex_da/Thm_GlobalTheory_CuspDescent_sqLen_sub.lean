@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_da.Thm_GlobalTheory_CuspDescent_sqLen_sub
 -- name    : GlobalTheory.CuspDescent.sqLen_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:14:54.149571+00:00
 -- url     : https://prove2.me/theorems/dcda0f55-1fc1-5ce0-b3c8-ed1b65293cd4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_15.Thm_QCapNoEncoding_eq_5
 -- name    : QCapNoEncoding.eq_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:41:29.613143+00:00
 -- url     : https://prove2.me/theorems/771530e6-efbb-58ad-acdb-b991043078fd

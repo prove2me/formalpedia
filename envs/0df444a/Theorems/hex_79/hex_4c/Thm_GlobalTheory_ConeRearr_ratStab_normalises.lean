@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_4c.Thm_GlobalTheory_ConeRearr_ratStab_normalises
 -- name    : GlobalTheory.ConeRearr.ratStab_normalises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:35:27.358478+00:00
 -- url     : https://prove2.me/theorems/794c235a-6674-5806-ac01-a1ec0340dcc4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_c1.Def_RH1E6S11_D081_0
 -- name    : RH1E6S11_D081_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T06:50:45.136697+00:00
 -- url     : https://prove2.me/theorems/47c1605a-c55d-4932-8016-10a40bc901d8
 -- title:

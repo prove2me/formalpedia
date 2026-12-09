@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_9c.Thm_GlobalTheory_DefPt_OrbitGeo_exists_mulAction
 -- name    : GlobalTheory.DefPt.OrbitGeo.exists_mulAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:32:05.303526+00:00
 -- url     : https://prove2.me/theorems/b99cc003-a4de-5210-9b68-e18174761bda

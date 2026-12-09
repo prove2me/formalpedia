@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_b4.Thm_GlobalTheory_T_lintegral_quotient_comparison_fundamentalDomains
 -- name    : GlobalTheory.T.lintegral_quotient_comparison_fundamentalDomains
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:47:43.490906+00:00
 -- url     : https://prove2.me/theorems/d2b470d0-4aaa-5c01-bb95-14040f5396f7

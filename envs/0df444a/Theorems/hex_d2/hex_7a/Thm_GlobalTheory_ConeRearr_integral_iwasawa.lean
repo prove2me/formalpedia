@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7a.Thm_GlobalTheory_ConeRearr_integral_iwasawa
 -- name    : GlobalTheory.ConeRearr.integral_iwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:38:47.882228+00:00
 -- url     : https://prove2.me/theorems/d27a25f5-5dd6-56e8-a89b-62a4b14d8e2c

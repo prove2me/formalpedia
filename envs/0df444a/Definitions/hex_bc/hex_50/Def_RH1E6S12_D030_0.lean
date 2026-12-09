@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_50.Def_RH1E6S12_D030_0
 -- name    : RH1E6S12_D030_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T08:49:39.274798+00:00
 -- url     : https://prove2.me/theorems/bc50f69f-474e-4758-8b84-0355c21b35de
 -- title:

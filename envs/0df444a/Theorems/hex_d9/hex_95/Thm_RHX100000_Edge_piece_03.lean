@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_95.Thm_RHX100000_Edge_piece_03
 -- name    : RHX100000.Edge.piece_03
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T22:40:52.830341+00:00
 -- url     : https://prove2.me/theorems/d995d041-eaa6-4543-a90a-a86fa0ca35f7
 -- title:

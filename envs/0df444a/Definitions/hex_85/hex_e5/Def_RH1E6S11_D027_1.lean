@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_e5.Def_RH1E6S11_D027_1
 -- name    : RH1E6S11_D027_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T04:14:41.459815+00:00
 -- url     : https://prove2.me/theorems/85e54662-5234-482a-a272-4ed0512ab017
 -- title:

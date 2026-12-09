@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_6a.Thm_ScatCaps_LinearSets_lemma_2_8
 -- name    : ScatCaps.LinearSets.lemma_2_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T21:09:54.062315+00:00
 -- url     : https://prove2.me/theorems/e66a5124-3f8d-4cc4-9805-f298525bb371

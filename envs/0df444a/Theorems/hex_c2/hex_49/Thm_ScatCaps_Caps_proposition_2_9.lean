@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_49.Thm_ScatCaps_Caps_proposition_2_9
 -- name    : ScatCaps.Caps.proposition_2_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T22:05:03.314661+00:00
 -- url     : https://prove2.me/theorems/c249b155-46b8-4a90-b6e3-35315d483af4

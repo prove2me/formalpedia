@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f9.Thm_GlobalTheory_AdThCore_weil_twist_of_coreNoChain
 -- name    : GlobalTheory.AdThCore.weil_twist_of_coreNoChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:23:51.873218+00:00
 -- url     : https://prove2.me/theorems/10f9ab52-ccf5-5b94-8fa4-d5d0e80c87e4

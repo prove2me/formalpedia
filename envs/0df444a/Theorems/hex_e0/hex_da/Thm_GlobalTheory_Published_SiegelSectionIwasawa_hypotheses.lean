@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_da.Thm_GlobalTheory_Published_SiegelSectionIwasawa_hypotheses
 -- name    : GlobalTheory.Published.SiegelSectionIwasawa.hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:44:57.441482+00:00
 -- url     : https://prove2.me/theorems/e0da1bb4-e78b-574e-8090-5a4ffa7b5db5

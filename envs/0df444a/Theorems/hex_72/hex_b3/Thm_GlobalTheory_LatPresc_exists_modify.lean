@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b3.Thm_GlobalTheory_LatPresc_exists_modify
 -- name    : GlobalTheory.LatPresc.exists_modify
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:24:02.725708+00:00
 -- url     : https://prove2.me/theorems/72b33596-0d7d-57bd-adc1-bd54843356e1

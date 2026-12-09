@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_cb.Def_RH1E6S06_D080_2
 -- name    : RH1E6S06_D080_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T22:29:04.713189+00:00
 -- url     : https://prove2.me/theorems/e5cb3e72-7195-4535-bcf0-2f611b68dbac
 -- title:

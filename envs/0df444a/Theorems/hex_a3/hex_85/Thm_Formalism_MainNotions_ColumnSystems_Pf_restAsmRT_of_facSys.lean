@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_85.Thm_Formalism_MainNotions_ColumnSystems_Pf_restAsmRT_of_facSys
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.restAsmRT_of_facSys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:44:53.727979+00:00
 -- url     : https://prove2.me/theorems/a385781d-c034-5fc7-90c8-9c72b795df77

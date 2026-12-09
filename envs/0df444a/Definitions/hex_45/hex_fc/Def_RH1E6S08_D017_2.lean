@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_fc.Def_RH1E6S08_D017_2
 -- name    : RH1E6S08_D017_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T04:40:51.324566+00:00
 -- url     : https://prove2.me/theorems/45fc324a-3d8f-498a-83e1-02c8686c4a42
 -- title:

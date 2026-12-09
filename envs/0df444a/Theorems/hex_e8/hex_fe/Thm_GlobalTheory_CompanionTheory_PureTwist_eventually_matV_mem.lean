@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_fe.Thm_GlobalTheory_CompanionTheory_PureTwist_eventually_matV_mem
 -- name    : GlobalTheory.CompanionTheory.PureTwist.eventually_matV_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:01:33.767348+00:00
 -- url     : https://prove2.me/theorems/e8fe984f-b5b9-5222-b205-acffd07f3d92

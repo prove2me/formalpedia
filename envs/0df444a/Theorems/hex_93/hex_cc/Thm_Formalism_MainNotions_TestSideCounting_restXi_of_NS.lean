@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_cc.Thm_Formalism_MainNotions_TestSideCounting_restXi_of_NS
 -- name    : Formalism.MainNotions.TestSideCounting.restXi_of_NS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:03:21.967675+00:00
 -- url     : https://prove2.me/theorems/93cc23f3-74c9-50f8-abd9-66dd03a7bdb1

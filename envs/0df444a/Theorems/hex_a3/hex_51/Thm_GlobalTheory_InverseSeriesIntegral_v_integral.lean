@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_51.Thm_GlobalTheory_InverseSeriesIntegral_v_integral
 -- name    : GlobalTheory.InverseSeriesIntegral.v_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:38:20.523461+00:00
 -- url     : https://prove2.me/theorems/a3517639-999d-5548-b774-554aa0f19349

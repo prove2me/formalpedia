@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_29.Thm_Formalism_L2_Ker_posT_of_mem
 -- name    : Formalism.L2.Ker.posT_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:06:25.881743+00:00
 -- url     : https://prove2.me/theorems/0429b2b1-be2c-529d-b9ef-6978cd85aa15

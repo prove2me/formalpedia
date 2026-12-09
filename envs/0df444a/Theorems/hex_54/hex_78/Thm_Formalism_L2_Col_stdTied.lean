@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_78.Thm_Formalism_L2_Col_stdTied
 -- name    : Formalism.L2.Col.stdTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:04:49.385669+00:00
 -- url     : https://prove2.me/theorems/5478899b-81a1-5ddd-b306-8ee0b0b79cb3

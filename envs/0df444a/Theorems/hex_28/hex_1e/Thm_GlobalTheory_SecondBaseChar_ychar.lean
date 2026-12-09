@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1e.Thm_GlobalTheory_SecondBaseChar_ychar
 -- name    : GlobalTheory.SecondBaseChar.ychar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:05:59.718353+00:00
 -- url     : https://prove2.me/theorems/281ef5ba-4929-5857-908d-e4faccb233b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_26.Thm_GlobalTheory_card_latticeGL_conj_le
 -- name    : GlobalTheory.card_latticeGL_conj_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:14:09.46639+00:00
 -- url     : https://prove2.me/theorems/0726eddd-52ef-53a3-a274-f2322e377b6d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_49.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_Zalg_le
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.Zalg_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:32:35.472523+00:00
 -- url     : https://prove2.me/theorems/5a49645f-9d44-55e1-ac75-3cdad62d3746

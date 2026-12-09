@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f1.Thm_Formalism_L2_Col_twZrMap_coord
 -- name    : Formalism.L2.Col.twZrMap_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:06:23.757637+00:00
 -- url     : https://prove2.me/theorems/cff12f41-2d4b-5e84-a08f-ea1e5d77fbb9

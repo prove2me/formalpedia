@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_16.Thm_GlobalTheory_BesselQuot_besGrp_quotient
 -- name    : GlobalTheory.BesselQuot.besGrp_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:45:33.159471+00:00
 -- url     : https://prove2.me/theorems/39161f0a-5bb9-5549-9b8a-8192f0c4fb42

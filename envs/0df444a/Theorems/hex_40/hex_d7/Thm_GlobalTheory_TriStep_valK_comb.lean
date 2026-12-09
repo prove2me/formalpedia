@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d7.Thm_GlobalTheory_TriStep_valK_comb
 -- name    : GlobalTheory.TriStep.valK_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:52:48.892198+00:00
 -- url     : https://prove2.me/theorems/40d7a493-335e-5f8a-be8d-23b9a402e548

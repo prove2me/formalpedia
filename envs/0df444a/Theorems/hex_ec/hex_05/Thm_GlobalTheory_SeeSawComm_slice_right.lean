@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_05.Thm_GlobalTheory_SeeSawComm_slice_right
 -- name    : GlobalTheory.SeeSawComm.slice_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:06:49.3289+00:00
 -- url     : https://prove2.me/theorems/ec050660-07e6-5bf4-a266-627e3f157d41

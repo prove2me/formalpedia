@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_a7.Thm_RHX_runO_succ
 -- name    : RHX.runO_succ
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:47:11.093903+00:00
 -- url     : https://prove2.me/theorems/aea70140-58f5-4a72-bee2-8fcf2c2c74ed
 -- title:

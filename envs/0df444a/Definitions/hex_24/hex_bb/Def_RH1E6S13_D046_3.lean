@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_bb.Def_RH1E6S13_D046_3
 -- name    : RH1E6S13_D046_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T23:14:32.140968+00:00
 -- url     : https://prove2.me/theorems/24bbface-066f-4b5a-8684-6c65111a7b14
 -- title:

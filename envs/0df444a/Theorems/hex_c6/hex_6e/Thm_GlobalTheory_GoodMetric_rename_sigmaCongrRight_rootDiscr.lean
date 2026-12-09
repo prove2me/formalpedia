@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6e.Thm_GlobalTheory_GoodMetric_rename_sigmaCongrRight_rootDiscr
 -- name    : GlobalTheory.GoodMetric.rename_sigmaCongrRight_rootDiscr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:17:16.04834+00:00
 -- url     : https://prove2.me/theorems/c66ec114-5dc8-5a5c-9763-ac8ab35e396a

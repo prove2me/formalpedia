@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_02.Thm_GlobalTheory_Mem_Col2_DnLat_mulLat_Lsh_rep
 -- name    : GlobalTheory.Mem.Col2.DnLat.mulLat_Lsh_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:33:48.051284+00:00
 -- url     : https://prove2.me/theorems/5e02f0b4-63d1-5039-aa1e-4200e017dbf7

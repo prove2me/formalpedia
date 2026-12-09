@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_bd.Thm_PositivityTheory_ThKW_AdelicSchwartzProperties_coords
 -- name    : PositivityTheory.ThKW.AdelicSchwartzProperties.coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:14:00.355411+00:00
 -- url     : https://prove2.me/theorems/fdbd387d-74ba-5088-b5bc-c85dcd48512b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_80.Thm_GlobalTheory_FinPl_OverProof_isSBHalf_extFun
 -- name    : GlobalTheory.FinPl.OverProof.isSBHalf_extFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:13:53.192885+00:00
 -- url     : https://prove2.me/theorems/27809724-a97a-5a77-8c09-a133a81763e1

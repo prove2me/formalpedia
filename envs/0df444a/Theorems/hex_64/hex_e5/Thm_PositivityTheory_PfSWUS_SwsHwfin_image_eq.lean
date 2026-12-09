@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e5.Thm_PositivityTheory_PfSWUS_SwsHwfin_image_eq
 -- name    : PositivityTheory.PfSWUS.SwsHwfin.image_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:47:22.56114+00:00
 -- url     : https://prove2.me/theorems/64e5201d-be9d-5bfb-96a1-e33ac6d4413f

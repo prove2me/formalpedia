@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_3c.Thm_RHX1000000_Edge_piece_01
 -- name    : RHX1000000.Edge.piece_01
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:54:47.132227+00:00
 -- url     : https://prove2.me/theorems/df3ce1a9-ff28-4687-b294-6d87d63d7698
 -- title:

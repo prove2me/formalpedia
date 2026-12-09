@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_bb.Thm_GlobalTheory_T_lintegral_two_step_unfolding_semidirect_lattice
 -- name    : GlobalTheory.T.lintegral_two_step_unfolding_semidirect_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:48:35.974439+00:00
 -- url     : https://prove2.me/theorems/87bb67b8-a643-54ef-8baa-8060ff60cb54

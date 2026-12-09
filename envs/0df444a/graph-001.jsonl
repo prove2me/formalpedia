@@ -69238,8 +69238,8 @@
 {"parent": "BB5.skelet10_nonhalting", "child": "FCP_BusyBeaver", "via": ["solution", "statement"]}
 {"parent": "BB5.skelet15_nonhalting", "child": "BB5_Skelet15", "via": ["solution", "statement"]}
 {"parent": "BB5.skelet15_nonhalting", "child": "FCP_BusyBeaver", "via": ["solution", "statement"]}
-{"parent": "BB5.skelet17_nonhalting", "child": "BB5_Skelet17", "via": ["statement"]}
-{"parent": "BB5.skelet17_nonhalting", "child": "FCP_BusyBeaver", "via": ["statement"]}
+{"parent": "BB5.skelet17_nonhalting", "child": "BB5_Skelet17", "via": ["solution", "statement"]}
+{"parent": "BB5.skelet17_nonhalting", "child": "FCP_BusyBeaver", "via": ["solution", "statement"]}
 {"parent": "BB5.skelet1_nonhalting", "child": "BB5_Skelet1", "via": ["statement"]}
 {"parent": "BB5.skelet1_nonhalting", "child": "FCP_BusyBeaver", "via": ["statement"]}
 {"parent": "BB5.skelet26_nonhalting", "child": "BB5_Skelet26", "via": ["solution", "statement"]}

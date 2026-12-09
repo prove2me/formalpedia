@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_23.Thm_GlobalTheory_CompanionTheory_MM_LatStd_eventually_map_latLoc_eq_latO
 -- name    : GlobalTheory.CompanionTheory.MM.LatStd.eventually_map_latLoc_eq_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:04:36.711312+00:00
 -- url     : https://prove2.me/theorems/0823ad6b-26ee-554a-92b9-c9530b803b90

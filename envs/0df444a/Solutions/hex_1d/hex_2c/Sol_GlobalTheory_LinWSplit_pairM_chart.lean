@@ -1,0 +1,144 @@
+-- Prove2me | solution 1 for GlobalTheory.LinWSplit.pairM_chart
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-09T18:43:07.114606+00:00
+-- url     : https://prove2.me/submissions/e4510e8f-2041-4c72-b5ef-d503ffab8be5
+
+import Mathlib
+import Definitions.hex_ce.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndicatorIntMMemSB
+import Definitions.hex_cf.hex_00.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique
+import Definitions.hex_a2.hex_13.Def_Development_AbelianVarietyTheory_Definitions_Divisors_MatchingOfParts
+import Definitions.hex_fa.hex_a7.Def_Development_AbelianVarietyTheory_Definitions_Divisors_RankEqCardIffExistsFrameMatrixFirstColumnBlock
+import Definitions.hex_a3.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SquareTriple
+import Definitions.hex_0e.hex_1e.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate
+import Definitions.hex_b2.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftPRouteSmall
+import Definitions.hex_f8.hex_62.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNatMulIntegralOfIsCompact
+import Definitions.hex_32.hex_48.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTranslatesEqPrimFrameLat
+import Definitions.hex_1b.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatAtVAtStable
+import Definitions.hex_3f.hex_91.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoBarZero
+import Definitions.hex_09.hex_44.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicHeisenbergActsByLocalSchrodinger
+import Definitions.hex_06.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfComponentTensorAdelicFunctionEq
+import Definitions.hex_ac.hex_d4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchrodingerPreservesSchwartzBruhat
+import Definitions.hex_8d.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventuallySelfDualLatticeIndicatorIsVacuum
+import Definitions.hex_43.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardAdelicCharacterNontrivialAtPlaces
+import Definitions.hex_83.hex_97.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianSelfDualLatticeSpaceFormHermitianNondeg
+import Definitions.hex_53.hex_25.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousAtPlace
+import Definitions.hex_72.hex_02.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalAddCharUnramifiedOfSplitsCompletelyAbovePla
+import Definitions.hex_e6.hex_d4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsStdCharNegOneOfStandardTraceAdelicAddChar
+import Definitions.hex_af.hex_74.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousSingleAt
+import Definitions.hex_cb.hex_8b.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsLocIsoRefl
+import Definitions.hex_ad.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSplitPlaceAdelicMatrixGivenComponentsStatement
+import Definitions.hex_46.hex_a9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicTraceSupportedAtSplitPlaceStatement
+import Definitions.hex_ca.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_StoneVonNeumannSchwartzBruhatAnyCharacterStatement
+import Definitions.hex_32.hex_e9.Def_Development_AbelianVarietyTheory_Definitions_Foundations_NonemptyAlgHomOfNotIsField
+import Definitions.hex_79.hex_9c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumFourSwap
+import Definitions.hex_88.hex_59.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PairEqTrace
+import Definitions.hex_92.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLinearWittModelLocal
+import Theorems.hex_23.hex_dc.Thm_CCRuleCW_main
+import Theorems.hex_76.hex_ae.Thm_Formalism_BranchingDeterminantCap_OrthogonalSumAlt_main
+import Theorems.hex_36.hex_78.Thm_Formalism_DivisionValues_ReductionFirst_main
+import Theorems.hex_3b.hex_42.Thm_Formalism_FourierDecayAlt_P_A6x7_Hess_main
+import Theorems.hex_1c.hex_2f.Thm_Formalism_FourierDecayAlt_P_A6x7_Ind_main
+import Theorems.hex_08.hex_11.Thm_Formalism_FourierDecayAlt_P_A6x7_Osc_main
+import Theorems.hex_0c.hex_46.Thm_Formalism_FourierDecayAlt_P_A6x7_admitted_main
+import Theorems.hex_1c.hex_03.Thm_Formalism_FourierDecayAlt_P_DeterminantVectorSums_main
+import Theorems.hex_1d.hex_02.Thm_Formalism_FourierDecayAlt_P_EtaleIntegralityFacts_Crit_main
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_06.hex_4c.Thm_Formalism_FourierDecayAlt_P_PBJ_Asm_main
+import Theorems.hex_3c.hex_70.Thm_Formalism_FourierDecayAlt_P_ProductIntervalFrames_main
+import Theorems.hex_9e.hex_2c.Thm_Formalism_FourierDecayAlt_P_Qx6_HatData_Rep_apply
+import Theorems.hex_9e.hex_1e.Thm_Formalism_FourierDecayAlt_Q_Adapted_main
+import Theorems.hex_b1.hex_bf.Thm_Formalism_FourierDecayAlt_Q_RttLevelZero_main
+import Theorems.hex_f6.hex_83.Thm_GlobalTheory_AutMult_IsTensorMap_apply
+import Theorems.hex_c0.hex_27.Thm_GlobalTheory_BoxSlice_main
+import Theorems.hex_7e.hex_48.Thm_GlobalTheory_CharacterSumInverse_main
+import Theorems.hex_3a.hex_ea.Thm_GlobalTheory_ClosedFibreTerm_main
+import Theorems.hex_e4.hex_58.Thm_GlobalTheory_CubeTop_main
+import Theorems.hex_a7.hex_64.Thm_GlobalTheory_DeterminantSimpLemma_main
+import Theorems.hex_6a.hex_31.Thm_GlobalTheory_DoubleCosetIndicatorSum_main
+import Theorems.hex_52.hex_bf.Thm_GlobalTheory_ExtDiv_main
+import Theorems.hex_06.hex_6d.Thm_GlobalTheory_FiniteFlatKilled_main
+import Theorems.hex_49.hex_cc.Thm_GlobalTheory_FramedForms_main
+import Theorems.hex_7a.hex_d9.Thm_GlobalTheory_GermDiv_main
+import Theorems.hex_3a.hex_33.Thm_GlobalTheory_HeisComb_main
+import Theorems.hex_dd.hex_c0.Thm_GlobalTheory_IntegerScalarIntegral_main
+import Theorems.hex_43.hex_2e.Thm_GlobalTheory_IntegerShiftSingle_main
+import Theorems.hex_6d.hex_18.Thm_GlobalTheory_IntegralCoord_main
+import Theorems.hex_9e.hex_30.Thm_GlobalTheory_IntegralExpansionLocal_main
+import Theorems.hex_1f.hex_37.Thm_GlobalTheory_IntegralExpansion_main
+import Theorems.hex_02.hex_8f.Thm_GlobalTheory_IntegralMultiples_main
+import Theorems.hex_0a.hex_bc.Thm_GlobalTheory_IrreducibleGeneralizations_main
+import Theorems.hex_61.hex_f6.Thm_GlobalTheory_IsotropicVectorExistence_main
+import Theorems.hex_a7.hex_06.Thm_GlobalTheory_IterationConvergence_main
+import Theorems.hex_db.hex_eb.Thm_GlobalTheory_IterativeScalingBound_main
+import Theorems.hex_ea.hex_5e.Thm_GlobalTheory_LatticeBoundedAction_main
+import Theorems.hex_a1.hex_0c.Thm_GlobalTheory_LevelOneIdeal_main
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_cf.hex_f9.Thm_GlobalTheory_LocalNormBound_main
+import Theorems.hex_a9.hex_f1.Thm_GlobalTheory_LocalNormNegOne_main
+import Theorems.hex_49.hex_c9.Thm_GlobalTheory_LowerTriangularMul_main
+import Theorems.hex_18.hex_aa.Thm_GlobalTheory_MatrixEntryBound_main
+import Theorems.hex_5f.hex_fd.Thm_GlobalTheory_MiscellaneousLemmas_main
+import Theorems.hex_57.hex_17.Thm_GlobalTheory_NatMulMemUnitaryExistence_main
+import Theorems.hex_dc.hex_b0.Thm_GlobalTheory_OrbitGrowth_main
+import Theorems.hex_5e.hex_e8.Thm_GlobalTheory_PairingTraceExpansion_main
+import Theorems.hex_4f.hex_d7.Thm_GlobalTheory_PolynomialCoeffEq_main
+import Theorems.hex_a4.hex_c2.Thm_GlobalTheory_PositiveFormRecursion_main
+import Theorems.hex_6e.hex_fc.Thm_GlobalTheory_PowerTwoNormLowerBound_main
+import Theorems.hex_c3.hex_b5.Thm_GlobalTheory_ProductLeftMaps_main
+import Theorems.hex_94.hex_82.Thm_GlobalTheory_PullIntegral_main
+import Theorems.hex_c0.hex_6d.Thm_GlobalTheory_SliceModelT_main
+import Theorems.hex_24.hex_34.Thm_GlobalTheory_SmoothForms_SecondKind_main
+import Theorems.hex_d1.hex_e7.Thm_GlobalTheory_ThickDiv_main
+import Theorems.hex_17.hex_5c.Thm_GlobalTheory_TwistBC_main
+import Theorems.hex_df.hex_ed.Thm_GlobalTheory_UpperUnipotentMul_main
+import Theorems.hex_0d.hex_d2.Thm_GlobalTheory_WeilSchrodingerHerm_main
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+import Theorems.hex_55.hex_a3.Thm_P2M_GlobalTheory_ExistsNatMulIsIntegral__main_38cfb947c5e1
+import Theorems.hex_00.hex_f7.Thm_PI_LocGlobInclWork_main
+import Theorems.hex_00.hex_86.Thm_PI_QmLemDWork_main
+import Theorems.hex_01.hex_de.Thm_PI_QmSandwichWork_main
+import Theorems.hex_19.hex_3e.Thm_PI_QnWCellW_main
+import Theorems.hex_9e.hex_0e.Thm_PI_UnitaryCorollaryDerivatives_CRH_main
+import Theorems.hex_8a.hex_6c.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_QRG_main
+import Theorems.hex_8e.hex_64.Thm_PI_WeylForKWork_DimensionInduction_main
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+import Theorems.hex_cb.hex_30.Thm_UpperTheory_Reformulated_B_SelectionLemmas_main
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR.Datum Formalism.IndefR.Links
+open IsDedekindDomain NumberField MeasureTheory Matrix
+open scoped TensorProduct
+open GlobalTheory.FunObj GlobalTheory.ChiGrid GlobalTheory.SplitFlip GlobalTheory.SplitWeil GlobalTheory.StdFrames Formalism.L2.DIV
+open GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun
+open ValuativeRel
+open scoped GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels
+open scoped GlobalTheory.VacAny
+open GlobalTheory.ThK GlobalTheory.KSplit
+noncomputable section
+open GlobalTheory GlobalTheory.LinWSplit
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E]
+namespace GlobalTheory.LinWSplit
+theorem _root_.solution {K : Type} [Field K] {n d : ℕ} (A : Matrix (Fin n) (Fin n) K) (B : Matrix (Fin d) (Fin d) K)
+    (b : GL (Fin n) K) (c : GL (Fin d) K) (P Q : Matrix (Fin n) (Fin d) K) :
+    GlobalTheory.FlipMatch.pairM ((b⁻¹).1 * P * (c⁻¹).1ᵀ) (-(b.1ᵀ * A * Q * Bᵀ * c.1)) =
+      -∑ i : Fin n, ∑ j : Fin d, ∑ k : Fin n, ∑ l : Fin d, P i j * A i k * B j l * Q k l := by
+  first
+  | exact @_root_.GlobalTheory.PairingTraceExpansion.main
+  | exact _root_.GlobalTheory.PairingTraceExpansion.main
+  | (apply _root_.GlobalTheory.PairingTraceExpansion.main <;> assumption)
+  | (intros; apply _root_.GlobalTheory.PairingTraceExpansion.main <;> assumption)
+  | (intros; apply @_root_.GlobalTheory.PairingTraceExpansion.main <;> first | assumption | infer_instance)
+  | (intros; exact _root_.GlobalTheory.PairingTraceExpansion.main ..)
+end GlobalTheory.LinWSplit

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_fa.Thm_Formalism_L2_Ker_eN_outB
 -- name    : Formalism.L2.Ker.eN_outB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:05:58.208282+00:00
 -- url     : https://prove2.me/theorems/8afa43ac-a197-57a8-9809-990d5f117e7a

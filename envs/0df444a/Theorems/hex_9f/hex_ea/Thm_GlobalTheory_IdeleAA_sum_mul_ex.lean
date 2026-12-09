@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ea.Thm_GlobalTheory_IdeleAA_sum_mul_ex
 -- name    : GlobalTheory.IdeleAA.sum_mul_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:02:43.733485+00:00
 -- url     : https://prove2.me/theorems/9fea3ee8-2beb-54c0-a096-eaa3d4e28ccd

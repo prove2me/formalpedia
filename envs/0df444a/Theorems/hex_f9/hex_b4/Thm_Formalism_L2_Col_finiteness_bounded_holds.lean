@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b4.Thm_Formalism_L2_Col_finiteness_bounded_holds
 -- name    : Formalism.L2.Col.finiteness_bounded_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:43:53.522902+00:00
 -- url     : https://prove2.me/theorems/f9b4914a-9bb5-5c89-9786-fe95990ee9c9

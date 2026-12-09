@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d3.Thm_GlobalTheory_SplitVacAlg_isAlgComb_self
 -- name    : GlobalTheory.SplitVacAlg.isAlgComb_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:19:04.609598+00:00
 -- url     : https://prove2.me/theorems/c4d31b11-7690-5404-80e4-3b4afc04257e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_9f.Def_RH1E6S10_D004_0
 -- name    : RH1E6S10_D004_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T17:13:36.114184+00:00
 -- url     : https://prove2.me/theorems/879f388d-3b80-419d-8671-a018df89035c
 -- title:

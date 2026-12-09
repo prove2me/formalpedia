@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f7.Thm_MindUpload_BoundaryRuns_exactBoundaryRunCompatibility
 -- name    : MindUpload.BoundaryRuns.exactBoundaryRunCompatibility
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-09T16:39:03.214175+00:00
 -- url     : https://prove2.me/theorems/14f75184-037d-5ea0-aeec-e8afe6d74178

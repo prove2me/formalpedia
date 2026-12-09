@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_9e.Def_PrimorialCertData_14
 -- name    : PrimorialCertData_14
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:18:45.4662+00:00
 -- url     : https://prove2.me/theorems/eb9e1cd5-8c46-4b36-9abe-b67294ece1a2
 -- title:

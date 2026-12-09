@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_24.Thm_RH1E6S00_part_006_0
 -- name    : RH1E6S00.part_006_0
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-19T21:00:53.745722+00:00
 -- url     : https://prove2.me/theorems/de24fae9-fc7f-47db-97d8-d2a243ff832b
 -- title:

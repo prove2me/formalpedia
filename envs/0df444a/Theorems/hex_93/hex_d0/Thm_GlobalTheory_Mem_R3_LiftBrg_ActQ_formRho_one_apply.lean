@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d0.Thm_GlobalTheory_Mem_R3_LiftBrg_ActQ_formRho_one_apply
 -- name    : GlobalTheory.Mem.R3.LiftBrg.ActQ.formRho_one_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:39:12.49248+00:00
 -- url     : https://prove2.me/theorems/93d0eb68-eaf8-5c30-856e-b27e877ba013

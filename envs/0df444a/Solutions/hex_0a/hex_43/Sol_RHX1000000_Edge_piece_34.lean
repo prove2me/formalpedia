@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX1000000.Edge.piece_34
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T04:18:11.635176+00:00
 -- url     : https://prove2.me/submissions/578a16ac-b5f5-4e2b-9be1-65d05c368785
 

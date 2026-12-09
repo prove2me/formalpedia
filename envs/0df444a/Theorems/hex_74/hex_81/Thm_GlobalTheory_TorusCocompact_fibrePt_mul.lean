@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_81.Thm_GlobalTheory_TorusCocompact_fibrePt_mul
 -- name    : GlobalTheory.TorusCocompact.fibrePt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:44:01.234193+00:00
 -- url     : https://prove2.me/theorems/7481011b-9384-5431-a9a4-d4bcadca96c9

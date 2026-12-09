@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KernelRamsey.no_avoid_34
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T17:49:03.627549+00:00
 -- url     : https://prove2.me/submissions/f0aeb0b2-0669-4290-ac72-c0b2d195d300
 

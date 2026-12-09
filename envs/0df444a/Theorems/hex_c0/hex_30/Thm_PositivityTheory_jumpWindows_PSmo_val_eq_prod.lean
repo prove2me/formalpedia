@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_30.Thm_PositivityTheory_jumpWindows_PSmo_val_eq_prod
 -- name    : PositivityTheory.jumpWindows.PSmo.val_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:07:36.409267+00:00
 -- url     : https://prove2.me/theorems/c030b391-2735-531e-8069-e2551791e2b8

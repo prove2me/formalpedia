@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_24.Thm_GlobalTheory_GenBasis_lin_of_eq
 -- name    : GlobalTheory.GenBasis.lin_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:40:14.884736+00:00
 -- url     : https://prove2.me/theorems/fc24bfd5-e56d-5ba5-b793-0b225c9d18b6

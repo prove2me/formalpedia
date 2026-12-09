@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_5a.Thm_PrimorialCert_block_46
 -- name    : PrimorialCert.block_46
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:24:37.446358+00:00
 -- url     : https://prove2.me/theorems/515a8c17-d6a5-40a0-bf1f-a977314e6cc2
 -- title:

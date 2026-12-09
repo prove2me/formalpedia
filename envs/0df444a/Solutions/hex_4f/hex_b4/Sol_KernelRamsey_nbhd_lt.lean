@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KernelRamsey.nbhd_lt
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:29:02.54623+00:00
 -- url     : https://prove2.me/submissions/8b28eb4d-4890-40f2-9532-01b7bb90d792
 

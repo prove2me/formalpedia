@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_4e.Thm_GlobalTheory_Core_Rk_ThetaOf_theta_series
 -- name    : GlobalTheory.Core.Rk.ThetaOf.theta_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:20:12.70433+00:00
 -- url     : https://prove2.me/theorems/e44e29ab-c5ae-5ff0-a1bc-6b5278d1e7e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_be.Thm_GlobalTheory_T_rowsAtLevels_fixed_principalCongruence_typePlaces
 -- name    : GlobalTheory.T.rowsAtLevels_fixed_principalCongruence_typePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:29:40.029476+00:00
 -- url     : https://prove2.me/theorems/87be2e5f-8e26-54c7-a9fd-ee158c773c4d

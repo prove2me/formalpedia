@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_fa.Thm_GlobalTheory_TensorScalarOne_exists_theta_ne_zero_at_zero
 -- name    : GlobalTheory.TensorScalarOne.exists_theta_ne_zero_at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:05:43.574197+00:00
 -- url     : https://prove2.me/theorems/0cface71-8f01-53ec-9e4b-264130a28b0d

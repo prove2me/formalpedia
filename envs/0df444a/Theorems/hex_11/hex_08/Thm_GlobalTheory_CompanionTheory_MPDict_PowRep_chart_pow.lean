@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_08.Thm_GlobalTheory_CompanionTheory_MPDict_PowRep_chart_pow
 -- name    : GlobalTheory.CompanionTheory.MPDict.PowRep.chart_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:30:52.133888+00:00
 -- url     : https://prove2.me/theorems/1108b1fa-a963-598e-8a8b-452ebbc645b3

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_9e.Thm_DusartCert_run_14
 -- name    : DusartCert.run_14
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:35:53.582577+00:00
 -- url     : https://prove2.me/theorems/539ee5c1-75e6-424c-93a5-48a4d7e2adb9
 -- title:

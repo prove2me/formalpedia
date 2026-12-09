@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_16.Def_RH1E6S08_D016_0
 -- name    : RH1E6S08_D016_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T04:37:57.061853+00:00
 -- url     : https://prove2.me/theorems/ab1615dc-debc-4846-890c-2083c25daca0
 -- title:

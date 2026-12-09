@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_48.Def_RH1E6S03_D065_3
 -- name    : RH1E6S03_D065_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T07:39:32.362514+00:00
 -- url     : https://prove2.me/theorems/ba4855e8-d7f9-4d10-a941-56fdcb0aedd4
 -- title:

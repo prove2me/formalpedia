@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_ba.Thm_PrimorialCert_block_50
 -- name    : PrimorialCert.block_50
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:24:46.468196+00:00
 -- url     : https://prove2.me/theorems/fdba3659-b2ad-4136-b15c-6b7cbcec3aa9
 -- title:

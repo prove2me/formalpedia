@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_ed.Thm_RHX_edgeRest_of
 -- name    : RHX.edgeRest_of
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T19:49:55.089952+00:00
 -- url     : https://prove2.me/theorems/e0ed03ac-d45c-450f-bbac-d62ee21a5148
 -- title:

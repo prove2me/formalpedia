@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_52.Thm_GlobalTheory_MomN_contDiff_U
 -- name    : GlobalTheory.MomN.contDiff_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:40:40.604097+00:00
 -- url     : https://prove2.me/theorems/e652c389-2e50-54dc-abce-6bab5be2a061

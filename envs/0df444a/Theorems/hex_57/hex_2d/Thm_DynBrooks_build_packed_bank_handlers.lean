@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_2d.Thm_DynBrooks_build_packed_bank_handlers
 -- name    : DynBrooks.build_packed_bank_handlers
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T15:26:44.878549+00:00
 -- url     : https://prove2.me/theorems/572d9927-ef90-5baa-bd11-f1b70aa337d4

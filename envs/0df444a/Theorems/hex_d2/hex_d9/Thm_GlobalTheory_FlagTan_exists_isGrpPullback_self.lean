@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_d9.Thm_GlobalTheory_FlagTan_exists_isGrpPullback_self
 -- name    : GlobalTheory.FlagTan.exists_isGrpPullback_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:13:37.571623+00:00
 -- url     : https://prove2.me/theorems/d2d9bc2f-648c-580b-abec-a6d31681167a

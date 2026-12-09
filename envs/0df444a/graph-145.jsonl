@@ -59255,7 +59255,7 @@
 {"parent": "PositivityTheory.ThKR.Im.inv", "child": "GlobalTheory.LFun.UnrAt.inv", "via": ["statement"]}
 {"parent": "PositivityTheory.ThKR.Im.inv", "child": "Development_WeilBound_ThetaLifts_Reductions_RealSmulL2Coe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.sum_symmetricTranslates_thetaPullback_extends", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SumSymmetricTranslatesThetaPullbackExtendsStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.sum_symmetricTranslates_thetaPullback_extends", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
+{"parent": "GlobalTheory.T.sum_symmetricTranslates_thetaPullback_extends", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.sum_symmetricTranslates_thetaPullback_extends", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsTranslSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.sum_symmetricTranslates_thetaPullback_extends", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SumSymmetricTranslatesThetaPullbackExtends", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HerrClassOfCocycleValues", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NotFullBot", "via": ["statement"]}
@@ -92607,9 +92607,9 @@
 {"parent": "GlobalTheory.CompanionTheory.CuspTransfer.resQ_mk", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CuspTransfer.resQ_mk", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspDiscreteDecompositionGL_cc6f76c3b871ab14", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExpansionInvariance.vac_move_low", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IdempotentTwistedGroupEndomorphism", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ExpansionInvariance.vac_move_low", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
+{"parent": "GlobalTheory.ExpansionInvariance.vac_move_low", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExpansionInvariance.vac_move_low", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ColumnArrowRealAverageHoweDualityFockComponent", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ExpansionInvariance.vac_move_low", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["statement"]}
+{"parent": "GlobalTheory.ExpansionInvariance.vac_move_low", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExpansionInvariance.vac_move_low", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SqNormIntegralFundamentalDomainEqL2NormSq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExpansionInvariance.vac_move_low", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SumProdPartialEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExpansionInvariance.vac_move_low", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ApplyAddInfRat", "via": ["solution", "statement"]}

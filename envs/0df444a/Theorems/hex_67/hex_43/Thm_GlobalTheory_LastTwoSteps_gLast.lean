@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_43.Thm_GlobalTheory_LastTwoSteps_gLast
 -- name    : GlobalTheory.LastTwoSteps.gLast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:57:15.066969+00:00
 -- url     : https://prove2.me/theorems/6743a131-29f9-553d-8392-f4f819d7ab20

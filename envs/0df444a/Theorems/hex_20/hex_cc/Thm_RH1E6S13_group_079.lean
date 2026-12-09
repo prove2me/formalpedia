@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_cc.Thm_RH1E6S13_group_079
 -- name    : RH1E6S13.group_079
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T01:37:57.379145+00:00
 -- url     : https://prove2.me/theorems/20ccf3bd-ee5e-4915-b74b-660b38afae9a
 -- title:

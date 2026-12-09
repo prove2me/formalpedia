@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_42.Thm_GlobalTheory_CompanionTheory_SwFinM_image_latO
 -- name    : GlobalTheory.CompanionTheory.SwFinM.image_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:01:37.194741+00:00
 -- url     : https://prove2.me/theorems/8c42de48-e80d-5a53-af0f-3cfc5b8bc271

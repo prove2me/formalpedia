@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_d4.Thm_RH1E5_group_031
 -- name    : RH1E5.group_031
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T20:59:57.684202+00:00
 -- url     : https://prove2.me/theorems/b7d45b58-61cd-4c07-a425-198af1fc17df
 -- title:

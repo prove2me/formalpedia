@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_e9.Def_RH1E6S12_D085_0
 -- name    : RH1E6S12_D085_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T17:22:36.390807+00:00
 -- url     : https://prove2.me/theorems/69e9b2b9-a928-4120-88e8-db1f9cd9828f
 -- title:

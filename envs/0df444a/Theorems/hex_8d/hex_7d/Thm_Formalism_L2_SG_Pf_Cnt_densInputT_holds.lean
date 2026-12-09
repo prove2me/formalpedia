@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_7d.Thm_Formalism_L2_SG_Pf_Cnt_densInputT_holds
 -- name    : Formalism.L2.SG.Pf.Cnt.densInputT_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:05:09.896213+00:00
 -- url     : https://prove2.me/theorems/8d7d7b76-a278-5e37-9256-cfe72ead7630

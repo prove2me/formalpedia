@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c6.Thm_PositivityTheory_Rg_BcB_F_F0_archEx_of
 -- name    : PositivityTheory.Rg.BcB.F.F0.archEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:15:41.130353+00:00
 -- url     : https://prove2.me/theorems/02c6dafa-4a3c-5d0d-9633-99de8402b87d

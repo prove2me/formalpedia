@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_61.Thm_GlobalTheory_SecGlueInt_chart_compat
 -- name    : GlobalTheory.SecGlueInt.chart_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:43:54.596434+00:00
 -- url     : https://prove2.me/theorems/c061ea77-22d3-5de6-a5dc-6b19b7df9c61

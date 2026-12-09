@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_48.Thm_GlobalTheory_CompanionTheory_CapelliTrace_trace_Eop_eq
 -- name    : GlobalTheory.CompanionTheory.CapelliTrace.trace_Eop_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:34:30.169103+00:00
 -- url     : https://prove2.me/theorems/f0483e3d-cc22-59e8-afbe-22dd504a8e84

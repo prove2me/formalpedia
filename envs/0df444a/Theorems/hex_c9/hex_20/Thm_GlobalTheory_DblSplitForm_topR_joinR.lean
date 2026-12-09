@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_20.Thm_GlobalTheory_DblSplitForm_topR_joinR
 -- name    : GlobalTheory.DblSplitForm.topR_joinR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:32:13.963825+00:00
 -- url     : https://prove2.me/theorems/c9206539-071b-50d5-9003-0f108c9e6886

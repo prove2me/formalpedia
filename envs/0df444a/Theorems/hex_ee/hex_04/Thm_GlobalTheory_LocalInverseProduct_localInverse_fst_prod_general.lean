@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_04.Thm_GlobalTheory_LocalInverseProduct_localInverse_fst_prod_general
 -- name    : GlobalTheory.LocalInverseProduct.localInverse_fst_prod_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:36:12.119979+00:00
 -- url     : https://prove2.me/theorems/ee0409a5-21b4-5271-9349-5e4b55652750

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_94.Thm_GlobalTheory_SeeSaw_PlaceSupp_supp_ctr
 -- name    : GlobalTheory.SeeSaw.PlaceSupp.supp_ctr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:08:12.665932+00:00
 -- url     : https://prove2.me/theorems/2694c43b-30c7-519f-8820-8a0c3dbd622f

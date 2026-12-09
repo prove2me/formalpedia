@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_75.Thm_GlobalTheory_HypPair_symp_mul
 -- name    : GlobalTheory.HypPair.symp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:33:45.237674+00:00
 -- url     : https://prove2.me/theorems/3b755daf-af63-5ad0-8955-23dee3f10728

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_78.Thm_GlobalTheory_ShFam_GradedDiv_diag_ne_zero
 -- name    : GlobalTheory.ShFam.GradedDiv.diag_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:42:19.254588+00:00
 -- url     : https://prove2.me/theorems/1778d64b-6e2a-50b3-9398-238d4cc315ae

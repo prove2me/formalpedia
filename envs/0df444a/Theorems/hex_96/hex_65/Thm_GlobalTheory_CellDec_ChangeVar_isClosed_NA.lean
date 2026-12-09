@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_65.Thm_GlobalTheory_CellDec_ChangeVar_isClosed_NA
 -- name    : GlobalTheory.CellDec.ChangeVar.isClosed_NA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:23:27.396815+00:00
 -- url     : https://prove2.me/theorems/9665fa04-7970-57ba-b7d4-59b92a9cbb98

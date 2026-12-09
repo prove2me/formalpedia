@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RH1E6S03.part_014_2
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T05:48:29.795485+00:00
 -- url     : https://prove2.me/submissions/86289844-8500-4c6c-9cc4-73d9cd6e7427
 

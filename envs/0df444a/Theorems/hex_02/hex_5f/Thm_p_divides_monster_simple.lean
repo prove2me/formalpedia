@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_5f.Thm_p_divides_monster_simple
 -- name    : p_divides_monster_simple
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T12:19:44.419697+00:00
 -- url     : https://prove2.me/theorems/025fa783-43d1-46d5-939c-1d819d6e634a
 -- statement:

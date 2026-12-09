@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_ef.Thm_RH1E6S04_part_071_2
 -- name    : RH1E6S04.part_071_2
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T11:03:48.57448+00:00
 -- url     : https://prove2.me/theorems/caefdc14-aad3-4158-a464-d0a25606135d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b6.Thm_GlobalTheory_T_exists_continuous_local_GL_embedding_splitPlace
 -- name    : GlobalTheory.T.exists_continuous_local_GL_embedding_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:07:07.457633+00:00
 -- url     : https://prove2.me/theorems/14b648c1-1bde-5050-b639-771f6a056ba6

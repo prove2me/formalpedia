@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_6e.Thm_P2M_GlobalTheory_LineDerivSplit_pure_add__b55c3c8e66c0
 -- name    : P2M_GlobalTheory_LineDerivSplit_pure_add__b55c3c8e66c0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:45:31.306029+00:00
 -- url     : https://prove2.me/theorems/d56e633c-97d6-5333-b778-aa608b116353

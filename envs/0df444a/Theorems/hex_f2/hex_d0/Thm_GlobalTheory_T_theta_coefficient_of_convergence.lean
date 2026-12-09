@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d0.Thm_GlobalTheory_T_theta_coefficient_of_convergence
 -- name    : GlobalTheory.T.theta_coefficient_of_convergence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:49:22.325623+00:00
 -- url     : https://prove2.me/theorems/f2d0e8ba-6ef1-573b-b3a8-075029ca765e

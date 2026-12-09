@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_52.Def_RH1E6S13_D009_0
 -- name    : RH1E6S13_D009_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T19:14:03.381273+00:00
 -- url     : https://prove2.me/theorems/fa528627-1647-4248-bfc4-d19a714bd8f6
 -- title:

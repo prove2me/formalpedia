@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_fd.Def_RH1E6S06_D050_0
 -- name    : RH1E6S06_D050_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T19:22:05.591044+00:00
 -- url     : https://prove2.me/theorems/8efd74a0-3baa-4221-90e0-83cb01d37540
 -- title:

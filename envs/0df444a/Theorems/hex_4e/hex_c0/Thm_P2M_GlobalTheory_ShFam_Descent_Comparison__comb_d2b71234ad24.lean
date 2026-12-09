@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c0.Thm_P2M_GlobalTheory_ShFam_Descent_Comparison__comb_d2b71234ad24
 -- name    : P2M_GlobalTheory_ShFam_Descent_Comparison__comb_d2b71234ad24
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:51:28.949797+00:00
 -- url     : https://prove2.me/theorems/4ec0aa1e-34db-5aea-aaad-985841356a43

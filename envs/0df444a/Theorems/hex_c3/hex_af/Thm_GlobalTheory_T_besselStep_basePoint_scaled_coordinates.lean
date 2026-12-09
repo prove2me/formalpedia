@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_af.Thm_GlobalTheory_T_besselStep_basePoint_scaled_coordinates
 -- name    : GlobalTheory.T.besselStep_basePoint_scaled_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:45:22.639282+00:00
 -- url     : https://prove2.me/theorems/c3af77ea-2311-5fc5-863b-4261377c80c4

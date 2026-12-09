@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0a.Thm_Formalism_MainNotions_ColumnSystems_Pf_pairU_pol
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.pairU_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:31:06.012766+00:00
 -- url     : https://prove2.me/theorems/4c0ade46-d3a2-5d3e-8a92-fc7bfb1f8c35

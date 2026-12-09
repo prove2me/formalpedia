@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_2c.Thm_GlobalTheory_FrameLog_HolOn_mul
 -- name    : GlobalTheory.FrameLog.HolOn.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:18:20.297034+00:00
 -- url     : https://prove2.me/theorems/492c874c-90ab-536b-b37f-b27cf1519fd6

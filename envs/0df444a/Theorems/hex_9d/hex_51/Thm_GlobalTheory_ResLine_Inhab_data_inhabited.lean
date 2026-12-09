@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_51.Thm_GlobalTheory_ResLine_Inhab_data_inhabited
 -- name    : GlobalTheory.ResLine.Inhab.data_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:12:21.004483+00:00
 -- url     : https://prove2.me/theorems/9d51ec8d-7e1d-5b4a-a1e6-a706e79ed076

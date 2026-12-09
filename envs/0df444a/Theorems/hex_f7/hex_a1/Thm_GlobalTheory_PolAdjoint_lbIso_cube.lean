@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a1.Thm_GlobalTheory_PolAdjoint_lbIso_cube
 -- name    : GlobalTheory.PolAdjoint.lbIso_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:09:55.921831+00:00
 -- url     : https://prove2.me/theorems/f7a184e8-5d1a-5055-90d1-792cdc43f27e

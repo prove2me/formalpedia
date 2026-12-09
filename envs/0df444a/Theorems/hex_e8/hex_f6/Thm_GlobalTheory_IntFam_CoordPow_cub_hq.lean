@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f6.Thm_GlobalTheory_IntFam_CoordPow_cub_hq
 -- name    : GlobalTheory.IntFam.CoordPow.cub_hq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:36:29.445469+00:00
 -- url     : https://prove2.me/theorems/e8f6bed9-3ba4-5acf-b0a6-8dfd9e4ab49f

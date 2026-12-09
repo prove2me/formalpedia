@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_6a.Thm_Formalism_L2_Col_twZr_inX_mem_Ufl
 -- name    : Formalism.L2.Col.twZr_inX_mem_Ufl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:06:15.824205+00:00
 -- url     : https://prove2.me/theorems/636aebd3-bb72-5682-8874-f290b6aa3172

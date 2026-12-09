@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_61.Thm_PositivityTheory_Xgy_PetTie_cont_cpt
 -- name    : PositivityTheory.Xgy.PetTie.cont_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:45:41.395142+00:00
 -- url     : https://prove2.me/theorems/f2612b21-1e30-552d-afb3-bed4d19dd820

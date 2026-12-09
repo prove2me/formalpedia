@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_05.Thm_Formalism_L2_Ker_modulus_div_prime_pow_integral
 -- name    : Formalism.L2.Ker.modulus_div_prime_pow_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:06:08.909764+00:00
 -- url     : https://prove2.me/theorems/db055845-82fb-5ed0-9a47-c3a7308e47ca

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_fb.Def_lnMonster
 -- name    : lnMonster
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T03:26:37.378003+00:00
 -- url     : https://prove2.me/theorems/d8fbd58b-dfbe-45c7-9dad-2689d93b0435
 -- title:

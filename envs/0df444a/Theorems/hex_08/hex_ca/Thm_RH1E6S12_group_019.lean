@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_ca.Thm_RH1E6S12_group_019
 -- name    : RH1E6S12.group_019
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T08:20:42.126732+00:00
 -- url     : https://prove2.me/theorems/08ca37e2-ab46-4855-9882-e78ed7364e3f
 -- title:

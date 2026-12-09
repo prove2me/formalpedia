@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_6f.Thm_DusartCert_run_21
 -- name    : DusartCert.run_21
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:37:20.075381+00:00
 -- url     : https://prove2.me/theorems/116ff17a-48ab-43e7-adf1-5985160a8c28
 -- title:

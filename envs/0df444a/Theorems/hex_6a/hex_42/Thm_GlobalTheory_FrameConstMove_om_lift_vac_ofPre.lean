@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_42.Thm_GlobalTheory_FrameConstMove_om_lift_vac_ofPre
 -- name    : GlobalTheory.FrameConstMove.om_lift_vac_ofPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:35:25.90882+00:00
 -- url     : https://prove2.me/theorems/6a42a95f-ab76-5cd6-bcb5-ec5c1696613f

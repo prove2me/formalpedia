@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2b.Thm_GlobalTheory_T_stepLevel_contains_unitary_near_one
 -- name    : GlobalTheory.T.stepLevel_contains_unitary_near_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:47:39.586039+00:00
 -- url     : https://prove2.me/theorems/732b5656-fd49-5ca2-b39b-789622893026

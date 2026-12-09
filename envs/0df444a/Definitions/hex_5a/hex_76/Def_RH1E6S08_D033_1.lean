@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_76.Def_RH1E6S08_D033_1
 -- name    : RH1E6S08_D033_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T05:25:22.624911+00:00
 -- url     : https://prove2.me/theorems/5a76feb6-4d41-45f7-92a0-991f4b0c3380
 -- title:

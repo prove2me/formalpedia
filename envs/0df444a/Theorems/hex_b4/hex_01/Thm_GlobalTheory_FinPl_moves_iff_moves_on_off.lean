@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_01.Thm_GlobalTheory_FinPl_moves_iff_moves_on_off
 -- name    : GlobalTheory.FinPl.moves_iff_moves_on_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:22:09.997499+00:00
 -- url     : https://prove2.me/theorems/b401f82b-d1cb-5eaf-9f0e-b803eb10562c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_73.Thm_PositivityTheory_Rg_Rsw_L_LThCoef_orbit_equiv
 -- name    : PositivityTheory.Rg.Rsw.L.LThCoef.orbit_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:16:53.220634+00:00
 -- url     : https://prove2.me/theorems/3d737976-4b77-5d88-8a7e-3550a46ec42f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4c.Thm_GlobalTheory_T_mem_framedLevel_iff_two_adelic_points
 -- name    : GlobalTheory.T.mem_framedLevel_iff_two_adelic_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:07:54.612325+00:00
 -- url     : https://prove2.me/theorems/334c215e-858b-5173-879b-dbd73437209d

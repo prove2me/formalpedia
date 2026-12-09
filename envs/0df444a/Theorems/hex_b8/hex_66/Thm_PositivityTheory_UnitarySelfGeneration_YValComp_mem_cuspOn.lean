@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_66.Thm_PositivityTheory_UnitarySelfGeneration_YValComp_mem_cuspOn
 -- name    : PositivityTheory.UnitarySelfGeneration.YValComp.mem_cuspOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:09:11.918457+00:00
 -- url     : https://prove2.me/theorems/b8660cae-4295-5bae-bf91-7535d7b9bc4a

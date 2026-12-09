@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_88.Thm_GlobalTheory_LabPinAt_mult_lev_left
 -- name    : GlobalTheory.LabPinAt.mult_lev_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:37:55.9823+00:00
 -- url     : https://prove2.me/theorems/d7881a44-d9cb-536e-a466-5f72e6254e48

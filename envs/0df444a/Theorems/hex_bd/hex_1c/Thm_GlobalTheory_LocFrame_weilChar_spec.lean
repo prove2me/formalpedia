@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_1c.Thm_GlobalTheory_LocFrame_weilChar_spec
 -- name    : GlobalTheory.LocFrame.weilChar_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:49:43.105362+00:00
 -- url     : https://prove2.me/theorems/bd1cff47-92ff-5993-b7a3-dd8dcf7ffc2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_2d.Thm_GlobalTheory_MiTop_unit_vector_line_conjugate
 -- name    : GlobalTheory.MiTop.unit_vector_line_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:27:18.886158+00:00
 -- url     : https://prove2.me/theorems/582dea30-189f-5d22-a4e9-45bc7f152f13

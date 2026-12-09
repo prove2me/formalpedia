@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_81.Def_RHX1E6_RunE45
 -- name    : RHX1E6_RunE45
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T05:10:03.399346+00:00
 -- url     : https://prove2.me/theorems/6581741c-cd32-4060-b384-c22cd5562e1d
 -- title:

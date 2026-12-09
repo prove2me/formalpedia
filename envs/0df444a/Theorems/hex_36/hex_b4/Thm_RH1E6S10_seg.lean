@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_b4.Thm_RH1E6S10_seg
 -- name    : RH1E6S10.seg
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T02:58:58.828837+00:00
 -- url     : https://prove2.me/theorems/36b43977-4b26-40e5-8359-6db7a354b66b
 -- title:

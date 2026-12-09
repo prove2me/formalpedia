@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_b2.Def_RH1E6S04_D050_0
 -- name    : RH1E6S04_D050_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T10:15:43.812171+00:00
 -- url     : https://prove2.me/theorems/bbb252e6-0977-47f1-bb8b-3e59e74465fa
 -- title:

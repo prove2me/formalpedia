@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_44.Thm_GlobalTheory_CuspBlock_exists_cuspSub_of_jacquet
 -- name    : GlobalTheory.CuspBlock.exists_cuspSub_of_jacquet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:15:41.038951+00:00
 -- url     : https://prove2.me/theorems/4b44d1f1-0170-53c1-8a23-389a12384d78

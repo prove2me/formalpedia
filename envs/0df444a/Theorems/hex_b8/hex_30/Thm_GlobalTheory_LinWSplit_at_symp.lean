@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_30.Thm_GlobalTheory_LinWSplit_at_symp
 -- name    : GlobalTheory.LinWSplit.at_symp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:11:47.408252+00:00
 -- url     : https://prove2.me/theorems/b8303921-b1e8-54a2-ac31-605b5119281b

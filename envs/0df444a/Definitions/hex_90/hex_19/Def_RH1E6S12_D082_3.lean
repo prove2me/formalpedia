@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_19.Def_RH1E6S12_D082_3
 -- name    : RH1E6S12_D082_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T17:16:37.286997+00:00
 -- url     : https://prove2.me/theorems/90190240-d2ab-4aec-aa94-4c657998a760
 -- title:

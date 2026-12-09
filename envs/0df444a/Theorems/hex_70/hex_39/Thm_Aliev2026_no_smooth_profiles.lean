@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_39.Thm_Aliev2026_no_smooth_profiles
 -- name    : Aliev2026.no_smooth_profiles
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T08:07:53.593959+00:00
 -- url     : https://prove2.me/theorems/70394af3-0008-58a6-9b1a-24cbf472bd93

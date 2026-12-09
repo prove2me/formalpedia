@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a5.Thm_GlobalTheory_Unf_Flat_continuous_coreMap
 -- name    : GlobalTheory.Unf.Flat.continuous_coreMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:43:06.6979+00:00
 -- url     : https://prove2.me/theorems/c4a5fa81-1c2d-595c-833e-9ad4191ddede

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_eb.Thm_GlobalTheory_ShFam_conjV_I_smul_bas
 -- name    : GlobalTheory.ShFam.conjV_I_smul_bas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:07:23.246555+00:00
 -- url     : https://prove2.me/theorems/f3eb2b04-0862-5341-b850-d8a34d500985

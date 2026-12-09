@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_8b.Thm_GlobalTheory_T_lie_operator_hermitian_skew
 -- name    : GlobalTheory.T.lie_operator_hermitian_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:33:27.249401+00:00
 -- url     : https://prove2.me/theorems/398b5c24-96e5-52fc-9a4a-fe50b9f7d058

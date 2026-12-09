@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_28.Thm_UpperTheory_thetaOperator_intertwines_heisenberg
 -- name    : UpperTheory.thetaOperator_intertwines_heisenberg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:07:09.768407+00:00
 -- url     : https://prove2.me/theorems/93289ab3-af21-5c40-a942-39280c66857e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_42.Thm_GlobalTheory_BesUnimod_besGrp_isMulRightInvariant
 -- name    : GlobalTheory.BesUnimod.besGrp_isMulRightInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:02:51.078394+00:00
 -- url     : https://prove2.me/theorems/3b42b4a4-8570-5e18-bea6-a0542ec508b4

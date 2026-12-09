@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_92.Def_RH1E6S00_D038_3
 -- name    : RH1E6S00_D038_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-19T22:03:44.616943+00:00
 -- url     : https://prove2.me/theorems/fc928410-dd8d-42bb-b7a7-a6350e111674
 -- title:

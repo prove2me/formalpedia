@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_49.Thm_Chemla2026_grid_upper_bound
 -- name    : Chemla2026.grid_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:56:02.328097+00:00
 -- url     : https://prove2.me/theorems/1949c7c7-85ba-5852-841c-0784578cce10

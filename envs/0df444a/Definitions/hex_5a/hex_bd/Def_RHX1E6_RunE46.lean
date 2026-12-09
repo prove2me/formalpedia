@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_bd.Def_RHX1E6_RunE46
 -- name    : RHX1E6_RunE46
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T05:10:00.300881+00:00
 -- url     : https://prove2.me/theorems/5abd449d-0cc5-4c1e-8945-27b059227adb
 -- title:

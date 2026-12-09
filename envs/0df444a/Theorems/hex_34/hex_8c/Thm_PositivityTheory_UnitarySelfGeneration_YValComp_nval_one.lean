@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8c.Thm_PositivityTheory_UnitarySelfGeneration_YValComp_nval_one
 -- name    : PositivityTheory.UnitarySelfGeneration.YValComp.nval_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:07:04.04478+00:00
 -- url     : https://prove2.me/theorems/348c3008-a7a6-508c-9dba-1bfff339ec19

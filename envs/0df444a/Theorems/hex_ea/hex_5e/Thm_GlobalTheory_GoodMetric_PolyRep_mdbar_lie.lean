@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5e.Thm_GlobalTheory_GoodMetric_PolyRep_mdbar_lie
 -- name    : GlobalTheory.GoodMetric.PolyRep.mdbar_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:12:43.318608+00:00
 -- url     : https://prove2.me/theorems/ea5e69b0-c523-5bc8-ba71-878a35184df7

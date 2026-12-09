@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_ac.Def_RH1E6S09_D029_3
 -- name    : RH1E6S09_D029_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T09:29:47.971266+00:00
 -- url     : https://prove2.me/theorems/fbaca1cb-50c8-4006-b26a-e6d04b95af99
 -- title:

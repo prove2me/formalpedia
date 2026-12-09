@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_4f.Def_RHX1E6_RunE15
 -- name    : RHX1E6_RunE15
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T01:46:40.139464+00:00
 -- url     : https://prove2.me/theorems/b94f8171-9584-4cbf-9e4d-f6bbebd0b92f
 -- title:

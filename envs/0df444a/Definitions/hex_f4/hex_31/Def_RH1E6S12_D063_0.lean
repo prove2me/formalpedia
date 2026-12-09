@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_31.Def_RH1E6S12_D063_0
 -- name    : RH1E6S12_D063_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T10:26:22.156264+00:00
 -- url     : https://prove2.me/theorems/f4310ebe-b6ce-44a0-be08-bd5bebd71adc
 -- title:

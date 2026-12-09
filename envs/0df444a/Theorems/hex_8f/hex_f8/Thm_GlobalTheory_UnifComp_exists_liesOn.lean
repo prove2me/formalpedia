@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f8.Thm_GlobalTheory_UnifComp_exists_liesOn
 -- name    : GlobalTheory.UnifComp.exists_liesOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:50:22.650693+00:00
 -- url     : https://prove2.me/theorems/8ff8a2e6-9c19-5cd3-a13f-32d0d7f43955

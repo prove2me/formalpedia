@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_7c.Thm_Formalism_L2_Col_qdf_at_put_ne
 -- name    : Formalism.L2.Col.qdf_at_put_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:05:50.250833+00:00
 -- url     : https://prove2.me/theorems/6d7c4186-912b-53c1-ae1f-8d767cc18eec

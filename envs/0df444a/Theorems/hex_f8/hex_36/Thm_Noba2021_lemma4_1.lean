@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_36.Thm_Noba2021_lemma4_1
 -- name    : Noba2021.lemma4_1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:33:30.79888+00:00
 -- url     : https://prove2.me/theorems/f8360ab3-033d-53ed-b64f-1afce13f0e19

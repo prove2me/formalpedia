@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_c3.Def_PrimorialCertData_21
 -- name    : PrimorialCertData_21
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:00.190024+00:00
 -- url     : https://prove2.me/theorems/08c32ad6-f2cb-4c6a-885d-b5caed4ed774
 -- title:

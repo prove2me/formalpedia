@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_47.Thm_RHX1000000_Edge_piece_57
 -- name    : RHX1000000.Edge.piece_57
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T06:35:13.133422+00:00
 -- url     : https://prove2.me/theorems/86474d7f-3cc7-4cab-a1c4-8433520d80b3
 -- title:

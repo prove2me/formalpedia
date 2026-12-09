@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_c3.Def_RH1E6S11_D086_0
 -- name    : RH1E6S11_D086_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T07:05:00.615418+00:00
 -- url     : https://prove2.me/theorems/efc35e1d-9111-4184-b4a8-51f25923a329
 -- title:

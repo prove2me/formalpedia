@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_3e.Thm_GlobalTheory_BlockSymm_splitEquiv_symm_esymm
 -- name    : GlobalTheory.BlockSymm.splitEquiv_symm_esymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:19:01.583196+00:00
 -- url     : https://prove2.me/theorems/9b3ecf83-73a4-5c56-816f-dcf5eb090bfc

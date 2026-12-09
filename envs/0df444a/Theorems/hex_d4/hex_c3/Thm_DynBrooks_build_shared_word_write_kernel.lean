@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c3.Thm_DynBrooks_build_shared_word_write_kernel
 -- name    : DynBrooks.build_shared_word_write_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T16:19:48.00808+00:00
 -- url     : https://prove2.me/theorems/d4c39868-2d61-50c8-8835-e48d05b8e739

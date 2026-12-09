@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ad.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Untw_lie_oneL_eq_zero
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Untw.lie_oneL_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:44:13.832056+00:00
 -- url     : https://prove2.me/theorems/9eadefd3-d609-5a8b-ae50-e5c08c62678c

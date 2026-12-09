@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b8.Thm_GlobalTheory_TopFlip_MeasLevel_levVol_base
 -- name    : GlobalTheory.TopFlip.MeasLevel.levVol_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:10:55.584671+00:00
 -- url     : https://prove2.me/theorems/08b8aeca-46db-5d16-a795-812fc4a545e8

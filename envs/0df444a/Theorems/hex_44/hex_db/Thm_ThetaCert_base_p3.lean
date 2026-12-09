@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_db.Thm_ThetaCert_base_p3
 -- name    : ThetaCert.base_p3
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T23:44:27.16149+00:00
 -- url     : https://prove2.me/theorems/44db15ee-5633-40cd-abf9-9900aa2dab72
 -- title:

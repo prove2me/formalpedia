@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d1.Thm_GlobalTheory_BigDat_ThBox_thetaPt_box
 -- name    : GlobalTheory.BigDat.ThBox.thetaPt_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:05:53.346798+00:00
 -- url     : https://prove2.me/theorems/93d15f45-7049-5dbc-b5aa-36244fb60234

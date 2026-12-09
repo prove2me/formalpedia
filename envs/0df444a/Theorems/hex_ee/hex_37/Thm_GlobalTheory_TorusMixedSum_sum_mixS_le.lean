@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_37.Thm_GlobalTheory_TorusMixedSum_sum_mixS_le
 -- name    : GlobalTheory.TorusMixedSum.sum_mixS_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:50:18.002032+00:00
 -- url     : https://prove2.me/theorems/ee37c708-e589-52cf-9c5b-970e5d5c2547

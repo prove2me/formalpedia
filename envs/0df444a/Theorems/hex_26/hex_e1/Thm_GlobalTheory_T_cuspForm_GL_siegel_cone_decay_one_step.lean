@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e1.Thm_GlobalTheory_T_cuspForm_GL_siegel_cone_decay_one_step
 -- name    : GlobalTheory.T.cuspForm_GL_siegel_cone_decay_one_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:33:25.957712+00:00
 -- url     : https://prove2.me/theorems/26e1627d-ae64-5e46-b840-9351dd3c6ee1

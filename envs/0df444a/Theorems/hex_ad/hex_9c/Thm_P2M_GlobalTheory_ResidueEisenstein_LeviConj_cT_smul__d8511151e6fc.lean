@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_9c.Thm_P2M_GlobalTheory_ResidueEisenstein_LeviConj_cT_smul__d8511151e6fc
 -- name    : P2M_GlobalTheory_ResidueEisenstein_LeviConj_cT_smul__d8511151e6fc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:43:03.450023+00:00
 -- url     : https://prove2.me/theorems/ad9c88de-6a7c-5b3b-aff4-bee4378f3e51

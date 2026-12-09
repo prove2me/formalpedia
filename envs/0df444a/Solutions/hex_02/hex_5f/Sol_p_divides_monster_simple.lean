@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for p_divides_monster_simple
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T12:19:47.847919+00:00
 -- url     : https://prove2.me/submissions/09daf451-012c-4457-8d2d-cb0991631fc5
 

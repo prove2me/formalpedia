@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a4.Thm_PositivityTheory_UnitarySelfGeneration_YValComp_mem_cuspZ
 -- name    : PositivityTheory.UnitarySelfGeneration.YValComp.mem_cuspZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:11:05.291905+00:00
 -- url     : https://prove2.me/theorems/50a4c3d5-22ee-5174-9988-5cdc95579304

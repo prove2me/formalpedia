@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KernelRamsey.ram_33
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T17:19:50.331462+00:00
 -- url     : https://prove2.me/submissions/4c9b3ed3-5478-47dc-9c6f-2e2a1c6e05c8
 

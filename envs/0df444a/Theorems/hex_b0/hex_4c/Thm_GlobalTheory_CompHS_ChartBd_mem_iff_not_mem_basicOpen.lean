@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_4c.Thm_GlobalTheory_CompHS_ChartBd_mem_iff_not_mem_basicOpen
 -- name    : GlobalTheory.CompHS.ChartBd.mem_iff_not_mem_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:32:10.430269+00:00
 -- url     : https://prove2.me/theorems/b04c552a-21e9-5e7f-b0a9-dbd26af82d17

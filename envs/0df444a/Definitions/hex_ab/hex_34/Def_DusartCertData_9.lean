@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_34.Def_DusartCertData_9
 -- name    : DusartCertData_9
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:33:36.167833+00:00
 -- url     : https://prove2.me/theorems/ab3444fa-8ad8-4e52-901a-3cacd28c282d
 -- title:

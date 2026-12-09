@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f9.Thm_GlobalTheory_CompanionTheory_TwistNorm_isNormalised_twist
 -- name    : GlobalTheory.CompanionTheory.TwistNorm.isNormalised_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:14:18.482594+00:00
 -- url     : https://prove2.me/theorems/c9f9aa3d-f5b6-5f85-b304-cae6a878dbc8

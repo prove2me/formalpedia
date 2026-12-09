@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9f.Thm_GlobalTheory_T_lie_eigenspace_frame_coordinates_comp
 -- name    : GlobalTheory.T.lie_eigenspace_frame_coordinates_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:07:01.832921+00:00
 -- url     : https://prove2.me/theorems/529f4fa3-09eb-584f-b6ca-669fc59ddf82

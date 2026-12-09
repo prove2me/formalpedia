@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_bb.Def_RH1E6S06_D056_0
 -- name    : RH1E6S06_D056_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T19:54:41.602039+00:00
 -- url     : https://prove2.me/theorems/e2bb0ab6-5a1c-4169-b0c8-0a1a10b2af80
 -- title:

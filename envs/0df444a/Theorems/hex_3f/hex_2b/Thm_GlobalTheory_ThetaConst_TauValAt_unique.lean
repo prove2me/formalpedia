@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_2b.Thm_GlobalTheory_ThetaConst_TauValAt_unique
 -- name    : GlobalTheory.ThetaConst.TauValAt.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:48:09.202428+00:00
 -- url     : https://prove2.me/theorems/3f2be652-c623-5e7a-805b-64830978fbd2

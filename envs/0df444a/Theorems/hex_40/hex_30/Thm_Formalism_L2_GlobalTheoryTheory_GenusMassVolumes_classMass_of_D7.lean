@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_30.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_classMass_of_D7
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.classMass_of_D7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:07:23.066676+00:00
 -- url     : https://prove2.me/theorems/403059e3-6cab-5bd7-860e-52587956be68

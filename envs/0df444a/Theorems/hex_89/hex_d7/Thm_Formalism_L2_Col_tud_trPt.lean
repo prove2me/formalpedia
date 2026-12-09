@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_d7.Thm_Formalism_L2_Col_tud_trPt
 -- name    : Formalism.L2.Col.tud_trPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:49:48.439006+00:00
 -- url     : https://prove2.me/theorems/89d7c6ca-f1f5-5d5a-9b44-a7609f68422f

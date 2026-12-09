@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_53.Thm_GlobalTheory_ChernReg_contDiff_cutoff
 -- name    : GlobalTheory.ChernReg.contDiff_cutoff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:26:10.02496+00:00
 -- url     : https://prove2.me/theorems/be5397f3-71d1-57b2-9d57-3edaa6958dfd

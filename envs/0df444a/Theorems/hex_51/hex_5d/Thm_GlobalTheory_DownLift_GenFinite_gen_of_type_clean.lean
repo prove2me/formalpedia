@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_5d.Thm_GlobalTheory_DownLift_GenFinite_gen_of_type_clean
 -- name    : GlobalTheory.DownLift.GenFinite.gen_of_type_clean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:26:57.072056+00:00
 -- url     : https://prove2.me/theorems/515d757d-5611-52f9-b3fa-a60b637a8f4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_65.Thm_Formalism_L2_Ker_q_ne_zero
 -- name    : Formalism.L2.Ker.q_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:07:07.410833+00:00
 -- url     : https://prove2.me/theorems/7e658edf-de45-56ce-b3de-dfa48759bfc7

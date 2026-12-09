@@ -4821,9 +4821,9 @@
 {"parent": "UnitalMIP.corollary_3_7", "child": "UnitalMIP_MIPPsi", "via": ["statement"]}
 {"parent": "UnitalMIP.corollary_3_7", "child": "UnitalMIP_NEXP", "via": ["statement"]}
 {"parent": "UnitalMIP.corollary_3_7", "child": "UnitalMIP_rhoMax", "via": ["statement"]}
-{"parent": "UnitalMIP.lemma_3_5", "child": "UnitalMIP_HasMaxMixedMarginals", "via": ["statement"]}
-{"parent": "UnitalMIP.lemma_3_5", "child": "UnitalMIP_omegaInf", "via": ["statement"]}
-{"parent": "UnitalMIP.lemma_3_5", "child": "UnitalMIP_rhoMax", "via": ["statement"]}
+{"parent": "UnitalMIP.lemma_3_5", "child": "UnitalMIP_HasMaxMixedMarginals", "via": ["solution", "statement"]}
+{"parent": "UnitalMIP.lemma_3_5", "child": "UnitalMIP_omegaInf", "via": ["solution", "statement"]}
+{"parent": "UnitalMIP.lemma_3_5", "child": "UnitalMIP_rhoMax", "via": ["solution", "statement"]}
 {"parent": "UnitalMIP.lemma_4_1", "child": "UnitalMIP_HasMaxMixedMarginals", "via": ["statement"]}
 {"parent": "UnitalMIP.lemma_4_1", "child": "UnitalMIP_IsCompleteSDPIConst", "via": ["statement"]}
 {"parent": "UnitalMIP.lemma_4_1", "child": "UnitalMIP_rhoMax", "via": ["statement"]}

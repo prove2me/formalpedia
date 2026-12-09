@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a5.Thm_GlobalTheory_GLParametrix_exists_test_reproducing
 -- name    : GlobalTheory.GLParametrix.exists_test_reproducing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:21:00.616492+00:00
 -- url     : https://prove2.me/theorems/14a53637-7fcf-5ffb-baba-f8f237a12a4e

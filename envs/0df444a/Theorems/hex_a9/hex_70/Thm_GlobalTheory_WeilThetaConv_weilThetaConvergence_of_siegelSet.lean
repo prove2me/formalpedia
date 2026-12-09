@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_70.Thm_GlobalTheory_WeilThetaConv_weilThetaConvergence_of_siegelSet
 -- name    : GlobalTheory.WeilThetaConv.weilThetaConvergence_of_siegelSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:20:24.284616+00:00
 -- url     : https://prove2.me/theorems/a97058f6-6d3e-5cce-85b0-fe9417ef400f

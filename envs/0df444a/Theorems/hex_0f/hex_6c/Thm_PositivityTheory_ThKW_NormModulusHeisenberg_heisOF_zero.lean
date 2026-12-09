@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6c.Thm_PositivityTheory_ThKW_NormModulusHeisenberg_heisOF_zero
 -- name    : PositivityTheory.ThKW.NormModulusHeisenberg.heisOF_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:44:41.982248+00:00
 -- url     : https://prove2.me/theorems/0f6c210c-f195-51e2-9198-cf33fed60252

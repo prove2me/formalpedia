@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_0c.Thm_GlobalTheory_PolAdjoint_exp_sum
 -- name    : GlobalTheory.PolAdjoint.exp_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:10:40.387516+00:00
 -- url     : https://prove2.me/theorems/a30c4007-5531-52a9-8632-59c3a540554a

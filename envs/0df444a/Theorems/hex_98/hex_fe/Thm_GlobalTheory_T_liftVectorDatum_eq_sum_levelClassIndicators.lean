@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_fe.Thm_GlobalTheory_T_liftVectorDatum_eq_sum_levelClassIndicators
 -- name    : GlobalTheory.T.liftVectorDatum_eq_sum_levelClassIndicators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:25:35.535506+00:00
 -- url     : https://prove2.me/theorems/98fe7bbc-4f91-5a74-9a9b-5021b389b60c

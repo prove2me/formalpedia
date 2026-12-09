@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_aa.Thm_GlobalTheory_UnipKill_herm_hypRot
 -- name    : GlobalTheory.UnipKill.herm_hypRot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:45:51.165459+00:00
 -- url     : https://prove2.me/theorems/beaa167e-7b5d-5b77-8dd5-f959dc5616be

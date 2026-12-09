@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_39.Thm_HlawkaSchatten_DiagonalCutoff32_coarse32
 -- name    : HlawkaSchatten.DiagonalCutoff32.coarse32
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:19:48.006312+00:00
 -- url     : https://prove2.me/theorems/c1396734-69ba-4126-9311-53cdb8b8c6db
 -- title:

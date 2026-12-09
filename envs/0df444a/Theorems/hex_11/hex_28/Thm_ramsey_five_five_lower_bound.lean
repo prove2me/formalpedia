@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_28.Thm_ramsey_five_five_lower_bound
 -- name    : ramsey_five_five_lower_bound
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-18T10:46:00.739934+00:00
 -- url     : https://prove2.me/theorems/11284433-6e95-4b14-b790-21236f84a022
 -- title:

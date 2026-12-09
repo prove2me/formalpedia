@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_01.Thm_GlobalTheory_CompanionTheory_JacEigAt_jacEig
 -- name    : GlobalTheory.CompanionTheory.JacEigAt.jacEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:03:50.359079+00:00
 -- url     : https://prove2.me/theorems/5a011918-3ca7-53cd-95fb-2de7eaf0e538

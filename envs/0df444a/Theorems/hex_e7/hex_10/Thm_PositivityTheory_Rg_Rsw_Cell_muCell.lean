@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_10.Thm_PositivityTheory_Rg_Rsw_Cell_muCell
 -- name    : PositivityTheory.Rg.Rsw.Cell.muCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:14:10.295789+00:00
 -- url     : https://prove2.me/theorems/e710e8f9-1ac1-54f5-8543-a58806fcf80c

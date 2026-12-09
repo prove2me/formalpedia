@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_45.Thm_GlobalTheory_SecDivision_toC_evR_frBor
 -- name    : GlobalTheory.SecDivision.toC_evR_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:11:44.128987+00:00
 -- url     : https://prove2.me/theorems/22450b5d-31be-58b8-9ff4-01d0e4a7f5ca

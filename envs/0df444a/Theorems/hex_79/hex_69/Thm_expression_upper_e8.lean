@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_69.Thm_expression_upper_e8
 -- name    : expression_upper_e8
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T12:10:58.072887+00:00
 -- url     : https://prove2.me/theorems/79691d41-4611-4de5-b587-3b6e3e13afde
 -- statement:

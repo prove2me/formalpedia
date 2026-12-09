@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f8.Thm_Formalism_L2_Col_GSD_Dua_jOf_mem_Fi
 -- name    : Formalism.L2.Col.GSD.Dua.jOf_mem_Fi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:16:17.76299+00:00
 -- url     : https://prove2.me/theorems/8ef87bc2-fd11-5e6c-bd3f-d34686ae2375

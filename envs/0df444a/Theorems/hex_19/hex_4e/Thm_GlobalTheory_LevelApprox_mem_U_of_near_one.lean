@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_4e.Thm_GlobalTheory_LevelApprox_mem_U_of_near_one
 -- name    : GlobalTheory.LevelApprox.mem_U_of_near_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:06:00.979889+00:00
 -- url     : https://prove2.me/theorems/194e4f42-97ec-5f74-bbf4-8676c5343fcc

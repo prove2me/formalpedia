@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_75.Thm_GlobalTheory_LocSW_mem_psUp_of_continuous
 -- name    : GlobalTheory.LocSW.mem_psUp_of_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:11:12.967544+00:00
 -- url     : https://prove2.me/theorems/0475b0a5-dd9c-5333-8017-8616ffb35a88

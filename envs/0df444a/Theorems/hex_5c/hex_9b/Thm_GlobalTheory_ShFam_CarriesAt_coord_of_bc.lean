@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_9b.Thm_GlobalTheory_ShFam_CarriesAt_coord_of_bc
 -- name    : GlobalTheory.ShFam.CarriesAt.coord_of_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:32:38.417041+00:00
 -- url     : https://prove2.me/theorems/5c9b6986-09e2-5ecd-a1b2-5b47fb55b3d8

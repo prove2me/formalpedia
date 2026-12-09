@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_d7.Thm_Formalism_L2_Col_rank_zero_eq_k
 -- name    : Formalism.L2.Col.rank_zero_eq_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:05:56.958897+00:00
 -- url     : https://prove2.me/theorems/3fd7c9de-d5bf-5e67-88ae-3c34aee1fcd1

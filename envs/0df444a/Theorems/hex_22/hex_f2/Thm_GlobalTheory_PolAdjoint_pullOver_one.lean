@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f2.Thm_GlobalTheory_PolAdjoint_pullOver_one
 -- name    : GlobalTheory.PolAdjoint.pullOver_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:11:44.952962+00:00
 -- url     : https://prove2.me/theorems/22f25389-2343-5fae-a309-4d548f4b447b

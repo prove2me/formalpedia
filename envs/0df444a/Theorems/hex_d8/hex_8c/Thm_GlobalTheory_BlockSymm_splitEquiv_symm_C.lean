@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8c.Thm_GlobalTheory_BlockSymm_splitEquiv_symm_C
 -- name    : GlobalTheory.BlockSymm.splitEquiv_symm_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:34:47.82788+00:00
 -- url     : https://prove2.me/theorems/d88c8c01-3d0c-587f-82fe-c3c574a06e77

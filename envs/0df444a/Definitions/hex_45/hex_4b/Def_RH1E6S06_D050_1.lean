@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_4b.Def_RH1E6S06_D050_1
 -- name    : RH1E6S06_D050_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T19:22:17.194042+00:00
 -- url     : https://prove2.me/theorems/454bc90e-ccf2-493c-98d6-645195030720
 -- title:

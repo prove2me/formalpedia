@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_48.Thm_Formalism_MainNotions_TestSideWords_jointN_props
 -- name    : Formalism.MainNotions.TestSideWords.jointN_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:17:16.856335+00:00
 -- url     : https://prove2.me/theorems/c14879f9-1013-5733-9174-1eeeb851422c

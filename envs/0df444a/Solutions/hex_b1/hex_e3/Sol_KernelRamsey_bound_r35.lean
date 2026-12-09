@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KernelRamsey.bound_r35
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T17:19:32.421958+00:00
 -- url     : https://prove2.me/submissions/a0cd5e1a-4850-4831-9a81-a3ef334ff391
 

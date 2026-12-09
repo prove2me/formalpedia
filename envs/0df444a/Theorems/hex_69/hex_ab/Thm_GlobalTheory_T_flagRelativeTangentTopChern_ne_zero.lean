@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ab.Thm_GlobalTheory_T_flagRelativeTangentTopChern_ne_zero
 -- name    : GlobalTheory.T.flagRelativeTangentTopChern_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:40:33.833487+00:00
 -- url     : https://prove2.me/theorems/69aba8f7-8ab2-564b-b7b4-662b645cf334

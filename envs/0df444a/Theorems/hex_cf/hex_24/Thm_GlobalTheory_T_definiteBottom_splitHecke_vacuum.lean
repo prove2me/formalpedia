@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_24.Thm_GlobalTheory_T_definiteBottom_splitHecke_vacuum
 -- name    : GlobalTheory.T.definiteBottom_splitHecke_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:46:21.050966+00:00
 -- url     : https://prove2.me/theorems/cf24a812-0131-5e05-a7dc-9c9bf5d0ddc1

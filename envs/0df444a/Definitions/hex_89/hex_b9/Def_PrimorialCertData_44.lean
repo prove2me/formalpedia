@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_b9.Def_PrimorialCertData_44
 -- name    : PrimorialCertData_44
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:45.335515+00:00
 -- url     : https://prove2.me/theorems/89b99ca5-b10a-4a90-a946-8b116d32086d
 -- title:

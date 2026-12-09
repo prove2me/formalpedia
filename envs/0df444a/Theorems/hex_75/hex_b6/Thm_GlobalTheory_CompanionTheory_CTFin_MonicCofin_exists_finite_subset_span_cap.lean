@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b6.Thm_GlobalTheory_CompanionTheory_CTFin_MonicCofin_exists_finite_subset_span_cap
 -- name    : GlobalTheory.CompanionTheory.CTFin.MonicCofin.exists_finite_subset_span_cap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:28:04.343915+00:00
 -- url     : https://prove2.me/theorems/75b6a125-43b0-548d-b90c-7b818bf11cd5

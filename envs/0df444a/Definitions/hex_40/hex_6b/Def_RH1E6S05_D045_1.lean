@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_6b.Def_RH1E6S05_D045_1
 -- name    : RH1E6S05_D045_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T14:12:11.528084+00:00
 -- url     : https://prove2.me/theorems/406b43d6-cc01-4f0a-b39d-aa3436eaa3b4
 -- title:

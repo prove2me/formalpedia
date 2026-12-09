@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_21.Thm_GlobalTheory_TruncKer_PlaceAdd_isIwasawa
 -- name    : GlobalTheory.TruncKer.PlaceAdd.isIwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:47:19.028511+00:00
 -- url     : https://prove2.me/theorems/c3219699-4307-52c5-8a63-990af63070b5

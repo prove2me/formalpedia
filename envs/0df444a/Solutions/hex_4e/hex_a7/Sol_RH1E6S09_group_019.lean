@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RH1E6S09.group_019
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T09:14:53.463233+00:00
 -- url     : https://prove2.me/submissions/62ca95e1-b40d-4fec-9888-294ba253a0ae
 

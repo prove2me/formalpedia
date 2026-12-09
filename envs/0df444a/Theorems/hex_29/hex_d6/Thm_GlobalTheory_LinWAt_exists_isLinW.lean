@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d6.Thm_GlobalTheory_LinWAt_exists_isLinW
 -- name    : GlobalTheory.LinWAt.exists_isLinW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:49:17.601437+00:00
 -- url     : https://prove2.me/theorems/29d68165-6b1c-58e4-bb88-9b493a2d2f08

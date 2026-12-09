@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5f.Thm_GlobalTheory_ResidueEisenstein_ModConj_addEquivAddHaarChar_skewA_scale
 -- name    : GlobalTheory.ResidueEisenstein.ModConj.addEquivAddHaarChar_skewA_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:40:44.973919+00:00
 -- url     : https://prove2.me/theorems/745fad73-9b7e-50f8-891d-fddebb376060

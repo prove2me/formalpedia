@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d8.Thm_GlobalTheory_T_stabilizer_archimedean_integral_unfold
 -- name    : GlobalTheory.T.stabilizer_archimedean_integral_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:51:46.383124+00:00
 -- url     : https://prove2.me/theorems/4bd83d84-1baa-5d5b-820b-6992a72e1fd7

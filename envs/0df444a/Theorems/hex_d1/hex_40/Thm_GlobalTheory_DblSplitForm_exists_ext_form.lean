@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_40.Thm_GlobalTheory_DblSplitForm_exists_ext_form
 -- name    : GlobalTheory.DblSplitForm.exists_ext_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:10:24.269171+00:00
 -- url     : https://prove2.me/theorems/d140ef96-5a51-506c-9f86-822951e976b5

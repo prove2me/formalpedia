@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_80.Thm_ScatCaps_Caps_theorem_1_3
 -- name    : ScatCaps.Caps.theorem_1_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T22:05:59.693719+00:00
 -- url     : https://prove2.me/theorems/13804389-6e69-4f8a-85d1-3a1b7e325f29

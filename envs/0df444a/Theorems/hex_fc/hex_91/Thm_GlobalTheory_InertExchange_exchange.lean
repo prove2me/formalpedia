@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_91.Thm_GlobalTheory_InertExchange_exchange
 -- name    : GlobalTheory.InertExchange.exchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:40:59.152224+00:00
 -- url     : https://prove2.me/theorems/fc91c56d-0e69-5c5a-9c6f-e54e4783e086

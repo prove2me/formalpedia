@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_7f.Thm_GlobalTheory_CuspFrom_OrbitThick_prod_lower_of_smul
 -- name    : GlobalTheory.CuspFrom.OrbitThick.prod_lower_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:36:18.072483+00:00
 -- url     : https://prove2.me/theorems/d17f7331-820a-5a87-b286-878d68010184

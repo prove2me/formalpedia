@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ab.Thm_GlobalTheory_SphEis_UnipCrd_cT_cT
 -- name    : GlobalTheory.SphEis.UnipCrd.cT_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:14:12.992143+00:00
 -- url     : https://prove2.me/theorems/4bab95d7-7491-50ed-9c29-b0c8c838673e

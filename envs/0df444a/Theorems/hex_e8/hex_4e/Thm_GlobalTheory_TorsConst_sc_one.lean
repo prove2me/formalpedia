@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_4e.Thm_GlobalTheory_TorsConst_sc_one
 -- name    : GlobalTheory.TorsConst.sc_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:38:36.908427+00:00
 -- url     : https://prove2.me/theorems/e84e639e-c7ab-5f56-98ab-b18a29fcf641

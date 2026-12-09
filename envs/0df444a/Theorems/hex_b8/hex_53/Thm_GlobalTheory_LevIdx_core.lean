@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_53.Thm_GlobalTheory_LevIdx_core
 -- name    : GlobalTheory.LevIdx.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:51:26.83481+00:00
 -- url     : https://prove2.me/theorems/b853472c-3a4d-5f2a-887b-b9143304dc43

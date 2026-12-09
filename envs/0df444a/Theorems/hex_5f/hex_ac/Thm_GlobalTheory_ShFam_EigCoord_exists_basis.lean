@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ac.Thm_GlobalTheory_ShFam_EigCoord_exists_basis
 -- name    : GlobalTheory.ShFam.EigCoord.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:15:10.761278+00:00
 -- url     : https://prove2.me/theorems/5facbbeb-2d11-50fd-aa80-77a615f2cbee

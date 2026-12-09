@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_5a.Thm_GlobalTheory_T_doubleStepIntegrand_rightInvariant_second_fixedLevel
 -- name    : GlobalTheory.T.doubleStepIntegrand_rightInvariant_second_fixedLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:27:11.701753+00:00
 -- url     : https://prove2.me/theorems/0c5a422a-27fa-5316-95b1-4e410fbe7a8f

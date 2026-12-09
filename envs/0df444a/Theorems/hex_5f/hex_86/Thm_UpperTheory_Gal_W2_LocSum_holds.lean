@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_86.Thm_UpperTheory_Gal_W2_LocSum_holds
 -- name    : UpperTheory.Gal.W2.LocSum_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:31:12.154059+00:00
 -- url     : https://prove2.me/theorems/5f86f72f-5595-5c11-bf32-6bee7f63e6c6

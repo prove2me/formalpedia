@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_ac.Def_RH1E6S07_D050_2
 -- name    : RH1E6S07_D050_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T01:17:00.084725+00:00
 -- url     : https://prove2.me/theorems/5eac9d83-402d-4642-80aa-dbe6e77125b8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_ba.Def_RH1E6S12_D070_1
 -- name    : RH1E6S12_D070_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T16:39:14.592514+00:00
 -- url     : https://prove2.me/theorems/92ba6700-c806-4428-aaa1-8a3e3c1ebc99
 -- title:

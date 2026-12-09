@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a3.Thm_PositivityTheory_PfSWUS_SwsLstd_lstdStd
 -- name    : PositivityTheory.PfSWUS.SwsLstd.lstdStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:55:19.546369+00:00
 -- url     : https://prove2.me/theorems/f6a3f2b0-bdfa-52ca-9cec-2c1268915701

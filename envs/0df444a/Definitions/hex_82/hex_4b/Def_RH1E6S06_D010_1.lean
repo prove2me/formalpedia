@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_4b.Def_RH1E6S06_D010_1
 -- name    : RH1E6S06_D010_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T17:35:53.63786+00:00
 -- url     : https://prove2.me/theorems/824b5b03-1555-4024-b839-c047de36e921
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_24.Thm_RH1E6S16_group_035
 -- name    : RH1E6S16.group_035
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T16:06:55.07629+00:00
 -- url     : https://prove2.me/theorems/ac24a95f-89bc-4596-bb1f-02e7179e4d8f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_31.Def_RH1E6S13_D001_1
 -- name    : RH1E6S13_D001_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T17:46:21.50813+00:00
 -- url     : https://prove2.me/theorems/c8314f42-1273-444e-aa5b-8f6b1d013ac7
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f0.Thm_GlobalTheory_EqCovol_SameSpace_covol_eq_of_same_space
 -- name    : GlobalTheory.EqCovol.SameSpace.covol_eq_of_same_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:27:44.546489+00:00
 -- url     : https://prove2.me/theorems/4cf09cdc-4eea-5ccd-9246-3b15fc0a1095

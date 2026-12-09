@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a4.Thm_GlobalTheory_HypPair_isLocallyConstant_linOm
 -- name    : GlobalTheory.HypPair.isLocallyConstant_linOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:10:26.267197+00:00
 -- url     : https://prove2.me/theorems/b8a46e89-afff-54bf-a71e-12ebb4fa0228

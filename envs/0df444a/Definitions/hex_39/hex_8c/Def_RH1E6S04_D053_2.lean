@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_8c.Def_RH1E6S04_D053_2
 -- name    : RH1E6S04_D053_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T10:23:17.692577+00:00
 -- url     : https://prove2.me/theorems/398cc1bf-7582-4848-8d6e-5206a04d9b56
 -- title:

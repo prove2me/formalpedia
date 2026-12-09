@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_c0.Def_RH1E6S04_D041_0
 -- name    : RH1E6S04_D041_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T09:53:29.823793+00:00
 -- url     : https://prove2.me/theorems/44c0f950-0fa0-4a8d-bcaa-c64b9a709f5d
 -- title:

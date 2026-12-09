@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c7.Thm_GlobalTheory_IntFam_intGen
 -- name    : GlobalTheory.IntFam.intGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:39:51.577163+00:00
 -- url     : https://prove2.me/theorems/b6c7f418-85c1-57be-8e75-c13136ce37ad

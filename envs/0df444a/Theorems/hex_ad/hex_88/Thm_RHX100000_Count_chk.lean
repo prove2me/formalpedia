@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_88.Thm_RHX100000_Count_chk
 -- name    : RHX100000.Count.chk
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T22:42:05.292418+00:00
 -- url     : https://prove2.me/theorems/ad884771-94fd-4ed3-a35b-834fe76fc800
 -- title:

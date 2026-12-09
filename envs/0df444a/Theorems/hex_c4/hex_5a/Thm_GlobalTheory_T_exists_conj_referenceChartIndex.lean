@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_5a.Thm_GlobalTheory_T_exists_conj_referenceChartIndex
 -- name    : GlobalTheory.T.exists_conj_referenceChartIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:50:24.128233+00:00
 -- url     : https://prove2.me/theorems/c45a5cdf-1c3f-55f1-ad41-3907e445abea

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_e7.Def_RH1E6S17_D079_1
 -- name    : RH1E6S17_D079_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T23:56:34.0389+00:00
 -- url     : https://prove2.me/theorems/59e72180-fa60-4f41-9219-d988967564d7
 -- title:

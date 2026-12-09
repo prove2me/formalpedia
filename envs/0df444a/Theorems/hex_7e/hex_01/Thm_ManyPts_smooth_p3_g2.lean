@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_01.Thm_ManyPts_smooth_p3_g2
 -- name    : ManyPts.smooth_p3_g2
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-12-06T02:44:55.21181+00:00
 -- url     : https://prove2.me/theorems/7e012e01-d66a-52fb-bc1c-f186b702d4bf
 -- title:

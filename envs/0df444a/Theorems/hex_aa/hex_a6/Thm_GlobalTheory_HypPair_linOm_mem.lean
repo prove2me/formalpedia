@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a6.Thm_GlobalTheory_HypPair_linOm_mem
 -- name    : GlobalTheory.HypPair.linOm_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:06:18.265115+00:00
 -- url     : https://prove2.me/theorems/aaa650d5-3834-58b0-882d-8fc9e9a9079f

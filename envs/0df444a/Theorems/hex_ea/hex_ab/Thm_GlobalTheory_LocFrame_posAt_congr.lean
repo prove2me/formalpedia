@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ab.Thm_GlobalTheory_LocFrame_posAt_congr
 -- name    : GlobalTheory.LocFrame.posAt_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:47:39.750602+00:00
 -- url     : https://prove2.me/theorems/eaabc23f-46f6-58d1-812e-8df93a182d82

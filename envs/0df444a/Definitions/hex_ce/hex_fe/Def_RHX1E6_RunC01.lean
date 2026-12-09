@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_fe.Def_RHX1E6_RunC01
 -- name    : RHX1E6_RunC01
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T08:11:44.289676+00:00
 -- url     : https://prove2.me/theorems/cefe99f2-ee07-4d16-b0db-05adcce08f4e
 -- title:

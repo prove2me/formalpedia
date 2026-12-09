@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_26.Thm_KernelRamsey_ram_step
 -- name    : KernelRamsey.ram_step
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:43:04.111812+00:00
 -- url     : https://prove2.me/theorems/4026d3ca-d820-422d-9adb-309dd4f11b7d
 -- title:

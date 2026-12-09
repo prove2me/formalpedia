@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_8e.Thm_GlobalTheory_Mem_R3_MetBase_majAt_smul_left_of
 -- name    : GlobalTheory.Mem.R3.MetBase.majAt_smul_left_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:38:00.769809+00:00
 -- url     : https://prove2.me/theorems/b88e746a-9eb0-54e0-bd3b-7528ec7ffff3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_70.Thm_GlobalTheory_T_conjugateDatumLift_jointEigenspace_into_one_part
 -- name    : GlobalTheory.T.conjugateDatumLift_jointEigenspace_into_one_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:59.312435+00:00
 -- url     : https://prove2.me/theorems/4e705013-e075-527d-9166-bb52f97cd4a3

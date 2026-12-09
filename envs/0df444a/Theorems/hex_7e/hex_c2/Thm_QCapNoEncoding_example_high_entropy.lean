@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c2.Thm_QCapNoEncoding_example_high_entropy
 -- name    : QCapNoEncoding.example_high_entropy
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:39:40.020548+00:00
 -- url     : https://prove2.me/theorems/7ec29c84-033b-5e7c-83b3-50eb644dae19

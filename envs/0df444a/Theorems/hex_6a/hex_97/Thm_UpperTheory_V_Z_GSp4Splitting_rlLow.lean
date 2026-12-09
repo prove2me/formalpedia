@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_97.Thm_UpperTheory_V_Z_GSp4Splitting_rlLow
 -- name    : UpperTheory.V.Z.GSp4Splitting.rlLow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:07:18.032549+00:00
 -- url     : https://prove2.me/theorems/6a975a62-02dd-56af-b4ff-e0a1ae862206

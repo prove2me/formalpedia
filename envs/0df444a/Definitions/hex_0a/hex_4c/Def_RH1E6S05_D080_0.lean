@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_4c.Def_RH1E6S05_D080_0
 -- name    : RH1E6S05_D080_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T16:26:15.140619+00:00
 -- url     : https://prove2.me/theorems/0a4ca6a4-c486-4aa4-9a2a-a86ab957989e
 -- title:

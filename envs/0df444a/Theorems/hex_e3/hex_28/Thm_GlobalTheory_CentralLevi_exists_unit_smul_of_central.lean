@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_28.Thm_GlobalTheory_CentralLevi_exists_unit_smul_of_central
 -- name    : GlobalTheory.CentralLevi.exists_unit_smul_of_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:26:25.53452+00:00
 -- url     : https://prove2.me/theorems/e328028b-1ac7-56cf-a6ea-5230acec3f8c

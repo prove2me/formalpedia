@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_14.Thm_GlobalTheory_IntFam_TermLift_trF_prB
 -- name    : GlobalTheory.IntFam.TermLift.trF_prB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:11:01.393811+00:00
 -- url     : https://prove2.me/theorems/3614deac-817a-529c-b997-15b57ef2e893

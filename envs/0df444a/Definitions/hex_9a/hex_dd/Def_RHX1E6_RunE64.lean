@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_dd.Def_RHX1E6_RunE64
 -- name    : RHX1E6_RunE64
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T06:42:08.355119+00:00
 -- url     : https://prove2.me/theorems/9add992c-d5a2-42d1-a8d8-d46d064e126b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d7.Thm_GlobalTheory_T_exists_base_field_multiple_of_nth_root_complexification
 -- name    : GlobalTheory.T.exists_base_field_multiple_of_nth_root_complexification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:36:51.360992+00:00
 -- url     : https://prove2.me/theorems/23d7cf8b-6ff2-5066-a4f6-a601ecbc44c8

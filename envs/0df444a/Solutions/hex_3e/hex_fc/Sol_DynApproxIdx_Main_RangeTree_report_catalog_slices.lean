@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.RangeTree.report_catalog_slices
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-09T15:51:27.189494+00:00
 -- url     : https://prove2.me/submissions/99def241-1424-453d-9029-acae45384fcd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_8a.hex_77.Def_DynApproxIdx_Main_RangeTreeProgram
 import Theorems.hex_27.hex_a5.Thm_DynApproxIdx_Main_RangeTree_RAM_compiled_fragments

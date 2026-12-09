@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_d2.Def_RHX1E6_RunE68
 -- name    : RHX1E6_RunE68
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T07:39:32.892028+00:00
 -- url     : https://prove2.me/theorems/50d2bac8-239d-411e-b1b0-e3e483e9df8a
 -- title:

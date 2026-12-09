@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_48.Def_RH1E6S12_D051_3
 -- name    : RH1E6S12_D051_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T09:53:50.375538+00:00
 -- url     : https://prove2.me/theorems/8948b033-c082-44ef-94ff-a1de31582790
 -- title:

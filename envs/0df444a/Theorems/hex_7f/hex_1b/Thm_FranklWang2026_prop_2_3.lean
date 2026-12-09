@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_1b.Thm_FranklWang2026_prop_2_3
 -- name    : FranklWang2026.prop_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:53:27.541318+00:00
 -- url     : https://prove2.me/theorems/7f1b9bd9-8980-5157-bb33-4c92fa07f37c

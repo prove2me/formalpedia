@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_cd.Thm_GlobalTheory_SplitTransportPair_symp_coords
 -- name    : GlobalTheory.SplitTransportPair.symp_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:11:44.575384+00:00
 -- url     : https://prove2.me/theorems/81cd068c-8f16-5fe0-9eb1-c29287596f9f

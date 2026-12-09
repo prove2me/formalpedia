@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f4.Thm_GlobalTheory_CompRat_AnyLevel_permutes_id_of_fixesCurve
 -- name    : GlobalTheory.CompRat.AnyLevel.permutes_id_of_fixesCurve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:34:55.440143+00:00
 -- url     : https://prove2.me/theorems/46f4faa4-6a98-5cf0-9172-e67baa590ee8

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_df.Thm_RH1E6S10_part_040_3
 -- name    : RH1E6S10.part_040_3
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T23:08:01.807265+00:00
 -- url     : https://prove2.me/theorems/f0df68f3-c7f1-4887-aead-bcec4eccad5a
 -- title:

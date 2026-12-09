@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_ce.Def_RH1E6S09_D053_0
 -- name    : RH1E6S09_D053_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T10:34:48.73418+00:00
 -- url     : https://prove2.me/theorems/5bcea441-dadb-494f-a119-b3fc404f2600
 -- title:

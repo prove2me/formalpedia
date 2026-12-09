@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c9.Thm_GlobalTheory_T_maximum_principle_isotropicFlow_rescaledBound
 -- name    : GlobalTheory.T.maximum_principle_isotropicFlow_rescaledBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:34:45.075169+00:00
 -- url     : https://prove2.me/theorems/8cc926f4-8a97-5402-8ce9-d08cfe6581e5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_0c.Def_RH1E6S10_D004_3
 -- name    : RH1E6S10_D004_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T17:19:12.509592+00:00
 -- url     : https://prove2.me/theorems/400cebb1-3058-4c8e-acda-2efe66e556ab
 -- title:

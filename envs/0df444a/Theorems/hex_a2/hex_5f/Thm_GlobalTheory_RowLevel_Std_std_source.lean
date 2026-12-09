@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_5f.Thm_GlobalTheory_RowLevel_Std_std_source
 -- name    : GlobalTheory.RowLevel.Std.std_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:06:10.207262+00:00
 -- url     : https://prove2.me/theorems/a25f1136-fcd6-54ef-8421-14c03c8706e9

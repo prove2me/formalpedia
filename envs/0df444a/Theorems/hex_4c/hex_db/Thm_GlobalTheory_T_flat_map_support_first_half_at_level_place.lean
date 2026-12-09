@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_db.Thm_GlobalTheory_T_flat_map_support_first_half_at_level_place
 -- name    : GlobalTheory.T.flat_map_support_first_half_at_level_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:56:26.334599+00:00
 -- url     : https://prove2.me/theorems/4cdb7e8c-8976-5d3d-ac27-a042d052cc8b

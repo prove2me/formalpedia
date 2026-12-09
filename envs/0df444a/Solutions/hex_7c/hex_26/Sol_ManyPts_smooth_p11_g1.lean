@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for ManyPts.smooth_p11_g1
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-12-06T02:47:23.672095+00:00
 -- url     : https://prove2.me/submissions/d7122331-4b5d-4aa7-81cc-f86fb1c444a6
 

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynBrooks.build_packed_bank_handlers
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-09T15:45:12.944402+00:00
 -- url     : https://prove2.me/submissions/6b28ca27-624a-4aab-839d-9a3c9f760ca3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_97.hex_56.Thm_DynBrooks_compile_packed_bank_reads
 import Theorems.hex_a5.hex_cb.Thm_DynBrooks_build_packed_bank_mutators

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_92.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_exists_injective
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.exists_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:29:12.554327+00:00
 -- url     : https://prove2.me/theorems/84928820-b9da-5165-9743-6bdcc5f527fc

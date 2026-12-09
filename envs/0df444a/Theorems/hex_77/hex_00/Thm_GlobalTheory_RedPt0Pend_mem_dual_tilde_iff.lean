@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_00.Thm_GlobalTheory_RedPt0Pend_mem_dual_tilde_iff
 -- name    : GlobalTheory.RedPt0Pend.mem_dual_tilde_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:42:25.252901+00:00
 -- url     : https://prove2.me/theorems/77005d25-9210-5ed5-a05f-c8c4d0a8f948

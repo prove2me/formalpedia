@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c1.Thm_GlobalTheory_DblSplitForm_dblForm_deltaT
 -- name    : GlobalTheory.DblSplitForm.dblForm_deltaT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:10:53.060769+00:00
 -- url     : https://prove2.me/theorems/04c115ce-d5cb-5804-8f3a-655ac18e0b92

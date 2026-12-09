@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_cb.Def_RHX1E6_RunE19
 -- name    : RHX1E6_RunE19
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T02:25:37.867061+00:00
 -- url     : https://prove2.me/theorems/a9cb572c-b381-4f43-98cc-1815bb87fc08
 -- title:

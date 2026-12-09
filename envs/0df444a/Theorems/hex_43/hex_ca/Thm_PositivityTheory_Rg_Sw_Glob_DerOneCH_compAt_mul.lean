@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ca.Thm_PositivityTheory_Rg_Sw_Glob_DerOneCH_compAt_mul
 -- name    : PositivityTheory.Rg.Sw.Glob.DerOneCH.compAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:41:56.387791+00:00
 -- url     : https://prove2.me/theorems/43ca1c85-7777-5af8-ad38-0b3ba4e22ab4

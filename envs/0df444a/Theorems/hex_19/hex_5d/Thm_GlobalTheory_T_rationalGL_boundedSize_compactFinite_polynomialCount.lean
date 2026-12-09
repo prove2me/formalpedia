@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_5d.Thm_GlobalTheory_T_rationalGL_boundedSize_compactFinite_polynomialCount
 -- name    : GlobalTheory.T.rationalGL_boundedSize_compactFinite_polynomialCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:09:33.401113+00:00
 -- url     : https://prove2.me/theorems/195d2f8f-fc5e-5fca-9588-e31d7d433100

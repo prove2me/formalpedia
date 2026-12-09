@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_d2.Thm_RHX1000000_Run_C03_blk2
 -- name    : RHX1000000.Run.C03.blk2
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T08:28:59.829802+00:00
 -- url     : https://prove2.me/theorems/c5d2df0d-01cc-41e9-bfda-66d802bd72b7
 -- title:

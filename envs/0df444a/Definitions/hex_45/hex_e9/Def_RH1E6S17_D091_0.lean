@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_e9.Def_RH1E6S17_D091_0
 -- name    : RH1E6S17_D091_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:35:06.644168+00:00
 -- url     : https://prove2.me/theorems/45e93a20-cafb-4213-89cf-309711bfebf1
 -- title:

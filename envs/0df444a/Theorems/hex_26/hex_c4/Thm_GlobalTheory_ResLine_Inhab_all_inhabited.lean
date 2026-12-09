@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c4.Thm_GlobalTheory_ResLine_Inhab_all_inhabited
 -- name    : GlobalTheory.ResLine.Inhab.all_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:16:11.299029+00:00
 -- url     : https://prove2.me/theorems/26c4e49d-1874-5c93-8dce-50e999b71b2f

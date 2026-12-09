@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_85.Thm_GlobalTheory_SphEisModel_inhabited
 -- name    : GlobalTheory.SphEisModel.inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:07:24.917509+00:00
 -- url     : https://prove2.me/theorems/a9858586-96b6-5297-b539-ff8365b35a1a

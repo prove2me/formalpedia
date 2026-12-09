@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e8.Thm_Formalism_L2_Ker_exists_f_one
 -- name    : Formalism.L2.Ker.exists_f_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:08:04.338198+00:00
 -- url     : https://prove2.me/theorems/bee870fc-2e13-5aa9-91d2-af0a99d0c0a0

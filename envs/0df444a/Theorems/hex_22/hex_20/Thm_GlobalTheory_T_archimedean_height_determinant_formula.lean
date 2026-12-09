@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_20.Thm_GlobalTheory_T_archimedean_height_determinant_formula
 -- name    : GlobalTheory.T.archimedean_height_determinant_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:54:05.022507+00:00
 -- url     : https://prove2.me/theorems/2220dd48-fda9-5a56-b7b7-bd873e14d04e

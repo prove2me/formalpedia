@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_2c.Thm_PositivityTheory_RgJS_NormExponentLemmas_chiDet_split
 -- name    : PositivityTheory.RgJS.NormExponentLemmas.chiDet_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:44:37.376341+00:00
 -- url     : https://prove2.me/theorems/8d2c72fb-d9fa-5bd7-a406-c46615968e17

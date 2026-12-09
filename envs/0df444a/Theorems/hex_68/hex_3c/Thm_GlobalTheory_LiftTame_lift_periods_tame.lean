@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3c.Thm_GlobalTheory_LiftTame_lift_periods_tame
 -- name    : GlobalTheory.LiftTame.lift_periods_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:03:34.329699+00:00
 -- url     : https://prove2.me/theorems/683c2ab2-859e-5f89-a6f3-d250d00b79af

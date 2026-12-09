@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_aa.Thm_PositivityTheory_Rg_Sw_Glob_DHolH_differentiableOn_avg
 -- name    : PositivityTheory.Rg.Sw.Glob.DHolH.differentiableOn_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:13:01.994522+00:00
 -- url     : https://prove2.me/theorems/95aa7729-63b6-5e98-8d58-49a73fe210c3

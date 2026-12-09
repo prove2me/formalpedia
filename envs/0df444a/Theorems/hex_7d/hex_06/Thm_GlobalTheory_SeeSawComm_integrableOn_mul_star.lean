@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_06.Thm_GlobalTheory_SeeSawComm_integrableOn_mul_star
 -- name    : GlobalTheory.SeeSawComm.integrableOn_mul_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:33:34.121368+00:00
 -- url     : https://prove2.me/theorems/7d0669e2-a681-59bb-a3ad-e39ddac6b753

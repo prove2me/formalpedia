@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_44.Thm_GlobalTheory_T_exists_selfDual_lattice_with_prescribed_splitComponent
 -- name    : GlobalTheory.T.exists_selfDual_lattice_with_prescribed_splitComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:22:25.313645+00:00
 -- url     : https://prove2.me/theorems/ca44965b-32b0-5806-915b-8e33109bb1bb

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_76.Def_RH1E6S13_D034_3
 -- name    : RH1E6S13_D034_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T22:19:18.406068+00:00
 -- url     : https://prove2.me/theorems/c4765940-ee5e-4beb-90f6-163e9e57f096
 -- title:

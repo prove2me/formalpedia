@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_59.Thm_GlobalTheory_HypPair_char_eq_one
 -- name    : GlobalTheory.HypPair.char_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:41:39.072265+00:00
 -- url     : https://prove2.me/theorems/09597880-72da-53f4-8d8b-91e792a1f832

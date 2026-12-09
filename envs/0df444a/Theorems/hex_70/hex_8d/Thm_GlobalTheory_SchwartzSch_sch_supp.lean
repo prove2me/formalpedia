@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_8d.Thm_GlobalTheory_SchwartzSch_sch_supp
 -- name    : GlobalTheory.SchwartzSch.sch_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:36:25.831229+00:00
 -- url     : https://prove2.me/theorems/708d62ed-c67a-5dee-a872-5c16ff316cc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_95.Thm_GlobalTheory_DatumFourierCore_thetaVector_eq_sum_heisenberg_of_core_without_chain
 -- name    : GlobalTheory.DatumFourierCore.thetaVector_eq_sum_heisenberg_of_core_without_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:32:24.474303+00:00
 -- url     : https://prove2.me/theorems/339548f7-4248-58ca-9eb4-5cc48fcfdfb1

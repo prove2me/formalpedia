@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a5.Thm_Formalism_MainNotions_TestSideWords_restNS_of
 -- name    : Formalism.MainNotions.TestSideWords.restNS_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:58:38.303811+00:00
 -- url     : https://prove2.me/theorems/65a5ebf5-3ecd-5ae4-a5d6-9fd36a869587

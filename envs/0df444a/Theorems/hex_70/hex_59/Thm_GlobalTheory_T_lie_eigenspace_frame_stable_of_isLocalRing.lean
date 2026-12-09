@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_59.Thm_GlobalTheory_T_lie_eigenspace_frame_stable_of_isLocalRing
 -- name    : GlobalTheory.T.lie_eigenspace_frame_stable_of_isLocalRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:10:10.700113+00:00
 -- url     : https://prove2.me/theorems/7059380b-db37-54ff-a210-c48946013773

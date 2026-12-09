@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4b.Thm_MindUpload_ClosedWalkWidth_exactReturnProbeWidth
 -- name    : MindUpload.ClosedWalkWidth.exactReturnProbeWidth
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-09T12:33:52.86132+00:00
 -- url     : https://prove2.me/theorems/af4bbab0-5216-51b0-bbca-6f931c5c438c

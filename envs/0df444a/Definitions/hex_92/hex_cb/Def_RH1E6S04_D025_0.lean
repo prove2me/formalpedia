@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_cb.Def_RH1E6S04_D025_0
 -- name    : RH1E6S04_D025_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T09:16:18.759567+00:00
 -- url     : https://prove2.me/theorems/92cb1d7b-fe52-401f-8805-cfcac0ae5d1d
 -- title:

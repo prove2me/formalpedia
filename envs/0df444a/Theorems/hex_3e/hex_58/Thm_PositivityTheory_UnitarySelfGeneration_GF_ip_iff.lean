@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_58.Thm_PositivityTheory_UnitarySelfGeneration_GF_ip_iff
 -- name    : PositivityTheory.UnitarySelfGeneration.GF.ip_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:47:48.096843+00:00
 -- url     : https://prove2.me/theorems/3e5856ea-013b-562e-9c24-ca47703de9ca

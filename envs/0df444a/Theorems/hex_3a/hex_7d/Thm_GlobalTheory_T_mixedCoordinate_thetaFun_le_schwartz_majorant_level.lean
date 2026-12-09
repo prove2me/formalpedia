@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7d.Thm_GlobalTheory_T_mixedCoordinate_thetaFun_le_schwartz_majorant_level
 -- name    : GlobalTheory.T.mixedCoordinate_thetaFun_le_schwartz_majorant_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:46:08.576277+00:00
 -- url     : https://prove2.me/theorems/3a7d9d7a-9583-5079-96ed-5b321af77331

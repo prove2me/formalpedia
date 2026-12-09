@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_50.Thm_RH1E6S10_group_007
 -- name    : RH1E6S10.group_007
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T17:38:34.499926+00:00
 -- url     : https://prove2.me/theorems/ba50140e-fd80-4c4c-b87d-c11efc448be8
 -- title:

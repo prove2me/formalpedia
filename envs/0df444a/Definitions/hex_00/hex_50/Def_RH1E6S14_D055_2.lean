@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_50.Def_RH1E6S14_D055_2
 -- name    : RH1E6S14_D055_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T05:38:36.016383+00:00
 -- url     : https://prove2.me/theorems/0050bfad-baea-4c32-926d-a0e07b8ca1f0
 -- title:

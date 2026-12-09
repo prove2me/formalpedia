@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_6b.Thm_GlobalTheory_SeeSaw_scalarForm_laws
 -- name    : GlobalTheory.SeeSaw.scalarForm_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:01:53.095012+00:00
 -- url     : https://prove2.me/theorems/a46b72c4-91ac-5758-a37b-ae0275e37b11

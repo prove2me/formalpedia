@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a5.Thm_PositivityTheory_PfSWUS_SwMatch_jt_conj
 -- name    : PositivityTheory.PfSWUS.SwMatch.jt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:45:44.547084+00:00
 -- url     : https://prove2.me/theorems/c2a5a96f-98f5-59dc-aa76-a77449116938

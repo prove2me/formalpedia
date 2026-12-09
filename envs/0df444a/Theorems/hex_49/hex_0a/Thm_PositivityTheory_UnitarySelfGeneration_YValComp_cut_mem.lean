@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_0a.Thm_PositivityTheory_UnitarySelfGeneration_YValComp_cut_mem
 -- name    : PositivityTheory.UnitarySelfGeneration.YValComp.cut_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:49:28.583482+00:00
 -- url     : https://prove2.me/theorems/490a847a-6d1d-5fd7-9885-d6bdc8daae72

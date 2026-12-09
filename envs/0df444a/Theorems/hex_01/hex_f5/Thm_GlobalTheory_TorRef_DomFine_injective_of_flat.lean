@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f5.Thm_GlobalTheory_TorRef_DomFine_injective_of_flat
 -- name    : GlobalTheory.TorRef.DomFine.injective_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:10:39.316934+00:00
 -- url     : https://prove2.me/theorems/01f559e3-a531-57c7-af9f-4f691f7c0605

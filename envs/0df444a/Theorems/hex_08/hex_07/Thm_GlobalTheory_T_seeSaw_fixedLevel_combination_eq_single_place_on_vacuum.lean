@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_07.Thm_GlobalTheory_T_seeSaw_fixedLevel_combination_eq_single_place_on_vacuum
 -- name    : GlobalTheory.T.seeSaw_fixedLevel_combination_eq_single_place_on_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:11:36.061155+00:00
 -- url     : https://prove2.me/theorems/08074671-1f9d-582b-85ec-c2747c70a981

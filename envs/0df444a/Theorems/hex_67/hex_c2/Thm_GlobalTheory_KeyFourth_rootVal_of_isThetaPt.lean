@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c2.Thm_GlobalTheory_KeyFourth_rootVal_of_isThetaPt
 -- name    : GlobalTheory.KeyFourth.rootVal_of_isThetaPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:39:03.641735+00:00
 -- url     : https://prove2.me/theorems/67c2a42f-b50c-5766-9762-babca0a34f65

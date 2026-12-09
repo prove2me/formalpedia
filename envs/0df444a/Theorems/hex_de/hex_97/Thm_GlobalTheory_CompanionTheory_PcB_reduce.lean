@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_97.Thm_GlobalTheory_CompanionTheory_PcB_reduce
 -- name    : GlobalTheory.CompanionTheory.PcB.reduce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:21:09.392606+00:00
 -- url     : https://prove2.me/theorems/de976808-67b7-52ad-b370-82bb1cf55123

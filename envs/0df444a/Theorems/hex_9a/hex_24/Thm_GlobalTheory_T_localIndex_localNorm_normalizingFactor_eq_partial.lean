@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_24.Thm_GlobalTheory_T_localIndex_localNorm_normalizingFactor_eq_partial
 -- name    : GlobalTheory.T.localIndex_localNorm_normalizingFactor_eq_partial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:17:02.310484+00:00
 -- url     : https://prove2.me/theorems/9a24a5fa-d948-5e60-a04c-cf287d8fb0af

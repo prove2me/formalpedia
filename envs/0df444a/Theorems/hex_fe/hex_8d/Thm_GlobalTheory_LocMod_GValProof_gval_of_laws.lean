@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_8d.Thm_GlobalTheory_LocMod_GValProof_gval_of_laws
 -- name    : GlobalTheory.LocMod.GValProof.gval_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:23:28.75614+00:00
 -- url     : https://prove2.me/theorems/fe8d3c3e-556a-56c4-83c4-2631104ec178

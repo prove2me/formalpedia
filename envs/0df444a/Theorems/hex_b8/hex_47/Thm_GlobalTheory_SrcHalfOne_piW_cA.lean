@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_47.Thm_GlobalTheory_SrcHalfOne_piW_cA
 -- name    : GlobalTheory.SrcHalfOne.piW_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:05:45.397621+00:00
 -- url     : https://prove2.me/theorems/b847be9f-1163-56c5-8f18-01a9f44b4dff

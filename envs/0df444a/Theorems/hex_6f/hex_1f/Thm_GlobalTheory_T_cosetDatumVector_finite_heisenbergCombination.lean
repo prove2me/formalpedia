@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_1f.Thm_GlobalTheory_T_cosetDatumVector_finite_heisenbergCombination
 -- name    : GlobalTheory.T.cosetDatumVector_finite_heisenbergCombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:14:16.214683+00:00
 -- url     : https://prove2.me/theorems/6f1f14f6-3cdf-510d-a5a2-6c410729e4b8

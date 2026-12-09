@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_01.Thm_Aliev2026_no_continuous_profiles
 -- name    : Aliev2026.no_continuous_profiles
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T08:09:03.870057+00:00
 -- url     : https://prove2.me/theorems/5301fbd2-dfbf-52a4-a6aa-904e7daf8477

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_22.Thm_Aliev2026_counterexample
 -- name    : Aliev2026.counterexample
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T08:06:45.208345+00:00
 -- url     : https://prove2.me/theorems/0b22531f-9ab2-5521-a17e-3831c7ffaa49

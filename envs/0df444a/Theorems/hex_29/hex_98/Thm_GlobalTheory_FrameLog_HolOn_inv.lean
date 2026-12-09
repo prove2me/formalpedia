@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_98.Thm_GlobalTheory_FrameLog_HolOn_inv
 -- name    : GlobalTheory.FrameLog.HolOn.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:15:04.985698+00:00
 -- url     : https://prove2.me/theorems/2998f43d-f8b0-5b29-ae44-be758c94abde

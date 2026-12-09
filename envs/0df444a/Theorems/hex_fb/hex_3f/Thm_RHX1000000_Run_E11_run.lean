@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_3f.Thm_RHX1000000_Run_E11_run
 -- name    : RHX1000000.Run.E11.run
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T01:53:23.486836+00:00
 -- url     : https://prove2.me/theorems/fb3f7595-0c30-47c9-934f-0f85ab571136
 -- title:

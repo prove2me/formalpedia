@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_c6.Thm_KernelRamsey_no_avoid_44
 -- name    : KernelRamsey.no_avoid_44
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:44:38.206803+00:00
 -- url     : https://prove2.me/theorems/70c6730a-52fd-4f08-8b55-3c49b09d3868
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a9.Thm_GlobalTheory_T_weilRep_sourceLine_eq_opposite_targetLine
 -- name    : GlobalTheory.T.weilRep_sourceLine_eq_opposite_targetLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:04:57.639415+00:00
 -- url     : https://prove2.me/theorems/23a98314-9ecb-5dc5-9058-bd0904f2b9a4

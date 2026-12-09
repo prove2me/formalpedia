@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_04.Thm_GlobalTheory_AdjSpan_range_adjoint_le_span
 -- name    : GlobalTheory.AdjSpan.range_adjoint_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T14:01:18.007681+00:00
 -- url     : https://prove2.me/theorems/2904a394-5ca9-5ca7-83b8-5b91ba928130

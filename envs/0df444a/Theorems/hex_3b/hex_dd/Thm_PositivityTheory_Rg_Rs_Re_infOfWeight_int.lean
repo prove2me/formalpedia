@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_dd.Thm_PositivityTheory_Rg_Rs_Re_infOfWeight_int
 -- name    : PositivityTheory.Rg.Rs.Re.infOfWeight_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:46:32.70685+00:00
 -- url     : https://prove2.me/theorems/3bdd2548-b019-5a10-9af8-8560e67e3f55

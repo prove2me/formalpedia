@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_69.Thm_RH1E6S10_group_024
 -- name    : RH1E6S10.group_024
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T22:21:49.087189+00:00
 -- url     : https://prove2.me/theorems/146933aa-8fac-4004-94dc-a97ae15b81b9
 -- title:

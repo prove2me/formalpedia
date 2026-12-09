@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_46.Thm_GlobalTheory_CompanionTheory_BigCellJ_jt_continuous
 -- name    : GlobalTheory.CompanionTheory.BigCellJ.jt_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T05:47:36.107577+00:00
 -- url     : https://prove2.me/theorems/65467c87-ffd4-5b42-a200-0f12f0ee874f

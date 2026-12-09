@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c4.Thm_GlobalTheory_ShortModelTie_phTie
 -- name    : GlobalTheory.ShortModelTie.phTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:40:59.604807+00:00
 -- url     : https://prove2.me/theorems/46c470a6-4ce9-5d41-9f91-4c1fea7d23dd

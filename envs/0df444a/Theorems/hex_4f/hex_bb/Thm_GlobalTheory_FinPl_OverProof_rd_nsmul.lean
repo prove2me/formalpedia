@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_bb.Thm_GlobalTheory_FinPl_OverProof_rd_nsmul
 -- name    : GlobalTheory.FinPl.OverProof.rd_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:31:25.0587+00:00
 -- url     : https://prove2.me/theorems/4fbbda5b-9e8c-532c-918a-b7ffa96a0fda

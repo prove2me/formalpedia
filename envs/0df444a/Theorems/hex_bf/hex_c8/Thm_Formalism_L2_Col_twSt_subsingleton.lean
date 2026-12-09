@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c8.Thm_Formalism_L2_Col_twSt_subsingleton
 -- name    : Formalism.L2.Col.twSt_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:07:43.178652+00:00
 -- url     : https://prove2.me/theorems/bfc8e226-e7fe-5354-a724-2bec857c6aab

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_38.Thm_zero_core_theorem
 -- name    : zero_core_theorem
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-18T10:59:01.573116+00:00
 -- url     : https://prove2.me/theorems/b8385b18-db51-4a6c-9c58-4a1523099d62
 -- title:

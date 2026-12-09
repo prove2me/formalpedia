@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_dd.Thm_GlobalTheory_GalCentral_central_lev_ofFive
 -- name    : GlobalTheory.GalCentral.central_lev_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:37:48.412214+00:00
 -- url     : https://prove2.me/theorems/00dd1030-76ab-5b6e-a59a-8e6b0eae9b30

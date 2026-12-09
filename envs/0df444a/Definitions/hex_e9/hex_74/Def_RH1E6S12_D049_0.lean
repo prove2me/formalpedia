@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_74.Def_RH1E6S12_D049_0
 -- name    : RH1E6S12_D049_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T09:45:17.58583+00:00
 -- url     : https://prove2.me/theorems/e974077c-031b-4c7c-8efc-8400823c9d8f
 -- title:

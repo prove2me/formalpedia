@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_eb.Thm_GlobalTheory_T_periodChart_fderiv_surjective_on_cover
 -- name    : GlobalTheory.T.periodChart_fderiv_surjective_on_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:35:49.096488+00:00
 -- url     : https://prove2.me/theorems/d1eb193f-f86e-5c09-86bf-5cc439bb9a9d

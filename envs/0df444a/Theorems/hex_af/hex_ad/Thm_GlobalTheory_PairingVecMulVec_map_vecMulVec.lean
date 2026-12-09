@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ad.Thm_GlobalTheory_PairingVecMulVec_map_vecMulVec
 -- name    : GlobalTheory.PairingVecMulVec.map_vecMulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:32:47.090511+00:00
 -- url     : https://prove2.me/theorems/afadd11c-ce05-59b9-820e-3edbff5de670

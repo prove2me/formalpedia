@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_78.Thm_GlobalTheory_HypPair_schur
 -- name    : GlobalTheory.HypPair.schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:33:11.502963+00:00
 -- url     : https://prove2.me/theorems/6b787400-5bf6-5d2b-99b9-d30dc89a0da3

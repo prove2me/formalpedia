@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a3.Thm_GlobalTheory_GalLift_hypConj_of_chars_ofFive
 -- name    : GlobalTheory.GalLift.hypConj_of_chars_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:09:31.266618+00:00
 -- url     : https://prove2.me/theorems/dba3bd01-ba9c-51da-9bc8-200cc3df7091

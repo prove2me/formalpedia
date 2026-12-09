@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ea.Thm_GlobalTheory_Mem_Col2_DnLat_locP_Lsh_dn
 -- name    : GlobalTheory.Mem.Col2.DnLat.locP_Lsh_dn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:32:43.910994+00:00
 -- url     : https://prove2.me/theorems/abea2440-bdb5-5c3f-b84b-74710967e203

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_66.Thm_Formalism_MainNotions_ColumnSystems_Pf_resLineAt
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.resLineAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:24:15.485336+00:00
 -- url     : https://prove2.me/theorems/4366ebb7-295e-5ac7-a143-8be929f9110f

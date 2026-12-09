@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_26.Thm_GlobalTheory_GenBasis_comb_inj
 -- name    : GlobalTheory.GenBasis.comb_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:47:47.878857+00:00
 -- url     : https://prove2.me/theorems/29265b44-1130-59f7-a418-6384b00e79a2

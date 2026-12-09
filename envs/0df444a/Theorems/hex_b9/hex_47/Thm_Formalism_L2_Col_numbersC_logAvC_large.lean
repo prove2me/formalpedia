@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_47.Thm_Formalism_L2_Col_numbersC_logAvC_large
 -- name    : Formalism.L2.Col.numbersC_logAvC_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:29:05.901602+00:00
 -- url     : https://prove2.me/theorems/b947444a-e9c8-5eb2-8ab7-a4574289f221

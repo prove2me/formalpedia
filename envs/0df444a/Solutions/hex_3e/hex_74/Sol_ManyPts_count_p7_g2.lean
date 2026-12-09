@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for ManyPts.count_p7_g2
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-12-06T02:47:15.983479+00:00
 -- url     : https://prove2.me/submissions/5d56f8b3-866a-4e3a-b450-73e553d01af2
 

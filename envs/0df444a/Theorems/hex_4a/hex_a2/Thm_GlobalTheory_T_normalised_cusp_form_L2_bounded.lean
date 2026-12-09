@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a2.Thm_GlobalTheory_T_normalised_cusp_form_L2_bounded
 -- name    : GlobalTheory.T.normalised_cusp_form_L2_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:32:41.929415+00:00
 -- url     : https://prove2.me/theorems/4aa21575-6200-5d52-b4e2-5d2bfa0c2eff

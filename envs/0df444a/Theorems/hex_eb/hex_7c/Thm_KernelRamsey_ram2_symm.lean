@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_7c.Thm_KernelRamsey_ram2_symm
 -- name    : KernelRamsey.ram2_symm
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:44:28.867823+00:00
 -- url     : https://prove2.me/theorems/eb7c85cc-0e0d-4662-9b5b-661106886736
 -- title:

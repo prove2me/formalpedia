@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_85.Thm_PositivityTheory_ThKW_AdelicSchwartzProperties_split
 -- name    : PositivityTheory.ThKW.AdelicSchwartzProperties.split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:46:28.350965+00:00
 -- url     : https://prove2.me/theorems/f785ea9c-4634-5d89-a69c-dc32e2446a0c

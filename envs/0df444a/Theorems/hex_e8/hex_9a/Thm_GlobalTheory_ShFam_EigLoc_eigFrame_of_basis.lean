@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_9a.Thm_GlobalTheory_ShFam_EigLoc_eigFrame_of_basis
 -- name    : GlobalTheory.ShFam.EigLoc.eigFrame_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:10:20.350543+00:00
 -- url     : https://prove2.me/theorems/e89aee93-0af4-5eb0-b35e-7f92e77fad27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_9a.Thm_GlobalTheory_IwasawaConeA_kInt_cone_right_inv
 -- name    : GlobalTheory.IwasawaConeA.kInt_cone_right_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:33:58.270341+00:00
 -- url     : https://prove2.me/theorems/a59a5463-7970-50a9-ab05-0ef7b9017d32

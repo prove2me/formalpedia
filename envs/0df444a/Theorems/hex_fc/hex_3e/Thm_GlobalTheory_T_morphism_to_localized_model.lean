@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3e.Thm_GlobalTheory_T_morphism_to_localized_model
 -- name    : GlobalTheory.T.morphism_to_localized_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:48:21.467356+00:00
 -- url     : https://prove2.me/theorems/fc3e1373-094e-5628-afae-7ceb2a3e3796

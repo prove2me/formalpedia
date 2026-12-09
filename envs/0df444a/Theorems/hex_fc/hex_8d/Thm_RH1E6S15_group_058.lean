@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_8d.Thm_RH1E6S15_group_058
 -- name    : RH1E6S15.group_058
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T11:24:59.891523+00:00
 -- url     : https://prove2.me/theorems/fc8d5165-4bfa-4493-bed2-13583517dc31
 -- title:

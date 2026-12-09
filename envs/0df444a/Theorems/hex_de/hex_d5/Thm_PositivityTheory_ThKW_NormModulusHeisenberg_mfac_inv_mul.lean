@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d5.Thm_PositivityTheory_ThKW_NormModulusHeisenberg_mfac_inv_mul
 -- name    : PositivityTheory.ThKW.NormModulusHeisenberg.mfac_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:33:11.789618+00:00
 -- url     : https://prove2.me/theorems/ded5d9c9-2bb5-5e06-b97e-45ae914a0043

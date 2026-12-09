@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_75.Thm_GlobalTheory_TransportF_exists_isTransportF_k
 -- name    : GlobalTheory.TransportF.exists_isTransportF_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:46:59.133751+00:00
 -- url     : https://prove2.me/theorems/7c754198-7d77-5012-9992-d0c3738172bb

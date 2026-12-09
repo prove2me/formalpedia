@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_9e.Def_RH1E6S11_D045_1
 -- name    : RH1E6S11_D045_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T05:05:38.332202+00:00
 -- url     : https://prove2.me/theorems/df9eefa8-8e14-4f3d-9eb0-71fd4b599b5d
 -- title:

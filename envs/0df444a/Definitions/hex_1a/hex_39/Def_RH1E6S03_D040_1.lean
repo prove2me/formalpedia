@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_39.Def_RH1E6S03_D040_1
 -- name    : RH1E6S03_D040_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T06:40:50.950869+00:00
 -- url     : https://prove2.me/theorems/1a394c09-fe29-433a-95e6-bf3732d9ffda
 -- title:

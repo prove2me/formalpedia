@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_50.Def_RH1E6S06_D018_3
 -- name    : RH1E6S06_D018_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T17:56:57.70927+00:00
 -- url     : https://prove2.me/theorems/cf508488-0348-479b-a7fb-33d588d01de0
 -- title:

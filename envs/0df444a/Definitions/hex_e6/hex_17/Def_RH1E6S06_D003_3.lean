@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_17.Def_RH1E6S06_D003_3
 -- name    : RH1E6S06_D003_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T17:20:36.286769+00:00
 -- url     : https://prove2.me/theorems/e617cb08-977a-4671-abb8-a196678cbf12
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_1d.Thm_RH1E6S06_group_059
 -- name    : RH1E6S06.group_059
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T20:23:26.60237+00:00
 -- url     : https://prove2.me/theorems/441d98db-1f1c-4eab-84da-d49259758c41
 -- title:

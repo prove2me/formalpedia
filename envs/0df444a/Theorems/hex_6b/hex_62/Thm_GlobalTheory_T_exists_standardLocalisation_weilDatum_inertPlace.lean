@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_62.Thm_GlobalTheory_T_exists_standardLocalisation_weilDatum_inertPlace
 -- name    : GlobalTheory.T.exists_standardLocalisation_weilDatum_inertPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:55:06.069846+00:00
 -- url     : https://prove2.me/theorems/6b62d395-6adc-5917-9bb2-6d252281b3ea

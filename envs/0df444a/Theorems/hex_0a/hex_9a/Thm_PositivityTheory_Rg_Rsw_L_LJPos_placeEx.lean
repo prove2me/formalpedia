@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_9a.Thm_PositivityTheory_Rg_Rsw_L_LJPos_placeEx
 -- name    : PositivityTheory.Rg.Rsw.L.LJPos.placeEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:14:14.327079+00:00
 -- url     : https://prove2.me/theorems/0a9a97c2-41ea-528b-ae2d-ba02cc4c30fd

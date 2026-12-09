@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_cd.Def_RH1E6S05_D040_1
 -- name    : RH1E6S05_D040_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T13:59:28.994013+00:00
 -- url     : https://prove2.me/theorems/cccde727-a716-4115-a656-d50aaaa04fee
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c8.Thm_GlobalTheory_UnipKill_mul_rk1_self_of_scale
 -- name    : GlobalTheory.UnipKill.mul_rk1_self_of_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:45:07.717536+00:00
 -- url     : https://prove2.me/theorems/2fc85342-be2c-5548-8719-a982e5af31e6

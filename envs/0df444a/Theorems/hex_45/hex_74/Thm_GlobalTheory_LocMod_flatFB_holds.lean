@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_74.Thm_GlobalTheory_LocMod_flatFB_holds
 -- name    : GlobalTheory.LocMod.flatFB_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:38:14.766846+00:00
 -- url     : https://prove2.me/theorems/457492d5-6054-5719-8f6a-2839c7e9e979

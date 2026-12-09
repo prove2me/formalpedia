@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_4a.Thm_P2M_GlobalTheory_TorRef_isIso_restrict_of_blowup__9a83af989f50
 -- name    : P2M_GlobalTheory_TorRef_isIso_restrict_of_blowup__9a83af989f50
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:17:53.401289+00:00
 -- url     : https://prove2.me/theorems/824a0411-6905-5387-b3be-af006418cb22

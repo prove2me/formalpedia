@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c0.Thm_GlobalTheory_T_doubleStep_local_weil_action_line_characters_cancel
 -- name    : GlobalTheory.T.doubleStep_local_weil_action_line_characters_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:45:43.133922+00:00
 -- url     : https://prove2.me/theorems/00c0a9bb-c7b6-56e7-9b9e-34bcaa8401a2

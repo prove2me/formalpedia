@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_5c.Def_PrimorialCertData_35
 -- name    : PrimorialCertData_35
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:28.537211+00:00
 -- url     : https://prove2.me/theorems/625ce2c4-2c1c-4a38-a810-fb17e13b5b87
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_bc.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_relative_determinant_norm_one
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.relative_determinant_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:03:52.118114+00:00
 -- url     : https://prove2.me/theorems/7abc7b06-1d95-5e0e-ae10-4f3dfb855fca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_fc.Thm_DynApproxIdx_Main_RangeTree_report_catalog_slices
 -- name    : DynApproxIdx.Main.RangeTree.report_catalog_slices
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T15:03:18.84021+00:00
 -- url     : https://prove2.me/theorems/3efc4740-664e-547b-8732-9c37b87ff7fb

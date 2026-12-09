@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_f4.Thm_RH1E6S16_group_040
 -- name    : RH1E6S16.group_040
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T16:25:21.7178+00:00
 -- url     : https://prove2.me/theorems/6cf4e308-bf90-43de-80b3-eb304ba689c1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_cb.Thm_QRHLittlewood_pl_exact
 -- name    : QRHLittlewood.pl_exact
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T15:43:55.932957+00:00
 -- url     : https://prove2.me/theorems/2ccb82a3-3a06-4b6e-bc03-1887ceab7e6e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_dd.Thm_GlobalTheory_T_config_a_stabilizer_haar_triple
 -- name    : GlobalTheory.T.config_a_stabilizer_haar_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:13:57.166079+00:00
 -- url     : https://prove2.me/theorems/eddd4122-d9d2-5d69-b12e-a5a21564de7e

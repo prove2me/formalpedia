@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_4b.Thm_GlobalTheory_CompanionTheory_FJE_integral_chv_rt_eq_zero
 -- name    : GlobalTheory.CompanionTheory.FJE.integral_chv_rt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:02:57.858242+00:00
 -- url     : https://prove2.me/theorems/e14b7a9f-5606-56da-a63e-cfece1c92589

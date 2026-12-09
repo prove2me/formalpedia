@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_12.Thm_GlobalTheory_FrameLog_mem_dom_iff_good
 -- name    : GlobalTheory.FrameLog.mem_dom_iff_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:18:46.55136+00:00
 -- url     : https://prove2.me/theorems/5a12f072-76e3-5d8f-9c53-5c4876b6ee23

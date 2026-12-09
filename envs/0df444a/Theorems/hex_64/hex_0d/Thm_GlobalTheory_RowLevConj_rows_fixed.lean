@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_0d.Thm_GlobalTheory_RowLevConj_rows_fixed
 -- name    : GlobalTheory.RowLevConj.rows_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:50:53.998933+00:00
 -- url     : https://prove2.me/theorems/640d2157-18a2-5e5e-860c-888312621c5e

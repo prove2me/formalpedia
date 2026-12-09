@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_54.Thm_P2M_GlobalTheory_ShortModelTheta_ips_Cmul__efc510bce24a
 -- name    : P2M_GlobalTheory_ShortModelTheta_ips_Cmul__efc510bce24a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:45:21.904521+00:00
 -- url     : https://prove2.me/theorems/d154d22e-51f4-5f2d-b0d5-377fca52de01

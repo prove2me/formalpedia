@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_91.Thm_GlobalTheory_CompanionTheory_CentEig_trace_Eop_eq_of_hasInfCharGL
 -- name    : GlobalTheory.CompanionTheory.CentEig.trace_Eop_eq_of_hasInfCharGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:28:22.025582+00:00
 -- url     : https://prove2.me/theorems/e0914a10-5510-5688-8d2b-975b1a662787

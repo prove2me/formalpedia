@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_51.Thm_GlobalTheory_GoodMetric_SmoothMetric_exists_isMetricOn_top
 -- name    : GlobalTheory.GoodMetric.SmoothMetric.exists_isMetricOn_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:12:30.608019+00:00
 -- url     : https://prove2.me/theorems/f451305a-50c2-50cf-9cc8-dfc3ab574ba4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_ae.Def_RHX1E6_RunE25
 -- name    : RHX1E6_RunE25
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T02:54:36.410189+00:00
 -- url     : https://prove2.me/theorems/3bae5edb-42df-46b8-9d65-bd0489eb9c08
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0d.Thm_GlobalTheory_MomN_translates_latInt
 -- name    : GlobalTheory.MomN.translates_latInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:25:36.585897+00:00
 -- url     : https://prove2.me/theorems/b80d27f1-6913-51c0-8ff0-4013ad041dd7

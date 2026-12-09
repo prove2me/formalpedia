@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_43.Thm_GlobalTheory_UnipKill_exists_real_unit_infinite_order
 -- name    : GlobalTheory.UnipKill.exists_real_unit_infinite_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:45:52.948335+00:00
 -- url     : https://prove2.me/theorems/89430a66-2219-5efa-bb23-42d761acec0c

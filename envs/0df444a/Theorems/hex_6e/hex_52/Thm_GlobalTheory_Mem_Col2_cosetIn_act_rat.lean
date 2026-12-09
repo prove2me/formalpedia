@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_52.Thm_GlobalTheory_Mem_Col2_cosetIn_act_rat
 -- name    : GlobalTheory.Mem.Col2.cosetIn_act_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:38:18.059745+00:00
 -- url     : https://prove2.me/theorems/6e52492c-e05c-5721-a8f4-12a98474d6a5

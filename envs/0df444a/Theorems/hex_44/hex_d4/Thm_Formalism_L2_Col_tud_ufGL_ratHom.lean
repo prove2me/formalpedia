@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d4.Thm_Formalism_L2_Col_tud_ufGL_ratHom
 -- name    : Formalism.L2.Col.tud_ufGL_ratHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:50:02.542514+00:00
 -- url     : https://prove2.me/theorems/44d4983f-a01e-561f-a076-3061c123da15

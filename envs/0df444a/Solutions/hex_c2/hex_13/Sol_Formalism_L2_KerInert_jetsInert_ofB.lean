@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for Formalism.L2.KerInert.jetsInert_ofB
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-09T18:41:15.853528+00:00
+-- url     : https://prove2.me/submissions/6dfa736f-8885-4f19-87f6-4d888182a91c
+
+import Definitions.hex_3e.hex_4b.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntAsm
+import Definitions.hex_35.hex_b7.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntEasy
+import Definitions.hex_c5.hex_4b.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntPull
+import Definitions.hex_5d.hex_5e.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntStd
+import Definitions.hex_d4.hex_df.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntBasis
+import Definitions.hex_9b.hex_cb.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntTens
+import Definitions.hex_22.hex_01.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_ThFourIntOf
+import Definitions.hex_f5.hex_d1.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_UnitSubstOfLoc
+import Definitions.hex_89.hex_b8.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_MMFour
+import Definitions.hex_a3.hex_c3.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntUnit
+import Definitions.hex_3a.hex_45.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_DegreeLeOfCoeffProdNe
+import Definitions.hex_b7.hex_b7.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_TestVectorMemSchwartzBruhat
+import Definitions.hex_cc.hex_cb.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_JetsModel
+import Definitions.hex_9c.hex_41.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_JetsOrth
+import Definitions.hex_b6.hex_c4.Def_Formalism_LocalToGlobal_InertKernelTheory_FinalB
+import Theorems.hex_a3.hex_91.Thm_Formalism_L2_KerInert_intInert_ofB
+import Theorems.hex_43.hex_0d.Thm_Formalism_L2_KerInert_jetsInert_of_int
+import Theorems.hex_dd.hex_20.Thm_Formalism_L2_KerInert_orthBasisExists_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.KerInert
+variable [Fact _root_.Formalism.L2.Th1.CM.CM2]
+namespace Formalism.L2.KerInert
+theorem _root_.solution (h : FactsB) (hJ : PhiJetInt) : JetsInert :=
+  jetsInert_of_int (intInert_ofB h) (orthBasisExists_of h.2.2.2.1 h.1) hJ
+end Formalism.L2.KerInert

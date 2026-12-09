@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_1f.Thm_GlobalTheory_WeilSlice_half
 -- name    : GlobalTheory.WeilSlice.half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:33:17.534595+00:00
 -- url     : https://prove2.me/theorems/061f8245-e3b1-5ba5-96da-10aeddc0b77f

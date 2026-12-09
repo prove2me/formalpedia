@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e4.Thm_GlobalTheory_KaehlerCmp_continuousAt_form
 -- name    : GlobalTheory.KaehlerCmp.continuousAt_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:35:10.222906+00:00
 -- url     : https://prove2.me/theorems/48e48985-bacb-5d8f-9385-fb415d66752e

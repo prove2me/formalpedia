@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_79.Thm_GlobalTheory_ShFam_OddPrimesWithRootsOfUnity_gram_posDef
 -- name    : GlobalTheory.ShFam.OddPrimesWithRootsOfUnity.gram_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:50:25.503387+00:00
 -- url     : https://prove2.me/theorems/a379973b-38b0-541e-a68d-5ee74edb2c12

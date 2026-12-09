@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_67.Thm_GlobalTheory_AdTh_PhaseMapCore_io_eq_phase_smul_core_nc
 -- name    : GlobalTheory.AdTh.PhaseMapCore.io_eq_phase_smul_core_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:28:52.394401+00:00
 -- url     : https://prove2.me/theorems/95673b63-0eec-5e97-864a-09a55b4f3729

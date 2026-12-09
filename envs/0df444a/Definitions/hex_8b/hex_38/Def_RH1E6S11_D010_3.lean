@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_38.Def_RH1E6S11_D010_3
 -- name    : RH1E6S11_D010_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T03:29:41.892691+00:00
 -- url     : https://prove2.me/theorems/8b38d69a-e4d6-4286-8135-40ebeb0ebcb3
 -- title:

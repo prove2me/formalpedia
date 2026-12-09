@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_cc.Def_RH1E5_Data032
 -- name    : RH1E5_Data032
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T20:59:24.495234+00:00
 -- url     : https://prove2.me/theorems/92ccc9dc-40d2-48d1-9917-57c392a0830c
 -- title:

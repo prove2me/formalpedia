@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_d1.Thm_RH1E6S12_part_079_3
 -- name    : RH1E6S12.part_079_3
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T17:08:07.611611+00:00
 -- url     : https://prove2.me/theorems/ccd11041-eb0b-42ad-89b1-c421d0751cbc
 -- title:

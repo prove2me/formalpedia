@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_6e.Thm_GlobalTheory_T_exists_testFunction_reproducing_laplacianPoly_solutions
 -- name    : GlobalTheory.T.exists_testFunction_reproducing_laplacianPoly_solutions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:44:47.645711+00:00
 -- url     : https://prove2.me/theorems/2f6e34aa-897d-5deb-b982-361e96ef3f19

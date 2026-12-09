@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_be.Def_RH1E6S09_D065_1
 -- name    : RH1E6S09_D065_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T13:47:09.90969+00:00
 -- url     : https://prove2.me/theorems/44be0fe7-c0f0-4dbd-86dd-a9739cdbaff8
 -- title:

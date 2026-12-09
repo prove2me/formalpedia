@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_da.Thm_GlobalTheory_ShFam_BdArc_Leave_x_eq_of_samePos
 -- name    : GlobalTheory.ShFam.BdArc.Leave.x_eq_of_samePos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:41:11.376108+00:00
 -- url     : https://prove2.me/theorems/c4dab204-7c98-5317-8634-85bb100e0f71

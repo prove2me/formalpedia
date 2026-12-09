@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_7d.Thm_Formalism_L2_Col_mhl_intAt_mul_int
 -- name    : Formalism.L2.Col.mhl_intAt_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:06:18.030484+00:00
 -- url     : https://prove2.me/theorems/af7d81c3-a17c-59cb-a9eb-5554b7f58d45

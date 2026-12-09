@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_a8.Def_PrimorialCertData_67
 -- name    : PrimorialCertData_67
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:20:30.732262+00:00
 -- url     : https://prove2.me/theorems/6ba8f457-5b03-4ab1-963b-1f01bc98a902
 -- title:

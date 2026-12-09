@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_b1.Thm_ManyPts_count_p7_g1
 -- name    : ManyPts.count_p7_g1
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-12-06T02:45:04.333601+00:00
 -- url     : https://prove2.me/theorems/8ab17656-fa0d-5a09-a478-498b3a530d84
 -- title:

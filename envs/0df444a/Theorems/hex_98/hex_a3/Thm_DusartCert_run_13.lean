@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_a3.Thm_DusartCert_run_13
 -- name    : DusartCert.run_13
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:38:06.119365+00:00
 -- url     : https://prove2.me/theorems/98a3dedd-a1e7-47c2-addb-faed69052332
 -- title:

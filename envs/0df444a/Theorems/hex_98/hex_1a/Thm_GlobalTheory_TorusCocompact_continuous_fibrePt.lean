@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_1a.Thm_GlobalTheory_TorusCocompact_continuous_fibrePt
 -- name    : GlobalTheory.TorusCocompact.continuous_fibrePt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:40:07.443575+00:00
 -- url     : https://prove2.me/theorems/981a695c-a9de-5bb3-a804-30eea6b58030

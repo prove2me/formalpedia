@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_de.Thm_GlobalTheory_T_basis_local_ring_reduction
 -- name    : GlobalTheory.T.basis_local_ring_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:35:26.364029+00:00
 -- url     : https://prove2.me/theorems/a5de6e0f-7464-5805-a3cc-a3a6abb872c1

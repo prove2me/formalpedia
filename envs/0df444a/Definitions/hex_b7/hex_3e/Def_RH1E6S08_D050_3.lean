@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_3e.Def_RH1E6S08_D050_3
 -- name    : RH1E6S08_D050_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T06:22:27.314601+00:00
 -- url     : https://prove2.me/theorems/b73e40fe-30db-4f87-9c96-a56e584ae37c
 -- title:

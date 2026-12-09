@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX.pieceOK_of
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T22:42:24.590454+00:00
 -- url     : https://prove2.me/submissions/257d0b90-331f-4aa0-8f49-86b46322dc78
 

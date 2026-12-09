@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ce.Thm_GlobalTheory_ThetaNonzeroF_exists_isThetaFunOF_ne_zero_k
 -- name    : GlobalTheory.ThetaNonzeroF.exists_isThetaFunOF_ne_zero_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:49:54.180483+00:00
 -- url     : https://prove2.me/theorems/cfcea05c-657c-5bf1-988f-34c324c080b0

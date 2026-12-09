@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_94.Thm_KernelRamsey_exact_34
 -- name    : KernelRamsey.exact_34
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:27:45.179002+00:00
 -- url     : https://prove2.me/theorems/d894e2b1-9c3e-4f09-89c5-a16e90928291
 -- title:

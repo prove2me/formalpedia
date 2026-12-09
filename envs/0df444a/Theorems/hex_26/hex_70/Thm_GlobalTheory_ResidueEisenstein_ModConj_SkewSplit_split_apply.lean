@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_70.Thm_GlobalTheory_ResidueEisenstein_ModConj_SkewSplit_split_apply
 -- name    : GlobalTheory.ResidueEisenstein.ModConj.SkewSplit.split_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:33:48.031315+00:00
 -- url     : https://prove2.me/theorems/26705bf4-0224-514f-9055-f378e7fbfbb3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_1e.Def_PrimorialCertData_50
 -- name    : PrimorialCertData_50
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:57.753822+00:00
 -- url     : https://prove2.me/theorems/ae1e9b58-3fbd-4758-ac09-639d0283a707
 -- title:

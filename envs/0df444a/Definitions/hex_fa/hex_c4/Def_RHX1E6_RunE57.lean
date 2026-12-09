@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_c4.Def_RHX1E6_RunE57
 -- name    : RHX1E6_RunE57
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T06:03:11.886045+00:00
 -- url     : https://prove2.me/theorems/fac49359-06b1-41cc-8a10-523e523d3791
 -- title:

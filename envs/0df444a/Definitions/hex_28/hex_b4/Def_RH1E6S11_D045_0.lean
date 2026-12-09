@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_b4.Def_RH1E6S11_D045_0
 -- name    : RH1E6S11_D045_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T05:05:39.970803+00:00
 -- url     : https://prove2.me/theorems/28b4ae8e-3210-4619-8b86-a62108819032
 -- title:

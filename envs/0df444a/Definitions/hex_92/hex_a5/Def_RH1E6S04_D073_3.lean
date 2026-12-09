@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_a5.Def_RH1E6S04_D073_3
 -- name    : RH1E6S04_D073_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T11:08:37.525216+00:00
 -- url     : https://prove2.me/theorems/92a5640c-1356-4017-beca-aeddb6840385
 -- title:

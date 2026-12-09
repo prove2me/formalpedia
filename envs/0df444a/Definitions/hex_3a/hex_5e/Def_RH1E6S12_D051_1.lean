@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_5e.Def_RH1E6S12_D051_1
 -- name    : RH1E6S12_D051_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T09:51:10.212031+00:00
 -- url     : https://prove2.me/theorems/3a5ef787-28e6-4de7-8df7-e1a7b1363cdf
 -- title:

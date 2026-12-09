@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b2.Thm_GlobalTheory_T_lineContraction_splitPlace_localModel
 -- name    : GlobalTheory.T.lineContraction_splitPlace_localModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:51:30.36167+00:00
 -- url     : https://prove2.me/theorems/17b22c81-fd8f-5966-aefc-2c8b7e6ad644

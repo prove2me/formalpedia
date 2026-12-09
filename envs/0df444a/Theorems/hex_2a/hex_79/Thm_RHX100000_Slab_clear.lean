@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_79.Thm_RHX100000_Slab_clear
 -- name    : RHX100000.Slab.clear
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T22:52:15.628382+00:00
 -- url     : https://prove2.me/theorems/2a79dcd9-2ca6-4323-8661-1578273f0574
 -- title:

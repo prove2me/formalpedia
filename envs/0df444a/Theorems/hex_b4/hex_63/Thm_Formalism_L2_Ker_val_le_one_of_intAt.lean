@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_63.Thm_Formalism_L2_Ker_val_le_one_of_intAt
 -- name    : Formalism.L2.Ker.val_le_one_of_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:05:53.574002+00:00
 -- url     : https://prove2.me/theorems/b463e650-0676-5393-baef-102b9bea81e4

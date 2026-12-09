@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f9.Thm_GlobalTheory_CompanionTheory_PcFc_continuous_pm
 -- name    : GlobalTheory.CompanionTheory.PcFc.continuous_pm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:37:40.277877+00:00
 -- url     : https://prove2.me/theorems/b0f90718-ad98-5199-879b-d84f955a3f78

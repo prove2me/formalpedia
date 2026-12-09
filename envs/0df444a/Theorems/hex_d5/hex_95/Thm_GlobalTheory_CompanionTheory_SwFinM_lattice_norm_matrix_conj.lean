@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_95.Thm_GlobalTheory_CompanionTheory_SwFinM_lattice_norm_matrix_conj
 -- name    : GlobalTheory.CompanionTheory.SwFinM.lattice_norm_matrix_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:01:35.889565+00:00
 -- url     : https://prove2.me/theorems/d595f296-e843-5aab-9f49-c107daf8a169

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_bb.Def_RHX1E6_RunE49
 -- name    : RHX1E6_RunE49
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T05:10:08.15267+00:00
 -- url     : https://prove2.me/theorems/20bb34ad-7ca2-483e-a1ce-7845dd1cf734
 -- title:

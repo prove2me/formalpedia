@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f2.Thm_GlobalTheory_CuspFrom_FlowMaj_maj_nonneg
 -- name    : GlobalTheory.CuspFrom.FlowMaj.maj_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:38:49.569883+00:00
 -- url     : https://prove2.me/theorems/59f2056c-3106-5d05-8a34-c499c5d19831

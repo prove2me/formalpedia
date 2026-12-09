@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_2c.Thm_GlobalTheory_GoodMetric_RepBundle_ev_conjTranspose
 -- name    : GlobalTheory.GoodMetric.RepBundle.ev_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:09:43.427136+00:00
 -- url     : https://prove2.me/theorems/862c9b55-57a2-5aaf-880d-9a468826699f

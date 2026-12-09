@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_18.Thm_GlobalTheory_SplitVacFixRight_split_vdbl_eigen
 -- name    : GlobalTheory.SplitVacFixRight.split_vdbl_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:40:53.881544+00:00
 -- url     : https://prove2.me/theorems/b518f99c-0a19-53bf-ac74-6388c69cfa23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d4.Thm_GlobalTheory_T_exists_disjoint_unipotentCells_cover_compact_mirabolic
 -- name    : GlobalTheory.T.exists_disjoint_unipotentCells_cover_compact_mirabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:25:58.388708+00:00
 -- url     : https://prove2.me/theorems/d1d4a8d5-bafd-52f0-871c-113bfd506cda

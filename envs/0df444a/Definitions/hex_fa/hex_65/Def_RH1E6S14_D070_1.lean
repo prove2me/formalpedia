@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_65.Def_RH1E6S14_D070_1
 -- name    : RH1E6S14_D070_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T06:26:43.470732+00:00
 -- url     : https://prove2.me/theorems/fa65544e-37fd-4032-8e86-b93939cf6fb1
 -- title:

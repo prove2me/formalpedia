@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_de.Thm_GlobalTheory_T_trivialAtPlace_comm_seeSawCombination_keeps_vacuum
 -- name    : GlobalTheory.T.trivialAtPlace_comm_seeSawCombination_keeps_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:28:15.521715+00:00
 -- url     : https://prove2.me/theorems/bede1273-a08b-5766-819b-386337e00e3a

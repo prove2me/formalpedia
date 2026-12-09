@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_6d.Thm_PrimorialCert_block_70
 -- name    : PrimorialCert.block_70
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:25:27.129863+00:00
 -- url     : https://prove2.me/theorems/0e6dbc10-52c1-45e3-92fd-a9ee884b2a35
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_68.Thm_GlobalTheory_CompanionTheory_ThTw_Pp_neg_left
 -- name    : GlobalTheory.CompanionTheory.ThTw.Pp_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:10:16.479208+00:00
 -- url     : https://prove2.me/theorems/0e682de0-b075-50d4-9ad3-8e252e25f5e7

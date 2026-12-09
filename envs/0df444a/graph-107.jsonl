@@ -22156,7 +22156,7 @@
 {"parent": "P2M_GlobalTheory_GO_ChRoot_mem_stdAt__6cb3064148a4", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IntAtNatCast", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.adelicVacuum_reads_multiple_classicalVacuum", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_MarkAd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.adelicVacuum_reads_multiple_classicalVacuum", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_PerCEmb", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.adelicVacuum_reads_multiple_classicalVacuum", "child": "Formalism.L2.Host.Frame.sqrtMinusD", "via": ["statement"]}
+{"parent": "GlobalTheory.T.adelicVacuum_reads_multiple_classicalVacuum", "child": "Formalism.L2.Host.Frame.sqrtMinusD", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.adelicVacuum_reads_multiple_classicalVacuum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicVacuumReadsMultipleClassicalVacuumStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.adelicVacuum_reads_multiple_classicalVacuum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicVacuumReadsMultipleClassicalVacuum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TypeSum.hs_inv", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_CompactHaarRightInvariantInst", "via": ["solution", "statement"]}

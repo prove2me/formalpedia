@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_5b.Thm_RH1E6S03_part_056_0
 -- name    : RH1E6S03.part_056_0
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T07:17:37.572022+00:00
 -- url     : https://prove2.me/theorems/6e5b6918-674b-461d-9b61-2d3e7f6543f4
 -- title:

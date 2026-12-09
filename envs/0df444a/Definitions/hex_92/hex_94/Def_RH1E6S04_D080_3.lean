@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_94.Def_RH1E6S04_D080_3
 -- name    : RH1E6S04_D080_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T11:53:30.576237+00:00
 -- url     : https://prove2.me/theorems/9294df85-ec0d-4bdd-b13a-e3e2f95eae6e
 -- title:

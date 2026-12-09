@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_40.Def_RH1E6S12_D030_1
 -- name    : RH1E6S12_D030_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T08:49:35.457676+00:00
 -- url     : https://prove2.me/theorems/fd4085fa-2fb2-45b6-8e6a-c8d764399218
 -- title:

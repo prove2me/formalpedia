@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_88.Def_RH1E6S05_D084_2
 -- name    : RH1E6S05_D084_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T17:05:40.241194+00:00
 -- url     : https://prove2.me/theorems/ef88ab4b-7d66-41a8-beae-9da63833b470
 -- title:

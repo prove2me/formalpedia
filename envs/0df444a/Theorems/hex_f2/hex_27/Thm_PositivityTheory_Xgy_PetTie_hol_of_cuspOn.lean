@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_27.Thm_PositivityTheory_Xgy_PetTie_hol_of_cuspOn
 -- name    : PositivityTheory.Xgy.PetTie.hol_of_cuspOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:45:50.019388+00:00
 -- url     : https://prove2.me/theorems/f2278475-16c2-5e18-8981-00b831ee5f2f

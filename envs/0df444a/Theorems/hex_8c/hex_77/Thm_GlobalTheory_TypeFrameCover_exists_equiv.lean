@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_77.Thm_GlobalTheory_TypeFrameCover_exists_equiv
 -- name    : GlobalTheory.TypeFrameCover.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:16:00.286345+00:00
 -- url     : https://prove2.me/theorems/8c7733fd-3141-5436-882b-ca847c6c1738

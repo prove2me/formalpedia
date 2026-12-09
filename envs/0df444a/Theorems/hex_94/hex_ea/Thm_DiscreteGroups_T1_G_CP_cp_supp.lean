@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ea.Thm_DiscreteGroups_T1_G_CP_cp_supp
 -- name    : DiscreteGroups.T1.G.CP.cp_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:15:49.484624+00:00
 -- url     : https://prove2.me/theorems/94ea65ae-8890-52df-9928-db032b3d5901

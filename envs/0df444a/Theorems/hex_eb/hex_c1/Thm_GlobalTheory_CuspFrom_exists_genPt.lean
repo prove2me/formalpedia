@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c1.Thm_GlobalTheory_CuspFrom_exists_genPt
 -- name    : GlobalTheory.CuspFrom.exists_genPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:11:40.644467+00:00
 -- url     : https://prove2.me/theorems/ebc1385b-c5ac-52bf-8f1d-b7eaea1e51e4

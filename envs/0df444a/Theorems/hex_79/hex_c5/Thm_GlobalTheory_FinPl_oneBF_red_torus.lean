@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c5.Thm_GlobalTheory_FinPl_oneBF_red_torus
 -- name    : GlobalTheory.FinPl.oneBF_red_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:40:13.03027+00:00
 -- url     : https://prove2.me/theorems/79c59b91-8a1e-546c-92a0-d70e9110c4a8

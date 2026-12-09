@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_8b.Thm_GlobalTheory_DatumFourier_vec_eq_sum_roots_ofFive
 -- name    : GlobalTheory.DatumFourier.vec_eq_sum_roots_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:37:09.395921+00:00
 -- url     : https://prove2.me/theorems/038b8930-d58a-56dc-8445-e237bb98cca1

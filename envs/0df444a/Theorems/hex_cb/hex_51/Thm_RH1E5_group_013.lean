@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_51.Thm_RH1E5_group_013
 -- name    : RH1E5.group_013
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T20:14:12.734478+00:00
 -- url     : https://prove2.me/theorems/cb5112c2-cd6e-4833-a749-a6271e80009e
 -- title:

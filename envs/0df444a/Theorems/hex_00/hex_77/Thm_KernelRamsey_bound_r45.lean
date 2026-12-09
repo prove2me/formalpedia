@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_77.Thm_KernelRamsey_bound_r45
 -- name    : KernelRamsey.bound_r45
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:43:02.533511+00:00
 -- url     : https://prove2.me/theorems/00771df3-51ea-45db-8c54-e7d399c92864
 -- title:

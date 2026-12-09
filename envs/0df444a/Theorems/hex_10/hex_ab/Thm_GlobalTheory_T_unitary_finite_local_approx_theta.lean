@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ab.Thm_GlobalTheory_T_unitary_finite_local_approx_theta
 -- name    : GlobalTheory.T.unitary_finite_local_approx_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:16:35.789483+00:00
 -- url     : https://prove2.me/theorems/10abea25-b05f-598a-9b9f-cf0a4c0ed14e

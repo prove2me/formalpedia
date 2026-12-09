@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_61.Thm_RH1E6S12_part_019_3
 -- name    : RH1E6S12.part_019_3
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T08:20:41.210805+00:00
 -- url     : https://prove2.me/theorems/cb61edac-c377-4ca4-a022-0575ef918775
 -- title:

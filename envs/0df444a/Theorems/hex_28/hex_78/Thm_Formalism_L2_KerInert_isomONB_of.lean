@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_78.Thm_Formalism_L2_KerInert_isomONB_of
 -- name    : Formalism.L2.KerInert.isomONB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:07:10.81258+00:00
 -- url     : https://prove2.me/theorems/287850c6-4df1-53ad-a9f5-a38eb03252a3

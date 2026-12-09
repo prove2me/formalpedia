@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_85.Def_RH1E6S17_D032_0
 -- name    : RH1E6S17_D032_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T21:16:12.353264+00:00
 -- url     : https://prove2.me/theorems/fd85f57d-7c26-4962-8c30-2983ba26b3a3
 -- title:

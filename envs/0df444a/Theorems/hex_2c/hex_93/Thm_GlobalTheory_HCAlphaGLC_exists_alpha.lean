@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_93.Thm_GlobalTheory_HCAlphaGLC_exists_alpha
 -- name    : GlobalTheory.HCAlphaGLC.exists_alpha
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:45:32.190186+00:00
 -- url     : https://prove2.me/theorems/2c9399e8-e629-5b48-b511-4f6e7c47971e

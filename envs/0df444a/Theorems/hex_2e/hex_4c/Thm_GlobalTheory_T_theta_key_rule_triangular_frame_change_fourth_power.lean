@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_4c.Thm_GlobalTheory_T_theta_key_rule_triangular_frame_change_fourth_power
 -- name    : GlobalTheory.T.theta_key_rule_triangular_frame_change_fourth_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:11:37.88383+00:00
 -- url     : https://prove2.me/theorems/2e4c8cae-0409-5a99-8d64-9ece3bb8d23d

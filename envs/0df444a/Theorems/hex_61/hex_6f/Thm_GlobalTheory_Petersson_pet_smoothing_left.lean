@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_6f.Thm_GlobalTheory_Petersson_pet_smoothing_left
 -- name    : GlobalTheory.Petersson.pet_smoothing_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:45:54.188897+00:00
 -- url     : https://prove2.me/theorems/616fe231-e687-57e6-8a42-5250c604aef2

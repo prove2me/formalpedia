@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_3c.Thm_GlobalTheory_Fam_FamInhab_rowOf_is
 -- name    : GlobalTheory.Fam.FamInhab.rowOf_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:15:14.373388+00:00
 -- url     : https://prove2.me/theorems/323c57ea-b2d3-5055-84ff-bff131155b61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_17.Thm_Formalism_L2_Col_twZr_eN_mem
 -- name    : Formalism.L2.Col.twZr_eN_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:07:43.235046+00:00
 -- url     : https://prove2.me/theorems/0f17faca-c744-5a19-889b-7d46a9392119

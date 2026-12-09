@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_f2.Thm_Formalism_L2_Ker_dn_unique
 -- name    : Formalism.L2.Ker.dn_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:06:09.274478+00:00
 -- url     : https://prove2.me/theorems/85f2b2c1-cab2-59ce-98ea-bcfa4cb00c5f

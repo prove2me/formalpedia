@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_36.Def_RH1E6S02_D003_0
 -- name    : RH1E6S02_D003_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T02:11:15.386177+00:00
 -- url     : https://prove2.me/theorems/db3666a5-2935-440d-bd08-6933d8eead29
 -- title:

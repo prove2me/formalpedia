@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_40.Def_RH1E6S11_D041_3
 -- name    : RH1E6S11_D041_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T04:57:22.216685+00:00
 -- url     : https://prove2.me/theorems/3840ca88-0379-4c17-b6b4-fe5f9aee1738
 -- title:

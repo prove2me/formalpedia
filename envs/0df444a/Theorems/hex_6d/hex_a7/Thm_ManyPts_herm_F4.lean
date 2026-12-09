@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_a7.Thm_ManyPts_herm_F4
 -- name    : ManyPts.herm_F4
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-12-06T02:45:05.514485+00:00
 -- url     : https://prove2.me/theorems/6da707b1-a425-5644-be0c-6cf30868f329
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_64.Thm_HlawkaSchatten_DiagonalCutoff32_slab_envelopes32
 -- name    : HlawkaSchatten.DiagonalCutoff32.slab_envelopes32
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:20:29.290819+00:00
 -- url     : https://prove2.me/theorems/8364383b-c02d-413b-9dc5-d480d89e347e
 -- title:

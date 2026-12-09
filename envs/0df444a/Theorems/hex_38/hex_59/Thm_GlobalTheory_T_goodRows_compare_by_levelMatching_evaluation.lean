@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_59.Thm_GlobalTheory_T_goodRows_compare_by_levelMatching_evaluation
 -- name    : GlobalTheory.T.goodRows_compare_by_levelMatching_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:47:32.048559+00:00
 -- url     : https://prove2.me/theorems/38599fc5-b32f-5c2e-89a7-ab5a50ecb0a3

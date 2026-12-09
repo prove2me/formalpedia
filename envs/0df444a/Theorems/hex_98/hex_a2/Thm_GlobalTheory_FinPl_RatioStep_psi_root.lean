@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a2.Thm_GlobalTheory_FinPl_RatioStep_psi_root
 -- name    : GlobalTheory.FinPl.RatioStep.psi_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:02:02.71506+00:00
 -- url     : https://prove2.me/theorems/98a288dd-24e7-5f28-b402-35a6ebcd3427

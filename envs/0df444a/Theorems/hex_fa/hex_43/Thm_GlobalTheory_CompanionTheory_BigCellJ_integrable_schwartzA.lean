@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_43.Thm_GlobalTheory_CompanionTheory_BigCellJ_integrable_schwartzA
 -- name    : GlobalTheory.CompanionTheory.BigCellJ.integrable_schwartzA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:46:36.417698+00:00
 -- url     : https://prove2.me/theorems/fa4317c6-de36-559e-9030-abd98e5c9144

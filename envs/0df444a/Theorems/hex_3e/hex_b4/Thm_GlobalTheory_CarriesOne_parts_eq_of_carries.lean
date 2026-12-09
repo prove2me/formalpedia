@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b4.Thm_GlobalTheory_CarriesOne_parts_eq_of_carries
 -- name    : GlobalTheory.CarriesOne.parts_eq_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:52:37.515789+00:00
 -- url     : https://prove2.me/theorems/3eb40c05-e1ca-5e84-8262-2e0298dff508

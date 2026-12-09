@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_63.Thm_Formalism_L2_KerInert_IntegralUnitSubstitution_core
 -- name    : Formalism.L2.KerInert.IntegralUnitSubstitution.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:11:18.711476+00:00
 -- url     : https://prove2.me/theorems/7f632587-2aa1-5378-a3f0-c0a72efbec72

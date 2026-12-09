@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a4.Thm_GlobalTheory_LinBarAt_exists_isLinBar_at
 -- name    : GlobalTheory.LinBarAt.exists_isLinBar_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:05:23.209737+00:00
 -- url     : https://prove2.me/theorems/26a401d0-0e2e-5494-92a2-c2080e5679ac

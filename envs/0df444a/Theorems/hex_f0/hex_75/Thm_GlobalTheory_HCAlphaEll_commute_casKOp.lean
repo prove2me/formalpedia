@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_75.Thm_GlobalTheory_HCAlphaEll_commute_casKOp
 -- name    : GlobalTheory.HCAlphaEll.commute_casKOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:30:14.732402+00:00
 -- url     : https://prove2.me/theorems/f0753057-ce2a-5be3-8dbd-ac633bf6aae2

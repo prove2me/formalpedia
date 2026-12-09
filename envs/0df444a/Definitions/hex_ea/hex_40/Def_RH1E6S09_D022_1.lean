@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_40.Def_RH1E6S09_D022_1
 -- name    : RH1E6S09_D022_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T09:09:38.772343+00:00
 -- url     : https://prove2.me/theorems/ea4072a7-4e63-4c8b-9f12-99e8f9e3fec6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_71.Thm_Formalism_MainNotions_ColumnSystems_Pf_tgTop_bij
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.tgTop_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:13:52.183184+00:00
 -- url     : https://prove2.me/theorems/3f71e7c0-1a50-56b4-a569-4c8c220a0008

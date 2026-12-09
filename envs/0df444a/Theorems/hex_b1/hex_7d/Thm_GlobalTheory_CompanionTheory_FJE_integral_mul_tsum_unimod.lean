@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_7d.Thm_GlobalTheory_CompanionTheory_FJE_integral_mul_tsum_unimod
 -- name    : GlobalTheory.CompanionTheory.FJE.integral_mul_tsum_unimod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:31:24.507391+00:00
 -- url     : https://prove2.me/theorems/b17d7d2d-9d29-5c49-ae35-ff0a171b648e

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_55.Thm_RH1E6S05_group_045
 -- name    : RH1E6S05.group_045
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T14:12:36.739476+00:00
 -- url     : https://prove2.me/theorems/fb55c541-950a-45f1-a79c-348a015b9575
 -- title:

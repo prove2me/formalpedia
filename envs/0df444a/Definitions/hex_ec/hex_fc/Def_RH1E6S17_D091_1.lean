@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_fc.Def_RH1E6S17_D091_1
 -- name    : RH1E6S17_D091_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:35:04.274875+00:00
 -- url     : https://prove2.me/theorems/ecfc0cce-bbc3-4d05-a8b4-772372ea61fb
 -- title:

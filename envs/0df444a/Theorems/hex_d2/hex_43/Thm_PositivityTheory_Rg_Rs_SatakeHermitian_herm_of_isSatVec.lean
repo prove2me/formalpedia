@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_43.Thm_PositivityTheory_Rg_Rs_SatakeHermitian_herm_of_isSatVec
 -- name    : PositivityTheory.Rg.Rs.SatakeHermitian.herm_of_isSatVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:45:48.959259+00:00
 -- url     : https://prove2.me/theorems/d243ec15-f915-57ca-a6bb-3bc38e19fdf7

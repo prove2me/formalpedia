@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_ee.Def_RHX1E6_RunE47
 -- name    : RHX1E6_RunE47
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T05:10:18.133916+00:00
 -- url     : https://prove2.me/theorems/feeed30c-a9f4-415e-a64a-5a4333d34e5a
 -- title:

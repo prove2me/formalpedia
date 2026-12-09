@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_1c.Def_RH1E6S09_D066_0
 -- name    : RH1E6S09_D066_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T13:53:29.109286+00:00
 -- url     : https://prove2.me/theorems/4a1cecaf-bed0-4563-8e8d-350f7331a5aa
 -- title:

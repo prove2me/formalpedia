@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for QRHLittlewood.littlewood_lower_explicit
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T18:06:42.485384+00:00
 -- url     : https://prove2.me/submissions/d4caf3d0-5896-4678-86c3-65b362937d32
 

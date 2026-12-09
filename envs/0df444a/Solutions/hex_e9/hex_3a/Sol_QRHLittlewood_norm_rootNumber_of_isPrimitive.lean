@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for QRHLittlewood.norm_rootNumber_of_isPrimitive
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T15:46:05.782147+00:00
 -- url     : https://prove2.me/submissions/f55c2fdb-e76d-49ec-9c34-ccaa64814343
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_2d.Thm_GlobalTheory_CuspStep_stepBound
 -- name    : GlobalTheory.CuspStep.stepBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:39:56.914056+00:00
 -- url     : https://prove2.me/theorems/232dca1d-d6f6-5079-90ee-08411559bf28

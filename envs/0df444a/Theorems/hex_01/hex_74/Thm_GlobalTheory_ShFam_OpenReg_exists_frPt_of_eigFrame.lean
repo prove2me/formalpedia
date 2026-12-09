@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_74.Thm_GlobalTheory_ShFam_OpenReg_exists_frPt_of_eigFrame
 -- name    : GlobalTheory.ShFam.OpenReg.exists_frPt_of_eigFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:49:37.238433+00:00
 -- url     : https://prove2.me/theorems/01747c7b-6dc6-529f-8f03-7c126acd6063

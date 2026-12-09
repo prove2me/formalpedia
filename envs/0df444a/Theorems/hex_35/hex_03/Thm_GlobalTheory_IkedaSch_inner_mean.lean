@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_03.Thm_GlobalTheory_IkedaSch_inner_mean
 -- name    : GlobalTheory.IkedaSch.inner_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:20:21.598216+00:00
 -- url     : https://prove2.me/theorems/3503d0f3-3493-525f-8ebf-5ac7874bf40e

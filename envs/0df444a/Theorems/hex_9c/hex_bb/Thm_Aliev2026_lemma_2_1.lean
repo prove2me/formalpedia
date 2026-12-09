@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_bb.Thm_Aliev2026_lemma_2_1
 -- name    : Aliev2026.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T08:07:05.702255+00:00
 -- url     : https://prove2.me/theorems/9cbb37fa-9280-531d-88d7-cb7bff68a9e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_88.Thm_GlobalTheory_GoodMetric_SmoothMetric_exists_partition
 -- name    : GlobalTheory.GoodMetric.SmoothMetric.exists_partition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:39:15.981263+00:00
 -- url     : https://prove2.me/theorems/1a8851d4-dfc5-52f3-b780-46b51f487eca

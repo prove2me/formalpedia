@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_71.Thm_GlobalTheory_ShFam_Spread_tri_of_bc
 -- name    : GlobalTheory.ShFam.Spread.tri_of_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:35:01.968318+00:00
 -- url     : https://prove2.me/theorems/a2717def-579e-50d3-8429-aea016311630

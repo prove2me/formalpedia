@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_89.Thm_GlobalTheory_T_stoneVonNeumann_schwartzBruhat_anyCharacter
 -- name    : GlobalTheory.T.stoneVonNeumann_schwartzBruhat_anyCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:52:13.287089+00:00
 -- url     : https://prove2.me/theorems/4a898d3a-bdb6-54b0-89e3-334dc77d12b4

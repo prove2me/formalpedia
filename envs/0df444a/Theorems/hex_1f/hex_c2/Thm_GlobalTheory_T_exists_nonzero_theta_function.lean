@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c2.Thm_GlobalTheory_T_exists_nonzero_theta_function
 -- name    : GlobalTheory.T.exists_nonzero_theta_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:32:25.76185+00:00
 -- url     : https://prove2.me/theorems/1fc20f1b-bc35-5bf1-afe3-bbf7f0563628

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_38.Thm_Formalism_L2_Col_mhl_inv_mul_mem
 -- name    : Formalism.L2.Col.mhl_inv_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:20:15.92187+00:00
 -- url     : https://prove2.me/theorems/d838d765-5957-532d-8ef4-8a7a6fbc08ba

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_ad.Thm_RHX100000_Edge_hAH
 -- name    : RHX100000.Edge.hAH
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T22:48:58.590199+00:00
 -- url     : https://prove2.me/theorems/11adacf8-963a-49ff-9205-e124417140cc
 -- title:

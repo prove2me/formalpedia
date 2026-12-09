@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_92.Thm_GlobalTheory_SrcHalfOne_piW_plcC
 -- name    : GlobalTheory.SrcHalfOne.piW_plcC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:28:51.814653+00:00
 -- url     : https://prove2.me/theorems/4f92077c-fb1a-5123-a535-98d2a455d077

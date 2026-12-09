@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_a0.Thm_KernelRamsey_ram_33
 -- name    : KernelRamsey.ram_33
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:43:06.389534+00:00
 -- url     : https://prove2.me/theorems/44a014a7-a85f-4ace-9e5f-244a18ce2a59
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_57.Thm_KernelRamsey_noClique_sound
 -- name    : KernelRamsey.noClique_sound
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:42:54.55847+00:00
 -- url     : https://prove2.me/theorems/8b57b433-3c97-4138-8280-a74210685099
 -- title:

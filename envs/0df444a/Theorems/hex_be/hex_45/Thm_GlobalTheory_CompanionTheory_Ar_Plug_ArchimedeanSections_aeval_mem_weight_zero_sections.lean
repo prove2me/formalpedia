@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_45.Thm_GlobalTheory_CompanionTheory_Ar_Plug_ArchimedeanSections_aeval_mem_weight_zero_sections
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.aeval_mem_weight_zero_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:35:00.694712+00:00
 -- url     : https://prove2.me/theorems/be454981-7b03-502f-8cc7-8fcbe4e1bbca

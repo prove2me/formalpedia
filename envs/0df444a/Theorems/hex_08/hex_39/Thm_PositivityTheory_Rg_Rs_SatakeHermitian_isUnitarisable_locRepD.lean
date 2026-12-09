@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_39.Thm_PositivityTheory_Rg_Rs_SatakeHermitian_isUnitarisable_locRepD
 -- name    : PositivityTheory.Rg.Rs.SatakeHermitian.isUnitarisable_locRepD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:06:18.69134+00:00
 -- url     : https://prove2.me/theorems/0839f17b-fa97-58aa-a3bd-82cd0579aca7

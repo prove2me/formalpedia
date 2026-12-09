@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_a7.Def_RH1E6S14_D040_0
 -- name    : RH1E6S14_D040_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T04:47:23.486215+00:00
 -- url     : https://prove2.me/theorems/21a7b632-a992-475b-8e70-7633f34849af
 -- title:

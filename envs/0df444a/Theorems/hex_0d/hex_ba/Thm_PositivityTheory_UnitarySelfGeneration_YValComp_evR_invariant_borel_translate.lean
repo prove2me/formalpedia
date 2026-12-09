@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ba.Thm_PositivityTheory_UnitarySelfGeneration_YValComp_evR_invariant_borel_translate
 -- name    : PositivityTheory.UnitarySelfGeneration.YValComp.evR_invariant_borel_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:45:26.548688+00:00
 -- url     : https://prove2.me/theorems/0dba10ba-0a33-5f09-9bb8-cfae535d42b3

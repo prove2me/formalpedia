@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3c.Thm_GlobalTheory_CompanionTheory_ClozelLie_sum_Eop_diag
 -- name    : GlobalTheory.CompanionTheory.ClozelLie.sum_Eop_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:34:13.037697+00:00
 -- url     : https://prove2.me/theorems/273c1f14-f59f-503d-bc9b-ac163498dbc8

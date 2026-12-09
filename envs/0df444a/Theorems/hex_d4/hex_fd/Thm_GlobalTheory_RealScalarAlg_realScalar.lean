@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_fd.Thm_GlobalTheory_RealScalarAlg_realScalar
 -- name    : GlobalTheory.RealScalarAlg.realScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:27:36.934541+00:00
 -- url     : https://prove2.me/theorems/d4fd8ddb-dac0-5827-985d-7a0d9b0d7cf8

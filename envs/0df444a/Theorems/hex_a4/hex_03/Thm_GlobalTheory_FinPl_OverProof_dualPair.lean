@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_03.Thm_GlobalTheory_FinPl_OverProof_dualPair
 -- name    : GlobalTheory.FinPl.OverProof.dualPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:11:49.214278+00:00
 -- url     : https://prove2.me/theorems/a40307c0-70ce-5740-a225-2a6a05666b0f

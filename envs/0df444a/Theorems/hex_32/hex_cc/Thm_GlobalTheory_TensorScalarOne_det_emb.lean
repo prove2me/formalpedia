@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_cc.Thm_GlobalTheory_TensorScalarOne_det_emb
 -- name    : GlobalTheory.TensorScalarOne.det_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:42:13.544943+00:00
 -- url     : https://prove2.me/theorems/32cccbf1-65c7-5ac6-8d2b-b912bc39a0fb

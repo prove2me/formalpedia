@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_35.Def_RH1E6S14_D074_3
 -- name    : RH1E6S14_D074_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T06:38:49.442136+00:00
 -- url     : https://prove2.me/theorems/fd3521d0-1e72-4df1-8464-e80426106618
 -- title:

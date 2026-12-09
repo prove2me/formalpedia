@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_43.Def_RH1E6S13_D015_3
 -- name    : RH1E6S13_D015_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T19:37:02.257322+00:00
 -- url     : https://prove2.me/theorems/33436989-608f-45e0-b9d0-feed9f15b961
 -- title:

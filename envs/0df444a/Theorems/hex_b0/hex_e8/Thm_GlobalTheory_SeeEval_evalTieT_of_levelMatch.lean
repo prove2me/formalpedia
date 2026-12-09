@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e8.Thm_GlobalTheory_SeeEval_evalTieT_of_levelMatch
 -- name    : GlobalTheory.SeeEval.evalTieT_of_levelMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:08:28.473229+00:00
 -- url     : https://prove2.me/theorems/b0e81f5b-4a74-519d-b227-e349728f1bd1

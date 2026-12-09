@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ff.Thm_GlobalTheory_CompanionTheory_PairDom_isFundamentalDomain_range_prodMap
 -- name    : GlobalTheory.CompanionTheory.PairDom.isFundamentalDomain_range_prodMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:06:01.717922+00:00
 -- url     : https://prove2.me/theorems/9effa16f-0957-579c-9d54-66f4ca410149

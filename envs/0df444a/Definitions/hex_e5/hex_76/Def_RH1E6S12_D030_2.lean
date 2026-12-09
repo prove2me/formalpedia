@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_76.Def_RH1E6S12_D030_2
 -- name    : RH1E6S12_D030_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T08:52:34.434203+00:00
 -- url     : https://prove2.me/theorems/e57674ca-abad-4313-adf0-e0a923abcb24
 -- title:

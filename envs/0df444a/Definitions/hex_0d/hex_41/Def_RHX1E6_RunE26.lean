@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_41.Def_RHX1E6_RunE26
 -- name    : RHX1E6_RunE26
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T02:54:50.596617+00:00
 -- url     : https://prove2.me/theorems/0d418f5e-d9cc-4603-943d-ec8ac11100f0
 -- title:

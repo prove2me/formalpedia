@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b2.Thm_GlobalTheory_CurveDictionary_ePhi1_scale
 -- name    : GlobalTheory.CurveDictionary.ePhi1_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:19:10.251785+00:00
 -- url     : https://prove2.me/theorems/fbb21d16-740b-5ba2-aaf0-2a89ac9ff461

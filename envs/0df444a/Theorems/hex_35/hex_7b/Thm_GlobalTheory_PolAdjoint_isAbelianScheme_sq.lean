@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_7b.Thm_GlobalTheory_PolAdjoint_isAbelianScheme_sq
 -- name    : GlobalTheory.PolAdjoint.isAbelianScheme_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:37:10.576918+00:00
 -- url     : https://prove2.me/theorems/357b76e9-6069-56e5-91f3-fa8d5760b26d

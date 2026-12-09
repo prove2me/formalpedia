@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9c.Thm_PositivityTheory_RSHS_LocalComponentGL_generic_unitarisable
 -- name    : PositivityTheory.RSHS.LocalComponentGL.generic_unitarisable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:49:20.202142+00:00
 -- url     : https://prove2.me/theorems/619c26b3-e2de-5763-9abb-87e359e37c6d

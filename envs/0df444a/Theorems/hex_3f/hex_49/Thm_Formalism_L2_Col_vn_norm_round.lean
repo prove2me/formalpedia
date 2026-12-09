@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_49.Thm_Formalism_L2_Col_vn_norm_round
 -- name    : Formalism.L2.Col.vn_norm_round
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:44:25.587795+00:00
 -- url     : https://prove2.me/theorems/3f49b252-554b-53fb-9886-015b1ca87c44

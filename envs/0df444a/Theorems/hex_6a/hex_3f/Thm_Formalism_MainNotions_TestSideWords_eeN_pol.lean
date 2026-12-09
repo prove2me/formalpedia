@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_3f.Thm_Formalism_MainNotions_TestSideWords_eeN_pol
 -- name    : Formalism.MainNotions.TestSideWords.eeN_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:17:38.244451+00:00
 -- url     : https://prove2.me/theorems/6a3f188a-1471-5d17-9b6c-2f904ef2e1d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_8e.Thm_GlobalTheory_T_fourierJacobiGroup_haar_isMulRightInvariant
 -- name    : GlobalTheory.T.fourierJacobiGroup_haar_isMulRightInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:50:31.141001+00:00
 -- url     : https://prove2.me/theorems/9a8e6c0a-f67d-5de7-ac85-02b993792548

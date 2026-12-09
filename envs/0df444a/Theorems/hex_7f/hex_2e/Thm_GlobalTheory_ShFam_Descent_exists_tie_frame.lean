@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_2e.Thm_GlobalTheory_ShFam_Descent_exists_tie_frame
 -- name    : GlobalTheory.ShFam.Descent.exists_tie_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:51:05.231191+00:00
 -- url     : https://prove2.me/theorems/7f2e68d7-90cd-564f-8322-6f89b62f3326

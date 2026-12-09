@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_26.Thm_GlobalTheory_ChernReg_jet_two
 -- name    : GlobalTheory.ChernReg.jet_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:35:24.241678+00:00
 -- url     : https://prove2.me/theorems/9e260fcf-4e71-5dc5-bc0d-2e4ae6579326

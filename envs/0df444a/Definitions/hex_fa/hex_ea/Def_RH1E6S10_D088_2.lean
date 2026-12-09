@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_ea.Def_RH1E6S10_D088_2
 -- name    : RH1E6S10_D088_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T02:53:12.920854+00:00
 -- url     : https://prove2.me/theorems/faea6487-531b-40a2-9457-ffe921ff0e21
 -- title:

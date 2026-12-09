@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_cc.Thm_PositivityTheory_ThKW_NormModulusHeisenberg_nrm_zero
 -- name    : PositivityTheory.ThKW.NormModulusHeisenberg.nrm_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:09:59.531388+00:00
 -- url     : https://prove2.me/theorems/c3cce70f-12c6-594c-a0a9-1db39f20a9b8

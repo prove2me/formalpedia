@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f1.Thm_Formalism_L2_Col_twZr_parL
 -- name    : Formalism.L2.Col.twZr_parL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:06:58.568877+00:00
 -- url     : https://prove2.me/theorems/d1f1e0f6-3b95-5ce1-91d4-28432fb1332e

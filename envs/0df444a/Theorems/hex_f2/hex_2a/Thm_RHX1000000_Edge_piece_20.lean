@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_2a.Thm_RHX1000000_Edge_piece_20
 -- name    : RHX1000000.Edge.piece_20
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T02:41:53.055822+00:00
 -- url     : https://prove2.me/theorems/f22a3372-a055-42f8-9edb-8ce12c360c88
 -- title:

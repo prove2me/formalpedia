@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_92.Thm_RH1E6S15_part_041_2
 -- name    : RH1E6S15.part_041_2
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T10:16:03.858684+00:00
 -- url     : https://prove2.me/theorems/aa92fadf-de40-479a-9587-0d7198418807
 -- title:

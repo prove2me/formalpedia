@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a3.Thm_GlobalTheory_LocalDetChar_exists_unram_unitary_of_abs_eq
 -- name    : GlobalTheory.LocalDetChar.exists_unram_unitary_of_abs_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:40:04.941599+00:00
 -- url     : https://prove2.me/theorems/eea32d9f-b6b9-5ffa-a29a-435a096c880c

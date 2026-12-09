@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_c5.Def_RH1E6S04_D059_2
 -- name    : RH1E6S04_D059_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T10:35:57.155764+00:00
 -- url     : https://prove2.me/theorems/e6c53d71-d245-4dbb-9a24-2c8eefeebe9a
 -- title:

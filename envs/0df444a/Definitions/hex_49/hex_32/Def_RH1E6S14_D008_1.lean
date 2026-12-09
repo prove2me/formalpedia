@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_32.Def_RH1E6S14_D008_1
 -- name    : RH1E6S14_D008_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T02:52:19.976615+00:00
 -- url     : https://prove2.me/theorems/49326cb5-b03f-4bc5-99b8-1281c8728d87
 -- title:

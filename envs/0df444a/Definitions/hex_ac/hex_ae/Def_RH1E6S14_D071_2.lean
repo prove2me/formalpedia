@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_ae.Def_RH1E6S14_D071_2
 -- name    : RH1E6S14_D071_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T06:30:25.159576+00:00
 -- url     : https://prove2.me/theorems/acaeb89c-e181-46d6-9920-318b71a01a45
 -- title:

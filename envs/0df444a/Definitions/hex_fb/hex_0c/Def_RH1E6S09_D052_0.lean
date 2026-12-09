@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_0c.Def_RH1E6S09_D052_0
 -- name    : RH1E6S09_D052_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T10:32:22.742003+00:00
 -- url     : https://prove2.me/theorems/fb0c63c3-298c-463d-beaf-aac5aaa7259e
 -- title:

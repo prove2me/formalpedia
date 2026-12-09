@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_66.Thm_Formalism_MainNotions_TestSideCounting_stmtE_of_OpNS
 -- name    : Formalism.MainNotions.TestSideCounting.stmtE_of_OpNS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:44:53.401377+00:00
 -- url     : https://prove2.me/theorems/d7661053-f166-587b-81f7-ec6aec519753

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f7.Thm_GlobalTheory_CompanionTheory_ClozelLie_lie_oneL_eq_sum_Eop
 -- name    : GlobalTheory.CompanionTheory.ClozelLie.lie_oneL_eq_sum_Eop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:15:00.259728+00:00
 -- url     : https://prove2.me/theorems/61f7895c-0d19-5850-8c49-e4b777af70c4

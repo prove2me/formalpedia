@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_bf.Thm_GlobalTheory_T_coefficient_vanishes_off_level_group_at_bad_prime
 -- name    : GlobalTheory.T.coefficient_vanishes_off_level_group_at_bad_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:15:23.370302+00:00
 -- url     : https://prove2.me/theorems/f1bf2a63-9682-5a9c-ab9b-99a5e76c4924

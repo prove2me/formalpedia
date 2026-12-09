@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_00.Thm_GlobalTheory_Mem_Col2_TopCh_rhoT_eq_iota
 -- name    : GlobalTheory.Mem.Col2.TopCh.rhoT_eq_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:44:27.245476+00:00
 -- url     : https://prove2.me/theorems/dd005184-30e0-563e-8537-bf3a8a05a59d

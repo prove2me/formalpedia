@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9b.Thm_GlobalTheory_GenBasis_eq_of_lin
 -- name    : GlobalTheory.GenBasis.eq_of_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:42:09.920034+00:00
 -- url     : https://prove2.me/theorems/d49b3847-2d4e-5471-aa9b-c5cd69c97fe4

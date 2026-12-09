@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_73.Thm_GlobalTheory_SphEis_adelicMatrixOfTensor_gram_conjTranspose_mul
 -- name    : GlobalTheory.SphEis.adelicMatrixOfTensor_gram_conjTranspose_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:47:50.717043+00:00
 -- url     : https://prove2.me/theorems/f2736fd5-5ff3-5d93-83e1-6d51776d47c2

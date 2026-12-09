@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8e.Thm_P2M_GlobalTheory_ShFam_Descent_Comparison__bm_of_tri_c2570a5950e1
 -- name    : P2M_GlobalTheory_ShFam_Descent_Comparison__bm_of_tri_c2570a5950e1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:48:59.360575+00:00
 -- url     : https://prove2.me/theorems/bd8e2ae1-e436-52b1-b979-e4c6448397d6

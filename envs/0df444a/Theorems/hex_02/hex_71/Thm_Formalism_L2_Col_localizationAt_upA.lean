@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_71.Thm_Formalism_L2_Col_localizationAt_upA
 -- name    : Formalism.L2.Col.localizationAt_upA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:12:40.228144+00:00
 -- url     : https://prove2.me/theorems/0271a675-3796-5f63-b3f6-bafe0043c908

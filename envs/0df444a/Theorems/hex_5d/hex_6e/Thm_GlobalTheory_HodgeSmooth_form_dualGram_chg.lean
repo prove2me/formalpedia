@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_6e.Thm_GlobalTheory_HodgeSmooth_form_dualGram_chg
 -- name    : GlobalTheory.HodgeSmooth.form_dualGram_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:39:00.692999+00:00
 -- url     : https://prove2.me/theorems/5d6eebc7-565f-521a-880a-b5aea71026c5

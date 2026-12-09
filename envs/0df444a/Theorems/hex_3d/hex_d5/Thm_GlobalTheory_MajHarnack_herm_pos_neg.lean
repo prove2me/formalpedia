@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d5.Thm_GlobalTheory_MajHarnack_herm_pos_neg
 -- name    : GlobalTheory.MajHarnack.herm_pos_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:15:32.728037+00:00
 -- url     : https://prove2.me/theorems/3dd512bc-e4e8-5aba-add8-b25950d4db8e

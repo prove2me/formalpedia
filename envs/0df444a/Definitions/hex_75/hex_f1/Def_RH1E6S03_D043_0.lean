@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_f1.Def_RH1E6S03_D043_0
 -- name    : RH1E6S03_D043_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T06:48:04.355076+00:00
 -- url     : https://prove2.me/theorems/75f1bf6c-a340-4f99-ae17-fe30a8c59a54
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_af.Thm_GlobalTheory_Petersson_pet_add_left
 -- name    : GlobalTheory.Petersson.pet_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:44:38.079778+00:00
 -- url     : https://prove2.me/theorems/6faf6812-12d2-5c56-b488-c1de768f4eed

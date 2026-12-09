@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_41.Thm_GlobalTheory_ShFam_Spread_exists_coord
 -- name    : GlobalTheory.ShFam.Spread.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:11:19.610644+00:00
 -- url     : https://prove2.me/theorems/6d41a0ed-7045-5b53-aca5-babe11234093

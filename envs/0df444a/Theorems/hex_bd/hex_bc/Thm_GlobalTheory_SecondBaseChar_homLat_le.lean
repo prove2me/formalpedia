@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_bc.Thm_GlobalTheory_SecondBaseChar_homLat_le
 -- name    : GlobalTheory.SecondBaseChar.homLat_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:09:19.972782+00:00
 -- url     : https://prove2.me/theorems/bdbca03d-1a24-54d2-92fa-1feb95b715e9

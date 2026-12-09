@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_8e.Thm_GlobalTheory_TorusCocompact_fibrePt_fst
 -- name    : GlobalTheory.TorusCocompact.fibrePt_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:09:49.67158+00:00
 -- url     : https://prove2.me/theorems/f38e9f9a-27bd-58d7-9040-93f3ff98c6a8

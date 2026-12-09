@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_46.Thm_Formalism_L2_Ker_fourierTwist_add_integral_of_Q
 -- name    : Formalism.L2.Ker.fourierTwist_add_integral_of_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:06:01.01143+00:00
 -- url     : https://prove2.me/theorems/b646210c-a6f1-5caf-9d68-afb2685f0cb9

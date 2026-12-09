@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ad.Thm_GlobalTheory_T_maximalHermitianLattice_massRatio
 -- name    : GlobalTheory.T.maximalHermitianLattice_massRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:41:42.433962+00:00
 -- url     : https://prove2.me/theorems/cfadabd6-0158-5ec9-bfc8-3fb2f558fd90

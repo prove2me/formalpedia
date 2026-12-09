@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_1e.Thm_GlobalTheory_HCAlphaEll_foldr_replicate
 -- name    : GlobalTheory.HCAlphaEll.foldr_replicate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:05:59.650501+00:00
 -- url     : https://prove2.me/theorems/671e6386-73dc-52d7-8dd0-8fa3d796394e

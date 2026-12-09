@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_ab.Def_RH1E6S00_D056_3
 -- name    : RH1E6S00_D056_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-19T22:38:57.231326+00:00
 -- url     : https://prove2.me/theorems/95ab2294-ffb1-404f-9f66-f42164c2b23b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ba.Thm_GlobalTheory_DetFibre_exists_unramified_field_fibres
 -- name    : GlobalTheory.DetFibre.exists_unramified_field_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:50:09.299893+00:00
 -- url     : https://prove2.me/theorems/f3bae3ed-cb86-5b3b-8633-648ebdfbef36

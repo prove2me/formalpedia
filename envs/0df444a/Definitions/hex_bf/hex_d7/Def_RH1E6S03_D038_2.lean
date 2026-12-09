@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_d7.Def_RH1E6S03_D038_2
 -- name    : RH1E6S03_D038_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T06:38:10.501027+00:00
 -- url     : https://prove2.me/theorems/bfd77278-d5f3-495a-9a4e-433099569c03
 -- title:

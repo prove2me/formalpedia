@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_ee.Def_RH1E6S16_D052_3
 -- name    : RH1E6S16_D052_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T17:08:04.882662+00:00
 -- url     : https://prove2.me/theorems/20eefc25-fa5c-4d96-bdde-6463b50009c4
 -- title:

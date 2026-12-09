@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_50.Thm_Chemla2026_rates
 -- name    : Chemla2026.rates
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:59:39.348451+00:00
 -- url     : https://prove2.me/theorems/fd50e453-78f7-57cb-b907-e088bea7c543

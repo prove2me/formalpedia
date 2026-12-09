@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_8b.Thm_Formalism_L2_Ker_ordE_mul
 -- name    : Formalism.L2.Ker.ordE_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:05:02.30833+00:00
 -- url     : https://prove2.me/theorems/238b8a92-46fc-57d7-b6e7-db1fd47485b8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_4b.Def_RH1E6S10_D030
 -- name    : RH1E6S10_D030
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-19T16:17:30.536183+00:00
 -- url     : https://prove2.me/theorems/ba4be977-d038-4b98-bee2-4c03a9c9d84e
 -- title:

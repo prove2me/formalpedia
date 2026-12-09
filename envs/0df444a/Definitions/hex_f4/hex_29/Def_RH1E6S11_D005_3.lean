@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_29.Def_RH1E6S11_D005_3
 -- name    : RH1E6S11_D005_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T03:15:37.660798+00:00
 -- url     : https://prove2.me/theorems/f4292293-6962-43bb-8b40-b072ea5a96d9
 -- title:

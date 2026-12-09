@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_44.Thm_WalkingCat_proposition_3
 -- name    : WalkingCat.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T10:09:12.474487+00:00
 -- url     : https://prove2.me/theorems/ab44ca11-0b0e-5dff-a486-ebeb2da0aae3

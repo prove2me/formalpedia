@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_71.Thm_PositivityTheory_Rg_Rsw_L_LFibEx_invE
 -- name    : PositivityTheory.Rg.Rsw.L.LFibEx.invE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:51:41.18592+00:00
 -- url     : https://prove2.me/theorems/98714b0b-5bc8-5470-9088-7b879ad62b16

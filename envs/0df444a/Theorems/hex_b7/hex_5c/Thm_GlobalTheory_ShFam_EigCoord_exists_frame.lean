@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_5c.Thm_GlobalTheory_ShFam_EigCoord_exists_frame
 -- name    : GlobalTheory.ShFam.EigCoord.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:12:29.114486+00:00
 -- url     : https://prove2.me/theorems/b75ca311-b749-5183-bcf3-6366bee1361f

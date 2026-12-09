@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_ab.Thm_RHX1000000_Run_E25_blk6
 -- name    : RHX1000000.Run.E25.blk6
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T03:10:45.506455+00:00
 -- url     : https://prove2.me/theorems/afab5014-a824-4435-a717-e182cab138ba
 -- title:

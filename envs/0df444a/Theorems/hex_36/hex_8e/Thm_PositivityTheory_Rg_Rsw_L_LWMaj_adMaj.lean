@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_8e.Thm_PositivityTheory_Rg_Rsw_L_LWMaj_adMaj
 -- name    : PositivityTheory.Rg.Rsw.L.LWMaj.adMaj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:48:40.733943+00:00
 -- url     : https://prove2.me/theorems/368eb57e-e74b-5541-883d-38dfb2503483

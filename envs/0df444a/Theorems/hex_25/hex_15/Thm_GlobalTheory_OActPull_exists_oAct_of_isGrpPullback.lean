@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_15.Thm_GlobalTheory_OActPull_exists_oAct_of_isGrpPullback
 -- name    : GlobalTheory.OActPull.exists_oAct_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:13:36.732205+00:00
 -- url     : https://prove2.me/theorems/2515dca3-30b1-5900-8cc0-11e5a6d4b033

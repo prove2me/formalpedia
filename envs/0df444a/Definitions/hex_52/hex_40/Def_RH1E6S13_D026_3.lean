@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_40.Def_RH1E6S13_D026_3
 -- name    : RH1E6S13_D026_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T21:44:37.562279+00:00
 -- url     : https://prove2.me/theorems/52408caf-65f0-4f5a-b483-55b92c6fc8b4
 -- title:

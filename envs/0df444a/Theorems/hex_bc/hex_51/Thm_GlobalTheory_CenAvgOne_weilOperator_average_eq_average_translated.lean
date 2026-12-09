@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_51.Thm_GlobalTheory_CenAvgOne_weilOperator_average_eq_average_translated
 -- name    : GlobalTheory.CenAvgOne.weilOperator_average_eq_average_translated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:46:15.976341+00:00
 -- url     : https://prove2.me/theorems/bc51e349-f08e-568d-a89a-9cfc3eb1baff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_28.Thm_GlobalTheory_SplitVacAlg_isAlgComb_sum
 -- name    : GlobalTheory.SplitVacAlg.isAlgComb_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:21:20.043956+00:00
 -- url     : https://prove2.me/theorems/b22842ab-03f0-56a4-968a-87434ea68632

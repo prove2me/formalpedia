@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e0.Thm_GlobalTheory_RegSch_FirstTermCompare_hasIw_of_good
 -- name    : GlobalTheory.RegSch.FirstTermCompare.hasIw_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:24:00.909854+00:00
 -- url     : https://prove2.me/theorems/f9e0cec3-a547-582e-a48c-73e36d69217e

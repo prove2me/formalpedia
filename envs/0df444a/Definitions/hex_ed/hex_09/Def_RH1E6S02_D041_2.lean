@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_09.Def_RH1E6S02_D041_2
 -- name    : RH1E6S02_D041_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T03:35:00.268833+00:00
 -- url     : https://prove2.me/theorems/ed0982ef-f2c1-4810-8c25-1abde55c9051
 -- title:

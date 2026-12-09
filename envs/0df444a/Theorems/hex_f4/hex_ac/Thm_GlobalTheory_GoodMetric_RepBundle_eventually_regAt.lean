@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ac.Thm_GlobalTheory_GoodMetric_RepBundle_eventually_regAt
 -- name    : GlobalTheory.GoodMetric.RepBundle.eventually_regAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:36:02.211024+00:00
 -- url     : https://prove2.me/theorems/f4acedb3-c500-5d8c-8311-250d428e9422

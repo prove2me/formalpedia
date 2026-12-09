@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_98.Def_RH1E6S08_D044_3
 -- name    : RH1E6S08_D044_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T06:05:54.068322+00:00
 -- url     : https://prove2.me/theorems/37983afb-c1ec-4444-a4b0-0ac0f1e63d3b
 -- title:

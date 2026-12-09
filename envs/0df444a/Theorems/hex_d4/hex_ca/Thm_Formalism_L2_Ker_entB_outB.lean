@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ca.Thm_Formalism_L2_Ker_entB_outB
 -- name    : Formalism.L2.Ker.entB_outB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:07:25.446522+00:00
 -- url     : https://prove2.me/theorems/d4ca594f-91c8-5760-ad33-69fccd600a1c

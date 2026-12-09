@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_00.Thm_GlobalTheory_SplitTransport_injW
 -- name    : GlobalTheory.SplitTransport.injW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:21:52.510419+00:00
 -- url     : https://prove2.me/theorems/710048e8-7c28-5547-883d-14fa531f7a32

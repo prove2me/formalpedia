@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0d.Thm_P2M_GlobalTheory_ClassScalarValue_class_scalar_value_ofFive__581ad8746240
 -- name    : P2M_GlobalTheory_ClassScalarValue_class_scalar_value_ofFive__581ad8746240
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:41:12.13488+00:00
 -- url     : https://prove2.me/theorems/fa0de51f-01b6-5f76-b564-1ad209df2c8a

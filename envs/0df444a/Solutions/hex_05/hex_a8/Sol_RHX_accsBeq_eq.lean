@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX.accsBeq_eq
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:50:08.974635+00:00
 -- url     : https://prove2.me/submissions/9c35e1bb-38e6-4041-b805-5f49f5f2214b
 

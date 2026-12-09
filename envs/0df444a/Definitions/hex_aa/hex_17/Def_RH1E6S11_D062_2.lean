@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_17.Def_RH1E6S11_D062_2
 -- name    : RH1E6S11_D062_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T05:56:18.361946+00:00
 -- url     : https://prove2.me/theorems/aa1719d9-ea0e-4036-aa17-2e95a490517a
 -- title:

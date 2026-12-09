@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_7c.Thm_GlobalTheory_TorRef_value_eq
 -- name    : GlobalTheory.TorRef.value_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:18:49.658091+00:00
 -- url     : https://prove2.me/theorems/487c0964-e3e4-5952-8ed0-dd4a074c94d4

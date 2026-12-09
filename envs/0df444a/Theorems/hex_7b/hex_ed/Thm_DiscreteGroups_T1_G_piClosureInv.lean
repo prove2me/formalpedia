@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ed.Thm_DiscreteGroups_T1_G_piClosureInv
 -- name    : DiscreteGroups.T1.G.piClosureInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:10:15.492973+00:00
 -- url     : https://prove2.me/theorems/7bed7919-298a-5936-bfdb-df383de8db36

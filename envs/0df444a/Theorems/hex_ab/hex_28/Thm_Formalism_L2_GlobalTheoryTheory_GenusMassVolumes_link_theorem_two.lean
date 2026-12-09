@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_28.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_link_theorem_two
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.link_theorem_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:30:33.982731+00:00
 -- url     : https://prove2.me/theorems/ab28db26-0492-5b61-9a0a-fe557285b452

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_8b.Thm_RHX1000000_Run_E06_blk4
 -- name    : RHX1000000.Run.E06.blk4
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T01:23:29.128615+00:00
 -- url     : https://prove2.me/theorems/ab8baf52-f23d-4636-ada3-d9a462e8ef0e
 -- title:

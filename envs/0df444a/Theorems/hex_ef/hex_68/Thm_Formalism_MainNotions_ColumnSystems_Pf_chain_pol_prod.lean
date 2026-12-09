@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_68.Thm_Formalism_MainNotions_ColumnSystems_Pf_chain_pol_prod
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.chain_pol_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:25:07.483459+00:00
 -- url     : https://prove2.me/theorems/ef68448b-223f-5d66-8a4e-daac7565ddfb

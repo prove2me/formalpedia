@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_df.Thm_KernelRamsey_ramsey_avoidance
 -- name    : KernelRamsey.ramsey_avoidance
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:42:51.714892+00:00
 -- url     : https://prove2.me/theorems/4adf91e2-bb6d-42f0-8070-a39e0bdb0a1b
 -- title:

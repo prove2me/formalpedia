@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_45.Thm_GlobalTheory_GalOne_geometric_value_ofFive
 -- name    : GlobalTheory.GalOne.geometric_value_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:33:44.002079+00:00
 -- url     : https://prove2.me/theorems/7545ef09-f377-55ad-809b-c0c13f2abb1e

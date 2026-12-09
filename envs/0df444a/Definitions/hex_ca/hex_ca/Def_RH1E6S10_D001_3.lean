@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_ca.Def_RH1E6S10_D001_3
 -- name    : RH1E6S10_D001_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T16:58:40.516735+00:00
 -- url     : https://prove2.me/theorems/caca987a-09f1-4bb0-afdc-4915cd041dde
 -- title:

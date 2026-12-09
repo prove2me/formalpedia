@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_25.Thm_GlobalTheory_Core_Mi_SepPer_mult_bound
 -- name    : GlobalTheory.Core.Mi.SepPer.mult_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:08:13.602468+00:00
 -- url     : https://prove2.me/theorems/482553ab-d231-5f41-a978-a84bd258b104

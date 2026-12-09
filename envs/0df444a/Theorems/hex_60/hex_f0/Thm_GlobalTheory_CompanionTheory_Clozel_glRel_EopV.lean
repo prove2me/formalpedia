@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f0.Thm_GlobalTheory_CompanionTheory_Clozel_glRel_EopV
 -- name    : GlobalTheory.CompanionTheory.Clozel.glRel_EopV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:28:14.537005+00:00
 -- url     : https://prove2.me/theorems/60f04702-95d2-53c4-9169-356815348156

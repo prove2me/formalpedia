@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_4a.Def_RH1E6S10_D043_0
 -- name    : RH1E6S10_D043_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T00:47:16.132358+00:00
 -- url     : https://prove2.me/theorems/6d4a863c-ecb4-4a3e-8c4f-036e81389959
 -- title:

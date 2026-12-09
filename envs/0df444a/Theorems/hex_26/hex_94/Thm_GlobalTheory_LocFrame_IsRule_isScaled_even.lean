@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_94.Thm_GlobalTheory_LocFrame_IsRule_isScaled_even
 -- name    : GlobalTheory.LocFrame.IsRule.isScaled_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:41:03.763342+00:00
 -- url     : https://prove2.me/theorems/2694211d-13c6-50c1-9cab-3b88fcd4681d

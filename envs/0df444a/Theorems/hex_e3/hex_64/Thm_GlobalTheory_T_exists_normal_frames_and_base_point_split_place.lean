@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_64.Thm_GlobalTheory_T_exists_normal_frames_and_base_point_split_place
 -- name    : GlobalTheory.T.exists_normal_frames_and_base_point_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:05:25.777213+00:00
 -- url     : https://prove2.me/theorems/e3642a71-2b24-541c-81bb-f516e2f89a6e

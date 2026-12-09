@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_78.Def_RH1E6S04_D018_3
 -- name    : RH1E6S04_D018_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T09:03:32.255031+00:00
 -- url     : https://prove2.me/theorems/da7816a1-3a29-4354-9a2e-c412bdcf7b3e
 -- title:

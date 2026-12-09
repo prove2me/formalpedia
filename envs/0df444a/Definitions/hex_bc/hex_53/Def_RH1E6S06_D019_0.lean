@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_53.Def_RH1E6S06_D019_0
 -- name    : RH1E6S06_D019_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T17:59:17.469997+00:00
 -- url     : https://prove2.me/theorems/bc53b8c6-8d63-45b8-a130-b4b30668c306
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_c3.Thm_HlawkaSchatten_DiagonalCutoff32_convex_box32
 -- name    : HlawkaSchatten.DiagonalCutoff32.convex_box32
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:19:50.033699+00:00
 -- url     : https://prove2.me/theorems/68c3c859-6ab9-4935-ad89-1e0b49a3946b
 -- title:

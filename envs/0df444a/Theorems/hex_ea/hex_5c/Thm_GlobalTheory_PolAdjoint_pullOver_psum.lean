@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5c.Thm_GlobalTheory_PolAdjoint_pullOver_psum
 -- name    : GlobalTheory.PolAdjoint.pullOver_psum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:38:10.702426+00:00
 -- url     : https://prove2.me/theorems/ea5c55ef-f45b-5a0c-a53a-320a711a54b1

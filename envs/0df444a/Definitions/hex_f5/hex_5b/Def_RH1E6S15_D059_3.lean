@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_5b.Def_RH1E6S15_D059_3
 -- name    : RH1E6S15_D059_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T11:25:18.480352+00:00
 -- url     : https://prove2.me/theorems/f55b7d0e-db1a-461f-b52c-5edd2206c44f
 -- title:

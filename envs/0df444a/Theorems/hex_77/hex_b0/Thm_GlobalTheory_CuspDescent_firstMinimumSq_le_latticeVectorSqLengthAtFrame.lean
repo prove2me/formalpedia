@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b0.Thm_GlobalTheory_CuspDescent_firstMinimumSq_le_latticeVectorSqLengthAtFrame
 -- name    : GlobalTheory.CuspDescent.firstMinimumSq_le_latticeVectorSqLengthAtFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:19:54.607112+00:00
 -- url     : https://prove2.me/theorems/77b01158-9997-5f56-b37e-e486d153a683

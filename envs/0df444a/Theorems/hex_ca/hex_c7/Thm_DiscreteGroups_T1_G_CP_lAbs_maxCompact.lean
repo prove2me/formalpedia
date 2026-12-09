@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c7.Thm_DiscreteGroups_T1_G_CP_lAbs_maxCompact
 -- name    : DiscreteGroups.T1.G.CP.lAbs_maxCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:50:18.719594+00:00
 -- url     : https://prove2.me/theorems/cac7d586-33ce-5bef-9b98-f60c88eed30e

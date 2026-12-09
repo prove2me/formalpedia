@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_c8.Def_PrimorialCertData_55
 -- name    : PrimorialCertData_55
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:20:10.125553+00:00
 -- url     : https://prove2.me/theorems/d1c811d7-f18b-4b9b-ab2c-8f4d85c0d7cb
 -- title:

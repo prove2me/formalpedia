@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_03.Thm_GlobalTheory_T_cover_skewHermitianAdelicMatrices_shrunkCompact
 -- name    : GlobalTheory.T.cover_skewHermitianAdelicMatrices_shrunkCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:08:13.044504+00:00
 -- url     : https://prove2.me/theorems/e203bf87-15c8-56bc-9c45-22daa4ca4ea1

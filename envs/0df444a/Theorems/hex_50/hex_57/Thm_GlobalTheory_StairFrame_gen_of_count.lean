@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_57.Thm_GlobalTheory_StairFrame_gen_of_count
 -- name    : GlobalTheory.StairFrame.gen_of_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:14:31.722343+00:00
 -- url     : https://prove2.me/theorems/5057ce2f-3de3-53d6-ac31-6f2a7b9367dc

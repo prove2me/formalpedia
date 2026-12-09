@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_6c.Thm_GlobalTheory_ChernReg_continuous_and_smul
 -- name    : GlobalTheory.ChernReg.continuous_and_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:20:46.461482+00:00
 -- url     : https://prove2.me/theorems/386c8302-0fe4-512c-9c10-8e51306ee7c1

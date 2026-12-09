@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_f3.Def_RH1E6S17_D078_3
 -- name    : RH1E6S17_D078_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T23:56:28.082936+00:00
 -- url     : https://prove2.me/theorems/faf3b5c5-4d00-4d84-ab6d-d344830f5e98
 -- title:

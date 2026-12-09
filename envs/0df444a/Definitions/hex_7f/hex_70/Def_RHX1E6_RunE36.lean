@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_70.Def_RHX1E6_RunE36
 -- name    : RHX1E6_RunE36
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T04:09:24.557848+00:00
 -- url     : https://prove2.me/theorems/7f70d7cd-d853-45c2-ae08-e52482a99d52
 -- title:

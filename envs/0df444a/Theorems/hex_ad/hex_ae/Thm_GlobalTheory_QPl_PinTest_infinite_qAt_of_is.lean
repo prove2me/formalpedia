@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_ae.Thm_GlobalTheory_QPl_PinTest_infinite_qAt_of_is
 -- name    : GlobalTheory.QPl.PinTest.infinite_qAt_of_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:35:13.126587+00:00
 -- url     : https://prove2.me/theorems/adae1078-c39b-59de-8504-beccf3d03940

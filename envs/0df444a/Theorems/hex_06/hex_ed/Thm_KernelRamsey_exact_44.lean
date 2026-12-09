@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_ed.Thm_KernelRamsey_exact_44
 -- name    : KernelRamsey.exact_44
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:27:52.508013+00:00
 -- url     : https://prove2.me/theorems/06ed4663-543b-4f42-b49f-6654c000c7bb
 -- title:

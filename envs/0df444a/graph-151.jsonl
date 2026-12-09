@@ -52912,10 +52912,10 @@
 {"parent": "PositivityTheory.Exh.juxtP_of_fineUniq", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_JuxtUniq", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Exh.juxtP_of_fineUniq", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_JuxtDec", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Exh.juxtP_of_fineUniq", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_JuxtWords", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.columnArrow_realAverage_howeDuality_fockComponent", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
+{"parent": "GlobalTheory.T.columnArrow_realAverage_howeDuality_fockComponent", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.columnArrow_realAverage_howeDuality_fockComponent", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SumProdPartialEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.columnArrow_realAverage_howeDuality_fockComponent", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ColumnArrowRealAverageHoweDualityFockComponent", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.columnArrow_realAverage_howeDuality_fockComponent", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["statement"]}
+{"parent": "GlobalTheory.T.columnArrow_realAverage_howeDuality_fockComponent", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.columnArrow_realAverage_howeDuality_fockComponent", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ColumnArrowRealAverageHoweDualityFockComponentStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k1976", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwOrbCent.herm_nondeg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SesqAsym", "via": ["solution", "statement"]}

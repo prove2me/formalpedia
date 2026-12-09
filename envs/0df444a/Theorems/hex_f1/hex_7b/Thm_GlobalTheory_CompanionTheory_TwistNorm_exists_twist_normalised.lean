@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_7b.Thm_GlobalTheory_CompanionTheory_TwistNorm_exists_twist_normalised
 -- name    : GlobalTheory.CompanionTheory.TwistNorm.exists_twist_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:14:54.885422+00:00
 -- url     : https://prove2.me/theorems/f17bb803-550a-5e51-9842-b291d7ea812b

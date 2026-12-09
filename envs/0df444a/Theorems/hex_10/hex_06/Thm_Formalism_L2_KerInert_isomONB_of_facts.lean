@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_06.Thm_Formalism_L2_KerInert_isomONB_of_facts
 -- name    : Formalism.L2.KerInert.isomONB_of_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:07:22.405082+00:00
 -- url     : https://prove2.me/theorems/10066986-1e47-5edf-8a02-48ab308d7c06

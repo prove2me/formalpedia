@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_be.Thm_GlobalTheory_SecDivision_exists_near_frames
 -- name    : GlobalTheory.SecDivision.exists_near_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:09:17.568044+00:00
 -- url     : https://prove2.me/theorems/f6be93cc-c201-57e8-9aea-c6be08521565

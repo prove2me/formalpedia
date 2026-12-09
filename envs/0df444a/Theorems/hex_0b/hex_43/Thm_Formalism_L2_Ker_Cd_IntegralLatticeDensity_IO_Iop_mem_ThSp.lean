@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_43.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IO_Iop_mem_ThSp
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.Iop_mem_ThSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:05:48.108553+00:00
 -- url     : https://prove2.me/theorems/0b43b9f7-3858-52fe-b835-b1dfd0845377

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_50.Thm_GlobalTheory_T_besselThetaContraction_extendByZero_vacuum_smooth
 -- name    : GlobalTheory.T.besselThetaContraction_extendByZero_vacuum_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:07:12.313074+00:00
 -- url     : https://prove2.me/theorems/9850c43f-803f-5b63-9b73-3e909389420b

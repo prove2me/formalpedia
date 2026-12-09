@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_eb.Thm_PositivityTheory_PfSWUS_SwsLstd_eventually_mem_intLoc_iff
 -- name    : PositivityTheory.PfSWUS.SwsLstd.eventually_mem_intLoc_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:55:36.903967+00:00
 -- url     : https://prove2.me/theorems/31eb0f86-f428-5c46-baef-0bc655273b38

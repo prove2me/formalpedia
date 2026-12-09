@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b8.Thm_HighOrderDD_lemma_2
 -- name    : HighOrderDD.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:23:25.317993+00:00
 -- url     : https://prove2.me/theorems/43b86ac8-aa9f-5c3d-8df3-71985dc850dd

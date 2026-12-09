@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a6.Thm_P2M_GlobalTheory_AdTh_RecPair_isPair_record_ofFive__bd645145c504
 -- name    : P2M_GlobalTheory_AdTh_RecPair_isPair_record_ofFive__bd645145c504
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:09:36.25836+00:00
 -- url     : https://prove2.me/theorems/42a679ae-ce89-56f2-a162-31d59cd47508

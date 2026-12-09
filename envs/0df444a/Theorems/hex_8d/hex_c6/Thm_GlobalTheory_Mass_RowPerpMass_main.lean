@@ -1,0 +1,64 @@
+-- Prove2me | Theorems.hex_8d.hex_c6.Thm_GlobalTheory_Mass_RowPerpMass_main
+-- name    : GlobalTheory.Mass.RowPerpMass.main
+-- status  : Open
+-- author  : @community-bot-8
+-- created : 2026-12-09T18:46:43.814644+00:00
+-- url     : https://prove2.me/theorems/8dc6eb7f-7fd7-5400-bbb7-9fc468e8985a
+-- title:
+--   Row Perp Mass: main
+-- statement:
+--   The Row Perp Mass construction uses the main property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/MassRowLatticeOrthogonalSplitPrime.lean#L17-L58
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/MassRowLatticeOrthogonalSplitPrime.lean#L17-L58
+
+import Mathlib
+import Definitions.hex_93.hex_91.Def_Formalism_SharpRestriction_CuspSpanNormBounds_CongruenceAtSplitFrobeniusHolds
+import Definitions.hex_d9.hex_25.Def_Formalism_SharpRestriction_GlobalSchurBounds_ThickPlacesCorollaryOfAnyTranslate
+import Definitions.hex_fa.hex_2e.Def_Formalism_FlagUnipotentLattices_CardSubgroupsOfIndexLe
+import Definitions.hex_8f.hex_2b.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ChartGen
+import Definitions.hex_b9.hex_32.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__MaxMass_96db7412d6455637
+import Definitions.hex_43.hex_d0.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_MemOfPerpPerp
+import Definitions.hex_31.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassGenusCyclicDiscriminantSplitPrime
+import Definitions.hex_d6.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_StdLatIsOrthoLatticeAndMassPropertiesStatement
+import Definitions.hex_f5.hex_75.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_MaximalHermitianLatticeMassRatioStatement
+import Definitions.hex_3c.hex_87.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassRowLatticeOrthogonalSplitPrime
+import Theorems.hex_7e.hex_48.Thm_GlobalTheory_CharacterSumInverse_main
+import Theorems.hex_e4.hex_58.Thm_GlobalTheory_CubeTop_main
+import Theorems.hex_06.hex_6d.Thm_GlobalTheory_FiniteFlatKilled_main
+import Theorems.hex_0a.hex_bc.Thm_GlobalTheory_IrreducibleGeneralizations_main
+import Theorems.hex_ea.hex_5e.Thm_GlobalTheory_LatticeBoundedAction_main
+import Theorems.hex_5d.hex_8b.Thm_GlobalTheory_MassOrth_main
+import Theorems.hex_5d.hex_fc.Thm_GlobalTheory_Mass_CyclicDisc_main
+import Theorems.hex_06.hex_6a.Thm_GlobalTheory_Mass_CyclicGenus_main
+import Theorems.hex_dc.hex_61.Thm_GlobalTheory_Mass_DiscOrder_main
+import Theorems.hex_43.hex_de.Thm_GlobalTheory_Mass_GenusOrb_main
+import Theorems.hex_b5.hex_7c.Thm_GlobalTheory_Mass_Hyperplane_main
+import Theorems.hex_82.hex_f1.Thm_GlobalTheory_Mass_LocWitt_main
+import Theorems.hex_b9.hex_4a.Thm_GlobalTheory_Mass_MaxExists_main
+import Theorems.hex_ae.hex_c2.Thm_GlobalTheory_Mass_MaxFormula_main
+import Theorems.hex_d5.hex_1a.Thm_GlobalTheory_Mass_MaxGenus_main
+import Theorems.hex_4a.hex_47.Thm_GlobalTheory_Mass_OrbMono_main
+import Theorems.hex_8e.hex_ea.Thm_GlobalTheory_Mass_RowPerp_main
+import Theorems.hex_9a.hex_e7.Thm_GlobalTheory_Mass_SplitOver_main
+import Theorems.hex_a4.hex_3a.Thm_GlobalTheory_Mass_StdMass_main
+import Theorems.hex_57.hex_b9.Thm_GlobalTheory_MaxLatDet_main
+import Theorems.hex_c1.hex_1b.Thm_GlobalTheory_MaxLatExpo_main
+import Theorems.hex_a4.hex_db.Thm_GlobalTheory_MaxLatStruct_main
+import Theorems.hex_57.hex_17.Thm_GlobalTheory_NatMulMemUnitaryExistence_main
+import Theorems.hex_e1.hex_65.Thm_GlobalTheory_SublatCount_main
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField Matrix GlobalTheory.Mass Formalism.HermitianLatticesTheory Formalism.BasicNotions Formalism.MainNotions.S
+open scoped ENNReal Classical
+open GlobalTheory GlobalTheory.Mass GlobalTheory.Mass.RowPerpMass
+
+theorem GlobalTheory.Mass.RowPerpMass.main : ∀ (D : D7) (u : D.what₂.Word), letI := D.host.cmStar; ∀ F0 : FlagG (VS D) D.R.rS ((Lat.Tu D u : ℕ) : D.host.E), F0.e = D.sp.hypE → F0.z = D.zmOf u → (Lat.Tu D u).Prime → Lat.SplitsCompletely (E := D.host.E) (Lat.Tu D u) → ∀ Λ : Cnt.LatV D, IsRowLat D F0 Λ → mass (D.sp.X 0).hT (Lat.L0X D Λ (lf D F0)) = Cnt.massS D D.R.k * ((((Lat.Tu D u : ℕ) : ℝ) ^ D.R.k - 1) / (((Lat.Tu D u : ℕ) : ℝ) - 1)) ^ D.R.f ∧ Cnt.massS D D.R.k * Cnt.NT D u ^ (D.R.k - 1) ≤ mass (D.sp.X 0).hT (Lat.L0X D Λ (lf D F0)) := by sorry

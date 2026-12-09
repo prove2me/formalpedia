@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_3a.Thm_QCapNoEncoding_eq_61
 -- name    : QCapNoEncoding.eq_61
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:41:57.478738+00:00
 -- url     : https://prove2.me/theorems/853ad7dc-f4df-5b39-974e-071d3e91a964

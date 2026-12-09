@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ec.Thm_GlobalTheory_SecDivision_chart_dvd
 -- name    : GlobalTheory.SecDivision.chart_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:07:19.649927+00:00
 -- url     : https://prove2.me/theorems/1bec628b-a4bb-55d6-b1ea-b77753b48124

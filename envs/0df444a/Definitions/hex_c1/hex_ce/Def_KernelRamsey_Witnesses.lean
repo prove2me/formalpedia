@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_ce.Def_KernelRamsey_Witnesses
 -- name    : KernelRamsey_Witnesses
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:26:39.833323+00:00
 -- url     : https://prove2.me/theorems/c1ce9718-e460-4266-a905-ae9f7f6a4153
 -- title:

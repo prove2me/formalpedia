@@ -20515,10 +20515,10 @@
 {"parent": "HurewiczSketchV2.cw_approximation_skeleton", "child": "SP4Homology", "via": ["statement"]}
 {"parent": "HurewiczSketchV2.exists_hurewicz_hom", "child": "HurewiczSketchV2", "via": ["solution", "statement"]}
 {"parent": "HurewiczSketchV2.exists_hurewicz_hom", "child": "SP4Homology", "via": ["solution", "statement"]}
-{"parent": "HurewiczSketchV2.hurewicz_injective_of_reduced_cw", "child": "HurewiczSketchV2", "via": ["statement"]}
-{"parent": "HurewiczSketchV2.hurewicz_injective_of_reduced_cw", "child": "SP4Homology", "via": ["statement"]}
-{"parent": "HurewiczSketchV2.hurewicz_surjective_of_reduced_cw", "child": "HurewiczSketchV2", "via": ["statement"]}
-{"parent": "HurewiczSketchV2.hurewicz_surjective_of_reduced_cw", "child": "SP4Homology", "via": ["statement"]}
+{"parent": "HurewiczSketchV2.hurewicz_injective_of_reduced_cw", "child": "HurewiczSketchV2", "via": ["solution", "statement"]}
+{"parent": "HurewiczSketchV2.hurewicz_injective_of_reduced_cw", "child": "SP4Homology", "via": ["solution", "statement"]}
+{"parent": "HurewiczSketchV2.hurewicz_surjective_of_reduced_cw", "child": "HurewiczSketchV2", "via": ["solution", "statement"]}
+{"parent": "HurewiczSketchV2.hurewicz_surjective_of_reduced_cw", "child": "SP4Homology", "via": ["solution", "statement"]}
 {"parent": "HurewiczSketchV2.low_skeleton_weakly_contractible", "child": "HurewiczSketchV2", "via": ["statement"]}
 {"parent": "HurewiczSketchV2.low_skeleton_weakly_contractible", "child": "SP4Homology", "via": ["statement"]}
 {"parent": "HurewiczSketchV2.low_skeleton_weakly_contractible", "child": "SP4WeakHomotopy", "via": ["statement"]}
@@ -38984,8 +38984,8 @@
 {"parent": "InterdepSOS.KHL.lemma_6_2", "child": "InterdepSOS_KHL_Setting", "via": ["statement"]}
 {"parent": "InterdepSOS.KHL.lemma_6_3", "child": "InterdepSOS_KHL_Mechanisms", "via": ["statement"]}
 {"parent": "InterdepSOS.KHL.lemma_6_3", "child": "InterdepSOS_KHL_Setting", "via": ["statement"]}
-{"parent": "InterdepSOS.KHL.rs_ic_ir", "child": "InterdepSOS_KHL_Mechanisms", "via": ["statement"]}
-{"parent": "InterdepSOS.KHL.rs_ic_ir", "child": "InterdepSOS_KHL_Setting", "via": ["statement"]}
+{"parent": "InterdepSOS.KHL.rs_ic_ir", "child": "InterdepSOS_KHL_Mechanisms", "via": ["solution", "statement"]}
+{"parent": "InterdepSOS.KHL.rs_ic_ir", "child": "InterdepSOS_KHL_Setting", "via": ["solution", "statement"]}
 {"parent": "InterdepSOS.KHL.rt_ic_ir", "child": "InterdepSOS_KHL_Mechanisms", "via": ["solution", "statement"]}
 {"parent": "InterdepSOS.KHL.rt_ic_ir", "child": "InterdepSOS_KHL_Setting", "via": ["solution", "statement"]}
 {"parent": "InterdepSOS.KHL.theorem_6_1", "child": "InterdepSOS_KHL_Mechanisms", "via": ["solution", "statement"]}

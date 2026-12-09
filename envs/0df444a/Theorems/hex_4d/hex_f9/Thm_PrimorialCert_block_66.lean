@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_f9.Thm_PrimorialCert_block_66
 -- name    : PrimorialCert.block_66
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:25:20.912286+00:00
 -- url     : https://prove2.me/theorems/4df978e4-d37d-4d50-b28d-14752d7b09c4
 -- title:

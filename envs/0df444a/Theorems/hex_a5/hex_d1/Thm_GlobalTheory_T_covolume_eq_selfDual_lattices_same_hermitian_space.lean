@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d1.Thm_GlobalTheory_T_covolume_eq_selfDual_lattices_same_hermitian_space
 -- name    : GlobalTheory.T.covolume_eq_selfDual_lattices_same_hermitian_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:14:26.480194+00:00
 -- url     : https://prove2.me/theorems/a5d1d5b9-b930-5a00-b1b5-37bd240c4340

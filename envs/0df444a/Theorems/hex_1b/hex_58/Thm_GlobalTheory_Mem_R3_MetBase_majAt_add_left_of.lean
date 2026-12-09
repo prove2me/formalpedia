@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_58.Thm_GlobalTheory_Mem_R3_MetBase_majAt_add_left_of
 -- name    : GlobalTheory.Mem.R3.MetBase.majAt_add_left_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:40:40.47202+00:00
 -- url     : https://prove2.me/theorems/1b581920-79ab-5ec2-8ead-d11d6a80b8e4

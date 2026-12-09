@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b6.Thm_GlobalTheory_ConeRearr_rat_eigen
 -- name    : GlobalTheory.ConeRearr.rat_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:19:57.663407+00:00
 -- url     : https://prove2.me/theorems/24b61787-35e9-56d6-ba26-391eede32fcb

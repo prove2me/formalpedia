@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d6.Thm_Formalism_MainNotions_ColumnSystems_Pf_chain_pol_pow
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.chain_pol_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:24:45.913839+00:00
 -- url     : https://prove2.me/theorems/c3d6cc3a-1382-52e2-ac67-2eecf33f89d1

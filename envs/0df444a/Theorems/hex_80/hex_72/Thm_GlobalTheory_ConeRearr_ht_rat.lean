@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_72.Thm_GlobalTheory_ConeRearr_ht_rat
 -- name    : GlobalTheory.ConeRearr.ht_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:22:06.57268+00:00
 -- url     : https://prove2.me/theorems/80725e40-9578-59c7-b1e6-c99db654ad28

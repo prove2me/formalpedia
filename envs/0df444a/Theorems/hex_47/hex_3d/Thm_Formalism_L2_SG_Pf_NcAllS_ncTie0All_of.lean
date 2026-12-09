@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_3d.Thm_Formalism_L2_SG_Pf_NcAllS_ncTie0All_of
 -- name    : Formalism.L2.SG.Pf.NcAllS.ncTie0All_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:05:45.605271+00:00
 -- url     : https://prove2.me/theorems/473d50aa-ef26-56e9-982c-69b073916513

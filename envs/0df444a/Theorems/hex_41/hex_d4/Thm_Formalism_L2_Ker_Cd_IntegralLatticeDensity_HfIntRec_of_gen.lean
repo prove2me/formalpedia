@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d4.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_HfIntRec_of_gen
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.HfIntRec_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:44:13.695899+00:00
 -- url     : https://prove2.me/theorems/41d43cad-f8ef-59d3-b949-1911ec65a6a1

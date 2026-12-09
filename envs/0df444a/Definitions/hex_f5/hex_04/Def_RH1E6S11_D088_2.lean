@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_04.Def_RH1E6S11_D088_2
 -- name    : RH1E6S11_D088_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T07:14:03.929203+00:00
 -- url     : https://prove2.me/theorems/f50477d8-ca5a-4289-91f8-d058f6123f93
 -- title:

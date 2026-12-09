@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_6d.Thm_GlobalTheory_MajHarnack_cross_det
 -- name    : GlobalTheory.MajHarnack.cross_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:46:37.028105+00:00
 -- url     : https://prove2.me/theorems/aa6d7c6d-e982-5abc-b9bb-cb62741fe408

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_2f.Def_RH1E6S04_D080_1
 -- name    : RH1E6S04_D080_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T11:51:14.805181+00:00
 -- url     : https://prove2.me/theorems/fd2ff04d-905e-4ef3-8882-f7b5de8debf0
 -- title:

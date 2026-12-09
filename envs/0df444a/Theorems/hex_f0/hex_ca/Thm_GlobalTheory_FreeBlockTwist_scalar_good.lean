@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ca.Thm_GlobalTheory_FreeBlockTwist_scalar_good
 -- name    : GlobalTheory.FreeBlockTwist.scalar_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:48:29.143125+00:00
 -- url     : https://prove2.me/theorems/f0ca51e8-58da-5515-ad50-8cd37b08f86a

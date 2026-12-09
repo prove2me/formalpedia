@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_52.Thm_GlobalTheory_ShFam_BdArc_tendsto_zero_of_norm_eq_mul_exp_periodic
 -- name    : GlobalTheory.ShFam.BdArc.tendsto_zero_of_norm_eq_mul_exp_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:44:00.446726+00:00
 -- url     : https://prove2.me/theorems/bd528a06-6beb-58c3-99dc-ad130f84c032

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_01.Thm_GlobalTheory_T_unit_vector_rows_conjugate_alt
 -- name    : GlobalTheory.T.unit_vector_rows_conjugate_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:17:17.765297+00:00
 -- url     : https://prove2.me/theorems/0401d159-1a4c-55d7-b32d-cf4e64296cb3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d1.Thm_GlobalTheory_T_unitaryQuotientHeight_comparable_wittDecomposition
 -- name    : GlobalTheory.T.unitaryQuotientHeight_comparable_wittDecomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:26:18.211144+00:00
 -- url     : https://prove2.me/theorems/add15dbe-e4c8-5d53-a4df-705ded6fd966

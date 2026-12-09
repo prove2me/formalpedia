@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_0e.Thm_GlobalTheory_SrcHalfOne_piW_alg
 -- name    : GlobalTheory.SrcHalfOne.piW_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:36:16.75318+00:00
 -- url     : https://prove2.me/theorems/be0e83f1-b13e-5d15-9bc8-848d69dff626

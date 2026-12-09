@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_43.Def_RH1E6S15_D056_0
 -- name    : RH1E6S15_D056_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T11:12:23.185126+00:00
 -- url     : https://prove2.me/theorems/fe434d8d-ae60-449d-ac1e-65a52a90f724
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_37.Thm_RHX1000000_Run_C07_run
 -- name    : RHX1000000.Run.C07.run
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T09:13:31.015966+00:00
 -- url     : https://prove2.me/theorems/4937f57e-4e05-489d-ab06-dfdd92a8b339
 -- title:

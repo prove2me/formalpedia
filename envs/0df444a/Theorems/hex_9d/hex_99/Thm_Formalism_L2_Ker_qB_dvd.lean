@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_99.Thm_Formalism_L2_Ker_qB_dvd
 -- name    : Formalism.L2.Ker.qB_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:07:46.526059+00:00
 -- url     : https://prove2.me/theorems/9d99bab2-b7b8-5fec-b7c4-054df43db782

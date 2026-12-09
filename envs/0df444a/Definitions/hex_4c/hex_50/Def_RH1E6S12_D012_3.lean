@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_50.Def_RH1E6S12_D012_3
 -- name    : RH1E6S12_D012_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T08:00:37.256802+00:00
 -- url     : https://prove2.me/theorems/4c50e09c-58c8-4cf6-a94e-5cd6463a42ae
 -- title:

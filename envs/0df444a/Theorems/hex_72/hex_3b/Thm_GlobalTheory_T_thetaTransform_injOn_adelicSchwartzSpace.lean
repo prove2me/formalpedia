@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3b.Thm_GlobalTheory_T_thetaTransform_injOn_adelicSchwartzSpace
 -- name    : GlobalTheory.T.thetaTransform_injOn_adelicSchwartzSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:39:11.583066+00:00
 -- url     : https://prove2.me/theorems/723b9bb8-f4d1-5e35-8ab2-e1332319b815

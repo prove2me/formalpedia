@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_4e.Thm_PrimorialCert_block_52
 -- name    : PrimorialCert.block_52
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:24:50.20394+00:00
 -- url     : https://prove2.me/theorems/ce4e1e86-7dac-4784-ae47-948857fcd853
 -- title:

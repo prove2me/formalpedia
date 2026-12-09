@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_5a.Thm_RH1E6S04_group_074
 -- name    : RH1E6S04.group_074
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T11:11:18.246637+00:00
 -- url     : https://prove2.me/theorems/b05a4cf7-ca4b-447d-baa6-de8f5df95d1b
 -- title:

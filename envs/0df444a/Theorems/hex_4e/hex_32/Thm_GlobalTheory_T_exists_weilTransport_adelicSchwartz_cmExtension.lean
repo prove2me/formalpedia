@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_32.Thm_GlobalTheory_T_exists_weilTransport_adelicSchwartz_cmExtension
 -- name    : GlobalTheory.T.exists_weilTransport_adelicSchwartz_cmExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:44:15.657476+00:00
 -- url     : https://prove2.me/theorems/4e328b5d-9ddd-5bc1-9315-1a4bbf684100

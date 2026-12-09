@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for HlawkaSchatten.DiagonalCutoff32.convex_box32
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:21:18.43075+00:00
 -- url     : https://prove2.me/submissions/9194204b-0072-43c0-8df1-f8fce4b9c5ef
 

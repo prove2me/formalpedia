@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b4.Thm_GlobalTheory_HorizontalChange_props
 -- name    : GlobalTheory.HorizontalChange.props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:09:27.11709+00:00
 -- url     : https://prove2.me/theorems/f6b4ddd0-408f-51b3-a40f-c0a77c15abda

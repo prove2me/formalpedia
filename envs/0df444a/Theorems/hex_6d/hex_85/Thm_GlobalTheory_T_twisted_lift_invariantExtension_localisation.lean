@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_85.Thm_GlobalTheory_T_twisted_lift_invariantExtension_localisation
 -- name    : GlobalTheory.T.twisted_lift_invariantExtension_localisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:47:00.966944+00:00
 -- url     : https://prove2.me/theorems/6d856a94-638c-525e-99d2-7ef067ec2db5

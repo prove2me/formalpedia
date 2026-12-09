@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_44.Thm_PositivityTheory_Xgy_PetTie_fund_chosen
 -- name    : PositivityTheory.Xgy.PetTie.fund_chosen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:45:58.547844+00:00
 -- url     : https://prove2.me/theorems/3544f91b-72df-5b96-98d0-a4c9af1fe1b3

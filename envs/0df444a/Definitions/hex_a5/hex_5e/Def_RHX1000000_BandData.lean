@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_5e.Def_RHX1000000_BandData
 -- name    : RHX1000000_BandData
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-19T20:50:51.37192+00:00
 -- url     : https://prove2.me/theorems/a55e0cdf-cb13-4ba4-b18c-1b848c1971f1
 -- title:

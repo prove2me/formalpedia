@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_46.Thm_GlobalTheory_ShFam_IsKaehlerForm_bound_ball
 -- name    : GlobalTheory.ShFam.IsKaehlerForm.bound_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:44:51.186242+00:00
 -- url     : https://prove2.me/theorems/d94678b3-c05d-5565-9ebe-d7f23ad52944

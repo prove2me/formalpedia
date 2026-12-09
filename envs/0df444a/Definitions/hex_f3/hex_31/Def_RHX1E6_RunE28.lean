@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_31.Def_RHX1E6_RunE28
 -- name    : RHX1E6_RunE28
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T02:54:48.83632+00:00
 -- url     : https://prove2.me/theorems/f331e48e-2649-4768-b60e-2054acde4683
 -- title:

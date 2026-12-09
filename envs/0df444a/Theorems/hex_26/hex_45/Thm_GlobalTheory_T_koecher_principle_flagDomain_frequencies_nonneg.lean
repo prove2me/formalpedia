@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_45.Thm_GlobalTheory_T_koecher_principle_flagDomain_frequencies_nonneg
 -- name    : GlobalTheory.T.koecher_principle_flagDomain_frequencies_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:43:42.150482+00:00
 -- url     : https://prove2.me/theorems/2645ecfd-867e-5aec-8c95-91b9bd20b46f

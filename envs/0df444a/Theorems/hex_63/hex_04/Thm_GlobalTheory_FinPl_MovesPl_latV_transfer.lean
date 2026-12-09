@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_04.Thm_GlobalTheory_FinPl_MovesPl_latV_transfer
 -- name    : GlobalTheory.FinPl.MovesPl.latV_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:24:50.689894+00:00
 -- url     : https://prove2.me/theorems/63043358-8718-5003-9575-2d2200826aef

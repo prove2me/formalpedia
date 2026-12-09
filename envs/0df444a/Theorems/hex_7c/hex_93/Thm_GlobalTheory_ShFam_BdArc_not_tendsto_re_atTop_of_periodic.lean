@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_93.Thm_GlobalTheory_ShFam_BdArc_not_tendsto_re_atTop_of_periodic
 -- name    : GlobalTheory.ShFam.BdArc.not_tendsto_re_atTop_of_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:45:22.145838+00:00
 -- url     : https://prove2.me/theorems/7c936e04-a5eb-57f4-9338-5de53ed01bd8

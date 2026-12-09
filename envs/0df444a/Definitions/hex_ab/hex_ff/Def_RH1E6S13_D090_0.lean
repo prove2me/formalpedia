@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_ff.Def_RH1E6S13_D090_0
 -- name    : RH1E6S13_D090_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T02:14:57.160599+00:00
 -- url     : https://prove2.me/theorems/abffb20c-da0e-4e4b-ac9e-e6001e097b37
 -- title:

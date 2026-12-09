@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a4.Thm_GlobalTheory_MajHarnack_Hf_neg
 -- name    : GlobalTheory.MajHarnack.Hf_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:42:23.52589+00:00
 -- url     : https://prove2.me/theorems/72a41dbd-573a-5976-9fc2-2cb3a6316ee1

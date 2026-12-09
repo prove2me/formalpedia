@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_2f.Thm_GlobalTheory_FrameLog_par_iff
 -- name    : GlobalTheory.FrameLog.par_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:18:55.906359+00:00
 -- url     : https://prove2.me/theorems/5c2f62a2-67b9-50a5-badb-2ca864e36d63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_3b.Thm_GlobalTheory_FlagTan_spMap_dualMap_id
 -- name    : GlobalTheory.FlagTan.spMap_dualMap_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:12:22.160914+00:00
 -- url     : https://prove2.me/theorems/923b7bc7-aa55-58b2-8129-fd2e34de7c01

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_99.Thm_RHX_pieceJ_of
 -- name    : RHX.pieceJ_of
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T19:49:49.566494+00:00
 -- url     : https://prove2.me/theorems/89999677-39d6-473f-9036-1c1107a1f1ba
 -- title:

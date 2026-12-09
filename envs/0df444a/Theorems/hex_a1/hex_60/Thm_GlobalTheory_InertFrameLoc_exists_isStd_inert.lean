@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_60.Thm_GlobalTheory_InertFrameLoc_exists_isStd_inert
 -- name    : GlobalTheory.InertFrameLoc.exists_isStd_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:51:15.683733+00:00
 -- url     : https://prove2.me/theorems/a1601cc7-1b40-5b5f-8d49-2336728b3a34

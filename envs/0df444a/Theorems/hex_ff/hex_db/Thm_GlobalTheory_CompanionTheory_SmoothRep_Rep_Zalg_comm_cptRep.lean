@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_db.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_Zalg_comm_cptRep
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.Zalg_comm_cptRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:29:23.071801+00:00
 -- url     : https://prove2.me/theorems/ffdb326d-1be6-5eb6-940b-fa922ecd1d13

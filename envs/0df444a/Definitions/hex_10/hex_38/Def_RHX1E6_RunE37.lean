@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_38.Def_RHX1E6_RunE37
 -- name    : RHX1E6_RunE37
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T04:09:19.82095+00:00
 -- url     : https://prove2.me/theorems/1038fedd-e7aa-4b26-924d-b33c30b02680
 -- title:

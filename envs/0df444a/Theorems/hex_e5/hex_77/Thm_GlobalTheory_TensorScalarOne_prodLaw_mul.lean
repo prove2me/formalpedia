@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_77.Thm_GlobalTheory_TensorScalarOne_prodLaw_mul
 -- name    : GlobalTheory.TensorScalarOne.prodLaw_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:43:13.95837+00:00
 -- url     : https://prove2.me/theorems/e577434a-061a-563e-bc08-dfa93758faae

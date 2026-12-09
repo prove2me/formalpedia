@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_cd.Thm_GlobalTheory_T_schwartz_lattice_sum_bounded
 -- name    : GlobalTheory.T.schwartz_lattice_sum_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:27:56.735479+00:00
 -- url     : https://prove2.me/theorems/eecd3e15-170c-5cda-8429-679db9d5d0bb

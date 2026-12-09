@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_1f.Thm_GlobalTheory_Core_Deg_AtRecord_tcrit_eq
 -- name    : GlobalTheory.Core.Deg.AtRecord.tcrit_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:38:49.646478+00:00
 -- url     : https://prove2.me/theorems/a51f762a-3b90-5688-b1e6-6718f1996b7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_06.Thm_Formalism_MainNotions_ColumnSystems_Pf_glIntProd
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.glIntProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:26:18.914974+00:00
 -- url     : https://prove2.me/theorems/60067be4-6321-5c00-b149-26e6ffa553e3

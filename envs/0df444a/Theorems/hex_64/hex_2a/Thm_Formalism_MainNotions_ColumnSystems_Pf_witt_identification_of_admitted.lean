@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2a.Thm_Formalism_MainNotions_ColumnSystems_Pf_witt_identification_of_admitted
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.witt_identification_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:50:31.614091+00:00
 -- url     : https://prove2.me/theorems/642a509a-8064-5bc3-88d2-0225be33a1b4

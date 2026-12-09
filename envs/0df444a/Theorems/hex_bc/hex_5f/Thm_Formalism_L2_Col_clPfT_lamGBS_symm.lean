@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_5f.Thm_Formalism_L2_Col_clPfT_lamGBS_symm
 -- name    : Formalism.L2.Col.clPfT_lamGBS_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:12:52.089722+00:00
 -- url     : https://prove2.me/theorems/bc5f9e37-621b-58d4-ad20-61e62e0747bb

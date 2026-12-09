@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_55.Thm_GlobalTheory_BumpMix_coreA
 -- name    : GlobalTheory.BumpMix.coreA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:33:22.313263+00:00
 -- url     : https://prove2.me/theorems/0a55d314-276a-53a9-bb25-84040b528c2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f9.Thm_GlobalTheory_HCAlphaEll_commute_cas
 -- name    : GlobalTheory.HCAlphaEll.commute_cas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:29:55.063114+00:00
 -- url     : https://prove2.me/theorems/41f97485-b191-52d1-ba7e-5a9c6becaa6c

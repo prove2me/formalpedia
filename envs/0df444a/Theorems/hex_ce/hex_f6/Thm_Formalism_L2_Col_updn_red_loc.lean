@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f6.Thm_Formalism_L2_Col_updn_red_loc
 -- name    : Formalism.L2.Col.updn_red_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:42:59.697564+00:00
 -- url     : https://prove2.me/theorems/cef62d25-7e03-52c3-84ea-4c68423f4f84

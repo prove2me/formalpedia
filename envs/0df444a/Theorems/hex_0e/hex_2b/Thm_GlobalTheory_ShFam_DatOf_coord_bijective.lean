@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2b.Thm_GlobalTheory_ShFam_DatOf_coord_bijective
 -- name    : GlobalTheory.ShFam.DatOf.coord_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:06:03.674599+00:00
 -- url     : https://prove2.me/theorems/0e2bbf78-db0c-5b73-a301-548a6508cd83

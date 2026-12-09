@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_14.Thm_GlobalTheory_GenBasis_fromGen_toGen
 -- name    : GlobalTheory.GenBasis.fromGen_toGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:40:08.868827+00:00
 -- url     : https://prove2.me/theorems/ab14430f-72a7-5859-9a9f-e905a5c3177f

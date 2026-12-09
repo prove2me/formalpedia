@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_da.Thm_GlobalTheory_FrameConstMoveCore_om_lift_vac_of_coreNoChain
 -- name    : GlobalTheory.FrameConstMoveCore.om_lift_vac_of_coreNoChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:36:10.882325+00:00
 -- url     : https://prove2.me/theorems/73dac0e5-fe43-5fd7-8904-ec86b3a2ed5f

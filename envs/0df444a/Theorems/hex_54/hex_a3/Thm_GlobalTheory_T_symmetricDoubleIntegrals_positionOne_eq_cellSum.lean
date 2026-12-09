@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a3.Thm_GlobalTheory_T_symmetricDoubleIntegrals_positionOne_eq_cellSum
 -- name    : GlobalTheory.T.symmetricDoubleIntegrals_positionOne_eq_cellSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:15:46.193325+00:00
 -- url     : https://prove2.me/theorems/54a376b3-52b7-58f9-8585-25ca6eae7660

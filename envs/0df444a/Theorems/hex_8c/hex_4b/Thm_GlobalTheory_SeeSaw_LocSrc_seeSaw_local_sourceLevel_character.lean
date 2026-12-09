@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_4b.Thm_GlobalTheory_SeeSaw_LocSrc_seeSaw_local_sourceLevel_character
 -- name    : GlobalTheory.SeeSaw.LocSrc.seeSaw_local_sourceLevel_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T05:47:33.073859+00:00
 -- url     : https://prove2.me/theorems/8c4b2eab-fae9-5a97-b7ba-eb9e90b0c1e2

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_51.Thm_RH1E6S00_group_000
 -- name    : RH1E6S00.group_000
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-19T20:51:13.970956+00:00
 -- url     : https://prove2.me/theorems/ca510948-edac-4a55-bfb1-fff037ae8fd4
 -- title:

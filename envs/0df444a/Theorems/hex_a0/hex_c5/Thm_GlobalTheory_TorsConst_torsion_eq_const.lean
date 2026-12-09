@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c5.Thm_GlobalTheory_TorsConst_torsion_eq_const
 -- name    : GlobalTheory.TorsConst.torsion_eq_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:09:41.898333+00:00
 -- url     : https://prove2.me/theorems/a0c5282d-dfdb-53cf-aad7-3ebed646a733

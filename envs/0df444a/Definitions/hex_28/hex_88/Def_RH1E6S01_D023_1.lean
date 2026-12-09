@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_88.Def_RH1E6S01_D023_1
 -- name    : RH1E6S01_D023_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T00:08:18.509792+00:00
 -- url     : https://prove2.me/theorems/288887db-d562-4711-b9d8-1dfc4d32426c
 -- title:

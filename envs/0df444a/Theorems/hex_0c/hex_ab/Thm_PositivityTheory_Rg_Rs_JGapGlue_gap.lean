@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ab.Thm_PositivityTheory_Rg_Rs_JGapGlue_gap
 -- name    : PositivityTheory.Rg.Rs.JGapGlue.gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:45:13.586646+00:00
 -- url     : https://prove2.me/theorems/0cab97cd-f61a-5b53-8fbd-9e43bd386b22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_00.Thm_GlobalTheory_ShFam_Spread_exists_change
 -- name    : GlobalTheory.ShFam.Spread.exists_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:12:31.061889+00:00
 -- url     : https://prove2.me/theorems/aa0042d2-1fdd-54eb-be3f-3367892264ce

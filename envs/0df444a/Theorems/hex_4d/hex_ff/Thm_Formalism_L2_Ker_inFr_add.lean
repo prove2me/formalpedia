@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ff.Thm_Formalism_L2_Ker_inFr_add
 -- name    : Formalism.L2.Ker.inFr_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:06:19.294004+00:00
 -- url     : https://prove2.me/theorems/4dff619a-8e3b-5598-9637-fd7edc00a31e

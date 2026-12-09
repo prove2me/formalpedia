@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_8d.Thm_p23_unique_selection
 -- name    : p23_unique_selection
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T13:44:07.9212+00:00
 -- url     : https://prove2.me/theorems/a08de9a8-8d08-4181-b0c1-5d40aadf3d43
 -- statement:

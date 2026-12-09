@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_32.Thm_GlobalTheory_CompanionTheory_WeilMaj_mt_mul_inv
 -- name    : GlobalTheory.CompanionTheory.WeilMaj.mt_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:05:22.707816+00:00
 -- url     : https://prove2.me/theorems/3332157b-d864-5d6d-a2db-1d5ddaa5c974

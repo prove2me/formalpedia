@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX1000000.Run.E60.run
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T07:03:48.078872+00:00
 -- url     : https://prove2.me/submissions/75b3f5c7-7c26-465b-bbcc-4f98d5b812ca
 

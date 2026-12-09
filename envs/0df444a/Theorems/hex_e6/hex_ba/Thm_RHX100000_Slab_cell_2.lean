@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_ba.Thm_RHX100000_Slab_cell_2
 -- name    : RHX100000.Slab.cell_2
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T22:49:17.203851+00:00
 -- url     : https://prove2.me/theorems/e6ba68ef-dc3f-4765-86d9-010abda62145
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_6c.Thm_Formalism_MainNotions_ColumnSystems_Pf_prod_uTop
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.prod_uTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:24:24.891874+00:00
 -- url     : https://prove2.me/theorems/496c1d7b-f481-54ba-aa16-0cd62b23abb9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_3e.Thm_GlobalTheory_CompanionTheory_ThetaCoefND_thetaCoef
 -- name    : GlobalTheory.CompanionTheory.ThetaCoefND.thetaCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:05:07.991523+00:00
 -- url     : https://prove2.me/theorems/6d3e2266-139a-5deb-baee-02003db41011

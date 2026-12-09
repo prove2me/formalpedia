@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_9f.Thm_GlobalTheory_LevPullModel_finite_gam
 -- name    : GlobalTheory.LevPullModel.finite_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:52:11.670221+00:00
 -- url     : https://prove2.me/theorems/139ffeb3-c40e-5dcb-9dc8-8afd1c8e5271

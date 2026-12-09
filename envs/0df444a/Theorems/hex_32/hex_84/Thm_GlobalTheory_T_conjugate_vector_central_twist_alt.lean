@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_84.Thm_GlobalTheory_T_conjugate_vector_central_twist_alt
 -- name    : GlobalTheory.T.conjugate_vector_central_twist_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:08:47.145466+00:00
 -- url     : https://prove2.me/theorems/32841729-efb8-5924-8a3e-03e5c6ea5a2c

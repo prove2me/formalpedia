@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_92.Thm_GlobalTheory_PeriodChartChange_gram_herm
 -- name    : GlobalTheory.PeriodChartChange.gram_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:35:54.778875+00:00
 -- url     : https://prove2.me/theorems/6892cd9b-c8ef-5604-8fa9-4983ed12e563

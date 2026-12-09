@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_66.Thm_GlobalTheory_FinPl_OverProof_nsmul_mem_of_rd_int
 -- name    : GlobalTheory.FinPl.OverProof.nsmul_mem_of_rd_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:36:57.435397+00:00
 -- url     : https://prove2.me/theorems/41664a14-5afe-51ea-84ca-f1b7aed446c9

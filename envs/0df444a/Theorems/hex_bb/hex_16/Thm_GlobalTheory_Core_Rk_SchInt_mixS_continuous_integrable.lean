@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_16.Thm_GlobalTheory_Core_Rk_SchInt_mixS_continuous_integrable
 -- name    : GlobalTheory.Core.Rk.SchInt.mixS_continuous_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:46:20.799689+00:00
 -- url     : https://prove2.me/theorems/bb16c996-0f37-5110-b202-4f1c447fe331

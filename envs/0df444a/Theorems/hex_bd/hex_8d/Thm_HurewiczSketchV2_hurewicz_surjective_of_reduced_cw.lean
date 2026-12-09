@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8d.Thm_HurewiczSketchV2_hurewicz_surjective_of_reduced_cw
 -- name    : HurewiczSketchV2.hurewicz_surjective_of_reduced_cw
--- status  : Open
+-- status  : Disproved
 -- author  : @loader3229
 -- created : 2026-11-26T10:01:55.047076+00:00
 -- url     : https://prove2.me/theorems/bd8db7fc-857d-5955-aae2-06a9ed09038c

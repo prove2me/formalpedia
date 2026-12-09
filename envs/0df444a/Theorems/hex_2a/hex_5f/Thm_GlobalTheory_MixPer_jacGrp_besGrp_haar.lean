@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_5f.Thm_GlobalTheory_MixPer_jacGrp_besGrp_haar
 -- name    : GlobalTheory.MixPer.jacGrp_besGrp_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:47:35.07212+00:00
 -- url     : https://prove2.me/theorems/2a5fbcc0-0fb2-55ab-9950-a90f553643d2

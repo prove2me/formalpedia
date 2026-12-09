@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a8.Thm_GlobalTheory_Mem_Col2_TopPtModel_topPt_last
 -- name    : GlobalTheory.Mem.Col2.TopPtModel.topPt_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:42:19.784551+00:00
 -- url     : https://prove2.me/theorems/d7a852ef-7719-5d64-9638-1862fb29e8fa

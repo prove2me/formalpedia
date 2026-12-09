@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_33.Thm_GlobalTheory_T_seeSaw_unfoldedData_eq_kernelData_at_level
 -- name    : GlobalTheory.T.seeSaw_unfoldedData_eq_kernelData_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:11:47.790079+00:00
 -- url     : https://prove2.me/theorems/a6337e82-0a36-5212-896f-b3fed0d7709e

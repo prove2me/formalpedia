@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3b.Thm_GlobalTheory_TorusMixedDecay_prod_mul_sum_mixS_le
 -- name    : GlobalTheory.TorusMixedDecay.prod_mul_sum_mixS_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:51:46.907405+00:00
 -- url     : https://prove2.me/theorems/4e3bfab8-14f5-5f74-b1fa-0c28fa693975

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_39.Thm_GlobalTheory_RelExp_exists_relative_exp_of_smooth
 -- name    : GlobalTheory.RelExp.exists_relative_exp_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:17:50.779649+00:00
 -- url     : https://prove2.me/theorems/2939b96c-b6fe-5298-bebe-ccc8ba3dc454

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_24.Def_RH1E6S11_D044_3
 -- name    : RH1E6S11_D044_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T05:05:29.509322+00:00
 -- url     : https://prove2.me/theorems/ca242c2d-a96a-4ee9-992e-1089ee703430
 -- title:

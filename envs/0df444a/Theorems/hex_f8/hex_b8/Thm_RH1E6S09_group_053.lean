@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_b8.Thm_RH1E6S09_group_053
 -- name    : RH1E6S09.group_053
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T10:37:38.570708+00:00
 -- url     : https://prove2.me/theorems/f8b8371b-0d97-4223-a9c2-fdfd9262f7ef
 -- title:

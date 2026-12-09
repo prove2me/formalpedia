@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_4f.Thm_RHX1000000_Edge_piece_11
 -- name    : RHX1000000.Edge.piece_11
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T01:53:16.368481+00:00
 -- url     : https://prove2.me/theorems/254f6eab-f4ff-4e34-9c95-fc4e61b0a917
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_46.Thm_GlobalTheory_NFJetProof_nfJet_holds
 -- name    : GlobalTheory.NFJetProof.nfJet_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:51:02.909769+00:00
 -- url     : https://prove2.me/theorems/2b460697-18ed-53bf-8ef5-dad4c9ab11d5

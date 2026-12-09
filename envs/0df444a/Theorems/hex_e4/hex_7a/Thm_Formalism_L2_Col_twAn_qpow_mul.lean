@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_7a.Thm_Formalism_L2_Col_twAn_qpow_mul
 -- name    : Formalism.L2.Col.twAn_qpow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:18:26.958554+00:00
 -- url     : https://prove2.me/theorems/e47a7f56-4f47-5f57-b18c-63bbd7f032e2

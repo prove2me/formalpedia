@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_53.Thm_Formalism_L2_Ker_ordE_eq_zero
 -- name    : Formalism.L2.Ker.ordE_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:06:08.952929+00:00
 -- url     : https://prove2.me/theorems/735375db-ad64-518a-a794-079981cce0ae

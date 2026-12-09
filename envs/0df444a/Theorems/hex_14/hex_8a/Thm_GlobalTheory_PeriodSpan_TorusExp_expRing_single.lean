@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_8a.Thm_GlobalTheory_PeriodSpan_TorusExp_expRing_single
 -- name    : GlobalTheory.PeriodSpan.TorusExp.expRing_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:12:18.070566+00:00
 -- url     : https://prove2.me/theorems/148a8f07-31bf-50fb-9727-0bba9a655592

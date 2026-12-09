@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_33.Def_RH1E5_Data023
 -- name    : RH1E5_Data023
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T20:35:52.937294+00:00
 -- url     : https://prove2.me/theorems/4233b523-f345-4db1-88eb-a6d9a8bb667d
 -- title:

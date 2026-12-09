@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_8b.Thm_GlobalTheory_HCAlphaEll_commute_lieS
 -- name    : GlobalTheory.HCAlphaEll.commute_lieS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:06:10.321266+00:00
 -- url     : https://prove2.me/theorems/718b1ac2-06c1-5d6a-9f10-1993bda8cac8

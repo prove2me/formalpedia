@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e9.Thm_GlobalTheory_T_flag_space_dimension_eq_sum_choose
 -- name    : GlobalTheory.T.flag_space_dimension_eq_sum_choose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:14:46.092014+00:00
 -- url     : https://prove2.me/theorems/6fe9551f-0cf0-50eb-9445-ba72b3d27293

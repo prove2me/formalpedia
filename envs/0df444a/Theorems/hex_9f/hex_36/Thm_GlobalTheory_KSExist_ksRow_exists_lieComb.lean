@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_36.Thm_GlobalTheory_KSExist_ksRow_exists_lieComb
 -- name    : GlobalTheory.KSExist.ksRow_exists_lieComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:11:53.214979+00:00
 -- url     : https://prove2.me/theorems/9f36e7a6-15d9-55b9-bef2-05b0fe94e13a

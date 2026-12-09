@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_76.Thm_GlobalTheory_TorRef_linA_of_fractionRing
 -- name    : GlobalTheory.TorRef.linA_of_fractionRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:49:54.92471+00:00
 -- url     : https://prove2.me/theorems/2c76c299-c079-5ef2-bafc-7aa2b706838c

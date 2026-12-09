@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_a5.Def_DusartCertData_4
 -- name    : DusartCertData_4
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:33:21.306367+00:00
 -- url     : https://prove2.me/theorems/dda54f63-6819-4217-8450-cf809b128be5
 -- title:

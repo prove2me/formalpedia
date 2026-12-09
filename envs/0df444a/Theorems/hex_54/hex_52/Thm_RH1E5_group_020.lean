@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_52.Thm_RH1E5_group_020
 -- name    : RH1E5.group_020
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T20:31:41.874198+00:00
 -- url     : https://prove2.me/theorems/54524829-82e8-4b6a-aed2-35209c6d3ccc
 -- title:

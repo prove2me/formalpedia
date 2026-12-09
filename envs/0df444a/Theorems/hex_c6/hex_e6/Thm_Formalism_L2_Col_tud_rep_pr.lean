@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e6.Thm_Formalism_L2_Col_tud_rep_pr
 -- name    : Formalism.L2.Col.tud_rep_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:48:09.830035+00:00
 -- url     : https://prove2.me/theorems/c6e6c7f4-8049-5a14-86a4-a973e3303e83

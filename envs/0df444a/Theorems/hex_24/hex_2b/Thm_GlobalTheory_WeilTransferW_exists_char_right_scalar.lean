@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2b.Thm_GlobalTheory_WeilTransferW_exists_char_right_scalar
 -- name    : GlobalTheory.WeilTransferW.exists_char_right_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:44:41.238549+00:00
 -- url     : https://prove2.me/theorems/242bd93e-46d2-5195-b5cc-4287e34159c4

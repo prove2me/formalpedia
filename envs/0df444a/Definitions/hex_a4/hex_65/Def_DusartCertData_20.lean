@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_65.Def_DusartCertData_20
 -- name    : DusartCertData_20
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:33:57.215263+00:00
 -- url     : https://prove2.me/theorems/a465010a-aecc-4ec7-b9c2-1eb16bc0c7b0
 -- title:

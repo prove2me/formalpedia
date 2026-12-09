@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_b8.Thm_GlobalTheory_ThK_CuspTransfer_isSm_of_isInd
 -- name    : GlobalTheory.ThK.CuspTransfer.isSm_of_isInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:32:17.618144+00:00
 -- url     : https://prove2.me/theorems/d1b8316f-14f5-55fc-8ff7-5ba89ccf4f9b

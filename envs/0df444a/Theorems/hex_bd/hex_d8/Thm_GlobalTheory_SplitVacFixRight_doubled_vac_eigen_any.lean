@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d8.Thm_GlobalTheory_SplitVacFixRight_doubled_vac_eigen_any
 -- name    : GlobalTheory.SplitVacFixRight.doubled_vac_eigen_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:38:43.19182+00:00
 -- url     : https://prove2.me/theorems/bdd8c9d4-58f8-5cd1-b158-f96b5aa055d4

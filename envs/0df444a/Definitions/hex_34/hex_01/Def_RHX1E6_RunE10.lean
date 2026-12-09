@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_01.Def_RHX1E6_RunE10
 -- name    : RHX1E6_RunE10
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T01:30:28.23565+00:00
 -- url     : https://prove2.me/theorems/3401f0ab-34ce-4845-8ab4-251f8a31bba0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a1.Thm_P2M_GlobalTheory_ShortModelTheta_ips_sub__f433fe104811
 -- name    : P2M_GlobalTheory_ShortModelTheta_ips_sub__f433fe104811
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:46:42.393878+00:00
 -- url     : https://prove2.me/theorems/57a1de21-3532-5ab4-9a71-bb780f462cf4

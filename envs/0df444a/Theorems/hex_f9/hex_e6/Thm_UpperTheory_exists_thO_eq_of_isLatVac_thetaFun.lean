@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e6.Thm_UpperTheory_exists_thO_eq_of_isLatVac_thetaFun
 -- name    : UpperTheory.exists_thO_eq_of_isLatVac_thetaFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:16:50.650382+00:00
 -- url     : https://prove2.me/theorems/f9e605b8-9e76-5af0-9b2b-1919af93230d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_b3.Def_PrimorialCertData_18
 -- name    : PrimorialCertData_18
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:18:54.171342+00:00
 -- url     : https://prove2.me/theorems/dab34a83-d4ae-4125-91bd-963a541c361b
 -- title:

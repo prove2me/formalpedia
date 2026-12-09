@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c9.Thm_GlobalTheory_CapKilled_zalg_mem_space
 -- name    : GlobalTheory.CapKilled.zalg_mem_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:21:34.350931+00:00
 -- url     : https://prove2.me/theorems/41c9a668-afc5-5f7e-9283-1d6b6dcc57d9

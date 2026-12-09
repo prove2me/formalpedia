@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_34.Thm_Formalism_MainNotions_NormalSetCounting_mem_span_list
 -- name    : Formalism.MainNotions.NormalSetCounting.mem_span_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:16:11.805484+00:00
 -- url     : https://prove2.me/theorems/a0347f09-c116-59cb-9874-558ca3ea94e8

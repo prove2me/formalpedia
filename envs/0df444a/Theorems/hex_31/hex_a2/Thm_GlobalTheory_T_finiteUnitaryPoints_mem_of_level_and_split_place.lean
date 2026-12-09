@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a2.Thm_GlobalTheory_T_finiteUnitaryPoints_mem_of_level_and_split_place
 -- name    : GlobalTheory.T.finiteUnitaryPoints_mem_of_level_and_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:07:19.706017+00:00
 -- url     : https://prove2.me/theorems/31a2d38f-7590-57b4-a8b2-9b7ee923ee8f

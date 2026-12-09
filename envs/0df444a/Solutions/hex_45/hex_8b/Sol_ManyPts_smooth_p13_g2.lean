@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for ManyPts.smooth_p13_g2
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-12-06T02:47:38.477739+00:00
 -- url     : https://prove2.me/submissions/062d2fbd-8ecc-4e5e-b615-437cce8528f8
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_76.Thm_GlobalTheory_CompanionTheory_PcB_sh_rat
 -- name    : GlobalTheory.CompanionTheory.PcB.sh_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:06:11.011676+00:00
 -- url     : https://prove2.me/theorems/4676b08c-1ca5-55bb-89f1-706963ecd120

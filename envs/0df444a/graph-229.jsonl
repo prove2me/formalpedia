@@ -89365,10 +89365,10 @@
 {"parent": "GlobalTheory.HeisTranslCR.dRho_eq_at", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_FockVacuumAnnihilationEquationRealCoordinates", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.ExtZero.isHalf_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExtendByZeroTargetTensorRowProduct", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.ExtZero.isHalf_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LatIndLastKerRow", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.fourierJacobi_bessel_flatMap_unipotent_law", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FourierJacobiBesselFlatMapUnipotentLaw", "via": ["statement"]}
-{"parent": "GlobalTheory.T.fourierJacobi_bessel_flatMap_unipotent_law", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["statement"]}
-{"parent": "GlobalTheory.T.fourierJacobi_bessel_flatMap_unipotent_law", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ExistsUnitarySupportedAtPlaceOfMulEqIdem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.fourierJacobi_bessel_flatMap_unipotent_law", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FourierJacobiBesselFlatMapUnipotentLawStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.fourierJacobi_bessel_flatMap_unipotent_law", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FourierJacobiBesselFlatMapUnipotentLaw", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.fourierJacobi_bessel_flatMap_unipotent_law", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.fourierJacobi_bessel_flatMap_unipotent_law", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ExistsUnitarySupportedAtPlaceOfMulEqIdem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.fourierJacobi_bessel_flatMap_unipotent_law", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FourierJacobiBesselFlatMapUnipotentLawStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2000", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaComplete.limit_theta", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SobContId", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaComplete.limit_theta", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaFunctionsOpenLevelCompleteSobolev", "via": ["solution", "statement"]}
@@ -99008,13 +99008,13 @@
 {"parent": "GlobalTheory.AvgMid.biComb_sum", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ValLast", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AvgMid.biComb_sum", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BiThetaOfVac", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AvgMid.biComb_sum", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdelicUnitaryTopology", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LocMod.normalFrames_and_basePoint_exist", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNormalFramesAndBasePointSplitPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.LocMod.normalFrames_and_basePoint_exist", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselFourierJacobiNormalFramesExistSplitPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.LocMod.normalFrames_and_basePoint_exist", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_RealIdemMulOfReal", "via": ["statement"]}
-{"parent": "GlobalTheory.LocMod.normalFrames_and_basePoint_exist", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsCombAt", "via": ["statement"]}
-{"parent": "GlobalTheory.LocMod.normalFrames_and_basePoint_exist", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["statement"]}
-{"parent": "GlobalTheory.LocMod.normalFrames_and_basePoint_exist", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceLocalGroupElementsJacobiBesselStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.LocMod.normalFrames_and_basePoint_exist", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_AllPositions", "via": ["statement"]}
+{"parent": "GlobalTheory.LocMod.normalFrames_and_basePoint_exist", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNormalFramesAndBasePointSplitPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocMod.normalFrames_and_basePoint_exist", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselFourierJacobiNormalFramesExistSplitPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocMod.normalFrames_and_basePoint_exist", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_RealIdemMulOfReal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocMod.normalFrames_and_basePoint_exist", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsCombAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocMod.normalFrames_and_basePoint_exist", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocMod.normalFrames_and_basePoint_exist", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceLocalGroupElementsJacobiBesselStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocMod.normalFrames_and_basePoint_exist", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_AllPositions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.index_integralMatrices_in_substitution_image", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IndexIntegralMatricesInSubstitutionImage", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.index_integralMatrices_in_substitution_image", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IndexIntegralMatricesInSubstitutionImageStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.index_integralMatrices_in_substitution_image", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LawLoc", "via": ["solution", "statement"]}

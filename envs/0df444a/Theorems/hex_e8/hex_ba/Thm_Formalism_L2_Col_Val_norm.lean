@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ba.Thm_Formalism_L2_Col_Val_norm
 -- name    : Formalism.L2.Col.Val.norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:44:25.62243+00:00
 -- url     : https://prove2.me/theorems/e8ba03cd-8841-5cc8-b3c9-4ad60e7e33b4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_f9.Def_RH1E6S10_D020_3
 -- name    : RH1E6S10_D020_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T22:15:18.943967+00:00
 -- url     : https://prove2.me/theorems/47f9834e-05e6-44d5-8fd8-16439e73708b
 -- title:

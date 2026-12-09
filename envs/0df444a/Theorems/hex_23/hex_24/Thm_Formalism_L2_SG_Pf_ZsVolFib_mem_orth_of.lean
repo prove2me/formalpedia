@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_24.Thm_Formalism_L2_SG_Pf_ZsVolFib_mem_orth_of
 -- name    : Formalism.L2.SG.Pf.ZsVolFib.mem_orth_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:27:29.440956+00:00
 -- url     : https://prove2.me/theorems/23247f3f-fc63-5e0e-9a9a-d95824e06d8b

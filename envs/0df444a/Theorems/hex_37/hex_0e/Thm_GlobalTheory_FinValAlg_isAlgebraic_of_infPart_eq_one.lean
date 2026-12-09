@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_0e.Thm_GlobalTheory_FinValAlg_isAlgebraic_of_infPart_eq_one
 -- name    : GlobalTheory.FinValAlg.isAlgebraic_of_infPart_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:24:11.201832+00:00
 -- url     : https://prove2.me/theorems/370e0a71-b97d-5a2f-b8e0-aa291906c97d

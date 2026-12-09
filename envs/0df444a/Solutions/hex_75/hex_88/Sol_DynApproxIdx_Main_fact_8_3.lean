@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.fact_8_3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-09T15:05:03.860453+00:00
 -- url     : https://prove2.me/submissions/6dca4e72-2729-4826-a132-e88c9c8185da
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_e9.hex_0d.Thm_DynApproxIdx_Main_RangeTree_build_catalogs
 import Theorems.hex_3c.hex_97.Thm_DynApproxIdx_Main_RangeTree_erase_catalog_path

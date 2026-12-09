@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_6f.Thm_RH1E6S12_seg
 -- name    : RH1E6S12.seg
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T17:43:06.956475+00:00
 -- url     : https://prove2.me/theorems/dd6f64b9-2510-4b3b-925c-11e8b1a57125
 -- title:

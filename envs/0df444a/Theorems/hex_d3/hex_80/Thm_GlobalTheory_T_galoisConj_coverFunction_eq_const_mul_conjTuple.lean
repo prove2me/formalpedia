@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_80.Thm_GlobalTheory_T_galoisConj_coverFunction_eq_const_mul_conjTuple
 -- name    : GlobalTheory.T.galoisConj_coverFunction_eq_const_mul_conjTuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:13:57.394133+00:00
 -- url     : https://prove2.me/theorems/d3808554-da8e-5621-9a60-b0b076aaec10

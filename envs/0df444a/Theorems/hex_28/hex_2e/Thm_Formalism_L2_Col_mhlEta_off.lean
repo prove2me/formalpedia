@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2e.Thm_Formalism_L2_Col_mhlEta_off
 -- name    : Formalism.L2.Col.mhlEta_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:05:22.230379+00:00
 -- url     : https://prove2.me/theorems/282ecd4d-dc44-5d05-9e7f-019cad07a9f1

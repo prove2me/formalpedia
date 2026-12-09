@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for ManyPts.count_p13_g2
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-12-06T02:47:35.986923+00:00
 -- url     : https://prove2.me/submissions/b358715b-1350-487a-bbad-e871a412c02f
 

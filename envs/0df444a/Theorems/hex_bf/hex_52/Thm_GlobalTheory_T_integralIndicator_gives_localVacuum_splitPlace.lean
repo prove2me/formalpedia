@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_52.Thm_GlobalTheory_T_integralIndicator_gives_localVacuum_splitPlace
 -- name    : GlobalTheory.T.integralIndicator_gives_localVacuum_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:06:04.459674+00:00
 -- url     : https://prove2.me/theorems/bf529fd9-3a42-5a4b-868f-26bde2280854

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_8e.Thm_RHX1000000_Edge_hAH
 -- name    : RHX1000000.Edge.hAH
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T08:13:02.443986+00:00
 -- url     : https://prove2.me/theorems/568e86bd-17ad-4152-9f0c-fdaf8c5f4f1e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_46.Thm_GlobalTheory_Unf_layers_integral
 -- name    : GlobalTheory.Unf.layers_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:17:54.710181+00:00
 -- url     : https://prove2.me/theorems/6446c120-51fd-583d-bdd8-d9f886df5f25

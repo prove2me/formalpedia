@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_84.Thm_HlawkaSchatten_DiagonalConstruction_campaign_cutoff32
 -- name    : HlawkaSchatten.DiagonalConstruction.campaign_cutoff32
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T13:16:22.589099+00:00
 -- url     : https://prove2.me/theorems/6e8430ce-7c32-4b82-9a1b-d7fcd67fdeb3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_3e.Thm_KernelRamsey_testBit_complementRows
 -- name    : KernelRamsey.testBit_complementRows
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:43:02.806893+00:00
 -- url     : https://prove2.me/theorems/153eac93-9671-44cb-9e8d-a8161d2bede5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_ca.Def_RH1E6S02_D079_2
 -- name    : RH1E6S02_D079_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T04:55:23.690086+00:00
 -- url     : https://prove2.me/theorems/94cadab3-4108-467e-85a0-e2d0ee6183f1
 -- title:

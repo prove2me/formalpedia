@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6d.Thm_Formalism_L2_Col_mhl_cosets_out
 -- name    : Formalism.L2.Col.mhl_cosets_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:04:52.042949+00:00
 -- url     : https://prove2.me/theorems/8b6dc7bc-cfd7-5b2c-941a-ce87134a4a80

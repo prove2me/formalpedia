@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_2a.Thm_RHX_runO_add
 -- name    : RHX.runO_add
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:47:14.041788+00:00
 -- url     : https://prove2.me/theorems/712aca80-1bb0-4b34-8446-4551f26c1aa4
 -- title:

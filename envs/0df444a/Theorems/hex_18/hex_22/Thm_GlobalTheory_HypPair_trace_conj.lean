@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_22.Thm_GlobalTheory_HypPair_trace_conj
 -- name    : GlobalTheory.HypPair.trace_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:11:21.516607+00:00
 -- url     : https://prove2.me/theorems/1822e5ef-b1b2-595c-9c3c-943d1e94d09a

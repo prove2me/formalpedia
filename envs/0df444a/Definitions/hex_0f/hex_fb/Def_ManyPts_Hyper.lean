@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_fb.Def_ManyPts_Hyper
 -- name    : ManyPts_Hyper
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-12-06T02:31:10.131985+00:00
 -- url     : https://prove2.me/theorems/0ffbb8ef-8ff1-593a-8bfa-1bc29cfd7509
 -- title:

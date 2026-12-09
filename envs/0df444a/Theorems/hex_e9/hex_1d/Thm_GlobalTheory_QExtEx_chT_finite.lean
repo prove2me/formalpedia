@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1d.Thm_GlobalTheory_QExtEx_chT_finite
 -- name    : GlobalTheory.QExtEx.chT_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:46:05.179483+00:00
 -- url     : https://prove2.me/theorems/e91d382e-1445-578d-8c60-0d02d2bf989b

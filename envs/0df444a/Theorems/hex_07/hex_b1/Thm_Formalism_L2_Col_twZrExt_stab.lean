@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b1.Thm_Formalism_L2_Col_twZrExt_stab
 -- name    : Formalism.L2.Col.twZrExt_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:06:10.165951+00:00
 -- url     : https://prove2.me/theorems/07b14faa-8415-59dd-b5ad-537d657ffd59

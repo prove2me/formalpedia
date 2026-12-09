@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_fa.Def_RH1E6S15_D055_0
 -- name    : RH1E6S15_D055_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T11:06:47.035224+00:00
 -- url     : https://prove2.me/theorems/67fa24b7-a6a6-46fe-a27c-b2255c14feba
 -- title:

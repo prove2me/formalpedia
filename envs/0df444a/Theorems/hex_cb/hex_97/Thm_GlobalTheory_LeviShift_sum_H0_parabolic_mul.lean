@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_97.Thm_GlobalTheory_LeviShift_sum_H0_parabolic_mul
 -- name    : GlobalTheory.LeviShift.sum_H0_parabolic_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:04:11.399041+00:00
 -- url     : https://prove2.me/theorems/cb97d1ee-e65c-5aad-8ec0-02cb666a3bdb

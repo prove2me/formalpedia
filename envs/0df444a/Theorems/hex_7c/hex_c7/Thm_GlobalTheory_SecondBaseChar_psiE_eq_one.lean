@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c7.Thm_GlobalTheory_SecondBaseChar_psiE_eq_one
 -- name    : GlobalTheory.SecondBaseChar.psiE_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:06:45.627616+00:00
 -- url     : https://prove2.me/theorems/7cc7e2aa-4a96-5332-8086-624735eb84b0

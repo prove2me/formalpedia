@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7a.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Untw_hasInfCharGL_tw
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Untw.hasInfCharGL_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:07:18.21392+00:00
 -- url     : https://prove2.me/theorems/fe7a428e-5685-5f99-b201-14c0d1dfe6fb

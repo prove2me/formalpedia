@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_5d.Thm_PositivityTheory_Rg_Sw_Glob_thLin_of
 -- name    : PositivityTheory.Rg.Sw.Glob.thLin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:14:16.73575+00:00
 -- url     : https://prove2.me/theorems/925dec76-1128-5721-aa6f-296ff4f3b369

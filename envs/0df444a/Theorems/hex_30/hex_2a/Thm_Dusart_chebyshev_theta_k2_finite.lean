@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_2a.Thm_Dusart_chebyshev_theta_k2_finite
 -- name    : Dusart.chebyshev_theta_k2_finite
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T21:58:18.781772+00:00
 -- url     : https://prove2.me/theorems/302a7138-f59c-4188-b234-81b54a5bf65f
 -- title:

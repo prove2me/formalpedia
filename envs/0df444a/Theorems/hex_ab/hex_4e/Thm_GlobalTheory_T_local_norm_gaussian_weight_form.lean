@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_4e.Thm_GlobalTheory_T_local_norm_gaussian_weight_form
 -- name    : GlobalTheory.T.local_norm_gaussian_weight_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:40:48.290871+00:00
 -- url     : https://prove2.me/theorems/ab4edb18-fa79-56c6-bca4-51d1c2a8070e

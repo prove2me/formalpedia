@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_04.Thm_GlobalTheory_IntFam_CoordPow_val_unit
 -- name    : GlobalTheory.IntFam.CoordPow.val_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:35:16.000993+00:00
 -- url     : https://prove2.me/theorems/7104fe12-d710-599f-bf2f-ba146fd72b9b

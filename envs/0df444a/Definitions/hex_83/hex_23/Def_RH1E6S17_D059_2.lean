@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_23.Def_RH1E6S17_D059_2
 -- name    : RH1E6S17_D059_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T22:52:09.354297+00:00
 -- url     : https://prove2.me/theorems/8323d607-c0de-4cfd-996d-6b95f9cac688
 -- title:

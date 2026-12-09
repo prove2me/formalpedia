@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_5c.Thm_Formalism_L2_Ker_ite_neB
 -- name    : Formalism.L2.Ker.ite_neB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:06:38.354177+00:00
 -- url     : https://prove2.me/theorems/f15ccc2c-5a77-5045-b528-f82154926905

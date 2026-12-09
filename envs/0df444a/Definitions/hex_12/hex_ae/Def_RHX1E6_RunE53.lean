@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_ae.Def_RHX1E6_RunE53
 -- name    : RHX1E6_RunE53
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T06:03:00.449878+00:00
 -- url     : https://prove2.me/theorems/12aecb18-a306-442d-9044-613efe8b4ac1
 -- title:

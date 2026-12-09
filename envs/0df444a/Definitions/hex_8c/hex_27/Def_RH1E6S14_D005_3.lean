@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_27.Def_RH1E6S14_D005_3
 -- name    : RH1E6S14_D005_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T02:44:24.266854+00:00
 -- url     : https://prove2.me/theorems/8c27a61d-346f-402d-b833-0355f983cc37
 -- title:

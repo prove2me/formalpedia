@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_1a.Thm_GlobalTheory_Published_SiegelSectionIwasawa_siegel_section_levi_mul_eq_abs_det_pow
 -- name    : GlobalTheory.Published.SiegelSectionIwasawa.siegel_section_levi_mul_eq_abs_det_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:44:09.547657+00:00
 -- url     : https://prove2.me/theorems/151aa32a-6eba-5d8d-8438-999ca2ff5f4d

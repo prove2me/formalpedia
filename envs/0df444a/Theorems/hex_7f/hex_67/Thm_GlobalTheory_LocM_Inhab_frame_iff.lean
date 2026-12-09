@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_67.Thm_GlobalTheory_LocM_Inhab_frame_iff
 -- name    : GlobalTheory.LocM.Inhab.frame_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:47:37.249292+00:00
 -- url     : https://prove2.me/theorems/7f679eed-0c1e-56f8-8e81-0bb39036d5b0

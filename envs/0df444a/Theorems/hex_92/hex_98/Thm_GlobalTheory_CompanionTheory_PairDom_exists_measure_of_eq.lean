@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_98.Thm_GlobalTheory_CompanionTheory_PairDom_exists_measure_of_eq
 -- name    : GlobalTheory.CompanionTheory.PairDom.exists_measure_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:27:54.009374+00:00
 -- url     : https://prove2.me/theorems/9298b92a-8a92-5470-93c2-24943fb7b672

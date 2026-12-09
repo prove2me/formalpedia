@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_0a.Thm_GlobalTheory_T_skew_plane_jacobian_identity
 -- name    : GlobalTheory.T.skew_plane_jacobian_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:04:14.165437+00:00
 -- url     : https://prove2.me/theorems/e80a43d8-1cf0-5ab9-9737-f0a2bcdb2571

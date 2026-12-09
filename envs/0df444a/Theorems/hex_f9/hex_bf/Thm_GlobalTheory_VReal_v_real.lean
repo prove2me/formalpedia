@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_bf.Thm_GlobalTheory_VReal_v_real
 -- name    : GlobalTheory.VReal.v_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:29:24.670486+00:00
 -- url     : https://prove2.me/theorems/f9bffe3b-89bd-581e-905e-fb9389cc2bd0

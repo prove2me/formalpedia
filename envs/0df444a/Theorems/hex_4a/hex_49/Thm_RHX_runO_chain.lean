@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_49.Thm_RHX_runO_chain
 -- name    : RHX.runO_chain
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:47:16.750948+00:00
 -- url     : https://prove2.me/theorems/4a4987dd-afc2-43b0-9de3-2d48491629f5
 -- title:

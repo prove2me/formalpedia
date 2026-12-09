@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_37.Def_RH1E6S10_D025_1
 -- name    : RH1E6S10_D025_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T22:24:31.43377+00:00
 -- url     : https://prove2.me/theorems/ca376fae-6600-403d-ac7c-c6613ae41e5c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_29.Thm_QCapNoEncoding_theorem_1
 -- name    : QCapNoEncoding.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:39:40.055053+00:00
 -- url     : https://prove2.me/theorems/88298617-9d0c-53d9-8d4d-6da1189edfde

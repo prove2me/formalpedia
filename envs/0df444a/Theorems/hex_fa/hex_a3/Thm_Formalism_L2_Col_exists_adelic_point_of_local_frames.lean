@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a3.Thm_Formalism_L2_Col_exists_adelic_point_of_local_frames
 -- name    : Formalism.L2.Col.exists_adelic_point_of_local_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:05:28.717564+00:00
 -- url     : https://prove2.me/theorems/faa380e2-a4e9-5433-8d48-1b9162c101df

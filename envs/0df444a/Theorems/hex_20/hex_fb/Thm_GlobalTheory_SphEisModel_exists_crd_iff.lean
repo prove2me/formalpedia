@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_fb.Thm_GlobalTheory_SphEisModel_exists_crd_iff
 -- name    : GlobalTheory.SphEisModel.exists_crd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:06:47.369664+00:00
 -- url     : https://prove2.me/theorems/20fb2420-b0c7-50b7-ac05-4d09f8057041

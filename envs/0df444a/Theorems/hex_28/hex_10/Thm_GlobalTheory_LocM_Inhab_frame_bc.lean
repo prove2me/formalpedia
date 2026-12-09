@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_10.Thm_GlobalTheory_LocM_Inhab_frame_bc
 -- name    : GlobalTheory.LocM.Inhab.frame_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:08:27.156127+00:00
 -- url     : https://prove2.me/theorems/28100f7f-99ee-5332-8cdc-a11e34edaecb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_23.Thm_GlobalTheory_LogMean_LogBallBd_shrink
 -- name    : GlobalTheory.LogMean.LogBallBd.shrink
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:34:18.647503+00:00
 -- url     : https://prove2.me/theorems/ae23f0a0-e12f-5f88-b891-706a64629494

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d9.Thm_GlobalTheory_AdTh_SerCore_lieFac_eq_inv_sqrt_two_pi_pow
 -- name    : GlobalTheory.AdTh.SerCore.lieFac_eq_inv_sqrt_two_pi_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:27:29.511456+00:00
 -- url     : https://prove2.me/theorems/b6d93fc7-6058-563d-84b7-c64a2ba89b10

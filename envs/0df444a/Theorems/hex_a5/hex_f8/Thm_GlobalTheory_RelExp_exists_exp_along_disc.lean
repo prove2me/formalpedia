@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f8.Thm_GlobalTheory_RelExp_exists_exp_along_disc
 -- name    : GlobalTheory.RelExp.exists_exp_along_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:17:13.949639+00:00
 -- url     : https://prove2.me/theorems/a5f8d847-29e3-5056-913c-eb81b34bf4c4

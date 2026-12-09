@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b9.Thm_GlobalTheory_TorsConst_sc_sc
 -- name    : GlobalTheory.TorsConst.sc_sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:44:21.207389+00:00
 -- url     : https://prove2.me/theorems/c2b96c5c-52f7-5819-a4ee-5f830a2359b9

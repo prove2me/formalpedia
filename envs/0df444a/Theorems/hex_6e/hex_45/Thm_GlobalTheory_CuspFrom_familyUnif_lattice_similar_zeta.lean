@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_45.Thm_GlobalTheory_CuspFrom_familyUnif_lattice_similar_zeta
 -- name    : GlobalTheory.CuspFrom.familyUnif_lattice_similar_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:42:44.224544+00:00
 -- url     : https://prove2.me/theorems/6e454e31-9e66-5a83-8d34-a57e1f2df5b9

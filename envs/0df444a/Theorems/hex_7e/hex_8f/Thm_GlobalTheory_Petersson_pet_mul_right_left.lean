@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8f.Thm_GlobalTheory_Petersson_pet_mul_right_left
 -- name    : GlobalTheory.Petersson.pet_mul_right_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:44:48.433402+00:00
 -- url     : https://prove2.me/theorems/7e8f3913-b1ba-5709-91d0-34f6d0dc8891

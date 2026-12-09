@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a4.Thm_GlobalTheory_T_levi_haar_stabilizer_measure
 -- name    : GlobalTheory.T.levi_haar_stabilizer_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:45:09.088469+00:00
 -- url     : https://prove2.me/theorems/c2a4456d-e1bf-58aa-b375-a6a137bd50d3

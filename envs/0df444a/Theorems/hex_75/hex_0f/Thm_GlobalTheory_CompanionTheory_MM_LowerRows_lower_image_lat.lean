@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0f.Thm_GlobalTheory_CompanionTheory_MM_LowerRows_lower_image_lat
 -- name    : GlobalTheory.CompanionTheory.MM.LowerRows.lower_image_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:04:26.309208+00:00
 -- url     : https://prove2.me/theorems/750fc9ac-773b-51f3-8061-1e5e0f9fe574

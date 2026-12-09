@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_04.Thm_GlobalTheory_Core_exists_ptVal
 -- name    : GlobalTheory.Core.exists_ptVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:01:28.608349+00:00
 -- url     : https://prove2.me/theorems/ac04178c-2754-5b3d-9aee-abf6d9520691

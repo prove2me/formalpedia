@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_1e.Thm_GlobalTheory_LocGl_local_group
 -- name    : GlobalTheory.LocGl.local_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:46:19.714504+00:00
 -- url     : https://prove2.me/theorems/581e5c4a-77a5-5e82-b12e-6821052b2113

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_3b.Thm_GlobalTheory_T_poincareSeries_smooth_moderateGrowth_deriv
 -- name    : GlobalTheory.T.poincareSeries_smooth_moderateGrowth_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:52:18.31348+00:00
 -- url     : https://prove2.me/theorems/a63b2237-3f10-5e29-a28d-d2651c602bfa

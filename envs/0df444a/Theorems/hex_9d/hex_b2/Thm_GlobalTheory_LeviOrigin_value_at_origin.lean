@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b2.Thm_GlobalTheory_LeviOrigin_value_at_origin
 -- name    : GlobalTheory.LeviOrigin.value_at_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:02:05.4869+00:00
 -- url     : https://prove2.me/theorems/9db22d69-780f-5498-89f8-7abe0d883f80

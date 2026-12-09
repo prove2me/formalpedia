@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0c.Thm_GlobalTheory_SvNAnyChar_stoneVonNeumann_any_char
 -- name    : GlobalTheory.SvNAnyChar.stoneVonNeumann_any_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:46:38.831043+00:00
 -- url     : https://prove2.me/theorems/590c2082-d03d-5a93-8c38-7756c2fd5f48

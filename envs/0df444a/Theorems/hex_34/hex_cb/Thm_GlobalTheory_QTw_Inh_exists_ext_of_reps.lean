@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_cb.Thm_GlobalTheory_QTw_Inh_exists_ext_of_reps
 -- name    : GlobalTheory.QTw.Inh.exists_ext_of_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:37:46.927401+00:00
 -- url     : https://prove2.me/theorems/34cb71fa-8208-511f-9b81-fa9567172a54

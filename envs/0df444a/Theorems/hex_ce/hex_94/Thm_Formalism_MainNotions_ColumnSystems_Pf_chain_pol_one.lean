@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_94.Thm_Formalism_MainNotions_ColumnSystems_Pf_chain_pol_one
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.chain_pol_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:06:17.77753+00:00
 -- url     : https://prove2.me/theorems/ce94665b-b825-569d-8834-68274c6ad41d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4d.Thm_GlobalTheory_T_exists_linear_functional_good_place
 -- name    : GlobalTheory.T.exists_linear_functional_good_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:48:04.31441+00:00
 -- url     : https://prove2.me/theorems/c44d624f-288a-5d36-a6cb-535f7cd60343

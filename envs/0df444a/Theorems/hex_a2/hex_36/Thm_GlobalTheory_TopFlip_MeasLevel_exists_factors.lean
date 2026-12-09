@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_36.Thm_GlobalTheory_TopFlip_MeasLevel_exists_factors
 -- name    : GlobalTheory.TopFlip.MeasLevel.exists_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:18:30.591168+00:00
 -- url     : https://prove2.me/theorems/a2361319-8a0e-5582-9210-1c8ff680f88c

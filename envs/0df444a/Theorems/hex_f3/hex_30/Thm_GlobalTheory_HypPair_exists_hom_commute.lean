@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_30.Thm_GlobalTheory_HypPair_exists_hom_commute
 -- name    : GlobalTheory.HypPair.exists_hom_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:42:20.093515+00:00
 -- url     : https://prove2.me/theorems/f330dc92-8836-5f7b-9763-e5fc30f4ea18

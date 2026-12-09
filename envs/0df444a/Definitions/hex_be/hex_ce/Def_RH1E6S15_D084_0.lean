@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_ce.Def_RH1E6S15_D084_0
 -- name    : RH1E6S15_D084_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T13:11:25.305797+00:00
 -- url     : https://prove2.me/theorems/becee825-b15c-4018-a554-49ff03819021
 -- title:

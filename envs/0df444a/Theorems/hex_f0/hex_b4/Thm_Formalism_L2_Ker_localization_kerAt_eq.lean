@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b4.Thm_Formalism_L2_Ker_localization_kerAt_eq
 -- name    : Formalism.L2.Ker.localization_kerAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:10:44.343396+00:00
 -- url     : https://prove2.me/theorems/f0b48fa6-ef10-53a5-9d64-2d12024f5180

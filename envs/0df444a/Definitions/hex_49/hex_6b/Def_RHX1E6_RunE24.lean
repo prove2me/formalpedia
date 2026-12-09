@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_6b.Def_RHX1E6_RunE24
 -- name    : RHX1E6_RunE24
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T02:54:41.2578+00:00
 -- url     : https://prove2.me/theorems/496bebd0-5ca7-45f0-8f5f-afa66aedb560
 -- title:

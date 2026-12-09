@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_1a.Thm_PositivityTheory_jumpWindows_firstGeometricCondition_of_properties
 -- name    : PositivityTheory.jumpWindows.firstGeometricCondition_of_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:11:45.233643+00:00
 -- url     : https://prove2.me/theorems/ba1aa13e-5ec6-570a-9437-4d2335d86755

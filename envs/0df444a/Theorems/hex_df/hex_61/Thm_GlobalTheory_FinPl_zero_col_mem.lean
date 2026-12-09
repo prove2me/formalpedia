@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_61.Thm_GlobalTheory_FinPl_zero_col_mem
 -- name    : GlobalTheory.FinPl.zero_col_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:40:04.194099+00:00
 -- url     : https://prove2.me/theorems/df6112f5-0029-555d-86d7-6e198ae0b04f

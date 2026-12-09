@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2d.Thm_GlobalTheory_Mem_R3_LiftBrg_ActQ_act_key
 -- name    : GlobalTheory.Mem.R3.LiftBrg.ActQ.act_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:34:24.365824+00:00
 -- url     : https://prove2.me/theorems/942dbc97-bb3b-58b3-9c98-0b12b315d42d

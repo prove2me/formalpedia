@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_31.Def_RH1E6S11_D051_1
 -- name    : RH1E6S11_D051_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T05:25:06.887953+00:00
 -- url     : https://prove2.me/theorems/ca31fc86-69fc-4452-8805-2d608bae50be
 -- title:

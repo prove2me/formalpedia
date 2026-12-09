@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_82.Thm_GlobalTheory_T_exists_finite_extension_degree_dvd_card_invariants
 -- name    : GlobalTheory.T.exists_finite_extension_degree_dvd_card_invariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:54:39.907692+00:00
 -- url     : https://prove2.me/theorems/1f82d7ee-17f4-5abf-9dca-9b16c585ffd9

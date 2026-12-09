@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_99.Thm_GlobalTheory_T_integrable_standardPair_theta_weilRange
 -- name    : GlobalTheory.T.integrable_standardPair_theta_weilRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:48:36.624315+00:00
 -- url     : https://prove2.me/theorems/4699d32f-50b4-519e-911f-60052f01f2d3

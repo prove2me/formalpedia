@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_a0.Thm_RH1E6S12_group_073
 -- name    : RH1E6S12.group_073
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T16:50:52.412017+00:00
 -- url     : https://prove2.me/theorems/83a0e7ab-a98c-4f72-aac2-30e3bf198f8a
 -- title:

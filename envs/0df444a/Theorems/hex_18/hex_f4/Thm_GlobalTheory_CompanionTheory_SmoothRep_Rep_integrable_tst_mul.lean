@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f4.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_integrable_tst_mul
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.integrable_tst_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:29:30.803889+00:00
 -- url     : https://prove2.me/theorems/18f46263-783b-5077-9d64-5a5f9061aa79

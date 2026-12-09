@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_36.Def_RH1E6S13_D064_0
 -- name    : RH1E6S13_D064_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T00:31:36.498813+00:00
 -- url     : https://prove2.me/theorems/3a3607ae-5a9a-4f9f-b502-9ef3840496c3
 -- title:

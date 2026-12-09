@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6e.Thm_Strehler2026_theorem_12_instances
 -- name    : Strehler2026.theorem_12_instances
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:42:25.679565+00:00
 -- url     : https://prove2.me/theorems/8b6e99fa-4369-55dc-9e11-1ba23767e538

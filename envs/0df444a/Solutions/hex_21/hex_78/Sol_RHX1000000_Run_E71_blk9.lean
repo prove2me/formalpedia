@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX1000000.Run.E71.blk9
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T08:04:54.247687+00:00
 -- url     : https://prove2.me/submissions/9b4ebc38-cf9e-4c39-b08d-ae413178b53a
 

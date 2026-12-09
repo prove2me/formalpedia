@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_ca.Def_RH1E6S11_D089_3
 -- name    : RH1E6S11_D089_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T07:17:08.331734+00:00
 -- url     : https://prove2.me/theorems/8dca24b9-a725-4091-aa0a-b45c53c887b6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_83.Thm_GlobalTheory_ConjDeriv_conjCoord_apply
 -- name    : GlobalTheory.ConjDeriv.conjCoord_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:10:31.285905+00:00
 -- url     : https://prove2.me/theorems/6d83ad9a-3f75-558b-ade1-24b46ea9fe94

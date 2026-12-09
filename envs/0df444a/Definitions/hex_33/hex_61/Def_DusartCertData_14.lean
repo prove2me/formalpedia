@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_61.Def_DusartCertData_14
 -- name    : DusartCertData_14
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:34:34.221514+00:00
 -- url     : https://prove2.me/theorems/33613b2c-41e6-4bdf-9f32-faa82617b9d2
 -- title:

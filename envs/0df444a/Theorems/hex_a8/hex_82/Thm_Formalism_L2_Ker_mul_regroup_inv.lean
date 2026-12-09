@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_82.Thm_Formalism_L2_Ker_mul_regroup_inv
 -- name    : Formalism.L2.Ker.mul_regroup_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:08:00.252823+00:00
 -- url     : https://prove2.me/theorems/a8829c80-4858-53b7-9094-e86249d545c1

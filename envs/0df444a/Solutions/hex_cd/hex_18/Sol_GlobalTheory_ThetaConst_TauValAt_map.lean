@@ -1,0 +1,53 @@
+-- Prove2me | solution 1 for GlobalTheory.ThetaConst.TauValAt.map
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-09T18:41:12.700706+00:00
+-- url     : https://prove2.me/submissions/76f343e7-9fc3-4c6d-b172-c90166554e56
+
+import Mathlib
+import Definitions.hex_5c.hex_04.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsIsLevWithGeometric
+import Definitions.hex_e9.hex_9c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsHomogeneousCompIdeal
+import Definitions.hex_46.hex_81.Def_Development_AbelianVarietyTheory_Definitions_Foundations_ExistsFlatSecRankZero
+import Definitions.hex_95.hex_43.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FlagComponentFramedPointFrame
+import Definitions.hex_1b.hex_ee.Def_Development_AbelianVarietyTheory_Definitions_TorusSections_IsTorusOf
+import Definitions.hex_07.hex_4c.Def_Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_CardLevGrpAndSpan
+import Definitions.hex_07.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_IsEtaRuleExistsUniqueMemSec
+import Definitions.hex_ca.hex_d5.Def_Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsShiftNullValNeZero
+import Definitions.hex_c0.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_CovolumeBounds_EqZeroOfEvalGridEqZeroOfTotalDegreeLe
+import Definitions.hex_9b.hex_82.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsIsTauZeroNonzeroAll
+import Theorems.hex_7e.hex_d4.Thm_GlobalTheory_ThetaConst_TauValAt_map_eq
+import Theorems.hex_66.hex_91.Thm_GlobalTheory_ThetaConst_exists_tauValAt
+import Theorems.hex_01.hex_ac.Thm_GlobalTheory_ThetaConst_TauValAt_dvd
+import Theorems.hex_e2.hex_29.Thm_GlobalTheory_MatchRigid_map_eq
+import Theorems.hex_fc.hex_74.Thm_GlobalTheory_TorusQuotientLift_Graded_map_eq
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.ThetaConst
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor Formalism.L2.Pj GlobalTheory.EtaForm
+open GlobalTheory.AllWt GlobalTheory.FlatLine GlobalTheory.ShFam GlobalTheory.CompHt
+attribute [local instance] Over.cartesianMonoidalCategory
+variable {E : Type} [Field E] [NumberField E] [IsCMField E] {H : ReciprocityTheory.ChartRestriction.G.Geo.Tor.Host E} {Dw : Datum H}
+  {l : Level H}
+variable (Xo : Moduli Dw l) (c : Coeff l)
+variable {Xo c}
+variable {R : ℕ} {J : Type} [Fintype J] {n : ℕ} {cf : J → ℤ} {x : J → Fin n → LatMod Dw (R ^ 4)}
+namespace GlobalTheory.ThetaConst
+namespace TauValAt
+theorem _root_.solution (hR : Odd R) {S T : Type} [CommRing S] [Algebra c.F S] [CommRing T] [Algebra c.F T]
+    (φ : S →ₐ[c.F] T) {y₀ : FrPt Xo c S} {y : FrPt Xo c T} (hm : FrMap φ y₀ y) {v₀ : S}
+    (h₀ : TauValAt Xo c R cf x y₀ v₀) : TauValAt Xo c R cf x y (φ v₀) := by
+  obtain ⟨v, hv⟩ := exists_tauValAt cf x hR h₀.dvd y
+  rwa [TauValAt.map_eq hR φ hm h₀ hv]
+end TauValAt
+end GlobalTheory.ThetaConst

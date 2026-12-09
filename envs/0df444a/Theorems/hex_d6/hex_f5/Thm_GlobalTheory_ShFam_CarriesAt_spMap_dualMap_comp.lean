@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f5.Thm_GlobalTheory_ShFam_CarriesAt_spMap_dualMap_comp
 -- name    : GlobalTheory.ShFam.CarriesAt.spMap_dualMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:11:01.559996+00:00
 -- url     : https://prove2.me/theorems/d6f58696-1d51-5b6e-bf0e-d9cb5c688e72

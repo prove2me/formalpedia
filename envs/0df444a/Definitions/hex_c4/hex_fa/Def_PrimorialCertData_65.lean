@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_fa.Def_PrimorialCertData_65
 -- name    : PrimorialCertData_65
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:20:28.154725+00:00
 -- url     : https://prove2.me/theorems/c4fa1597-7516-49eb-970b-aebd8afdb62d
 -- title:

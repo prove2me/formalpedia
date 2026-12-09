@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_6b.Thm_P2M_DiscreteGroups_T1_G_ae_nu_of__8ae53e61f9a7
 -- name    : P2M_DiscreteGroups_T1_G_ae_nu_of__8ae53e61f9a7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:44:55.213804+00:00
 -- url     : https://prove2.me/theorems/7f6bf82a-5933-5d8e-93a2-fdb3dc38a1f4

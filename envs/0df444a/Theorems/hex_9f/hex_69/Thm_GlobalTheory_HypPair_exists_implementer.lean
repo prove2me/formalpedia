@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_69.Thm_GlobalTheory_HypPair_exists_implementer
 -- name    : GlobalTheory.HypPair.exists_implementer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:42:47.205062+00:00
 -- url     : https://prove2.me/theorems/9f695ff4-6e64-5cda-b87b-5f5dec00bf8e

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX.runO_add
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:50:14.935242+00:00
 -- url     : https://prove2.me/submissions/4ad91a30-00cf-437f-872e-d5fcd454e3ab
 

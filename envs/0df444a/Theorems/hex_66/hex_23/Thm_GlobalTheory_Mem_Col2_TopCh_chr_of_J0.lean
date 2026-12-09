@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_23.Thm_GlobalTheory_Mem_Col2_TopCh_chr_of_J0
 -- name    : GlobalTheory.Mem.Col2.TopCh.chr_of_J0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:10:40.263+00:00
 -- url     : https://prove2.me/theorems/6623d9a1-028c-509b-9056-3c14d9219792

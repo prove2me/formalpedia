@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8b.Thm_GlobalTheory_CompanionTheory_Ar_Rec_PeriodComp_chart_comp_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.PeriodComp.chart_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:35:40.907195+00:00
 -- url     : https://prove2.me/theorems/ef8b399f-0f87-55ae-92ac-e4585e54151f

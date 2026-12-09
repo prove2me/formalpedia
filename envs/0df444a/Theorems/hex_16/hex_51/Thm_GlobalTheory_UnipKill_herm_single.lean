@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_51.Thm_GlobalTheory_UnipKill_herm_single
 -- name    : GlobalTheory.UnipKill.herm_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:53:41.130511+00:00
 -- url     : https://prove2.me/theorems/16518c71-d9a5-57be-8bad-80efca625ee7

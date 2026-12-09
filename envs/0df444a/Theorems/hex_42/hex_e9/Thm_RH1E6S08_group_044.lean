@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_e9.Thm_RH1E6S08_group_044
 -- name    : RH1E6S08.group_044
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T06:06:09.949518+00:00
 -- url     : https://prove2.me/theorems/42e94c25-c9a2-4905-bf66-36d885b1ba7a
 -- title:

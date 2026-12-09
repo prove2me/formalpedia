@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f7.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_lieD_cv
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.lieD_cv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:25:57.818256+00:00
 -- url     : https://prove2.me/theorems/d9f70905-1839-5435-a9b8-1bb863298e0b

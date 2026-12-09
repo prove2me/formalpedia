@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_cf.Thm_GlobalTheory_T_exists_model_blocks_unitary_frame
 -- name    : GlobalTheory.T.exists_model_blocks_unitary_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:10:54.564782+00:00
 -- url     : https://prove2.me/theorems/c5cf1f96-d1ac-56b9-b1ea-f6d88b958114

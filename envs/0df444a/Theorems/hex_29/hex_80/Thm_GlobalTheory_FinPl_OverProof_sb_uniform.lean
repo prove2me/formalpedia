@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_80.Thm_GlobalTheory_FinPl_OverProof_sb_uniform
 -- name    : GlobalTheory.FinPl.OverProof.sb_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:38:10.534789+00:00
 -- url     : https://prove2.me/theorems/2980cf99-f1c4-58d9-83c1-9eb6244ddebc

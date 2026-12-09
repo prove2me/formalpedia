@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX.pieceOK_of_run
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:53:25.468171+00:00
 -- url     : https://prove2.me/submissions/8c708bbb-18bb-4f3b-ab6a-1269c4f0c5c0
 

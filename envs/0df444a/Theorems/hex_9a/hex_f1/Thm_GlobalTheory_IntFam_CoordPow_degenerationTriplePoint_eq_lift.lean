@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f1.Thm_GlobalTheory_IntFam_CoordPow_degenerationTriplePoint_eq_lift
 -- name    : GlobalTheory.IntFam.CoordPow.degenerationTriplePoint_eq_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:37:06.629833+00:00
 -- url     : https://prove2.me/theorems/9af118db-bb7d-5ca3-9a80-9635f77be873

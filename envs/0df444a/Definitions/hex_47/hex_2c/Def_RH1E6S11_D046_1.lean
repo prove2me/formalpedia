@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_2c.Def_RH1E6S11_D046_1
 -- name    : RH1E6S11_D046_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T05:08:27.835213+00:00
 -- url     : https://prove2.me/theorems/472cb96f-687b-4785-a3bd-47cc3ae63ed9
 -- title:

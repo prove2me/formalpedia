@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_cb.Thm_DynBrooks_build_packed_bank_mutators
 -- name    : DynBrooks.build_packed_bank_mutators
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T15:44:05.50115+00:00
 -- url     : https://prove2.me/theorems/a5cb4b8f-44fd-585a-93a2-a4aa3cb7f9d3

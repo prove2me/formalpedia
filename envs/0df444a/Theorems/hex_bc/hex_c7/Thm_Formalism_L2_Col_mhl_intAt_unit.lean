@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c7.Thm_Formalism_L2_Col_mhl_intAt_unit
 -- name    : Formalism.L2.Col.mhl_intAt_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:04:40.73249+00:00
 -- url     : https://prove2.me/theorems/bcc70b04-f7db-569b-9992-05d56b03085d

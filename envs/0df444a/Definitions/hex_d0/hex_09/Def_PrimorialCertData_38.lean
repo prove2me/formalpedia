@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_09.Def_PrimorialCertData_38
 -- name    : PrimorialCertData_38
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:34.46266+00:00
 -- url     : https://prove2.me/theorems/d0094f14-12dc-4e23-91df-8f449687980d
 -- title:

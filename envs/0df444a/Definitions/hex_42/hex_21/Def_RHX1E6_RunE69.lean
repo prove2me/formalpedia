@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_21.Def_RHX1E6_RunE69
 -- name    : RHX1E6_RunE69
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T07:39:32.743814+00:00
 -- url     : https://prove2.me/theorems/42214d9a-ffaa-4baf-97fa-6d38fbb84da8
 -- title:

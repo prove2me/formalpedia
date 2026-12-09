@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_8b.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_IsTest_add
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.IsTest.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:06:11.404048+00:00
 -- url     : https://prove2.me/theorems/298b1483-cd29-5999-9513-a60b76c1550d

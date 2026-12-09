@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_85.Thm_GlobalTheory_BigDat_exists_vac
 -- name    : GlobalTheory.BigDat.exists_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T05:48:11.1355+00:00
 -- url     : https://prove2.me/theorems/7485deec-d3f4-514b-a1e7-a172017abb5d

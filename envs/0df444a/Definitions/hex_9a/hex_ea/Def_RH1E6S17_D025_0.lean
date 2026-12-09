@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_ea.Def_RH1E6S17_D025_0
 -- name    : RH1E6S17_D025_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T20:53:37.433815+00:00
 -- url     : https://prove2.me/theorems/9aeadee2-1a21-4597-a5b6-24838f7eb26c
 -- title:

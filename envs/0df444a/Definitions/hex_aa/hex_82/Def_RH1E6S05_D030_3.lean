@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_82.Def_RH1E6S05_D030_3
 -- name    : RH1E6S05_D030_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T13:16:40.129258+00:00
 -- url     : https://prove2.me/theorems/aa82e167-dd8f-4684-ad2d-45c0aedf2762
 -- title:

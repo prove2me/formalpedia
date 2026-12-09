@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_4f.Def_PrimorialCertData_61
 -- name    : PrimorialCertData_61
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:20:18.848205+00:00
 -- url     : https://prove2.me/theorems/cd4f1b20-fda3-459f-b0a3-d630c8e78d09
 -- title:

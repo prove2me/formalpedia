@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_da.Thm_RH1E6S14_part_042_2
 -- name    : RH1E6S14.part_042_2
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T04:56:43.515795+00:00
 -- url     : https://prove2.me/theorems/beda55e3-8e34-4c60-9979-cf120b0d6415
 -- title:

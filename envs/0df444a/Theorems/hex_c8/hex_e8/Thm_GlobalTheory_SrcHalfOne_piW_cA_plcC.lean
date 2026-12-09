@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e8.Thm_GlobalTheory_SrcHalfOne_piW_cA_plcC
 -- name    : GlobalTheory.SrcHalfOne.piW_cA_plcC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:37:06.776922+00:00
 -- url     : https://prove2.me/theorems/c8e8d76c-760f-54e8-8ae9-bed1dff67812

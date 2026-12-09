@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_77.Thm_GlobalTheory_CarriedHecke_hecke_polys_of_carries
 -- name    : GlobalTheory.CarriedHecke.hecke_polys_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:26:22.718487+00:00
 -- url     : https://prove2.me/theorems/1177f5c7-3484-552d-89a6-b16a664f2749

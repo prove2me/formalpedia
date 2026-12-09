@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_6e.Thm_RH1E6S01_group_058
 -- name    : RH1E6S01.group_058
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T01:21:06.706189+00:00
 -- url     : https://prove2.me/theorems/e86ecd36-6c32-439e-b269-86aa2c852a8e
 -- title:

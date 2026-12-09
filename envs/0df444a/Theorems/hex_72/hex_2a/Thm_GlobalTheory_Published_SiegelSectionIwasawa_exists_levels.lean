@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_2a.Thm_GlobalTheory_Published_SiegelSectionIwasawa_exists_levels
 -- name    : GlobalTheory.Published.SiegelSectionIwasawa.exists_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:41:42.862608+00:00
 -- url     : https://prove2.me/theorems/722a6019-5160-5571-8bf8-ec69b2cee918

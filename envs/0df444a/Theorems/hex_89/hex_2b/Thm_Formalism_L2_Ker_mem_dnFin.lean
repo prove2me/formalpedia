@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_2b.Thm_Formalism_L2_Ker_mem_dnFin
 -- name    : Formalism.L2.Ker.mem_dnFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:08:07.522423+00:00
 -- url     : https://prove2.me/theorems/892b345c-4092-52ae-ae7c-743ece62b755

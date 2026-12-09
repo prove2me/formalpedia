@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_28.Thm_KernelRamsey_exact_33
 -- name    : KernelRamsey.exact_33
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:27:31.481335+00:00
 -- url     : https://prove2.me/theorems/0c28523d-2ab3-461d-a94d-f38e4f06525c
 -- title:

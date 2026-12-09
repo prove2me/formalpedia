@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_e4.Thm_RH1E6S10_part_014_0
 -- name    : RH1E6S10.part_014_0
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T18:19:07.5412+00:00
 -- url     : https://prove2.me/theorems/5de47cef-9c09-437d-8bd9-abf108a01433
 -- title:

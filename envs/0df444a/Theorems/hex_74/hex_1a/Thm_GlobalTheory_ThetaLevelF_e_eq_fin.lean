@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_1a.Thm_GlobalTheory_ThetaLevelF_e_eq_fin
 -- name    : GlobalTheory.ThetaLevelF.e_eq_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:48:04.424032+00:00
 -- url     : https://prove2.me/theorems/741afad7-c76c-5175-8756-0082dcc24053

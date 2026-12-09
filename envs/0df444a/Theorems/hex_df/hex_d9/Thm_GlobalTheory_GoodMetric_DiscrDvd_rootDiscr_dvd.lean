@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d9.Thm_GlobalTheory_GoodMetric_DiscrDvd_rootDiscr_dvd
 -- name    : GlobalTheory.GoodMetric.DiscrDvd.rootDiscr_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:42:08.73762+00:00
 -- url     : https://prove2.me/theorems/dfd9aa10-901a-519c-9417-7cbbc2cfe3c9

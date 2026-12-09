@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX.slabOK_of
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T22:51:31.238911+00:00
 -- url     : https://prove2.me/submissions/acf65b2d-68aa-4fb1-8597-ece1e5903b56
 

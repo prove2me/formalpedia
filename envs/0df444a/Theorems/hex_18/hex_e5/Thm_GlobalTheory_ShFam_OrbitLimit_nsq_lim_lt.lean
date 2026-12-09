@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e5.Thm_GlobalTheory_ShFam_OrbitLimit_nsq_lim_lt
 -- name    : GlobalTheory.ShFam.OrbitLimit.nsq_lim_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:39:41.074036+00:00
 -- url     : https://prove2.me/theorems/18e58ac1-3f1a-5f5e-8bac-c327693f8b09

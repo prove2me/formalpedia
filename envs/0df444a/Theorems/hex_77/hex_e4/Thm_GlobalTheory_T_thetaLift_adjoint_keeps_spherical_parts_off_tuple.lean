@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e4.Thm_GlobalTheory_T_thetaLift_adjoint_keeps_spherical_parts_off_tuple
 -- name    : GlobalTheory.T.thetaLift_adjoint_keeps_spherical_parts_off_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:14:36.283497+00:00
 -- url     : https://prove2.me/theorems/77e432dd-5e33-5609-aab0-5f1c5c43378a

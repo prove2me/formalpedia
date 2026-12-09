@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9b.Thm_GlobalTheory_FinalJoin_FieldAlg_fnAlgClosed_of_pins
 -- name    : GlobalTheory.FinalJoin.FieldAlg.fnAlgClosed_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:07:54.418065+00:00
 -- url     : https://prove2.me/theorems/979ba1dd-6cba-5efe-9ee9-543deb5c366f

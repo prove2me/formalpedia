@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d4.Thm_GlobalTheory_ThetaConst_TauValAt_map_eq
 -- name    : GlobalTheory.ThetaConst.TauValAt.map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:50:27.730613+00:00
 -- url     : https://prove2.me/theorems/7ed4b3c5-4f35-5110-ad44-e557f3215f9c

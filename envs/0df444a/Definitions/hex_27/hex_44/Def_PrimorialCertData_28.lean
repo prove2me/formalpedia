@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_44.Def_PrimorialCertData_28
 -- name    : PrimorialCertData_28
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:14.073108+00:00
 -- url     : https://prove2.me/theorems/2744bfa9-9f29-47d4-be96-659b2a91a91b
 -- title:

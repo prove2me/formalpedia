@@ -40710,7 +40710,7 @@
 {"parent": "PoincareFormalization.exists_map_sphere_homology_isIso", "child": "SP4Homology", "via": ["statement"]}
 {"parent": "PoincareFormalization.exists_map_sphere_homology_isIso", "child": "SP4HomologyMap", "via": ["statement"]}
 {"parent": "PoincareFormalization.ricciFlow_surgery_decomposition", "child": "PoincareFormalization_SmoothSurgery", "via": ["statement"]}
-{"parent": "PoincareFormalization.simplyConnected_sphericalSpaceForm_sdiffeomorph", "child": "PoincareFormalization_SmoothSurgery", "via": ["statement"]}
+{"parent": "PoincareFormalization.simplyConnected_sphericalSpaceForm_sdiffeomorph", "child": "PoincareFormalization_SmoothSurgery", "via": ["solution", "statement"]}
 {"parent": "PoincareFormalization.smoothConnectedSum_sdiffeomorph_of_factors", "child": "PoincareFormalization_SmoothSurgery", "via": ["statement"]}
 {"parent": "PoincareFormalization.smoothConnectedSum_simplyConnected_factors", "child": "PoincareFormalization_SmoothSurgery", "via": ["statement"]}
 {"parent": "PoincareFormalization.whitehead_homology_isIso", "child": "SP4Homology", "via": ["statement"]}

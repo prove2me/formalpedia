@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7d.Thm_GlobalTheory_T_levelCharacter_on_stabilizer_eq_prod_residue_characters_alt
 -- name    : GlobalTheory.T.levelCharacter_on_stabilizer_eq_prod_residue_characters_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:15:17.874968+00:00
 -- url     : https://prove2.me/theorems/f57d327c-0f02-5788-aba5-3590964defa5

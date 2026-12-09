@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_9a.Thm_RHX1000000_Edge_piece_58
 -- name    : RHX1000000.Edge.piece_58
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T06:38:35.31568+00:00
 -- url     : https://prove2.me/theorems/af9a9ed3-2433-46fc-a8d8-22e70464a642
 -- title:

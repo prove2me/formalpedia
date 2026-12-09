@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f2.Thm_GlobalTheory_SplitDetStab_exists_idem
 -- name    : GlobalTheory.SplitDetStab.exists_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:40:03.595525+00:00
 -- url     : https://prove2.me/theorems/10f25c2c-600f-5347-9854-a230ed4a7e65

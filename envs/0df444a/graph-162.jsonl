@@ -26647,16 +26647,16 @@
 {"parent": "GlobalTheory.DenseHt.selfInter_le_of_dense", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DenseHt.selfInter_le_of_dense", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfIntersectionUpperDenseSmall", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k1242", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TraceLatticeLeThetaLatticeAtPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LatAtAndSpanAtOfHypC", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LeavesSupSpanLemmaSOfFormTieK", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GoodLiftOnto", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ChartIndependenceUnconditional", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_DepthCond", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_LeafDataOfOnTieOfIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Formalism_LocalToGlobal_Divisibility_NumbersLemmas", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeavesSupSpanData", "via": ["statement"]}
+{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TraceLatticeLeThetaLatticeAtPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LatAtAndSpanAtOfHypC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LeavesSupSpanLemmaSOfFormTieK", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GoodLiftOnto", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ChartIndependenceUnconditional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_DepthCond", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_LeafDataOfOnTieOfIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Formalism_LocalToGlobal_Divisibility_NumbersLemmas", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.lat_span_of_hypC", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeavesSupSpanData", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorusPart.pullTorus_pullTorus", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_LawsProved", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorusPart.pullTorus_pullTorus", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SplitTorusHomProperTrivialField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorusPart.pullTorus_pullTorus", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
@@ -65614,7 +65614,7 @@
 {"parent": "GlobalTheory.T.tracePowerProductRealSpan_mul_mem", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TracePowerProductRealSpanMulMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.tracePowerProductRealSpan_mul_mem", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SumSumEqSumPair", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.tracePowerProductRealSpan_mul_mem", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TracePowerProductRealSpanMulMemStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_short_basis_uniformization_lattice", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_short_basis_uniformization_lattice", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_short_basis_uniformization_lattice", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_QBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_short_basis_uniformization_lattice", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_short_basis_uniformization_lattice", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_GramSpace", "via": ["solution", "statement"]}

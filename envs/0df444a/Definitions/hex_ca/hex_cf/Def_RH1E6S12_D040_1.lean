@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_cf.Def_RH1E6S12_D040_1
 -- name    : RH1E6S12_D040_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T09:18:31.532968+00:00
 -- url     : https://prove2.me/theorems/cacf5578-933f-4d2a-908d-c55ddbfa783a
 -- title:

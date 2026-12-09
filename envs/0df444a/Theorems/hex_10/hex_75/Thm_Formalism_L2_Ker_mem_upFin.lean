@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_75.Thm_Formalism_L2_Ker_mem_upFin
 -- name    : Formalism.L2.Ker.mem_upFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:06:18.165657+00:00
 -- url     : https://prove2.me/theorems/1075fd4c-8759-5037-8a4c-5b9f88c0ec28

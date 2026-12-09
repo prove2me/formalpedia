@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_f9.Thm_GlobalTheory_T_kronecker_character_frame_first
 -- name    : GlobalTheory.T.kronecker_character_frame_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:15:08.004963+00:00
 -- url     : https://prove2.me/theorems/85f9acc0-8ccd-5649-a3c0-9171526e0c80

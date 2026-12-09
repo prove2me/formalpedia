@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_e6.Thm_Formalism_L2_Col_updn_mem_loc
 -- name    : Formalism.L2.Col.updn_mem_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:42:59.635494+00:00
 -- url     : https://prove2.me/theorems/2be667af-f197-5859-a194-1a6fee8529ef

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_e8.Thm_RH1E6S15_part_069_3
 -- name    : RH1E6S15.part_069_3
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T12:06:01.544885+00:00
 -- url     : https://prove2.me/theorems/36e8de22-e9ca-4159-959d-38fdac615bd2
 -- title:

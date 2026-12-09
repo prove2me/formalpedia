@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_58.Thm_GlobalTheory_T_exists_self_dual_siegel_weil_measures
 -- name    : GlobalTheory.T.exists_self_dual_siegel_weil_measures
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:48:04.867927+00:00
 -- url     : https://prove2.me/theorems/e0589309-e832-5bec-8492-a02b25597c34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_3a.Thm_Formalism_L2_Col_hd_crt
 -- name    : Formalism.L2.Col.hd_crt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:45:29.125182+00:00
 -- url     : https://prove2.me/theorems/d53a1684-c9f1-55c8-a5d3-3f6a4dd9301a

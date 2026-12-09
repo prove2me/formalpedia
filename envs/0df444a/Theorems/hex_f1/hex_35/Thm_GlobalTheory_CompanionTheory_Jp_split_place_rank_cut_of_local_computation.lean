@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_35.Thm_GlobalTheory_CompanionTheory_Jp_split_place_rank_cut_of_local_computation
 -- name    : GlobalTheory.CompanionTheory.Jp.split_place_rank_cut_of_local_computation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:06:54.688461+00:00
 -- url     : https://prove2.me/theorems/f135ea0e-4243-56b4-9c10-77b5b10434f8

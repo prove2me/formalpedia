@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_e3.Thm_KernelRamsey_bound_r35
 -- name    : KernelRamsey.bound_r35
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:43:01.480719+00:00
 -- url     : https://prove2.me/theorems/b1e32f6d-1a71-4eae-a88f-d79614db6959
 -- title:

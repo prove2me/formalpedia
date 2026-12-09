@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_4f.Def_RH1E6S05_D046_1
 -- name    : RH1E6S05_D046_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T14:14:35.925907+00:00
 -- url     : https://prove2.me/theorems/ac4fcaef-dbbd-431a-9d9a-d18bb30e3bc2
 -- title:

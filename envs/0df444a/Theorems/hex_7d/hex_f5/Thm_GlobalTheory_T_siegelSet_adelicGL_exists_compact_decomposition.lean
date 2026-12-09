@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f5.Thm_GlobalTheory_T_siegelSet_adelicGL_exists_compact_decomposition
 -- name    : GlobalTheory.T.siegelSet_adelicGL_exists_compact_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:09:04.72048+00:00
 -- url     : https://prove2.me/theorems/7df5c9af-32e5-5740-9e66-1fdd71efdaee

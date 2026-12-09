@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_cf.Thm_GlobalTheory_SrcHalfOne_cA_alg
 -- name    : GlobalTheory.SrcHalfOne.cA_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:33:32.427614+00:00
 -- url     : https://prove2.me/theorems/07cfea8a-696c-555c-b1ca-0a61c0e03219

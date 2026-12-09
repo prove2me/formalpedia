@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_79.Thm_GlobalTheory_CompanionTheory_Ar_Plug_ArchimedeanSections_exists_fn
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.exists_fn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:35:37.943047+00:00
 -- url     : https://prove2.me/theorems/787934be-4c81-5841-805a-1358f61920b1

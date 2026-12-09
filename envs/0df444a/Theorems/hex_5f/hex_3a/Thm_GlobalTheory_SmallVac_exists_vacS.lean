@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_3a.Thm_GlobalTheory_SmallVac_exists_vacS
 -- name    : GlobalTheory.SmallVac.exists_vacS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:42:52.762572+00:00
 -- url     : https://prove2.me/theorems/5f3a3f8e-b58b-5ca7-8e8a-d62a762a86cb

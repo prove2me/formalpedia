@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_8b.Def_RH1E6S17_D053_2
 -- name    : RH1E6S17_D053_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T22:32:56.018942+00:00
 -- url     : https://prove2.me/theorems/4a8b4a1f-198e-4a0c-9417-117334c2d475
 -- title:

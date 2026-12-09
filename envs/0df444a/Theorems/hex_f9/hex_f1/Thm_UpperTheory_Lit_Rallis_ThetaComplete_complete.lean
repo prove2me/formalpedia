@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f1.Thm_UpperTheory_Lit_Rallis_ThetaComplete_complete
 -- name    : UpperTheory.Lit.Rallis.ThetaComplete.complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:53:48.504048+00:00
 -- url     : https://prove2.me/theorems/f9f16212-986a-5806-83fe-02fa418a7788

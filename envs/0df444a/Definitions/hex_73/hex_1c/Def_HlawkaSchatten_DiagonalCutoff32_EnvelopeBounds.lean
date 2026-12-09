@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_1c.Def_HlawkaSchatten_DiagonalCutoff32_EnvelopeBounds
 -- name    : HlawkaSchatten_DiagonalCutoff32_EnvelopeBounds
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:18:39.866256+00:00
 -- url     : https://prove2.me/theorems/731c16ac-577f-4dbb-a1c9-8b56e5cfe770
 -- title:

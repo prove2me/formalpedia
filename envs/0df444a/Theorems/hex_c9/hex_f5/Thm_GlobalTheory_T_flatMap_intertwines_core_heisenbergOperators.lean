@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f5.Thm_GlobalTheory_T_flatMap_intertwines_core_heisenbergOperators
 -- name    : GlobalTheory.T.flatMap_intertwines_core_heisenbergOperators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:06:51.958509+00:00
 -- url     : https://prove2.me/theorems/c9f55129-57bf-545d-8c96-077652b4227a

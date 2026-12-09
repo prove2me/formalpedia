@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_2b.Def_PrimorialCertData_62
 -- name    : PrimorialCertData_62
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:20:22.296138+00:00
 -- url     : https://prove2.me/theorems/a42b694d-60e3-48c2-9c85-d54d154bec4a
 -- title:

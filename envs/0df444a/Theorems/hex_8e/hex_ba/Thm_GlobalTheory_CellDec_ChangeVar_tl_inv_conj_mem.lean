@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ba.Thm_GlobalTheory_CellDec_ChangeVar_tl_inv_conj_mem
 -- name    : GlobalTheory.CellDec.ChangeVar.tl_inv_conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:26:01.649622+00:00
 -- url     : https://prove2.me/theorems/8eba4cfd-8a2b-5830-9282-f682db2f7880

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_c7.Thm_RHX1000000_segment
 -- name    : RHX1000000.segment
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T09:27:47.680614+00:00
 -- url     : https://prove2.me/theorems/7cc7a8e9-59bb-48be-a081-aaf3c8f4ccde
 -- title:

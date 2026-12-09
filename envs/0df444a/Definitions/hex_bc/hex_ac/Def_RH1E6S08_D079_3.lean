@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_ac.Def_RH1E6S08_D079_3
 -- name    : RH1E6S08_D079_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T07:42:24.992188+00:00
 -- url     : https://prove2.me/theorems/bcac4da1-6248-4571-aa39-574b957efa55
 -- title:

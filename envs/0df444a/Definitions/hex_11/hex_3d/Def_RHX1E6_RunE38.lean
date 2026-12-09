@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_3d.Def_RHX1E6_RunE38
 -- name    : RHX1E6_RunE38
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T04:09:29.234823+00:00
 -- url     : https://prove2.me/theorems/113d96cd-ea38-4f16-a4d6-8824bb3e334e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_80.Thm_Formalism_L2_KerInert_oneCopyTh1S_of_isom
 -- name    : Formalism.L2.KerInert.oneCopyTh1S_of_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:06:12.429276+00:00
 -- url     : https://prove2.me/theorems/47800cb6-d61d-5e02-b494-beb48da28253

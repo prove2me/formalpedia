@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_72.Thm_GlobalTheory_FlipMatch_datum_placesA
 -- name    : GlobalTheory.FlipMatch.datum_placesA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:10:19.593122+00:00
 -- url     : https://prove2.me/theorems/d0723d51-a4d4-5d90-8cba-75be1825edfe

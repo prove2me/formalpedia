@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_4b.Thm_GlobalTheory_T_twistEulerFactors_restore_normalizingFactor
 -- name    : GlobalTheory.T.twistEulerFactors_restore_normalizingFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:19:07.454779+00:00
 -- url     : https://prove2.me/theorems/554b5175-c572-57a8-aa6a-5ba518b90290

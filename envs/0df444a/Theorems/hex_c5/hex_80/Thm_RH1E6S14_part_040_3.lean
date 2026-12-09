@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_80.Thm_RH1E6S14_part_040_3
 -- name    : RH1E6S14.part_040_3
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T04:50:28.318408+00:00
 -- url     : https://prove2.me/theorems/c580e5c5-e74c-440b-a701-d5b2019f94ee
 -- title:

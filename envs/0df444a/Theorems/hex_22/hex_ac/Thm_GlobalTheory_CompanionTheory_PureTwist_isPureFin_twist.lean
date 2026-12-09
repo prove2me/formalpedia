@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ac.Thm_GlobalTheory_CompanionTheory_PureTwist_isPureFin_twist
 -- name    : GlobalTheory.CompanionTheory.PureTwist.isPureFin_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:03:33.166842+00:00
 -- url     : https://prove2.me/theorems/22ac92a3-5ccf-5128-9aaf-c7ab78f7ea59

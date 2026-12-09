@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_54.Thm_P2M_Formalism_L2_Ker_reduction_det_eq_det_reduction__ee59199c7c1d
 -- name    : P2M_Formalism_L2_Ker_reduction_det_eq_det_reduction__ee59199c7c1d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:39:48.402377+00:00
 -- url     : https://prove2.me/theorems/1a547c64-ddcb-58c4-8ea6-698f7d339c19

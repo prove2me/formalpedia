@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2c.Thm_GlobalTheory_TorRef_lin_residue_of_linA
 -- name    : GlobalTheory.TorRef.lin_residue_of_linA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:48:57.783263+00:00
 -- url     : https://prove2.me/theorems/322c25c4-c607-58b7-b5c1-d0f00a011db5

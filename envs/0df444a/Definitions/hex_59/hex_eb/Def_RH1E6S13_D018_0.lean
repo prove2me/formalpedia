@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_eb.Def_RH1E6S13_D018_0
 -- name    : RH1E6S13_D018_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T19:42:54.351251+00:00
 -- url     : https://prove2.me/theorems/59eb9317-82ac-4433-9395-5c53029c2d8c
 -- title:

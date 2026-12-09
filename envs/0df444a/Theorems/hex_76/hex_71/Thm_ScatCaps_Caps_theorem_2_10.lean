@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_71.Thm_ScatCaps_Caps_theorem_2_10
 -- name    : ScatCaps.Caps.theorem_2_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T22:06:03.456741+00:00
 -- url     : https://prove2.me/theorems/76717fc6-d265-4067-a76a-8ea27a343600

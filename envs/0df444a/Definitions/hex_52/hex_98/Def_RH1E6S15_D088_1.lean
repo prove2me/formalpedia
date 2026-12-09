@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_98.Def_RH1E6S15_D088_1
 -- name    : RH1E6S15_D088_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T13:25:57.932791+00:00
 -- url     : https://prove2.me/theorems/5298088c-1055-462c-8283-13f55d3cc4e6
 -- title:

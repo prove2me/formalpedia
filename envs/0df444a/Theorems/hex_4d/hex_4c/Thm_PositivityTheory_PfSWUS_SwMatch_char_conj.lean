@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_4c.Thm_PositivityTheory_PfSWUS_SwMatch_char_conj
 -- name    : PositivityTheory.PfSWUS.SwMatch.char_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:55:59.976574+00:00
 -- url     : https://prove2.me/theorems/4d4cba21-9fad-51ba-9431-189e0a260ba7

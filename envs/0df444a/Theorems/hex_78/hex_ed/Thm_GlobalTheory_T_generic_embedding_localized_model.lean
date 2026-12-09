@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ed.Thm_GlobalTheory_T_generic_embedding_localized_model
 -- name    : GlobalTheory.T.generic_embedding_localized_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:51:45.966752+00:00
 -- url     : https://prove2.me/theorems/78ed96b1-87db-5a42-a4b8-dba8fc78972f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_c6.Thm_Formalism_L2_SG_Pf_ZsVolOrb_orbStabE_of_act
 -- name    : Formalism.L2.SG.Pf.ZsVolOrb.orbStabE_of_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:46:59.656224+00:00
 -- url     : https://prove2.me/theorems/5fc6189a-0951-5b3a-af2a-9a2338f7de1e

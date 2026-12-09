@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_83.Thm_GlobalTheory_CompanionTheory_FJE_dsum_stronglyMeasurable
 -- name    : GlobalTheory.CompanionTheory.FJE.dsum_stronglyMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:45:44.811493+00:00
 -- url     : https://prove2.me/theorems/2183a04b-ed9f-5356-a6bc-c4fff5c68681

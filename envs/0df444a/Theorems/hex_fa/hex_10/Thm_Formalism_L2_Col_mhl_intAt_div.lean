@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_10.Thm_Formalism_L2_Col_mhl_intAt_div
 -- name    : Formalism.L2.Col.mhl_intAt_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:07:31.661229+00:00
 -- url     : https://prove2.me/theorems/fa101104-f312-5ed8-a698-ea738e5e0c5b

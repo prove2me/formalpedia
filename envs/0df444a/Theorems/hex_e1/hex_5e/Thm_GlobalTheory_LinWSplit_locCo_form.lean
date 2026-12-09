@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5e.Thm_GlobalTheory_LinWSplit_locCo_form
 -- name    : GlobalTheory.LinWSplit.locCo_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:11:44.668701+00:00
 -- url     : https://prove2.me/theorems/e15eb3bf-9018-52d3-98f8-e90ee96c6a2a

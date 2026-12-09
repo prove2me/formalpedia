@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_43.Thm_Noba2021_proposition5_2
 -- name    : Noba2021.proposition5_2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:37:13.249701+00:00
 -- url     : https://prove2.me/theorems/fc434935-7b76-53f8-ab66-b0d3344c9fc1

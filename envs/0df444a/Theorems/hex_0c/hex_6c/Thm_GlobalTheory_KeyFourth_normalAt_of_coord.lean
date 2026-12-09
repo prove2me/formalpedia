@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6c.Thm_GlobalTheory_KeyFourth_normalAt_of_coord
 -- name    : GlobalTheory.KeyFourth.normalAt_of_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:40:56.119983+00:00
 -- url     : https://prove2.me/theorems/0c6c8135-028e-573e-9c31-79544b78d4d8

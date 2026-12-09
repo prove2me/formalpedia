@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_13.Thm_GlobalTheory_LieMetExist_exists_local
 -- name    : GlobalTheory.LieMetExist.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:21:17.435011+00:00
 -- url     : https://prove2.me/theorems/16131284-ef07-5b78-8716-55b6925e7ab2

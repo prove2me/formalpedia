@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_4f.Thm_KernelRamsey_bound_r33
 -- name    : KernelRamsey.bound_r33
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:43:01.641725+00:00
 -- url     : https://prove2.me/theorems/f34fb9dd-ba6f-4eaf-b690-872d16b69aa3
 -- title:

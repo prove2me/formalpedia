@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_49.Def_DusartCertData_21
 -- name    : DusartCertData_21
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:33:51.439881+00:00
 -- url     : https://prove2.me/theorems/08496d09-245c-4c64-be52-a91dd302f7b2
 -- title:

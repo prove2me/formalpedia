@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_e4.Def_RH1E6S12_D001_3
 -- name    : RH1E6S12_D001_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T07:25:52.195331+00:00
 -- url     : https://prove2.me/theorems/e3e4261d-ec6c-47c8-bead-db282fb3e4c2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_cf.Def_RHX_RunChain
 -- name    : RHX_RunChain
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:44:15.000025+00:00
 -- url     : https://prove2.me/theorems/73cf701d-1853-4f2e-bf2e-c1de001a8920
 -- title:

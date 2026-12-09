@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_cb.Thm_RH1E6S11_group_024
 -- name    : RH1E6S11.group_024
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T04:09:07.376018+00:00
 -- url     : https://prove2.me/theorems/cdcbbc86-0ee7-485a-bbf4-ff9f47d44dbc
 -- title:

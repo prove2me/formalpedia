@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_e5.Def_RH1E5_Data026
 -- name    : RH1E5_Data026
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T20:44:11.612789+00:00
 -- url     : https://prove2.me/theorems/91e562d5-e9c2-481e-ac7d-f3db8ef64c3a
 -- title:

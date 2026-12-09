@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e4.Thm_GlobalTheory_SmallDat_ThBox_thetaS_box
 -- name    : GlobalTheory.SmallDat.ThBox.thetaS_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:06:48.730565+00:00
 -- url     : https://prove2.me/theorems/19e495d7-1b88-5084-989e-5d08ec81b2c7

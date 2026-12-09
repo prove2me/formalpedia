@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4c.Thm_GlobalTheory_T_heckePolynomials_of_carried_eigensystem
 -- name    : GlobalTheory.T.heckePolynomials_of_carried_eigensystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T16:53:10.350317+00:00
 -- url     : https://prove2.me/theorems/5e4c8e9c-3cfc-5f28-8b60-0732512148b0

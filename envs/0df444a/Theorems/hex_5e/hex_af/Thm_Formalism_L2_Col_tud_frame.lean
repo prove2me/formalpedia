@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_af.Thm_Formalism_L2_Col_tud_frame
 -- name    : Formalism.L2.Col.tud_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:49:52.208656+00:00
 -- url     : https://prove2.me/theorems/5eaf40b4-d2bc-5004-9f2b-39affd36172a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_21.Thm_GlobalTheory_Mem_Col2_cosetIn_congr
 -- name    : GlobalTheory.Mem.Col2.cosetIn_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:38:43.589082+00:00
 -- url     : https://prove2.me/theorems/13219f79-bb8c-504c-b0e0-5778189b6ccc

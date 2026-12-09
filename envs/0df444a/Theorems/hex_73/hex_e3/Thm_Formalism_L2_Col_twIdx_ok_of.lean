@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e3.Thm_Formalism_L2_Col_twIdx_ok_of
 -- name    : Formalism.L2.Col.twIdx_ok_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:20:57.358573+00:00
 -- url     : https://prove2.me/theorems/73e33ea6-a4ee-54c2-83d8-3dbaa315d600

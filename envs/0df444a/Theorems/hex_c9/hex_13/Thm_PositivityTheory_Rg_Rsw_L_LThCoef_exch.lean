@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_13.Thm_PositivityTheory_Rg_Rsw_L_LThCoef_exch
 -- name    : PositivityTheory.Rg.Rsw.L.LThCoef.exch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:50:53.900579+00:00
 -- url     : https://prove2.me/theorems/c9137d78-4d6b-5cb0-a3f9-52dc4e70de61

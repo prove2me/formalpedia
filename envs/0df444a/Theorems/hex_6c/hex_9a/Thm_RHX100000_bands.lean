@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_9a.Thm_RHX100000_bands
 -- name    : RHX100000.bands
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T21:49:34.889332+00:00
 -- url     : https://prove2.me/theorems/6c9aa425-15f1-4e6e-a761-9241eb12c228
 -- title:

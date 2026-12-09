@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX1000000.Run.C08.run
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T09:29:40.250904+00:00
 -- url     : https://prove2.me/submissions/145f2f28-6773-478e-8c5c-7f336d63a561
 

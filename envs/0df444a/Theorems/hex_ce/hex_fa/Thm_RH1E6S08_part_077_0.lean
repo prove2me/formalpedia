@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_fa.Thm_RH1E6S08_part_077_0
 -- name    : RH1E6S08.part_077_0
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T07:34:01.697039+00:00
 -- url     : https://prove2.me/theorems/cefadb14-afb3-463d-8672-f551c9e50957
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2f.Thm_Formalism_L2_Col_mhl_intAt_inv_unit
 -- name    : Formalism.L2.Col.mhl_intAt_inv_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:04:40.175564+00:00
 -- url     : https://prove2.me/theorems/0c2f3ad7-c8cd-5ef7-ae18-a5d1fc1f0cce

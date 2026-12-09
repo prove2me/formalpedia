@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_8a.Thm_RH1E6S13_part_089_1
 -- name    : RH1E6S13.part_089_1
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T02:12:41.475926+00:00
 -- url     : https://prove2.me/theorems/a98a1bf4-6760-459d-bc01-ee9a52cfa301
 -- title:

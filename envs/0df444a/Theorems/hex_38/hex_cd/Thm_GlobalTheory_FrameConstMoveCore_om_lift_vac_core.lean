@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_cd.Thm_GlobalTheory_FrameConstMoveCore_om_lift_vac_core
 -- name    : GlobalTheory.FrameConstMoveCore.om_lift_vac_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:36:14.616621+00:00
 -- url     : https://prove2.me/theorems/38cd3cdc-0ae3-5ea5-bf91-57d72e3a2790

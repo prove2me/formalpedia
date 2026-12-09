@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_2a.Def_RHX1E6_RunE21
 -- name    : RHX1E6_RunE21
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T02:25:52.451158+00:00
 -- url     : https://prove2.me/theorems/1a2a9de3-b1e8-4c75-a322-08316fbec23c
 -- title:

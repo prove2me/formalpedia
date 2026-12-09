@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_58.Thm_Formalism_L2_Ker_f_sub
 -- name    : Formalism.L2.Ker.f_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:06:14.482477+00:00
 -- url     : https://prove2.me/theorems/595855c7-d375-5866-96c6-4125c31ce24e

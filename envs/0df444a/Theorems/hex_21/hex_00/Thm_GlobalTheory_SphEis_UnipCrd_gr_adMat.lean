@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_00.Thm_GlobalTheory_SphEis_UnipCrd_gr_adMat
 -- name    : GlobalTheory.SphEis.UnipCrd.gr_adMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:18:00.631877+00:00
 -- url     : https://prove2.me/theorems/2100d2af-2dea-547f-80aa-b55304ee032c

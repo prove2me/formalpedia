@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_05.Thm_GlobalTheory_PeriodChartChange_fibre_transfer
 -- name    : GlobalTheory.PeriodChartChange.fibre_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:31:06.819086+00:00
 -- url     : https://prove2.me/theorems/1605e850-8acf-5e0c-9383-cae4815a4dd6

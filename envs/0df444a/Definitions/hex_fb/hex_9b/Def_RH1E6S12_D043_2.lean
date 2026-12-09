@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_9b.Def_RH1E6S12_D043_2
 -- name    : RH1E6S12_D043_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T09:27:16.914597+00:00
 -- url     : https://prove2.me/theorems/fb9b52aa-ac69-4089-9313-b217eb773006
 -- title:

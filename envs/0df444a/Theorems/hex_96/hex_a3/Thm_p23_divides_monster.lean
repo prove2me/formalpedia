@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_a3.Thm_p23_divides_monster
 -- name    : p23_divides_monster
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T13:54:25.220407+00:00
 -- url     : https://prove2.me/theorems/96a3f163-7b49-44e8-837f-80a4e67ee8e5
 -- statement:

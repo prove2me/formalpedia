@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_03.Thm_GlobalTheory_TensorScalarOne_prodLaw_of
 -- name    : GlobalTheory.TensorScalarOne.prodLaw_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:43:35.095603+00:00
 -- url     : https://prove2.me/theorems/f5032ee9-6082-5dbc-a590-71db68843920

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b9.Thm_Formalism_L2_SG_Pf_rowMainEqC_of_open
 -- name    : Formalism.L2.SG.Pf.rowMainEqC_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:29:59.732517+00:00
 -- url     : https://prove2.me/theorems/2ab93c4d-b57b-58d9-b7d1-210366a473d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_6e.Thm_GlobalTheory_EisMidHt_midSet_sum_rpow_lt_top
 -- name    : GlobalTheory.EisMidHt.midSet_sum_rpow_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:10:11.069471+00:00
 -- url     : https://prove2.me/theorems/376e0bd9-5b89-53a7-ba5e-a27d4e7da22f

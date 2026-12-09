@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_8c.Thm_GlobalTheory_CellDec_ChangeVar_locallyCompact_GA_chv
 -- name    : GlobalTheory.CellDec.ChangeVar.locallyCompact_GA_chv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:26:28.510738+00:00
 -- url     : https://prove2.me/theorems/0b8c9e47-1c1a-5258-b50c-605cee0a31cb

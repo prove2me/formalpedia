@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f5.Thm_GlobalTheory_SphEis_UnipCrd_sigR_invol
 -- name    : GlobalTheory.SphEis.UnipCrd.sigR_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:17:31.485857+00:00
 -- url     : https://prove2.me/theorems/47f516c6-5669-5ba8-b53f-a00349b771cd

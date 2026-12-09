@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_0d.Thm_GlobalTheory_SrcHalfOne_continuous_piW
 -- name    : GlobalTheory.SrcHalfOne.continuous_piW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:05:48.733363+00:00
 -- url     : https://prove2.me/theorems/470d5c64-d485-5374-8b98-5a2f6b3b13cd

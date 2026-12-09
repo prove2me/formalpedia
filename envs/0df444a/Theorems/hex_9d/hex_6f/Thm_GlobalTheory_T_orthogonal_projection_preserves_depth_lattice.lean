@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_6f.Thm_GlobalTheory_T_orthogonal_projection_preserves_depth_lattice
 -- name    : GlobalTheory.T.orthogonal_projection_preserves_depth_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:12:59.495644+00:00
 -- url     : https://prove2.me/theorems/9d6f2d0f-5bba-5432-bf99-9b2579ccc78a

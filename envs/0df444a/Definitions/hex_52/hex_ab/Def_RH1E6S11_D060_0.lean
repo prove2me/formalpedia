@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_ab.Def_RH1E6S11_D060_0
 -- name    : RH1E6S11_D060_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T05:48:05.861872+00:00
 -- url     : https://prove2.me/theorems/52abc400-cb68-4218-a064-d730b10f18c5
 -- title:

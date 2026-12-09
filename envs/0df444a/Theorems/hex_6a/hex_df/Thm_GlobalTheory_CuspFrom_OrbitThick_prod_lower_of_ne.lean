@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_df.Thm_GlobalTheory_CuspFrom_OrbitThick_prod_lower_of_ne
 -- name    : GlobalTheory.CuspFrom.OrbitThick.prod_lower_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:39:49.505525+00:00
 -- url     : https://prove2.me/theorems/6adf90ec-a2f2-5984-a282-de4f72729648

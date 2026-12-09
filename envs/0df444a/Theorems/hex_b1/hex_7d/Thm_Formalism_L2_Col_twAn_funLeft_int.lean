@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_7d.Thm_Formalism_L2_Col_twAn_funLeft_int
 -- name    : Formalism.L2.Col.twAn_funLeft_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:23:32.560797+00:00
 -- url     : https://prove2.me/theorems/b17dd69c-5014-50a9-8eb5-64dc0c7b291b

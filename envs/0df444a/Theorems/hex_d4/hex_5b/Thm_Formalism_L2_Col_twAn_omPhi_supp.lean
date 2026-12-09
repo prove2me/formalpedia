@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_5b.Thm_Formalism_L2_Col_twAn_omPhi_supp
 -- name    : Formalism.L2.Col.twAn_omPhi_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:11:55.621596+00:00
 -- url     : https://prove2.me/theorems/d45be61e-7fc7-551f-a585-fd96804c12df

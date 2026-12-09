@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_bf.Def_RH1E6S04_D082_3
 -- name    : RH1E6S04_D082_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T11:58:31.110332+00:00
 -- url     : https://prove2.me/theorems/76bf345e-536e-4f56-a38e-98c64f15a43d
 -- title:

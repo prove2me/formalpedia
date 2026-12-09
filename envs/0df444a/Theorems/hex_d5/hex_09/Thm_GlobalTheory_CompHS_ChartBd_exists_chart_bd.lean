@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_09.Thm_GlobalTheory_CompHS_ChartBd_exists_chart_bd
 -- name    : GlobalTheory.CompHS.ChartBd.exists_chart_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:32:00.932734+00:00
 -- url     : https://prove2.me/theorems/d50937df-9dae-577e-a28f-cf6c29b428c3

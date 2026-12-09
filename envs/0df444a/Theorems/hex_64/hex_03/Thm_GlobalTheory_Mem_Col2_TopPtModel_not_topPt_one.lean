@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_03.Thm_GlobalTheory_Mem_Col2_TopPtModel_not_topPt_one
 -- name    : GlobalTheory.Mem.Col2.TopPtModel.not_topPt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:44:01.967483+00:00
 -- url     : https://prove2.me/theorems/6403f183-33ed-5257-b423-20eed11f0050

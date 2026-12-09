@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a2.Thm_GlobalTheory_FrameLog_rmul_mem
 -- name    : GlobalTheory.FrameLog.rmul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:20:04.458667+00:00
 -- url     : https://prove2.me/theorems/64a2c5db-83f8-56fe-9bd0-899efacdfcc7

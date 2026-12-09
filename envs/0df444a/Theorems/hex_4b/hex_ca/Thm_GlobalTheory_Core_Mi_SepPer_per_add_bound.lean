@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ca.Thm_GlobalTheory_Core_Mi_SepPer_per_add_bound
 -- name    : GlobalTheory.Core.Mi.SepPer.per_add_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:07:43.184855+00:00
 -- url     : https://prove2.me/theorems/4bca4bcb-4de2-546e-bf77-8b39d46f25b2

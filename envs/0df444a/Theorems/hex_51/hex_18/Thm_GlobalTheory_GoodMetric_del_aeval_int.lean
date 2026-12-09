@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_18.Thm_GlobalTheory_GoodMetric_del_aeval_int
 -- name    : GlobalTheory.GoodMetric.del_aeval_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:35:17.776647+00:00
 -- url     : https://prove2.me/theorems/5118a406-1ba5-551c-b529-e03e34b976b6

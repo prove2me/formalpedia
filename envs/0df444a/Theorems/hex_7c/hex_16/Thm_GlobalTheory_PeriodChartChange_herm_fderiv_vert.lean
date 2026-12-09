@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_16.Thm_GlobalTheory_PeriodChartChange_herm_fderiv_vert
 -- name    : GlobalTheory.PeriodChartChange.herm_fderiv_vert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:31:54.18684+00:00
 -- url     : https://prove2.me/theorems/7c163cf9-e7d0-53f8-9f0f-dbd6dfba4150

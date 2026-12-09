@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f0.Thm_GlobalTheory_T_exists_holomorphic_arc_smooth_algebra_nonvanishing
 -- name    : GlobalTheory.T.exists_holomorphic_arc_smooth_algebra_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:13:02.997907+00:00
 -- url     : https://prove2.me/theorems/16f0e8ac-5430-54c1-9590-71fed6a1c9dd

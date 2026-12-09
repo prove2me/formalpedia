@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_33.Thm_GlobalTheory_T_cartan_exchange_unimodular_inert_prime
 -- name    : GlobalTheory.T.cartan_exchange_unimodular_inert_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:04:54.492353+00:00
 -- url     : https://prove2.me/theorems/e533b056-6814-5c9c-a6c7-c425c19436bc

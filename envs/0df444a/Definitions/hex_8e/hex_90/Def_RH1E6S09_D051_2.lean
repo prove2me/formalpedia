@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_90.Def_RH1E6S09_D051_2
 -- name    : RH1E6S09_D051_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T10:29:25.92915+00:00
 -- url     : https://prove2.me/theorems/8e90fdfc-7625-4e6c-8978-a6c219efa1d1
 -- title:

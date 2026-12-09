@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_34.Thm_GlobalTheory_T_besselToJacobiFlatMap_support_reduces_to_torus
 -- name    : GlobalTheory.T.besselToJacobiFlatMap_support_reduces_to_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:24:09.847499+00:00
 -- url     : https://prove2.me/theorems/c534d6be-15e1-5286-bb5e-2daf7bdaa8f5

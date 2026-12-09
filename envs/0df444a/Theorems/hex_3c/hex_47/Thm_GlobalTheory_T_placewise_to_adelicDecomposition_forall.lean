@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_47.Thm_GlobalTheory_T_placewise_to_adelicDecomposition_forall
 -- name    : GlobalTheory.T.placewise_to_adelicDecomposition_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:19:55.834047+00:00
 -- url     : https://prove2.me/theorems/3c47a429-531f-56c7-9a0f-fbcacf033500

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_37.Thm_GlobalTheory_T_doubleStepIntegrand_rightInvariant_second_offLevel
 -- name    : GlobalTheory.T.doubleStepIntegrand_rightInvariant_second_offLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:24:53.355141+00:00
 -- url     : https://prove2.me/theorems/3c378419-2d4a-50fe-a39e-eeedda64c8ff

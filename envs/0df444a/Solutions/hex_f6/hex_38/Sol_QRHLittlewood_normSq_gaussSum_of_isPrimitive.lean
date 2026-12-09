@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for QRHLittlewood.normSq_gaussSum_of_isPrimitive
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T15:46:04.980059+00:00
 -- url     : https://prove2.me/submissions/583def43-6f8b-4c88-98ac-7687a2902efe
 

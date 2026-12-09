@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ed.Thm_Formalism_MainNotions_ColumnSystems_Pf_psiRes0_ne
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.psiRes0_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:22:39.502864+00:00
 -- url     : https://prove2.me/theorems/00ed58b6-5df4-5836-95a3-d012d791bf08

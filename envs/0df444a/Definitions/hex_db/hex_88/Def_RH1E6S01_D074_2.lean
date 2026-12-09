@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_88.Def_RH1E6S01_D074_2
 -- name    : RH1E6S01_D074_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T01:54:13.916001+00:00
 -- url     : https://prove2.me/theorems/db887fb0-7f96-4a33-89a9-03f10ae03d2e
 -- title:

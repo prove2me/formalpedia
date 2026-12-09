@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_df.Thm_RH1E6S15_seg
 -- name    : RH1E6S15.seg
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T13:47:22.970801+00:00
 -- url     : https://prove2.me/theorems/94dfeffe-39da-4374-af42-fa87e50f30c0
 -- title:

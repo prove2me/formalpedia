@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0d.Thm_GlobalTheory_MiTop_anchor_pairs
 -- name    : GlobalTheory.MiTop.anchor_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:27:11.306153+00:00
 -- url     : https://prove2.me/theorems/330d55a6-0364-54b4-a02d-aab9b70ccbeb

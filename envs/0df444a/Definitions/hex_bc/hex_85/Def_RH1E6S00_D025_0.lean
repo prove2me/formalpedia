@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_85.Def_RH1E6S00_D025_0
 -- name    : RH1E6S00_D025_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-19T21:36:00.018513+00:00
 -- url     : https://prove2.me/theorems/bc85f631-3900-400f-8d07-a2aede603a2a
 -- title:

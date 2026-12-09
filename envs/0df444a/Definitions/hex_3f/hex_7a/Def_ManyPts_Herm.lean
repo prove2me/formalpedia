@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_7a.Def_ManyPts_Herm
 -- name    : ManyPts_Herm
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-12-06T02:31:10.643492+00:00
 -- url     : https://prove2.me/theorems/3f7aee40-e8a2-5f7e-b3b7-dfc48757d69b
 -- title:

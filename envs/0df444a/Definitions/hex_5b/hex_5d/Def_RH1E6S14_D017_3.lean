@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_5d.Def_RH1E6S14_D017_3
 -- name    : RH1E6S14_D017_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T03:24:20.352321+00:00
 -- url     : https://prove2.me/theorems/5b5d87b6-b447-4892-a2a5-ea7edcb3eae8
 -- title:

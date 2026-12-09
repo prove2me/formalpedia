@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_47.Thm_GlobalTheory_T_exists_leviSection_isotropicFrame
 -- name    : GlobalTheory.T.exists_leviSection_isotropicFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:48:56.884947+00:00
 -- url     : https://prove2.me/theorems/d847e221-6793-5164-9682-ebae07f9d89b

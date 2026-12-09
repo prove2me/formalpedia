@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Dusart.reciprocal_primes_of_chebyshev
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:45:50.22383+00:00
 -- url     : https://prove2.me/submissions/d5e36b37-dcf1-4340-8d56-28a577a4462e
 

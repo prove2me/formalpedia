@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2e.Thm_GlobalTheory_T_support_levelPlace_symmetricChain_secondHalf
 -- name    : GlobalTheory.T.support_levelPlace_symmetricChain_secondHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:07:06.463452+00:00
 -- url     : https://prove2.me/theorems/752ec9a2-5f6f-5f62-a733-78aad5d4e961

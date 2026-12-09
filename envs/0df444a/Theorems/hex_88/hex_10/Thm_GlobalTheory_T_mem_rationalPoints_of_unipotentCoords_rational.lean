@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_10.Thm_GlobalTheory_T_mem_rationalPoints_of_unipotentCoords_rational
 -- name    : GlobalTheory.T.mem_rationalPoints_of_unipotentCoords_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:49:40.253145+00:00
 -- url     : https://prove2.me/theorems/8810f0cf-a2d4-5b26-88ab-1c278691a7e5

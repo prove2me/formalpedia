@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_cc.Def_RH1E6S05_D020_1
 -- name    : RH1E6S05_D020_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T12:51:30.33211+00:00
 -- url     : https://prove2.me/theorems/56cce20a-3fa1-45e4-bbe1-d657b64f9367
 -- title:

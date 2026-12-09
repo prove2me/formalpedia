@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_3e.Def_RH1E6S12_D055_0
 -- name    : RH1E6S12_D055_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T10:03:04.249351+00:00
 -- url     : https://prove2.me/theorems/b83ef93b-a7ba-4a4f-a38b-771bbf72edc0
 -- title:

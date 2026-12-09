@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1e.Thm_Formalism_L2_Col_fv_psi_pull
 -- name    : Formalism.L2.Col.fv_psi_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:16:24.712751+00:00
 -- url     : https://prove2.me/theorems/7c1e422e-cbf8-5b90-a127-7827132cc24e

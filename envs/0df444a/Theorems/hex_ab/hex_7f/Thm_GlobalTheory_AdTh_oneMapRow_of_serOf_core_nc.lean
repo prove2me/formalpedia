@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7f.Thm_GlobalTheory_AdTh_oneMapRow_of_serOf_core_nc
 -- name    : GlobalTheory.AdTh.oneMapRow_of_serOf_core_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:26:35.595756+00:00
 -- url     : https://prove2.me/theorems/ab7f2aee-ad0e-5ebd-8e1d-d311fae0925a

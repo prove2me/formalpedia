@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e6.Thm_GlobalTheory_ShFam_DatOf_lat_isLocalized
 -- name    : GlobalTheory.ShFam.DatOf.lat_isLocalized
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:48:19.989709+00:00
 -- url     : https://prove2.me/theorems/10e6c667-7f45-5d0a-b657-9a16223245d8

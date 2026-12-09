@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_22.Thm_PositivityTheory_Xgy_PetTie_meas_of_sec
 -- name    : PositivityTheory.Xgy.PetTie.meas_of_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:44:04.628066+00:00
 -- url     : https://prove2.me/theorems/8c22127f-a6c3-5bf2-a873-3d564ed017d6

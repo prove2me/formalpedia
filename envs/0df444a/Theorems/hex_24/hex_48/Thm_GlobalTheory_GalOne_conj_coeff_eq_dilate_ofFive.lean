@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_48.Thm_GlobalTheory_GalOne_conj_coeff_eq_dilate_ofFive
 -- name    : GlobalTheory.GalOne.conj_coeff_eq_dilate_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:30:58.369345+00:00
 -- url     : https://prove2.me/theorems/2448b788-2420-5bbf-82fb-357d043a509c

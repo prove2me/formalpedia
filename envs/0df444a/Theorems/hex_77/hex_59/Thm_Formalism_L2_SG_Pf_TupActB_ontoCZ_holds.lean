@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_59.Thm_Formalism_L2_SG_Pf_TupActB_ontoCZ_holds
 -- name    : Formalism.L2.SG.Pf.TupActB.ontoCZ_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:29:21.477519+00:00
 -- url     : https://prove2.me/theorems/77593719-59cd-5c41-be42-2a50ecd933a9

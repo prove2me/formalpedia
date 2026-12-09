@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_54.Def_RHX1E6_RunE40
 -- name    : RHX1E6_RunE40
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T04:09:31.178479+00:00
 -- url     : https://prove2.me/theorems/4c54233d-836c-4382-84be-33e92b82ac62
 -- title:

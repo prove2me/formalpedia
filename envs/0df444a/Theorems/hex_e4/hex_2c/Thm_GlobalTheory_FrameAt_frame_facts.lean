@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_2c.Thm_GlobalTheory_FrameAt_frame_facts
 -- name    : GlobalTheory.FrameAt.frame_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:07:04.756386+00:00
 -- url     : https://prove2.me/theorems/e42c8056-7c91-5acf-89af-f6897cb77728

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_11.Thm_GlobalTheory_GoodMetric_RepBundle_exists_ev_posDef
 -- name    : GlobalTheory.GoodMetric.RepBundle.exists_ev_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:37:13.665967+00:00
 -- url     : https://prove2.me/theorems/21113cee-0f82-5602-ba3f-493b5f8393fc

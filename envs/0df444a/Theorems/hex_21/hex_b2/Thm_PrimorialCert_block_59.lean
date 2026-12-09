@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_b2.Thm_PrimorialCert_block_59
 -- name    : PrimorialCert.block_59
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:25:08.258957+00:00
 -- url     : https://prove2.me/theorems/21b2023e-2b0b-458a-a532-f69b15940edd
 -- title:

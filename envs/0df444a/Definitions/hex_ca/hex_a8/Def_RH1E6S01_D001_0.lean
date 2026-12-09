@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_a8.Def_RH1E6S01_D001_0
 -- name    : RH1E6S01_D001_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-19T23:23:37.442783+00:00
 -- url     : https://prove2.me/theorems/caa8103d-c91d-4a19-a510-1a0ef29dd8fc
 -- title:

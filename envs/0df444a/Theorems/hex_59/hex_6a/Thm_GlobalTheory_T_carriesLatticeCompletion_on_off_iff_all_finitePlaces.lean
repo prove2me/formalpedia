@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_6a.Thm_GlobalTheory_T_carriesLatticeCompletion_on_off_iff_all_finitePlaces
 -- name    : GlobalTheory.T.carriesLatticeCompletion_on_off_iff_all_finitePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:48:05.676323+00:00
 -- url     : https://prove2.me/theorems/596a9500-027e-5677-9376-443dcd20eed9

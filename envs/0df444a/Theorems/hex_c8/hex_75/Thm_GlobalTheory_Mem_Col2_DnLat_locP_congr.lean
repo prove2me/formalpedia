@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_75.Thm_GlobalTheory_Mem_Col2_DnLat_locP_congr
 -- name    : GlobalTheory.Mem.Col2.DnLat.locP_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:33:25.906197+00:00
 -- url     : https://prove2.me/theorems/c8757414-0042-55c3-ac06-e1a0ac03ee3a

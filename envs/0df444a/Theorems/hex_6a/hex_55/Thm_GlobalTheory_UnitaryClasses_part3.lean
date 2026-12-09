@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_55.Thm_GlobalTheory_UnitaryClasses_part3
 -- name    : GlobalTheory.UnitaryClasses.part3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T13:18:20.025166+00:00
 -- url     : https://prove2.me/theorems/6a556693-2e4d-5ccd-b606-b3b85c0f7cd9

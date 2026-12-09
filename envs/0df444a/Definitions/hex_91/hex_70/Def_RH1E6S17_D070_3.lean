@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_70.Def_RH1E6S17_D070_3
 -- name    : RH1E6S17_D070_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T23:30:47.166532+00:00
 -- url     : https://prove2.me/theorems/9170a3c9-da33-42f4-8440-08a559ccae9f
 -- title:

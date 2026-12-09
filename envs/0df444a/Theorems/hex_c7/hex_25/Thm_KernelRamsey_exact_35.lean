@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_25.Thm_KernelRamsey_exact_35
 -- name    : KernelRamsey.exact_35
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:27:50.380525+00:00
 -- url     : https://prove2.me/theorems/c7252387-e214-49ea-bacc-07df6b12111a
 -- title:

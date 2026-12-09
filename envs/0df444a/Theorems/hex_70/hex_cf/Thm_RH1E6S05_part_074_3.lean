@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_cf.Thm_RH1E6S05_part_074_3
 -- name    : RH1E6S05.part_074_3
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T16:13:54.80387+00:00
 -- url     : https://prove2.me/theorems/70cf26e6-322e-4e6e-b16a-de8a61b11c17
 -- title:

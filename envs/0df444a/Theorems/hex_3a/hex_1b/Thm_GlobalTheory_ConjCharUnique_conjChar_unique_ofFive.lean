@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_1b.Thm_GlobalTheory_ConjCharUnique_conjChar_unique_ofFive
 -- name    : GlobalTheory.ConjCharUnique.conjChar_unique_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:12:04.234717+00:00
 -- url     : https://prove2.me/theorems/3a1b5ebc-f306-5c40-b726-7618fd1c28b0

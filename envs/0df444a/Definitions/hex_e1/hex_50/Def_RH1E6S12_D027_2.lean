@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_50.Def_RH1E6S12_D027_2
 -- name    : RH1E6S12_D027_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T08:43:32.619921+00:00
 -- url     : https://prove2.me/theorems/e150fd0c-f245-4ac9-ac16-600381614c10
 -- title:

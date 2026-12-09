@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_11.Thm_PrimorialCert_block_26
 -- name    : PrimorialCert.block_26
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:24:00.162812+00:00
 -- url     : https://prove2.me/theorems/7611e5fb-7635-4cfd-a176-64bbc440e625
 -- title:

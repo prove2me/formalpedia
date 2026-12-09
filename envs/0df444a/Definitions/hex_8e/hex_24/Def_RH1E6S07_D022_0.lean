@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_24.Def_RH1E6S07_D022_0
 -- name    : RH1E6S07_D022_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T23:52:09.815989+00:00
 -- url     : https://prove2.me/theorems/8e24e2ca-b913-423d-b69d-5cff8ad95674
 -- title:

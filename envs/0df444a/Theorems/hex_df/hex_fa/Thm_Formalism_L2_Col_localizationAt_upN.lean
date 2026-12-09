@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_fa.Thm_Formalism_L2_Col_localizationAt_upN
 -- name    : Formalism.L2.Col.localizationAt_upN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:13:36.540963+00:00
 -- url     : https://prove2.me/theorems/dffa99d3-a3de-523b-89e8-8785c35e1ae0

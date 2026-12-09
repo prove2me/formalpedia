@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_2f.Thm_GlobalTheory_T_height_function_scaling_parabolic
 -- name    : GlobalTheory.T.height_function_scaling_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:50:32.449285+00:00
 -- url     : https://prove2.me/theorems/4e2f1cca-74d7-5582-980b-7012202fe0f2

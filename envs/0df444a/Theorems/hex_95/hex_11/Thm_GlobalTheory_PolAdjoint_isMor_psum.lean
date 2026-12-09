@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_11.Thm_GlobalTheory_PolAdjoint_isMor_psum
 -- name    : GlobalTheory.PolAdjoint.isMor_psum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:35:53.970273+00:00
 -- url     : https://prove2.me/theorems/9511ed5c-3b10-558d-8fe6-b0a3bd40bc73

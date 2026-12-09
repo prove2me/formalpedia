@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_68.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_ikLint
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.ikLint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:05:26.055176+00:00
 -- url     : https://prove2.me/theorems/8a68a89c-a6ac-52e5-ba0e-5fe60d2f1f06

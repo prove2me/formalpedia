@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_04.Thm_GlobalTheory_Core_Deg_AtRecord_err_le
 -- name    : GlobalTheory.Core.Deg.AtRecord.err_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:38:36.74059+00:00
 -- url     : https://prove2.me/theorems/6a04e7db-dc7f-5f0e-8bc2-f09e4fefc888

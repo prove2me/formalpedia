@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_3f.Thm_GlobalTheory_SplitTransportPair_exists_coords
 -- name    : GlobalTheory.SplitTransportPair.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:10:32.194987+00:00
 -- url     : https://prove2.me/theorems/3f3f9f7b-24fa-5e8f-ae8d-5e0fbe84ffa7

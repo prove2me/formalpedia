@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6f.Thm_GlobalTheory_GoodMetric_RepBundle_cs_ratVal
 -- name    : GlobalTheory.GoodMetric.RepBundle.cs_ratVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:08:57.460671+00:00
 -- url     : https://prove2.me/theorems/5c6f4e8b-7489-5026-b579-0698543f1700

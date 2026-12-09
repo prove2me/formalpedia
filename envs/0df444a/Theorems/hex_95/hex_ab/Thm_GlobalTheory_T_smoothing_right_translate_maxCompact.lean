@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ab.Thm_GlobalTheory_T_smoothing_right_translate_maxCompact
 -- name    : GlobalTheory.T.smoothing_right_translate_maxCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:08:13.775988+00:00
 -- url     : https://prove2.me/theorems/95ab1952-6685-5277-b204-fe7efc0fc066

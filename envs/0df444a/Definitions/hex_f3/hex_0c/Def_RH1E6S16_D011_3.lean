@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_0c.Def_RH1E6S16_D011_3
 -- name    : RH1E6S16_D011_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T14:34:22.823124+00:00
 -- url     : https://prove2.me/theorems/f30c00e8-9776-4c38-87b6-efc8b462ac33
 -- title:

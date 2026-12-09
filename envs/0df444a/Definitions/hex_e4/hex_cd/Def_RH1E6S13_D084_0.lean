@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_cd.Def_RH1E6S13_D084_0
 -- name    : RH1E6S13_D084_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T01:50:53.981221+00:00
 -- url     : https://prove2.me/theorems/e4cd2b39-1c74-4d07-ba2d-60e814671c68
 -- title:

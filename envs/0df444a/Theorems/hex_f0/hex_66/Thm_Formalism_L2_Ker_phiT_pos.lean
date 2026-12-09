@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_66.Thm_Formalism_L2_Ker_phiT_pos
 -- name    : Formalism.L2.Ker.phiT_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:06:18.907736+00:00
 -- url     : https://prove2.me/theorems/f0663e6b-b23e-548f-8b80-0fd25c905ad2

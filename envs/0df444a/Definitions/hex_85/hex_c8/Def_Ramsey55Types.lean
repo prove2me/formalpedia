@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_c8.Def_Ramsey55Types
 -- name    : Ramsey55Types
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:37:37.831921+00:00
 -- url     : https://prove2.me/theorems/85c8b3d8-b89f-4394-9ea6-8655dd56ef4b
 -- title:

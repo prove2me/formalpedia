@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_8a.Def_RH1E6S02_D050_1
 -- name    : RH1E6S02_D050_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T03:52:14.731738+00:00
 -- url     : https://prove2.me/theorems/328a41ea-66f5-4973-9573-6e7403188189
 -- title:

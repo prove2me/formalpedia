@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_45.Thm_GlobalTheory_EtaConjType_resEta_hasInfExp_of_isEtaConj_ofFive
 -- name    : GlobalTheory.EtaConjType.resEta_hasInfExp_of_isEtaConj_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:13:07.769665+00:00
 -- url     : https://prove2.me/theorems/2b453a03-b056-5157-8c58-c30088b4aa17

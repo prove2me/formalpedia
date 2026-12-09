@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_34.Def_RH1E6S15_D050_2
 -- name    : RH1E6S15_D050_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T10:47:40.867312+00:00
 -- url     : https://prove2.me/theorems/6d346f41-24c1-46b1-99f4-0b4c9aa5f3ba
 -- title:

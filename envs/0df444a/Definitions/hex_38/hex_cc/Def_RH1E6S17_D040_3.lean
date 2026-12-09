@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_cc.Def_RH1E6S17_D040_3
 -- name    : RH1E6S17_D040_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T21:51:43.713185+00:00
 -- url     : https://prove2.me/theorems/38ccbd3f-1b73-4347-af08-bacb17ba98e8
 -- title:

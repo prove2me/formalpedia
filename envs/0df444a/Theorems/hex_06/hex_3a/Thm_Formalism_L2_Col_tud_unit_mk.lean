@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3a.Thm_Formalism_L2_Col_tud_unit_mk
 -- name    : Formalism.L2.Col.tud_unit_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:48:13.132089+00:00
 -- url     : https://prove2.me/theorems/063a0c7e-7130-5d17-bf69-7f484942d603

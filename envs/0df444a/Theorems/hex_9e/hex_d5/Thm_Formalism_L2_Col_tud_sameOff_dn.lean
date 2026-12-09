@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d5.Thm_Formalism_L2_Col_tud_sameOff_dn
 -- name    : Formalism.L2.Col.tud_sameOff_dn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:14:57.878958+00:00
 -- url     : https://prove2.me/theorems/9ed530f2-652b-5c43-b888-2b79b745b9ba

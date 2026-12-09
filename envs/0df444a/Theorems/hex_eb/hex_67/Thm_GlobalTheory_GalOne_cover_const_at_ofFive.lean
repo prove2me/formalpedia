@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_67.Thm_GlobalTheory_GalOne_cover_const_at_ofFive
 -- name    : GlobalTheory.GalOne.cover_const_at_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:30:18.579276+00:00
 -- url     : https://prove2.me/theorems/eb671f09-8dc9-5b1c-bb48-5d755a7656f3

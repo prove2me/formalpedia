@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_59.Def_DusartCertData_22
 -- name    : DusartCertData_22
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:33:40.344182+00:00
 -- url     : https://prove2.me/theorems/ac594613-f2d2-45ac-afae-ee3fd8c68e85
 -- title:

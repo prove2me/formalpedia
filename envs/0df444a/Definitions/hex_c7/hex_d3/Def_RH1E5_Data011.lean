@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_d3.Def_RH1E5_Data011
 -- name    : RH1E5_Data011
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T20:08:28.414773+00:00
 -- url     : https://prove2.me/theorems/c7d32c50-db64-49d3-8c31-fb503c608fbd
 -- title:

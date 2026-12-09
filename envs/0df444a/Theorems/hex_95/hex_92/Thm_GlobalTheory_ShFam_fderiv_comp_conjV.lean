@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_92.Thm_GlobalTheory_ShFam_fderiv_comp_conjV
 -- name    : GlobalTheory.ShFam.fderiv_comp_conjV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:12:10.504824+00:00
 -- url     : https://prove2.me/theorems/95928e3e-bd4e-5d50-8dca-76dbbc79c9e6

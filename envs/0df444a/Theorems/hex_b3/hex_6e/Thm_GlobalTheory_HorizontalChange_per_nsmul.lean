@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_6e.Thm_GlobalTheory_HorizontalChange_per_nsmul
 -- name    : GlobalTheory.HorizontalChange.per_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:40:56.705359+00:00
 -- url     : https://prove2.me/theorems/b36edb39-33d5-561b-8472-710314e6051f

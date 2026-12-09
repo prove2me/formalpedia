@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_e5.Def_DusartCertData_13
 -- name    : DusartCertData_13
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:34:26.03709+00:00
 -- url     : https://prove2.me/theorems/7be5a8d4-31ac-467f-a684-d375ea667e5c
 -- title:

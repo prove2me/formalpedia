@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_bc.Thm_GlobalTheory_ShFam_DatOf_formQ_surj
 -- name    : GlobalTheory.ShFam.DatOf.formQ_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:08:04.340117+00:00
 -- url     : https://prove2.me/theorems/ecbcb79f-fccc-55ee-9f26-9bbfb251a182

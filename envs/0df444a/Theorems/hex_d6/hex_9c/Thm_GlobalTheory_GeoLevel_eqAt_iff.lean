@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_9c.Thm_GlobalTheory_GeoLevel_eqAt_iff
 -- name    : GlobalTheory.GeoLevel.eqAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:04:20.078853+00:00
 -- url     : https://prove2.me/theorems/d69c32b9-41f2-5dd7-9882-3e272bfe1443

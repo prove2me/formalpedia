@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3e.Thm_GlobalTheory_UnipKill_herm_mulVec_mulVec_eq_zero
 -- name    : GlobalTheory.UnipKill.herm_mulVec_mulVec_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:51:54.130751+00:00
 -- url     : https://prove2.me/theorems/653e0af2-fe1d-5186-a67a-c5bf1da18ccc

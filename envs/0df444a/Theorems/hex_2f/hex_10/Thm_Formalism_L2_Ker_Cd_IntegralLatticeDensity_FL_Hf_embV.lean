@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_10.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_FL_Hf_embV
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.Hf_embV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:00:30.43934+00:00
 -- url     : https://prove2.me/theorems/2f10ce50-b6e2-50a7-ae98-840c6bd6f0d8

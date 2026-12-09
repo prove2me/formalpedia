@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e9.Thm_GlobalTheory_CompanionTheory_ShearGrowth_dil_exists
 -- name    : GlobalTheory.CompanionTheory.ShearGrowth.dil_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:38:30.144076+00:00
 -- url     : https://prove2.me/theorems/7be91bb9-8d06-5570-8b16-995ffbe369a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a0.Thm_GlobalTheory_GalOne_Facts_unramAt_conj_ofFive
 -- name    : GlobalTheory.GalOne.Facts.unramAt_conj_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:11:04.502898+00:00
 -- url     : https://prove2.me/theorems/0ea0ed85-bcc2-536c-95c4-c8f207daa375

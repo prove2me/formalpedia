@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_b2.Def_monsterOrder
 -- name    : monsterOrder
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T03:22:44.295251+00:00
 -- url     : https://prove2.me/theorems/a0b252be-97e0-4ab3-a16a-27cbf7742c21
 -- title:

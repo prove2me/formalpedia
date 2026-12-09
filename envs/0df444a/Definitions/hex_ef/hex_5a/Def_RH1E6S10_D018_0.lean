@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_5a.Def_RH1E6S10_D018_0
 -- name    : RH1E6S10_D018_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T18:45:41.249665+00:00
 -- url     : https://prove2.me/theorems/ef5ade25-9ebe-418e-9e85-da58c70cee29
 -- title:

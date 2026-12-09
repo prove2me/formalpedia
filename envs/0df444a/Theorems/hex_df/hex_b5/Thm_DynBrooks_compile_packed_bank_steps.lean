@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b5.Thm_DynBrooks_compile_packed_bank_steps
 -- name    : DynBrooks.compile_packed_bank_steps
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T14:26:41.345544+00:00
 -- url     : https://prove2.me/theorems/dfb5ae22-e2fb-5e9c-bcd9-fb7e35e31b45

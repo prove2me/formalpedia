@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f4.Thm_GlobalTheory_ClosedDvd_germ_mem_of_thick
 -- name    : GlobalTheory.ClosedDvd.germ_mem_of_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:37:24.344813+00:00
 -- url     : https://prove2.me/theorems/26f441ea-133c-57c3-823b-4c366c3c652e

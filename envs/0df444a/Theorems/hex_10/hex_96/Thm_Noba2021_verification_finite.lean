@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_96.Thm_Noba2021_verification_finite
 -- name    : Noba2021.verification_finite
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:36:58.104741+00:00
 -- url     : https://prove2.me/theorems/10965828-72c6-5910-b6cb-dd2d5787e498

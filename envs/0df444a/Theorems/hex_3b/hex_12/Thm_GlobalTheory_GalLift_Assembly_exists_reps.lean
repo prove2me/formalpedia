@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_12.Thm_GlobalTheory_GalLift_Assembly_exists_reps
 -- name    : GlobalTheory.GalLift.Assembly.exists_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:08:45.302646+00:00
 -- url     : https://prove2.me/theorems/3b12d561-e59c-5b0a-96cf-1a380fa9682f

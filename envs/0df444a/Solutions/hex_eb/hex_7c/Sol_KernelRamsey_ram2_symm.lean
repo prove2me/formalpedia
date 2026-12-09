@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KernelRamsey.ram2_symm
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:47:03.904907+00:00
 -- url     : https://prove2.me/submissions/d9150d77-56d1-4b3f-89b4-8485e632a825
 

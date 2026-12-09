@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_0a.Thm_Formalism_L2_KerInert_WeierstrassScaling_ePhi1_scale
 -- name    : Formalism.L2.KerInert.WeierstrassScaling.ePhi1_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:45:31.025016+00:00
 -- url     : https://prove2.me/theorems/d90a45a7-a86b-5f62-a5e3-a5fe64ce2f3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_17.Thm_Formalism_L2_Col_qdf_inv_mem_UPts
 -- name    : Formalism.L2.Col.qdf_inv_mem_UPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:05:53.504476+00:00
 -- url     : https://prove2.me/theorems/db17aa64-bb51-50cd-819a-17c3866b141c

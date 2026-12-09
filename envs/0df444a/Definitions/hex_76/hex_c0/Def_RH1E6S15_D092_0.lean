@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_c0.Def_RH1E6S15_D092_0
 -- name    : RH1E6S15_D092_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T13:41:00.717786+00:00
 -- url     : https://prove2.me/theorems/76c0e605-7ec6-4107-adbe-47ec2a330ae3
 -- title:

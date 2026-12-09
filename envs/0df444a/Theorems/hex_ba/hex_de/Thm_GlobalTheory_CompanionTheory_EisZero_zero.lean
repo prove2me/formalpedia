@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_de.Thm_GlobalTheory_CompanionTheory_EisZero_zero
 -- name    : GlobalTheory.CompanionTheory.EisZero.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:22:30.503241+00:00
 -- url     : https://prove2.me/theorems/badeaa02-bf92-560d-b78b-6058cfb0b6ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_9f.Thm_GlobalTheory_HorizontalChange_mem_stdLat_iff
 -- name    : GlobalTheory.HorizontalChange.mem_stdLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:42:00.005997+00:00
 -- url     : https://prove2.me/theorems/a29fecb1-7a1c-595e-881e-71955fdd2351

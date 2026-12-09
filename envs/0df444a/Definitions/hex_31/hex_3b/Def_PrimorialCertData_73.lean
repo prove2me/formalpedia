@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_3b.Def_PrimorialCertData_73
 -- name    : PrimorialCertData_73
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:20:42.620001+00:00
 -- url     : https://prove2.me/theorems/313baab7-5410-41a2-94e7-4829da2621bd
 -- title:

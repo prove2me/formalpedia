@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_52.Thm_GlobalTheory_T_weilRepresentation_value_at_origin_leviFactor
 -- name    : GlobalTheory.T.weilRepresentation_value_at_origin_leviFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:17:25.286661+00:00
 -- url     : https://prove2.me/theorems/3f521300-8328-5441-9933-a72c8460ce37

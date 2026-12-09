@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_64.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_tst_add
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.tst_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:28:38.851534+00:00
 -- url     : https://prove2.me/theorems/7a641f8d-4e0c-5a97-b894-d2e532daee20

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_dd.Thm_RH1E5_group_004
 -- name    : RH1E5.group_004
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T19:52:56.747492+00:00
 -- url     : https://prove2.me/theorems/ceddab2b-c16e-41c7-9e80-243a070c0575
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c2.Thm_GlobalTheory_FinPl_MovesPl_mem_latV_empty
 -- name    : GlobalTheory.FinPl.MovesPl.mem_latV_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:24:50.53947+00:00
 -- url     : https://prove2.me/theorems/93c2bbb2-2d35-5e37-99ea-1731f59b57b9

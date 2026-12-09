@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b4.Thm_GlobalTheory_HypPair_siegelRule_linOm
 -- name    : GlobalTheory.HypPair.siegelRule_linOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:07:38.091683+00:00
 -- url     : https://prove2.me/theorems/dfb40ff4-9a9b-5d84-8787-0e061a2e1dae

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_24.Def_RHX1E6_RunE39
 -- name    : RHX1E6_RunE39
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T04:09:29.402143+00:00
 -- url     : https://prove2.me/theorems/82245bcd-03e5-43ec-bfe1-e426c5236fc2
 -- title:

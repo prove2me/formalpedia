@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_99.Thm_GlobalTheory_FrameLog_keeps_lower
 -- name    : GlobalTheory.FrameLog.keeps_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:40:16.381859+00:00
 -- url     : https://prove2.me/theorems/3e99c0a6-8e46-5f17-9220-cacb436370bf

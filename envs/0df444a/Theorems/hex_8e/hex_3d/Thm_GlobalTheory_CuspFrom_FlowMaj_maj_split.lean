@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_3d.Thm_GlobalTheory_CuspFrom_FlowMaj_maj_split
 -- name    : GlobalTheory.CuspFrom.FlowMaj.maj_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:19:42.229967+00:00
 -- url     : https://prove2.me/theorems/8e3d8f22-414c-5028-810b-bd97ca777b36

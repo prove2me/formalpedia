@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_da.Thm_Formalism_L2_Col_clPfT_unitV_symm
 -- name    : Formalism.L2.Col.clPfT_unitV_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:12:47.134228+00:00
 -- url     : https://prove2.me/theorems/95da831d-f57e-509c-a667-b51847d69180

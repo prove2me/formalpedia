@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_37.Thm_GlobalTheory_GoodMetric_RootDiscrPerm_rootDiscr_eq_prod_det
 -- name    : GlobalTheory.GoodMetric.RootDiscrPerm.rootDiscr_eq_prod_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:43:37.341687+00:00
 -- url     : https://prove2.me/theorems/73377b5a-bd8d-59ef-a59a-43aaa159a9f5

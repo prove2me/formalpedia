@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_21.Thm_Formalism_L2_Ker_phiT_neg
 -- name    : Formalism.L2.Ker.phiT_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:06:22.320488+00:00
 -- url     : https://prove2.me/theorems/6b218c96-12e0-566b-bbb5-9db46f91dd87

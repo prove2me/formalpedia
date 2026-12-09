@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ba.Thm_GlobalTheory_T_splitPlace_unitaryPoint_mem_heckeClosure
 -- name    : GlobalTheory.T.splitPlace_unitaryPoint_mem_heckeClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:48:07.08729+00:00
 -- url     : https://prove2.me/theorems/18baff23-7d46-58d4-beee-b73a119b9401

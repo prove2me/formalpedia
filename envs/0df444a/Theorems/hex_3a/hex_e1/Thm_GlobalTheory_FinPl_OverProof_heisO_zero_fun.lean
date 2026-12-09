@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e1.Thm_GlobalTheory_FinPl_OverProof_heisO_zero_fun
 -- name    : GlobalTheory.FinPl.OverProof.heisO_zero_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:13:42.321601+00:00
 -- url     : https://prove2.me/theorems/3ae13ad0-9cb5-57f5-bc08-7954c624e78e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_13.Thm_GlobalTheory_contDiffOn_integral_mul_kernel_of_compact
 -- name    : GlobalTheory.contDiffOn_integral_mul_kernel_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:50:36.399711+00:00
 -- url     : https://prove2.me/theorems/fc132613-b5bc-5be4-aacb-8d9c79c99036

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_53.Thm_GlobalTheory_CompanionTheory_PairDom_isMulRightInvariant_GA
 -- name    : GlobalTheory.CompanionTheory.PairDom.isMulRightInvariant_GA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:05:50.456483+00:00
 -- url     : https://prove2.me/theorems/245332aa-a18e-5949-85bf-4541c76e0f79

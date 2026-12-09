@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_98.Thm_Formalism_L2_Col_twZrMap_R1cond
 -- name    : Formalism.L2.Col.twZrMap_R1cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:06:14.238924+00:00
 -- url     : https://prove2.me/theorems/5d98a53a-5e47-5185-8e3b-9adf7dcb4624

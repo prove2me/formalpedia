@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_2c.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_continuous_tst
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.continuous_tst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:08:19.796657+00:00
 -- url     : https://prove2.me/theorems/772cf3e4-9a51-5255-9dd9-07f3dedf003f

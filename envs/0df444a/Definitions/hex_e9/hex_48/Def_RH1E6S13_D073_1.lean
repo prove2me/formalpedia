@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_48.Def_RH1E6S13_D073_1
 -- name    : RH1E6S13_D073_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T01:12:01.486617+00:00
 -- url     : https://prove2.me/theorems/e9485d15-3fde-4519-a7fc-dcde1a9a9dc7
 -- title:

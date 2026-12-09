@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_26.Def_RH1E6S17_D046_3
 -- name    : RH1E6S17_D046_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T22:10:44.129593+00:00
 -- url     : https://prove2.me/theorems/cf26cb50-a515-42e2-a869-09744d75c5e3
 -- title:

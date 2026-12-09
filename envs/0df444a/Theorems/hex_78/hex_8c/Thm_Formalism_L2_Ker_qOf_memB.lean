@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_8c.Thm_Formalism_L2_Ker_qOf_memB
 -- name    : Formalism.L2.Ker.qOf_memB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:08:05.045253+00:00
 -- url     : https://prove2.me/theorems/788c59f7-b717-50ea-b8d2-ebc97171fba5

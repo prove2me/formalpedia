@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_38.Thm_GlobalTheory_ShFam_Spread_spMap_germ
 -- name    : GlobalTheory.ShFam.Spread.spMap_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:09:18.804455+00:00
 -- url     : https://prove2.me/theorems/a6386683-ebee-5ce7-919d-b08a8103035c

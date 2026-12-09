@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_04.Def_RH1E6S13_D050_3
 -- name    : RH1E6S13_D050_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T23:31:52.160538+00:00
 -- url     : https://prove2.me/theorems/a804fbdc-2a06-459a-8c54-7c2917489997
 -- title:

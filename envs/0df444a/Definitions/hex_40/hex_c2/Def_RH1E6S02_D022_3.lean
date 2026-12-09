@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_c2.Def_RH1E6S02_D022_3
 -- name    : RH1E6S02_D022_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T02:54:11.802189+00:00
 -- url     : https://prove2.me/theorems/40c27336-6661-48af-a347-dbcd99bbe36b
 -- title:

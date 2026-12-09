@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b0.Thm_GlobalTheory_T_surjective_reduction_maximal_compact
 -- name    : GlobalTheory.T.surjective_reduction_maximal_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:13:45.105486+00:00
 -- url     : https://prove2.me/theorems/abb04d73-ff42-5aba-b2e4-90618e3e45fe

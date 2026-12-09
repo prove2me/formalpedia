@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_d0.Thm_GlobalTheory_GoodMetric_RepBundle_posDef_conj
 -- name    : GlobalTheory.GoodMetric.RepBundle.posDef_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:39:39.532924+00:00
 -- url     : https://prove2.me/theorems/e1d0fff8-be10-5589-ba88-1c2da63e5596

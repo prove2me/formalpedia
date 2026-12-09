@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KernelRamsey.noClique_chain
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T17:59:26.035538+00:00
 -- url     : https://prove2.me/submissions/4e8a06e0-dcf7-4fd3-961b-594cc30ff190
 

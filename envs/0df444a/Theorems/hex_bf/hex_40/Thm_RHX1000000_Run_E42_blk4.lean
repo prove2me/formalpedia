@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_40.Thm_RHX1000000_Run_E42_blk4
 -- name    : RHX1000000.Run.E42.blk4
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T04:50:53.798238+00:00
 -- url     : https://prove2.me/theorems/bf400319-0812-4100-ac77-00f8d2a8de27
 -- title:

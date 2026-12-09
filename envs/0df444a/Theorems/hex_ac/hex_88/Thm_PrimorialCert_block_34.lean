@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_88.Thm_PrimorialCert_block_34
 -- name    : PrimorialCert.block_34
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:24:16.293259+00:00
 -- url     : https://prove2.me/theorems/ac88b858-a5b1-40a0-9473-e7a62dd01173
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_90.Thm_GlobalTheory_LieMetExist_exists_smooth
 -- name    : GlobalTheory.LieMetExist.exists_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:43:55.282264+00:00
 -- url     : https://prove2.me/theorems/9b90cb82-5b3e-54eb-b1ac-e3657f68397b

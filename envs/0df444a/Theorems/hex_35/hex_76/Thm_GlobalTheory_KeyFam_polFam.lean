@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_76.Thm_GlobalTheory_KeyFam_polFam
 -- name    : GlobalTheory.KeyFam.polFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:34:46.666514+00:00
 -- url     : https://prove2.me/theorems/3576c909-044e-55d4-bdb5-41d0368791e0

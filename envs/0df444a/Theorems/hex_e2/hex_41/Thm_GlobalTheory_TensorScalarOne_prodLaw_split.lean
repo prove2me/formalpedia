@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_41.Thm_GlobalTheory_TensorScalarOne_prodLaw_split
 -- name    : GlobalTheory.TensorScalarOne.prodLaw_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:45:05.431771+00:00
 -- url     : https://prove2.me/theorems/e2415b1f-9763-5993-8f79-2df0ed282f1b

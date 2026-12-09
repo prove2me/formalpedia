@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_07.Def_RH1E6S11_D040_2
 -- name    : RH1E6S11_D040_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T04:54:04.096447+00:00
 -- url     : https://prove2.me/theorems/850703ed-8b06-429e-a008-920c7f22ad99
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_30.Thm_Formalism_L2_Ker_single_mem_stdAt
 -- name    : Formalism.L2.Ker.single_mem_stdAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:07:27.07194+00:00
 -- url     : https://prove2.me/theorems/f5305b67-2bae-593a-858a-8642786adee3

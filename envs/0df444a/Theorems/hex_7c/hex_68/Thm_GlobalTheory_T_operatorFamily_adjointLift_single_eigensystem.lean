@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_68.Thm_GlobalTheory_T_operatorFamily_adjointLift_single_eigensystem
 -- name    : GlobalTheory.T.operatorFamily_adjointLift_single_eigensystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:30:29.547144+00:00
 -- url     : https://prove2.me/theorems/7c68ab69-322e-581a-9dfc-30afe8d71960

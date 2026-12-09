@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b8.Thm_GlobalTheory_AdTh_VecFockCore_vec_fock_of_coreNoChain
 -- name    : GlobalTheory.AdTh.VecFockCore.vec_fock_of_coreNoChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:27:45.749153+00:00
 -- url     : https://prove2.me/theorems/74b8102f-0cc5-518b-aa2d-bc37b4f9b869

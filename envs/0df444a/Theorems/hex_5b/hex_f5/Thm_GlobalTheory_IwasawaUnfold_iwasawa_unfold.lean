@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f5.Thm_GlobalTheory_IwasawaUnfold_iwasawa_unfold
 -- name    : GlobalTheory.IwasawaUnfold.iwasawa_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:06:15.621164+00:00
 -- url     : https://prove2.me/theorems/5bf50efe-7230-50ab-a939-30a9a8f1bfef

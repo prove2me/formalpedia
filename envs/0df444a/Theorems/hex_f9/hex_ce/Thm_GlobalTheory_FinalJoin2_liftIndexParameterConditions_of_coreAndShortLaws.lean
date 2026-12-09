@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ce.Thm_GlobalTheory_FinalJoin2_liftIndexParameterConditions_of_coreAndShortLaws
 -- name    : GlobalTheory.FinalJoin2.liftIndexParameterConditions_of_coreAndShortLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T13:30:06.592035+00:00
 -- url     : https://prove2.me/theorems/f9cee71c-feb2-52a0-be80-5dd7e0700361

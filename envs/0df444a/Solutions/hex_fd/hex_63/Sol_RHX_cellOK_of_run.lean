@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX.cellOK_of_run
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:53:29.53192+00:00
 -- url     : https://prove2.me/submissions/31d13dea-ba16-49ff-984a-0092afa26030
 

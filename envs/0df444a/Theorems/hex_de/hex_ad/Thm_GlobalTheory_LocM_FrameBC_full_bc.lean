@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ad.Thm_GlobalTheory_LocM_FrameBC_full_bc
 -- name    : GlobalTheory.LocM.FrameBC.full_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:50:09.730551+00:00
 -- url     : https://prove2.me/theorems/dead16d6-27dd-5b3a-95f3-c9cd63f489b6

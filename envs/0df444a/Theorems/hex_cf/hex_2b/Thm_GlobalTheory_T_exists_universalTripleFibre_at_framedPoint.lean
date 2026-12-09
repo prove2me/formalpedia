@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_2b.Thm_GlobalTheory_T_exists_universalTripleFibre_at_framedPoint
 -- name    : GlobalTheory.T.exists_universalTripleFibre_at_framedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:09:11.55549+00:00
 -- url     : https://prove2.me/theorems/cf2be24e-e041-5724-be93-17ef13ffdbcd

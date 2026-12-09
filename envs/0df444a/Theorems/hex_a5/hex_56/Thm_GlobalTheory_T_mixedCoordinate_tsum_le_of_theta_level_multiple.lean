@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_56.Thm_GlobalTheory_T_mixedCoordinate_tsum_le_of_theta_level_multiple
 -- name    : GlobalTheory.T.mixedCoordinate_tsum_le_of_theta_level_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:06:22.374934+00:00
 -- url     : https://prove2.me/theorems/a556e6eb-4629-5ad3-8876-865b788bd3ad

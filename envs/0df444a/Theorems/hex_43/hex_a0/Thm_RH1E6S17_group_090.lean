@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_a0.Thm_RH1E6S17_group_090
 -- name    : RH1E6S17.group_090
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:35:12.156155+00:00
 -- url     : https://prove2.me/theorems/43a09f27-541d-400c-9138-f93f9b443596
 -- title:

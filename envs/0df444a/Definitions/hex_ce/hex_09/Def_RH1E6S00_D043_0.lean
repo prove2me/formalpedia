@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_09.Def_RH1E6S00_D043_0
 -- name    : RH1E6S00_D043_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-19T22:10:58.717179+00:00
 -- url     : https://prove2.me/theorems/ce095f47-c5bf-4129-8d75-8b3b7cdbfab7
 -- title:

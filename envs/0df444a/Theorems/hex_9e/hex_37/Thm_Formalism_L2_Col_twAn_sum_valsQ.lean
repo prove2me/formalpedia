@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_37.Thm_Formalism_L2_Col_twAn_sum_valsQ
 -- name    : Formalism.L2.Col.twAn_sum_valsQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:18:22.693351+00:00
 -- url     : https://prove2.me/theorems/9e372af8-3862-5cba-b135-069933dbbdc3

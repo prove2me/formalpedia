@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_e9.Def_RHX1E6_RunE58
 -- name    : RHX1E6_RunE58
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T06:03:19.451456+00:00
 -- url     : https://prove2.me/theorems/96e9404e-0a3c-4ac6-8e45-2d69aaaa420d
 -- title:

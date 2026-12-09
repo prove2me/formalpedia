@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_d1.Thm_GlobalTheory_T_lagrangian_decomposition_weil
 -- name    : GlobalTheory.T.lagrangian_decomposition_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:51:24.965924+00:00
 -- url     : https://prove2.me/theorems/0fd1a152-75e0-5c3d-90d1-6791b767222f

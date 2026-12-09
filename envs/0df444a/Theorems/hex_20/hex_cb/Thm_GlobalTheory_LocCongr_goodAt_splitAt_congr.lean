@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_cb.Thm_GlobalTheory_LocCongr_goodAt_splitAt_congr
 -- name    : GlobalTheory.LocCongr.goodAt_splitAt_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:50:40.419464+00:00
 -- url     : https://prove2.me/theorems/20cbe743-6e4c-50fe-8460-ca2ea51d36a7

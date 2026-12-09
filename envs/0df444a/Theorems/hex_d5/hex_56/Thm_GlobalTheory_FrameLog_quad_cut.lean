@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_56.Thm_GlobalTheory_FrameLog_quad_cut
 -- name    : GlobalTheory.FrameLog.quad_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:40:14.005462+00:00
 -- url     : https://prove2.me/theorems/d556da37-ea43-553d-83c9-677b00b586e8

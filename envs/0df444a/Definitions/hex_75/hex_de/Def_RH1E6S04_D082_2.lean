@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_de.Def_RH1E6S04_D082_2
 -- name    : RH1E6S04_D082_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T11:56:16.499096+00:00
 -- url     : https://prove2.me/theorems/75de5158-69ac-4aa9-babb-0525a330709e
 -- title:

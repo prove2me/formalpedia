@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_22.Thm_Cycbp_JJ_top_half
 -- name    : Cycbp.JJ_top_half
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-09T07:15:35.355348+00:00
 -- url     : https://prove2.me/theorems/26226bff-ab9d-5e82-81e5-889f163e2256

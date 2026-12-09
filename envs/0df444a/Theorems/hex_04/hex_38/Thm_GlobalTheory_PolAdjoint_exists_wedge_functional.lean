@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_38.Thm_GlobalTheory_PolAdjoint_exists_wedge_functional
 -- name    : GlobalTheory.PolAdjoint.exists_wedge_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:11:05.347036+00:00
 -- url     : https://prove2.me/theorems/0438b2c1-26f6-556d-a5eb-688d6fb9f146

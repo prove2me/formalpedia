@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_76.Thm_GlobalTheory_T_finiteDimensional_centreAnnihilatorCompatibleMaps
 -- name    : GlobalTheory.T.finiteDimensional_centreAnnihilatorCompatibleMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:35:17.784674+00:00
 -- url     : https://prove2.me/theorems/cb76f793-c4fa-5ef7-8f9b-e70447480615

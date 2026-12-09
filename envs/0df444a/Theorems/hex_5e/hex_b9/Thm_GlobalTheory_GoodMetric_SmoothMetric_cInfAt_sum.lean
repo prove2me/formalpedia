@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b9.Thm_GlobalTheory_GoodMetric_SmoothMetric_cInfAt_sum
 -- name    : GlobalTheory.GoodMetric.SmoothMetric.cInfAt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:07:34.940275+00:00
 -- url     : https://prove2.me/theorems/5eb9411b-cb04-5d00-8745-2525028d376a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_d4.Def_PrimorialCertData_42
 -- name    : PrimorialCertData_42
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:40.163268+00:00
 -- url     : https://prove2.me/theorems/48d4efc4-64e3-4e31-8171-f7db4bb9250f
 -- title:

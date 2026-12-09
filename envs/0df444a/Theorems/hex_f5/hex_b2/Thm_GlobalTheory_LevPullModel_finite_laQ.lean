@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b2.Thm_GlobalTheory_LevPullModel_finite_laQ
 -- name    : GlobalTheory.LevPullModel.finite_laQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:41:16.632717+00:00
 -- url     : https://prove2.me/theorems/f5b22d18-2653-5807-9847-b127f2d306b9

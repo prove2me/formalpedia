@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b0.Thm_GlobalTheory_FixedConj_core
 -- name    : GlobalTheory.FixedConj.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:28:56.229048+00:00
 -- url     : https://prove2.me/theorems/edb04fc9-8acc-5987-94a7-92485f0611cd

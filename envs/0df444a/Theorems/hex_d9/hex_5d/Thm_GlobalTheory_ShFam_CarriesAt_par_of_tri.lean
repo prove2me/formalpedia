@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_5d.Thm_GlobalTheory_ShFam_CarriesAt_par_of_tri
 -- name    : GlobalTheory.ShFam.CarriesAt.par_of_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:12:01.852613+00:00
 -- url     : https://prove2.me/theorems/d95d6fec-fb67-51fd-9fac-3da43fb69163

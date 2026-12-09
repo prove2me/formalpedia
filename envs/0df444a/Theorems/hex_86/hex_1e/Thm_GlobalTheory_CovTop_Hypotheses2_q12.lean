@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_1e.Thm_GlobalTheory_CovTop_Hypotheses2_q12
 -- name    : GlobalTheory.CovTop.Hypotheses2.q12
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:11:56.098072+00:00
 -- url     : https://prove2.me/theorems/861e3938-35b7-54c3-8cbc-767ca8ee15b4

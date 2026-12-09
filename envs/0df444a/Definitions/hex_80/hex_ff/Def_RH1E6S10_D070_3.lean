@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_ff.Def_RH1E6S10_D070_3
 -- name    : RH1E6S10_D070_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T02:05:36.663551+00:00
 -- url     : https://prove2.me/theorems/80ffbb18-c7c2-4e65-af8f-3f518bccabbb
 -- title:

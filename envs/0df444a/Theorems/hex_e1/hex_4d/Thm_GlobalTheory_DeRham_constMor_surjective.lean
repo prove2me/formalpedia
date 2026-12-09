@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_4d.Thm_GlobalTheory_DeRham_constMor_surjective
 -- name    : GlobalTheory.DeRham.constMor_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:10:41.598227+00:00
 -- url     : https://prove2.me/theorems/e14d5b45-ffb5-5569-a879-a5e87eee24f1

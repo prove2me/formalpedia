@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_51.Def_RH1E6S08_D004_3
 -- name    : RH1E6S08_D004_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T04:06:35.844711+00:00
 -- url     : https://prove2.me/theorems/21514ed1-41bc-47f8-aff3-f7862592ffc2
 -- title:

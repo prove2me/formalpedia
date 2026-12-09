@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_ff.Def_PrimorialCertData_30
 -- name    : PrimorialCertData_30
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:19.706667+00:00
 -- url     : https://prove2.me/theorems/b6ff5a2d-fb9a-4d56-9ef0-7a5348b74e15
 -- title:

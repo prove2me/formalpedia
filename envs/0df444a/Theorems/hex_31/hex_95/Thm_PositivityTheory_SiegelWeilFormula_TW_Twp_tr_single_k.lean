@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_95.Thm_PositivityTheory_SiegelWeilFormula_TW_Twp_tr_single_k
 -- name    : PositivityTheory.SiegelWeilFormula.TW.Twp.tr_single_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:45:54.651512+00:00
 -- url     : https://prove2.me/theorems/3195de46-fd39-50b4-ac54-018bba9fc801

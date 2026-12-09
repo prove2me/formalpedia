@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Dusart.finite_range_10372
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:45:49.380073+00:00
 -- url     : https://prove2.me/submissions/5dda3a9c-4ec0-4c19-b932-c17e87e83796
 

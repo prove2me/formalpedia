@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_eb.Thm_GlobalTheory_HomExtNormal_exists_hom_along_trait
 -- name    : GlobalTheory.HomExtNormal.exists_hom_along_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:49:32.876723+00:00
 -- url     : https://prove2.me/theorems/72ebd998-5161-519f-b970-8311452b1635

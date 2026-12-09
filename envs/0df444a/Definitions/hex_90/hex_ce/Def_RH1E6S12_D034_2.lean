@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_ce.Def_RH1E6S12_D034_2
 -- name    : RH1E6S12_D034_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T09:03:48.917177+00:00
 -- url     : https://prove2.me/theorems/90cee659-a9fc-4a12-bbb7-776112be1110
 -- title:

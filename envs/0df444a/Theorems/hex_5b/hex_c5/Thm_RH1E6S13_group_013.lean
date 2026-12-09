@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_c5.Thm_RH1E6S13_group_013
 -- name    : RH1E6S13.group_013
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T19:31:25.316934+00:00
 -- url     : https://prove2.me/theorems/5bc50703-894c-442a-a062-181f18f8cad4
 -- title:

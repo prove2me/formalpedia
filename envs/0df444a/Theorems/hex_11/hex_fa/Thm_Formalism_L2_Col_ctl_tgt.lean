@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fa.Thm_Formalism_L2_Col_ctl_tgt
 -- name    : Formalism.L2.Col.ctl_tgt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:47:24.444366+00:00
 -- url     : https://prove2.me/theorems/11fa37af-0ffd-5a18-82d5-1a1020181f25

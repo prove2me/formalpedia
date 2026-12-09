@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_75.Thm_GlobalTheory_T_exists_unitaryAdelicPoint_prescribed_frameImages
 -- name    : GlobalTheory.T.exists_unitaryAdelicPoint_prescribed_frameImages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:44:35.55542+00:00
 -- url     : https://prove2.me/theorems/65752183-647f-5f6c-992b-123f2f2df0a0

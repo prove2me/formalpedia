@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KernelRamsey.testBit_complementRows
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:45:01.302596+00:00
 -- url     : https://prove2.me/submissions/9c0bf48a-e3d8-4e35-958b-b2cc294c6282
 

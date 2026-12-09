@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_f6.Thm_ManyPts_herm_F49
 -- name    : ManyPts.herm_F49
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-12-06T02:45:07.060492+00:00
 -- url     : https://prove2.me/theorems/b9f647ee-4741-50ff-8000-dbdf0e1acc44
 -- title:

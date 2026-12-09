@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_de.Thm_GlobalTheory_CompanionTheory_MM_RealId_det_one_add_sq
 -- name    : GlobalTheory.CompanionTheory.MM.RealId.det_one_add_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:00:15.911599+00:00
 -- url     : https://prove2.me/theorems/9dde3302-fa83-5f80-8fe3-04e136540e54

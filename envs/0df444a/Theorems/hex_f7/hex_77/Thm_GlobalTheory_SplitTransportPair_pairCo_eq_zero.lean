@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_77.Thm_GlobalTheory_SplitTransportPair_pairCo_eq_zero
 -- name    : GlobalTheory.SplitTransportPair.pairCo_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:41:06.789291+00:00
 -- url     : https://prove2.me/theorems/f77755e3-a441-5bfa-b28e-f6c7e6965804

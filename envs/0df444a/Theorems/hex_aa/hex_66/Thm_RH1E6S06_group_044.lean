@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_66.Thm_RH1E6S06_group_044
 -- name    : RH1E6S06.group_044
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T19:07:33.102933+00:00
 -- url     : https://prove2.me/theorems/aa66298f-2570-44ed-88dc-53958e823a08
 -- title:

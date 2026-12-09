@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_20.Thm_GlobalTheory_TensorScalarOne_prodLaw_unique
 -- name    : GlobalTheory.TensorScalarOne.prodLaw_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:44:06.308794+00:00
 -- url     : https://prove2.me/theorems/b8206d28-a135-5a6f-826c-e2e2d350f2d8

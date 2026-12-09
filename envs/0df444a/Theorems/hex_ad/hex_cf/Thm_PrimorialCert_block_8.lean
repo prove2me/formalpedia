@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_cf.Thm_PrimorialCert_block_8
 -- name    : PrimorialCert.block_8
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:23:25.875852+00:00
 -- url     : https://prove2.me/theorems/adcf0eff-08df-4044-af0f-49a3b91653d4
 -- title:

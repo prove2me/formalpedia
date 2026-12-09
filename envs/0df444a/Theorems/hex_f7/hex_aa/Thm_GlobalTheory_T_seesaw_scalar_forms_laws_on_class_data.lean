@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_aa.Thm_GlobalTheory_T_seesaw_scalar_forms_laws_on_class_data
 -- name    : GlobalTheory.T.seesaw_scalar_forms_laws_on_class_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:34:51.50935+00:00
 -- url     : https://prove2.me/theorems/f7aac6bd-99d0-5ffc-b44e-7ec8c563fd9d

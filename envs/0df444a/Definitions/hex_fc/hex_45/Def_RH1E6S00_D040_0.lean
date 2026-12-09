@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_45.Def_RH1E6S00_D040_0
 -- name    : RH1E6S00_D040_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-19T22:06:12.029377+00:00
 -- url     : https://prove2.me/theorems/fc45935f-b399-4f7d-9c24-c43de3cea808
 -- title:

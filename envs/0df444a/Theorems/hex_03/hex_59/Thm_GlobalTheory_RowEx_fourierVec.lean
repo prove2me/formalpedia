@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_59.Thm_GlobalTheory_RowEx_fourierVec
 -- name    : GlobalTheory.RowEx.fourierVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:04:03.413244+00:00
 -- url     : https://prove2.me/theorems/0359ad57-fea6-5be9-b640-ecd1dcf20f18

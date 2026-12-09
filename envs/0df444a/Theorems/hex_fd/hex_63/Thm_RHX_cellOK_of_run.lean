@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_63.Thm_RHX_cellOK_of_run
 -- name    : RHX.cellOK_of_run
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:50:58.955308+00:00
 -- url     : https://prove2.me/theorems/fd63e223-d7aa-4341-b947-7b310168873a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_15.Thm_GlobalTheory_T_eisenstein_series_converges_right_half
 -- name    : GlobalTheory.T.eisenstein_series_converges_right_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:48:51.641799+00:00
 -- url     : https://prove2.me/theorems/ef15914a-8eb0-5a61-a021-63e6ceffbb6c

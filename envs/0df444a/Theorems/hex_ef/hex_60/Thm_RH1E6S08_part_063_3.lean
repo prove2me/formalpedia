@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_60.Thm_RH1E6S08_part_063_3
 -- name    : RH1E6S08.part_063_3
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T07:00:32.375199+00:00
 -- url     : https://prove2.me/theorems/ef60cb2e-00b2-4633-b837-fb0ce7c272ee
 -- title:

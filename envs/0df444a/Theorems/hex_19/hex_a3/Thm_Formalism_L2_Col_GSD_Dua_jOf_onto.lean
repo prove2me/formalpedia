@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a3.Thm_Formalism_L2_Col_GSD_Dua_jOf_onto
 -- name    : Formalism.L2.Col.GSD.Dua.jOf_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:16:18.353209+00:00
 -- url     : https://prove2.me/theorems/19a35f0a-1b9f-5120-a067-ac507288bfcd

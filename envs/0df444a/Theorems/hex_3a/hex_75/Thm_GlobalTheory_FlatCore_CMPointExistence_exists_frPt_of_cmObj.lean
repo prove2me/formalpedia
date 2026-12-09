@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_75.Thm_GlobalTheory_FlatCore_CMPointExistence_exists_frPt_of_cmObj
 -- name    : GlobalTheory.FlatCore.CMPointExistence.exists_frPt_of_cmObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:33:22.819375+00:00
 -- url     : https://prove2.me/theorems/3a75d54d-041b-54c8-9276-dd325c2a9dd9

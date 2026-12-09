@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_36.Thm_GlobalTheory_FinPl_OverProof_rd_add
 -- name    : GlobalTheory.FinPl.OverProof.rd_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:11:43.568953+00:00
 -- url     : https://prove2.me/theorems/17361d57-e382-53db-a2f3-31ff1456f4d0

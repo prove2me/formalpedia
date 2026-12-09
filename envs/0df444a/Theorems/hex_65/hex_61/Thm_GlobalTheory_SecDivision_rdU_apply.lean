@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_61.Thm_GlobalTheory_SecDivision_rdU_apply
 -- name    : GlobalTheory.SecDivision.rdU_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:10:29.821331+00:00
 -- url     : https://prove2.me/theorems/65612906-5376-561e-ad17-c4e5ac4edb53

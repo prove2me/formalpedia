@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_4b.Thm_GlobalTheory_ThetaConst_thetaOn_mem_secZ
 -- name    : GlobalTheory.ThetaConst.thetaOn_mem_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:50:45.291834+00:00
 -- url     : https://prove2.me/theorems/364b16ea-5d61-5e11-89c1-6fcecb3e4a3a

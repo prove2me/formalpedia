@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_94.Def_RH1E6S11_D055_0
 -- name    : RH1E6S11_D055_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T05:33:58.332302+00:00
 -- url     : https://prove2.me/theorems/20946875-b7f9-45d0-8f79-83fa327e8872
 -- title:

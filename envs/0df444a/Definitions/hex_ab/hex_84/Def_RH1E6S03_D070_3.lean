@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_84.Def_RH1E6S03_D070_3
 -- name    : RH1E6S03_D070_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T07:51:46.004834+00:00
 -- url     : https://prove2.me/theorems/ab8467d5-b191-4032-a7e4-fdec112d6a34
 -- title:

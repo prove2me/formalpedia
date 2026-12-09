@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b8.Thm_Formalism_MainNotions_ColumnSystems_Pf_sum_split
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.sum_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:24:34.048489+00:00
 -- url     : https://prove2.me/theorems/adb8e0da-ef67-58d2-9af9-2757182e35d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_05.Thm_GlobalTheory_T_shift_conj_heisenberg
 -- name    : GlobalTheory.T.shift_conj_heisenberg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:46:51.501882+00:00
 -- url     : https://prove2.me/theorems/b3053841-d02c-5e8d-a4bb-abdb609ea74c

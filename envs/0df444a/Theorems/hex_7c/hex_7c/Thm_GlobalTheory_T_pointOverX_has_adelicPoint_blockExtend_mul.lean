@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_7c.Thm_GlobalTheory_T_pointOverX_has_adelicPoint_blockExtend_mul
 -- name    : GlobalTheory.T.pointOverX_has_adelicPoint_blockExtend_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:51:34.69742+00:00
 -- url     : https://prove2.me/theorems/7c7c848a-1748-5f24-b4bb-c6f251002600

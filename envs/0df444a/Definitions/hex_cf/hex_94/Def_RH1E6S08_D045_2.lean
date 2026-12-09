@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_94.Def_RH1E6S08_D045_2
 -- name    : RH1E6S08_D045_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T06:08:36.188069+00:00
 -- url     : https://prove2.me/theorems/cf945e1c-cb14-42eb-aafd-fa384d19223e
 -- title:

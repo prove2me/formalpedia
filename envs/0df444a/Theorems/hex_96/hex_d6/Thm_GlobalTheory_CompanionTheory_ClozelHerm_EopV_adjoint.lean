@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d6.Thm_GlobalTheory_CompanionTheory_ClozelHerm_EopV_adjoint
 -- name    : GlobalTheory.CompanionTheory.ClozelHerm.EopV_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:32:04.784059+00:00
 -- url     : https://prove2.me/theorems/96d64471-e716-5d55-86ba-64812d4cb4b4

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_7c.Thm_KernelRamsey_no_avoid_33
 -- name    : KernelRamsey.no_avoid_33
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:43:42.711025+00:00
 -- url     : https://prove2.me/theorems/ad7cd144-b700-4a15-bd3c-368ae066ac38
 -- title:

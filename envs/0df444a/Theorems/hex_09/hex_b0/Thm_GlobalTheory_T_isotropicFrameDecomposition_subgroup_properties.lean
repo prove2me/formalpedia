@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b0.Thm_GlobalTheory_T_isotropicFrameDecomposition_subgroup_properties
 -- name    : GlobalTheory.T.isotropicFrameDecomposition_subgroup_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:44:27.364749+00:00
 -- url     : https://prove2.me/theorems/09b0e512-4d73-5500-8479-a3d37a4c310a

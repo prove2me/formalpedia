@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_83.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_CS_area_of_basis
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.CS.area_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:19:41.452692+00:00
 -- url     : https://prove2.me/theorems/548339b7-283c-5172-a4cf-a4285d53613b

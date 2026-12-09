@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ca.Thm_GlobalTheory_FinPl_biInv_main
 -- name    : GlobalTheory.FinPl.biInv_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:03:26.511555+00:00
 -- url     : https://prove2.me/theorems/28ca94b8-61a1-5824-acd4-afea16c08743

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_de.Thm_GlobalTheory_TanBasis_exists_point_tanBasis
 -- name    : GlobalTheory.TanBasis.exists_point_tanBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:45:07.017145+00:00
 -- url     : https://prove2.me/theorems/dfdedbad-3a4a-58b9-b7cd-b1c841cbf262

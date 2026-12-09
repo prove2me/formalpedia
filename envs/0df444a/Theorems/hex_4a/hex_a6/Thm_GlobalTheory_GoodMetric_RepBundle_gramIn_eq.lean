@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a6.Thm_GlobalTheory_GoodMetric_RepBundle_gramIn_eq
 -- name    : GlobalTheory.GoodMetric.RepBundle.gramIn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:33:54.791479+00:00
 -- url     : https://prove2.me/theorems/4aa630dd-87d0-5d74-b748-1b30afd13dc0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_48.Thm_GlobalTheory_T_vacuum_fixed_by_levelPair_at_selfDualPlaces
 -- name    : GlobalTheory.T.vacuum_fixed_by_levelPair_at_selfDualPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:31:37.651268+00:00
 -- url     : https://prove2.me/theorems/c1486070-b425-56bf-bdfe-2ee6549593a2

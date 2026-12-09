@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_f0.Def_RH1E6S09_D016_3
 -- name    : RH1E6S09_D016_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T08:53:39.836236+00:00
 -- url     : https://prove2.me/theorems/faf02ccf-e491-4ae7-954d-a36b2f782dbb
 -- title:

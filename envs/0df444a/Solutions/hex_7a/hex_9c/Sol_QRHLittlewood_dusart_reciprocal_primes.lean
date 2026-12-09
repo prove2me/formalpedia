@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for QRHLittlewood.dusart_reciprocal_primes
 -- status  : SKETCH_ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T21:33:40.704176+00:00
 -- url     : https://prove2.me/submissions/f291aff1-2ef3-417d-82a1-ddd295a42407
 -- note    : a sketch -- it imports a theorem that is still Open,

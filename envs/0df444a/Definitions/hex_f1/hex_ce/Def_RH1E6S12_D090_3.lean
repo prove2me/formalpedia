@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_ce.Def_RH1E6S12_D090_3
 -- name    : RH1E6S12_D090_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T17:39:47.653913+00:00
 -- url     : https://prove2.me/theorems/f1cec323-caa3-499e-b257-91c29e9bebfe
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_50.Thm_GlobalTheory_Mem_R3_MetBase_majAt_eq_of_diag
 -- name    : GlobalTheory.Mem.R3.MetBase.majAt_eq_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:37:12.392676+00:00
 -- url     : https://prove2.me/theorems/c45036bc-a05b-551b-8a11-dc5935561d8a

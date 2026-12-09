@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4e.Thm_GlobalTheory_ShFam_conjV_bas
 -- name    : GlobalTheory.ShFam.conjV_bas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:07:38.703896+00:00
 -- url     : https://prove2.me/theorems/764e385b-9506-5e3a-825f-ec20cf89caf5

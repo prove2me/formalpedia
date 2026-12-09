@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d3.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_lift_Rop_tst
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.lift_Rop_tst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:07:06.667485+00:00
 -- url     : https://prove2.me/theorems/67d36cc5-772e-5aea-8814-b3827dfacbbf

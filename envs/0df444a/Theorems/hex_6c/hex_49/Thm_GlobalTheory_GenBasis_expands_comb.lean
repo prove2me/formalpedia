@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_49.Thm_GlobalTheory_GenBasis_expands_comb
 -- name    : GlobalTheory.GenBasis.expands_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:21:33.350437+00:00
 -- url     : https://prove2.me/theorems/6c494e41-0f73-5bcf-8c15-97c581d604d7

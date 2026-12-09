@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_17.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_coordinates_rational
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.coordinates_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:10:57.6932+00:00
 -- url     : https://prove2.me/theorems/0b1728b0-9c21-5da8-b734-9c5014f17f16

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_fb.Def_PrimorialCertData_31
 -- name    : PrimorialCertData_31
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:20.158337+00:00
 -- url     : https://prove2.me/theorems/5afbe728-d5cf-4751-8e48-40fdc6583f4f
 -- title:

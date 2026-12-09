@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_56.Def_PrimorialCertData_54
 -- name    : PrimorialCertData_54
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:20:06.761201+00:00
 -- url     : https://prove2.me/theorems/cb56af30-3133-446c-b6a1-bc4ef41b55d7
 -- title:

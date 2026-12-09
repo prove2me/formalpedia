@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_11.Thm_P2M_Formalism_MainNotions_ColumnSystems_Pf_intPol_prod__a316e0e2357c
 -- name    : P2M_Formalism_MainNotions_ColumnSystems_Pf_intPol_prod__a316e0e2357c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:49:27.118659+00:00
 -- url     : https://prove2.me/theorems/bb11647d-855b-5140-b770-b63800454884

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_4a.Def_PrimorialCertData_11
 -- name    : PrimorialCertData_11
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:18:39.639197+00:00
 -- url     : https://prove2.me/theorems/454aeaba-7d14-45d9-bf65-744bb73ba45b
 -- title:

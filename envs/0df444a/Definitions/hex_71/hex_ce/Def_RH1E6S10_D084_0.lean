@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_ce.Def_RH1E6S10_D084_0
 -- name    : RH1E6S10_D084_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T02:41:48.209143+00:00
 -- url     : https://prove2.me/theorems/71cedb30-ba92-4eda-9c69-28a3b518e15f
 -- title:

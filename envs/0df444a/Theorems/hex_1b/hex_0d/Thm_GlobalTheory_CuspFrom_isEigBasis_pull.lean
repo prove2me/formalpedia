@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_0d.Thm_GlobalTheory_CuspFrom_isEigBasis_pull
 -- name    : GlobalTheory.CuspFrom.isEigBasis_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:42:07.641036+00:00
 -- url     : https://prove2.me/theorems/1b0d738f-03e4-504f-9f13-d8f0a5401775

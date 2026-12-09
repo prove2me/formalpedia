@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_ec.Def_DusartCertCore
 -- name    : DusartCertCore
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:32:14.166675+00:00
 -- url     : https://prove2.me/theorems/1bec2929-578b-42fe-a43a-b8644b20d219
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_10.Thm_GlobalTheory_T_hermitian_integral_block_fubini
 -- name    : GlobalTheory.T.hermitian_integral_block_fubini
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:09:58.56108+00:00
 -- url     : https://prove2.me/theorems/6810e0e5-9d39-5ec6-84d6-0eb45dce43dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_6d.Thm_GlobalTheory_HandTame_rapid_core
 -- name    : GlobalTheory.HandTame.rapid_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:02:13.514878+00:00
 -- url     : https://prove2.me/theorems/366d96f3-6b60-512e-a8df-cbe252185592

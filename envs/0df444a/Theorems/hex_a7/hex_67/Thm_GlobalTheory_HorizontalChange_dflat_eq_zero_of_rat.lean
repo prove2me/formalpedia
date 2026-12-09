@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_67.Thm_GlobalTheory_HorizontalChange_dflat_eq_zero_of_rat
 -- name    : GlobalTheory.HorizontalChange.dflat_eq_zero_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:35:37.442034+00:00
 -- url     : https://prove2.me/theorems/a767df08-34c6-5388-941e-61a79e1a9248

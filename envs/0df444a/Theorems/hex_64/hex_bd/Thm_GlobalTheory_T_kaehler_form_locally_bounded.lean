@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bd.Thm_GlobalTheory_T_kaehler_form_locally_bounded
 -- name    : GlobalTheory.T.kaehler_form_locally_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:37:13.612007+00:00
 -- url     : https://prove2.me/theorems/64bd5802-555d-5e59-b47b-c0bf26279969

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_de.Thm_GlobalTheory_T_exists_flag_stabiliser_move_lattice_split_witt
 -- name    : GlobalTheory.T.exists_flag_stabiliser_move_lattice_split_witt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:05:39.362831+00:00
 -- url     : https://prove2.me/theorems/92def833-fedf-5302-b885-82163d08fabe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_02.Thm_Formalism_L2_Col_conjPrime_conjPrime
 -- name    : Formalism.L2.Col.conjPrime_conjPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:04:44.515517+00:00
 -- url     : https://prove2.me/theorems/1d0257f8-b1d0-57bf-8267-d851ee311052

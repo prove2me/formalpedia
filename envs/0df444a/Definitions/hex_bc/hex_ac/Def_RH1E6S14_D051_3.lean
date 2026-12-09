@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_ac.Def_RH1E6S14_D051_3
 -- name    : RH1E6S14_D051_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T05:26:35.407235+00:00
 -- url     : https://prove2.me/theorems/bcac84cf-f125-4bc1-a106-31414594b30b
 -- title:

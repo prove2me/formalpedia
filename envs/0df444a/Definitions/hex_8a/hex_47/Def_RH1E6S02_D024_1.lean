@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_47.Def_RH1E6S02_D024_1
 -- name    : RH1E6S02_D024_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T02:56:42.783697+00:00
 -- url     : https://prove2.me/theorems/8a47a5bf-28da-4851-b546-be4c3c81abb1
 -- title:

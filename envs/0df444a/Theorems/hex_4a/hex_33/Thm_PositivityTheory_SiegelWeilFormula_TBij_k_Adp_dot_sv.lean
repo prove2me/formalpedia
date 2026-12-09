@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_33.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_dot_sv
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.dot_sv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:43:41.928951+00:00
 -- url     : https://prove2.me/theorems/4a33ee42-6fa9-5c4e-a272-c8eaf4bb44d7

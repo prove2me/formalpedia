@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_be.Thm_RHX_boxOK_of_run
 -- name    : RHX.boxOK_of_run
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:50:56.938639+00:00
 -- url     : https://prove2.me/theorems/22beda92-4b0a-41ad-8e32-e1829b696100
 -- title:

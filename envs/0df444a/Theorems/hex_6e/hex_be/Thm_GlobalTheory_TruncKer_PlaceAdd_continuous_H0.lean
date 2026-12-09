@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_be.Thm_GlobalTheory_TruncKer_PlaceAdd_continuous_H0
 -- name    : GlobalTheory.TruncKer.PlaceAdd.continuous_H0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:10:48.614067+00:00
 -- url     : https://prove2.me/theorems/6ebe1c00-e9fa-5b10-b4aa-d7acc9cf37a9

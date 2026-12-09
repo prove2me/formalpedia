@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c2.Thm_GlobalTheory_FixedConj_exists_conj_frames
 -- name    : GlobalTheory.FixedConj.exists_conj_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:29:37.458042+00:00
 -- url     : https://prove2.me/theorems/a7c2c6ba-a845-5353-b510-38ca699e91d6

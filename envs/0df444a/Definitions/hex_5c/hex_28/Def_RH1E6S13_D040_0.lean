@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_28.Def_RH1E6S13_D040_0
 -- name    : RH1E6S13_D040_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T22:47:19.175209+00:00
 -- url     : https://prove2.me/theorems/5c28506a-a5bf-4ce9-a616-e13781f3ae5f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f1.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_locallyIntegrable_mul_left
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.locallyIntegrable_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:26:02.713591+00:00
 -- url     : https://prove2.me/theorems/0ff1e482-691a-52e5-9654-8ea6d5806976

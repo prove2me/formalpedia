@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX1000000.Slab.clear
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T09:38:22.596369+00:00
 -- url     : https://prove2.me/submissions/b781c36c-7be4-479f-a99b-110c215a8899
 

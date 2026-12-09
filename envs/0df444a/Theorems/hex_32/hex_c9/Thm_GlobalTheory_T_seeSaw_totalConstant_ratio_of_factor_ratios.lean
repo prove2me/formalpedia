@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c9.Thm_GlobalTheory_T_seeSaw_totalConstant_ratio_of_factor_ratios
 -- name    : GlobalTheory.T.seeSaw_totalConstant_ratio_of_factor_ratios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:09:09.193668+00:00
 -- url     : https://prove2.me/theorems/32c97bd2-b5dc-5ea3-ae67-fa42b41a2862

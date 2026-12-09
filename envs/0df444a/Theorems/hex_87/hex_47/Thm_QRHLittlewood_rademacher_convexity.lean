@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_47.Thm_QRHLittlewood_rademacher_convexity
 -- name    : QRHLittlewood.rademacher_convexity
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:35:18.214181+00:00
 -- url     : https://prove2.me/theorems/874731b0-c5ab-493e-b185-d2740a45a8ce
 -- title:

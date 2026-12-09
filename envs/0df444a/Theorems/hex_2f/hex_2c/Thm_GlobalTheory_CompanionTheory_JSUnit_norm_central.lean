@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_2c.Thm_GlobalTheory_CompanionTheory_JSUnit_norm_central
 -- name    : GlobalTheory.CompanionTheory.JSUnit.norm_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:29:32.596817+00:00
 -- url     : https://prove2.me/theorems/2f2c3845-3f40-5696-a827-a317fb667413

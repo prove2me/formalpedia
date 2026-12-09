@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_37.Thm_QCapNoEncoding_eq_6
 -- name    : QCapNoEncoding.eq_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:41:32.245212+00:00
 -- url     : https://prove2.me/theorems/d9378f1e-3762-51c7-96cc-cb8a73136c5e

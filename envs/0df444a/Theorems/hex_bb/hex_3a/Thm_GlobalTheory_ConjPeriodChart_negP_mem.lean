@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_3a.Thm_GlobalTheory_ConjPeriodChart_negP_mem
 -- name    : GlobalTheory.ConjPeriodChart.negP_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:35:29.254156+00:00
 -- url     : https://prove2.me/theorems/bb3afcf5-728b-5794-b037-801145ad1790

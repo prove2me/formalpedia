@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_ba.Thm_RH1E6S13_group_074
 -- name    : RH1E6S13.group_074
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T01:18:03.211714+00:00
 -- url     : https://prove2.me/theorems/f7bab3c2-2cce-4286-95f6-5d2e2cb56b52
 -- title:

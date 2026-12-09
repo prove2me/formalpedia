@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_34.Thm_GlobalTheory_T_exists_ptOf_mul_K1_standard
 -- name    : GlobalTheory.T.exists_ptOf_mul_K1_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:48:52.595082+00:00
 -- url     : https://prove2.me/theorems/1c348c7f-cb25-5039-9da3-20c3e82928b3

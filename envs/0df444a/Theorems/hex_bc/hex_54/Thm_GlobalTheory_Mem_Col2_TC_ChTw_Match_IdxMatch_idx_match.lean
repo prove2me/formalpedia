@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_54.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_IdxMatch_idx_match
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.IdxMatch.idx_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:05:37.134754+00:00
 -- url     : https://prove2.me/theorems/bc54fc39-5705-5286-91f9-307b38e9e32d

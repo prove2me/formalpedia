@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for Cycbp.orderk_le
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Secousses
 -- created : 2026-12-09T07:41:45.84097+00:00
 -- url     : https://prove2.me/submissions/2fde9b56-e8f9-40e4-959e-5350b2199ed7
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_88.hex_46.Def_Cycbp_ChordBase
 import Theorems.hex_69.hex_e3.Thm_Cycbp_step_map

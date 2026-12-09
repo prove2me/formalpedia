@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_42.Def_PrimorialCertData_41
 -- name    : PrimorialCertData_41
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:37.778247+00:00
 -- url     : https://prove2.me/theorems/0d42b0d3-e209-4c83-b443-6ea23a5c3820
 -- title:

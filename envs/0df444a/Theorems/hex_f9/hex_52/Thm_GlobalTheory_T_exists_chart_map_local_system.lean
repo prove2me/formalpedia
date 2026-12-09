@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_52.Thm_GlobalTheory_T_exists_chart_map_local_system
 -- name    : GlobalTheory.T.exists_chart_map_local_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:38:32.790375+00:00
 -- url     : https://prove2.me/theorems/f9524c5d-3685-5a12-b214-4f931094d3ef

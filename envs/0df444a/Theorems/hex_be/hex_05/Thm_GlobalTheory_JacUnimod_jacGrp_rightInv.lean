@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_05.Thm_GlobalTheory_JacUnimod_jacGrp_rightInv
 -- name    : GlobalTheory.JacUnimod.jacGrp_rightInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:05:26.157017+00:00
 -- url     : https://prove2.me/theorems/be052ae9-85c3-565f-81c1-337751d42547

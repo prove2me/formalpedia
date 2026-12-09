@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_74.Thm_Formalism_MainNotions_ColumnSystems_Pf_restForm
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.restForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:50:35.153041+00:00
 -- url     : https://prove2.me/theorems/2074938f-43fc-54b2-ba96-300964116e57

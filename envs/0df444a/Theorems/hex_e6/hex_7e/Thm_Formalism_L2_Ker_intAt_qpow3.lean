@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_7e.Thm_Formalism_L2_Ker_intAt_qpow3
 -- name    : Formalism.L2.Ker.intAt_qpow3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:05:01.481187+00:00
 -- url     : https://prove2.me/theorems/e67e3048-d1c1-5353-81a3-40c44a0a3b8e

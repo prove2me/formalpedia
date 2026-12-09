@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_54.Thm_RHX_accBeq_eq
 -- name    : RHX.accBeq_eq
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:47:09.634095+00:00
 -- url     : https://prove2.me/theorems/9354fd68-ac1d-48e6-b484-b232b81ac88f
 -- title:

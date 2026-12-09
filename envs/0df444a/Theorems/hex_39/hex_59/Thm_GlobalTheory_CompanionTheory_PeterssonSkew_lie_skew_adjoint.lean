@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_59.Thm_GlobalTheory_CompanionTheory_PeterssonSkew_lie_skew_adjoint
 -- name    : GlobalTheory.CompanionTheory.PeterssonSkew.lie_skew_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:13:39.255367+00:00
 -- url     : https://prove2.me/theorems/39590ab4-2ddc-5a95-9086-99a8b5fff4b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_06.Thm_Formalism_L2_Ker_intAt_natCast
 -- name    : Formalism.L2.Ker.intAt_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:27:21.708811+00:00
 -- url     : https://prove2.me/theorems/56060f9d-1756-5603-8df1-786fca005a60

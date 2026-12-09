@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_fb.Thm_GlobalTheory_Mem_Col2_TopPtModel_adAt_inv_one
 -- name    : GlobalTheory.Mem.Col2.TopPtModel.adAt_inv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:42:50.33655+00:00
 -- url     : https://prove2.me/theorems/a4fbea26-44f1-5cb1-93f5-9f897dfea83d

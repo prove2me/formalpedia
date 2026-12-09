@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_38.Thm_QRHLittlewood_normSq_gaussSum_of_isPrimitive
 -- name    : QRHLittlewood.normSq_gaussSum_of_isPrimitive
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T15:43:54.573819+00:00
 -- url     : https://prove2.me/theorems/f6386f48-0194-43b1-a05f-afec0a51bcdb
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_11.Thm_GlobalTheory_SecDivision_dvd_of_locally_bounded
 -- name    : GlobalTheory.SecDivision.dvd_of_locally_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:33:15.719868+00:00
 -- url     : https://prove2.me/theorems/da11ffb1-bf76-587b-86e9-04350cc4f565

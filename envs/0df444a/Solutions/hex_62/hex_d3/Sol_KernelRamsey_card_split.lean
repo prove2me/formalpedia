@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KernelRamsey.card_split
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:29:05.151718+00:00
 -- url     : https://prove2.me/submissions/0f40ae99-fe6d-4e36-a5ff-55024a16608e
 

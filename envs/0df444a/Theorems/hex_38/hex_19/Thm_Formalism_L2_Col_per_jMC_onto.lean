@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_19.Thm_Formalism_L2_Col_per_jMC_onto
 -- name    : Formalism.L2.Col.per_jMC_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:14:53.687104+00:00
 -- url     : https://prove2.me/theorems/38197b21-e0fc-5025-9ade-f9542453cb4e

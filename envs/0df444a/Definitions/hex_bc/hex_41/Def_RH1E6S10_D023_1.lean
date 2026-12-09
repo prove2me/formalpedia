@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_41.Def_RH1E6S10_D023_1
 -- name    : RH1E6S10_D023_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T22:18:38.955412+00:00
 -- url     : https://prove2.me/theorems/bc41a636-c26a-41aa-918d-5aae140e1fd8
 -- title:

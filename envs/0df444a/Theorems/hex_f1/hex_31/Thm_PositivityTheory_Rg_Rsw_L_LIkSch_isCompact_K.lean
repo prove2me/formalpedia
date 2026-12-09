@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_31.Thm_PositivityTheory_Rg_Rsw_L_LIkSch_isCompact_K
 -- name    : PositivityTheory.Rg.Rsw.L.LIkSch.isCompact_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:19:04.166704+00:00
 -- url     : https://prove2.me/theorems/f1316abb-68ee-5583-a0f1-210b120127e5

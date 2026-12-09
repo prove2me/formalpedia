@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_51.Thm_Formalism_L2_Ker_intAt_smul_locPD
 -- name    : Formalism.L2.Ker.intAt_smul_locPD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:08:02.191983+00:00
 -- url     : https://prove2.me/theorems/bd51d876-6e8a-5663-afd3-014c6a022270

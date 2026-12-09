@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_06.Thm_PositivityTheory_SiegelWeilFormula_TW_Twp_crd_eq_sum_k
 -- name    : PositivityTheory.SiegelWeilFormula.TW.Twp.crd_eq_sum_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:49:58.346738+00:00
 -- url     : https://prove2.me/theorems/5306683a-63c0-5bec-ba34-828b1d3786b9

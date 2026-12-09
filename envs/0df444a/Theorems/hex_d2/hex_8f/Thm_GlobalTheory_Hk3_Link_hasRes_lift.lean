@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8f.Thm_GlobalTheory_Hk3_Link_hasRes_lift
 -- name    : GlobalTheory.Hk3.Link.hasRes_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:57:28.042226+00:00
 -- url     : https://prove2.me/theorems/d28facbc-2d78-5262-b03a-99c34981997c

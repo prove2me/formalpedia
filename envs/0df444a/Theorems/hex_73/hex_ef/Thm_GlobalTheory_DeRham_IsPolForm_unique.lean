@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ef.Thm_GlobalTheory_DeRham_IsPolForm_unique
 -- name    : GlobalTheory.DeRham.IsPolForm.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:07:36.586097+00:00
 -- url     : https://prove2.me/theorems/73efe4ed-dcd0-527f-9f22-ebb12f9e12b4

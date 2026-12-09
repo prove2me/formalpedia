@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ef.Thm_GlobalTheory_ChernReg_mass_pos
 -- name    : GlobalTheory.ChernReg.mass_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:15:19.802695+00:00
 -- url     : https://prove2.me/theorems/faefa54d-e9aa-54d2-ad43-6a3ca249f6f1

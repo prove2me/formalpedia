@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_6b.Thm_GlobalTheory_T_theta_eigen_compatibility_second
 -- name    : GlobalTheory.T.theta_eigen_compatibility_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:12:06.463566+00:00
 -- url     : https://prove2.me/theorems/776bde9d-1ca3-51cd-aae4-817b3ae13881

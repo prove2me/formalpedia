@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_25.Thm_GlobalTheory_IntFam_CoordPow_sym_hq
 -- name    : GlobalTheory.IntFam.CoordPow.sym_hq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:39:16.712118+00:00
 -- url     : https://prove2.me/theorems/3125d168-9ff4-597e-87c1-f7e8f6af6d45

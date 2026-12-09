@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_95.Thm_GlobalTheory_UnifComp_exists_equiv_comp
 -- name    : GlobalTheory.UnifComp.exists_equiv_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:49:19.012917+00:00
 -- url     : https://prove2.me/theorems/1c95a5b4-2862-5f4b-8529-02d0ec8135d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8c.Thm_MixedTomoReduction_proposition_2_5
 -- name    : MixedTomoReduction.proposition_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:39:32.995028+00:00
 -- url     : https://prove2.me/theorems/af8cc4ae-a5e1-5c0c-8299-cd667300f755

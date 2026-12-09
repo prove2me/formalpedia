@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_25.Thm_GlobalTheory_Fam_FamInhab_topMult
 -- name    : GlobalTheory.Fam.FamInhab.topMult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:38:45.47261+00:00
 -- url     : https://prove2.me/theorems/3f254f28-7f9f-50d2-abfd-1df3bc0741b6

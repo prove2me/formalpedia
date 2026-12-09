@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_29.Thm_GlobalTheory_ClosedDvd_main
 -- name    : GlobalTheory.ClosedDvd.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:19:45.277346+00:00
 -- url     : https://prove2.me/theorems/2029ed0d-a94b-5af3-a9f9-3b218dc92a78

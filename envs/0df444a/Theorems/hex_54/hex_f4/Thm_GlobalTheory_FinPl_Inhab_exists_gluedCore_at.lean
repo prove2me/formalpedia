@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f4.Thm_GlobalTheory_FinPl_Inhab_exists_gluedCore_at
 -- name    : GlobalTheory.FinPl.Inhab.exists_gluedCore_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:24:39.836245+00:00
 -- url     : https://prove2.me/theorems/54f4f91a-3b63-5c94-bc2a-25160b86c8c2

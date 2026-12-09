@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PrimorialCert.block_24
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:28:40.87176+00:00
 -- url     : https://prove2.me/submissions/4db43a40-d930-4756-869a-9df4b93f5503
 

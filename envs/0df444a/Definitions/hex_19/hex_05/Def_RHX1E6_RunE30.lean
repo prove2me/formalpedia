@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_05.Def_RHX1E6_RunE30
 -- name    : RHX1E6_RunE30
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T03:33:43.968803+00:00
 -- url     : https://prove2.me/theorems/190553b0-0b4b-430b-b6d1-5bf4d6422650
 -- title:

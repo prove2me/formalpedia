@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_40.Thm_GlobalTheory_AdTh_CoverVal_cover_value_core_nc
 -- name    : GlobalTheory.AdTh.CoverVal.cover_value_core_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:23:44.726963+00:00
 -- url     : https://prove2.me/theorems/1b400ff0-0b54-56da-a967-e13e124ff649

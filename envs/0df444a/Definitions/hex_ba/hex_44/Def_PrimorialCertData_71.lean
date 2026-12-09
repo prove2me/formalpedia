@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_44.Def_PrimorialCertData_71
 -- name    : PrimorialCertData_71
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:20:38.458005+00:00
 -- url     : https://prove2.me/theorems/ba442b98-2780-4728-b6c8-cfaa8e9925d2
 -- title:

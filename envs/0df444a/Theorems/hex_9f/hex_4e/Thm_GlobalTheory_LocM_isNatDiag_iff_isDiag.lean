@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_4e.Thm_GlobalTheory_LocM_isNatDiag_iff_isDiag
 -- name    : GlobalTheory.LocM.isNatDiag_iff_isDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:16:44.888734+00:00
 -- url     : https://prove2.me/theorems/9f4e1a99-3b06-56ba-837d-cc72f7ada257

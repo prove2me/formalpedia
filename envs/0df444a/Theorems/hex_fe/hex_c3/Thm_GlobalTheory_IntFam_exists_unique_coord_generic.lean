@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c3.Thm_GlobalTheory_IntFam_exists_unique_coord_generic
 -- name    : GlobalTheory.IntFam.exists_unique_coord_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:37:31.804278+00:00
 -- url     : https://prove2.me/theorems/fec31931-a9d4-5e79-856e-d81e14699a1d

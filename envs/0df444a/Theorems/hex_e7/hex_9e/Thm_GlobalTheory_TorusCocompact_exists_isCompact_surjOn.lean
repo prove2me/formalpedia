@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9e.Thm_GlobalTheory_TorusCocompact_exists_isCompact_surjOn
 -- name    : GlobalTheory.TorusCocompact.exists_isCompact_surjOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:44:56.333375+00:00
 -- url     : https://prove2.me/theorems/e79efd70-5d68-508e-8365-fe33db899056

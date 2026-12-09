@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_bc.Def_RH1E6S09_D070_3
 -- name    : RH1E6S09_D070_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T14:25:05.848739+00:00
 -- url     : https://prove2.me/theorems/50bc2974-2451-4031-ad55-7840d50579f3
 -- title:

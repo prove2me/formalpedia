@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_30.Thm_RH1E6S01_group_034
 -- name    : RH1E6S01.group_034
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T00:32:06.985246+00:00
 -- url     : https://prove2.me/theorems/9330409b-95eb-4369-84e6-2ad716fc361c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_bc.Thm_GlobalTheory_T_thetaArchimedeanData_indefiniteModels
 -- name    : GlobalTheory.T.thetaArchimedeanData_indefiniteModels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:31:40.511322+00:00
 -- url     : https://prove2.me/theorems/bbbc6fdb-fb5a-50bf-8a3b-a839050f2266

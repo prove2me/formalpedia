@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_00.Thm_GlobalTheory_T_trueColumn_member_level_read_at_base_point
 -- name    : GlobalTheory.T.trueColumn_member_level_read_at_base_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:37:15.790574+00:00
 -- url     : https://prove2.me/theorems/bc00fdca-d638-5d34-8f17-8f51b4889482

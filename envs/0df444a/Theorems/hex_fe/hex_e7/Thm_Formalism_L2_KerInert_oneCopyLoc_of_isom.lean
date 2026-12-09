@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e7.Thm_Formalism_L2_KerInert_oneCopyLoc_of_isom
 -- name    : Formalism.L2.KerInert.oneCopyLoc_of_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:06:27.445496+00:00
 -- url     : https://prove2.me/theorems/fee7480d-47af-5c88-b9f6-e85cc9c842e4

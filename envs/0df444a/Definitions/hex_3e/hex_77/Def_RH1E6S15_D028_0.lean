@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_77.Def_RH1E6S15_D028_0
 -- name    : RH1E6S15_D028_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T09:28:39.824024+00:00
 -- url     : https://prove2.me/theorems/3e775185-425d-4dfb-b396-ecf034913fc6
 -- title:

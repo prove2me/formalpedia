@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_4e.Thm_GlobalTheory_CompanionTheory_Ar_Rec_CompOver_aeval_mem_weight_zero_sections
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.CompOver.aeval_mem_weight_zero_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:38:19.225605+00:00
 -- url     : https://prove2.me/theorems/b34efc4c-f85b-5606-b545-912d70cd8c46

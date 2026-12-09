@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a1.Thm_GlobalTheory_FlagFibre_mem_OmF_of_proj
 -- name    : GlobalTheory.FlagFibre.mem_OmF_of_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:32:49.72214+00:00
 -- url     : https://prove2.me/theorems/97a13c5c-4a88-506e-bff1-d8daeee91e10

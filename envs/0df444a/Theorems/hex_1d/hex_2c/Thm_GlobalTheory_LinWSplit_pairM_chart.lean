@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_2c.Thm_GlobalTheory_LinWSplit_pairM_chart
 -- name    : GlobalTheory.LinWSplit.pairM_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:36:12.034227+00:00
 -- url     : https://prove2.me/theorems/1d2c5e2e-84f2-59cb-81a5-b560d7154140

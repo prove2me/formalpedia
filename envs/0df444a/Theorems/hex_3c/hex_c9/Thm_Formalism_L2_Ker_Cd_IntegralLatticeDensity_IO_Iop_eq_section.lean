@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c9.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IO_Iop_eq_section
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.Iop_eq_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:05:01.793228+00:00
 -- url     : https://prove2.me/theorems/3cc9fc79-bcbe-5e9c-addc-e2bf33951337

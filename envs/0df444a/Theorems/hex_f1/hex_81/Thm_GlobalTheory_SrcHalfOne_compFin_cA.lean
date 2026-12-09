@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_81.Thm_GlobalTheory_SrcHalfOne_compFin_cA
 -- name    : GlobalTheory.SrcHalfOne.compFin_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:06:17.896776+00:00
 -- url     : https://prove2.me/theorems/f181cc8f-f28d-5a84-8a56-511858651369

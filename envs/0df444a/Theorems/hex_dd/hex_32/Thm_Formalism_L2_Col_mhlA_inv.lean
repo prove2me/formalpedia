@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_32.Thm_Formalism_L2_Col_mhlA_inv
 -- name    : Formalism.L2.Col.mhlA_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:05:47.591607+00:00
 -- url     : https://prove2.me/theorems/dd32831a-2d60-582e-91b6-c500ef075f31

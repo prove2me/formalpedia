@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b8.Thm_GlobalTheory_T_doubleStepIntegrand_rightInvariant_first_offLevel
 -- name    : GlobalTheory.T.doubleStepIntegrand_rightInvariant_first_offLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:27:01.814432+00:00
 -- url     : https://prove2.me/theorems/93b89b0d-237d-54cb-8113-61c0dad21117

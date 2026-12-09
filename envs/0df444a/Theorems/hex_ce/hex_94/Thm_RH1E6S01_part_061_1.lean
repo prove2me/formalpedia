@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_94.Thm_RH1E6S01_part_061_1
 -- name    : RH1E6S01.part_061_1
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T01:26:02.756279+00:00
 -- url     : https://prove2.me/theorems/ce940824-f45e-4047-bb2f-f556eea7e914
 -- title:

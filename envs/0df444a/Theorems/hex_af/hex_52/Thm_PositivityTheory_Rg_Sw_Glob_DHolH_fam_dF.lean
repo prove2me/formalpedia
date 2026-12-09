@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_52.Thm_PositivityTheory_Rg_Sw_Glob_DHolH_fam_dF
 -- name    : PositivityTheory.Rg.Sw.Glob.DHolH.fam_dF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:16:20.779229+00:00
 -- url     : https://prove2.me/theorems/af52986d-576c-5e04-864e-edd1fb292d74

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_ea.Def_RH1E6S11_D064_0
 -- name    : RH1E6S11_D064_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T05:59:43.10043+00:00
 -- url     : https://prove2.me/theorems/33ea11fc-c42e-4315-88a5-349568bea224
 -- title:

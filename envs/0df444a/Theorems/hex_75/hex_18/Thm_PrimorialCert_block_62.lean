@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_18.Thm_PrimorialCert_block_62
 -- name    : PrimorialCert.block_62
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:25:13.387686+00:00
 -- url     : https://prove2.me/theorems/75184b88-a93c-43a0-a5d7-a2900cd3c02f
 -- title:

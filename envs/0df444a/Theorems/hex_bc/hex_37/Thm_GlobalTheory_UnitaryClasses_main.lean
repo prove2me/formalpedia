@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_37.Thm_GlobalTheory_UnitaryClasses_main
 -- name    : GlobalTheory.UnitaryClasses.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:13:21.226227+00:00
 -- url     : https://prove2.me/theorems/bc379ee3-96b3-51f3-ba2d-a1016e57133b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_85.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_coordinates_fst_eq_zero
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.coordinates_fst_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:11:00.070368+00:00
 -- url     : https://prove2.me/theorems/41854196-ae0c-568e-9e30-32565309d4d2

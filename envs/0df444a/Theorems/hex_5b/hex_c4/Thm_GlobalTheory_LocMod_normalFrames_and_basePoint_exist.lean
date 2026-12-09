@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c4.Thm_GlobalTheory_LocMod_normalFrames_and_basePoint_exist
 -- name    : GlobalTheory.LocMod.normalFrames_and_basePoint_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:07:09.278675+00:00
 -- url     : https://prove2.me/theorems/5bc4595a-2f61-5e23-b789-b55c430f3016

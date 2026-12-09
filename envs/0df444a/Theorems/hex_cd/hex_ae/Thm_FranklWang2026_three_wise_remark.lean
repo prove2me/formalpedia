@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ae.Thm_FranklWang2026_three_wise_remark
 -- name    : FranklWang2026.three_wise_remark
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:52:09.699274+00:00
 -- url     : https://prove2.me/theorems/cdae1017-e23d-5fa1-bdc5-f118c4009251

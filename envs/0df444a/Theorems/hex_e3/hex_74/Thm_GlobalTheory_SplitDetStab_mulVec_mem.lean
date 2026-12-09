@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_74.Thm_GlobalTheory_SplitDetStab_mulVec_mem
 -- name    : GlobalTheory.SplitDetStab.mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:40:18.381215+00:00
 -- url     : https://prove2.me/theorems/e374896f-494a-5a20-a78b-745a178e32eb

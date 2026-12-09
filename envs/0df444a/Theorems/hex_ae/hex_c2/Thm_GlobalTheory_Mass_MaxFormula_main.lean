@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c2.Thm_GlobalTheory_Mass_MaxFormula_main
 -- name    : GlobalTheory.Mass.MaxFormula.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:07:04.171947+00:00
 -- url     : https://prove2.me/theorems/aec230f0-d2e3-5a98-99fa-c35ca1ee5a76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1e.Thm_GlobalTheory_ChernReg_rhoIn_eq
 -- name    : GlobalTheory.ChernReg.rhoIn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:19:59.942364+00:00
 -- url     : https://prove2.me/theorems/431e0e47-15ca-5298-8875-1b808b17942a

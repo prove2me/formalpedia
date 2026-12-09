@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_22.Thm_GlobalTheory_T_exists_partner_combination_good_inert_lift
 -- name    : GlobalTheory.T.exists_partner_combination_good_inert_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:36:41.445688+00:00
 -- url     : https://prove2.me/theorems/2b221bf7-3bc2-51d3-b12b-b5ea1ea38e5b

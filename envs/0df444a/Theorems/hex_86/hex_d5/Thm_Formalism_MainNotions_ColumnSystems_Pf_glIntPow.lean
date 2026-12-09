@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d5.Thm_Formalism_MainNotions_ColumnSystems_Pf_glIntPow
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.glIntPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:25:45.638941+00:00
 -- url     : https://prove2.me/theorems/86d5e3b7-3cb4-5f56-9368-7f3d874c67fd

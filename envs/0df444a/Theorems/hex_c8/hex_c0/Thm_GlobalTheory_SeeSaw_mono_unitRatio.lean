@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c0.Thm_GlobalTheory_SeeSaw_mono_unitRatio
 -- name    : GlobalTheory.SeeSaw.mono_unitRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:08:39.687976+00:00
 -- url     : https://prove2.me/theorems/c8c0ff4e-9eb7-5a4f-885e-ca111d3c031a

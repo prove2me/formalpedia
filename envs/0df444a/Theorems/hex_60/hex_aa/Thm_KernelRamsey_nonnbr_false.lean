@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_aa.Thm_KernelRamsey_nonnbr_false
 -- name    : KernelRamsey.nonnbr_false
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:43:04.598234+00:00
 -- url     : https://prove2.me/theorems/60aacf9b-79a4-446e-b1c9-b450f3d4e264
 -- title:

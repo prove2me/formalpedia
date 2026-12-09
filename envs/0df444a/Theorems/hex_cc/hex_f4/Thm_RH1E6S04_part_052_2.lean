@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_f4.Thm_RH1E6S04_part_052_2
 -- name    : RH1E6S04.part_052_2
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T10:20:57.422525+00:00
 -- url     : https://prove2.me/theorems/ccf41a72-ea04-465d-9792-c8042a316d78
 -- title:

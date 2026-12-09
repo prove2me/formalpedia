@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ab.Thm_GlobalTheory_IntFam_TermLift_comp_padd
 -- name    : GlobalTheory.IntFam.TermLift.comp_padd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:08:04.973057+00:00
 -- url     : https://prove2.me/theorems/e4abbee6-cfc9-51b0-ab6d-50a4d087c6d0

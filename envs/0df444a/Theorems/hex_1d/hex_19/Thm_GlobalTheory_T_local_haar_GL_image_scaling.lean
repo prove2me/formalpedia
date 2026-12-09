@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_19.Thm_GlobalTheory_T_local_haar_GL_image_scaling
 -- name    : GlobalTheory.T.local_haar_GL_image_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:38:18.985409+00:00
 -- url     : https://prove2.me/theorems/1d199504-5468-5697-a4af-3571d94bf628

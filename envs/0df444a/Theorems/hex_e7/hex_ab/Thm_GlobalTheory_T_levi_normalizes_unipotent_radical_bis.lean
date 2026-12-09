@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ab.Thm_GlobalTheory_T_levi_normalizes_unipotent_radical_bis
 -- name    : GlobalTheory.T.levi_normalizes_unipotent_radical_bis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:05:15.612357+00:00
 -- url     : https://prove2.me/theorems/e7ab4f3c-87ba-56b5-bc9f-d55dec890f33

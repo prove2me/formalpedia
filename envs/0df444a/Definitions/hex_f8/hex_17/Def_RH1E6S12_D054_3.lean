@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_17.Def_RH1E6S12_D054_3
 -- name    : RH1E6S12_D054_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T10:02:55.675948+00:00
 -- url     : https://prove2.me/theorems/f817db04-0e30-48a8-a636-463253ea8a6a
 -- title:

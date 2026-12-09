@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_04.Thm_GlobalTheory_GalOne_exists_values_ofFive
 -- name    : GlobalTheory.GalOne.exists_values_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:30:51.068704+00:00
 -- url     : https://prove2.me/theorems/9c047cba-d927-5751-847b-bace5ccfcffe

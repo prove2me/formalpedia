@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_95.Def_RHX1E6_RunC00
 -- name    : RHX1E6_RunC00
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T08:11:52.759603+00:00
 -- url     : https://prove2.me/theorems/6e95283f-f6f1-4b0f-803d-74028d57ca8d
 -- title:

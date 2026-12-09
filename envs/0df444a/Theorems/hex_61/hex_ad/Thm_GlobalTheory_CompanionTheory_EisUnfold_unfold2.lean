@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ad.Thm_GlobalTheory_CompanionTheory_EisUnfold_unfold2
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.unfold2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:00:30.045757+00:00
 -- url     : https://prove2.me/theorems/61ad6feb-26dd-5b63-b446-989ac9dd4d62

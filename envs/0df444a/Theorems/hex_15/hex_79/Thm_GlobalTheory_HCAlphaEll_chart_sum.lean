@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_79.Thm_GlobalTheory_HCAlphaEll_chart_sum
 -- name    : GlobalTheory.HCAlphaEll.chart_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:32:47.317793+00:00
 -- url     : https://prove2.me/theorems/15794e82-d57c-553c-a398-d1dbda1127a1

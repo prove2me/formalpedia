@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_4c.Thm_GlobalTheory_T_doubling_configuration_haar_unfolding_second
 -- name    : GlobalTheory.T.doubling_configuration_haar_unfolding_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:46:16.576259+00:00
 -- url     : https://prove2.me/theorems/184c2e89-15fa-5075-9501-4b7e401837bb

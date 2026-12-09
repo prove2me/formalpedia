@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f2.Thm_GlobalTheory_CompHS_eq_zero_of_ger_dense
 -- name    : GlobalTheory.CompHS.eq_zero_of_ger_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:32:13.414482+00:00
 -- url     : https://prove2.me/theorems/16f2ec44-8cfb-5665-bf1e-e865f88b4e51

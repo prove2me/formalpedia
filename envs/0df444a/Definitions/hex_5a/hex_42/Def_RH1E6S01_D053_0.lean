@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_42.Def_RH1E6S01_D053_0
 -- name    : RH1E6S01_D053_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T01:09:46.376182+00:00
 -- url     : https://prove2.me/theorems/5a42f5ab-d567-4756-9d65-03c8f6d0b57f
 -- title:

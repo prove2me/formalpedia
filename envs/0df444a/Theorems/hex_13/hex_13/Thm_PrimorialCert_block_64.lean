@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_13.Thm_PrimorialCert_block_64
 -- name    : PrimorialCert.block_64
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:25:14.843201+00:00
 -- url     : https://prove2.me/theorems/13135cd1-1381-4584-90c7-be815deb6773
 -- title:

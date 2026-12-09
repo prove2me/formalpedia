@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_f9.Thm_ManyPts_herm_F9
 -- name    : ManyPts.herm_F9
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-12-06T02:45:10.945999+00:00
 -- url     : https://prove2.me/theorems/d0f9417b-b301-5669-8bf9-85ef521b100b
 -- title:

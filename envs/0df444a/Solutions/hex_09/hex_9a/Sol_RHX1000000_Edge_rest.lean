@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX1000000.Edge.rest
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T08:21:03.87317+00:00
 -- url     : https://prove2.me/submissions/b377d8e5-741b-42f0-93f8-4a6b160cb0b0
 

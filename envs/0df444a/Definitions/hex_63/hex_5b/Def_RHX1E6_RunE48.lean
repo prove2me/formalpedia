@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_5b.Def_RHX1E6_RunE48
 -- name    : RHX1E6_RunE48
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T05:10:34.753589+00:00
 -- url     : https://prove2.me/theorems/635b79e6-e912-4820-86c1-4cdb5bde07ea
 -- title:

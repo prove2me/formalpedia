@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ed.Thm_GlobalTheory_KSExist_FrameLift_exists_lift
 -- name    : GlobalTheory.KSExist.FrameLift.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:10:35.966817+00:00
 -- url     : https://prove2.me/theorems/26eded3c-7f3e-5cef-b4a5-ea5881203563

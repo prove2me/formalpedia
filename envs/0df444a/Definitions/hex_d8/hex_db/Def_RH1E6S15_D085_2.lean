@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_db.Def_RH1E6S15_D085_2
 -- name    : RH1E6S15_D085_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T13:16:33.488334+00:00
 -- url     : https://prove2.me/theorems/d8db1ba6-a712-4c1a-a125-ba3ff6358b41
 -- title:

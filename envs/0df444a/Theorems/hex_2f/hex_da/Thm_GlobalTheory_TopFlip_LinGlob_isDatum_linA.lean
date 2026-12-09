@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_da.Thm_GlobalTheory_TopFlip_LinGlob_isDatum_linA
 -- name    : GlobalTheory.TopFlip.LinGlob.isDatum_linA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:18:39.858616+00:00
 -- url     : https://prove2.me/theorems/2fdae33e-f2c6-55a3-a2f5-30f191e249ee

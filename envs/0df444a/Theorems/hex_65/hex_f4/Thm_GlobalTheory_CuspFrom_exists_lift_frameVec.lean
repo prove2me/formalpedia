@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f4.Thm_GlobalTheory_CuspFrom_exists_lift_frameVec
 -- name    : GlobalTheory.CuspFrom.exists_lift_frameVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:43:07.820739+00:00
 -- url     : https://prove2.me/theorems/65f4057e-f08d-5e88-b436-9004de07ae99

@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for P2M_DiscreteGroups_T1_G_ae_nu_of__8ae53e61f9a7
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-09T17:39:33.767505+00:00
+-- url     : https://prove2.me/submissions/ae469e8e-0c50-4e96-8ee4-af77c95c69c3
+
+import Definitions.hex_71.hex_82.Def_Development_DiscreteGroups_PiInvariants_CompactSupportTwists_PiClosT
+import Definitions.hex_d3.hex_67.Def_Development_DiscreteGroups_PiInvariants_CompactSupportTwists_PiClosSt
+import Definitions.hex_ef.hex_92.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IrreducibleSmoothModuleUnique
+import Definitions.hex_29.hex_e6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormalisedCuspFormL2Bounded
+import Definitions.hex_1f.hex_c0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InvariantOfLieOneLEqZero
+import Definitions.hex_3e.hex_a6.Def_Development_DiscreteGroups_PiInvariants_CompactSupportTwists_PiClos
+import Theorems.hex_1e.hex_79.Thm_DiscreteGroups_T1_G_mp_fst
+import Theorems.hex_b5.hex_6c.Thm_Formalism_L2_Geo_FormsPkg_MjSat_all
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option linter.all false
+noncomputable section
+open NumberField Matrix MeasureTheory Filter Set Topology
+open GlobalTheory.AutomorphicL2Unitary GlobalTheory.CuspRep GlobalTheory.UnitaryBC GlobalTheory.CuspRep.CuspidalL2GL PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.E PositivityTheory.Rg.BcB.Desc
+open scoped ENNReal
+open DiscreteGroups DiscreteGroups.T1 DiscreteGroups.T1.G
+attribute [local instance] borelH borelSpace_H
+variable {E : Type} [Field E] [NumberField E] [IsCMField E] {n : ℕ} (D : Dom E n 0)
+namespace DiscreteGroups.T1.G
+theorem _root_.solution {p : GA E n → Prop} (h : ∀ᵐ g ∂muG D, p g) : ∀ᵐ x ∂D.ν, p x.1 :=
+  ae_restrict_of_ae ((mp_fst D).quasiMeasurePreserving.ae h)
+end DiscreteGroups.T1.G

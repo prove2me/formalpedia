@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_62.Thm_P2M_GlobalTheory_AdelicSplit_isClosed_GfC__454ddf4e6fc9
 -- name    : P2M_GlobalTheory_AdelicSplit_isClosed_GfC__454ddf4e6fc9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:09:28.350024+00:00
 -- url     : https://prove2.me/theorems/6a6286d1-43d8-57f4-b9f2-0a4ea6a30f84

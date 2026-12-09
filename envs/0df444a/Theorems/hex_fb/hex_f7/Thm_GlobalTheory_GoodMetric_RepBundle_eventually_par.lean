@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f7.Thm_GlobalTheory_GoodMetric_RepBundle_eventually_par
 -- name    : GlobalTheory.GoodMetric.RepBundle.eventually_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:08:13.098191+00:00
 -- url     : https://prove2.me/theorems/fbf76029-7921-5a8f-b87f-0efbd07b745c

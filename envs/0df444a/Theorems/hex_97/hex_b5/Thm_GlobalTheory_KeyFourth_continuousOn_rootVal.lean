@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b5.Thm_GlobalTheory_KeyFourth_continuousOn_rootVal
 -- name    : GlobalTheory.KeyFourth.continuousOn_rootVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:34:59.849067+00:00
 -- url     : https://prove2.me/theorems/97b5efdb-52d6-5b6e-a939-70abf8aa731e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_02.Def_RH1E6S04_D016_2
 -- name    : RH1E6S04_D016_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T08:58:36.760865+00:00
 -- url     : https://prove2.me/theorems/ce02717c-56bf-426c-81ef-caf23a293346
 -- title:

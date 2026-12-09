@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_77.Thm_Formalism_L2_Ker_frsF_isFr
 -- name    : Formalism.L2.Ker.frsF_isFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:07:12.083843+00:00
 -- url     : https://prove2.me/theorems/5277dbb9-46f9-527f-b99f-ca7e9b9bc4da

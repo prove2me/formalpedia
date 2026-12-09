@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ed.Thm_GlobalTheory_BadPlace_coef_bad_vanish
 -- name    : GlobalTheory.BadPlace.coef_bad_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:11:43.825513+00:00
 -- url     : https://prove2.me/theorems/85ed4bdc-475a-580e-8252-c4002f8ca45c

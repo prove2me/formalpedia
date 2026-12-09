@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for QRHLittlewood.completedLFunction_bounded_strip
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T15:46:06.81122+00:00
 -- url     : https://prove2.me/submissions/fe7aa57b-ed65-4a68-abee-46debaf2270f
 

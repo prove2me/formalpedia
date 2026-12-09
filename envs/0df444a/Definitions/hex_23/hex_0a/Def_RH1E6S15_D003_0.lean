@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_0a.Def_RH1E6S15_D003_0
 -- name    : RH1E6S15_D003_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T07:53:15.246991+00:00
 -- url     : https://prove2.me/theorems/230a488b-9787-45f2-aa9a-c6c4dc80cb25
 -- title:

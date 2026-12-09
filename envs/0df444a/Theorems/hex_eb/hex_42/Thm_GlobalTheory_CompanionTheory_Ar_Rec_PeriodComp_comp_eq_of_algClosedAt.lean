@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_42.Thm_GlobalTheory_CompanionTheory_Ar_Rec_PeriodComp_comp_eq_of_algClosedAt
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.PeriodComp.comp_eq_of_algClosedAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:35:59.091915+00:00
 -- url     : https://prove2.me/theorems/eb42eb24-eaf0-5a25-896c-f9d651cc03b3

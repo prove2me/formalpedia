@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_80.Thm_GlobalTheory_Fam_FamInhab_top_weil
 -- name    : GlobalTheory.Fam.FamInhab.top_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:34:06.873479+00:00
 -- url     : https://prove2.me/theorems/aa80ed57-3a63-5d9e-a40b-6c0cb0bd32b7

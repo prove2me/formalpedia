@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_35.Def_RH1E6S02_D043_3
 -- name    : RH1E6S02_D043_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T03:37:46.853283+00:00
 -- url     : https://prove2.me/theorems/fe35bb97-0217-4d1c-84f9-0172c29aa7e3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_79.Def_RH1E6S17_D082_1
 -- name    : RH1E6S17_D082_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:08:59.410459+00:00
 -- url     : https://prove2.me/theorems/db79fb4a-1e04-4df3-97bb-8dc0bfc0e1fa
 -- title:

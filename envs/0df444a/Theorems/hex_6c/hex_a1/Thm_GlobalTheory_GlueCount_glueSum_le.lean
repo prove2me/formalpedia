@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a1.Thm_GlobalTheory_GlueCount_glueSum_le
 -- name    : GlobalTheory.GlueCount.glueSum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:03:16.877244+00:00
 -- url     : https://prove2.me/theorems/6ca1e9e2-5b33-5446-8b43-f37d55e91fb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_91.Thm_GlobalTheory_GoodMetric_RepBundle_cs_aeval
 -- name    : GlobalTheory.GoodMetric.RepBundle.cs_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:34:28.356859+00:00
 -- url     : https://prove2.me/theorems/5d919a00-c11f-5934-bd72-96d1ddb68c1b

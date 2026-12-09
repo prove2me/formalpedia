@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_1a.Thm_GlobalTheory_DefLift_ThetaMap_ex_thF_of_weak
 -- name    : GlobalTheory.DefLift.ThetaMap.ex_thF_of_weak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:39:41.405567+00:00
 -- url     : https://prove2.me/theorems/221a488f-7760-5a9e-acc5-9aa1f799d2e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_94.Thm_GlobalTheory_MajHarnack_herm_right_neg
 -- name    : GlobalTheory.MajHarnack.herm_right_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:15:56.328159+00:00
 -- url     : https://prove2.me/theorems/d894c8f1-9923-5790-9636-ebd374960fc1

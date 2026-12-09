@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ab.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_cv_split
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.cv_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:26:56.408455+00:00
 -- url     : https://prove2.me/theorems/68abc90b-49a6-515c-97e2-4060115bfe88

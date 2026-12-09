@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e0.Thm_Formalism_L2_Col_clPfT_lamGBS_one
 -- name    : Formalism.L2.Col.clPfT_lamGBS_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:12:57.01648+00:00
 -- url     : https://prove2.me/theorems/0ee0d15d-f89c-59e5-aa6c-2c67d07ad431

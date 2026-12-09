@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_21.Thm_GlobalTheory_LocM_isFrame_bc
 -- name    : GlobalTheory.LocM.isFrame_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:49:16.024583+00:00
 -- url     : https://prove2.me/theorems/4f21ed5e-dd59-5628-91a9-5ca57c5709e5

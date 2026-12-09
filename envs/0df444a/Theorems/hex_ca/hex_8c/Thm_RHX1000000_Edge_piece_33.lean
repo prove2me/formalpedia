@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_8c.Thm_RHX1000000_Edge_piece_33
 -- name    : RHX1000000.Edge.piece_33
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T03:56:33.069851+00:00
 -- url     : https://prove2.me/theorems/ca8cfbdd-fcd3-47cb-85ba-1089e837425e
 -- title:

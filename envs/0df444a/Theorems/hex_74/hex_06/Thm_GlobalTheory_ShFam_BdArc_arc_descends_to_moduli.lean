@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_06.Thm_GlobalTheory_ShFam_BdArc_arc_descends_to_moduli
 -- name    : GlobalTheory.ShFam.BdArc.arc_descends_to_moduli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:42:19.854519+00:00
 -- url     : https://prove2.me/theorems/7406ff21-5c7f-52a1-813d-075ec386d7eb

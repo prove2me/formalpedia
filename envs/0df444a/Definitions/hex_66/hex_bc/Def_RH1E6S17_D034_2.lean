@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_bc.Def_RH1E6S17_D034_2
 -- name    : RH1E6S17_D034_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T21:26:45.075805+00:00
 -- url     : https://prove2.me/theorems/66bcbd08-01d8-4d04-9016-66ab788c4e9d
 -- title:

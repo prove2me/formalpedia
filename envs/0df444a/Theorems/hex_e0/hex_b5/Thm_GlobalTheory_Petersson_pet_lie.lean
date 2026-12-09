@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b5.Thm_GlobalTheory_Petersson_pet_lie
 -- name    : GlobalTheory.Petersson.pet_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:44:54.538666+00:00
 -- url     : https://prove2.me/theorems/e0b58a57-b063-5365-8a4d-4a2069d387c8

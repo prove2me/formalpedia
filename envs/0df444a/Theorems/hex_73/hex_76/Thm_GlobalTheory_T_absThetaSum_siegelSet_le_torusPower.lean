@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_76.Thm_GlobalTheory_T_absThetaSum_siegelSet_le_torusPower
 -- name    : GlobalTheory.T.absThetaSum_siegelSet_le_torusPower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:13:45.495017+00:00
 -- url     : https://prove2.me/theorems/73766261-280a-5277-8ac9-27f84195824c

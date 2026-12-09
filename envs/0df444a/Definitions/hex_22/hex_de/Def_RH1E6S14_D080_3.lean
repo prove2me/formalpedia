@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_de.Def_RH1E6S14_D080_3
 -- name    : RH1E6S14_D080_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T07:02:19.595103+00:00
 -- url     : https://prove2.me/theorems/22de8c54-71a9-4aad-b167-41dce1190828
 -- title:

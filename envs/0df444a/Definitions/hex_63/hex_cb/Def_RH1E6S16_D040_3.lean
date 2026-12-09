@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_cb.Def_RH1E6S16_D040_3
 -- name    : RH1E6S16_D040_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T16:22:11.770703+00:00
 -- url     : https://prove2.me/theorems/63cb146e-4a81-4cb2-bc42-68ba23a2c4ef
 -- title:

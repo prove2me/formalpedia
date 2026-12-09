@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_4f.Thm_GlobalTheory_ShFam_CurvBound_continuousAt_ddcForm
 -- name    : GlobalTheory.ShFam.CurvBound.continuousAt_ddcForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:18:46.970301+00:00
 -- url     : https://prove2.me/theorems/c84f4aee-ccbb-5ea7-accc-3e773c9d9475

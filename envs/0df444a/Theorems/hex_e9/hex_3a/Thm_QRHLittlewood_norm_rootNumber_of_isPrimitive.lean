@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_3a.Thm_QRHLittlewood_norm_rootNumber_of_isPrimitive
 -- name    : QRHLittlewood.norm_rootNumber_of_isPrimitive
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T15:43:55.458284+00:00
 -- url     : https://prove2.me/theorems/e93a7eb7-a2c8-40d7-8ded-21d38ca6a6c5
 -- title:

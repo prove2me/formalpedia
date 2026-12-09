@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d7.Thm_GlobalTheory_T_semidirectAverage_indicator_lower_bound
 -- name    : GlobalTheory.T.semidirectAverage_indicator_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:17:59.972985+00:00
 -- url     : https://prove2.me/theorems/27d7952b-f07c-5994-8823-31c0af7fe2c2

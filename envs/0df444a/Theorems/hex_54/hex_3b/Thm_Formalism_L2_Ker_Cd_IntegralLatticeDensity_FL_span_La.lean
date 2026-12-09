@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_3b.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_FL_span_La
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.span_La
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:28:28.693205+00:00
 -- url     : https://prove2.me/theorems/543bab4e-1bed-5706-b6cb-89d0b687f773

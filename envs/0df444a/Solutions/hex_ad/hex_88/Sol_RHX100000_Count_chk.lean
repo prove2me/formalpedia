@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX100000.Count.chk
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T22:45:08.131481+00:00
 -- url     : https://prove2.me/submissions/726f8478-08f0-4d46-99d8-c95abe30d756
 

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_cc.Def_RH1E6S13_D072_2
 -- name    : RH1E6S13_D072_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T01:06:37.330944+00:00
 -- url     : https://prove2.me/theorems/47cc76b8-2660-40b3-98df-70fb977dddaa
 -- title:

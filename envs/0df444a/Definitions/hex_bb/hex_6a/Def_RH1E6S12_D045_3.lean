@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_6a.Def_RH1E6S12_D045_3
 -- name    : RH1E6S12_D045_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T09:36:33.685942+00:00
 -- url     : https://prove2.me/theorems/bb6ada86-17d9-46c4-8a56-308f538feab1
 -- title:

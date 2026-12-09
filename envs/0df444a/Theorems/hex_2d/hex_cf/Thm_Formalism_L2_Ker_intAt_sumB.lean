@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_cf.Thm_Formalism_L2_Ker_intAt_sumB
 -- name    : Formalism.L2.Ker.intAt_sumB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:05:01.395478+00:00
 -- url     : https://prove2.me/theorems/2dcfe887-e651-5188-b714-0ebf87298f6a

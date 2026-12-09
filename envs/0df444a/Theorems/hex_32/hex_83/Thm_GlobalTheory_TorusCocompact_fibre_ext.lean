@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_83.Thm_GlobalTheory_TorusCocompact_fibre_ext
 -- name    : GlobalTheory.TorusCocompact.fibre_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:10:21.764754+00:00
 -- url     : https://prove2.me/theorems/32830ba2-c16d-5ffd-bb66-100d6c4cf4c8

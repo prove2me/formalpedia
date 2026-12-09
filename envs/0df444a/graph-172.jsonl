@@ -15838,21 +15838,21 @@
 {"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FramedPointGeneratorIsThetaLevelOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DatProofs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormIntegrality", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
+{"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OrthonormalNegFirstFamilyFrameCartanMove", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["statement"]}
+{"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SymplecticBasesMatched", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWTie", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
+{"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NormSqGaussProd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_TensorLatticeVacuaExistUnique", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SqNormIntegralFundamentalDomainEqL2NormSq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EtaCharacterUnramified", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsConstOrtho", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Formalism.MainNotions.ModuliIntegralCharts.H1.FBIdAd.hA", "via": ["statement"]}
+{"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Formalism.MainNotions.ModuliIntegralCharts.H1.FBIdAd.hA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FibExtMarked", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "GlobalTheory.FrameBiextId.hA", "via": ["statement"]}
+{"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "GlobalTheory.FrameBiextId.hA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.FrameConst.exists_frConst", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFinUnitIsDetRoot", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.mvPolynomialDelta_supported_linear_mod_prime", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsStratHom", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.mvPolynomialDelta_supported_linear_mod_prime", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MvPolynomialDeltaSupportedLinearModPrimeStatement", "via": ["solution", "statement"]}

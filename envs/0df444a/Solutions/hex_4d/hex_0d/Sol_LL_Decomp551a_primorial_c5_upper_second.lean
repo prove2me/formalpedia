@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for LL_Decomp551a.primorial_c5_upper_second
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:35:30.472208+00:00
 -- url     : https://prove2.me/submissions/1038f6f2-42aa-45a0-8a9e-0930d4353ec0
 

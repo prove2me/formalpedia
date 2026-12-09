@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_9c.Thm_Formalism_MainNotions_ColumnSystems_Pf_PreSys_ident
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.PreSys.ident
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:06:11.856693+00:00
 -- url     : https://prove2.me/theorems/e49c47e9-85ba-5885-9341-bcd06379f5bc

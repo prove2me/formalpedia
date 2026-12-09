@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_82.Def_RHX_Slab1000000Data
 -- name    : RHX_Slab1000000Data
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:44:42.584947+00:00
 -- url     : https://prove2.me/theorems/6982f9a1-6f56-46aa-89e0-1c6a8aea2557
 -- title:

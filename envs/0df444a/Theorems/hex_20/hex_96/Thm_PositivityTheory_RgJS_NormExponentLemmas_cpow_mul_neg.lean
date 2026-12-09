@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_96.Thm_PositivityTheory_RgJS_NormExponentLemmas_cpow_mul_neg
 -- name    : PositivityTheory.RgJS.NormExponentLemmas.cpow_mul_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:43:29.391071+00:00
 -- url     : https://prove2.me/theorems/2096e168-4027-5f31-a02d-473f0480858c

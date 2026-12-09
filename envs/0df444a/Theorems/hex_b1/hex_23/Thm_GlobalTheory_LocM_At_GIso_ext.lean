@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_23.Thm_GlobalTheory_LocM_At_GIso_ext
 -- name    : GlobalTheory.LocM.At.GIso.ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:11:41.740101+00:00
 -- url     : https://prove2.me/theorems/b123e4d4-e556-5577-b531-c60af73c04bf

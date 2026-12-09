@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KernelRamsey.ramsey_avoidance
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T17:00:39.896285+00:00
 -- url     : https://prove2.me/submissions/fc560a18-0ab5-4fb7-aa94-9dbbc1ec50a4
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_b3.Thm_GlobalTheory_HodgeSmooth_form_dualGram_smul
 -- name    : GlobalTheory.HodgeSmooth.form_dualGram_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:41:19.143735+00:00
 -- url     : https://prove2.me/theorems/99b3feb4-ff8d-53e0-9a2d-c0f5e779eb8c

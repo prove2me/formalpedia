@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0e.Thm_GlobalTheory_T_lintegral_flagDensity_fibre_boundedDomain
 -- name    : GlobalTheory.T.lintegral_flagDensity_fibre_boundedDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:49:33.6398+00:00
 -- url     : https://prove2.me/theorems/d80e70eb-7f47-5413-bd49-8e926654e9c4

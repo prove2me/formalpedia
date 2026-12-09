@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_37.Def_RHX1E6_RunE43
 -- name    : RHX1E6_RunE43
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T04:47:43.374357+00:00
 -- url     : https://prove2.me/theorems/82378457-5083-4b9a-afdc-042a45501995
 -- title:

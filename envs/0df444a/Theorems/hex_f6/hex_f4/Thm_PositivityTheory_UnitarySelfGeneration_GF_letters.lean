@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f4.Thm_PositivityTheory_UnitarySelfGeneration_GF_letters
 -- name    : PositivityTheory.UnitarySelfGeneration.GF.letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:12:10.752607+00:00
 -- url     : https://prove2.me/theorems/f6f40a77-2f57-5cb5-92e4-05b48ab3e6ed

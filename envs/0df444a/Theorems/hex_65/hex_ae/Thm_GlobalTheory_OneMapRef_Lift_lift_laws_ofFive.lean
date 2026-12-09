@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ae.Thm_GlobalTheory_OneMapRef_Lift_lift_laws_ofFive
 -- name    : GlobalTheory.OneMapRef.Lift.lift_laws_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:36:38.142347+00:00
 -- url     : https://prove2.me/theorems/65ae5881-fbe6-5086-bee1-bb27b2b2f443

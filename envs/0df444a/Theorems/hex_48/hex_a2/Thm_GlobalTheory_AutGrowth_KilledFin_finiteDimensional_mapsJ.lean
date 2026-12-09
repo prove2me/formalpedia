@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a2.Thm_GlobalTheory_AutGrowth_KilledFin_finiteDimensional_mapsJ
 -- name    : GlobalTheory.AutGrowth.KilledFin.finiteDimensional_mapsJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:33:18.333175+00:00
 -- url     : https://prove2.me/theorems/48a258e3-8ae1-554b-a0cd-72510f2c9904

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_7a.Thm_RHX_pieceOK_of_run
 -- name    : RHX.pieceOK_of_run
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:50:55.85316+00:00
 -- url     : https://prove2.me/theorems/147ab1cb-0b85-418c-9194-5214fd1f70af
 -- title:

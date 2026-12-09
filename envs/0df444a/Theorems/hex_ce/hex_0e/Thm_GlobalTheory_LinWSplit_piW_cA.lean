@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_0e.Thm_GlobalTheory_LinWSplit_piW_cA
 -- name    : GlobalTheory.LinWSplit.piW_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:13:05.415587+00:00
 -- url     : https://prove2.me/theorems/ce0e3d00-706d-571e-8afd-ed1ae51ccd90

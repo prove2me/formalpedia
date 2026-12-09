@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a2.Thm_GlobalTheory_CompanionTheory_PeterssonSkew_pet_lie_add
 -- name    : GlobalTheory.CompanionTheory.PeterssonSkew.pet_lie_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:35:16.765146+00:00
 -- url     : https://prove2.me/theorems/33a2a352-9455-5609-a69a-425879c55fb1

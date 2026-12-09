@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_80.Def_RH1E6S04_D015_0
 -- name    : RH1E6S04_D015_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T08:53:58.270059+00:00
 -- url     : https://prove2.me/theorems/9780ba72-3e80-42de-afca-ebef1bf2782b
 -- title:

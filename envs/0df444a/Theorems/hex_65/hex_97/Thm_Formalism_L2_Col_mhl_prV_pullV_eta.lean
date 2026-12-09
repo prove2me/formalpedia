@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_97.Thm_Formalism_L2_Col_mhl_prV_pullV_eta
 -- name    : Formalism.L2.Col.mhl_prV_pullV_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:04:15.221894+00:00
 -- url     : https://prove2.me/theorems/6597b765-1c8f-5c3c-8a9f-83c11740d9c9

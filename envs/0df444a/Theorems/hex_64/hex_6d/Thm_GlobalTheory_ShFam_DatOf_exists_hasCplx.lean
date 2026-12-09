@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_6d.Thm_GlobalTheory_ShFam_DatOf_exists_hasCplx
 -- name    : GlobalTheory.ShFam.DatOf.exists_hasCplx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:10:39.21998+00:00
 -- url     : https://prove2.me/theorems/646d776a-6987-58af-836b-969b4767c4e4

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_f7.Thm_Dusart_reciprocal_primes_of_chebyshev
 -- name    : Dusart.reciprocal_primes_of_chebyshev
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:35:04.44918+00:00
 -- url     : https://prove2.me/theorems/80f743a0-d076-44fe-97e7-d8c1c4ae5f43
 -- title:

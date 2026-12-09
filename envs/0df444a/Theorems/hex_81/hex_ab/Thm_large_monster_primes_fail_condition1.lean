@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_ab.Thm_large_monster_primes_fail_condition1
 -- name    : large_monster_primes_fail_condition1
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T13:56:38.977269+00:00
 -- url     : https://prove2.me/theorems/81abcca4-0998-4f2b-9eb8-5310ec0098f0
 -- statement:

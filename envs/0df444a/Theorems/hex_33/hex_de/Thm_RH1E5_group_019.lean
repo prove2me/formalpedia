@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_de.Thm_RH1E5_group_019
 -- name    : RH1E5.group_019
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T20:29:44.880174+00:00
 -- url     : https://prove2.me/theorems/33dee97f-7080-429f-b127-a1b9ca1d3aff
 -- title:

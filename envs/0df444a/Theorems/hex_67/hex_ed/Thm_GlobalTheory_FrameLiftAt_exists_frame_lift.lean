@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ed.Thm_GlobalTheory_FrameLiftAt_exists_frame_lift
 -- name    : GlobalTheory.FrameLiftAt.exists_frame_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:42:05.85252+00:00
 -- url     : https://prove2.me/theorems/67ed28ff-e030-53fb-aa54-e7943f3379d6

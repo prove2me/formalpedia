@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_00.Thm_GlobalTheory_ShFam_EigStable_stable_of_isLocalRing
 -- name    : GlobalTheory.ShFam.EigStable.stable_of_isLocalRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:14:44.250676+00:00
 -- url     : https://prove2.me/theorems/05003c9d-1115-592c-99ff-2782aecd1636

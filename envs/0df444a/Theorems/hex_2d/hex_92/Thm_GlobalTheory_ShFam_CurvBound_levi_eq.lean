@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_92.Thm_GlobalTheory_ShFam_CurvBound_levi_eq
 -- name    : GlobalTheory.ShFam.CurvBound.levi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:41:20.57148+00:00
 -- url     : https://prove2.me/theorems/2d92040d-741e-53fa-9764-e74d1fafc5cb

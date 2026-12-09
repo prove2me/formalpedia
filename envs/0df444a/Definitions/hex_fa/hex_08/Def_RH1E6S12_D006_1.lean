@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_08.Def_RH1E6S12_D006_1
 -- name    : RH1E6S12_D006_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T07:40:44.747231+00:00
 -- url     : https://prove2.me/theorems/fa0882d4-adc8-4371-912a-930a8424b429
 -- title:

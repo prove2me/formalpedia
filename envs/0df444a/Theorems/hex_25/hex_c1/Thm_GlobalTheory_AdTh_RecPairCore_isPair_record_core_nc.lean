@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c1.Thm_GlobalTheory_AdTh_RecPairCore_isPair_record_core_nc
 -- name    : GlobalTheory.AdTh.RecPairCore.isPair_record_core_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:07:56.200811+00:00
 -- url     : https://prove2.me/theorems/25c1ea41-a212-5a20-bb73-23f1f59f1d54

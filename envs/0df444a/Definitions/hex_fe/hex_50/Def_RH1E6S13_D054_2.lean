@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_50.Def_RH1E6S13_D054_2
 -- name    : RH1E6S13_D054_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T23:48:02.848816+00:00
 -- url     : https://prove2.me/theorems/fe50df46-232e-4659-8cef-02f3d996c2ff
 -- title:

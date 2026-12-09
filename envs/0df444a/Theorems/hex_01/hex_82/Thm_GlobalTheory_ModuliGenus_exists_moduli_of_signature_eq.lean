@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_82.Thm_GlobalTheory_ModuliGenus_exists_moduli_of_signature_eq
 -- name    : GlobalTheory.ModuliGenus.exists_moduli_of_signature_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:08:54.451334+00:00
 -- url     : https://prove2.me/theorems/0182b85c-7350-5682-b777-c0db1b136c42

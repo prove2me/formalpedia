@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_35.Thm_GlobalTheory_PolExists_polForm_exists
 -- name    : GlobalTheory.PolExists.polForm_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:12:41.531229+00:00
 -- url     : https://prove2.me/theorems/10352220-ed97-5409-92bc-210ae27e02d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f9.Thm_GlobalTheory_DatumFourier_vec_eq_sum_heis_ofFive
 -- name    : GlobalTheory.DatumFourier.vec_eq_sum_heis_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:39:06.277003+00:00
 -- url     : https://prove2.me/theorems/6af99ae6-cfb6-5b96-b03c-c6109db60f60

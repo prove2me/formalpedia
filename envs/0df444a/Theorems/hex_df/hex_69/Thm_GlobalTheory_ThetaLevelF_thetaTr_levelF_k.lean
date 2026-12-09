@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_69.Thm_GlobalTheory_ThetaLevelF_thetaTr_levelF_k
 -- name    : GlobalTheory.ThetaLevelF.thetaTr_levelF_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:20:25.78782+00:00
 -- url     : https://prove2.me/theorems/df6974ed-5e3f-594c-a576-ed74868df609

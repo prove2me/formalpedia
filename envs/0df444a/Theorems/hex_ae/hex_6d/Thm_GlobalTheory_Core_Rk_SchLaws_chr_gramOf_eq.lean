@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_6d.Thm_GlobalTheory_Core_Rk_SchLaws_chr_gramOf_eq
 -- name    : GlobalTheory.Core.Rk.SchLaws.chr_gramOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:41:22.081092+00:00
 -- url     : https://prove2.me/theorems/ae6d3747-5d27-598b-9f54-42a819e8fcda

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_18.Def_RH1E6S05_D082_3
 -- name    : RH1E6S05_D082_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T16:31:17.762606+00:00
 -- url     : https://prove2.me/theorems/631872de-2bf2-44e8-a9e7-289813dc3552
 -- title:

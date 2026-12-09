@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_db.Thm_GlobalTheory_GalLift_Assembly_smul_inv_of
 -- name    : GlobalTheory.GalLift.Assembly.smul_inv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:38:50.217135+00:00
 -- url     : https://prove2.me/theorems/e9dbd4b6-c58c-57db-8460-c7b6cb609d9a

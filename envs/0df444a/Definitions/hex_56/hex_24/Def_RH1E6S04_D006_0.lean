@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_24.Def_RH1E6S04_D006_0
 -- name    : RH1E6S04_D006_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T08:33:58.758422+00:00
 -- url     : https://prove2.me/theorems/56247579-82ee-4358-8dd2-87dc121da01f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_30.Thm_GlobalTheory_FrameConstMove_om_lift_vac
 -- name    : GlobalTheory.FrameConstMove.om_lift_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:40:26.044754+00:00
 -- url     : https://prove2.me/theorems/4430e481-608e-54ac-bc42-c0a32aa70dbd

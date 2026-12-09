@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_8a.Thm_GlobalTheory_T_exists_coreIsometry_of_fixes_isotropicFrame
 -- name    : GlobalTheory.T.exists_coreIsometry_of_fixes_isotropicFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:44:34.701018+00:00
 -- url     : https://prove2.me/theorems/168a1d6f-04eb-5765-8eb3-3849de7f81be

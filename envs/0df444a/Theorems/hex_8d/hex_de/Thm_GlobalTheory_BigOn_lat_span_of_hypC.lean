@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_de.Thm_GlobalTheory_BigOn_lat_span_of_hypC
 -- name    : GlobalTheory.BigOn.lat_span_of_hypC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:21:17.097583+00:00
 -- url     : https://prove2.me/theorems/8dde02e4-db61-50e2-a789-888aa89f7a09

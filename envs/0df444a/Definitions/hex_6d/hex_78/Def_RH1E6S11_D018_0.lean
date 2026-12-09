@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_78.Def_RH1E6S11_D018_0
 -- name    : RH1E6S11_D018_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T03:49:19.690583+00:00
 -- url     : https://prove2.me/theorems/6d782cdd-7580-41d1-9fb7-61bf8bc1123b
 -- title:

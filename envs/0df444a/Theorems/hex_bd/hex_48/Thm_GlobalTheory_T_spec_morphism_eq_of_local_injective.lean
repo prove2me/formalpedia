@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_48.Thm_GlobalTheory_T_spec_morphism_eq_of_local_injective
 -- name    : GlobalTheory.T.spec_morphism_eq_of_local_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:53:33.862402+00:00
 -- url     : https://prove2.me/theorems/bd48e18f-bfc7-5d0d-83a1-328324d6be01

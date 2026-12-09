@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_d5.Thm_P2M_GlobalTheory_ShFam_ChartValue_dualMap_comp__b7c6391776bf
 -- name    : P2M_GlobalTheory_ShFam_ChartValue_dualMap_comp__b7c6391776bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:10:21.301645+00:00
 -- url     : https://prove2.me/theorems/24d5adce-e58b-50f9-8a8b-38a1a7250150

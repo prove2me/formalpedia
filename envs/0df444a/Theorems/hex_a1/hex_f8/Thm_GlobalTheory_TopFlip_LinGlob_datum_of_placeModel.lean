@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_f8.Thm_GlobalTheory_TopFlip_LinGlob_datum_of_placeModel
 -- name    : GlobalTheory.TopFlip.LinGlob.datum_of_placeModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:10:25.95281+00:00
 -- url     : https://prove2.me/theorems/a1f821a0-e893-5061-a9c0-d0f0bed5f6f1

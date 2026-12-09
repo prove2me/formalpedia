@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_4c.Def_RH1E6S12_D053_2
 -- name    : RH1E6S12_D053_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T09:57:00.431315+00:00
 -- url     : https://prove2.me/theorems/da4c9936-2a11-43a1-8096-1ffffdeb76b2
 -- title:

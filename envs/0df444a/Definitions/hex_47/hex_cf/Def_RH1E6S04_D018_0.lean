@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_cf.Def_RH1E6S04_D018_0
 -- name    : RH1E6S04_D018_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T09:01:11.800363+00:00
 -- url     : https://prove2.me/theorems/47cfecbe-6a48-46d8-ab4c-389269b4341b
 -- title:

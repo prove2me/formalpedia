@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ae.Thm_Formalism_L2_Col_mhl_over_eq
 -- name    : Formalism.L2.Col.mhl_over_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:04:40.60948+00:00
 -- url     : https://prove2.me/theorems/9bae15fe-a77d-5626-a371-11326c70f80a

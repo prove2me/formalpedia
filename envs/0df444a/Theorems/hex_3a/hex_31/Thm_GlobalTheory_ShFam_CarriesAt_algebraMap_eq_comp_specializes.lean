@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_31.Thm_GlobalTheory_ShFam_CarriesAt_algebraMap_eq_comp_specializes
 -- name    : GlobalTheory.ShFam.CarriesAt.algebraMap_eq_comp_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:11:16.708973+00:00
 -- url     : https://prove2.me/theorems/3a310834-ce48-56ff-b184-a60f316b12ce

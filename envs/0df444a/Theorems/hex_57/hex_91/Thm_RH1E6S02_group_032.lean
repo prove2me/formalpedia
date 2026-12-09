@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_91.Thm_RH1E6S02_group_032
 -- name    : RH1E6S02.group_032
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T03:15:59.463112+00:00
 -- url     : https://prove2.me/theorems/579110d4-1c5a-4abf-ae41-c9a5b6923ab2
 -- title:

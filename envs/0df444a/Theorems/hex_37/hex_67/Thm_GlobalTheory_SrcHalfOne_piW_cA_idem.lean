@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_67.Thm_GlobalTheory_SrcHalfOne_piW_cA_idem
 -- name    : GlobalTheory.SrcHalfOne.piW_cA_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:07:59.243831+00:00
 -- url     : https://prove2.me/theorems/37678dd9-0e08-533e-9f87-b37b77171c58

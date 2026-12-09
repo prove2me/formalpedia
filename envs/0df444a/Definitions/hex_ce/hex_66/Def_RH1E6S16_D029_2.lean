@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_66.Def_RH1E6S16_D029_2
 -- name    : RH1E6S16_D029_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T15:42:13.607349+00:00
 -- url     : https://prove2.me/theorems/ce66a99d-1638-4feb-b010-342c2572932e
 -- title:

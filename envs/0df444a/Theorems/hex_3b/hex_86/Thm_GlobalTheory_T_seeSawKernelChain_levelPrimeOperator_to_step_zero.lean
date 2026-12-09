@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_86.Thm_GlobalTheory_T_seeSawKernelChain_levelPrimeOperator_to_step_zero
 -- name    : GlobalTheory.T.seeSawKernelChain_levelPrimeOperator_to_step_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:11:14.67158+00:00
 -- url     : https://prove2.me/theorems/3b863694-b296-5603-a360-9465ee6cd5af

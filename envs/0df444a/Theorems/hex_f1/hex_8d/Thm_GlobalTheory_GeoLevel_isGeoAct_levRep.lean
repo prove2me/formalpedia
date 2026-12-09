@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_8d.Thm_GlobalTheory_GeoLevel_isGeoAct_levRep
 -- name    : GlobalTheory.GeoLevel.isGeoAct_levRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:04:20.13847+00:00
 -- url     : https://prove2.me/theorems/f18da856-b6f5-597a-b6b8-07b47e14b4ab

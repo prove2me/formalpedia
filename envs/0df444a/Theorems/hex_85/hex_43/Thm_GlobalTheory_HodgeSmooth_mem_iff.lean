@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_43.Thm_GlobalTheory_HodgeSmooth_mem_iff
 -- name    : GlobalTheory.HodgeSmooth.mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:07:26.423482+00:00
 -- url     : https://prove2.me/theorems/8543b9f1-7744-58d3-9a5d-410c869efc01

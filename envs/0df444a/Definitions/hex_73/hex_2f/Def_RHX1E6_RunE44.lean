@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_2f.Def_RHX1E6_RunE44
 -- name    : RHX1E6_RunE44
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T04:47:45.49993+00:00
 -- url     : https://prove2.me/theorems/732fb0e7-5273-4806-81d4-65910113cd25
 -- title:

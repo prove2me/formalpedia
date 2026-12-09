@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_41.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_CU_norm_chi_eq_one_of_normOne
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.CU.norm_chi_eq_one_of_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:28:32.644341+00:00
 -- url     : https://prove2.me/theorems/d2417736-2793-55d7-b4d0-62fdd3f9f2ca

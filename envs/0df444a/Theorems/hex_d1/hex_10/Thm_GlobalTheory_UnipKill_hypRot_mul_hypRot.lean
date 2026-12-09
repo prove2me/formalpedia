@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_10.Thm_GlobalTheory_UnipKill_hypRot_mul_hypRot
 -- name    : GlobalTheory.UnipKill.hypRot_mul_hypRot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:41:28.126822+00:00
 -- url     : https://prove2.me/theorems/d110fda5-3e93-530b-9b1d-a70c41f41b6f

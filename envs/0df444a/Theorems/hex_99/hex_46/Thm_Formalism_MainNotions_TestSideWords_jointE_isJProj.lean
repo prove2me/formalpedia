@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_46.Thm_Formalism_MainNotions_TestSideWords_jointE_isJProj
 -- name    : Formalism.MainNotions.TestSideWords.jointE_isJProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:58:20.553724+00:00
 -- url     : https://prove2.me/theorems/9946290f-a899-5f8f-a1b5-06166256708e

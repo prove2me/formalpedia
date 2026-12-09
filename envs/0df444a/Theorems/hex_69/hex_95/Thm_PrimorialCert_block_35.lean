@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_95.Thm_PrimorialCert_block_35
 -- name    : PrimorialCert.block_35
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:24:19.991955+00:00
 -- url     : https://prove2.me/theorems/69955342-3397-4f11-b096-4e25bbb81380
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_ba.Def_Z23
 -- name    : Z23
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T03:20:58.028417+00:00
 -- url     : https://prove2.me/theorems/48ba5172-8f35-43cc-8dc4-e67eb64dad59
 -- title:

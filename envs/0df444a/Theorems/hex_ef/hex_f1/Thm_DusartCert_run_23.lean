@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_f1.Thm_DusartCert_run_23
 -- name    : DusartCert.run_23
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:37:43.412972+00:00
 -- url     : https://prove2.me/theorems/eff1ccd8-a23e-46ed-b215-f33a59752719
 -- title:

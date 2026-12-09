@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f1.Thm_GlobalTheory_T_splitPlace_local_group_closedEmbedding_integral
 -- name    : GlobalTheory.T.splitPlace_local_group_closedEmbedding_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:05:45.578098+00:00
 -- url     : https://prove2.me/theorems/2cf1597a-45ec-5aef-babb-a37ef27fee7b

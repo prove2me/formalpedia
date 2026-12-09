@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_b6.Thm_GlobalTheory_HCSmoothGL_isAddHaarMeasure_volume_Lie
 -- name    : GlobalTheory.HCSmoothGL.isAddHaarMeasure_volume_Lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:30:06.115576+00:00
 -- url     : https://prove2.me/theorems/e1b6fede-4b81-5ae0-aaf2-cdac3ffca677

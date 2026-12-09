@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_bf.Def_RH1E6S09_D020_0
 -- name    : RH1E6S09_D020_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T09:01:46.279121+00:00
 -- url     : https://prove2.me/theorems/23bf722f-89cd-4f5d-8ac9-fa594d965508
 -- title:

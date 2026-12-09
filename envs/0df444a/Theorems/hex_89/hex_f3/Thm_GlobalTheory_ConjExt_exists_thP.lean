@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f3.Thm_GlobalTheory_ConjExt_exists_thP
 -- name    : GlobalTheory.ConjExt.exists_thP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:38:00.895778+00:00
 -- url     : https://prove2.me/theorems/89f3a315-435e-5f16-9b4c-a88f43088f09

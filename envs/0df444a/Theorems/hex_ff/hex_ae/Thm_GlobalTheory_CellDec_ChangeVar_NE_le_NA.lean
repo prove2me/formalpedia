@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ae.Thm_GlobalTheory_CellDec_ChangeVar_NE_le_NA
 -- name    : GlobalTheory.CellDec.ChangeVar.NE_le_NA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:23:10.407707+00:00
 -- url     : https://prove2.me/theorems/ffae28ce-5d1d-5467-bb65-05d45af2e4c4

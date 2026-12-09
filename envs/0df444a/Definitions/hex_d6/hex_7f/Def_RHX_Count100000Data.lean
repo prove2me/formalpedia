@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_7f.Def_RHX_Count100000Data
 -- name    : RHX_Count100000Data
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T22:40:26.116856+00:00
 -- url     : https://prove2.me/theorems/d67f41b3-47c3-4670-bc31-08e6956bdbac
 -- title:

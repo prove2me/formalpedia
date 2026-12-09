@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_71.Thm_GlobalTheory_T_range_adjoint_compositeLift_le_span_blockEigenspaces
 -- name    : GlobalTheory.T.range_adjoint_compositeLift_le_span_blockEigenspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:30:22.209948+00:00
 -- url     : https://prove2.me/theorems/f571ac59-8860-528d-a794-23b7528289d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_11.Thm_GlobalTheory_CompanionTheory_FinActS_finActOf
 -- name    : GlobalTheory.CompanionTheory.FinActS.finActOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:04:37.952684+00:00
 -- url     : https://prove2.me/theorems/1a11549e-89f7-5498-ba39-f7f7eb8c0d1d

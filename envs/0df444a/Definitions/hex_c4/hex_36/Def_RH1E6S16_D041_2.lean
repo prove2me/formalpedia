@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_36.Def_RH1E6S16_D041_2
 -- name    : RH1E6S16_D041_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T16:25:20.048648+00:00
 -- url     : https://prove2.me/theorems/c436bbd9-bb62-47c1-98bb-8c5ccc53bfbe
 -- title:

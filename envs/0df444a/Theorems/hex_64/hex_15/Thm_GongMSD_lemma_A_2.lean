@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_15.Thm_GongMSD_lemma_A_2
 -- name    : GongMSD.lemma_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:21:29.151574+00:00
 -- url     : https://prove2.me/theorems/64154351-786d-5908-9636-f75c5f9cd6ed

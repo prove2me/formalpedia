@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_0e.Thm_RHX_cellOK_of
 -- name    : RHX.cellOK_of
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T19:49:52.505438+00:00
 -- url     : https://prove2.me/theorems/760ef9b9-d4c1-4ebf-b9df-a24b54f63b0f
 -- title:

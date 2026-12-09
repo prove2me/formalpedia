@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_3a.Thm_RHX_pieceOK_of
 -- name    : RHX.pieceOK_of
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T19:49:53.521706+00:00
 -- url     : https://prove2.me/theorems/dd3a5936-953a-4ed7-a4f6-361aca81c277
 -- title:

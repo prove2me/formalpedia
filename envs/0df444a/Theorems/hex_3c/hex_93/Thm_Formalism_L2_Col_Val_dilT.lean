@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_93.Thm_Formalism_L2_Col_Val_dilT
 -- name    : Formalism.L2.Col.Val.dilT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:44:24.556419+00:00
 -- url     : https://prove2.me/theorems/3c9343e3-c379-5c50-b980-f5d880438ea4

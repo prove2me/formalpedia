@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_31.Def_RH1E6S11_D061_0
 -- name    : RH1E6S11_D061_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T05:51:14.979027+00:00
 -- url     : https://prove2.me/theorems/bc316c45-8833-461f-969f-5d185bb72099
 -- title:

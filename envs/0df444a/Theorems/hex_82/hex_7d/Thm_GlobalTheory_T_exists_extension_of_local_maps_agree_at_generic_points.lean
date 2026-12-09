@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_7d.Thm_GlobalTheory_T_exists_extension_of_local_maps_agree_at_generic_points
 -- name    : GlobalTheory.T.exists_extension_of_local_maps_agree_at_generic_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:53:08.541755+00:00
 -- url     : https://prove2.me/theorems/827dfc02-b236-554a-ab7b-cbc6cee9ad0f

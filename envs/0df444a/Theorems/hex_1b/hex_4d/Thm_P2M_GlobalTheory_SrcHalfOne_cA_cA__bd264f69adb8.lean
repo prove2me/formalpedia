@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4d.Thm_P2M_GlobalTheory_SrcHalfOne_cA_cA__bd264f69adb8
 -- name    : P2M_GlobalTheory_SrcHalfOne_cA_cA__bd264f69adb8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:43:34.323685+00:00
 -- url     : https://prove2.me/theorems/1b4d71f1-c099-5a7f-b310-80c5fbaca468

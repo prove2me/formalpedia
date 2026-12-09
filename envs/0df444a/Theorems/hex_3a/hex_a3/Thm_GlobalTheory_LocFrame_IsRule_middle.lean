@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a3.Thm_GlobalTheory_LocFrame_IsRule_middle
 -- name    : GlobalTheory.LocFrame.IsRule.middle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:46:44.337949+00:00
 -- url     : https://prove2.me/theorems/3aa36a23-c0bd-531d-9ccd-8a99aadea124

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_82.Thm_GlobalTheory_BigTop_Fun_LeafMMTie_La_sub_le
 -- name    : GlobalTheory.BigTop.Fun.LeafMMTie.La_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:38:42.780876+00:00
 -- url     : https://prove2.me/theorems/f482a0fa-a11b-59e3-9276-770c93b519c7

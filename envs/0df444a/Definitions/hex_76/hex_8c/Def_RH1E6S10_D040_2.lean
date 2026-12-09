@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_8c.Def_RH1E6S10_D040_2
 -- name    : RH1E6S10_D040_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T23:03:18.297181+00:00
 -- url     : https://prove2.me/theorems/768c65b9-2a48-4438-9fde-c5afa9760755
 -- title:

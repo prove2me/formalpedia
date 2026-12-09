@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_59.Def_ThetaCertData_base
 -- name    : ThetaCertData_base
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T23:35:06.958982+00:00
 -- url     : https://prove2.me/theorems/4059fc5b-5a2b-41cc-8d68-055477e93489
 -- title:

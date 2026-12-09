@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_b3.Def_RH1E6S11_D032_0
 -- name    : RH1E6S11_D032_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T04:28:43.50423+00:00
 -- url     : https://prove2.me/theorems/70b39129-e097-4305-9d5c-b3330fb25e22
 -- title:

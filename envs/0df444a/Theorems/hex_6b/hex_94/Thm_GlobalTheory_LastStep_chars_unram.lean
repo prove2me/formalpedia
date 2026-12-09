@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_94.Thm_GlobalTheory_LastStep_chars_unram
 -- name    : GlobalTheory.LastStep.chars_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:06:15.756827+00:00
 -- url     : https://prove2.me/theorems/6b94eca1-40d3-57f3-8176-b7b55088529d

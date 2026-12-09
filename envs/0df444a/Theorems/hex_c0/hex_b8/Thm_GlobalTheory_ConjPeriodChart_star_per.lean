@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b8.Thm_GlobalTheory_ConjPeriodChart_star_per
 -- name    : GlobalTheory.ConjPeriodChart.star_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:35:52.094885+00:00
 -- url     : https://prove2.me/theorems/c0b8e7d3-40c6-5be5-953b-9b8ba071190d

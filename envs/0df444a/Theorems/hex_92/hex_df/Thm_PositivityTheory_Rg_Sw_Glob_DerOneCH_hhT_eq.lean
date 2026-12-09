@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_df.Thm_PositivityTheory_Rg_Sw_Glob_DerOneCH_hhT_eq
 -- name    : PositivityTheory.Rg.Sw.Glob.DerOneCH.hhT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:45:18.950373+00:00
 -- url     : https://prove2.me/theorems/92df27f4-5190-5f3f-8a6d-5bdcd33993d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ff.Thm_GlobalTheory_T_inverse_series_formalGroup_iso_integral
 -- name    : GlobalTheory.T.inverse_series_formalGroup_iso_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:35:20.576815+00:00
 -- url     : https://prove2.me/theorems/87fff42a-1570-57a8-97f5-7db480e1943e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d9.Thm_GlobalTheory_GalOne_comp_inv_ofFive
 -- name    : GlobalTheory.GalOne.comp_inv_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:32:43.408287+00:00
 -- url     : https://prove2.me/theorems/aad9d050-b533-5bbc-9e9b-d60cfde90449

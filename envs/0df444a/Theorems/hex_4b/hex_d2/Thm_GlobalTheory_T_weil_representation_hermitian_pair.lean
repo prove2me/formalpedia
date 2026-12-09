@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d2.Thm_GlobalTheory_T_weil_representation_hermitian_pair
 -- name    : GlobalTheory.T.weil_representation_hermitian_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:22:49.526585+00:00
 -- url     : https://prove2.me/theorems/4bd26316-39b9-51f9-9e39-dd02ca7e0754

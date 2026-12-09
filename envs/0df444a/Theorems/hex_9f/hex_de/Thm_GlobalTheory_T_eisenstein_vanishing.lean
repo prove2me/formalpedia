@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_de.Thm_GlobalTheory_T_eisenstein_vanishing
 -- name    : GlobalTheory.T.eisenstein_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:47:39.559242+00:00
 -- url     : https://prove2.me/theorems/9fde1640-3201-5e0c-b2d9-56e7a7629d7d

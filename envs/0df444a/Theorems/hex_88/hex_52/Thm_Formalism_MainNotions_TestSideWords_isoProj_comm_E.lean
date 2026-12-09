@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_52.Thm_Formalism_MainNotions_TestSideWords_isoProj_comm_E
 -- name    : Formalism.MainNotions.TestSideWords.isoProj_comm_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:09:55.837952+00:00
 -- url     : https://prove2.me/theorems/8852247e-7ae0-55da-8d28-b8b51c88bf4a

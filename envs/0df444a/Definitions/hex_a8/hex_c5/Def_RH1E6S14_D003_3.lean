@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_c5.Def_RH1E6S14_D003_3
 -- name    : RH1E6S14_D003_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T02:34:49.749628+00:00
 -- url     : https://prove2.me/theorems/a8c500f5-9a11-4cd2-89c9-97b624f66338
 -- title:

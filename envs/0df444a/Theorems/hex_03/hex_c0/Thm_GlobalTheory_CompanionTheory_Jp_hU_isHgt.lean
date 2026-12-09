@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c0.Thm_GlobalTheory_CompanionTheory_Jp_hU_isHgt
 -- name    : GlobalTheory.CompanionTheory.Jp.hU_isHgt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:02:29.160153+00:00
 -- url     : https://prove2.me/theorems/03c06ea8-10bb-57e5-bdce-537009d26280

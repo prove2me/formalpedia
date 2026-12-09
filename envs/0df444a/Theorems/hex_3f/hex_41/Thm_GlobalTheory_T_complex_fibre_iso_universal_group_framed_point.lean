@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_41.Thm_GlobalTheory_T_complex_fibre_iso_universal_group_framed_point
 -- name    : GlobalTheory.T.complex_fibre_iso_universal_group_framed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:32:23.919776+00:00
 -- url     : https://prove2.me/theorems/3f4161f9-dc76-55ec-bee2-bfbdafac42d9

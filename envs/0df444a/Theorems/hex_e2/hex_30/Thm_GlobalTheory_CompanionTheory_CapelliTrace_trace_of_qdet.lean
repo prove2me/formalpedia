@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_30.Thm_GlobalTheory_CompanionTheory_CapelliTrace_trace_of_qdet
 -- name    : GlobalTheory.CompanionTheory.CapelliTrace.trace_of_qdet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:12:29.703289+00:00
 -- url     : https://prove2.me/theorems/e2303003-9185-5435-9f3e-9443ecc6296b

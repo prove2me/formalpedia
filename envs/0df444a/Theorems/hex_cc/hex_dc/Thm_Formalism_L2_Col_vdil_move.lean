@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_dc.Thm_Formalism_L2_Col_vdil_move
 -- name    : Formalism.L2.Col.vdil_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:44:35.769052+00:00
 -- url     : https://prove2.me/theorems/ccdc4390-0890-5d22-98ed-5bafb068d11b

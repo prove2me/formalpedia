@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_3f.Thm_GlobalTheory_PlaceTensor_splitModelAdj
 -- name    : GlobalTheory.PlaceTensor.splitModelAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:45:41.572984+00:00
 -- url     : https://prove2.me/theorems/f63f8717-5cb1-562b-9f78-93bd87823e3f

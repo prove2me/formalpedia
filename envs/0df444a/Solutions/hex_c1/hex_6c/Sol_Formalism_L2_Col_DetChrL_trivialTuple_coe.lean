@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for Formalism.L2.Col.DetChrL.trivialTuple_coe
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-09T18:41:41.056004+00:00
+-- url     : https://prove2.me/submissions/2be1798d-7920-4c88-929a-91033260e8f3
+
+import Mathlib
+import Definitions.hex_b5.hex_f6.Def_Formalism_LocalToGlobal_Columns_DetChrLeaves
+import Definitions.hex_a3.hex_81.Def_Formalism_LocalToGlobal_Columns_HeckeExHost
+import Definitions.hex_50.hex_f4.Def_Formalism_LocalToGlobal_Columns_ChainInstY
+import Definitions.hex_66.hex_f7.Def_Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_PenultimateKernelDiamondInvariant
+import Definitions.hex_40.hex_51.Def_Formalism_LocalToGlobal_Divisibility_TuplesLemmas
+import Definitions.hex_5d.hex_87.Def_Formalism_LocalToGlobal_Columns_DetChrJoint
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain
+open scoped TensorProduct
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.Col
+open Formalism.L2.Col.DetChrL
+open Formalism.BasicNotions Formalism.L2.DIV Formalism.L2.Ker
+open Classical
+variable {X : Fields} {Pr : Primes X}
+namespace Formalism.L2.Col.DetChrL
+theorem _root_.solution (S : Set ℕ) : ((mu0 X.F X.E X.K S : Tup X.F X.E X.K S) : Chr X.F X.E X.K) = 1 := rfl
+end Formalism.L2.Col.DetChrL

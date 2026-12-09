@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_27.Thm_GlobalTheory_FlagFibre_densF_eq
 -- name    : GlobalTheory.FlagFibre.densF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:13:42.514345+00:00
 -- url     : https://prove2.me/theorems/8727ce5e-ca93-5990-9bec-e26f752aea48

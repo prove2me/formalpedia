@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_92.Def_RH1E6S05_D073_0
 -- name    : RH1E6S05_D073_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T16:08:28.758933+00:00
 -- url     : https://prove2.me/theorems/ca92ba61-95e8-4fdd-881f-a229cc501a75
 -- title:

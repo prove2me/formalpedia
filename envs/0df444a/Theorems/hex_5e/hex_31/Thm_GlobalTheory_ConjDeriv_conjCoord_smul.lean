@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_31.Thm_GlobalTheory_ConjDeriv_conjCoord_smul
 -- name    : GlobalTheory.ConjDeriv.conjCoord_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:29:52.278922+00:00
 -- url     : https://prove2.me/theorems/5e31111f-533d-537f-9d58-c6bc3d318601

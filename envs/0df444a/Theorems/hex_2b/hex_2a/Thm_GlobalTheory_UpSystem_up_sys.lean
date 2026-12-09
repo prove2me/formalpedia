@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_2a.Thm_GlobalTheory_UpSystem_up_sys
 -- name    : GlobalTheory.UpSystem.up_sys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T14:00:12.645352+00:00
 -- url     : https://prove2.me/theorems/2b2aee43-3bb1-56cd-a528-b3b9bb5fdfd7

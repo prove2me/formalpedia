@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_8e.Thm_PositivityTheory_Rg_Rsw_L_LThCoef_lint_fin
 -- name    : PositivityTheory.Rg.Rsw.L.LThCoef.lint_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:21:21.659126+00:00
 -- url     : https://prove2.me/theorems/378e0b14-eca3-52f3-871f-565cbd4f42d0

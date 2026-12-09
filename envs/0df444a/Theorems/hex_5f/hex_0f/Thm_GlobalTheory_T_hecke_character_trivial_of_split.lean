@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0f.Thm_GlobalTheory_T_hecke_character_trivial_of_split
 -- name    : GlobalTheory.T.hecke_character_trivial_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:12:00.651425+00:00
 -- url     : https://prove2.me/theorems/5f0f3919-e62d-5c72-afde-0bb070051ba6

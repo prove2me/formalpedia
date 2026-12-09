@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_db.Thm_PositivityTheory_Rg_Sw_Glob_DerOneBH_tsum_nFF
 -- name    : PositivityTheory.Rg.Sw.Glob.DerOneBH.tsum_nFF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:20:52.058424+00:00
 -- url     : https://prove2.me/theorems/37db66f9-7348-5fc4-acc2-6f2434665c09

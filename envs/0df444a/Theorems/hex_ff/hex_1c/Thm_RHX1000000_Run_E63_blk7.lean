@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_1c.Thm_RHX1000000_Run_E63_blk7
 -- name    : RHX1000000.Run.E63.blk7
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T07:11:26.046413+00:00
 -- url     : https://prove2.me/theorems/ff1cb907-e716-48d7-9550-b8d6c7c98bb7
 -- title:

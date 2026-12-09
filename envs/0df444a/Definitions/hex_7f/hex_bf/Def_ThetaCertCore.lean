@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_bf.Def_ThetaCertCore
 -- name    : ThetaCertCore
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T23:34:41.579984+00:00
 -- url     : https://prove2.me/theorems/7fbf6348-b5e0-4932-9385-9ee0a0679400
 -- title:

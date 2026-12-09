@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_01.Def_RH1E6S17_D024_0
 -- name    : RH1E6S17_D024_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T20:50:22.976278+00:00
 -- url     : https://prove2.me/theorems/4f016b35-1903-4483-9457-9e78fbacc8af
 -- title:

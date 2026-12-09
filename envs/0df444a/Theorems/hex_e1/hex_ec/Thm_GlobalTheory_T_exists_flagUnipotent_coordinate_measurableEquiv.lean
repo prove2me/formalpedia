@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ec.Thm_GlobalTheory_T_exists_flagUnipotent_coordinate_measurableEquiv
 -- name    : GlobalTheory.T.exists_flagUnipotent_coordinate_measurableEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:09:43.382273+00:00
 -- url     : https://prove2.me/theorems/e1ecf68c-6b52-5713-af83-fbec7d8e1ab3

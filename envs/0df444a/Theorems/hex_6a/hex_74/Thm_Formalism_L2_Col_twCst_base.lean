@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_74.Thm_Formalism_L2_Col_twCst_base
 -- name    : Formalism.L2.Col.twCst_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:44:18.598237+00:00
 -- url     : https://prove2.me/theorems/6a746184-8ee5-56fc-a012-a042a33c0d3e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_0f.Def_RHX_RunSplit
 -- name    : RHX_RunSplit
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:47:45.977601+00:00
 -- url     : https://prove2.me/theorems/2c0fe05d-08f0-4f6d-ace4-5d5ff51eea61
 -- title:

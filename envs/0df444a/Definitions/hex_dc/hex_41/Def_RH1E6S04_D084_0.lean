@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_41.Def_RH1E6S04_D084_0
 -- name    : RH1E6S04_D084_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T12:01:04.206228+00:00
 -- url     : https://prove2.me/theorems/dc411063-d484-4673-a2a5-e1a9e8df8178
 -- title:

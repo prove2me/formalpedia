@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_2a.Thm_SensitivityCampaign_exponent_2_0391
 -- name    : SensitivityCampaign.exponent_2_0391
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T10:45:40.054793+00:00
 -- url     : https://prove2.me/theorems/872a88de-6ec2-46b6-a079-9afd4617aa55
 -- title:

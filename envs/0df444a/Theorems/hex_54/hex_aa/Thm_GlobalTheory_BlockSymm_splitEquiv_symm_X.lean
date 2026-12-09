@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_aa.Thm_GlobalTheory_BlockSymm_splitEquiv_symm_X
 -- name    : GlobalTheory.BlockSymm.splitEquiv_symm_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:33:34.199636+00:00
 -- url     : https://prove2.me/theorems/54aa6325-b396-50f1-8e66-15f8febd4d2f

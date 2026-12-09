@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_1d.Thm_small_genus_zero_fail_condition1
 -- name    : small_genus_zero_fail_condition1
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T13:55:30.512879+00:00
 -- url     : https://prove2.me/theorems/5d1d2a38-4b1d-4f4e-a5e1-bd934fc65d88
 -- statement:

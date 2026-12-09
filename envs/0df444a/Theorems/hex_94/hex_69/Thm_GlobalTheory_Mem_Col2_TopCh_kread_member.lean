@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_69.Thm_GlobalTheory_Mem_Col2_TopCh_kread_member
 -- name    : GlobalTheory.Mem.Col2.TopCh.kread_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:40:38.291869+00:00
 -- url     : https://prove2.me/theorems/9469619b-4c76-5ef1-9248-dcab14f02e7c

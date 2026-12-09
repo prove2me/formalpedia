@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_d3.Thm_KernelRamsey_card_split
 -- name    : KernelRamsey.card_split
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:27:09.391197+00:00
 -- url     : https://prove2.me/theorems/62d395cc-86f0-4ac3-a70b-1adc3853c155
 -- title:

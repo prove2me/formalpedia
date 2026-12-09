@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e5.Thm_GlobalTheory_T_exists_first_block_group_embedding
 -- name    : GlobalTheory.T.exists_first_block_group_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:07:36.333176+00:00
 -- url     : https://prove2.me/theorems/15e55217-6302-5fce-be00-e1cadf835cc2

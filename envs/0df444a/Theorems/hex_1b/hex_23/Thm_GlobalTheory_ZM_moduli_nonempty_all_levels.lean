@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_23.Thm_GlobalTheory_ZM_moduli_nonempty_all_levels
 -- name    : GlobalTheory.ZM.moduli_nonempty_all_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:54:31.678865+00:00
 -- url     : https://prove2.me/theorems/1b231f2d-6134-58cd-8c25-8ab9b389dd06

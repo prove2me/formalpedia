@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_80.Thm_GlobalTheory_PeriodChartChange_cot_comp
 -- name    : GlobalTheory.PeriodChartChange.cot_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:30:46.226957+00:00
 -- url     : https://prove2.me/theorems/c0806997-736d-5c08-9ad0-618db38d06d2

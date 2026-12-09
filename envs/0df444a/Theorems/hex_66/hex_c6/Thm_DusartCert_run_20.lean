@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_c6.Thm_DusartCert_run_20
 -- name    : DusartCert.run_20
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:36:01.227974+00:00
 -- url     : https://prove2.me/theorems/66c693a8-4c3b-44d2-9ac1-7435fa3c0661
 -- title:

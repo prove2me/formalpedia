@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_d0.Thm_KernelRamsey_noClique_chain
 -- name    : KernelRamsey.noClique_chain
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T17:57:51.284687+00:00
 -- url     : https://prove2.me/theorems/ced09290-a8f0-4042-a958-1353c346cdd3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_da.Thm_GlobalTheory_CapKilled_finiteDimensional_space
 -- name    : GlobalTheory.CapKilled.finiteDimensional_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:20:06.877623+00:00
 -- url     : https://prove2.me/theorems/e9dad34f-7e55-5e30-8165-e7f7e7af10e2

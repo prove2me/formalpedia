@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_68.Thm_P2M_GlobalTheory_AdelicSplit_isClosed_GinfC__911ad9b67770
 -- name    : P2M_GlobalTheory_AdelicSplit_isClosed_GinfC__911ad9b67770
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:08:13.426563+00:00
 -- url     : https://prove2.me/theorems/0368c7d8-07b3-5f44-a759-725455e21994

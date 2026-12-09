@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_cf.Thm_Formalism_L2_Col_twAn_omPhi_congr
 -- name    : Formalism.L2.Col.twAn_omPhi_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:17:51.419528+00:00
 -- url     : https://prove2.me/theorems/3ecf4847-62a2-5b51-9f50-56eec02a99e4

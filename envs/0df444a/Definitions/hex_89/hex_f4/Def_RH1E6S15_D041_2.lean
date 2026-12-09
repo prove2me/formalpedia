@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_f4.Def_RH1E6S15_D041_2
 -- name    : RH1E6S15_D041_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T10:15:49.394122+00:00
 -- url     : https://prove2.me/theorems/89f48a47-59c1-4574-8c03-2843d039d880
 -- title:

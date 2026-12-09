@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_0e.Thm_RH1E6S04_seg
 -- name    : RH1E6S04.seg
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T14:42:31.511376+00:00
 -- url     : https://prove2.me/theorems/950ec23e-7996-4f76-ab22-d7758c602a19
 -- title:

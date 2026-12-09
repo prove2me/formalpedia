@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ac.Thm_GlobalTheory_T_heightSlab_subset_unipotent_levi_compact
 -- name    : GlobalTheory.T.heightSlab_subset_unipotent_levi_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:37:21.504853+00:00
 -- url     : https://prove2.me/theorems/8eaca6ba-5c8c-5281-b372-0d10a02c587c

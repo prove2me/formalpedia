@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_87.Thm_GlobalTheory_SecGlueInt_val_bor
 -- name    : GlobalTheory.SecGlueInt.val_bor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:42:12.29021+00:00
 -- url     : https://prove2.me/theorems/2187ada5-be7b-50e5-863c-9f3869226827

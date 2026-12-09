@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c1.Thm_GlobalTheory_InvariantSpecialisation_exists_finite_extension_finrank_dvd
 -- name    : GlobalTheory.InvariantSpecialisation.exists_finite_extension_finrank_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:49:05.302284+00:00
 -- url     : https://prove2.me/theorems/b8c1e107-bae1-597c-95e3-0195dd03a5f9

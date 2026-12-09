@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d2.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_cv_fin
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.cv_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:08:08.760584+00:00
 -- url     : https://prove2.me/theorems/6cd20670-781a-5d49-97e7-49e41edaaae5

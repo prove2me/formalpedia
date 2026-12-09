@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e6.Thm_Formalism_MainNotions_ColumnSystems_Pf_monomial_sum_eq_prod_tensor
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.monomial_sum_eq_prod_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:26:45.62403+00:00
 -- url     : https://prove2.me/theorems/47e642c3-ec07-5b50-b633-220fee3239b3

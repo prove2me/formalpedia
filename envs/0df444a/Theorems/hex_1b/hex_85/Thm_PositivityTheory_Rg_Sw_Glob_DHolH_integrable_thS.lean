@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_85.Thm_PositivityTheory_Rg_Sw_Glob_DHolH_integrable_thS
 -- name    : PositivityTheory.Rg.Sw.Glob.DHolH.integrable_thS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:10:15.780477+00:00
 -- url     : https://prove2.me/theorems/1b851478-d3f1-599f-9800-74d3d53d0bde

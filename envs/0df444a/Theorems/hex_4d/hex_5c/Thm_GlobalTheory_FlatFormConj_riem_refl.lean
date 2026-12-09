@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_5c.Thm_GlobalTheory_FlatFormConj_riem_refl
 -- name    : GlobalTheory.FlatFormConj.riem_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:41:14.298794+00:00
 -- url     : https://prove2.me/theorems/4d5c97a3-8791-5930-9bbc-617e8e503d2b

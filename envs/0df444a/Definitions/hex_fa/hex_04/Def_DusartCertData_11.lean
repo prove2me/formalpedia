@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_04.Def_DusartCertData_11
 -- name    : DusartCertData_11
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:33:34.541274+00:00
 -- url     : https://prove2.me/theorems/fa04f3d0-4996-4163-8d58-8fb3197fe6f9
 -- title:

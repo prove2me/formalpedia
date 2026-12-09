@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_41.Thm_GlobalTheory_SplitVacFixRight_line_any
 -- name    : GlobalTheory.SplitVacFixRight.line_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:36:21.60326+00:00
 -- url     : https://prove2.me/theorems/e6413e79-4e8a-5c7a-bddc-656c5d730a6b

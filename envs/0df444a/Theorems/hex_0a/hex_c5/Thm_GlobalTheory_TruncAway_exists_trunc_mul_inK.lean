@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c5.Thm_GlobalTheory_TruncAway_exists_trunc_mul_inK
 -- name    : GlobalTheory.TruncAway.exists_trunc_mul_inK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:29:00.885846+00:00
 -- url     : https://prove2.me/theorems/0ac5cfc3-26c1-5f38-b9e0-5ba9e22f5cd3

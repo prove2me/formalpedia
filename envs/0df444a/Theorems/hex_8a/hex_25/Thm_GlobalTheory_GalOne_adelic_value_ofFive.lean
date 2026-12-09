@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_25.Thm_GlobalTheory_GalOne_adelic_value_ofFive
 -- name    : GlobalTheory.GalOne.adelic_value_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:32:20.647503+00:00
 -- url     : https://prove2.me/theorems/8a25060d-8dd1-5c56-a4e4-60b904d716e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_97.Thm_GlobalTheory_TorRef_exists_frame_of_freeSec
 -- name    : GlobalTheory.TorRef.exists_frame_of_freeSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:15:34.681976+00:00
 -- url     : https://prove2.me/theorems/d9977c9d-0d66-5e5f-ad33-555234915a8b

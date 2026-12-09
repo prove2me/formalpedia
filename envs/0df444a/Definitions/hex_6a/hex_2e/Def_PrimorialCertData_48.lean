@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_2e.Def_PrimorialCertData_48
 -- name    : PrimorialCertData_48
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:19:52.165625+00:00
 -- url     : https://prove2.me/theorems/6a2e4c01-486c-4555-81a0-6faf3aeaa6e7
 -- title:

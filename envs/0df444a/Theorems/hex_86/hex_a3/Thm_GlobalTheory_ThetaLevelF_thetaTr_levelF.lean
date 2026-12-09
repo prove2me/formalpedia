@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a3.Thm_GlobalTheory_ThetaLevelF_thetaTr_levelF
 -- name    : GlobalTheory.ThetaLevelF.thetaTr_levelF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:48:11.348562+00:00
 -- url     : https://prove2.me/theorems/86a340da-ddf7-5f02-bc6d-1de1821f97b4

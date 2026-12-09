@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_32.Def_RH1E5_Data039
 -- name    : RH1E5_Data039
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T21:16:32.335287+00:00
 -- url     : https://prove2.me/theorems/87324a93-0798-41d5-a1bc-7d72ca2bd43f
 -- title:

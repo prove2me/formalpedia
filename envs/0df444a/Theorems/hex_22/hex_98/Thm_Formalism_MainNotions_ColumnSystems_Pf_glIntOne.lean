@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_98.Thm_Formalism_MainNotions_ColumnSystems_Pf_glIntOne
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.glIntOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:05:45.23167+00:00
 -- url     : https://prove2.me/theorems/2298fbb2-8be0-50aa-928f-97e6a03309ff

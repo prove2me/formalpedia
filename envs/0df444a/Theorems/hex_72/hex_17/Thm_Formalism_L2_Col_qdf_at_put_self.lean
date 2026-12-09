@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_17.Thm_Formalism_L2_Col_qdf_at_put_self
 -- name    : Formalism.L2.Col.qdf_at_put_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:05:38.718319+00:00
 -- url     : https://prove2.me/theorems/72175406-e5a6-5450-a147-92c2889e6596

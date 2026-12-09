@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_93.Def_RH1E6S14_D008_0
 -- name    : RH1E6S14_D008_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T02:52:12.458904+00:00
 -- url     : https://prove2.me/theorems/7c93d91e-22ed-490f-a576-6fddb9029ba4
 -- title:

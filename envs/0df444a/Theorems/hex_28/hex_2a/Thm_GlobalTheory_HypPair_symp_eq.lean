@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2a.Thm_GlobalTheory_HypPair_symp_eq
 -- name    : GlobalTheory.HypPair.symp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:08:48.579885+00:00
 -- url     : https://prove2.me/theorems/282ac689-8b30-5057-bc9b-6a8947dafeaf

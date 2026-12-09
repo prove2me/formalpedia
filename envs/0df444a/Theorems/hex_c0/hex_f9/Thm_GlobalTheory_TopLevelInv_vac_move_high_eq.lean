@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f9.Thm_GlobalTheory_TopLevelInv_vac_move_high_eq
 -- name    : GlobalTheory.TopLevelInv.vac_move_high_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:15:20.73658+00:00
 -- url     : https://prove2.me/theorems/c0f9e66f-44e2-54b0-80c8-50931f8583f2

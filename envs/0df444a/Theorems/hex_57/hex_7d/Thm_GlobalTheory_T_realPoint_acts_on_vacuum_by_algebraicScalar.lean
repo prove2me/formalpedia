@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7d.Thm_GlobalTheory_T_realPoint_acts_on_vacuum_by_algebraicScalar
 -- name    : GlobalTheory.T.realPoint_acts_on_vacuum_by_algebraicScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:48:15.668753+00:00
 -- url     : https://prove2.me/theorems/577d484a-725c-547f-8d93-c9152ca79dc6

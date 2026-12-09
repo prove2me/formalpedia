@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_fa.Thm_GlobalTheory_CovTop_Hypotheses2_p18
 -- name    : GlobalTheory.CovTop.Hypotheses2.p18
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:10:57.320426+00:00
 -- url     : https://prove2.me/theorems/b8fa884f-d275-54fa-97a4-2f7a56b0b1c2

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_49.Def_RH1E6S12_D043_0
 -- name    : RH1E6S12_D043_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T09:27:09.107239+00:00
 -- url     : https://prove2.me/theorems/1a490625-05c3-405c-a631-693893eeb251
 -- title:

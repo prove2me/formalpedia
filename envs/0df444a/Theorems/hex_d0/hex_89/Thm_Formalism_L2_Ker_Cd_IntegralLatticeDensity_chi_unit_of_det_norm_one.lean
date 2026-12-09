@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_89.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_chi_unit_of_det_norm_one
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.chi_unit_of_det_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:28:11.290489+00:00
 -- url     : https://prove2.me/theorems/d0890a42-76dd-55eb-b363-7177ea6a5466

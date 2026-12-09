@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e9.Thm_GlobalTheory_CovTop_Hypotheses2_toClassicalTheoremsOf
 -- name    : GlobalTheory.CovTop.Hypotheses2.toClassicalTheoremsOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:12:08.615286+00:00
 -- url     : https://prove2.me/theorems/d5e92878-7c9d-5934-8f15-435b331f69fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_2f.Thm_GlobalTheory_SplitTransportPair_one_mem_UAt
 -- name    : GlobalTheory.SplitTransportPair.one_mem_UAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:12:45.336565+00:00
 -- url     : https://prove2.me/theorems/1b2fc65c-e6b5-5fdd-86e4-f08db425636c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1e.Thm_GlobalTheory_ShFam_OrbitLimit_exists_tendsto_norm_lt
 -- name    : GlobalTheory.ShFam.OrbitLimit.exists_tendsto_norm_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:23:47.614241+00:00
 -- url     : https://prove2.me/theorems/9c1e1702-13ed-59a2-b152-43dbabf70e96

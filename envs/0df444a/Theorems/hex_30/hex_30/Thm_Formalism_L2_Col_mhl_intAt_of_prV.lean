@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_30.Thm_Formalism_L2_Col_mhl_intAt_of_prV
 -- name    : Formalism.L2.Col.mhl_intAt_of_prV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:04:45.919017+00:00
 -- url     : https://prove2.me/theorems/303057c9-12f6-5a9c-8988-ecd33720c803

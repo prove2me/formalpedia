@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_4b.Def_RH1E6S10_D027_1
 -- name    : RH1E6S10_D027_1
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T22:29:43.623058+00:00
 -- url     : https://prove2.me/theorems/bd4b6bbc-cffc-4534-9002-a1a67e92e1e7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_c8.Thm_RH1E6S05_seg
 -- name    : RH1E6S05.seg
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T17:10:53.61218+00:00
 -- url     : https://prove2.me/theorems/e0c87f85-a012-4dc3-8a97-2f5910673d44
 -- title:

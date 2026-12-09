@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_f7.Def_PrimorialCertData_5
 -- name    : PrimorialCertData_5
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:18:28.686934+00:00
 -- url     : https://prove2.me/theorems/f0f7c60e-2c20-493c-9011-7d45a43e2367
 -- title:

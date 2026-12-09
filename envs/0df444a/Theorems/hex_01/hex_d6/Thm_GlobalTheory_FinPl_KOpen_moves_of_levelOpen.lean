@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d6.Thm_GlobalTheory_FinPl_KOpen_moves_of_levelOpen
 -- name    : GlobalTheory.FinPl.KOpen.moves_of_levelOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:54:17.636301+00:00
 -- url     : https://prove2.me/theorems/01d6bd7f-70d9-5522-a962-060ff623be7d

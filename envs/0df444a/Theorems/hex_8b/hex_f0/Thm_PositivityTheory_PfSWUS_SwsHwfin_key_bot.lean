@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f0.Thm_PositivityTheory_PfSWUS_SwsHwfin_key_bot
 -- name    : PositivityTheory.PfSWUS.SwsHwfin.key_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:47:53.970986+00:00
 -- url     : https://prove2.me/theorems/8bf03497-f72e-5c33-9c2c-0b04095a9991

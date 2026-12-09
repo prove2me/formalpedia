@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_7f.Def_RH1E6S14_D030_0
 -- name    : RH1E6S14_D030_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T04:11:42.723799+00:00
 -- url     : https://prove2.me/theorems/de7f83c2-6a83-44c3-a65c-6029e1768bb0
 -- title:

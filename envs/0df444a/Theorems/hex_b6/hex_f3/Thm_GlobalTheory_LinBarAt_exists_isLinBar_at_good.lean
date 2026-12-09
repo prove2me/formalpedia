@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f3.Thm_GlobalTheory_LinBarAt_exists_isLinBar_at_good
 -- name    : GlobalTheory.LinBarAt.exists_isLinBar_at_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:11:54.079284+00:00
 -- url     : https://prove2.me/theorems/b6f37091-861d-5a3b-8eca-2225ef31df07

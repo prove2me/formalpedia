@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_b8.Def_PrimorialCertData_68
 -- name    : PrimorialCertData_68
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-17T22:20:33.953496+00:00
 -- url     : https://prove2.me/theorems/80b84aa3-162a-45d2-8784-90517470dfe1
 -- title:

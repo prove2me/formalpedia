@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b6.Thm_GlobalTheory_SeeConjChar_conjCharacter_eq_prod_symmetricEdge_characters
 -- name    : GlobalTheory.SeeConjChar.conjCharacter_eq_prod_symmetricEdge_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:52:00.05949+00:00
 -- url     : https://prove2.me/theorems/47b6a111-38d5-5dcc-a065-64ac7a8631bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9a.Thm_GlobalTheory_TorsConst_ovH_id
 -- name    : GlobalTheory.TorsConst.ovH_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:40:18.906123+00:00
 -- url     : https://prove2.me/theorems/f69a47ae-30c3-5bc1-8d10-4fba75ea07c6

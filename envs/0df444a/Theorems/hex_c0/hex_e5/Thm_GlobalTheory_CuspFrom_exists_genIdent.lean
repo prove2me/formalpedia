@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e5.Thm_GlobalTheory_CuspFrom_exists_genIdent
 -- name    : GlobalTheory.CuspFrom.exists_genIdent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:09:00.242055+00:00
 -- url     : https://prove2.me/theorems/c0e51444-f0cc-564d-8917-dd3803d0eb61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_2a.Thm_GlobalTheory_Fam_FamInhab_even_idx
 -- name    : GlobalTheory.Fam.FamInhab.even_idx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:33:12.349965+00:00
 -- url     : https://prove2.me/theorems/ae2a1f75-f8f7-54a9-bda2-94773416d26f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_51.Thm_KernelRamsey_bound_r44
 -- name    : KernelRamsey.bound_r44
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:43:05.241869+00:00
 -- url     : https://prove2.me/theorems/8b51a05a-dfb1-457c-a064-cd4376c51df2
 -- title:

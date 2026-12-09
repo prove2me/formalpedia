@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_1a.Thm_DynApproxIdx_Main_RangeTree_RAM_report_bounded_trace
 -- name    : DynApproxIdx.Main.RangeTree.RAM.report_bounded_trace
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T15:47:23.233291+00:00
 -- url     : https://prove2.me/theorems/3f1ab2dc-18a5-5ec6-a29a-b6398c36c322

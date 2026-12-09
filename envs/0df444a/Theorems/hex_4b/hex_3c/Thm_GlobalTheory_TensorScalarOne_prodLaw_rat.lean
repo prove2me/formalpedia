@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_3c.Thm_GlobalTheory_TensorScalarOne_prodLaw_rat
 -- name    : GlobalTheory.TensorScalarOne.prodLaw_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:43:54.637073+00:00
 -- url     : https://prove2.me/theorems/4b3ce2f7-82c8-5bf8-a3b8-699068f118f3

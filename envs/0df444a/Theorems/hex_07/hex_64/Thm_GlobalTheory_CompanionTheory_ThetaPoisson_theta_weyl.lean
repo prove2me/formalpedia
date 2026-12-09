@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_64.Thm_GlobalTheory_CompanionTheory_ThetaPoisson_theta_weyl
 -- name    : GlobalTheory.CompanionTheory.ThetaPoisson.theta_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:09:22.914049+00:00
 -- url     : https://prove2.me/theorems/0764bc03-8436-5954-af52-f67466535c6f

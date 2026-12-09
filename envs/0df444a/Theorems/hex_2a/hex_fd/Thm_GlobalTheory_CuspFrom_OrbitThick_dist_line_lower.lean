@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_fd.Thm_GlobalTheory_CuspFrom_OrbitThick_dist_line_lower
 -- name    : GlobalTheory.CuspFrom.OrbitThick.dist_line_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:38:48.60978+00:00
 -- url     : https://prove2.me/theorems/2afd5e2e-0491-5779-a169-88691e4a99a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_4a.Thm_GlobalTheory_ShFam_OrbitLimit_posDef_iff
 -- name    : GlobalTheory.ShFam.OrbitLimit.posDef_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:19:29.796484+00:00
 -- url     : https://prove2.me/theorems/a24ada98-6c04-5458-b46d-a7e375e1b03c

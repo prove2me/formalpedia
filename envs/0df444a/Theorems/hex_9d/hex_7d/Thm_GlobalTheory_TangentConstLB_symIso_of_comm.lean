@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_7d.Thm_GlobalTheory_TangentConstLB_symIso_of_comm
 -- name    : GlobalTheory.TangentConstLB.symIso_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:46:12.654767+00:00
 -- url     : https://prove2.me/theorems/9d7d3d85-9fbf-5ad0-8f15-0c59f67289db

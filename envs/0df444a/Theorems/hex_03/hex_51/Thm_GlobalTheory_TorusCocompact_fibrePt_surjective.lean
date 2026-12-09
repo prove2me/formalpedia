@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_51.Thm_GlobalTheory_TorusCocompact_fibrePt_surjective
 -- name    : GlobalTheory.TorusCocompact.fibrePt_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:44:46.884476+00:00
 -- url     : https://prove2.me/theorems/035170bc-7bda-5510-b61d-99687cbadb0c

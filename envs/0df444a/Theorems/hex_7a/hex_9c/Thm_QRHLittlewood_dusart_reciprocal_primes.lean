@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_9c.Thm_QRHLittlewood_dusart_reciprocal_primes
 -- name    : QRHLittlewood.dusart_reciprocal_primes
 -- status  : Open
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:35:07.641621+00:00
 -- url     : https://prove2.me/theorems/7a9cd00f-d5f7-4cea-b215-e0977a43a746
 -- title:

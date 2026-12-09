@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b8.Thm_Formalism_L2_KerInert_WeierstrassScaling_flog_scale
 -- name    : Formalism.L2.KerInert.WeierstrassScaling.flog_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:45:09.114956+00:00
 -- url     : https://prove2.me/theorems/8ab8f9ed-a793-59a5-ac9c-ac047ed08f04

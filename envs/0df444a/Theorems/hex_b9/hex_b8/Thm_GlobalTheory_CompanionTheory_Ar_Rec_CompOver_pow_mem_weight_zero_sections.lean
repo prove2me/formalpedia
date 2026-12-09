@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b8.Thm_GlobalTheory_CompanionTheory_Ar_Rec_CompOver_pow_mem_weight_zero_sections
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.CompOver.pow_mem_weight_zero_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:35:07.66148+00:00
 -- url     : https://prove2.me/theorems/b9b8094d-e183-5d1d-ad83-d06984a53d92

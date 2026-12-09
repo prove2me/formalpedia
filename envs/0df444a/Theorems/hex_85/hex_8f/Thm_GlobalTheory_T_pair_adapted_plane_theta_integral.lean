@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_8f.Thm_GlobalTheory_T_pair_adapted_plane_theta_integral
 -- name    : GlobalTheory.T.pair_adapted_plane_theta_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:13:54.112227+00:00
 -- url     : https://prove2.me/theorems/858fb35b-fc5c-54ea-bc1d-468e3fa87699

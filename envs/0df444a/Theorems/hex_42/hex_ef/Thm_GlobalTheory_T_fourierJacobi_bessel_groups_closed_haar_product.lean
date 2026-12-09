@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ef.Thm_GlobalTheory_T_fourierJacobi_bessel_groups_closed_haar_product
 -- name    : GlobalTheory.T.fourierJacobi_bessel_groups_closed_haar_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:45:50.249222+00:00
 -- url     : https://prove2.me/theorems/42eff068-f425-5f63-8f59-3d52ea4464fc

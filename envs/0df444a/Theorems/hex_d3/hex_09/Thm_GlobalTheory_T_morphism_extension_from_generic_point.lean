@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_09.Thm_GlobalTheory_T_morphism_extension_from_generic_point
 -- name    : GlobalTheory.T.morphism_extension_from_generic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:52:29.462008+00:00
 -- url     : https://prove2.me/theorems/d3095508-b462-5074-90ec-84c253bbd5f1

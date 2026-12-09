@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_da.Thm_GlobalTheory_XCharBF_adelicTraceChar_differentGen_conj_idealCompletion
 -- name    : GlobalTheory.XCharBF.adelicTraceChar_differentGen_conj_idealCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:18:00.04137+00:00
 -- url     : https://prove2.me/theorems/e4daf002-9565-5c5d-a3ce-c6634e986247

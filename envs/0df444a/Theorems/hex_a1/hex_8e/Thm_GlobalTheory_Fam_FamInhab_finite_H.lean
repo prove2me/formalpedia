@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8e.Thm_GlobalTheory_Fam_FamInhab_finite_H
 -- name    : GlobalTheory.Fam.FamInhab.finite_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:33:40.17305+00:00
 -- url     : https://prove2.me/theorems/a18e14d4-e576-5c6d-83f6-8ce3ffc3d5a5

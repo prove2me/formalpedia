@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_2b.Def_KernelRamsey_Ram
 -- name    : KernelRamsey_Ram
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T16:26:35.744807+00:00
 -- url     : https://prove2.me/theorems/782bba4f-0cff-4837-b3e4-ea61f38a1203
 -- title:

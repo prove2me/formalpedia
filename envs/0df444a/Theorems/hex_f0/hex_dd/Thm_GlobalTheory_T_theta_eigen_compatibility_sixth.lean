@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_dd.Thm_GlobalTheory_T_theta_eigen_compatibility_sixth
 -- name    : GlobalTheory.T.theta_eigen_compatibility_sixth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:46:40.662182+00:00
 -- url     : https://prove2.me/theorems/f0dd9370-b9aa-52b6-b15a-5d39fc40f7c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d2.Thm_GlobalTheory_T_central_eigen_exponential
 -- name    : GlobalTheory.T.central_eigen_exponential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:05:45.308925+00:00
 -- url     : https://prove2.me/theorems/87d22e16-5bef-5a0c-ab62-7e30971f1b2d

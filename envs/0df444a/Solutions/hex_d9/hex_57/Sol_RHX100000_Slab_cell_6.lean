@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for RHX100000.Slab.cell_6
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T22:55:43.016076+00:00
 -- url     : https://prove2.me/submissions/d5be4ebe-b140-49c8-8f11-9c10baf48f5a
 

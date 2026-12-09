@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_31.Thm_GlobalTheory_Mean4O_ReadsProj_halfWeight_comb
 -- name    : GlobalTheory.Mean4O.ReadsProj.halfWeight_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:20:23.25079+00:00
 -- url     : https://prove2.me/theorems/e4311b1e-6988-5054-a723-30c02612d315

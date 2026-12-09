@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_bb.Thm_RH1E6S11_part_081_2
 -- name    : RH1E6S11.part_081_2
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T06:53:32.914734+00:00
 -- url     : https://prove2.me/theorems/34bb1900-cd26-40a5-83e0-cd31979416bb
 -- title:

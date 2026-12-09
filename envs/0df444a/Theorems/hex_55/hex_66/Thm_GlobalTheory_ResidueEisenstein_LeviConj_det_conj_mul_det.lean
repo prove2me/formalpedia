@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_66.Thm_GlobalTheory_ResidueEisenstein_LeviConj_det_conj_mul_det
 -- name    : GlobalTheory.ResidueEisenstein.LeviConj.det_conj_mul_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:37:09.945006+00:00
 -- url     : https://prove2.me/theorems/5566b7d3-80c6-5727-9ad5-9a3e22b07524

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_fc.Thm_GlobalTheory_UnipKill_exists_mem_sum_transv_killed
 -- name    : GlobalTheory.UnipKill.exists_mem_sum_transv_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:49:10.302483+00:00
 -- url     : https://prove2.me/theorems/a6fcdf75-3b24-5faa-8323-12bf4a39633d

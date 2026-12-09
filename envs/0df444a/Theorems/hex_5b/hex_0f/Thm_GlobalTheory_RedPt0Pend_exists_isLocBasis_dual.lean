@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_0f.Thm_GlobalTheory_RedPt0Pend_exists_isLocBasis_dual
 -- name    : GlobalTheory.RedPt0Pend.exists_isLocBasis_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:41:17.411612+00:00
 -- url     : https://prove2.me/theorems/5b0f2e31-f917-5dd7-805f-42a74e63e42e

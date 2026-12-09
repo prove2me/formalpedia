@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_27.Thm_GlobalTheory_T_torus_mixedCoordinate_sum_le_sobolev_seminorm
 -- name    : GlobalTheory.T.torus_mixedCoordinate_sum_le_sobolev_seminorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:38:33.600805+00:00
 -- url     : https://prove2.me/theorems/d02757a1-5df5-5122-b431-1f757d58ccfa

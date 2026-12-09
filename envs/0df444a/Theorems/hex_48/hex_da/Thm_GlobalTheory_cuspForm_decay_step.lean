@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_da.Thm_GlobalTheory_cuspForm_decay_step
 -- name    : GlobalTheory.cuspForm_decay_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:47:51.763321+00:00
 -- url     : https://prove2.me/theorems/48dabde4-ee07-5b10-8660-148488fa1513

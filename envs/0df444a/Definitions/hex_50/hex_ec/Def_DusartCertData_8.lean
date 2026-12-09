@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_ec.Def_DusartCertData_8
 -- name    : DusartCertData_8
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:34:21.968871+00:00
 -- url     : https://prove2.me/theorems/50ec8d76-4960-4135-8a75-972c480d02d5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_4b.Thm_GlobalTheory_GoodMetric_RepBundle_CS_star
 -- name    : GlobalTheory.GoodMetric.RepBundle.CS.star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:32:48.22922+00:00
 -- url     : https://prove2.me/theorems/6c4be25b-7e14-5a54-8c78-d81f0dae18db

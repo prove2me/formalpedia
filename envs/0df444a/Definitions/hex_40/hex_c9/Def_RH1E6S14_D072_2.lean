@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_c9.Def_RH1E6S14_D072_2
 -- name    : RH1E6S14_D072_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T06:32:04.153089+00:00
 -- url     : https://prove2.me/theorems/40c93a5c-bb8e-48d1-9ed4-1534d8b25d18
 -- title:

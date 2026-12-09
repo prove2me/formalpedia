@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_82.Thm_PositivityTheory_Xgy_PetTie_prd_eq_of
 -- name    : PositivityTheory.Xgy.PetTie.prd_eq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:47:23.601895+00:00
 -- url     : https://prove2.me/theorems/b2826e70-294b-565f-8856-658e00318f48

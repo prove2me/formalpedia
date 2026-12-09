@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ea.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_definite_class_decomposition
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.definite_class_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:05:38.749336+00:00
 -- url     : https://prove2.me/theorems/baea57ad-8e33-5199-8eba-7847d608e493

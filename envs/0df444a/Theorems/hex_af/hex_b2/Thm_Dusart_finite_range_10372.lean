@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_b2.Thm_Dusart_finite_range_10372
 -- name    : Dusart.finite_range_10372
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T20:35:07.824973+00:00
 -- url     : https://prove2.me/theorems/afb22cde-adb1-4307-9ed9-db8634f3b1ef
 -- title:

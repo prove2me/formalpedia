@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_82.Thm_GlobalTheory_Published_SiegelSectionIwasawa_isIwasawa_of_good
 -- name    : GlobalTheory.Published.SiegelSectionIwasawa.isIwasawa_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:43:25.662076+00:00
 -- url     : https://prove2.me/theorems/f682ac00-a2ff-5dc5-a2fe-0720af808b05

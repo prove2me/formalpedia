@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_cc.Thm_GlobalTheory_ConjPeriodChart_differentiableAt_conj_comp_pt
 -- name    : GlobalTheory.ConjPeriodChart.differentiableAt_conj_comp_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:30:02.746616+00:00
 -- url     : https://prove2.me/theorems/75cc36b8-3421-55e1-a08a-9ec1d27638c0

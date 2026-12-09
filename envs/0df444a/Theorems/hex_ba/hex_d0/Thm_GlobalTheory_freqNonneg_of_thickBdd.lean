@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d0.Thm_GlobalTheory_freqNonneg_of_thickBdd
 -- name    : GlobalTheory.freqNonneg_of_thickBdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:46:52.789722+00:00
 -- url     : https://prove2.me/theorems/bad0e375-a0ec-588c-9869-73c29c25af9a

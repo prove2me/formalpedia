@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_eb.Thm_GlobalTheory_ShortModelTheta_shortIso_holds
 -- name    : GlobalTheory.ShortModelTheta.shortIso_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:40:45.975162+00:00
 -- url     : https://prove2.me/theorems/24ebe90e-9556-5bf5-ba59-d08c70d1885f

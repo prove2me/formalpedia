@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_fb.Thm_Formalism_L2_Ker_xiEquivC_of
 -- name    : Formalism.L2.Ker.xiEquivC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:25:42.199012+00:00
 -- url     : https://prove2.me/theorems/3bfb281e-d5c0-57a1-a9e1-bdce59568d7a

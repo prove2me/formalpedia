@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_1b.Thm_GlobalTheory_BigDat_isGauss
 -- name    : GlobalTheory.BigDat.isGauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:46:11.040094+00:00
 -- url     : https://prove2.me/theorems/cf1b9075-7dcc-5026-b145-0851013d716e

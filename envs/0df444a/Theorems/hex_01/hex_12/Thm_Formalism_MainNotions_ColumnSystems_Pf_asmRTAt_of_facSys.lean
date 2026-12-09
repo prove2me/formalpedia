@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_12.Thm_Formalism_MainNotions_ColumnSystems_Pf_asmRTAt_of_facSys
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.asmRTAt_of_facSys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:44:23.631868+00:00
 -- url     : https://prove2.me/theorems/01124067-51cc-5394-9460-60fbac7481d1

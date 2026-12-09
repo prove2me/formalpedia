@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_8a.Thm_GlobalTheory_TruncKer_PlaceAdd_H0_mul_mul_add_eq_add
 -- name    : GlobalTheory.TruncKer.PlaceAdd.H0_mul_mul_add_eq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:11:32.632012+00:00
 -- url     : https://prove2.me/theorems/6d8a875e-830a-5633-9e72-2041a8a7fa2d

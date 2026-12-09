@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_53.Thm_GlobalTheory_FreeBlockTwist_vecFree_base_translate
 -- name    : GlobalTheory.FreeBlockTwist.vecFree_base_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:48:16.844834+00:00
 -- url     : https://prove2.me/theorems/9d536cec-93f0-5e76-a9f0-e524dae3b546

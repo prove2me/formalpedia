@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_23.Thm_Formalism_MainNotions_TestSideWords_memAt_of_wordConditionAt
 -- name    : Formalism.MainNotions.TestSideWords.memAt_of_wordConditionAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:27:18.695347+00:00
 -- url     : https://prove2.me/theorems/c5238f82-3f65-5df0-8134-575c17f4df18

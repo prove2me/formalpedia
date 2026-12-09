@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8a.Thm_GlobalTheory_ShFam_CarriesAt_exists_cast
 -- name    : GlobalTheory.ShFam.CarriesAt.exists_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:11:37.885518+00:00
 -- url     : https://prove2.me/theorems/018abfb0-788a-50e3-82a7-05c5c01bdaca

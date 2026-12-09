@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for QRHLittlewood.littlewood_two_sided_explicit
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T17:36:35.315136+00:00
 -- url     : https://prove2.me/submissions/4b7cb201-c9f8-42bf-8118-e0adcb32b24b
 

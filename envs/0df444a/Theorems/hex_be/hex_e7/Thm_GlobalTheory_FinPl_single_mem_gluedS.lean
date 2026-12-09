@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e7.Thm_GlobalTheory_FinPl_single_mem_gluedS
 -- name    : GlobalTheory.FinPl.single_mem_gluedS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:36:56.409329+00:00
 -- url     : https://prove2.me/theorems/bee7c729-241d-5079-bddc-afdef016ccd6

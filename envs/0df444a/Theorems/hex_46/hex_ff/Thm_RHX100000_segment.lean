@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_ff.Thm_RHX100000_segment
 -- name    : RHX100000.segment
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-18T22:53:09.653109+00:00
 -- url     : https://prove2.me/theorems/46ff5bb5-89bc-4b2f-a3aa-0aa948b052cf
 -- title:

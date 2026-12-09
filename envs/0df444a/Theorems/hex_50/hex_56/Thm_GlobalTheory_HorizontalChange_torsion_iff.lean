@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_56.Thm_GlobalTheory_HorizontalChange_torsion_iff
 -- name    : GlobalTheory.HorizontalChange.torsion_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:41:22.230646+00:00
 -- url     : https://prove2.me/theorems/505649ed-25c9-572c-a676-9b0da80bc081

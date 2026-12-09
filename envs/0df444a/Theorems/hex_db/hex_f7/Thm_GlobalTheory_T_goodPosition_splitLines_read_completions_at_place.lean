@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f7.Thm_GlobalTheory_T_goodPosition_splitLines_read_completions_at_place
 -- name    : GlobalTheory.T.goodPosition_splitLines_read_completions_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:26:29.057286+00:00
 -- url     : https://prove2.me/theorems/dbf71e89-3c9c-5c17-8c9b-cda108a84a94

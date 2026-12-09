@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_6b.Thm_GlobalTheory_T_range_adjoint_thetaLift_le_blockEigenspaceSpan
 -- name    : GlobalTheory.T.range_adjoint_thetaLift_le_blockEigenspaceSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:20:32.706287+00:00
 -- url     : https://prove2.me/theorems/e66b2ac5-1d2d-584a-9750-39d7d32ffac0

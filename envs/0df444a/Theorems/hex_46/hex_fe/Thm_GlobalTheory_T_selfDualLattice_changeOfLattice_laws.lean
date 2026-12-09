@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_fe.Thm_GlobalTheory_T_selfDualLattice_changeOfLattice_laws
 -- name    : GlobalTheory.T.selfDualLattice_changeOfLattice_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:46:07.019749+00:00
 -- url     : https://prove2.me/theorems/46fe7a3a-f3a2-5e11-91a0-ecb958b05683

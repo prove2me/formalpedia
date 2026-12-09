@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_4f.Def_RH1E6S16_D060_3
 -- name    : RH1E6S16_D060_3
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T17:44:19.522384+00:00
 -- url     : https://prove2.me/theorems/8a4fb42a-c73d-4cda-822f-cb953d10608e
 -- title:

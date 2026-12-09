@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_19.Thm_RHX_stoBeq_eq
 -- name    : RHX.stoBeq_eq
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T00:47:09.30439+00:00
 -- url     : https://prove2.me/theorems/4e19bd1e-51e6-401f-b28f-cea87afe7772
 -- title:

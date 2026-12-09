@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_3c.Thm_GlobalTheory_ConstDeform_act_const
 -- name    : GlobalTheory.ConstDeform.act_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:09:19.509245+00:00
 -- url     : https://prove2.me/theorems/a83cf8c6-7925-5b16-9f9c-556a8c60464c

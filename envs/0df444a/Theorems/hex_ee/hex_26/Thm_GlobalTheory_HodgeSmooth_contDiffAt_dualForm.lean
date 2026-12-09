@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_26.Thm_GlobalTheory_HodgeSmooth_contDiffAt_dualForm
 -- name    : GlobalTheory.HodgeSmooth.contDiffAt_dualForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:38:16.769142+00:00
 -- url     : https://prove2.me/theorems/ee261b87-a778-5068-9a2f-b9af7696f8a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b0.Thm_GlobalTheory_TangentConstLB_lbIso_tangent_const
 -- name    : GlobalTheory.TangentConstLB.lbIso_tangent_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:11:21.424101+00:00
 -- url     : https://prove2.me/theorems/a4b03d3f-33bb-516e-8424-7382bea7db60

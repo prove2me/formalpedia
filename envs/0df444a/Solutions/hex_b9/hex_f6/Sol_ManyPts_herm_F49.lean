@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for ManyPts.herm_F49
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-12-06T02:47:48.968635+00:00
 -- url     : https://prove2.me/submissions/abb0b098-da66-4705-8f08-42e7f17bda74
 

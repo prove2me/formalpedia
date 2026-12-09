@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ee.Thm_GlobalTheory_GenBasis_sval_comb
 -- name    : GlobalTheory.GenBasis.sval_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:22:21.008594+00:00
 -- url     : https://prove2.me/theorems/eeee718e-4dcf-529b-b304-66ed86f0630b

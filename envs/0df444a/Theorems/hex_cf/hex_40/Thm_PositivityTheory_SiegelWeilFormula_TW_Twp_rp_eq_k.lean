@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_40.Thm_PositivityTheory_SiegelWeilFormula_TW_Twp_rp_eq_k
 -- name    : PositivityTheory.SiegelWeilFormula.TW.Twp.rp_eq_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:50:34.718268+00:00
 -- url     : https://prove2.me/theorems/cf4050a1-7fb0-5a7f-b44a-68dd041e8b25

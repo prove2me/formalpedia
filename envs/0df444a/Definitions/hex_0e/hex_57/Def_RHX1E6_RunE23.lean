@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_57.Def_RHX1E6_RunE23
 -- name    : RHX1E6_RunE23
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T02:54:41.321689+00:00
 -- url     : https://prove2.me/theorems/0e5702d4-3183-45c5-9407-96d7cc8065f3
 -- title:

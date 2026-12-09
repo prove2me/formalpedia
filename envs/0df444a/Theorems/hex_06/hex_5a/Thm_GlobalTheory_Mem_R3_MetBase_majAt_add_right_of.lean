@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5a.Thm_GlobalTheory_Mem_R3_MetBase_majAt_add_right_of
 -- name    : GlobalTheory.Mem.R3.MetBase.majAt_add_right_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:43:41.61065+00:00
 -- url     : https://prove2.me/theorems/065a9d4c-6f2d-514e-8bae-bdd936c020ee

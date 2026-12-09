@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d2.Thm_GlobalTheory_CompanionTheory_MPDict_PowRep_h_powLine
 -- name    : GlobalTheory.CompanionTheory.MPDict.PowRep.h_powLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:11:13.93066+00:00
 -- url     : https://prove2.me/theorems/4cd20e8f-e66e-50e7-9a6c-e7fc2207570e

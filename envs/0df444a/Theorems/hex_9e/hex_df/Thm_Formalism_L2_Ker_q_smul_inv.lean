@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_df.Thm_Formalism_L2_Ker_q_smul_inv
 -- name    : Formalism.L2.Ker.q_smul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:07:42.458106+00:00
 -- url     : https://prove2.me/theorems/9edfc149-6b9f-5866-8e73-b7d44f4161b2

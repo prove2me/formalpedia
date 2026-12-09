@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_4b.Def_RH1E6S16_D015_0
 -- name    : RH1E6S16_D015_0
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-23T14:47:38.153382+00:00
 -- url     : https://prove2.me/theorems/094b9aa4-71aa-4751-b92d-6a7b7d9da76e
 -- title:

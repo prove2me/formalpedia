@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e6.Thm_GlobalTheory_CompanionTheory_ThTw_quad_shift_pr
 -- name    : GlobalTheory.CompanionTheory.ThTw.quad_shift_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:06:02.758971+00:00
 -- url     : https://prove2.me/theorems/22e6fed9-d221-5661-a9af-3ee92f8ece37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_92.Thm_GlobalTheory_CuspDescent_card_short_le
 -- name    : GlobalTheory.CuspDescent.card_short_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:19:40.448345+00:00
 -- url     : https://prove2.me/theorems/799236e4-2959-5190-94e9-7c8e28600640

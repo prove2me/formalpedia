@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KernelRamsey.bound_r66_g1
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T17:59:29.12174+00:00
 -- url     : https://prove2.me/submissions/3f28ab63-25ff-4a05-9a58-ccec6b5b3811
 

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_36.Thm_RH1E6S03_seg
 -- name    : RH1E6S03.seg
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-20T14:42:26.466606+00:00
 -- url     : https://prove2.me/theorems/9936f18a-2be9-4ead-b258-3240da69caf7
 -- title:

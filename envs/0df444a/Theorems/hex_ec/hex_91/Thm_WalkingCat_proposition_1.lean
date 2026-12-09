@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_91.Thm_WalkingCat_proposition_1
 -- name    : WalkingCat.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T10:09:13.091681+00:00
 -- url     : https://prove2.me/theorems/ec91dfde-90d3-5def-a3cf-be25878a6736

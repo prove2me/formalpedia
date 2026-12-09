@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_48.Thm_GlobalTheory_GoodMetric_RepBundle_ev_map_of
 -- name    : GlobalTheory.GoodMetric.RepBundle.ev_map_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:35:11.920994+00:00
 -- url     : https://prove2.me/theorems/74488c16-aafd-5b07-87ef-42bfadade28e

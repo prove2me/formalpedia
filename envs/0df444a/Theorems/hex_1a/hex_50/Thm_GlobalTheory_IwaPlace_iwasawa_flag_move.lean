@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_50.Thm_GlobalTheory_IwaPlace_iwasawa_flag_move
 -- name    : GlobalTheory.IwaPlace.iwasawa_flag_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:19:07.369032+00:00
 -- url     : https://prove2.me/theorems/1a50fb74-97ef-536e-b74d-0ce3bcf81265

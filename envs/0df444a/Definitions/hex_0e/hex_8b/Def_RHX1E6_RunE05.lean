@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_8b.Def_RHX1E6_RunE05
 -- name    : RHX1E6_RunE05
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-24T01:10:37.024501+00:00
 -- url     : https://prove2.me/theorems/0e8b3dd6-92bb-46d4-af3d-9fa7d0465311
 -- title:

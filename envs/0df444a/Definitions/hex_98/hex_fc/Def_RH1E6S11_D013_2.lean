@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_fc.Def_RH1E6S11_D013_2
 -- name    : RH1E6S11_D013_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-22T03:35:29.026574+00:00
 -- url     : https://prove2.me/theorems/98fc0aba-5022-403d-b302-9932c2115747
 -- title:

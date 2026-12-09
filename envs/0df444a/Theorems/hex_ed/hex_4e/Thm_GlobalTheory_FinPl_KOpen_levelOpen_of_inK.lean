@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_4e.Thm_GlobalTheory_FinPl_KOpen_levelOpen_of_inK
 -- name    : GlobalTheory.FinPl.KOpen.levelOpen_of_inK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:57:45.034713+00:00
 -- url     : https://prove2.me/theorems/ed4eae1f-e38d-556e-93a1-f7ebfd99c910

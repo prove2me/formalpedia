@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_79.Thm_GlobalTheory_LocFrame_posAt_isNEquiv
 -- name    : GlobalTheory.LocFrame.posAt_isNEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:45:08.400182+00:00
 -- url     : https://prove2.me/theorems/6479831b-ab92-5491-b1de-c8e1f4842709

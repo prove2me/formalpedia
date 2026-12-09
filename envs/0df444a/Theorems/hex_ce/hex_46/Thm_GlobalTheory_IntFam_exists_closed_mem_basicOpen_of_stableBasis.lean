@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_46.Thm_GlobalTheory_IntFam_exists_closed_mem_basicOpen_of_stableBasis
 -- name    : GlobalTheory.IntFam.exists_closed_mem_basicOpen_of_stableBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:32:53.872068+00:00
 -- url     : https://prove2.me/theorems/ce46c785-ffca-5802-9c70-1173778bace9

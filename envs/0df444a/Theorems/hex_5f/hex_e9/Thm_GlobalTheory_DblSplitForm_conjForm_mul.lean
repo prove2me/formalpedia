@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_e9.Thm_GlobalTheory_DblSplitForm_conjForm_mul
 -- name    : GlobalTheory.DblSplitForm.conjForm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:32:13.180562+00:00
 -- url     : https://prove2.me/theorems/5fe9a641-594c-5f3a-8fc9-85ac7ac6c08a

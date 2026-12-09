@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_60.Thm_GlobalTheory_TanBasis_exists_tan_basis
 -- name    : GlobalTheory.TanBasis.exists_tan_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:45:03.644176+00:00
 -- url     : https://prove2.me/theorems/3d604820-b142-57fe-8baf-43359e565c9f

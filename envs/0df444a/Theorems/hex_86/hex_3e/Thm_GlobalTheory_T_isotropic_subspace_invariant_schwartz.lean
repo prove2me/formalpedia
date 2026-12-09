@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_3e.Thm_GlobalTheory_T_isotropic_subspace_invariant_schwartz
 -- name    : GlobalTheory.T.isotropic_subspace_invariant_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:49:57.430139+00:00
 -- url     : https://prove2.me/theorems/863e5b81-2500-5533-a7d6-6c7cac6627f0

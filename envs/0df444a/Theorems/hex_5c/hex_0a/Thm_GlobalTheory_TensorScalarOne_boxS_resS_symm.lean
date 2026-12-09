@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0a.Thm_GlobalTheory_TensorScalarOne_boxS_resS_symm
 -- name    : GlobalTheory.TensorScalarOne.boxS_resS_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:41:33.724773+00:00
 -- url     : https://prove2.me/theorems/5c0a3ec1-acab-5625-9080-ffa565f084ed

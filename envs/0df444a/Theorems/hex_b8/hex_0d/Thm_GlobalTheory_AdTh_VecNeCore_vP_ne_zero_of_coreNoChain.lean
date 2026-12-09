@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0d.Thm_GlobalTheory_AdTh_VecNeCore_vP_ne_zero_of_coreNoChain
 -- name    : GlobalTheory.AdTh.VecNeCore.vP_ne_zero_of_coreNoChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:27:47.729646+00:00
 -- url     : https://prove2.me/theorems/b80d5a85-bd81-5aae-a8c6-1f0736627662

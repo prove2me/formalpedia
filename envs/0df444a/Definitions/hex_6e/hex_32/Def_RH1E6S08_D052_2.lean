@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_32.Def_RH1E6S08_D052_2
 -- name    : RH1E6S08_D052_2
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T06:27:55.2788+00:00
 -- url     : https://prove2.me/theorems/6e323931-6572-4e72-adf1-c35d88c4b5bf
 -- title:

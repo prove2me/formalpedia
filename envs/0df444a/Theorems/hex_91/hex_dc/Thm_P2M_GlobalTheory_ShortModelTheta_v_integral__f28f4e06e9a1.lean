@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_dc.Thm_P2M_GlobalTheory_ShortModelTheta_v_integral__f28f4e06e9a1
 -- name    : P2M_GlobalTheory_ShortModelTheta_v_integral__f28f4e06e9a1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:47:01.297549+00:00
 -- url     : https://prove2.me/theorems/91dcf84a-16e8-56bf-b606-875a345e1296

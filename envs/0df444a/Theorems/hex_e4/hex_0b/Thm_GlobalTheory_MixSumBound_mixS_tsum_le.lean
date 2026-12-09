@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0b.Thm_GlobalTheory_MixSumBound_mixS_tsum_le
 -- name    : GlobalTheory.MixSumBound.mixS_tsum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:22:44.906104+00:00
 -- url     : https://prove2.me/theorems/e40b7d15-21d1-5a0e-a98c-82f2912b7440

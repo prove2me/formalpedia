@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_61.Thm_PositivityTheory_SiegelWeilFormula_TW_Twp_tt_gram_inc_k
 -- name    : PositivityTheory.SiegelWeilFormula.TW.Twp.tt_gram_inc_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:45:05.29223+00:00
 -- url     : https://prove2.me/theorems/71610f37-b57c-5a63-a382-d19539b6a621

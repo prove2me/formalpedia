@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for SensitivityCampaign.exponent_2_0391
 -- status  : ACCEPTED   (prove)
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T10:46:34.74121+00:00
 -- url     : https://prove2.me/submissions/157e0151-e62a-4c18-91fc-8b4c41efbdd4
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8f.Thm_AdvFTQC_CodeSwitching_fact_3_14
 -- name    : AdvFTQC.CodeSwitching.fact_3_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T06:38:49.70372+00:00
 -- url     : https://prove2.me/theorems/448f0b04-5a32-54cc-9394-d72b959d5da3

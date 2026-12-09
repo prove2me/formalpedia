@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8e.Thm_GlobalTheory_T_continuous_function_stabilizer_integral
 -- name    : GlobalTheory.T.continuous_function_stabilizer_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:27:55.971772+00:00
 -- url     : https://prove2.me/theorems/d28ec7e5-c9bb-5d21-bfb3-c50e364faf69

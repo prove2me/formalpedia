@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_db.Thm_Formalism_L2_Col_qdf_inv_mem_stab
 -- name    : Formalism.L2.Col.qdf_inv_mem_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:05:48.12671+00:00
 -- url     : https://prove2.me/theorems/1bdb1ac8-8008-587e-9a1e-1adb50284a0e

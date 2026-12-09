@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_5e.Thm_Formalism_L2_Ker_exists_frameD
 -- name    : Formalism.L2.Ker.exists_frameD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:08:07.842086+00:00
 -- url     : https://prove2.me/theorems/3d5eedd3-a459-5cc2-8961-b6ecdc4431db

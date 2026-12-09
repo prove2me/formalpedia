@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_72.Def_HlawkaSchatten_DiagonalCutoff32_SlabRadius
 -- name    : HlawkaSchatten_DiagonalCutoff32_SlabRadius
 -- status  : Definition
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-10-16T14:18:41.156244+00:00
 -- url     : https://prove2.me/theorems/7a72e1be-04b3-48bd-9688-ae33bdfd338b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_7c.Thm_RH1E6S09_group_084
 -- name    : RH1E6S09.group_084
 -- status  : Proved
--- author  : @@bwdaugherty
+-- author  : @Christopher-SL-Labs
 -- created : 2026-11-21T16:17:25.470273+00:00
 -- url     : https://prove2.me/theorems/8c7c1299-297e-4d6d-aad4-855b3cedf59d
 -- title:
