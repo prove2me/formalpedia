@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_15.Thm_CondGeoVerif_lemma_A_3
 -- name    : CondGeoVerif.lemma_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T07:21:09.089585+00:00
 -- url     : https://prove2.me/theorems/101562ec-e5dd-452a-828f-b9f0267afdb3

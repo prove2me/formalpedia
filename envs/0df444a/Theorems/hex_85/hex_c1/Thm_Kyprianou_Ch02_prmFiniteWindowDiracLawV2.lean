@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c1.Thm_Kyprianou_Ch02_prmFiniteWindowDiracLawV2
 -- name    : Kyprianou.Ch02.prmFiniteWindowDiracLawV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T10:36:02.869808+00:00
 -- url     : https://prove2.me/theorems/85c15bed-00ff-4d87-8784-ba53d6ac8706

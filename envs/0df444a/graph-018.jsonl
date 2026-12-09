@@ -65381,13 +65381,13 @@
 {"parent": "Kyprianou.Ch02.finiteRegionPRMFiniteSupportAllNaturalWindowsV1", "child": "Kyprianou.Ch02.integerValuedFiniteSupportV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.finiteRegionPRMFiniteSupportAllNaturalWindowsV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.finiteRegionPRMFiniteSupportAllNaturalWindowsV1", "child": "LevyStochCalc_Probability_IntegerValuedMeasure_F000", "via": ["solution"]}
-{"parent": "Kyprianou.Ch02.finiteRegionPRMFiniteSupportAllNaturalWindowsV2", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.finiteRegionPRMFiniteSupportAllNaturalWindowsV2", "child": "LevyStochCalc_Probability_IntegerValuedMeasure_F000", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.finiteRegionPRMFiniteSupportAllNaturalWindowsV2", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.finiteRegionPRMFiniteSupportAllNaturalWindowsV2", "child": "LevyStochCalc_Probability_IntegerValuedMeasure_F000", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.finiteRegionPRMFiniteSupportAllNaturalWindowsV3", "child": "Kyprianou.Ch02.finiteRegionPRMIntegerValuedAllNaturalWindowsV2", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.finiteRegionPRMFiniteSupportAllNaturalWindowsV3", "child": "Kyprianou.Ch02.integerValuedFiniteSupportV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.finiteRegionPRMFiniteSupportAllNaturalWindowsV3", "child": "LevyStochCalc_Poisson_Atomic_F000", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.finiteRegionPRMIntegerValuedAllNaturalWindowsV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.finiteRegionPRMIntegerValuedAllNaturalWindowsV1", "child": "LevyStochCalc_Probability_IntegerValuedMeasure_F000", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.finiteRegionPRMIntegerValuedAllNaturalWindowsV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.finiteRegionPRMIntegerValuedAllNaturalWindowsV1", "child": "LevyStochCalc_Probability_IntegerValuedMeasure_F000", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.finiteRegionPRMIntegerValuedAllNaturalWindowsV2", "child": "LevyStochCalc.Probability.isIntegerValued_of_isPiSystem", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.finiteRegionPRMIntegerValuedAllNaturalWindowsV2", "child": "LevyStochCalc_Poisson_Atomic_F000", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.finiteRegionPRMSimpleTimeSlicesV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["solution", "statement"]}
@@ -65429,8 +65429,8 @@
 {"parent": "Kyprianou.Ch02.finiteRegionPoissonIntegralIndependentIncrementsV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.finiteRegionPoissonIntegralIndependentIncrementsV1", "child": "LeanLevy_RandomMeasure_PoissonPointFamily", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.finiteRegionPoissonIntegralIndependentIncrementsV1", "child": "LeanLevy_RandomMeasure_PoissonRandomMeasure", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.finiteRegionPoissonIntegralLocalFiniteStepV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.finiteRegionPoissonIntegralLocalFiniteStepV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.finiteRegionPoissonIntegralLocalFiniteStepV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.finiteRegionPoissonIntegralLocalFiniteStepV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.finiteRegionPoissonIntegralStartZeroV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.finiteRegionPoissonIntegralStartZeroV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.finiteRegionPoissonIntegralStartZeroV1", "child": "LeanLevy_RandomMeasure_PoissonPointFamily", "via": ["solution", "statement"]}
@@ -65714,14 +65714,14 @@
 {"parent": "Kyprianou.Ch02.levyGridLinearGrowthV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.levyIncrementCharFunEqualsLagV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.levyIncrementCharFunEqualsLagV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "Kyprianou_Ch02_CompensatedSmallJumpBand", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "Kyprianou_Ch02_IndependentComponents", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "Kyprianou_Ch02_CompensatedSmallJumpBand", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "Kyprianou_Ch02_IndependentComponents", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.levyItoTripleIndependentFromMarkRegionPathsV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.levyItoTripleIndependentFromMarkRegionPathsV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.levyItoTripleIndependentFromMarkRegionPathsV1", "child": "Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1", "via": ["solution"]}
@@ -66276,8 +66276,8 @@
 {"parent": "Kyprianou.Ch02.prmFiniteSimpleMarkedSumStationaryAndMeasurableV1", "child": "Kyprianou.Ch02.prmFiniteVectorShiftCountLawV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.prmFiniteSimpleMarkedSumStationaryAndMeasurableV1", "child": "Kyprianou.Ch02.prmFiniteWindowWeightedCountSumMeasurableV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.prmFiniteSimpleMarkedSumStationaryAndMeasurableV1", "child": "LevyStochCalc_Poisson_Atomic_F000", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch02.prmFiniteSupportFromFiniteStripsV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.prmFiniteSupportFromFiniteStripsV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.prmFiniteSupportFromFiniteStripsV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.prmFiniteSupportFromFiniteStripsV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.prmFiniteVectorShiftCountLawV1", "child": "Kyprianou.Ch02.prmTimeShiftedWindowCountLawV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.prmFiniteVectorShiftCountLawV1", "child": "LevyStochCalc_Poisson_Atomic_F000", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.prmFiniteWeightedCountSumL2V1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
@@ -66288,8 +66288,8 @@
 {"parent": "Kyprianou.Ch02.prmFiniteWindowDiracLawV1", "child": "Kyprianou.Ch02.prmFiniteRegionAllMeasurableCountNatV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.prmFiniteWindowDiracLawV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.prmFiniteWindowDiracLawV1", "child": "LevyStochCalc_Probability_IntegerValuedMeasure_F000", "via": ["solution"]}
-{"parent": "Kyprianou.Ch02.prmFiniteWindowDiracLawV2", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.prmFiniteWindowDiracLawV2", "child": "LevyStochCalc_Probability_IntegerValuedMeasure_F000", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.prmFiniteWindowDiracLawV2", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.prmFiniteWindowDiracLawV2", "child": "LevyStochCalc_Probability_IntegerValuedMeasure_F000", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.prmFiniteWindowDiracLawV3", "child": "Kyprianou.Ch02.finiteRegionPRMIntegerValuedAllNaturalWindowsV2", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.prmFiniteWindowDiracLawV3", "child": "Kyprianou.Ch02.integerValuedFiniteDiracV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.prmFiniteWindowDiracLawV3", "child": "LevyStochCalc_Poisson_Atomic_F000", "via": ["statement"]}

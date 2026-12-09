@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_51.Thm_levy_foundations_public_finite_measure_untilting
 -- name    : levy_foundations_public_finite_measure_untilting
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-10T13:44:46.232099+00:00
 -- url     : https://prove2.me/theorems/fa517d6c-afc4-46d4-8d4c-92a78e3cfc0c

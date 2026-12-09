@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_72.Thm_GlobalTheory_HorizontalChange_rat_iff
 -- name    : GlobalTheory.HorizontalChange.rat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:41:51.616419+00:00
 -- url     : https://prove2.me/theorems/eb72f526-5e26-5758-95f1-3f9662076c95

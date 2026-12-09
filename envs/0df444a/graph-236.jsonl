@@ -59746,7 +59746,7 @@
 {"parent": "GlobalTheory.ShFam.DatOf.bar_eq", "child": "GlobalTheory.Toroidal.IsMonomial.coord", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.DatOf.bar_eq", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSmulMemBase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.DatOf.bar_eq", "child": "Formalism_LocalToGlobal_ProjectiveLattices_MulCMemSec", "via": ["solution", "statement"]}
-{"parent": "BeyondKappaQLS.lemma_11", "child": "BeyondKappaQLS_Dirichlet", "via": ["statement"]}
+{"parent": "BeyondKappaQLS.lemma_11", "child": "BeyondKappaQLS_Dirichlet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DiscChar.isDiscreteWith_cusp", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspDiscreteDecompositionGL_cc6f76c3b871ab14", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DiscChar.isDiscreteWith_cusp", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFiniteMeasureQuotMeasure", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DiscChar.isDiscreteWith_cusp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeCharacterPrescribedCentre", "via": ["solution", "statement"]}
@@ -60754,7 +60754,7 @@
 {"parent": "TCS500_A_Concurrency", "child": "TCS500_A_Transducers", "via": ["statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.ioBlock_eq", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_ColGen", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.ioBlock_eq", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_TCoreDef", "via": ["solution", "statement"]}
-{"parent": "BeyondKappaQLS.proposition_1", "child": "BeyondKappaQLS_GenInverse", "via": ["statement"]}
+{"parent": "BeyondKappaQLS.proposition_1", "child": "BeyondKappaQLS_GenInverse", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.cuspForm_norm_le_of_unipotent_variation", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.cuspForm_norm_le_of_unipotent_variation", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormNormLeOfUnipotentVariation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.cuspForm_norm_le_of_unipotent_variation", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormNormLeOfUnipotentVariationStatement", "via": ["solution", "statement"]}
@@ -72452,7 +72452,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FourierJacobiGroupHaarIsMulRightInvariantStatement", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FourierJacobiGroupHaarIsMulRightInvariantStatement", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FourierJacobiGroupHaarIsMulRightInvariantStatement", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "BeyondKappaQLS.corollary_2", "child": "BeyondKappaQLS_GenInverse", "via": ["statement"]}
+{"parent": "BeyondKappaQLS.corollary_2", "child": "BeyondKappaQLS_GenInverse", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3033", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "QMarkovRobust.theorem_2", "child": "QMarkovRobust_Delta", "via": ["statement"]}
 {"parent": "QMarkovRobust.theorem_2", "child": "QMarkovRobust_Blocks", "via": ["statement"]}

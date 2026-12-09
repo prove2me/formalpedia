@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_43.Thm_Formalism_L2_Ker_muOff_eq
 -- name    : Formalism.L2.Ker.muOff_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:05:45.311286+00:00
 -- url     : https://prove2.me/theorems/b843d525-02a3-50da-adaf-e743b19b5e58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b8.Thm_BeyondKappaQLS_corollary_2
 -- name    : BeyondKappaQLS.corollary_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:08.084349+00:00
 -- url     : https://prove2.me/theorems/92b8ab25-cd79-5bc8-9391-9aceed6fdff0

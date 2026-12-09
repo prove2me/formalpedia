@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_44.Thm_BeyondKappaQLS_lemma_11
 -- name    : BeyondKappaQLS.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:22.915289+00:00
 -- url     : https://prove2.me/theorems/474480b6-b967-571a-ac36-2478b65645dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_16.Thm_Helfgott_etaTwo_second_case_bridge_ratio_book
 -- name    : Helfgott.etaTwo_second_case_bridge_ratio_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-09T04:18:13.403866+00:00
 -- url     : https://prove2.me/theorems/86165e53-896e-5484-ae69-dfd0fdf43777

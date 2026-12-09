@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_74.Thm_Kyprianou_Ch02_finiteRegionPRMFiniteSupportAllNaturalWindowsV1
 -- name    : Kyprianou.Ch02.finiteRegionPRMFiniteSupportAllNaturalWindowsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T09:24:41.05459+00:00
 -- url     : https://prove2.me/theorems/8c74bbad-92c3-468c-aaf7-4ac15620d3ee

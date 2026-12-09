@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for Kyprianou.Ch02.finiteRegionPoissonCadlagFromFiniteSupportV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-23T09:49:13.42682+00:00
 -- url     : https://prove2.me/submissions/f30d579a-61b4-4faf-a780-6ba91c0afb6f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_92.hex_28.Def_KLSModular_LevyStochCalc_Poisson_RandomMeasure

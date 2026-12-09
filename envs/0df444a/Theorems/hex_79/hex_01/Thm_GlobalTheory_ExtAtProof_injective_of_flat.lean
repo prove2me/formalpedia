@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_01.Thm_GlobalTheory_ExtAtProof_injective_of_flat
 -- name    : GlobalTheory.ExtAtProof.injective_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:36:16.62699+00:00
 -- url     : https://prove2.me/theorems/79010e80-b157-5f57-a293-c787a61780fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ea.Thm_GlobalTheory_UnipKill_cc_two
 -- name    : GlobalTheory.UnipKill.cc_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:14:19.987568+00:00
 -- url     : https://prove2.me/theorems/e8ead08c-7e15-5099-82a0-41b3be9a88f3

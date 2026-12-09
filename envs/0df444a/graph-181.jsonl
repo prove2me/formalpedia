@@ -39939,9 +39939,9 @@
 {"parent": "UpperTheory.V.Pa.bCard", "child": "GlobalTheory.CuspRep.CG.HasSat.card", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Pa.bCard", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_EpsilonEtaMatrices_CardCnd", "via": ["solution", "statement"]}
 {"parent": "NonlinearChoiAndo.schur_weyl_dim_conservation", "child": "NonlinearChoiAndo", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch10.ProgenyClock.original_population_exit_formulas_from_matched_driver_rewards", "child": "Kyprianou_Ch10_Core03", "via": ["statement"]}
-{"parent": "Kyprianou.Ch10.ProgenyClock.original_population_exit_formulas_from_matched_driver_rewards", "child": "Kyprianou_Ch08_StageCFoundation_B", "via": ["statement"]}
-{"parent": "Kyprianou.Ch10.ProgenyClock.original_population_exit_formulas_from_matched_driver_rewards", "child": "Kyprianou_Ch10_ProgenyExitRepairV3", "via": ["statement"]}
+{"parent": "Kyprianou.Ch10.ProgenyClock.original_population_exit_formulas_from_matched_driver_rewards", "child": "Kyprianou_Ch10_Core03", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch10.ProgenyClock.original_population_exit_formulas_from_matched_driver_rewards", "child": "Kyprianou_Ch08_StageCFoundation_B", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch10.ProgenyClock.original_population_exit_formulas_from_matched_driver_rewards", "child": "Kyprianou_Ch10_ProgenyExitRepairV3", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.JetEx.laHyp_empty", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianLatticeTransportPreservesSelfDual", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.JetEx.laHyp_empty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SmulLatMatOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.JetEx.laHyp_empty", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_AbsNormEqOfSplit", "via": ["solution", "statement"]}

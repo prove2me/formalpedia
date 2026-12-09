@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c5.Thm_GlobalTheory_AdelicSplit_rightInv_of_prod
 -- name    : GlobalTheory.AdelicSplit.rightInv_of_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:05:31.715362+00:00
 -- url     : https://prove2.me/theorems/65c5a214-08b0-5079-9a53-70037b40715a

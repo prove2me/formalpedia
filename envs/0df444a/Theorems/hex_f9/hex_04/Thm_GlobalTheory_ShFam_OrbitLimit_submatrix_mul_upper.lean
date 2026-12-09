@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_04.Thm_GlobalTheory_ShFam_OrbitLimit_submatrix_mul_upper
 -- name    : GlobalTheory.ShFam.OrbitLimit.submatrix_mul_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:44:59.518528+00:00
 -- url     : https://prove2.me/theorems/f9044265-86dd-5840-bd8d-74561fa1d6c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cf.Thm_CondGeoVerif_eq_B_2
 -- name    : CondGeoVerif.eq_B_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T07:37:16.910201+00:00
 -- url     : https://prove2.me/theorems/f9cf7e82-b20d-46c9-b2a3-e9d9879a0b39

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f4.Thm_GlobalTheory_FrameLog_graph_eq
 -- name    : GlobalTheory.FrameLog.graph_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:36:00.4067+00:00
 -- url     : https://prove2.me/theorems/c0f49bf5-bd84-5acc-ac52-cd1a6da3950f

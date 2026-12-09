@@ -58195,7 +58195,7 @@
 {"parent": "levy_foundations_public_canonical_tilted_measure", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["solution", "statement"]}
 {"parent": "levy_foundations_public_cnd_levyKhintchine_formula", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["solution", "statement"]}
 {"parent": "levy_foundations_public_cnd_levyKhintchine_formula", "child": "levy_foundations_public_psi_decomposition_of_semigroup", "via": ["solution"]}
-{"parent": "levy_foundations_public_finite_measure_untilting", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["statement"]}
+{"parent": "levy_foundations_public_finite_measure_untilting", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["solution", "statement"]}
 {"parent": "levy_foundations_public_finite_tight_subsequence", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["solution", "statement"]}
 {"parent": "levy_foundations_public_finite_untilt_isLevyMeasure", "child": "LeanLevy_Levy_LevyMeasure", "via": ["solution", "statement"]}
 {"parent": "levy_foundations_public_largeSet_charFun_real_im_integral", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["solution", "statement"]}
@@ -58279,8 +58279,8 @@
 {"parent": "levy_foundations_public_semigroup_tilted_mass_along_seq", "child": "levy_foundations_public_semigroup_scaled_largeSet_mass_bound", "via": ["solution", "statement"]}
 {"parent": "levy_foundations_public_semigroup_tilted_mass_along_seq", "child": "levy_foundations_public_semigroup_second_moment_eventually_bounded", "via": ["solution", "statement"]}
 {"parent": "levy_foundations_public_tilted_cofinal_mass_sequence", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["solution", "statement"]}
-{"parent": "levy_foundations_public_untilt_canonical_measure", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["statement"]}
-{"parent": "levy_foundations_public_weighted_prokhorov_compactness", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["statement"]}
+{"parent": "levy_foundations_public_untilt_canonical_measure", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["solution", "statement"]}
+{"parent": "levy_foundations_public_weighted_prokhorov_compactness", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["solution", "statement"]}
 {"parent": "levy_foundations_public_weighted_prokhorov_untilting", "child": "LeanLevy_Levy_LevyKhintchineProof", "via": ["solution", "statement"]}
 {"parent": "levy_foundations_public_weighted_prokhorov_untilting", "child": "levy_foundations_public_finite_measure_untilting", "via": ["solution"]}
 {"parent": "levy_foundations_public_weighted_prokhorov_untilting", "child": "levy_foundations_public_weighted_prokhorov_compactness", "via": ["solution"]}

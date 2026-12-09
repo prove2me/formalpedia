@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_11.Thm_TargetedClosure_Stability_symmetric_similarity
 -- name    : TargetedClosure.Stability.symmetric_similarity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:17:07.435169+00:00
 -- url     : https://prove2.me/theorems/5911f0d6-4062-4142-b70f-a426b33abc8a

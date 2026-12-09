@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_81.Thm_GlobalTheory_HypPair_exists_extend_hom
 -- name    : GlobalTheory.HypPair.exists_extend_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:38:43.34206+00:00
 -- url     : https://prove2.me/theorems/6681c37d-90f3-5b88-8211-d930b1431627

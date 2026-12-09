@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_bb.Thm_GlobalTheory_FlagFibre_measurePreserving_curry
 -- name    : GlobalTheory.FlagFibre.measurePreserving_curry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:32:29.671027+00:00
 -- url     : https://prove2.me/theorems/23bb2560-821f-5846-8841-b0b4ec228503

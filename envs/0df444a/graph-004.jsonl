@@ -30823,7 +30823,7 @@
 {"parent": "CondGeoVerif.Supplement.theorem_G_1", "child": "CondGeoVerif_Supplement_IsSmoothIsoLaw", "via": ["statement"]}
 {"parent": "CondGeoVerif.Supplement.theorem_G_1", "child": "CondGeoVerif_Supplement_Mhalf", "via": ["statement"]}
 {"parent": "CondGeoVerif.Supplement.theorem_H_4", "child": "CondGeoVerif_Supplement_zAlt", "via": ["statement"]}
-{"parent": "CondGeoVerif.envelope_order_diag", "child": "CondGeoVerif_Jprog", "via": ["statement"]}
+{"parent": "CondGeoVerif.envelope_order_diag", "child": "CondGeoVerif_Jprog", "via": ["solution", "statement"]}
 {"parent": "CondGeoVerif.eq_2_2", "child": "CondGeoVerif_Mprog", "via": ["solution", "statement"]}
 {"parent": "CondGeoVerif.eq_2_2", "child": "CondGeoVerif_risk", "via": ["solution", "statement"]}
 {"parent": "CondGeoVerif.eq_A_1", "child": "CondGeoVerif_liftEnvelope", "via": ["statement"]}
@@ -30831,8 +30831,8 @@
 {"parent": "CondGeoVerif.eq_A_2", "child": "CondGeoVerif_Jprog", "via": ["statement"]}
 {"parent": "CondGeoVerif.eq_A_2", "child": "CondGeoVerif_liftEnvelope", "via": ["statement"]}
 {"parent": "CondGeoVerif.eq_A_2", "child": "CondGeoVerif_risk", "via": ["statement"]}
-{"parent": "CondGeoVerif.eq_B_2", "child": "CondGeoVerif_hiddenErr", "via": ["statement"]}
-{"parent": "CondGeoVerif.eq_B_2", "child": "CondGeoVerif_risk", "via": ["statement"]}
+{"parent": "CondGeoVerif.eq_B_2", "child": "CondGeoVerif_hiddenErr", "via": ["solution", "statement"]}
+{"parent": "CondGeoVerif.eq_B_2", "child": "CondGeoVerif_risk", "via": ["solution", "statement"]}
 {"parent": "CondGeoVerif.eq_B_4", "child": "CondGeoVerif_IsRotInvStiefelLaw", "via": ["statement"]}
 {"parent": "CondGeoVerif.eq_B_4", "child": "CondGeoVerif_hiddenErr", "via": ["statement"]}
 {"parent": "CondGeoVerif.eq_B_4", "child": "CondGeoVerif_risk", "via": ["statement"]}
@@ -30841,14 +30841,14 @@
 {"parent": "CondGeoVerif.eq_B_5", "child": "CondGeoVerif_risk", "via": ["statement"]}
 {"parent": "CondGeoVerif.eq_B_5", "child": "TotalVariationDist", "via": ["statement"]}
 {"parent": "CondGeoVerif.lemma_A_2", "child": "CondGeoVerif_Mprog", "via": ["statement"]}
-{"parent": "CondGeoVerif.lemma_A_3", "child": "CondGeoVerif_projClass", "via": ["statement"]}
+{"parent": "CondGeoVerif.lemma_A_3", "child": "CondGeoVerif_projClass", "via": ["solution", "statement"]}
 {"parent": "CondGeoVerif.lemma_A_4", "child": "CondGeoVerif_Jprog", "via": ["statement"]}
 {"parent": "CondGeoVerif.lemma_A_4", "child": "CondGeoVerif_liftEnvelope", "via": ["statement"]}
 {"parent": "CondGeoVerif.lemma_A_4", "child": "CondGeoVerif_risk", "via": ["statement"]}
-{"parent": "CondGeoVerif.lemma_A_6", "child": "CondGeoVerif_GaussTotallyBounded", "via": ["statement"]}
-{"parent": "CondGeoVerif.lemma_B_2", "child": "CondGeoVerif_Jprog", "via": ["statement"]}
+{"parent": "CondGeoVerif.lemma_A_6", "child": "CondGeoVerif_GaussTotallyBounded", "via": ["solution", "statement"]}
+{"parent": "CondGeoVerif.lemma_B_2", "child": "CondGeoVerif_Jprog", "via": ["solution", "statement"]}
 {"parent": "CondGeoVerif.lemma_B_3", "child": "CondGeoVerif_hiddenErr", "via": ["statement"]}
-{"parent": "CondGeoVerif.lemma_B_4", "child": "CondGeoVerif_IsRotInvStiefelLaw", "via": ["statement"]}
+{"parent": "CondGeoVerif.lemma_B_4", "child": "CondGeoVerif_IsRotInvStiefelLaw", "via": ["solution", "statement"]}
 {"parent": "CondGeoVerif.norm_test", "child": "CondGeoVerif_projClass", "via": ["statement"]}
 {"parent": "CondGeoVerif.program_lipschitz", "child": "CondGeoVerif_Mprog", "via": ["solution", "statement"]}
 {"parent": "CondGeoVerif.theorem_3_1", "child": "CondGeoVerif_GaussTotallyBounded", "via": ["statement"]}

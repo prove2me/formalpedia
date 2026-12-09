@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_46.Thm_levy_foundations_public_weighted_prokhorov_untilting
 -- name    : levy_foundations_public_weighted_prokhorov_untilting
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-10T13:30:11.526198+00:00
 -- url     : https://prove2.me/theorems/39467037-3d09-4b1e-85c2-3284f7679deb

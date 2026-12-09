@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_3f.Thm_GlobalTheory_LocM_At_GIso_iso_trans
 -- name    : GlobalTheory.LocM.At.GIso.iso_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:13:26.187591+00:00
 -- url     : https://prove2.me/theorems/803f4648-617d-5ce8-ae11-9daa525f8404

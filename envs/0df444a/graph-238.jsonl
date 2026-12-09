@@ -65787,9 +65787,9 @@
 {"parent": "GRHLean.Data.goodForms_mem_rapidOfLevel", "child": "GRHLeanT329", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Data.goodForms_mem_rapidOfLevel", "child": "GRHLeanT370", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Data.goodForms_mem_rapidOfLevel", "child": "GRHLeanT377", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3_s3_laplace_at_x", "child": "Kyprianou_Ch10_Round21_TiltedFamily", "via": ["statement"]}
-{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3_s3_laplace_at_x", "child": "Kyprianou.Ch10.Grey.population_conditioned_laplace_on_history", "via": ["statement"]}
-{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3_s3_laplace_at_x", "child": "Kyprianou_Ch10_Core03", "via": ["statement"]}
+{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3_s3_laplace_at_x", "child": "Kyprianou_Ch10_Round21_TiltedFamily", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3_s3_laplace_at_x", "child": "Kyprianou.Ch10.Grey.population_conditioned_laplace_on_history", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch10.Draft.result_10_13_v3_s3_laplace_at_x", "child": "Kyprianou_Ch10_Core03", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4515", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "EntPurification.theorem_2", "child": "EntPurification_Measures", "via": ["statement"]}
 {"parent": "EntPurification.theorem_2", "child": "EntPurification_LOq", "via": ["statement"]}
@@ -82647,9 +82647,9 @@
 {"parent": "SutterCapApprox.proposition_2_10", "child": "SutterCapApprox_Algorithms", "via": ["statement"]}
 {"parent": "SutterCapApprox.proposition_2_10", "child": "SuperaddPerm_QuantumBasics", "via": ["statement"]}
 {"parent": "SutterCapApprox.proposition_2_10", "child": "SutterCapApprox_Discrete", "via": ["statement"]}
-{"parent": "AHU.Arith.lemma_8_5", "child": "AHU_Arith_bezX", "via": ["statement"]}
-{"parent": "AHU.Arith.lemma_8_5", "child": "AHU_Arith_remSeq", "via": ["statement"]}
-{"parent": "AHU.Arith.lemma_8_5", "child": "AHU_Arith_Rmat", "via": ["statement"]}
+{"parent": "AHU.Arith.lemma_8_5", "child": "AHU_Arith_bezX", "via": ["solution", "statement"]}
+{"parent": "AHU.Arith.lemma_8_5", "child": "AHU_Arith_remSeq", "via": ["solution", "statement"]}
+{"parent": "AHU.Arith.lemma_8_5", "child": "AHU_Arith_Rmat", "via": ["solution", "statement"]}
 {"parent": "CovariantLearning.proposition_3", "child": "CovariantLearning_Basic", "via": ["statement"]}
 {"parent": "CovariantLearning.proposition_3", "child": "CovariantLearning_Rep", "via": ["statement"]}
 {"parent": "CovariantLearning.proposition_3", "child": "CovariantLearning_Wreath", "via": ["statement"]}
@@ -84933,8 +84933,8 @@
 {"parent": "SmoothEntropyHT.corollary_20", "child": "SmoothEntropyHT_Divergences", "via": ["statement"]}
 {"parent": "SmoothEntropyHT.corollary_20", "child": "SmoothEntropyHT_Channels", "via": ["statement"]}
 {"parent": "QCloneFan.no_signaling", "child": "QCloneFan_Basic", "via": ["statement"]}
-{"parent": "AHU.Arith.lemma_8_4", "child": "AHU_Arith_bezX", "via": ["statement"]}
-{"parent": "AHU.Arith.lemma_8_4", "child": "AHU_Arith_remSeq", "via": ["statement"]}
+{"parent": "AHU.Arith.lemma_8_4", "child": "AHU_Arith_bezX", "via": ["solution", "statement"]}
+{"parent": "AHU.Arith.lemma_8_4", "child": "AHU_Arith_remSeq", "via": ["solution", "statement"]}
 {"parent": "FermionicQC.eq_21", "child": "FermionicQC_Encodings", "via": ["statement"]}
 {"parent": "FermionicQC.eq_21", "child": "FermionicQC_Tilde", "via": ["statement"]}
 {"parent": "FermionicQC.eq_21", "child": "FermionicQC_Fock", "via": ["statement"]}
@@ -89507,11 +89507,11 @@
 {"parent": "GlobalTheory.UnipKill.cc_one", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipKill.cc_one", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_one", "via": ["statement"]}
 {"parent": "GlobalTheory.UnipKill.cc_one", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneAddSmulVecMulVecMulVec", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ChernReg.jet_one", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.ChernReg.jet_one", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.ChernReg.jet_one", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ToroidalBoundaryMetricData", "via": ["statement"]}
-{"parent": "GlobalTheory.ChernReg.jet_one", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_EventuallyDifferentiableAtOfContDiffAtTwo", "via": ["statement"]}
-{"parent": "GlobalTheory.ChernReg.jet_one", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ContinuousAndSmul", "via": ["statement"]}
+{"parent": "GlobalTheory.ChernReg.jet_one", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChernReg.jet_one", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChernReg.jet_one", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ToroidalBoundaryMetricData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChernReg.jet_one", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_EventuallyDifferentiableAtOfContDiffAtTwo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChernReg.jet_one", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ContinuousAndSmul", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2658", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevPullModel.congMod_iff", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevPullModel.congMod_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolSub0LeSpanRaw", "via": ["solution", "statement"]}
@@ -99070,9 +99070,9 @@
 {"parent": "Development_WeilBound_CoreStatements_HomogeneousNonvanishing_YValComp", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_LamLevel", "via": ["statement"]}
 {"parent": "Development_WeilBound_CoreStatements_HomogeneousNonvanishing_YValComp", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_ShareLow", "via": ["statement"]}
 {"parent": "Development_WeilBound_CoreStatements_HomogeneousNonvanishing_YValComp", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsNormalChartsOfCoveringCharts", "via": ["statement"]}
-{"parent": "GlobalTheory.UnipKill.herm_neg_left", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["statement"]}
-{"parent": "GlobalTheory.UnipKill.herm_neg_left", "child": "Formalism.L2.Pj.LieAlg.herm", "via": ["statement"]}
-{"parent": "GlobalTheory.UnipKill.herm_neg_left", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneAddSmulVecMulVecMulVec", "via": ["statement"]}
+{"parent": "GlobalTheory.UnipKill.herm_neg_left", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnipKill.herm_neg_left", "child": "Formalism.L2.Pj.LieAlg.herm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnipKill.herm_neg_left", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneAddSmulVecMulVecMulVec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JSW.MirSemi.kirillov_semiLocal", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KirillovSemiLocalMirabolicAbstract", "via": ["statement"]}
 {"parent": "GlobalTheory.JSW.MirSemi.kirillov_semiLocal", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KerInfMemLocSpan", "via": ["statement"]}
 {"parent": "GlobalTheory.JSW.MirSemi.kirillov_semiLocal", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemiLocalKirillovArchimedeanKernelComplexPlacesStatement", "via": ["statement"]}

@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for levy_foundations_public_semigroup_levy_measure_extraction
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-10T13:26:28.874921+00:00
 -- url     : https://prove2.me/submissions/ebf3d84f-007b-4d18-ab5c-b891b3843538
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Probability.Independence.CharacteristicFunction
 import Definitions.hex_26.hex_67.Def_LeanLevy_Levy_LevyKhintchineProof

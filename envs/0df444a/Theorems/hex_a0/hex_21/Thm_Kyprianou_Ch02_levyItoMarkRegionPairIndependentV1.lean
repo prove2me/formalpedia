@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_21.Thm_Kyprianou_Ch02_levyItoMarkRegionPairIndependentV1
 -- name    : Kyprianou.Ch02.levyItoMarkRegionPairIndependentV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T22:42:57.449811+00:00
 -- url     : https://prove2.me/theorems/a0218a1f-aa4a-4d07-8a2c-69c59b5168c5

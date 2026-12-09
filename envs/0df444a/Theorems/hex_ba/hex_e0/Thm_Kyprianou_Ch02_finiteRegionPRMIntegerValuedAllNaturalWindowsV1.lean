@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e0.Thm_Kyprianou_Ch02_finiteRegionPRMIntegerValuedAllNaturalWindowsV1
 -- name    : Kyprianou.Ch02.finiteRegionPRMIntegerValuedAllNaturalWindowsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T10:07:21.336689+00:00
 -- url     : https://prove2.me/theorems/bae0bc28-ec81-437e-8e2d-ba41326e3c4c

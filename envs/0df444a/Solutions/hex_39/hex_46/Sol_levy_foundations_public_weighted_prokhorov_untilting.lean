@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for levy_foundations_public_weighted_prokhorov_untilting
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-10T13:48:26.768693+00:00
 -- url     : https://prove2.me/submissions/d8782897-455e-45fc-ae8c-93dc17c621af
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Probability.Independence.CharacteristicFunction
 import Definitions.hex_26.hex_67.Def_LeanLevy_Levy_LevyKhintchineProof

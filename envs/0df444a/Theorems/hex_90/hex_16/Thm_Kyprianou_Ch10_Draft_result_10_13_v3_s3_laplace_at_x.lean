@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_16.Thm_Kyprianou_Ch10_Draft_result_10_13_v3_s3_laplace_at_x
 -- name    : Kyprianou.Ch10.Draft.result_10_13_v3_s3_laplace_at_x
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-08T09:43:22.374709+00:00
 -- url     : https://prove2.me/theorems/901660d4-0546-56c9-8764-67f50c73dcbf

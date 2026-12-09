@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e8.Thm_Kyprianou_Ch02_prmFiniteSupportFromFiniteStripsV1
 -- name    : Kyprianou.Ch02.prmFiniteSupportFromFiniteStripsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T09:28:50.848648+00:00
 -- url     : https://prove2.me/theorems/18e82d47-0378-4ce9-a809-96bd56cf6d8e

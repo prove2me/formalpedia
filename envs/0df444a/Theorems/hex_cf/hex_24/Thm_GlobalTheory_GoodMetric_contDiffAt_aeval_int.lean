@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_24.Thm_GlobalTheory_GoodMetric_contDiffAt_aeval_int
 -- name    : GlobalTheory.GoodMetric.contDiffAt_aeval_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:11:38.908273+00:00
 -- url     : https://prove2.me/theorems/cf24801e-03ed-5fb7-9efa-bed454824053

@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for Kyprianou.Ch02.levyItoTripleIndependentFromMarkRegionPathsV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-23T22:46:59.389811+00:00
 -- url     : https://prove2.me/submissions/1814c267-73c6-422f-bb4f-219d3c9dbc9b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_a0.hex_21.Thm_Kyprianou_Ch02_levyItoMarkRegionPairIndependentV1
 import Theorems.hex_2c.hex_5a.Thm_Kyprianou_Ch02_threeIndependentOfPairIndepV1

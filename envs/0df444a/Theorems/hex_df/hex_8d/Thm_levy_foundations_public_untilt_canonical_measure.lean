@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_8d.Thm_levy_foundations_public_untilt_canonical_measure
 -- name    : levy_foundations_public_untilt_canonical_measure
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-10T13:21:11.687088+00:00
 -- url     : https://prove2.me/theorems/df8da285-3ac5-4d2d-8fc8-fba041c82b52

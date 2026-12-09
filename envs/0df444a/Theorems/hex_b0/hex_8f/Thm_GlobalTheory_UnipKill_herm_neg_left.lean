@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_8f.Thm_GlobalTheory_UnipKill_herm_neg_left
 -- name    : GlobalTheory.UnipKill.herm_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:52:48.525673+00:00
 -- url     : https://prove2.me/theorems/b08f1f24-9740-5f7b-9f8f-dd1aa1569a1a

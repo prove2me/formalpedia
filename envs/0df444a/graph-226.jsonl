@@ -3801,7 +3801,7 @@
 {"parent": "GlobalTheory.PeriodChart.dualRiemann_half_form_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RiemannDataLinearChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PeriodChart.dualRiemann_half_form_eq", "child": "GlobalTheory.DiffVanish.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PeriodChart.dualRiemann_half_form_eq", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism_LocalToGlobal_Columns_GFamEv", "child": "Formalism.L2.Host.algC_coe", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_Columns_GFamEv", "child": "Formalism.GaloisCohomology.scalRep_apply", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_Columns_GFamEv", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a4.Thm_GlobalTheory_ChernReg_jet_one
 -- name    : GlobalTheory.ChernReg.jet_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:17:33.740266+00:00
 -- url     : https://prove2.me/theorems/50a45e29-626a-5054-a0f1-68d8fa064f87

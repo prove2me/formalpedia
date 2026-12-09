@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_4e.Thm_Kyprianou_Ch02_finiteRegionPoissonIntegralLocalFiniteStepV1
 -- name    : Kyprianou.Ch02.finiteRegionPoissonIntegralLocalFiniteStepV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T09:46:57.455594+00:00
 -- url     : https://prove2.me/theorems/634eda78-5c0e-47d8-b44a-91d385e07662

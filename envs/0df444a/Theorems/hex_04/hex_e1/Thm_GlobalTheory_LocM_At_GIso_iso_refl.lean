@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e1.Thm_GlobalTheory_LocM_At_GIso_iso_refl
 -- name    : GlobalTheory.LocM.At.GIso.iso_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:11:08.840818+00:00
 -- url     : https://prove2.me/theorems/04e1666b-d761-5593-9a5c-c717fadc4bc9

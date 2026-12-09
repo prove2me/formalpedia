@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_5e.Thm_GlobalTheory_PartialDetSmooth_contDiff_clm_det
 -- name    : GlobalTheory.PartialDetSmooth.contDiff_clm_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:33:26.865515+00:00
 -- url     : https://prove2.me/theorems/585ec2de-fc1e-511f-a810-206a3746a759

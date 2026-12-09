@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ae.Thm_F3SubsetSum_Supplement_theorem_1_11
 -- name    : F3SubsetSum.Supplement.theorem_1_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T10:31:07.2392+00:00
 -- url     : https://prove2.me/theorems/58aed8d6-42d0-4a5a-bbc9-c4d0083656f9

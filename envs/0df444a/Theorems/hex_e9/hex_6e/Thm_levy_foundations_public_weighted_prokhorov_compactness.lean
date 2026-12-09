@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_6e.Thm_levy_foundations_public_weighted_prokhorov_compactness
 -- name    : levy_foundations_public_weighted_prokhorov_compactness
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-10T13:44:48.968382+00:00
 -- url     : https://prove2.me/theorems/e96edc55-015c-41ce-88f1-0e2e71ec2a94

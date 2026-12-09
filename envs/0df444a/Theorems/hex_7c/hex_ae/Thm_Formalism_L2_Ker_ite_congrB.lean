@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ae.Thm_Formalism_L2_Ker_ite_congrB
 -- name    : Formalism.L2.Ker.ite_congrB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:05:01.533354+00:00
 -- url     : https://prove2.me/theorems/7cae08a6-b4b1-5f85-a167-f80a80a29cf7

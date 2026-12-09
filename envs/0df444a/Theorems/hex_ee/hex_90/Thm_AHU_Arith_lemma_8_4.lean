@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_90.Thm_AHU_Arith_lemma_8_4
 -- name    : AHU.Arith.lemma_8_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:55:13.574515+00:00
 -- url     : https://prove2.me/theorems/ee900e5b-4600-53e6-ad9a-0301fdc5980e

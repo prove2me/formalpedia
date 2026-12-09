@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_2a.Thm_GlobalTheory_GalLift_Assembly_shift_sum
 -- name    : GlobalTheory.GalLift.Assembly.shift_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:39:42.077062+00:00
 -- url     : https://prove2.me/theorems/212a9fc5-85d6-5e23-ab58-125c3039b2dc

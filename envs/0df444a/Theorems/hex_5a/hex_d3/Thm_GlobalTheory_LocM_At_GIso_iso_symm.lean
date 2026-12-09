@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d3.Thm_GlobalTheory_LocM_At_GIso_iso_symm
 -- name    : GlobalTheory.LocM.At.GIso.iso_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:12:59.378783+00:00
 -- url     : https://prove2.me/theorems/5ad3fecf-2fed-55d4-b00d-0e466f7de95c

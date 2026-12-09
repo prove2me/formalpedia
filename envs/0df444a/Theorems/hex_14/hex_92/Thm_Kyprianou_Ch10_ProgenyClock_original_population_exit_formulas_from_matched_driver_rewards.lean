@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_92.Thm_Kyprianou_Ch10_ProgenyClock_original_population_exit_formulas_from_matched_driver_rewards
 -- name    : Kyprianou.Ch10.ProgenyClock.original_population_exit_formulas_from_matched_driver_rewards
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T15:21:54.246944+00:00
 -- url     : https://prove2.me/theorems/14925e04-4419-55e3-9595-f3e7e87ec4c4
