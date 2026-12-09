@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_41.Thm_GlobalTheory_CuspFrom_OrbitThick_orbitThick_of_flowMaj
 -- name    : GlobalTheory.CuspFrom.OrbitThick.orbitThick_of_flowMaj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:39:03.581474+00:00
 -- url     : https://prove2.me/theorems/e1416ac7-c1f8-5cfe-b5c5-63cd9f995cbb

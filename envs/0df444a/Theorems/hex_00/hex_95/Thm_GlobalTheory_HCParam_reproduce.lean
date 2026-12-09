@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_95.Thm_GlobalTheory_HCParam_reproduce
 -- name    : GlobalTheory.HCParam.reproduce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:04:44.885451+00:00
 -- url     : https://prove2.me/theorems/00958683-aff8-5c86-8d0c-cf758d3e82b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e2.Thm_GlobalTheory_SeeSaw_DenseRel_isContAut_zero
 -- name    : GlobalTheory.SeeSaw.DenseRel.isContAut_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:27:15.230226+00:00
 -- url     : https://prove2.me/theorems/cee2e749-8655-5010-b1dd-9e2496e0be5f

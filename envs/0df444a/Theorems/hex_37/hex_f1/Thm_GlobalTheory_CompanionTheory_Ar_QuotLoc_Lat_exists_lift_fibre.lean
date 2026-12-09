@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f1.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_Lat_exists_lift_fibre
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.Lat.exists_lift_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:13:47.970462+00:00
 -- url     : https://prove2.me/theorems/37f16367-c85a-5542-bad0-778a7cd7e346

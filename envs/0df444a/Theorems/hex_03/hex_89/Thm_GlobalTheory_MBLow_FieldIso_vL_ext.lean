@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_89.Thm_GlobalTheory_MBLow_FieldIso_vL_ext
 -- name    : GlobalTheory.MBLow.FieldIso.vL_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:17:10.280827+00:00
 -- url     : https://prove2.me/theorems/038905dd-be77-5c7e-bf5b-28f637009d13

@@ -60073,7 +60073,7 @@
 {"parent": "UpperTheory.Gal.TP.sphG_iff_cl", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_IsRegAlgTwistOfHalfIntegral", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.TP.sphG_iff_cl", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.TP.sphG_iff_cl", "child": "GlobalTheory.LocGL.IsSpeh.tw", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.contDiffOn_chartDbarOp_of_isEmbeddedHoloDisk", "child": "FiniteEnergyPlane_DiskSobolevJets", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.contDiffOn_chartDbarOp_of_isEmbeddedHoloDisk", "child": "FiniteEnergyPlane_DiskSobolevJets", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CuspFormHasTypeOfGoodParameter", "child": "Development_AbelianVarietyTheory_Statements_HeckeThetaIntegrals_ThetaIntegralsAgree", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CuspFormHasTypeOfGoodParameter", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_TypeAtOfDiscreteSeries", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CuspFormHasTypeOfGoodParameter", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CuspidalGridNodeType", "via": ["statement"]}

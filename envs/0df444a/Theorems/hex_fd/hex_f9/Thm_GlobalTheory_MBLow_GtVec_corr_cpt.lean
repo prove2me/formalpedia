@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f9.Thm_GlobalTheory_MBLow_GtVec_corr_cpt
 -- name    : GlobalTheory.MBLow.GtVec.corr_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:23:44.336631+00:00
 -- url     : https://prove2.me/theorems/fdf905fc-7b90-57a0-add2-2fb2ce1eabf3

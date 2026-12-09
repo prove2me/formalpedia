@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_81.Thm_Formalism_L2_SG_Pf_ZsVolFib_fib_mpr
 -- name    : Formalism.L2.SG.Pf.ZsVolFib.fib_mpr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:04:23.025541+00:00
 -- url     : https://prove2.me/theorems/ac81bad8-ee15-59c5-be21-fb71a3502154

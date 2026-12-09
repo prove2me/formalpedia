@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_cc.Thm_GlobalTheory_RedPt0Pend_mem_SP_of_coord_integral
 -- name    : GlobalTheory.RedPt0Pend.mem_SP_of_coord_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:41:51.903721+00:00
 -- url     : https://prove2.me/theorems/cdcc2a40-9873-5fdb-86b2-2574bbc4ddbe

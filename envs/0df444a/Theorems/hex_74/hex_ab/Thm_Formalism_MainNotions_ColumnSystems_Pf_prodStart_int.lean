@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ab.Thm_Formalism_MainNotions_ColumnSystems_Pf_prodStart_int
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.prodStart_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:05:27.366714+00:00
 -- url     : https://prove2.me/theorems/74ab5b4b-815b-5166-84b8-408d95bef09a

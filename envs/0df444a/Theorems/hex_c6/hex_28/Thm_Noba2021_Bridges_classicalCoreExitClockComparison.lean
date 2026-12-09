@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_28.Thm_Noba2021_Bridges_classicalCoreExitClockComparison
 -- name    : Noba2021.Bridges.classicalCoreExitClockComparison
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:11.497369+00:00
 -- url     : https://prove2.me/theorems/c628df0c-d544-5f59-aa4f-c8d918f81533

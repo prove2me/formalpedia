@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c4.Thm_GlobalTheory_Core_Rk_SchInt_sch_continuous_integrable
 -- name    : GlobalTheory.Core.Rk.SchInt.sch_continuous_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:46:03.677146+00:00
 -- url     : https://prove2.me/theorems/fec40b94-941b-5c9c-9c48-55863a9d065e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_30.Thm_PauliWeylQuantumRicci_k4_schur_quartic_bernstein
 -- name    : PauliWeylQuantumRicci.k4_schur_quartic_bernstein
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:35:15.760321+00:00
 -- url     : https://prove2.me/theorems/fc30bccd-c7e7-5cc7-ac9d-f5d299006626

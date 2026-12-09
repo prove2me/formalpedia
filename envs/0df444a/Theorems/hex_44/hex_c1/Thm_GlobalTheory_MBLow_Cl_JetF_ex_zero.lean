@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c1.Thm_GlobalTheory_MBLow_Cl_JetF_ex_zero
 -- name    : GlobalTheory.MBLow.Cl.JetF.ex_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:56:11.742482+00:00
 -- url     : https://prove2.me/theorems/44c1ba16-24ba-503e-afd4-4a47f5ebfdc3

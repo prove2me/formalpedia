@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_cc.Thm_GlobalTheory_SpanBall_jT_snd
 -- name    : GlobalTheory.SpanBall.jT_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:49:50.930483+00:00
 -- url     : https://prove2.me/theorems/b4ccc022-80f8-50a0-9d94-7bbda088916a

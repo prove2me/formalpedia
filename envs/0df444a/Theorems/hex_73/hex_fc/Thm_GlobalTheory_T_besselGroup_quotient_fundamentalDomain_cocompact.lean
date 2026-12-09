@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_fc.Thm_GlobalTheory_T_besselGroup_quotient_fundamentalDomain_cocompact
 -- name    : GlobalTheory.T.besselGroup_quotient_fundamentalDomain_cocompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:12:42.874846+00:00
 -- url     : https://prove2.me/theorems/73fcb79a-46bd-522a-985b-bda8a0ee5cd0

@@ -899,19 +899,19 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SizeAtHolds", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SizeAtHolds", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_TieTest", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SizeAtHolds", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__WeilRepresentationUnitaryPair_ea616377c41c0a47", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TypePartLeEigensystemPartPrincipalLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasLab", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SphericalEigenvaluesIndependentOfStandardFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowTypePartLeEigensystemPart", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDiscreteSeriesExists_0140fb83f6ff0c4c", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SphericalHeckeScalarOnSphericalVectors", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeCharacterisationPlacesPartsOfWeak", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSphericalEigensystemOfFiniteTypeWithParts", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchurConstantsExistOnChainOfCuspRapidDecay", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__WeilRepresentationUnitaryPair_ea616377c41c0a47", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TypePartLeEigensystemPartPrincipalLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasLab", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SphericalEigenvaluesIndependentOfStandardFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowTypePartLeEigensystemPart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDiscreteSeriesExists_0140fb83f6ff0c4c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SphericalHeckeScalarOnSphericalVectors", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeCharacterisationPlacesPartsOfWeak", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSphericalEigensystemOfFiniteTypeWithParts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchurConstantsExistOnChainOfCuspRapidDecay", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotE_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["solution", "statement"]}
 {"parent": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_RealAdelicFockSpace_MemLpSchM", "child": "PositivityTheory.SiegelWeilFormula.KFock.T_add", "via": ["statement"]}
 {"parent": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_RealAdelicFockSpace_MemLpSchM", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchroedingerPreservesAdelicSchwartz", "via": ["statement"]}
 {"parent": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_RealAdelicFockSpace_MemLpSchM", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_FockSpaces_IntSch", "via": ["statement"]}

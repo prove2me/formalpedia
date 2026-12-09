@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_50.Thm_Formalism_MainNotions_TestSideWords_symbol_spaces_le_pair_span
 -- name    : Formalism.MainNotions.TestSideWords.symbol_spaces_le_pair_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:47:35.496755+00:00
 -- url     : https://prove2.me/theorems/db50a439-ee6f-5a8a-82d3-2ae1ce0e6bdc

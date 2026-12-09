@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_1e.Thm_Formalism_MainNotions_Ext_Lw_card_ssIdx_eq
 -- name    : Formalism.MainNotions.Ext.Lw.card_ssIdx_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:10:38.616489+00:00
 -- url     : https://prove2.me/theorems/771e5fc8-2db8-5b6a-b291-992dc7dd6d93

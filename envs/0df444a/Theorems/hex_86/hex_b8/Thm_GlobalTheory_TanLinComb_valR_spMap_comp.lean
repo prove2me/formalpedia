@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b8.Thm_GlobalTheory_TanLinComb_valR_spMap_comp
 -- name    : GlobalTheory.TanLinComb.valR_spMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:09:20.686935+00:00
 -- url     : https://prove2.me/theorems/86b8630f-5028-5990-9346-568c1620d8ab

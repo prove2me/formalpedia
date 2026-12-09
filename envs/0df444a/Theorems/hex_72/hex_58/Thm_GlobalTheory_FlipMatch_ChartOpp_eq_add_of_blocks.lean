@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_58.Thm_GlobalTheory_FlipMatch_ChartOpp_eq_add_of_blocks
 -- name    : GlobalTheory.FlipMatch.ChartOpp.eq_add_of_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:44:42.912411+00:00
 -- url     : https://prove2.me/theorems/7258f633-193b-51e9-bea2-c385bfda8119

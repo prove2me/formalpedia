@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_98.Thm_GlobalTheory_SeeSaw_DenseRel_sobCont_smul
 -- name    : GlobalTheory.SeeSaw.DenseRel.sobCont_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:33:27.758243+00:00
 -- url     : https://prove2.me/theorems/e2983445-faf4-5e26-99d5-70c9e11141c9

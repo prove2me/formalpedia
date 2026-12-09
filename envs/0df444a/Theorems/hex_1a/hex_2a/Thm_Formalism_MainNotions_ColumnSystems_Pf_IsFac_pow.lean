@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2a.Thm_Formalism_MainNotions_ColumnSystems_Pf_IsFac_pow
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.IsFac.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:41:55.669025+00:00
 -- url     : https://prove2.me/theorems/1a2a804d-e321-5bcb-b5d7-3c35936e8cf4

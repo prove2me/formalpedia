@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e4.Thm_GlobalTheory_MixTargetProof_dagger_ofAdj
 -- name    : GlobalTheory.MixTargetProof.dagger_ofAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:17:26.497409+00:00
 -- url     : https://prove2.me/theorems/12e400c1-5a99-523f-b740-c9f76791eeea

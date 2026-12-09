@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_5b.Thm_GlobalTheory_OrthFrames_gm_isHermitian
 -- name    : GlobalTheory.OrthFrames.gm_isHermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:33:02.732834+00:00
 -- url     : https://prove2.me/theorems/935bd159-c86b-5292-a779-bd4a0f21cd53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b9.Thm_Formalism_L2_DIV_one_le_Q
 -- name    : Formalism.L2.DIV.one_le_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:47:44.235747+00:00
 -- url     : https://prove2.me/theorems/b1b99334-1d57-5275-9386-106df6b4480d

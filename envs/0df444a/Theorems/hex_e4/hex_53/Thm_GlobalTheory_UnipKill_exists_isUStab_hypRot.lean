@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_53.Thm_GlobalTheory_UnipKill_exists_isUStab_hypRot
 -- name    : GlobalTheory.UnipKill.exists_isUStab_hypRot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:47:27.253136+00:00
 -- url     : https://prove2.me/theorems/e453d3d8-0c06-5d19-a2c7-475172e05a11

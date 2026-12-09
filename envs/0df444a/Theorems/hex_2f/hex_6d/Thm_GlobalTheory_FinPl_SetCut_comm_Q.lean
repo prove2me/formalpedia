@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_6d.Thm_GlobalTheory_FinPl_SetCut_comm_Q
 -- name    : GlobalTheory.FinPl.SetCut.comm_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:48:59.797884+00:00
 -- url     : https://prove2.me/theorems/2f6db58b-88ab-5e83-a1e5-22b59139ea33

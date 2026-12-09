@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_57.Thm_GlobalTheory_CompanionTheory_MPDict_PowRep_isHermRep_pow
 -- name    : GlobalTheory.CompanionTheory.MPDict.PowRep.isHermRep_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:10:31.702093+00:00
 -- url     : https://prove2.me/theorems/0b5748ce-3d39-5855-94c1-a35ad5d9675c

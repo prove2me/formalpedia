@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_82.Thm_GlobalTheory_MBLow_GtVec_red_comp
 -- name    : GlobalTheory.MBLow.GtVec.red_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:56:19.854957+00:00
 -- url     : https://prove2.me/theorems/cb82bbf2-4d3d-50f2-812d-d8e18f38b127

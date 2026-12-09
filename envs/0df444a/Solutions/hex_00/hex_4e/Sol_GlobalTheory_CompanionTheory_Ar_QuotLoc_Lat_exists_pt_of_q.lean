@@ -1,0 +1,88 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Ar.QuotLoc.Lat.exists_pt_of_q
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-09T20:41:52.712006+00:00
+-- url     : https://prove2.me/submissions/0170a52c-384f-49ba-8bce-da150d6cdf22
+
+import Mathlib
+import Definitions.hex_f1.hex_68.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_SlopeBoundSt
+import Definitions.hex_61.hex_9e.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_ArchBetween
+import Definitions.hex_5c.hex_cc.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BdryChart
+import Definitions.hex_33.hex_ea.Def_Development_AutomorphicSpectrum_Definitions_MetricPeriods_ClopenCondOnto
+import Definitions.hex_4f.hex_f8.Def_Development_AbelianVarietyTheory_Definitions_Uniformization_PointEqOfSubsingleton
+import Definitions.hex_d6.hex_b9.Def_Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissiblePadicIntMaximalIdeal
+import Definitions.hex_11.hex_5f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion
+import Definitions.hex_58.hex_d6.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer
+import Definitions.hex_f8.hex_01.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement
+import Definitions.hex_f2.hex_e2.Def_Development_AbelianVarietyTheory_PublishedTheorems_SemiabelianTori_GeometricallyConnectedSplitTorusAff
+import Definitions.hex_55.hex_fa.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_IsAbLift
+import Definitions.hex_2c.hex_60.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsLinearLiftOfAdditiveFamily
+import Definitions.hex_39.hex_3a.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExponentialSurjectiveSemiabelianStatement
+import Definitions.hex_25.hex_e4.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsHolPtsOfFamExp
+import Definitions.hex_e7.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_HomBaseChangeBijectiveOfLeNilradical
+import Definitions.hex_6b.hex_22.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_GeometricallyConnectedOfIsPullbackOfSurjective
+import Definitions.hex_db.hex_23.Def_Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_AppellHumbertUnifTangentWeilPairing
+import Definitions.hex_9a.hex_0d.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsoFreePerpLabelKernelWeights
+import Definitions.hex_7e.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsLocalThetaSectionFibreNonzero
+import Definitions.hex_67.hex_39.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsHolToFibPtAndCompFibre
+import Definitions.hex_e7.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsLinearEquivLift
+import Definitions.hex_ec.hex_3d.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_PreimageEqTopOfSurjective
+import Definitions.hex_a5.hex_4f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_HolPairA
+import Definitions.hex_3b.hex_cf.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_HolUnifPeriodMatrixRight
+import Theorems.hex_51.hex_56.Thm_GlobalTheory_AbelianProjective_exists_point
+import Theorems.hex_ce.hex_92.Thm_GlobalTheory_AlgGroup_exists_point
+import Theorems.hex_c9.hex_e8.Thm_GlobalTheory_ArcPoint_exists_point
+import Theorems.hex_ca.hex_b1.Thm_GlobalTheory_BoxSection_exists_point
+import Theorems.hex_66.hex_cc.Thm_GlobalTheory_FormalPoint_exists_point
+import Theorems.hex_61.hex_76.Thm_GlobalTheory_FullPoint_IsFibre_ext
+import Theorems.hex_5b.hex_12.Thm_GlobalTheory_GradedBezoutCount_exists_point
+import Theorems.hex_26.hex_b0.Thm_GlobalTheory_HeckeTate_IsUnimod_ext
+import Theorems.hex_9c.hex_31.Thm_GlobalTheory_LevCover_RepTors_ext
+import Theorems.hex_05.hex_28.Thm_GlobalTheory_LocTriv_exists_point
+import Theorems.hex_1f.hex_86.Thm_GlobalTheory_OpenSubgroupScheme_exists_point
+import Theorems.hex_d1.hex_07.Thm_GlobalTheory_PullLinear_exists_point
+import Theorems.hex_73.hex_b9.Thm_GlobalTheory_Retract_surjective
+import Theorems.hex_c6.hex_90.Thm_GlobalTheory_SS_TorusSlice_exists_point
+import Theorems.hex_bc.hex_5f.Thm_GlobalTheory_ShapePull_exists_point
+import Theorems.hex_c2.hex_e9.Thm_GlobalTheory_SharpAdjoint_exists_point
+import Theorems.hex_94.hex_0d.Thm_GlobalTheory_SqZero_IsAway_ext
+import Theorems.hex_0e.hex_19.Thm_GlobalTheory_TorsionZero_exists_point
+import Theorems.hex_d0.hex_b5.Thm_GlobalTheory_TorusGrading_exists_point
+import Theorems.hex_c9.hex_53.Thm_GlobalTheory_UU_UnitCob_exists_point
+import Theorems.hex_1d.hex_b5.Thm_GlobalTheory_UU_UnitRigid_exists_point
+import Theorems.hex_b9.hex_b6.Thm_GlobalTheory_ZH_ConeClosed_exists_point
+import Theorems.hex_32.hex_70.Thm_GlobalTheory_ZH_ConePrime_exists_point
+import Theorems.hex_83.hex_0c.Thm_GlobalTheory_ZH_LocThetaConv_exists_point
+import Theorems.hex_42.hex_75.Thm_GlobalTheory_ZH_SecProp_exists_point
+import Theorems.hex_1d.hex_ce.Thm_GlobalTheory_ZM_PELRep_exists_point
+import Theorems.hex_db.hex_c1.Thm_GlobalTheory_ZM_SFam_exists_point
+import Theorems.hex_a8.hex_4f.Thm_GlobalTheory_torusExtension_smooth_geometricallyConnected
+import Theorems.hex_d6.hex_dd.Thm_ReciprocityTheory_L2DbarEstimates_C_ext
+import Theorems.hex_ff.hex_1c.Thm_ReciprocityTheory_L2DbarEstimates_ext
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField TensorProduct Filter Topology Matrix
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.Semi GlobalTheory.CompanionTheory.Ar
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.QuotLoc GlobalTheory.CompanionTheory.Ar.QuotLoc.Lat
+open GlobalTheory.CompanionTheory.Ar.Flat
+namespace GlobalTheory.CompanionTheory.Ar.QuotLoc.Lat
+theorem _root_.solution {G : Over (Sp ℂ)} [GrpObj G] (τ : TorusExtension G) (x : 𝟙_ (Over (Sp ℂ)) ⟶ τ.B) :
+    ∃ s : 𝟙_ (Over (Sp ℂ)) ⟶ G, s ≫ τ.q = x := by
+  have hs : Smooth τ.q.left := (GlobalTheory.torusExtension_smooth_geometricallyConnected G τ).1
+  have := τ.q_surjective
+  obtain ⟨p, hp⟩ := τ.q.left.surjective (x.left (IsLocalRing.closedPoint ℂ))
+  obtain ⟨g, hg, -⟩ := GlobalTheory.ZH.LocThetaConv.exists_point (K := ℂ) τ.q.left x.left ⊤ p trivial hp
+  have hw : g ≫ G.hom = (𝟙_ (Over (Sp ℂ))).hom := by
+    rw [← Over.w τ.q, ← Category.assoc, hg]
+    exact Over.w x
+  exact ⟨Over.homMk g hw, Over.OverMorphism.ext hg⟩
+end GlobalTheory.CompanionTheory.Ar.QuotLoc.Lat

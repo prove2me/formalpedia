@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0f.Thm_GlobalTheory_SecJet_epsScaleR_mul
 -- name    : GlobalTheory.SecJet.epsScaleR_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:29:59.765113+00:00
 -- url     : https://prove2.me/theorems/e90f617e-0083-51f0-8231-d8851ee56b80

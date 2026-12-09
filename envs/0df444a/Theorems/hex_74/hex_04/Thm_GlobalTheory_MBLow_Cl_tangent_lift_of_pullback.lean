@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_04.Thm_GlobalTheory_MBLow_Cl_tangent_lift_of_pullback
 -- name    : GlobalTheory.MBLow.Cl.tangent_lift_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:12:29.697235+00:00
 -- url     : https://prove2.me/theorems/740485c8-0ad2-5e5e-8ef3-a217fce94e3b

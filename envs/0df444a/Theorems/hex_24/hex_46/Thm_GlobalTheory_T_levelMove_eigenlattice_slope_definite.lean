@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_46.Thm_GlobalTheory_T_levelMove_eigenlattice_slope_definite
 -- name    : GlobalTheory.T.levelMove_eigenlattice_slope_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:08:04.732622+00:00
 -- url     : https://prove2.me/theorems/24467ee0-cd7f-5140-ad82-9d21c6f8815e

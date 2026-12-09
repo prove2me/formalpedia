@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_91.Thm_GlobalTheory_MBLow_Cl_thetaChar_entire_ne_zero_automorphy
 -- name    : GlobalTheory.MBLow.Cl.thetaChar_entire_ne_zero_automorphy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:53:18.244127+00:00
 -- url     : https://prove2.me/theorems/19917720-d19e-5f7e-93b6-8c0e31fa2c97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_9e.Thm_GlobalTheory_MBLow_Cl_CubHol_psum_eA
 -- name    : GlobalTheory.MBLow.Cl.CubHol.psum_eA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:09:27.516294+00:00
 -- url     : https://prove2.me/theorems/459e59df-ef68-523e-8b7c-5130993955de

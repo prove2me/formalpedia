@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_40.Thm_GlobalTheory_SUVolLower_countable_inReal
 -- name    : GlobalTheory.SUVolLower.countable_inReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:20:33.122535+00:00
 -- url     : https://prove2.me/theorems/5440f15d-ad7c-5f5f-b29e-8206bd4853cd

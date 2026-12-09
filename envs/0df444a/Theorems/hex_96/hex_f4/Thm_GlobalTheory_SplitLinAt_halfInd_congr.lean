@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f4.Thm_GlobalTheory_SplitLinAt_halfInd_congr
 -- name    : GlobalTheory.SplitLinAt.halfInd_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:31:22.027437+00:00
 -- url     : https://prove2.me/theorems/96f469a7-379b-527d-a84d-3bf07c6e63e8

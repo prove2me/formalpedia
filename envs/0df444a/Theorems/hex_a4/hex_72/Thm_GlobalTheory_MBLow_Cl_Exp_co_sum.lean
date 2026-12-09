@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_72.Thm_GlobalTheory_MBLow_Cl_Exp_co_sum
 -- name    : GlobalTheory.MBLow.Cl.Exp.co_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:50:29.126653+00:00
 -- url     : https://prove2.me/theorems/a4724b9f-3317-521c-abd1-36cb537ccd59

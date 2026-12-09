@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ce.Thm_Formalism_MainNotions_ColumnSystems_Pf_dEps_U
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.dEps_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:00:02.034221+00:00
 -- url     : https://prove2.me/theorems/38ce6685-af5d-5333-9781-500a1719f96e

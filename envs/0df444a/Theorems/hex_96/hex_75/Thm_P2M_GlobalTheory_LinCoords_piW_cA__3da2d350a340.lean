@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_75.Thm_P2M_GlobalTheory_LinCoords_piW_cA__3da2d350a340
 -- name    : P2M_GlobalTheory_LinCoords_piW_cA__3da2d350a340
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:54:32.857344+00:00
 -- url     : https://prove2.me/theorems/9675130f-985b-5861-830c-65d754510088

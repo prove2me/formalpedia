@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ac.Thm_DiscreteGroups_T1_G_piInv
 -- name    : DiscreteGroups.T1.G.piInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:44:03.737687+00:00
 -- url     : https://prove2.me/theorems/18ac1fee-fe97-573a-b3eb-fcd3c6773de2

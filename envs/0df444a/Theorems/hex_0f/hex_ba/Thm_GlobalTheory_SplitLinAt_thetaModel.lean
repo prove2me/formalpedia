@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ba.Thm_GlobalTheory_SplitLinAt_thetaModel
 -- name    : GlobalTheory.SplitLinAt.thetaModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:30:33.396767+00:00
 -- url     : https://prove2.me/theorems/0fba8b80-4394-54f8-bda3-1eb8e6154a0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_95.Thm_Formalism_L2_Ker_phiQ_suppB
 -- name    : Formalism.L2.Ker.phiQ_suppB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:05:00.923484+00:00
 -- url     : https://prove2.me/theorems/af95cc76-5e32-5b6c-8bc3-2e62100b2a12

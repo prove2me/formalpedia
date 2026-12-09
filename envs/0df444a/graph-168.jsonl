@@ -66699,7 +66699,7 @@
 {"parent": "GlobalTheory.HkIntegral.theta_low", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLocalRingTrivSqZeroExt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.theta_low", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegralScalarOfPulledBackGeneratorExtendsModelStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.theta_low", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIsRigIsoOfBaseChangeStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkIntegral.theta_low", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.HkIntegral.theta_low", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.theta_low", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsProperModelOfExtendsFibreIsogenyStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.theta_low", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsLinearHeckeIsogenyInverseUpToPSqStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.theta_low", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IntegralIff", "via": ["solution", "statement"]}

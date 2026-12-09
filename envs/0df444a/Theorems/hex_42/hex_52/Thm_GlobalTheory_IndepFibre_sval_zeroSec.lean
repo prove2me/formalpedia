@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_52.Thm_GlobalTheory_IndepFibre_sval_zeroSec
 -- name    : GlobalTheory.IndepFibre.sval_zeroSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:46:50.52558+00:00
 -- url     : https://prove2.me/theorems/4252a113-95b9-5987-a2dc-1060a7c334af

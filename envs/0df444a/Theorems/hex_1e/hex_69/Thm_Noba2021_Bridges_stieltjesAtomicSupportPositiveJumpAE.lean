@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_69.Thm_Noba2021_Bridges_stieltjesAtomicSupportPositiveJumpAE
 -- name    : Noba2021.Bridges.stieltjesAtomicSupportPositiveJumpAE
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:28.537147+00:00
 -- url     : https://prove2.me/theorems/1e69767e-9bc3-5125-a3db-b1734050d3ba

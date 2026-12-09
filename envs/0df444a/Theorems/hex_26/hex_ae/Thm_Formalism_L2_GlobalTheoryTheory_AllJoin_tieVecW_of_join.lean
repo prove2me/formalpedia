@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ae.Thm_Formalism_L2_GlobalTheoryTheory_AllJoin_tieVecW_of_join
 -- name    : Formalism.L2.GlobalTheoryTheory.AllJoin.tieVecW_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:03:58.784469+00:00
 -- url     : https://prove2.me/theorems/26ae1d54-ed41-59fc-8dc7-904d4197c205

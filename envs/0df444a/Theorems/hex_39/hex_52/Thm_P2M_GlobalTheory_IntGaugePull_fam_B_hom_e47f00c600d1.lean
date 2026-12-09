@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_52.Thm_P2M_GlobalTheory_IntGaugePull_fam_B_hom_e47f00c600d1
 -- name    : P2M_GlobalTheory_IntGaugePull_fam_B_hom_e47f00c600d1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:39:34.600669+00:00
 -- url     : https://prove2.me/theorems/3952c373-ee96-543b-93fb-d7e0c1478f4e

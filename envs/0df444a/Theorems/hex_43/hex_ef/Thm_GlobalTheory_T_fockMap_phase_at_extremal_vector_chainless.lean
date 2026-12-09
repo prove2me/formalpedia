@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ef.Thm_GlobalTheory_T_fockMap_phase_at_extremal_vector_chainless
 -- name    : GlobalTheory.T.fockMap_phase_at_extremal_vector_chainless
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:41:15.725729+00:00
 -- url     : https://prove2.me/theorems/43efb1fa-e92d-50da-a808-95866493e290

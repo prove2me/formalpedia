@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e3.Thm_GlobalTheory_MBLow_Cl_JetF_mem_wchart
 -- name    : GlobalTheory.MBLow.Cl.JetF.mem_wchart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:53:13.082117+00:00
 -- url     : https://prove2.me/theorems/3fe30c91-9e4f-5f12-87f6-72b70bd321f8

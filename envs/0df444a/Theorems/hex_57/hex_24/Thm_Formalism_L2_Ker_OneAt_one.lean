@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_24.Thm_Formalism_L2_Ker_OneAt_one
 -- name    : Formalism.L2.Ker.OneAt.one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:02:59.543436+00:00
 -- url     : https://prove2.me/theorems/5724581b-1731-51c3-8ce9-e6fab7245027

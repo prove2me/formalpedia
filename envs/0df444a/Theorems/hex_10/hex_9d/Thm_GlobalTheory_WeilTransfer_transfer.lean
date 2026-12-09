@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9d.Thm_GlobalTheory_WeilTransfer_transfer
 -- name    : GlobalTheory.WeilTransfer.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:18:36.362262+00:00
 -- url     : https://prove2.me/theorems/109df42a-63c3-5101-92e0-c5576fc01bcc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c9.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_ChartUnif_ptMap_surjective
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.ChartUnif.ptMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:13:04.070459+00:00
 -- url     : https://prove2.me/theorems/35c971ab-3e7b-5890-98d6-731efcff6808

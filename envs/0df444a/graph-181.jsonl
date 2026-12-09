@@ -18335,10 +18335,10 @@
 {"parent": "GlobalTheory.CompanionTheory.RankinSelberg.IdeleDomain.pri_eq_diagonal", "child": "GroundTheory_GlobalFields_TateThesis_IdeleMeasureQuotient", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RankinSelberg.IdeleDomain.pri_eq_diagonal", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RankinSelberg.IdeleDomain.pri_eq_diagonal", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FundamentalDomainDescription", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.unitary_conjugacy_sign_product", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_IsobaricBaseChange_IntegralCoefficientBaseChange_UnitaryBaseChangeCharacters_UnitaryBaseChangeLinks_UnitaryConjugacySignProduct", "via": ["statement"]}
-{"parent": "GlobalTheory.T.unitary_conjugacy_sign_product", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsUnifAt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.unitary_conjugacy_sign_product", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.T.unitary_conjugacy_sign_product", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_IsobaricBaseChange_IntegralCoefficientBaseChange_UnitaryBaseChangeCharacters_UnitaryBaseChangeLinks_UnitaryConjugacySignProductStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.unitary_conjugacy_sign_product", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_IsobaricBaseChange_IntegralCoefficientBaseChange_UnitaryBaseChangeCharacters_UnitaryBaseChangeLinks_UnitaryConjugacySignProduct", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.unitary_conjugacy_sign_product", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsUnifAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.unitary_conjugacy_sign_product", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.unitary_conjugacy_sign_product", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_IsobaricBaseChange_IntegralCoefficientBaseChange_UnitaryBaseChangeCharacters_UnitaryBaseChangeLinks_UnitaryConjugacySignProductStatement", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.N.ExtNRows3.thetaT_injective_and_finrank_Zj_eq_D0_of_surjective", "child": "Formalism_LocalToGlobal_NormalizedHeckeFactors_BaseRowsEqRecordRows", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.N.ExtNRows3.thetaT_injective_and_finrank_Zj_eq_D0_of_surjective", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_RowSideDetermined", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.N.ExtNRows3.thetaT_injective_and_finrank_Zj_eq_D0_of_surjective", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_BaseRowsEqRecordRows", "via": ["solution", "statement"]}
@@ -91906,18 +91906,18 @@
 {"parent": "UpperTheory.KN.exists_unit_identification_single_integral", "child": "Development_AutomorphicArithmetic_CyclotomicBounds_DeRhamLattices_ExistsUnitIdentificationSingleIntegral", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k3156", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k1830", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Development_AbelianVarietyTheory_PublishedTheorems_BesselIntegrals_BesselXiIntegrable", "via": ["statement"]}
-{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Formalism.FourierDecayAlt.P.Qx7.Rep.pp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Formalism_HermitianCurvature_HerGenC", "via": ["statement"]}
-{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "GlobalTheory.HCXi.LeOne.base", "via": ["statement"]}
-{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_Cut_BPEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutLimENF", "via": ["statement"]}
-{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.IsPol.up", "via": ["statement"]}
-{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CapelliEigenfunctionBoundThreePlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SupWOfSup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["statement"]}
-{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CapelliEigenfunctionBoundThreePlacesStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Development_AbelianVarietyTheory_PublishedTheorems_BesselIntegrals_BesselXiIntegrable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Formalism.FourierDecayAlt.P.Qx7.Rep.pp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Formalism_HermitianCurvature_HerGenC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "GlobalTheory.HCXi.LeOne.base", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_Cut_BPEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutLimENF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.IsPol.up", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CapelliEigenfunctionBoundThreePlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SupWOfSup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.capelli_eigenfunction_bound_three_places", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CapelliEigenfunctionBoundThreePlacesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.eigen_good_of_admissibility", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_EigenGoodOfAdmissibility", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.eigen_good_of_admissibility", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ThetaMod", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.eigen_good_of_admissibility", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_GoodIdempotentFixesOfOnlySeriesOfLabelActs", "via": ["solution", "statement"]}

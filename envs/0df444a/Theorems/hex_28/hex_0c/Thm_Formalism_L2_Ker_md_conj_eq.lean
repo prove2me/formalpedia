@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0c.Thm_Formalism_L2_Ker_md_conj_eq
 -- name    : Formalism.L2.Ker.md_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:46:26.542037+00:00
 -- url     : https://prove2.me/theorems/280c8a09-9e2e-5a26-bc0a-6e7818ac7356

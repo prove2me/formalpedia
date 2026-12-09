@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f2.Thm_Formalism_L2_Ker_phiT_cB
 -- name    : Formalism.L2.Ker.phiT_cB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:46:33.768198+00:00
 -- url     : https://prove2.me/theorems/3ff2cd18-9183-5a09-af29-4a627b2ce106

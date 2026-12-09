@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c3.Thm_GlobalTheory_CompanionTheory_SigL_measurable_toX
 -- name    : GlobalTheory.CompanionTheory.SigL.measurable_toX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:43:44.283746+00:00
 -- url     : https://prove2.me/theorems/0fc378a0-ec27-5486-b03a-1c67e44019fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_51.Thm_Formalism_L2_DIV_delta_nonneg
 -- name    : Formalism.L2.DIV.delta_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:06:34.075533+00:00
 -- url     : https://prove2.me/theorems/4051ecf7-2bbe-59d2-bcea-c6bf507544a4

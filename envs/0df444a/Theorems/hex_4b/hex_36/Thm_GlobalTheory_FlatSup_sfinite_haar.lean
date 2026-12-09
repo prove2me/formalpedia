@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_36.Thm_GlobalTheory_FlatSup_sfinite_haar
 -- name    : GlobalTheory.FlatSup.sfinite_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:18:32.807745+00:00
 -- url     : https://prove2.me/theorems/4b36c6ac-3789-520c-9946-cc40db643f0d

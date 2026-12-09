@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.two_phase_rebuilding
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-09T12:06:48.538714+00:00
 -- url     : https://prove2.me/submissions/47e0726c-c68d-4ed2-a989-77a5c04d7322
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_5c.hex_7b.Thm_DynApproxIdx_Main_phase_history_bounds
 import Theorems.hex_50.hex_db.Thm_DynApproxIdx_Main_phase_replay_simulation

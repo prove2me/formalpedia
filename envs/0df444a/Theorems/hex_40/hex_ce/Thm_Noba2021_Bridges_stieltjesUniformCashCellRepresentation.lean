@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ce.Thm_Noba2021_Bridges_stieltjesUniformCashCellRepresentation
 -- name    : Noba2021.Bridges.stieltjesUniformCashCellRepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:33.418558+00:00
 -- url     : https://prove2.me/theorems/40ceb783-0dcd-5b24-bcdd-98ff91b74f95

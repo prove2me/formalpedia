@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_69.Thm_GlobalTheory_MBLow_JetBC_chartwise_id
 -- name    : GlobalTheory.MBLow.JetBC.chartwise_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:25:33.90929+00:00
 -- url     : https://prove2.me/theorems/426954e4-1237-582e-9d88-df2c04bf729f

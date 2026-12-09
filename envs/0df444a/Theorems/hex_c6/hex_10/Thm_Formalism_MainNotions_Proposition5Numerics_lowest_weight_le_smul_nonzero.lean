@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_10.Thm_Formalism_MainNotions_Proposition5Numerics_lowest_weight_le_smul_nonzero
 -- name    : Formalism.MainNotions.Proposition5Numerics.lowest_weight_le_smul_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:07:44.798949+00:00
 -- url     : https://prove2.me/theorems/c610e428-ec98-5ba2-8e56-1d0262e92c22

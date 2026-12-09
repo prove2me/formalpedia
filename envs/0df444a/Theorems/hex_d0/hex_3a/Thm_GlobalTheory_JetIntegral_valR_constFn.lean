@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3a.Thm_GlobalTheory_JetIntegral_valR_constFn
 -- name    : GlobalTheory.JetIntegral.valR_constFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:15:19.218285+00:00
 -- url     : https://prove2.me/theorems/d03a211a-d857-5313-8b19-992665b00fb6

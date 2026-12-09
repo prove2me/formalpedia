@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_96.Thm_Formalism_MainNotions_Proposition5Numerics_sum_of_span
 -- name    : Formalism.MainNotions.Proposition5Numerics.sum_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:10:22.962148+00:00
 -- url     : https://prove2.me/theorems/68966064-33ce-5df3-bf73-92dd44d7bf0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b5.Thm_GlobalTheory_PointMap_homO_act
 -- name    : GlobalTheory.PointMap.homO_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:30:19.216075+00:00
 -- url     : https://prove2.me/theorems/8ab5275e-09bf-57d2-a915-3d4c4925765f

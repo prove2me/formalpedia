@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_de.Thm_GlobalTheory_MomFin_U_transport
 -- name    : GlobalTheory.MomFin.U_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:47:50.939598+00:00
 -- url     : https://prove2.me/theorems/0adeb416-565a-54e6-8f90-99d97bab3edf

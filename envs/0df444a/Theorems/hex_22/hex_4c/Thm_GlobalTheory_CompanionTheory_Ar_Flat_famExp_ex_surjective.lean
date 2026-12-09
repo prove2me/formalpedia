@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_4c.Thm_GlobalTheory_CompanionTheory_Ar_Flat_famExp_ex_surjective
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.famExp_ex_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:32:29.622848+00:00
 -- url     : https://prove2.me/theorems/224c5210-0b18-50da-9d9f-a81bc0297117

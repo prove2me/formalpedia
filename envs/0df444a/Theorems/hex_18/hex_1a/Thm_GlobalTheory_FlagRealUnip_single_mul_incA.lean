@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_1a.Thm_GlobalTheory_FlagRealUnip_single_mul_incA
 -- name    : GlobalTheory.FlagRealUnip.single_mul_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:47:28.400377+00:00
 -- url     : https://prove2.me/theorems/181a9def-065a-5f98-999d-9c3897980909

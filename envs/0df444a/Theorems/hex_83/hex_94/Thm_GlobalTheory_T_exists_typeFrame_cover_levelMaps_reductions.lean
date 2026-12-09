@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_94.Thm_GlobalTheory_T_exists_typeFrame_cover_levelMaps_reductions
 -- name    : GlobalTheory.T.exists_typeFrame_cover_levelMaps_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:11:47.329483+00:00
 -- url     : https://prove2.me/theorems/8394ed04-bb07-5323-8dbf-83f22e951965

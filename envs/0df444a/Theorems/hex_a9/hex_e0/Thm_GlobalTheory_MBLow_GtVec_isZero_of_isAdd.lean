@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e0.Thm_GlobalTheory_MBLow_GtVec_isZero_of_isAdd
 -- name    : GlobalTheory.MBLow.GtVec.isZero_of_isAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:49:41.142517+00:00
 -- url     : https://prove2.me/theorems/a9e0ba30-0af0-5506-aa38-b1aec3d59f96

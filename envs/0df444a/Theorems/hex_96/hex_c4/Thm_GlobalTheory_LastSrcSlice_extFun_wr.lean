@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c4.Thm_GlobalTheory_LastSrcSlice_extFun_wr
 -- name    : GlobalTheory.LastSrcSlice.extFun_wr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:13:46.620673+00:00
 -- url     : https://prove2.me/theorems/96c4ffba-358b-5b78-8bae-228dc65ec847

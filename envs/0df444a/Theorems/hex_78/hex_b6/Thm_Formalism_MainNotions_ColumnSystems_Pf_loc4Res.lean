@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b6.Thm_Formalism_MainNotions_ColumnSystems_Pf_loc4Res
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.loc4Res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:04:43.960945+00:00
 -- url     : https://prove2.me/theorems/78b6fdac-9aa6-5201-a730-07843a4a7c10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d7.Thm_GlobalTheory_T_coreChain_lifts_surjective_of_evenRank
 -- name    : GlobalTheory.T.coreChain_lifts_surjective_of_evenRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:06:14.807346+00:00
 -- url     : https://prove2.me/theorems/b4d7eb7b-2fd1-5ccb-8324-51a1c6335d9d

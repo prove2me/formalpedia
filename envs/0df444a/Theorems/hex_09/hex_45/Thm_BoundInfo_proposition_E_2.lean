@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_45.Thm_BoundInfo_proposition_E_2
 -- name    : BoundInfo.proposition_E_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T04:21:36.646294+00:00
 -- url     : https://prove2.me/theorems/0945c634-6989-5b41-95c1-fd7289ed1eeb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b3.Thm_GlobalTheory_Irr_irr
 -- name    : GlobalTheory.Irr.irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:09:37.709454+00:00
 -- url     : https://prove2.me/theorems/deb3f1ce-0a00-5411-bca4-6c58c7e03d75

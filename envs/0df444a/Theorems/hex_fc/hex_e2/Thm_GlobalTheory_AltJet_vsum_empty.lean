@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e2.Thm_GlobalTheory_AltJet_vsum_empty
 -- name    : GlobalTheory.AltJet.vsum_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:53:02.055773+00:00
 -- url     : https://prove2.me/theorems/fce2b00d-8ca8-523d-8fd8-29ec3a4183b8

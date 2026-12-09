@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_79.Thm_Formalism_L2_Col_coordLattice_selfDual_eq_std
 -- name    : Formalism.L2.Col.coordLattice_selfDual_eq_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:57:43.127792+00:00
 -- url     : https://prove2.me/theorems/b979aeda-4bfa-5005-ad8f-70a2c462d4d7

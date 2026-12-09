@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ce.Thm_GlobalTheory_SecJet_TanComb_zeroPt_epsScale
 -- name    : GlobalTheory.SecJet.TanComb.zeroPt_epsScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:32:22.422489+00:00
 -- url     : https://prove2.me/theorems/daceb2ba-0b4e-526f-9bab-0791c6aea39f

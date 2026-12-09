@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f5.Thm_GlobalTheory_VacLinW_symp_eq_zero_of_comp
 -- name    : GlobalTheory.VacLinW.symp_eq_zero_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:11:12.016484+00:00
 -- url     : https://prove2.me/theorems/74f5dc90-e0a3-5af1-8813-9546bea15f5e

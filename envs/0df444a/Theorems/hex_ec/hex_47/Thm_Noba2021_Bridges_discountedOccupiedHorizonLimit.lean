@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_47.Thm_Noba2021_Bridges_discountedOccupiedHorizonLimit
 -- name    : Noba2021.Bridges.discountedOccupiedHorizonLimit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:44.001796+00:00
 -- url     : https://prove2.me/theorems/ec473652-6453-5de3-8a5e-79c9bd757835

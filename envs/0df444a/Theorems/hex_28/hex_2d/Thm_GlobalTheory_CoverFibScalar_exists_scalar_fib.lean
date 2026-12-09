@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2d.Thm_GlobalTheory_CoverFibScalar_exists_scalar_fib
 -- name    : GlobalTheory.CoverFibScalar.exists_scalar_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:07:28.562379+00:00
 -- url     : https://prove2.me/theorems/282deae2-5d6c-5bb8-b926-839786fcb478

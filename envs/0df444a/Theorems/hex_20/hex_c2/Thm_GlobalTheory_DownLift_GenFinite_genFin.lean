@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c2.Thm_GlobalTheory_DownLift_GenFinite_genFin
 -- name    : GlobalTheory.DownLift.GenFinite.genFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:48:30.018489+00:00
 -- url     : https://prove2.me/theorems/20c295da-56e7-5336-bf3f-fd500bc5cd33

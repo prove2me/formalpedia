@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_52.Thm_Formalism_L2_Ker_fE_val
 -- name    : Formalism.L2.Ker.fE_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:46:20.080782+00:00
 -- url     : https://prove2.me/theorems/565222e5-bc73-5c90-a159-3610d3b200db

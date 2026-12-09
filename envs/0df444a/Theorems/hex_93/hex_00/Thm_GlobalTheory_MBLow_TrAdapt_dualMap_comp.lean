@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_00.Thm_GlobalTheory_MBLow_TrAdapt_dualMap_comp
 -- name    : GlobalTheory.MBLow.TrAdapt.dualMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:27:54.677487+00:00
 -- url     : https://prove2.me/theorems/9300b73f-3ecb-56cb-b408-d5d6f0c5c833

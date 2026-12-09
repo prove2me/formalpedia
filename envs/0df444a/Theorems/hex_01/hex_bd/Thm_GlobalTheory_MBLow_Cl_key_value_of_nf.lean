@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_bd.Thm_GlobalTheory_MBLow_Cl_key_value_of_nf
 -- name    : GlobalTheory.MBLow.Cl.key_value_of_nf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:56:35.520961+00:00
 -- url     : https://prove2.me/theorems/01bd4d67-8204-59f6-b52c-4cce75e81be8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_4f.Thm_GlobalTheory_FlagFibre_muF_preimage
 -- name    : GlobalTheory.FlagFibre.muF_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:30:09.75939+00:00
 -- url     : https://prove2.me/theorems/344f1b28-9e7f-55b8-88f0-97be9a2d8299

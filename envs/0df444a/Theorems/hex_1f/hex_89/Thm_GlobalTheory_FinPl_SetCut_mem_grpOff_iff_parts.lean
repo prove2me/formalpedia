@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_89.Thm_GlobalTheory_FinPl_SetCut_mem_grpOff_iff_parts
 -- name    : GlobalTheory.FinPl.SetCut.mem_grpOff_iff_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:50:44.899179+00:00
 -- url     : https://prove2.me/theorems/1f893789-a5f6-51cd-a70c-280e06ae8188

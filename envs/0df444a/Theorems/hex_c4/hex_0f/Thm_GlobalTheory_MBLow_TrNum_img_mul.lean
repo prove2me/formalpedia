@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0f.Thm_GlobalTheory_MBLow_TrNum_img_mul
 -- name    : GlobalTheory.MBLow.TrNum.img_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:56:23.823962+00:00
 -- url     : https://prove2.me/theorems/c40f8586-90f9-5d3d-8333-159c5022d82c

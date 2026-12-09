@@ -18301,19 +18301,19 @@
 {"parent": "GlobalTheory.UnipCompact.incM_neg", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ExistsHeightLeTwoMulQuotHeight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipCompact.incM_neg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipotentBoundedHeightReduction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipCompact.incM_neg", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__WeilRepresentationUnitaryPair_ea616377c41c0a47", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TypePartLeEigensystemPartPrincipalLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasLab", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SphericalEigenvaluesIndependentOfStandardFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowTypePartLeEigensystemPart", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDiscreteSeriesExists_0140fb83f6ff0c4c", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SphericalHeckeScalarOnSphericalVectors", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeCharacterisationPlacesPartsOfWeak", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSphericalEigensystemOfFiniteTypeWithParts", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchurConstantsExistOnChainOfCuspRapidDecay", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__WeilRepresentationUnitaryPair_ea616377c41c0a47", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TypePartLeEigensystemPartPrincipalLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasLab", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SphericalEigenvaluesIndependentOfStandardFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowTypePartLeEigensystemPart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDiscreteSeriesExists_0140fb83f6ff0c4c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SphericalHeckeScalarOnSphericalVectors", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeCharacterisationPlacesPartsOfWeak", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSphericalEigensystemOfFiniteTypeWithParts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchurConstantsExistOnChainOfCuspRapidDecay", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.R3.LabEig.isotL_sub", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SphLineComm.Bound.mem_satHat_of_at", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalMatrixPreservesLatticeMultiple", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SphLineComm.Bound.mem_satHat_of_at", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SphLineComm.Bound.mem_satHat_of_at", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}

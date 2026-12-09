@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_32.Thm_GlobalTheory_PointSig_rTau_eq_of_lieMult
 -- name    : GlobalTheory.PointSig.rTau_eq_of_lieMult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:39:58.130848+00:00
 -- url     : https://prove2.me/theorems/9c32cb76-3072-5ac6-a145-8491be565d00

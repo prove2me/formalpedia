@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_70.Thm_Noba2021_Bridges_bvScaledMarginalConvergesToDrift
 -- name    : Noba2021.Bridges.bvScaledMarginalConvergesToDrift
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:50.17217+00:00
 -- url     : https://prove2.me/theorems/08708736-947d-50ed-b8cc-4726eb13148c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_cf.Thm_P2M_GlobalTheory_FlipMatch_ChartOpp_isHalf_cA_of_adjV__2bd72558144f
 -- name    : P2M_GlobalTheory_FlipMatch_ChartOpp_isHalf_cA_of_adjV__2bd72558144f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:01:10.131647+00:00
 -- url     : https://prove2.me/theorems/5acf4c8d-5ca3-5b5f-abc0-70300eb12364

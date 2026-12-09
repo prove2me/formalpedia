@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_cf.Thm_Formalism_L2_Ker_md_mem_Rm
 -- name    : Formalism.L2.Ker.md_mem_Rm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:46:53.720261+00:00
 -- url     : https://prove2.me/theorems/d7cf5669-597c-53ca-8926-fbcc17c09e3d

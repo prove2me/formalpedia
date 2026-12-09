@@ -40892,10 +40892,10 @@
 {"parent": "WeilConjectures_TraceFormula_GlueFibrationRfFinishBaseSpecActual", "child": "WeilConjectures_TraceFormula_GlueFibrationRfFinishBaseSpecLimit", "via": ["statement"]}
 {"parent": "WeilConjectures_TraceFormula_GlueFibrationRfFinishBaseSpecActual", "child": "WeilConjectures_TraceFormula_GlueFibrationRfFinishBaseRingColimit", "via": ["statement"]}
 {"parent": "WeilConjectures_TraceFormula_GlueFibrationRfFinishBaseSpecActual", "child": "WeilConjectures_TraceFormula_GlueFibrationRfFinishBaseSpecCone", "via": ["statement"]}
-{"parent": "GlobalTheory.T.levelMove_eigenlattice_slope_definite", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LiftLaSpec", "via": ["statement"]}
-{"parent": "GlobalTheory.T.levelMove_eigenlattice_slope_definite", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_EigLatLe", "via": ["statement"]}
-{"parent": "GlobalTheory.T.levelMove_eigenlattice_slope_definite", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelMoveEigenlatticeSlopeDefinite", "via": ["statement"]}
-{"parent": "GlobalTheory.T.levelMove_eigenlattice_slope_definite", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelMoveEigenlatticeSlopeDefiniteStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.levelMove_eigenlattice_slope_definite", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LiftLaSpec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.levelMove_eigenlattice_slope_definite", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_EigLatLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.levelMove_eigenlattice_slope_definite", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelMoveEigenlatticeSlopeDefinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.levelMove_eigenlattice_slope_definite", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelMoveEigenlatticeSlopeDefiniteStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LatStabScalar.keeps_mul", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LatStabScalar.keeps_mul", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MovFn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LatStabScalar.keeps_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_InLatticeStabilizerAtPlaceOfSupportedStabilizer", "via": ["solution", "statement"]}

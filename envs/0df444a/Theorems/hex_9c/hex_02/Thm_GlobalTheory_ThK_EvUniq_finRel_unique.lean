@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_02.Thm_GlobalTheory_ThK_EvUniq_finRel_unique
 -- name    : GlobalTheory.ThK.EvUniq.finRel_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:51:01.172079+00:00
 -- url     : https://prove2.me/theorems/9c02a95d-b0e9-5feb-b0bf-e53a83c825df

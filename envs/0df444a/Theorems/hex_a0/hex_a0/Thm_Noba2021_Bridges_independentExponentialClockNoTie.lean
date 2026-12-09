@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a0.Thm_Noba2021_Bridges_independentExponentialClockNoTie
 -- name    : Noba2021.Bridges.independentExponentialClockNoTie
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:10.019209+00:00
 -- url     : https://prove2.me/theorems/a0a07ea8-fa6c-5c5d-8c65-db36776cad64

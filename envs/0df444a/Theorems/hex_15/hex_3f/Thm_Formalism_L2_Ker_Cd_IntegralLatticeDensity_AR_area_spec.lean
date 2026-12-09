@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3f.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_AR_area_spec
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.AR.area_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:59:49.52269+00:00
 -- url     : https://prove2.me/theorems/153fbc53-cd2d-5818-96b1-ba76d1891eb4

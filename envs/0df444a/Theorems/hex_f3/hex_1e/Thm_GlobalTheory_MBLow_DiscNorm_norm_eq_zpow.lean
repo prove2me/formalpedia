@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1e.Thm_GlobalTheory_MBLow_DiscNorm_norm_eq_zpow
 -- name    : GlobalTheory.MBLow.DiscNorm.norm_eq_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:13:29.502701+00:00
 -- url     : https://prove2.me/theorems/f31e3977-72d8-523a-869e-2ebae0eb8fd5

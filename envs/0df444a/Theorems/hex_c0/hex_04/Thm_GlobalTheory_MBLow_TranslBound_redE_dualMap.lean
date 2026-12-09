@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_04.Thm_GlobalTheory_MBLow_TranslBound_redE_dualMap
 -- name    : GlobalTheory.MBLow.TranslBound.redE_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:24:24.263028+00:00
 -- url     : https://prove2.me/theorems/c0049f82-ecf7-52ac-ac80-d2b22dac2b8f

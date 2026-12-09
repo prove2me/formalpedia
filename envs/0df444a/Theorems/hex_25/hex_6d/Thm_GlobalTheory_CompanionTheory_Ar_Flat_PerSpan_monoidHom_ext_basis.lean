@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_6d.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_monoidHom_ext_basis
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.monoidHom_ext_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:53:27.600603+00:00
 -- url     : https://prove2.me/theorems/256de484-a2e1-5dfe-af59-2a276f947260

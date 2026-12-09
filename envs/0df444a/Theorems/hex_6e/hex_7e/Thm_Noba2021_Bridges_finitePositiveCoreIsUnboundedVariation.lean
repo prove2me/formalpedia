@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_7e.Thm_Noba2021_Bridges_finitePositiveCoreIsUnboundedVariation
 -- name    : Noba2021.Bridges.finitePositiveCoreIsUnboundedVariation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:35:04.27157+00:00
 -- url     : https://prove2.me/theorems/6e7efb68-9a01-5f1a-892a-2e9f7b50f29a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_db.Thm_GlobalTheory_FrameLog_good_smul
 -- name    : GlobalTheory.FrameLog.good_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:41:07.388428+00:00
 -- url     : https://prove2.me/theorems/e9dbd913-f13a-5fdc-a579-6f6edde952d6

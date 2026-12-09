@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_eb.Thm_GlobalTheory_ThK_EvUniqB_finRel_unique
 -- name    : GlobalTheory.ThK.EvUniqB.finRel_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:54:16.65255+00:00
 -- url     : https://prove2.me/theorems/faebc2d1-74bd-599c-a8ca-3e8231ecb452

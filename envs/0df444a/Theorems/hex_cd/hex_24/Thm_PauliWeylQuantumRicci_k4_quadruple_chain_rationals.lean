@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_24.Thm_PauliWeylQuantumRicci_k4_quadruple_chain_rationals
 -- name    : PauliWeylQuantumRicci.k4_quadruple_chain_rationals
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:35:24.34737+00:00
 -- url     : https://prove2.me/theorems/cd24bd5d-0995-52c5-83c8-a1c75cd3bce3

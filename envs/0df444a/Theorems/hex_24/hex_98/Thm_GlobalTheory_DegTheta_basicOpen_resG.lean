@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_98.Thm_GlobalTheory_DegTheta_basicOpen_resG
 -- name    : GlobalTheory.DegTheta.basicOpen_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:07:12.432486+00:00
 -- url     : https://prove2.me/theorems/2498028b-3a47-5b29-b0c8-bc4af62c54e9

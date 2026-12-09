@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_58.Thm_PauliWeylQuantumRicci_ancilla_1q_isotropic_10_over_3
 -- name    : PauliWeylQuantumRicci.ancilla_1q_isotropic_10_over_3
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:34:14.471+00:00
 -- url     : https://prove2.me/theorems/ac583d31-2180-50fb-9d05-fbff20dca7c1

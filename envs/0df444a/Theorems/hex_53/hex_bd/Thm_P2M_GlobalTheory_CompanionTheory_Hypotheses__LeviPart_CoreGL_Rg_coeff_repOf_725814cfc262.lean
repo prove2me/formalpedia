@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_bd.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_coeff_repOf_725814cfc262
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_coeff_repOf_725814cfc262
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:40:32.225103+00:00
 -- url     : https://prove2.me/theorems/53bd2a44-f0b5-5f93-add8-0f57f7273a17

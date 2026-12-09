@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3b.Thm_Formalism_L2_Ker_xi_localQ
 -- name    : Formalism.L2.Ker.xi_localQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:06:23.304774+00:00
 -- url     : https://prove2.me/theorems/b13bcc5f-9f99-55db-be0a-e2dfeb1d0473

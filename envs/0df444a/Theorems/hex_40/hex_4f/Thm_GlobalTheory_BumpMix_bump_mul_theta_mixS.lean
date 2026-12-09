@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_4f.Thm_GlobalTheory_BumpMix_bump_mul_theta_mixS
 -- name    : GlobalTheory.BumpMix.bump_mul_theta_mixS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:32:46.710564+00:00
 -- url     : https://prove2.me/theorems/404f0538-2cb0-5bf6-8e94-815d072156a5

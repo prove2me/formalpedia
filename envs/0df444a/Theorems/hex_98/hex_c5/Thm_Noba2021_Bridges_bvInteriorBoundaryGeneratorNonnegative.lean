@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c5.Thm_Noba2021_Bridges_bvInteriorBoundaryGeneratorNonnegative
 -- name    : Noba2021.Bridges.bvInteriorBoundaryGeneratorNonnegative
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:32:48.607068+00:00
 -- url     : https://prove2.me/theorems/98c57bae-82a8-5a21-81b2-a81940986b74

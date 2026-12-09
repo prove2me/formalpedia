@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e2.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_sum_fin_odd
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.sum_fin_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:41:44.261724+00:00
 -- url     : https://prove2.me/theorems/00e21032-6d77-5c4d-934f-03f8b1954222

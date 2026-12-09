@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ee.Thm_GlobalTheory_FlipMatch_ChartOpp_zero_inr
 -- name    : GlobalTheory.FlipMatch.ChartOpp.zero_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:44:33.973899+00:00
 -- url     : https://prove2.me/theorems/efee4b67-f6cb-5bc7-a9ca-1049b22c6d3d

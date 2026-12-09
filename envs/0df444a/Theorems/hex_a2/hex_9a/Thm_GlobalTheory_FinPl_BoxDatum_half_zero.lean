@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_9a.Thm_GlobalTheory_FinPl_BoxDatum_half_zero
 -- name    : GlobalTheory.FinPl.BoxDatum.half_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:53:05.395355+00:00
 -- url     : https://prove2.me/theorems/a29a16aa-0439-5cf8-aa53-027be9681c59

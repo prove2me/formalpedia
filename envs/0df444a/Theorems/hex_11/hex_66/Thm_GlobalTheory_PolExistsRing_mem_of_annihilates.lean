@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_66.Thm_GlobalTheory_PolExistsRing_mem_of_annihilates
 -- name    : GlobalTheory.PolExistsRing.mem_of_annihilates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:30:19.789134+00:00
 -- url     : https://prove2.me/theorems/1166df42-375a-52e1-b929-d14558adbed4

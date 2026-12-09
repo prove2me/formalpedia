@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d3.Thm_GlobalTheory_T_exists_polarizationCrystalForm_perfect_selfAnnihilating
 -- name    : GlobalTheory.T.exists_polarizationCrystalForm_perfect_selfAnnihilating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:50:12.774754+00:00
 -- url     : https://prove2.me/theorems/76d3f2c8-6f92-57ef-ac49-55cdba41c6af

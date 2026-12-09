@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_74.Thm_GlobalTheory_GoodMetric_RepBundle_cs_conj_entry
 -- name    : GlobalTheory.GoodMetric.RepBundle.cs_conj_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:08:38.320555+00:00
 -- url     : https://prove2.me/theorems/f8749c98-090c-5320-9443-f3ccc35e71db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_02.Thm_GlobalTheory_T_capelli_eigenfunction_bound_three_places
 -- name    : GlobalTheory.T.capelli_eigenfunction_bound_three_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:21:38.303502+00:00
 -- url     : https://prove2.me/theorems/0902bd6e-0c55-59f7-8bb2-35ef316288b7

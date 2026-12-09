@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_61.Thm_GlobalTheory_GalOne_theta_eq_classSum_of_conjugate
 -- name    : GlobalTheory.GalOne.theta_eq_classSum_of_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:37:59.207598+00:00
 -- url     : https://prove2.me/theorems/89611498-96d6-5c8c-b7a5-a387971f4a8c

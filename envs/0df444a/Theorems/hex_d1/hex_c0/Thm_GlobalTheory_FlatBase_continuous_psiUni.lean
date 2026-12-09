@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c0.Thm_GlobalTheory_FlatBase_continuous_psiUni
 -- name    : GlobalTheory.FlatBase.continuous_psiUni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:50:51.372045+00:00
 -- url     : https://prove2.me/theorems/d1c083f5-413f-5fee-a2d3-7af7538b8641

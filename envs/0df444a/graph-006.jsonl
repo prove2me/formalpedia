@@ -53974,7 +53974,7 @@
 {"parent": "DoubleCorrRME.lemma_4_3", "child": "DoubleCorrRME_Stability", "via": ["statement"]}
 {"parent": "DoubleCorrRME.lemma_4_4", "child": "DoubleCorrRME_Perm", "via": ["statement"]}
 {"parent": "DoubleCorrRME.lemma_4_5", "child": "DoubleCorrRME_Perm", "via": ["statement"]}
-{"parent": "DoubleCorrRME.lemma_4_9", "child": "DoubleCorrRME_Model", "via": ["statement"]}
+{"parent": "DoubleCorrRME.lemma_4_9", "child": "DoubleCorrRME_Model", "via": ["solution", "statement"]}
 {"parent": "DoubleCorrRME.lemma_5_13", "child": "DoubleCorrRME_Filter", "via": ["statement"]}
 {"parent": "DoubleCorrRME.lemma_5_13", "child": "DoubleCorrRME_Model", "via": ["statement"]}
 {"parent": "DoubleCorrRME.lemma_5_13", "child": "DoubleCorrRME_Params", "via": ["statement"]}

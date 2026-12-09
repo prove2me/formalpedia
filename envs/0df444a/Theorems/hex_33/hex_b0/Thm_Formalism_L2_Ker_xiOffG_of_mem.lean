@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b0.Thm_Formalism_L2_Ker_xiOffG_of_mem
 -- name    : Formalism.L2.Ker.xiOffG_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:04:06.357758+00:00
 -- url     : https://prove2.me/theorems/33b052b5-0c9d-5e2f-a340-b2f5468b9e2d

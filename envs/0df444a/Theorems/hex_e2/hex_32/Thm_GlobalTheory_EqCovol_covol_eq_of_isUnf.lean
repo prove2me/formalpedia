@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_32.Thm_GlobalTheory_EqCovol_covol_eq_of_isUnf
 -- name    : GlobalTheory.EqCovol.covol_eq_of_isUnf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:24:03.488481+00:00
 -- url     : https://prove2.me/theorems/e232b62d-efb5-5054-a6d2-cd7e4e4be31a

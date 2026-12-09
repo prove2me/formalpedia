@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_8c.Thm_GlobalTheory_DefStep_finOf_fin
 -- name    : GlobalTheory.DefStep.finOf_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:46:02.606555+00:00
 -- url     : https://prove2.me/theorems/998ccabb-b3ff-5731-9abc-3badf721b6c4

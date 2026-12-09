@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8d.Thm_Formalism_L2_SG_PoincareAmplitudeLowerBounds_rowFormAllP_of
 -- name    : Formalism.L2.SG.PoincareAmplitudeLowerBounds.rowFormAllP_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:06:20.68077+00:00
 -- url     : https://prove2.me/theorems/348d1699-0f0d-500e-9b32-391d0787f2a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_35.Thm_GlobalTheory_T_exists_smooth_hermitianMetric_projective_variety
 -- name    : GlobalTheory.T.exists_smooth_hermitianMetric_projective_variety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:04:44.004237+00:00
 -- url     : https://prove2.me/theorems/3335e352-4632-596a-8b1e-b318e49d72a6

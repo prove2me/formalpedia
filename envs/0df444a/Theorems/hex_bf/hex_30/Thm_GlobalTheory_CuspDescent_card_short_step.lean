@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_30.Thm_GlobalTheory_CuspDescent_card_short_step
 -- name    : GlobalTheory.CuspDescent.card_short_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:41:14.104479+00:00
 -- url     : https://prove2.me/theorems/bf30e385-b47c-57f2-a354-b9831c555af4

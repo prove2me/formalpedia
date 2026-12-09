@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d9.Thm_GlobalTheory_CompanionTheory_PcB_pcBound
 -- name    : GlobalTheory.CompanionTheory.PcB.pcBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:08:27.862066+00:00
 -- url     : https://prove2.me/theorems/dbd9ec36-0f5f-5288-80f0-537f7efc20ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_8b.Thm_GlobalTheory_ConjDeriv_hasFDerivAt_conj_conj
 -- name    : GlobalTheory.ConjDeriv.hasFDerivAt_conj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:33:43.764089+00:00
 -- url     : https://prove2.me/theorems/0c8b3619-4a12-5f51-8e52-7bc49b548bf2

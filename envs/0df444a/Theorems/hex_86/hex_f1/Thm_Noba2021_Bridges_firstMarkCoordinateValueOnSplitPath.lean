@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f1.Thm_Noba2021_Bridges_firstMarkCoordinateValueOnSplitPath
 -- name    : Noba2021.Bridges.firstMarkCoordinateValueOnSplitPath
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:34:12.292029+00:00
 -- url     : https://prove2.me/theorems/86f14c5b-db48-5577-815a-99856de4f854

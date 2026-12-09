@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_57.Thm_GlobalTheory_UnifTan_valR_comp_eq
 -- name    : GlobalTheory.UnifTan.valR_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:10:36.364388+00:00
 -- url     : https://prove2.me/theorems/91575a1c-52fe-5555-a4c2-af528511ba26

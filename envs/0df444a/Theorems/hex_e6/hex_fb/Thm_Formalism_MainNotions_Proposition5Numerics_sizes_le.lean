@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fb.Thm_Formalism_MainNotions_Proposition5Numerics_sizes_le
 -- name    : Formalism.MainNotions.Proposition5Numerics.sizes_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:06:16.390272+00:00
 -- url     : https://prove2.me/theorems/e6fb5ee0-24ee-5310-868c-2ce07065fdff

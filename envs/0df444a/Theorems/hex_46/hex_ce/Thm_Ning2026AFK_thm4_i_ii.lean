@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ce.Thm_Ning2026AFK_thm4_i_ii
 -- name    : Ning2026AFK.thm4_i_ii
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:17:52.131405+00:00
 -- url     : https://prove2.me/theorems/46ce2d05-7068-59ad-94eb-90e7695afba9

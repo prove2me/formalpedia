@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f8.Thm_Formalism_L2_Ker_frame_det_unit_almost_all_primes
 -- name    : Formalism.L2.Ker.frame_det_unit_almost_all_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:06:14.294371+00:00
 -- url     : https://prove2.me/theorems/8ff818d3-2653-56ba-ba7f-a4d9b530673a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e8.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_ChartUnif_isAH_reparam
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.ChartUnif.isAH_reparam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:06:04.235511+00:00
 -- url     : https://prove2.me/theorems/47e81cad-6617-5d49-a5e2-f643ed40a190

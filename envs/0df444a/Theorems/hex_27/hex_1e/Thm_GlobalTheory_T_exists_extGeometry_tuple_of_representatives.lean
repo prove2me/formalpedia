@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1e.Thm_GlobalTheory_T_exists_extGeometry_tuple_of_representatives
 -- name    : GlobalTheory.T.exists_extGeometry_tuple_of_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:38:56.323677+00:00
 -- url     : https://prove2.me/theorems/271ef8d7-d4a1-511e-9c52-bfb1e367221d

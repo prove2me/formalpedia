@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_1e.Thm_Noba2021_Bridges_twoSidedExitSplitAtFirstMark
 -- name    : Noba2021.Bridges.twoSidedExitSplitAtFirstMark
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:34:20.794033+00:00
 -- url     : https://prove2.me/theorems/fb1edb8b-064b-550e-a930-fde09ae25624

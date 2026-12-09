@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_da.Thm_Noba2021_Bridges_barrierInitialCashWhenAlreadyInBand
 -- name    : Noba2021.Bridges.barrierInitialCashWhenAlreadyInBand
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:56.447543+00:00
 -- url     : https://prove2.me/theorems/35dae207-bb56-57a9-842c-dc10f805053a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a8.Thm_Formalism_MainNotions_TestSideWords_wordLoss_nonneg
 -- name    : Formalism.MainNotions.TestSideWords.wordLoss_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:11:34.576876+00:00
 -- url     : https://prove2.me/theorems/a3a8693e-aa7a-534a-adf1-423b8241ba84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_77.Thm_GlobalTheory_IntGaugePull_top_le_of_redE
 -- name    : GlobalTheory.IntGaugePull.top_le_of_redE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:10:40.369827+00:00
 -- url     : https://prove2.me/theorems/a7772107-c874-5dfe-bda3-e4d4cfd2f529

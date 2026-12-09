@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_16.Thm_GlobalTheory_T_cmTheta_baseVector_translates_integral
 -- name    : GlobalTheory.T.cmTheta_baseVector_translates_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:07:13.493539+00:00
 -- url     : https://prove2.me/theorems/6216b91a-8340-5bca-ada4-56c1dc10b4d0

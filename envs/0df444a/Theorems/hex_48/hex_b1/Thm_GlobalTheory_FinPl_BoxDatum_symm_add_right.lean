@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b1.Thm_GlobalTheory_FinPl_BoxDatum_symm_add_right
 -- name    : GlobalTheory.FinPl.BoxDatum.symm_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:08:16.106525+00:00
 -- url     : https://prove2.me/theorems/48b1c8eb-f369-5631-9ff1-5b2f2488d778

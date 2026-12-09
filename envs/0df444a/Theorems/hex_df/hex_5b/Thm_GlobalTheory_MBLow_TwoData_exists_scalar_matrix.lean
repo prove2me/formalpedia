@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_5b.Thm_GlobalTheory_MBLow_TwoData_exists_scalar_matrix
 -- name    : GlobalTheory.MBLow.TwoData.exists_scalar_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:24:07.187423+00:00
 -- url     : https://prove2.me/theorems/df5b22a8-d518-590d-a693-befa7edb2007

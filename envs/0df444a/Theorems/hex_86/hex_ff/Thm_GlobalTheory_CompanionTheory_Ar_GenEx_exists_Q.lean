@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ff.Thm_GlobalTheory_CompanionTheory_Ar_GenEx_exists_Q
 -- name    : GlobalTheory.CompanionTheory.Ar.GenEx.exists_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:10:17.107361+00:00
 -- url     : https://prove2.me/theorems/86ff6211-90e3-5191-ab3d-51ff7303f957

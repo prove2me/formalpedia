@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_dd.Thm_Prove2MeUpperLowerLurothInterval_exact_interval
 -- name    : Prove2MeUpperLowerLurothInterval.exact_interval
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:53:47.843763+00:00
 -- url     : https://prove2.me/theorems/90ddf14b-8ba0-55c5-8d55-40a80c3689cc

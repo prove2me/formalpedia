@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7a.Thm_GlobalTheory_CompanionTheory_Conc_lintegral_sq_le_of_average
 -- name    : GlobalTheory.CompanionTheory.Conc.lintegral_sq_le_of_average
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:09:26.385738+00:00
 -- url     : https://prove2.me/theorems/2d7a005f-9887-5efd-b16a-7bbfa214f20f

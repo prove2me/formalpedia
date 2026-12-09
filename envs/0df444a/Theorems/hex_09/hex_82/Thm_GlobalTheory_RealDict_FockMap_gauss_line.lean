@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_82.Thm_GlobalTheory_RealDict_FockMap_gauss_line
 -- name    : GlobalTheory.RealDict.FockMap.gauss_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:48:43.400213+00:00
 -- url     : https://prove2.me/theorems/0982b6f9-4046-580f-8490-339ab6478ac9

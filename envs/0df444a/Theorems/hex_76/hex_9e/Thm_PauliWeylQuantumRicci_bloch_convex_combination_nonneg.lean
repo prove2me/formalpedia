@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_9e.Thm_PauliWeylQuantumRicci_bloch_convex_combination_nonneg
 -- name    : PauliWeylQuantumRicci.bloch_convex_combination_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:37:10.202797+00:00
 -- url     : https://prove2.me/theorems/769e582a-41e9-5e45-837c-d18b08896125

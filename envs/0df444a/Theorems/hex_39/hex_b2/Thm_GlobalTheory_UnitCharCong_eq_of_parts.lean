@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b2.Thm_GlobalTheory_UnitCharCong_eq_of_parts
 -- name    : GlobalTheory.UnitCharCong.eq_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:26:46.055416+00:00
 -- url     : https://prove2.me/theorems/39b29e29-d5e7-531b-b622-6e7e075d89b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_52.Thm_Formalism_MainNotions_ColumnSystems_Pf_PreSys_fprod
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.PreSys.fprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:01:41.850383+00:00
 -- url     : https://prove2.me/theorems/65526a92-40ec-5e4c-a8b7-2c31b69a15a3

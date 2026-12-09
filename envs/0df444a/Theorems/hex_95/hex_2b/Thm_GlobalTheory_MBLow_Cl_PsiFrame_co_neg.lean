@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_2b.Thm_GlobalTheory_MBLow_Cl_PsiFrame_co_neg
 -- name    : GlobalTheory.MBLow.Cl.PsiFrame.co_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:56:10.492935+00:00
 -- url     : https://prove2.me/theorems/952b1be8-3cd2-56f5-b656-d9e68ec590a0

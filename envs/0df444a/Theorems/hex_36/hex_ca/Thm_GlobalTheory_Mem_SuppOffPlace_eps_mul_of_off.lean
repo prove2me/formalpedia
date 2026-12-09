@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ca.Thm_GlobalTheory_Mem_SuppOffPlace_eps_mul_of_off
 -- name    : GlobalTheory.Mem.SuppOffPlace.eps_mul_of_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:30:28.705526+00:00
 -- url     : https://prove2.me/theorems/36cae3b8-e15c-5688-9d4f-7918007674f2

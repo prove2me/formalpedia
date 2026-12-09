@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_48.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_theta_norm_indep_of_det_norm_one
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.theta_norm_indep_of_det_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:28:32.786+00:00
 -- url     : https://prove2.me/theorems/50483745-52b3-55e1-a5ef-33f6f869e568

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d8.Thm_GlobalTheory_T_fourierJacobiPeriod_all_data_isTameThetaFunctional
 -- name    : GlobalTheory.T.fourierJacobiPeriod_all_data_isTameThetaFunctional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:38:05.861199+00:00
 -- url     : https://prove2.me/theorems/14d83ff5-5bbf-501c-8b71-946df188cc76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_52.Thm_Noba2021_Bridges_firstPoissonJumpPreExitOccupation
 -- name    : Noba2021.Bridges.firstPoissonJumpPreExitOccupation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:24.901577+00:00
 -- url     : https://prove2.me/theorems/bf52e8bd-05c6-5ad5-957d-b6058e8ad8a1

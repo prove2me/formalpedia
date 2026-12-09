@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_58.Thm_GlobalTheory_ShFam_Descent_exists_factor
 -- name    : GlobalTheory.ShFam.Descent.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:49:55.674272+00:00
 -- url     : https://prove2.me/theorems/fd583325-4ea8-5d7a-a441-2198d9183fc8

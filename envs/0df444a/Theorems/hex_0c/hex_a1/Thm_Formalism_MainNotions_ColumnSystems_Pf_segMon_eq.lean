@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a1.Thm_Formalism_MainNotions_ColumnSystems_Pf_segMon_eq
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.segMon_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:23:12.982396+00:00
 -- url     : https://prove2.me/theorems/0ca1bd13-8e49-595a-9bb7-f33a6d895fe5

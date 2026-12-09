@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ba.Thm_GlobalTheory_PureLift_push_sub_smul_mem_Fil
 -- name    : GlobalTheory.PureLift.push_sub_smul_mem_Fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:15:37.506172+00:00
 -- url     : https://prove2.me/theorems/fdba8421-f967-52f6-b49c-9f594d9f44ae

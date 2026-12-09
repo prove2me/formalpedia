@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_98.Thm_GlobalTheory_MBLow_TranslBound_redE_algebraMap
 -- name    : GlobalTheory.MBLow.TranslBound.redE_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:16:08.576807+00:00
 -- url     : https://prove2.me/theorems/05989adb-41e0-5524-8f62-fd8c3656a89b

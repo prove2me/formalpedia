@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_15.Thm_GlobalTheory_MBLow_GtVec_isZero_unique
 -- name    : GlobalTheory.MBLow.GtVec.isZero_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:55:23.083182+00:00
 -- url     : https://prove2.me/theorems/86151d35-bdd6-5d93-8205-bdcddf7d2da4

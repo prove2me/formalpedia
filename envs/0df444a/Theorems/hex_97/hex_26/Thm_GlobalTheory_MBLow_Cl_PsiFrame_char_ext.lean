@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_26.Thm_GlobalTheory_MBLow_Cl_PsiFrame_char_ext
 -- name    : GlobalTheory.MBLow.Cl.PsiFrame.char_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:54:49.727201+00:00
 -- url     : https://prove2.me/theorems/9726dd45-eba7-5022-bb4d-a0d78eb53528

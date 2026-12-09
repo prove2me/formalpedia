@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_28.Thm_GlobalTheory_SplitLinAt_isHalf_nsmul
 -- name    : GlobalTheory.SplitLinAt.isHalf_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:53:20.632472+00:00
 -- url     : https://prove2.me/theorems/5e2847cd-b2f9-53d7-84df-3bad2bdce064

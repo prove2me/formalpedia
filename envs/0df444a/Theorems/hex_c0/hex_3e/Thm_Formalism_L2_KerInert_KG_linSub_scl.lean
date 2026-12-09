@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_3e.Thm_Formalism_L2_KerInert_KG_linSub_scl
 -- name    : Formalism.L2.KerInert.KG.linSub_scl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:46:07.124323+00:00
 -- url     : https://prove2.me/theorems/c03e8d56-d686-5cd0-adb9-8b75dcf6b464

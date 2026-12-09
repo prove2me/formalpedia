@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_68.Thm_GlobalTheory_OriginChart_exists_chart_lbPow_eSec
 -- name    : GlobalTheory.OriginChart.exists_chart_lbPow_eSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:35:34.096814+00:00
 -- url     : https://prove2.me/theorems/fe683683-d397-5dd8-8f1b-7d0a304df0cc

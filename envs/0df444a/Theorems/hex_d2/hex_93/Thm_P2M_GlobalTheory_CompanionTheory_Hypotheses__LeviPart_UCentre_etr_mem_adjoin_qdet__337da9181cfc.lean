@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_93.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_etr_mem_adjoin_qdet__337da9181cfc
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_etr_mem_adjoin_qdet__337da9181cfc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:08:59.947534+00:00
 -- url     : https://prove2.me/theorems/d29357d2-6f27-511c-a213-57f78a1939fd

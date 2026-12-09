@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_1b.Thm_GlobalTheory_MBLow_Cl_DZero_valR_push
 -- name    : GlobalTheory.MBLow.Cl.DZero.valR_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:10:51.517852+00:00
 -- url     : https://prove2.me/theorems/d51b721e-e1da-52b4-9677-40750b0faf1e

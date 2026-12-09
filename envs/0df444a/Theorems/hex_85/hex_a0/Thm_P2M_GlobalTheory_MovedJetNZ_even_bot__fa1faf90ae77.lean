@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a0.Thm_P2M_GlobalTheory_MovedJetNZ_even_bot__fa1faf90ae77
 -- name    : P2M_GlobalTheory_MovedJetNZ_even_bot__fa1faf90ae77
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:41:30.737556+00:00
 -- url     : https://prove2.me/theorems/85a0c583-ba12-5d28-8651-7285b5b57c69

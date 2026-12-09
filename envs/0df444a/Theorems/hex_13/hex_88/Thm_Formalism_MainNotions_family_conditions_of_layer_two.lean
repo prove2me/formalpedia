@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_88.Thm_Formalism_MainNotions_family_conditions_of_layer_two
 -- name    : Formalism.MainNotions.family_conditions_of_layer_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:42:46.184708+00:00
 -- url     : https://prove2.me/theorems/13880b4d-86a4-5807-8bfe-20715183b453

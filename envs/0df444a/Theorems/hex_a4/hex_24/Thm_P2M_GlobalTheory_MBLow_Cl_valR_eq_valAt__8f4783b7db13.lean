@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_24.Thm_P2M_GlobalTheory_MBLow_Cl_valR_eq_valAt__8f4783b7db13
 -- name    : P2M_GlobalTheory_MBLow_Cl_valR_eq_valAt__8f4783b7db13
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:11:41.690578+00:00
 -- url     : https://prove2.me/theorems/a4247477-773e-5199-9168-c51ef8947be6

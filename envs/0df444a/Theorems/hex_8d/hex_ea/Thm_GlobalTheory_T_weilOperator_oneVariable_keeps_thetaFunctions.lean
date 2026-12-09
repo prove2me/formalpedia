@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ea.Thm_GlobalTheory_T_weilOperator_oneVariable_keeps_thetaFunctions
 -- name    : GlobalTheory.T.weilOperator_oneVariable_keeps_thetaFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:11:09.891023+00:00
 -- url     : https://prove2.me/theorems/8deaf6f2-d57b-5e94-9e4e-a4442baac32a

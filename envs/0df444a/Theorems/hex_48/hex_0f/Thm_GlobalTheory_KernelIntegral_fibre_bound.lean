@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_0f.Thm_GlobalTheory_KernelIntegral_fibre_bound
 -- name    : GlobalTheory.KernelIntegral.fibre_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:15:42.325783+00:00
 -- url     : https://prove2.me/theorems/480fba65-03e1-527f-b96f-185a45db2631

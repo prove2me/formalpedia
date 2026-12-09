@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_cc.Thm_PauliWeylQuantumRicci_k4_em_strictly_lt_4_witness
 -- name    : PauliWeylQuantumRicci.k4_em_strictly_lt_4_witness
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:35:32.882002+00:00
 -- url     : https://prove2.me/theorems/cbcc4d3e-3137-527e-9146-d8fbc92c8538

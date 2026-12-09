@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c9.Thm_GlobalTheory_FlatSup_lintegral_le_of_tsum
 -- name    : GlobalTheory.FlatSup.lintegral_le_of_tsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:17:19.285083+00:00
 -- url     : https://prove2.me/theorems/cbc9ca1f-6378-531d-87f3-0c43c130f223

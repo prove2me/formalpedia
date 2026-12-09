@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_91.Thm_GlobalTheory_TransportHeisF_thetaTr_rhoF
 -- name    : GlobalTheory.TransportHeisF.thetaTr_rhoF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:58:31.210217+00:00
 -- url     : https://prove2.me/theorems/3291f967-2a1a-5676-be48-fbc4ec0b54a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_51.Thm_Noba2021_Bridges_exteriorGeneratorFromExpectedOccupation
 -- name    : Noba2021.Bridges.exteriorGeneratorFromExpectedOccupation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:22.02512+00:00
 -- url     : https://prove2.me/theorems/c451335c-9b0b-51d2-90f1-abf9e2f56fd8

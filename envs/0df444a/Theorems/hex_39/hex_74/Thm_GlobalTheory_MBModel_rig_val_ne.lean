@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_74.Thm_GlobalTheory_MBModel_rig_val_ne
 -- name    : GlobalTheory.MBModel.rig_val_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:35:57.649998+00:00
 -- url     : https://prove2.me/theorems/3974cf98-2f4b-5641-8831-4f896c660bad

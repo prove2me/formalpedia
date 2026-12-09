@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_6a.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_frame_isom_a5fd6a3ac619
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_frame_isom_a5fd6a3ac619
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:50:06.706754+00:00
 -- url     : https://prove2.me/theorems/3f6a6418-6bd4-5e83-8a05-70d2e44b74d5

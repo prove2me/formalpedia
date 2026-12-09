@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_27.Thm_GlobalTheory_BdryUnit_flatCoord_eq
 -- name    : GlobalTheory.BdryUnit.flatCoord_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:03:07.672843+00:00
 -- url     : https://prove2.me/theorems/392735a7-af80-5d02-9b68-44f6511a6860

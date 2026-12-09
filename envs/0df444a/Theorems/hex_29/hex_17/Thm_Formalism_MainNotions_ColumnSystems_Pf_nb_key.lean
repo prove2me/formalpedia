@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_17.Thm_Formalism_MainNotions_ColumnSystems_Pf_nb_key
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.nb_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:41:58.70781+00:00
 -- url     : https://prove2.me/theorems/2917022d-d55c-5ae5-935f-01b3b96f7c7b

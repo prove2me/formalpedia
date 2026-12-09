@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_9e.Thm_GlobalTheory_BotClassFin_exists_reps_of_open
 -- name    : GlobalTheory.BotClassFin.exists_reps_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:42:44.356698+00:00
 -- url     : https://prove2.me/theorems/699e6736-05bc-51eb-9297-f7e86250d9ee

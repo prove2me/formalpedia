@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6a.Thm_GlobalTheory_CenAvgOne_exists_central_average_one
 -- name    : GlobalTheory.CenAvgOne.exists_central_average_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:47:36.744985+00:00
 -- url     : https://prove2.me/theorems/946ac33b-7865-508f-944e-cb658cc0795a

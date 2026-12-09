@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_86.Thm_PositivityTheory_RgUd_TP_Nil_Four_Pr_E
 -- name    : PositivityTheory.RgUd.TP.Nil.Four.Pr_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:48:33.152858+00:00
 -- url     : https://prove2.me/theorems/3886a97c-2d9e-5db9-99bc-cce1f2f8c03e

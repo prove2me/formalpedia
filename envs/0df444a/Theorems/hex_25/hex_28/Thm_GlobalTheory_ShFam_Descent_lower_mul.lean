@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_28.Thm_GlobalTheory_ShFam_Descent_lower_mul
 -- name    : GlobalTheory.ShFam.Descent.lower_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:30:37.223191+00:00
 -- url     : https://prove2.me/theorems/2528790f-e5a3-5734-99e6-e2d97b78e3b4

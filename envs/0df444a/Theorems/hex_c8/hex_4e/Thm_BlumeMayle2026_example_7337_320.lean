@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_4e.Thm_BlumeMayle2026_example_7337_320
 -- name    : BlumeMayle2026.example_7337_320
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:31:21.203328+00:00
 -- url     : https://prove2.me/theorems/c84ec9cb-af11-5cfa-8490-ef5b6ce1fb49

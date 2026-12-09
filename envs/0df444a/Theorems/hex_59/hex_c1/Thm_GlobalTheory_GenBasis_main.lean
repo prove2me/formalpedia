@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c1.Thm_GlobalTheory_GenBasis_main
 -- name    : GlobalTheory.GenBasis.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:40:24.639572+00:00
 -- url     : https://prove2.me/theorems/59c163ea-bfc8-50b7-bf56-53cb3f0ee06d

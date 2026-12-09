@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b2.Thm_Formalism_L2_DIV_error_bound_closed_numbers
 -- name    : Formalism.L2.DIV.error_bound_closed_numbers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:46:49.430504+00:00
 -- url     : https://prove2.me/theorems/a1b2b485-7942-5384-aeb8-efda61130074

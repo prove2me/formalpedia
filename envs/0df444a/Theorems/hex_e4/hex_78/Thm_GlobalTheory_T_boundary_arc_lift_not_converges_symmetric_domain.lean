@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_78.Thm_GlobalTheory_T_boundary_arc_lift_not_converges_symmetric_domain
 -- name    : GlobalTheory.T.boundary_arc_lift_not_converges_symmetric_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:10:35.013354+00:00
 -- url     : https://prove2.me/theorems/e4782cfb-e53d-5417-b7da-0ffd1c4950f0

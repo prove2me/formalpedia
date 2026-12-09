@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_46.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_theta_unitary_linkage
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.theta_unitary_linkage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:28:21.305958+00:00
 -- url     : https://prove2.me/theorems/6646c18f-6ca3-5c05-83f2-11922dec10c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_59.Thm_GlobalTheory_MBLow_EpsVal_epsLift_eq
 -- name    : GlobalTheory.MBLow.EpsVal.epsLift_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:16:04.48663+00:00
 -- url     : https://prove2.me/theorems/f759b866-bded-564d-af6e-be9d927953f8

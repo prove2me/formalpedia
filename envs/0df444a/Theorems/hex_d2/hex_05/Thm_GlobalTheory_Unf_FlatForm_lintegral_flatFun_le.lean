@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_05.Thm_GlobalTheory_Unf_FlatForm_lintegral_flatFun_le
 -- name    : GlobalTheory.Unf.FlatForm.lintegral_flatFun_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:15:53.44304+00:00
 -- url     : https://prove2.me/theorems/d2051ee7-ddf5-5884-a530-403472363b39

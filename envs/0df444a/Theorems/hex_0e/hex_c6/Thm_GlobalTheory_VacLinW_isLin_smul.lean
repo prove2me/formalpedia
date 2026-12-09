@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c6.Thm_GlobalTheory_VacLinW_isLin_smul
 -- name    : GlobalTheory.VacLinW.isLin_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:49:24.844266+00:00
 -- url     : https://prove2.me/theorems/0ec66f15-1eb7-57a8-9bf6-41bc78a2edb8

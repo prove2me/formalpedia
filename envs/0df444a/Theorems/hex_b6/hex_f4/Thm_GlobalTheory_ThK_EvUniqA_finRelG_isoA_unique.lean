@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f4.Thm_GlobalTheory_ThK_EvUniqA_finRelG_isoA_unique
 -- name    : GlobalTheory.ThK.EvUniqA.finRelG_isoA_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:53:42.371108+00:00
 -- url     : https://prove2.me/theorems/b6f4344e-6c84-586b-a07a-0d3c75db7727

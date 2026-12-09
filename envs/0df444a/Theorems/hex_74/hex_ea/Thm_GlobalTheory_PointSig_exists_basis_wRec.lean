@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ea.Thm_GlobalTheory_PointSig_exists_basis_wRec
 -- name    : GlobalTheory.PointSig.exists_basis_wRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:50:12.588764+00:00
 -- url     : https://prove2.me/theorems/74ead805-6cf6-5b3b-a69f-9948ec453f1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_66.Thm_Formalism_L2_DIV_Arith4S_main_le_RN
 -- name    : Formalism.L2.DIV.Arith4S.main_le_RN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:06:16.210667+00:00
 -- url     : https://prove2.me/theorems/346696bc-1ef9-5dd8-af8b-a9db7d11a7c7

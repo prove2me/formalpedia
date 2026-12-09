@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_98.Thm_P2M_GlobalTheory_MassLink_tauE_injective__455abbb11e74
 -- name    : P2M_GlobalTheory_MassLink_tauE_injective__455abbb11e74
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:54:49.38658+00:00
 -- url     : https://prove2.me/theorems/4c98c092-4485-5f02-9a00-032e7115be06

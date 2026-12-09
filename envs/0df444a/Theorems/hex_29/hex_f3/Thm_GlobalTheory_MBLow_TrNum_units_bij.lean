@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f3.Thm_GlobalTheory_MBLow_TrNum_units_bij
 -- name    : GlobalTheory.MBLow.TrNum.units_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:52:40.465102+00:00
 -- url     : https://prove2.me/theorems/29f3f510-97f1-564a-a5cf-0e99fb0725be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b7.Thm_PositivityTheory_Rg_Sw_Glob_DHolH_iteratedDeriv_avg
 -- name    : PositivityTheory.Rg.Sw.Glob.DHolH.iteratedDeriv_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:13:15.249598+00:00
 -- url     : https://prove2.me/theorems/9ab7dd2c-2690-55a8-ad62-fe39eef974b6

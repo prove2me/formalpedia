@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_73.Thm_GlobalTheory_CuspFrom_FlowMaj_herm_cs
 -- name    : GlobalTheory.CuspFrom.FlowMaj.herm_cs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:40:33.574589+00:00
 -- url     : https://prove2.me/theorems/8873bef5-fee8-5193-a156-59e1948184a1

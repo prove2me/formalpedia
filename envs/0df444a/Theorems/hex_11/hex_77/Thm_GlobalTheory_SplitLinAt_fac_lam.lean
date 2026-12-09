@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_77.Thm_GlobalTheory_SplitLinAt_fac_lam
 -- name    : GlobalTheory.SplitLinAt.fac_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:52:13.858491+00:00
 -- url     : https://prove2.me/theorems/117717a3-0ea9-5d21-b1d0-e81ff700d3ee

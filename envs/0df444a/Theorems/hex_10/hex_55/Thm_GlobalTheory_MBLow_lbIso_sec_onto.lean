@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_55.Thm_GlobalTheory_MBLow_lbIso_sec_onto
 -- name    : GlobalTheory.MBLow.lbIso_sec_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:49:44.32118+00:00
 -- url     : https://prove2.me/theorems/1055e776-7985-58fd-9b00-cf5e47c04f8f

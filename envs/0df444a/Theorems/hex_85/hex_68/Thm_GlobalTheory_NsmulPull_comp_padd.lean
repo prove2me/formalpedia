@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_68.Thm_GlobalTheory_NsmulPull_comp_padd
 -- name    : GlobalTheory.NsmulPull.comp_padd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:41:41.179347+00:00
 -- url     : https://prove2.me/theorems/8568f367-aeef-5451-adb7-15b05923478e

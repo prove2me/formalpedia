@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_bc.Thm_Formalism_L2_Ker_det_congrB
 -- name    : Formalism.L2.Ker.det_congrB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:06:49.76331+00:00
 -- url     : https://prove2.me/theorems/c1bc78f9-39ba-58fe-95aa-3c3c9d9ccb5a

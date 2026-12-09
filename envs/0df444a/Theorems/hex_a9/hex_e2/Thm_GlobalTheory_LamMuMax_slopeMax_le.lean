@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e2.Thm_GlobalTheory_LamMuMax_slopeMax_le
 -- name    : GlobalTheory.LamMuMax.slopeMax_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:20:10.630876+00:00
 -- url     : https://prove2.me/theorems/a9e23387-6422-5d68-8458-36031a075b56

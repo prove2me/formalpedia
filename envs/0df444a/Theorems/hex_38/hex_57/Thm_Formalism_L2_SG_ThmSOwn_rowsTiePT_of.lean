@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_57.Thm_Formalism_L2_SG_ThmSOwn_rowsTiePT_of
 -- name    : Formalism.L2.SG.ThmSOwn.rowsTiePT_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:14:23.402223+00:00
 -- url     : https://prove2.me/theorems/385749ae-1701-59d2-a7de-9cb31c27b0ab

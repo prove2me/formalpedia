@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e1.Thm_GlobalTheory_SmallGauss_isGauss
 -- name    : GlobalTheory.SmallGauss.isGauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:09:50.826838+00:00
 -- url     : https://prove2.me/theorems/e3e11199-2163-5bfc-9d0d-c302c542fe0d

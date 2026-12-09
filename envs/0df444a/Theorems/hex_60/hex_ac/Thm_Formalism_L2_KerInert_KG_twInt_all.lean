@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ac.Thm_Formalism_L2_KerInert_KG_twInt_all
 -- name    : Formalism.L2.KerInert.KG.twInt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:46:07.17036+00:00
 -- url     : https://prove2.me/theorems/60aca231-f83c-5d7e-a957-f69d03bd7748

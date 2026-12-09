@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ab.Thm_GlobalTheory_MBLow_ScaleJet_appLE_cst
 -- name    : GlobalTheory.MBLow.ScaleJet.appLE_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:56:16.644282+00:00
 -- url     : https://prove2.me/theorems/fbabde3e-5e5f-5e3d-a798-cfb132ee41e9

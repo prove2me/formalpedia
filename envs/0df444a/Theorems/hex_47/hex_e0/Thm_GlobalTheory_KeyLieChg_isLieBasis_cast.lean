@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e0.Thm_GlobalTheory_KeyLieChg_isLieBasis_cast
 -- name    : GlobalTheory.KeyLieChg.isLieBasis_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:53:01.745646+00:00
 -- url     : https://prove2.me/theorems/47e04785-2f55-5b38-99d6-0488ee0828f1

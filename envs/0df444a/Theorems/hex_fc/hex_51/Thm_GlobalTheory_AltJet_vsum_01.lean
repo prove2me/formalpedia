@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_51.Thm_GlobalTheory_AltJet_vsum_01
 -- name    : GlobalTheory.AltJet.vsum_01
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:51:52.449742+00:00
 -- url     : https://prove2.me/theorems/fc51917f-acc3-50a6-8c87-9441be4760c5

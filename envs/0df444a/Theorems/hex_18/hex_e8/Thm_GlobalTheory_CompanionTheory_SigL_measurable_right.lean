@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e8.Thm_GlobalTheory_CompanionTheory_SigL_measurable_right
 -- name    : GlobalTheory.CompanionTheory.SigL.measurable_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:12:08.132807+00:00
 -- url     : https://prove2.me/theorems/18e87404-4176-5271-9483-4e01afafd24a

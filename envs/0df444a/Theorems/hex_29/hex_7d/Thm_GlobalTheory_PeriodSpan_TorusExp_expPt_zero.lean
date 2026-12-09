@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_7d.Thm_GlobalTheory_PeriodSpan_TorusExp_expPt_zero
 -- name    : GlobalTheory.PeriodSpan.TorusExp.expPt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:07:11.498484+00:00
 -- url     : https://prove2.me/theorems/297d83e0-89b7-534a-b989-5b38d34c55c0

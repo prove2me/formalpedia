@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_03.Thm_GlobalTheory_SplitLinAt_extFun_smul
 -- name    : GlobalTheory.SplitLinAt.extFun_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:49:35.794295+00:00
 -- url     : https://prove2.me/theorems/c003c848-e139-524a-8b4d-1a2e3cfb813b

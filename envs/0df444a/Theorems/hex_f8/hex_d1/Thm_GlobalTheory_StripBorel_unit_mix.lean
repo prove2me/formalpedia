@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_d1.Thm_GlobalTheory_StripBorel_unit_mix
 -- name    : GlobalTheory.StripBorel.unit_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:16:00.673812+00:00
 -- url     : https://prove2.me/theorems/f8d1d03c-2522-5b81-9173-5230576d0da4

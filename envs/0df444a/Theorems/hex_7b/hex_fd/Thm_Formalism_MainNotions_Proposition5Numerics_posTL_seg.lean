@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_fd.Thm_Formalism_MainNotions_Proposition5Numerics_posTL_seg
 -- name    : Formalism.MainNotions.Proposition5Numerics.posTL_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:42:52.82112+00:00
 -- url     : https://prove2.me/theorems/7bfd45b0-cef2-5c79-ad91-6e0b6e101a43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_0b.Thm_GlobalTheory_LocM_BaseMdl_prod_left_congr
 -- name    : GlobalTheory.LocM.BaseMdl.prod_left_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:43:46.716171+00:00
 -- url     : https://prove2.me/theorems/160b5421-1523-5d5b-b094-1ed1f1003ceb

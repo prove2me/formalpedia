@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_62.Thm_GlobalTheory_CompanionTheory_WeilMaj_schwartz_translate_majorant
 -- name    : GlobalTheory.CompanionTheory.WeilMaj.schwartz_translate_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:29:38.894475+00:00
 -- url     : https://prove2.me/theorems/0562e886-0f12-5e3a-b630-f7b1edf1995c

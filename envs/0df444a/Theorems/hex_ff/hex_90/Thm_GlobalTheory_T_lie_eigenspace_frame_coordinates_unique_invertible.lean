@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_90.Thm_GlobalTheory_T_lie_eigenspace_frame_coordinates_unique_invertible
 -- name    : GlobalTheory.T.lie_eigenspace_frame_coordinates_unique_invertible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:12:28.31928+00:00
 -- url     : https://prove2.me/theorems/ff90c672-ac8b-5cd9-b200-4bb1e147a43e

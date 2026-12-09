@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_bf.Thm_GlobalTheory_T_unitary_conjugacy_sign_product
 -- name    : GlobalTheory.T.unitary_conjugacy_sign_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T14:47:28.735278+00:00
 -- url     : https://prove2.me/theorems/42bf6d38-66cc-5ba7-8339-406a4a0a5bae

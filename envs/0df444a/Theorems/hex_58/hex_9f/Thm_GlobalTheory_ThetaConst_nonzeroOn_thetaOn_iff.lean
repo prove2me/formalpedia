@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_9f.Thm_GlobalTheory_ThetaConst_nonzeroOn_thetaOn_iff
 -- name    : GlobalTheory.ThetaConst.nonzeroOn_thetaOn_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:45:55.965862+00:00
 -- url     : https://prove2.me/theorems/589f3b74-acf2-5c2b-bad2-980a6a5b530e

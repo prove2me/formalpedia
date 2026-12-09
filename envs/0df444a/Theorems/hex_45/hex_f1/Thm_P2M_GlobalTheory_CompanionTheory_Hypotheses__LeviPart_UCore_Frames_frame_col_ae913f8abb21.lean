@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f1.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_frame_col_ae913f8abb21
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_frame_col_ae913f8abb21
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:08:22.360132+00:00
 -- url     : https://prove2.me/theorems/45f16b08-9e93-5407-8d18-d1322b4bb166

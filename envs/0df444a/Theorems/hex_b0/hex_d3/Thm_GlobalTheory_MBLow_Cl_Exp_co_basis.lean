@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d3.Thm_GlobalTheory_MBLow_Cl_Exp_co_basis
 -- name    : GlobalTheory.MBLow.Cl.Exp.co_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:54:46.170478+00:00
 -- url     : https://prove2.me/theorems/b0d3f694-969f-515e-89ba-e95f83b5db15

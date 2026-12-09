@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_2e.Thm_GlobalTheory_MBLow_Cl_BlockPos_exists_neg_mul_le
 -- name    : GlobalTheory.MBLow.Cl.BlockPos.exists_neg_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:20:03.456248+00:00
 -- url     : https://prove2.me/theorems/bf2ef35b-fbbd-5c59-81b6-f43239a49819

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f5.Thm_Noba2021_Bridges_classicalKilledKernelNonnegative
 -- name    : Noba2021.Bridges.classicalKilledKernelNonnegative
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:31.021087+00:00
 -- url     : https://prove2.me/theorems/90f56288-5231-5d9a-a25b-a92a91ce5722

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d9.Thm_Formalism_L2_Col_clW_det_extGH
 -- name    : Formalism.L2.Col.clW_det_extGH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:58:57.583939+00:00
 -- url     : https://prove2.me/theorems/53d9b92d-5fd8-576a-b816-d3c1e9c1738f

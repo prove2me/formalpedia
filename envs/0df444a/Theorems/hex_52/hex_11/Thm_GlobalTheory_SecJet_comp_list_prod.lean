@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_11.Thm_GlobalTheory_SecJet_comp_list_prod
 -- name    : GlobalTheory.SecJet.comp_list_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:52:29.593197+00:00
 -- url     : https://prove2.me/theorems/5211f6bd-c6d1-5fb7-b627-daa4c59fb2ca

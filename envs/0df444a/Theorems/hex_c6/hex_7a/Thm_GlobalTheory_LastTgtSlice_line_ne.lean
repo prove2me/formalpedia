@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_7a.Thm_GlobalTheory_LastTgtSlice_line_ne
 -- name    : GlobalTheory.LastTgtSlice.line_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:44:51.327596+00:00
 -- url     : https://prove2.me/theorems/c67a2bd7-bd59-5bec-84c5-6c5c24ab23ed

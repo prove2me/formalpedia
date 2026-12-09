@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_60.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_column_lower_ratio
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.column_lower_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:12:44.241489+00:00
 -- url     : https://prove2.me/theorems/d660ba51-5687-5f65-be24-ad23d3fc60a3

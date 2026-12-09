@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_68.Thm_Formalism_L2_SG_PoincareAmplitudeLowerBounds_theoremS_rec2P
 -- name    : Formalism.L2.SG.PoincareAmplitudeLowerBounds.theoremS_rec2P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:12:51.93635+00:00
 -- url     : https://prove2.me/theorems/0d6803ec-b26a-5460-82b0-3c20ebf0ab19

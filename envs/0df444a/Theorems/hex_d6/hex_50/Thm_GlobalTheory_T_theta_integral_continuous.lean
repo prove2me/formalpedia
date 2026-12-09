@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_50.Thm_GlobalTheory_T_theta_integral_continuous
 -- name    : GlobalTheory.T.theta_integral_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:48:11.655776+00:00
 -- url     : https://prove2.me/theorems/d6507ccd-04a8-5d53-b0c8-de450a58c218

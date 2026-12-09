@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b9.Thm_GlobalTheory_FieldAscent_gs_algX
 -- name    : GlobalTheory.FieldAscent.gs_algX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:02:39.620547+00:00
 -- url     : https://prove2.me/theorems/86b94506-0573-5f43-8896-5f8a66c9e3a6

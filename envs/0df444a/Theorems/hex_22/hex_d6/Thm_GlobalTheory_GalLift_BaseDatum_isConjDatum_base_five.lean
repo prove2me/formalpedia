@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_d6.Thm_GlobalTheory_GalLift_BaseDatum_isConjDatum_base_five
 -- name    : GlobalTheory.GalLift.BaseDatum.isConjDatum_base_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:17:34.611897+00:00
 -- url     : https://prove2.me/theorems/22d60868-2b97-56fe-9be6-9a96edbf0ccc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ac.Thm_GlobalTheory_RankHostFacts_two_le_r_and_fdeg
 -- name    : GlobalTheory.RankHostFacts.two_le_r_and_fdeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:32:14.350883+00:00
 -- url     : https://prove2.me/theorems/a9ac3c8d-a330-58f4-8130-d06dba17700b

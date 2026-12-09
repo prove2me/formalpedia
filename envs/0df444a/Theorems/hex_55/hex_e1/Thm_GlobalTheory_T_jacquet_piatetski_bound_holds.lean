@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e1.Thm_GlobalTheory_T_jacquet_piatetski_bound_holds
 -- name    : GlobalTheory.T.jacquet_piatetski_bound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:55:26.316465+00:00
 -- url     : https://prove2.me/theorems/55e1aebc-3b99-559a-82a8-44c20ae37e0b

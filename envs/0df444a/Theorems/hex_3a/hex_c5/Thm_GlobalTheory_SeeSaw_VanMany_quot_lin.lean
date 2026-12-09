@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c5.Thm_GlobalTheory_SeeSaw_VanMany_quot_lin
 -- name    : GlobalTheory.SeeSaw.VanMany.quot_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:48:07.108328+00:00
 -- url     : https://prove2.me/theorems/3ac51dca-1ef5-5aed-b242-0a014fa11707

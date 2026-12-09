@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f0.Thm_GlobalTheory_LieMetConj_valAt_cjPt
 -- name    : GlobalTheory.LieMetConj.valAt_cjPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:16:15.664375+00:00
 -- url     : https://prove2.me/theorems/27f0efe0-7398-5afa-9959-ac1108f242a1

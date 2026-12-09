@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_48.Thm_PauliWeylQuantumRicci_ancilla_1q_explicit_witness_identity
 -- name    : PauliWeylQuantumRicci.ancilla_1q_explicit_witness_identity
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:36:28.223168+00:00
 -- url     : https://prove2.me/theorems/49486dfe-8dd9-52ad-a406-8b0d822c7042

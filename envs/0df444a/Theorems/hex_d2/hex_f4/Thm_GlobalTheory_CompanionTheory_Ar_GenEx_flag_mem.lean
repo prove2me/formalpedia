@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f4.Thm_GlobalTheory_CompanionTheory_Ar_GenEx_flag_mem
 -- name    : GlobalTheory.CompanionTheory.Ar.GenEx.flag_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:05:36.630586+00:00
 -- url     : https://prove2.me/theorems/d2f4b47f-8872-59b2-bf9b-1da2633efaf8

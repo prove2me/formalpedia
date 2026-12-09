@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f9.Thm_GlobalTheory_PointSig_span_eq_eigW
 -- name    : GlobalTheory.PointSig.span_eq_eigW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:33:34.757461+00:00
 -- url     : https://prove2.me/theorems/79f986fd-e7de-56c6-8d77-74b5e0de0bad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_9d.Thm_Formalism_MainNotions_ColumnSystems_Pf_kS_inA
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.kS_inA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:05:39.523664+00:00
 -- url     : https://prove2.me/theorems/ee9d303d-7490-5e1e-82ac-c2405e2df1cf

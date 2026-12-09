@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f6.Thm_Formalism_MainNotions_Ext_Lw_trFr_val
 -- name    : Formalism.MainNotions.Ext.Lw.trFr_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:47:18.807501+00:00
 -- url     : https://prove2.me/theorems/22f6c4bb-d227-5abf-a14b-33368b580023

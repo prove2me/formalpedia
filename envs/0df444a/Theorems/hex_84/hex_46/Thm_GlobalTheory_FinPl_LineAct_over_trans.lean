@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_46.Thm_GlobalTheory_FinPl_LineAct_over_trans
 -- name    : GlobalTheory.FinPl.LineAct.over_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:14:26.102031+00:00
 -- url     : https://prove2.me/theorems/844625da-3172-5077-8fa8-8f3d0bdef936

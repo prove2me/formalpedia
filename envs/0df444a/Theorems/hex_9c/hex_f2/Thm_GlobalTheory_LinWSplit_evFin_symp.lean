@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f2.Thm_GlobalTheory_LinWSplit_evFin_symp
 -- name    : GlobalTheory.LinWSplit.evFin_symp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:12:28.70458+00:00
 -- url     : https://prove2.me/theorems/9cf2a347-8fb6-5be6-88fa-0e736852bf4e

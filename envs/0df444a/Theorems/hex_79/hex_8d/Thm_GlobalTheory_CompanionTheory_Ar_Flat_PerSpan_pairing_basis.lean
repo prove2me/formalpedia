@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8d.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_pairing_basis
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.pairing_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:49:32.475951+00:00
 -- url     : https://prove2.me/theorems/798dec90-6e8f-5a5b-b8ec-10c2c9b1af8e

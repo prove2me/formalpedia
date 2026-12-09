@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e1.Thm_GlobalTheory_MBLow_Cl_JetF_jet_const
 -- name    : GlobalTheory.MBLow.Cl.JetF.jet_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:49:58.448645+00:00
 -- url     : https://prove2.me/theorems/a0e161ea-60be-535f-be26-b09828c9d13f

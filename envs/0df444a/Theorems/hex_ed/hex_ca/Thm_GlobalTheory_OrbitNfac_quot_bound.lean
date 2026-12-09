@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ca.Thm_GlobalTheory_OrbitNfac_quot_bound
 -- name    : GlobalTheory.OrbitNfac.quot_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:44:13.796918+00:00
 -- url     : https://prove2.me/theorems/edcab3c8-1995-527f-ba07-6d6ea0973b54

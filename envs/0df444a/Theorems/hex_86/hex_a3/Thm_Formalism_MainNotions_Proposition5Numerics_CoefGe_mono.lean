@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a3.Thm_Formalism_MainNotions_Proposition5Numerics_CoefGe_mono
 -- name    : Formalism.MainNotions.Proposition5Numerics.CoefGe.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:42:01.679805+00:00
 -- url     : https://prove2.me/theorems/86a37e4d-10fb-50a1-8a17-a0b12c3bafa1

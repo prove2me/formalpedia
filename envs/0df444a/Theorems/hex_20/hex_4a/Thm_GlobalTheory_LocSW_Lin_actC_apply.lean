@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_4a.Thm_GlobalTheory_LocSW_Lin_actC_apply
 -- name    : GlobalTheory.LocSW.Lin.actC_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:49:56.498204+00:00
 -- url     : https://prove2.me/theorems/204aa3b8-3577-519b-8c1f-b1452e1f63b3

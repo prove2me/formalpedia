@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_27.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_column_first_goal
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.column_first_goal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:10:05.174616+00:00
 -- url     : https://prove2.me/theorems/0027c729-d28d-5c5d-b755-d8cf29082094

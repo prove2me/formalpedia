@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7a.Thm_GlobalTheory_SplitLinAt_latHalf
 -- name    : GlobalTheory.SplitLinAt.latHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:52:47.913913+00:00
 -- url     : https://prove2.me/theorems/e17af207-e4bf-5d17-9afd-0c5e59909be6

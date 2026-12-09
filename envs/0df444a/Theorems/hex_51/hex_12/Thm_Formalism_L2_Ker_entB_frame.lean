@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_12.Thm_Formalism_L2_Ker_entB_frame
 -- name    : Formalism.L2.Ker.entB_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:06:52.0211+00:00
 -- url     : https://prove2.me/theorems/5112ded7-f5d7-57d5-af64-3c089a316266

@@ -1028,42 +1028,42 @@
 {"parent": "GlobalTheory.OmegaGlobal.fst_mul", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsIsoQuotToImOmegaLieOfSplit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OmegaGlobal.fst_mul", "child": "GlobalTheory.Twist.app_resM", "via": ["solution", "statement"]}
 {"parent": "ssc_tm_residue_product", "child": "SscWordProductValue", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Formalism.L2.Col.HiRel.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.ZM.TMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_SqNormIntegralFundamentalDomainEqL2NormSq", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilMatrixCoefficientVacuaUnramifiedPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CayleyRuleOfBiInvariantVacuumCoefficientStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.QuadSymbol.NormIndex.Nm.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeckeCharValueInertPlaceAndSegmentStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.SmGL.IsSmoothChar.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_VacuumMatrixCoefficientSourceInertPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumInertPlaceStandardCayleyPair", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsStandardLocalisationWeilDatumInertPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsPairingSingleNe", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.HeckeParts.CentralRel.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Formalism.HermitianLatticeCounting.P.GoodMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.DoubleCosetAdjoint.Rel.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Formalism.L2.Col.HiRel.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_SqNormIntegralFundamentalDomainEqL2NormSq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilMatrixCoefficientVacuaUnramifiedPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CayleyRuleOfBiInvariantVacuumCoefficientStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.QuadSymbol.NormIndex.Nm.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeckeCharValueInertPlaceAndSegmentStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.SmGL.IsSmoothChar.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_VacuumMatrixCoefficientSourceInertPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumInertPlaceStandardCayleyPair", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsStandardLocalisationWeilDatumInertPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsPairingSingleNe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.HeckeParts.CentralRel.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Formalism.HermitianLatticeCounting.P.GoodMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "GlobalTheory.DoubleCosetAdjoint.Rel.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainOnto.std_cayley_of_inert", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
 {"parent": "ssc_d1_physical_grid_return", "child": "SscGridReference", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EisRestrictDual.sig_single_dotProduct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoreConcl", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EisRestrictDual.sig_single_dotProduct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTransv", "via": ["solution", "statement"]}
@@ -47652,18 +47652,18 @@
 {"parent": "GlobalTheory.LayerSst.coordEquiv_equi", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DeRhamPotSemistable_a8a97212175ac1d0", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LayerSst.coordEquiv_equi", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsSemistableLatticeInMatrixAlgebraLayer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LayerSst.coordEquiv_equi", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_TrivIsCr", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KroneckerCharacterFrameSecond", "via": ["statement"]}
-{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsHomogeneousCompIdeal", "via": ["statement"]}
-{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_MeanLogSupNormLowerBoundCmFrameNonvanishingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormsFiniteDimensionalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Definitions_RegularCharts_BaseNorm", "via": ["statement"]}
-{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KroneckerCharacterFrameFirstStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "ReciprocityTheory.L2DbarEstimates.Ck.re", "via": ["statement"]}
-{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_UnifOfSpaceEq", "via": ["statement"]}
-{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MaxSlopeSqLeOfNoShortVectorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["statement"]}
+{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KroneckerCharacterFrameSecond", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsHomogeneousCompIdeal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_MeanLogSupNormLowerBoundCmFrameNonvanishingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormsFiniteDimensionalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Definitions_RegularCharts_BaseNorm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KroneckerCharacterFrameFirstStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "ReciprocityTheory.L2DbarEstimates.Ck.re", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_UnifOfSpaceEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MaxSlopeSqLeOfNoShortVectorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamMuMax.slopeMax_le", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IdxMap.idx_map_eq_colon_dets", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_Dets", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IdxMap.idx_map_eq_colon_dets", "child": "GlobalTheory.IsBicharacter.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IdxMap.idx_map_eq_colon_dets", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeDeterminantIndexIdealMapInjectiveEqColon", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b0.Thm_GlobalTheory_MBLow_Cl_SymFrame_autV_mul_autV
 -- name    : GlobalTheory.MBLow.Cl.SymFrame.autV_mul_autV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:08:47.580486+00:00
 -- url     : https://prove2.me/theorems/29b03f15-4687-5566-8d68-04189cf79de8

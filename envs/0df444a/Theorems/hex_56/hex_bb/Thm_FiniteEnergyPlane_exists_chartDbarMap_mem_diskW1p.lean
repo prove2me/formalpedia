@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_bb.Thm_FiniteEnergyPlane_exists_chartDbarMap_mem_diskW1p
 -- name    : FiniteEnergyPlane.exists_chartDbarMap_mem_diskW1p
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-08T16:39:37.182485+00:00
 -- url     : https://prove2.me/theorems/56bbc95d-381b-5c19-858e-c799ba82cf2c

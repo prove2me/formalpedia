@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_80.Thm_GlobalTheory_T_exists_fixed_place_conjugator_lifts_act_by_reductions
 -- name    : GlobalTheory.T.exists_fixed_place_conjugator_lifts_act_by_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:06:16.879743+00:00
 -- url     : https://prove2.me/theorems/04807079-ec0c-535c-aa7f-f830bba4a25a

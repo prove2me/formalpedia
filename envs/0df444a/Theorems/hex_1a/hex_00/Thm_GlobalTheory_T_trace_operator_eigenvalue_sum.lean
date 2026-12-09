@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_00.Thm_GlobalTheory_T_trace_operator_eigenvalue_sum
 -- name    : GlobalTheory.T.trace_operator_eigenvalue_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:06:02.232276+00:00
 -- url     : https://prove2.me/theorems/1a00a93d-59b1-5108-a681-98b3b89281e9

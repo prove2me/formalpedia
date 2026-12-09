@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_7a.Thm_GlobalTheory_SecJet_valR_unit_ne_zero
 -- name    : GlobalTheory.SecJet.valR_unit_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:39:37.292006+00:00
 -- url     : https://prove2.me/theorems/f07a60fe-d191-5e6a-9e7c-5594b471b586

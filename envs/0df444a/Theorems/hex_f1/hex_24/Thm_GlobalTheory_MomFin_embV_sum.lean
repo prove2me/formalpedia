@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_24.Thm_GlobalTheory_MomFin_embV_sum
 -- name    : GlobalTheory.MomFin.embV_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:29:09.338805+00:00
 -- url     : https://prove2.me/theorems/f124fd10-d61b-5c9b-89b6-1a8d28f5addf

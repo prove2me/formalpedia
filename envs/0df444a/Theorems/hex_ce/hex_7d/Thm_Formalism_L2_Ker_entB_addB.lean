@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_7d.Thm_Formalism_L2_Ker_entB_addB
 -- name    : Formalism.L2.Ker.entB_addB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:05:59.052162+00:00
 -- url     : https://prove2.me/theorems/ce7ddb38-620a-5779-89f4-1e2b39123cdc

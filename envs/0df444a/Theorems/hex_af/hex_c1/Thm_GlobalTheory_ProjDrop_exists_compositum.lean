@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c1.Thm_GlobalTheory_ProjDrop_exists_compositum
 -- name    : GlobalTheory.ProjDrop.exists_compositum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:13:57.201975+00:00
 -- url     : https://prove2.me/theorems/afc17f3d-a788-549a-94b7-ebb0c7b2f443

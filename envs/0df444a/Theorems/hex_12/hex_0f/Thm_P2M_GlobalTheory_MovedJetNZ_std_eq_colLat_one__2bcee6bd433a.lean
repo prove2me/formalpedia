@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_0f.Thm_P2M_GlobalTheory_MovedJetNZ_std_eq_colLat_one__2bcee6bd433a
 -- name    : P2M_GlobalTheory_MovedJetNZ_std_eq_colLat_one__2bcee6bd433a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:33:50.636645+00:00
 -- url     : https://prove2.me/theorems/120f4bc1-dca3-5a52-abd4-a07b4e2f7d06

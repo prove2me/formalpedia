@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_9b.Thm_Formalism_L2_DIV_one_le_unitE
 -- name    : Formalism.L2.DIV.one_le_unitE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:48:06.703988+00:00
 -- url     : https://prove2.me/theorems/5f9b5f3b-4f8d-5e95-ad54-16bd7b9b936f

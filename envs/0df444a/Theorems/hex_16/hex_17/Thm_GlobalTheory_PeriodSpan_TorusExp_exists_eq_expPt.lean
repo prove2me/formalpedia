@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_17.Thm_GlobalTheory_PeriodSpan_TorusExp_exists_eq_expPt
 -- name    : GlobalTheory.PeriodSpan.TorusExp.exists_eq_expPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:10:32.931741+00:00
 -- url     : https://prove2.me/theorems/161702ed-daa9-5f19-aafe-e94779f5c2cc

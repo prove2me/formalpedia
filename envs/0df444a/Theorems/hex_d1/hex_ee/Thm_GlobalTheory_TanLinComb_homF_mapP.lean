@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ee.Thm_GlobalTheory_TanLinComb_homF_mapP
 -- name    : GlobalTheory.TanLinComb.homF_mapP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:05:05.06522+00:00
 -- url     : https://prove2.me/theorems/d1eea32b-3b22-5267-bdbd-8381979a7660

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_79.Thm_DynApproxIdx_Main_compile_fifo_with_retirement
 -- name    : DynApproxIdx.Main.compile_fifo_with_retirement
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T13:20:43.810058+00:00
 -- url     : https://prove2.me/theorems/b1799e3b-9657-527d-91b1-a0f2bd22598f

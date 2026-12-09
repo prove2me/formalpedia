@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_fe.Thm_Noba2021_Bridges_generatorPatchRightContinuous
 -- name    : Noba2021.Bridges.generatorPatchRightContinuous
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:30.73881+00:00
 -- url     : https://prove2.me/theorems/3bfee16d-f3c6-5862-b9ae-2174148a20d1

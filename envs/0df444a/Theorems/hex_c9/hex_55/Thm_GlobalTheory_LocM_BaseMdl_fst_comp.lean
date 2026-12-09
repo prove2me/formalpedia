@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_55.Thm_GlobalTheory_LocM_BaseMdl_fst_comp
 -- name    : GlobalTheory.LocM.BaseMdl.fst_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:22:37.284632+00:00
 -- url     : https://prove2.me/theorems/c955a388-4235-5964-bbfb-c672719db377

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_0e.Thm_GlobalTheory_IdeleAA_alpha_mul_inv
 -- name    : GlobalTheory.IdeleAA.alpha_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T05:48:43.406302+00:00
 -- url     : https://prove2.me/theorems/b30eb94f-be0c-5eec-a118-9689151673fb

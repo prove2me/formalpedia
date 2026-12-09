@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_32.Thm_GlobalTheory_AutGrowth_SmoothFinite_killed_mem
 -- name    : GlobalTheory.AutGrowth.SmoothFinite.killed_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:02:11.583564+00:00
 -- url     : https://prove2.me/theorems/a532ce04-5648-5c46-80c2-00cc88f913b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_68.Thm_PositivityTheory_Rg_BcB_CV_classVanish2
 -- name    : PositivityTheory.Rg.BcB.CV.classVanish2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:40:16.979195+00:00
 -- url     : https://prove2.me/theorems/2868267c-6c7d-571c-8f26-cae5d9305165

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_17.Thm_GlobalTheory_MBLow_EpsVal_ptSecT_eq
 -- name    : GlobalTheory.MBLow.EpsVal.ptSecT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:10:20.656562+00:00
 -- url     : https://prove2.me/theorems/91177ae8-3fa1-56ce-a78a-082fca1fb62e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_64.Thm_GongMSD_cs_overhead_optimality_A4
 -- name    : GongMSD.cs_overhead_optimality_A4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:21:47.756035+00:00
 -- url     : https://prove2.me/theorems/c8649a1d-1341-5fd1-8a12-cd539e216251

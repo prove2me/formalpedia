@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_95.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_mem_Pol_rename
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.mem_Pol_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:02:58.778018+00:00
 -- url     : https://prove2.me/theorems/b995027a-2447-500c-9122-de032b931a87

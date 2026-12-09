@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_64.Thm_Formalism_MainNotions_NormalSetCounting_jproj_ne
 -- name    : Formalism.MainNotions.NormalSetCounting.jproj_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:30:18.279332+00:00
 -- url     : https://prove2.me/theorems/8f64ff5e-cac3-516a-aaac-f7b9c66236d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_39.Thm_GlobalTheory_CompanionTheory_Ar_Plug_ArchimedeanSections_fnAlgClosed_of_card
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.fnAlgClosed_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:37:59.935926+00:00
 -- url     : https://prove2.me/theorems/1c39278a-ac6c-53ad-b4f5-ac0f919bfb66

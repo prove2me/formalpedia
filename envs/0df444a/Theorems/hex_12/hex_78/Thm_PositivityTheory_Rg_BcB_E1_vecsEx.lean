@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_78.Thm_PositivityTheory_Rg_BcB_E1_vecsEx
 -- name    : PositivityTheory.Rg.BcB.E1.vecsEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:05:40.547319+00:00
 -- url     : https://prove2.me/theorems/1278753c-248f-5810-bb1a-737dbb95d704

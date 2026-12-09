@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_03.Thm_PauliWeylQuantumRicci_depolarizing_d_ratio_lt_one
 -- name    : PauliWeylQuantumRicci.depolarizing_d_ratio_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:34:32.806276+00:00
 -- url     : https://prove2.me/theorems/1603772f-6f2b-5d5c-8f20-26ca720aebf3

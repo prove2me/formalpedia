@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f7.Thm_Formalism_MainNotions_TestSideWords_conclusionAt_of_monomialAt
 -- name    : Formalism.MainNotions.TestSideWords.conclusionAt_of_monomialAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:03:33.509098+00:00
 -- url     : https://prove2.me/theorems/50f7d868-7ed4-5471-a967-ef4753d12365

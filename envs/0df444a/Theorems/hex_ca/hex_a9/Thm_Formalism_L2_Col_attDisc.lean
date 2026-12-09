@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a9.Thm_Formalism_L2_Col_attDisc
 -- name    : Formalism.L2.Col.attDisc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:42:56.405766+00:00
 -- url     : https://prove2.me/theorems/caa9a67f-b79b-5d0f-a65a-ec6bae089151

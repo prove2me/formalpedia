@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_17.Thm_GlobalTheory_LastTgtSlice_line_sum
 -- name    : GlobalTheory.LastTgtSlice.line_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:11:04.604032+00:00
 -- url     : https://prove2.me/theorems/94176062-577a-5ece-a3d1-1e2dac519fcb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_5a.Thm_GlobalTheory_ShFam_Descent_specializes_of
 -- name    : GlobalTheory.ShFam.Descent.specializes_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:49:50.076331+00:00
 -- url     : https://prove2.me/theorems/105aaf0f-d331-5184-a12c-0ab66027be61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_12.Thm_Formalism_L2_KerInert_isomONB_ofLB
 -- name    : Formalism.L2.KerInert.isomONB_ofLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:06:29.81215+00:00
 -- url     : https://prove2.me/theorems/ef127b2a-b567-55bf-970e-fffd5621fc2c

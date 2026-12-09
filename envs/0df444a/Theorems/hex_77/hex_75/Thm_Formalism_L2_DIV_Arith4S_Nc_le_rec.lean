@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_75.Thm_Formalism_L2_DIV_Arith4S_Nc_le_rec
 -- name    : Formalism.L2.DIV.Arith4S.Nc_le_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:08:53.15664+00:00
 -- url     : https://prove2.me/theorems/7775e9db-f9b5-5f29-a525-b1aac69e78ea

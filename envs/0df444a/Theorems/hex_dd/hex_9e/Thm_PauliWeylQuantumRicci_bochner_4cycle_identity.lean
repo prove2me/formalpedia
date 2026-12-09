@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_9e.Thm_PauliWeylQuantumRicci_bochner_4cycle_identity
 -- name    : PauliWeylQuantumRicci.bochner_4cycle_identity
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:35:38.673385+00:00
 -- url     : https://prove2.me/theorems/dd9eeff6-9669-5aa8-9335-7cc3715657cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_56.Thm_PositivityTheory_RgUd_TP_Nil_Four_dot_conj
 -- name    : PositivityTheory.RgUd.TP.Nil.Four.dot_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:39:11.395212+00:00
 -- url     : https://prove2.me/theorems/0756a1cf-5f69-5b59-a951-54b5cccb1431

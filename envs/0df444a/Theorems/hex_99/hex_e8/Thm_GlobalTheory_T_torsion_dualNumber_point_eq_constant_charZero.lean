@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e8.Thm_GlobalTheory_T_torsion_dualNumber_point_eq_constant_charZero
 -- name    : GlobalTheory.T.torsion_dualNumber_point_eq_constant_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:00:09.330467+00:00
 -- url     : https://prove2.me/theorems/99e8914d-8333-5e29-b232-37eba8a5d031

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a8.Thm_GlobalTheory_UnipKill_mul_transvMat_of_scale
 -- name    : GlobalTheory.UnipKill.mul_transvMat_of_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:47:34.378686+00:00
 -- url     : https://prove2.me/theorems/72a8c2ff-9b7c-5739-bfc3-d90bbd33b58c

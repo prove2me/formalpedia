@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d4.Thm_GlobalTheory_MBLow_Cl_Exp_ext_zP_tP
 -- name    : GlobalTheory.MBLow.Cl.Exp.ext_zP_tP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:50:46.600492+00:00
 -- url     : https://prove2.me/theorems/40d47eb3-a99b-5685-90ae-bd9c1c8508be

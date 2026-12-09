@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_12.Thm_Formalism_L2_DIV_QOfR_le_record
 -- name    : Formalism.L2.DIV.QOfR_le_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:06:07.940226+00:00
 -- url     : https://prove2.me/theorems/0612903d-8f62-503c-9139-9d8fdd1d7305

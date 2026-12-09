@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a3.Thm_P2M_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_valAt__torusFst_35d208fe0461
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_valAt__torusFst_35d208fe0461
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:10:41.022892+00:00
 -- url     : https://prove2.me/theorems/74a34688-b5de-56b2-b533-442a3c4a6002

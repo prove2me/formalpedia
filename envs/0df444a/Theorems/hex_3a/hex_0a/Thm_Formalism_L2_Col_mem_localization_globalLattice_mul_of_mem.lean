@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_0a.Thm_Formalism_L2_Col_mem_localization_globalLattice_mul_of_mem
 -- name    : Formalism.L2.Col.mem_localization_globalLattice_mul_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:04:46.630137+00:00
 -- url     : https://prove2.me/theorems/3a0a487a-97bf-54d3-b575-235656f39d7c

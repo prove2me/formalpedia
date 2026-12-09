@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_9f.Thm_RamanujanPetersson_EtOrth_rshriek_lpsi_linear_tensor_isZero_and_hc_zero_line
 -- name    : RamanujanPetersson.EtOrth.rshriek_lpsi_linear_tensor_isZero_and_hc_zero_line
--- status  : Open
+-- status  : Proved
 -- author  : @Nickrobbins95
 -- created : 2026-12-09T16:41:08.142521+00:00
 -- url     : https://prove2.me/theorems/229fabbc-7e07-5a3a-b59d-1f9c0fab17f2

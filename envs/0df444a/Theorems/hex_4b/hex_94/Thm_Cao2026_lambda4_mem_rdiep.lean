@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_94.Thm_Cao2026_lambda4_mem_rdiep
 -- name    : Cao2026.lambda4_mem_rdiep
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:45:02.83799+00:00
 -- url     : https://prove2.me/theorems/4b94dd91-ffb3-5209-a7f5-6acbcbabb7e1

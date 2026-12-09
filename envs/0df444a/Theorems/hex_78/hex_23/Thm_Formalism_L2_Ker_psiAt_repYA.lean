@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_23.Thm_Formalism_L2_Ker_psiAt_repYA
 -- name    : Formalism.L2.Ker.psiAt_repYA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:07:14.042873+00:00
 -- url     : https://prove2.me/theorems/78230f19-160d-564b-8817-9397d2d06221

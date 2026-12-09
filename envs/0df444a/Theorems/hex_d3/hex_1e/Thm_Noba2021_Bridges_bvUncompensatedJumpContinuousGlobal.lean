@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1e.Thm_Noba2021_Bridges_bvUncompensatedJumpContinuousGlobal
 -- name    : Noba2021.Bridges.bvUncompensatedJumpContinuousGlobal
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:19.27023+00:00
 -- url     : https://prove2.me/theorems/d31e0b13-8c38-55cb-864b-95bca06acc1c

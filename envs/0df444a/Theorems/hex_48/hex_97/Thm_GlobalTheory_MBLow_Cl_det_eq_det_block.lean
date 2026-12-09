@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_97.Thm_GlobalTheory_MBLow_Cl_det_eq_det_block
 -- name    : GlobalTheory.MBLow.Cl.det_eq_det_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:17:59.439883+00:00
 -- url     : https://prove2.me/theorems/4897bb61-ee60-5b9c-a1ac-c8210c4a30a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d4.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_column_second_goal
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.column_second_goal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:10:59.909509+00:00
 -- url     : https://prove2.me/theorems/06d4cacb-0ef6-5e24-96e4-b9c27cd5eb4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_aa.Thm_GlobalTheory_OrthFrames_hspace_gram_det_ne
 -- name    : GlobalTheory.OrthFrames.hspace_gram_det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:30:57.601996+00:00
 -- url     : https://prove2.me/theorems/0eaae202-c965-56f7-a1a6-a06a9fa6d07c

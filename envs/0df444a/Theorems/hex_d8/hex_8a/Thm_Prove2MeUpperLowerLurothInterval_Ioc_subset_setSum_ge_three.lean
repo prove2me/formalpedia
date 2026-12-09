@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8a.Thm_Prove2MeUpperLowerLurothInterval_Ioc_subset_setSum_ge_three
 -- name    : Prove2MeUpperLowerLurothInterval.Ioc_subset_setSum_ge_three
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-09T10:16:30.885131+00:00
 -- url     : https://prove2.me/theorems/d88a3c4b-e406-57a6-99d1-97dcb257f9bd

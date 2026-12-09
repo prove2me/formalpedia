@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e6.Thm_GlobalTheory_ShiftSupport_rho_pure
 -- name    : GlobalTheory.ShiftSupport.rho_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:53:34.6702+00:00
 -- url     : https://prove2.me/theorems/47e67a8d-48fb-53b7-bec1-51314069686b

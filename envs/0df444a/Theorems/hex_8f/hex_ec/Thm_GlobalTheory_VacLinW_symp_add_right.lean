@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ec.Thm_GlobalTheory_VacLinW_symp_add_right
 -- name    : GlobalTheory.VacLinW.symp_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:11:29.734602+00:00
 -- url     : https://prove2.me/theorems/8fec876f-1dae-5014-9b5b-fc373bec0a51

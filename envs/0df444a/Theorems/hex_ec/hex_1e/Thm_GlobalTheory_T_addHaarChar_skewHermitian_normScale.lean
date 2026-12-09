@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_1e.Thm_GlobalTheory_T_addHaarChar_skewHermitian_normScale
 -- name    : GlobalTheory.T.addHaarChar_skewHermitian_normScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:21:32.167476+00:00
 -- url     : https://prove2.me/theorems/ec1e33cc-709d-5b93-ac0c-436e6f38d9ae

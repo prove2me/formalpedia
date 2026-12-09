@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_5a.Thm_Formalism_L2_Ker_mh_val_unif
 -- name    : Formalism.L2.Ker.mh_val_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:41:52.056415+00:00
 -- url     : https://prove2.me/theorems/835a0a17-8488-55c1-b778-03685b7098d0

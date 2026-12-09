@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_1b.Thm_GlobalTheory_LineDerivSplit_derivSplit
 -- name    : GlobalTheory.LineDerivSplit.derivSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:33:46.38717+00:00
 -- url     : https://prove2.me/theorems/fe1b3a85-cbe6-5aba-9431-82b9f170fe0c

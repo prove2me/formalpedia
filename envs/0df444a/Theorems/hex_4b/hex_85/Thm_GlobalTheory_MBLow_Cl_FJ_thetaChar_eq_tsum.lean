@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_85.Thm_GlobalTheory_MBLow_Cl_FJ_thetaChar_eq_tsum
 -- name    : GlobalTheory.MBLow.Cl.FJ.thetaChar_eq_tsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:56:25.754765+00:00
 -- url     : https://prove2.me/theorems/4b85be04-8900-5e12-ad0c-dbf6542b6dc6

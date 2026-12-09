@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_67.Thm_GlobalTheory_BlockSymm_mem_range_chernRootsOver
 -- name    : GlobalTheory.BlockSymm.mem_range_chernRootsOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:37:11.712252+00:00
 -- url     : https://prove2.me/theorems/dc67c7d2-a8f2-5c67-adce-f4fe1520d796

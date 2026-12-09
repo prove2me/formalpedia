@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_dd.Thm_Noba2021_Bridges_stieltjesSingularOtherJumpZeroAE
 -- name    : Noba2021.Bridges.stieltjesSingularOtherJumpZeroAE
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:30.434197+00:00
 -- url     : https://prove2.me/theorems/85dd2bf6-fce2-5e9b-b891-04a2f4a0266e

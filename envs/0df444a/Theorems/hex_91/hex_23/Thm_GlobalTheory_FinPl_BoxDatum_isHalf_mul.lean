@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_23.Thm_GlobalTheory_FinPl_BoxDatum_isHalf_mul
 -- name    : GlobalTheory.FinPl.BoxDatum.isHalf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:49:50.552335+00:00
 -- url     : https://prove2.me/theorems/91232779-60e4-5ffc-b6f1-080935111586

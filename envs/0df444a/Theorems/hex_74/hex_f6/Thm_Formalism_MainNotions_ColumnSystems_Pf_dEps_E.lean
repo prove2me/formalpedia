@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f6.Thm_Formalism_MainNotions_ColumnSystems_Pf_dEps_E
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.dEps_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:59:19.289055+00:00
 -- url     : https://prove2.me/theorems/74f67f7a-3815-5255-a37b-7a48fd175cde

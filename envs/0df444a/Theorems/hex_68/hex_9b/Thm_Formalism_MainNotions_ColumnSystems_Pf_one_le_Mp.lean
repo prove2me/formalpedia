@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_9b.Thm_Formalism_MainNotions_ColumnSystems_Pf_one_le_Mp
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.one_le_Mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:06:25.849834+00:00
 -- url     : https://prove2.me/theorems/689b83b4-330c-55b9-8ff5-d6408c5555a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c1.Thm_GlobalTheory_HomExtNormal_existsUnique_hom_extension_of_dvr
 -- name    : GlobalTheory.HomExtNormal.existsUnique_hom_extension_of_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:49:04.309597+00:00
 -- url     : https://prove2.me/theorems/efc1b946-e70a-5f2f-b984-c905c8bc3bd0

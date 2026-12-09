@@ -32595,7 +32595,7 @@
 {"parent": "Formalism.L2.KerInert.PullbackComparison.ortho_pull", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsInt", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.PullbackComparison.ortho_pull", "child": "Formalism.ELL.FormalGroupQuadraticJets.hb", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.PullbackComparison.ortho_pull", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntPull", "via": ["solution", "statement"]}
-{"parent": "Noba2021.section6", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
+{"parent": "Noba2021.section6", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.PullScalar.sv_zCast", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_FormallyUnramifiedOfTangentMapInjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.PullScalar.sv_zCast", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.PullScalar.sv_zCast", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
@@ -41270,12 +41270,12 @@
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RationalLevelPointFinitePartMemLevelGroupStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsAdelicMatrix", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsTrivialAtLevelUnitaryTransportSelfDualStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
+{"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ReadOffFormsAutomorphicInverseMultiplier", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AdelicZakThetaExistsUniqueStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DomainFrameEqRealTranslateMulBorelStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FockPolynomialVectorTestThetaZeroEqThetaSeriesStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelThetaSpan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ThetaKernelOrthonormalFrameInDomainPeriodLinearStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ThetaKernelTestFunctionMapLinearInjectiveEquivarStatement", "via": ["solution", "statement"]}
@@ -41284,10 +41284,10 @@
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_WeilActionPreservesThetaAndInnerProductStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RevPosRevPos", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_SelfDualLatticesAtLevelStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
+{"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FockPolynomialVectorLawsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelTestFunctionFiniteSumEquivariantStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "GlobalTheory.Up.IsPole.rmul", "via": ["statement"]}
+{"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "GlobalTheory.Up.IsPole.rmul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_WeilPairLevelTrivialMapsLevelVectorStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ThetaTestFunctionNormAndOverlapBoundStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.AutRead.read_off_automorphic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_WeilRepRationalPointsThetaFunctionsFockStatement", "via": ["solution", "statement"]}
@@ -61201,27 +61201,27 @@
 {"parent": "Formalism.IndefR.Links.thPW_exists", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksExistW", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.Links.thPW_exists", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksW", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.Links.thPW_exists", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksExist", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.SecRingIso.IsQuot.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.SecRingIso.IsQuot.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Clauses", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsSeparatedOfIsQProjOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "ReciprocityTheory_DualLattices_LinPairStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "ReciprocityTheory_DualLattices_SubMemOfCompat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsLiftPrincipallyPolarisedAbelianSquareZeroStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.MulSplit.IsG.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.KS.InvHom.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.MulSplit.IsG.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.KS.InvHom.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "ReciprocityTheory_DualLattices_TowerZeroSurjective", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsLiftPrincipallyPolarisedAbelianSquareZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.SqZero.IsAway.lift", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.SqZero.IsAway.lift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_UniversalCharts_LePreimageOfNil", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.MulPull.HasGen.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.MulPull.HasGen.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SemiabelianSchemes_Biextensions_GenericFiberCubeInclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "ReciprocityTheory_DualLattices_LengthDegreeAbelianVariety", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.TorusCoord.IsPointOf.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.TorusCoord.IsPointOf.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_IsEigBasisIff", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.AmpleSpan.EmbedsBy.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "GlobalTheory.AmpleSpan.EmbedsBy.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartFH", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RosVal", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_k0112", "child": "GoldbachSieve", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f2.Thm_GlobalTheory_HCSmoothGL_exists_smooth_beta
 -- name    : GlobalTheory.HCSmoothGL.exists_smooth_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:30:16.825031+00:00
 -- url     : https://prove2.me/theorems/14f2cbc4-89cf-5e2a-9803-b7253f93867e

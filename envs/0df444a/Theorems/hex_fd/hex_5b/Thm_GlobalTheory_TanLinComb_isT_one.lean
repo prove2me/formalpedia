@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_5b.Thm_GlobalTheory_TanLinComb_isT_one
 -- name    : GlobalTheory.TanLinComb.isT_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:10:00.706328+00:00
 -- url     : https://prove2.me/theorems/fd5b6a43-4e06-5974-8730-5e1fb55f077d

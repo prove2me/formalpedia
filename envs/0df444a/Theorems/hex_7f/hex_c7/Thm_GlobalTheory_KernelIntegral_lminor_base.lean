@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c7.Thm_GlobalTheory_KernelIntegral_lminor_base
 -- name    : GlobalTheory.KernelIntegral.lminor_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:20:10.188078+00:00
 -- url     : https://prove2.me/theorems/7fc7864d-57e7-5fe1-a2a2-91550a2188a0

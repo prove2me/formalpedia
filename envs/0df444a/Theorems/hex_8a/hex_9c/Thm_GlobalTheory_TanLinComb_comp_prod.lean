@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_9c.Thm_GlobalTheory_TanLinComb_comp_prod
 -- name    : GlobalTheory.TanLinComb.comp_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:34:18.31421+00:00
 -- url     : https://prove2.me/theorems/8a9cd466-afd7-5a81-8c13-f772dbaf4cd5

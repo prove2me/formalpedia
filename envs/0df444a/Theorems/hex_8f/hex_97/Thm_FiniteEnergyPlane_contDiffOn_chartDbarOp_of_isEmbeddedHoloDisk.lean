@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_97.Thm_FiniteEnergyPlane_contDiffOn_chartDbarOp_of_isEmbeddedHoloDisk
 -- name    : FiniteEnergyPlane.contDiffOn_chartDbarOp_of_isEmbeddedHoloDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-06T18:45:21.718274+00:00
 -- url     : https://prove2.me/theorems/8f97d306-1c9e-57e8-bfa4-b3b2e2f0314c

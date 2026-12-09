@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ff.Thm_Formalism_L2_Ker_md_vG_sub
 -- name    : Formalism.L2.Ker.md_vG_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:06:00.586074+00:00
 -- url     : https://prove2.me/theorems/e8ff1f7f-99e8-5b8e-a9b9-f7fd44b6a18c

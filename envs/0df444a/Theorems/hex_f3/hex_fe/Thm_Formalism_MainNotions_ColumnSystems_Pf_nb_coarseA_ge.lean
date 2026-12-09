@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_fe.Thm_Formalism_MainNotions_ColumnSystems_Pf_nb_coarseA_ge
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.nb_coarseA_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:00:35.879766+00:00
 -- url     : https://prove2.me/theorems/f3fe51d8-d652-5540-9ded-f4d3c0b3e534

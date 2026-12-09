@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a6.Thm_Formalism_MainNotions_ColumnSystems_Pf_wN_covS
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.wN_covS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:45:53.354322+00:00
 -- url     : https://prove2.me/theorems/5da6d55f-67ab-5368-848b-00f03d2c7f68

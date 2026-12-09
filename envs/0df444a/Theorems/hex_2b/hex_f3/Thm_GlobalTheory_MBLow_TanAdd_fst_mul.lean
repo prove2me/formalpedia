@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f3.Thm_GlobalTheory_MBLow_TanAdd_fst_mul
 -- name    : GlobalTheory.MBLow.TanAdd.fst_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:53:07.304393+00:00
 -- url     : https://prove2.me/theorems/2bf327c1-2bfe-5420-9676-85145f86b1b8

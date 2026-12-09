@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_fa.Thm_Formalism_MainNotions_ColumnSystems_Pf_tg_prod_places
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.tg_prod_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:28:41.999413+00:00
 -- url     : https://prove2.me/theorems/39faeaa1-3589-5e57-96b0-bab46db5062e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ba.Thm_GlobalTheory_SecJet_TanComb_isTangent_iff
 -- name    : GlobalTheory.SecJet.TanComb.isTangent_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:52:20.579943+00:00
 -- url     : https://prove2.me/theorems/8dbaf49b-ee17-5b9d-9f28-7415de074e40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_85.Thm_Formalism_MainNotions_ColumnSystems_Pf_jE_mono
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.jE_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:13:36.259133+00:00
 -- url     : https://prove2.me/theorems/bd8583e5-1290-5344-9760-bed9eb6e2b62

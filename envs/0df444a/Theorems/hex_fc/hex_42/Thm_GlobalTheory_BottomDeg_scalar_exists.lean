@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_42.Thm_GlobalTheory_BottomDeg_scalar_exists
 -- name    : GlobalTheory.BottomDeg.scalar_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:45:22.211339+00:00
 -- url     : https://prove2.me/theorems/fc42d9d2-4e7b-56a0-b513-e8c5c4ea355b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_12.Thm_Formalism_L2_GlobalTheoryTheory_ConcNWeight_sum_wtOf
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcNWeight.sum_wtOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:42:12.31494+00:00
 -- url     : https://prove2.me/theorems/d0126850-f069-55a6-ba69-fa7a263c0ba3

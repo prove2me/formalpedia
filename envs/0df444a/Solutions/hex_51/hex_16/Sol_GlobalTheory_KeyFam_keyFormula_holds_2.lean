@@ -1,0 +1,57 @@
+-- Prove2me | solution 2 for GlobalTheory.KeyFam.keyFormula_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-09T20:37:43.002987+00:00
+-- url     : https://prove2.me/submissions/6a3a3800-f832-431f-962f-e8b8bf3bcb22
+
+import Mathlib
+import Definitions.hex_b3.hex_b9.Def_Development_AbelianVarietyTheory_Statements_FundamentalDomains_AtOfNumberField
+import Definitions.hex_6d.hex_9d.Def_Development_AbelianVarietyTheory_Statements_FundamentalDomains_KeyFormulaPowOfKeyFormula
+import Definitions.hex_75.hex_2b.Def_Development_AbelianVarietyTheory_Definitions_KeyFormula_LevBasis
+import Definitions.hex_01.hex_70.Def_Development_AbelianVarietyTheory_Statements_ThetaLevelCharacters_MemThetaLevelCharDimZero
+import Definitions.hex_ce.hex_a7.Def_Development_AbelianVarietyTheory_Definitions_KeyFormula_IsSquareDeterminantComparison
+import Definitions.hex_21.hex_9f.Def_Development_AbelianVarietyTheory_Definitions_KeyFormula_KaRuleK
+import Definitions.hex_27.hex_bd.Def_Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_FirstCohomologyVanishesSpecOfIsLocalRing
+import Definitions.hex_c7.hex_08.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ValCalc
+import Definitions.hex_46.hex_7a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SymplecticGenerators_IsPluriharmonicSiegel
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV
+import Definitions.hex_da.hex_c7.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_MapsAtLeA
+import Definitions.hex_78.hex_a1.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed
+import Definitions.hex_32.hex_ac.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SymplecticGenerators_SymplecticCharacters_OneEqSpTranslZero
+import Definitions.hex_1b.hex_94.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_KeyFormulaOfConnFam
+import Definitions.hex_37.hex_a0.Def_Development_AbelianVarietyTheory_Proofs_ThetaLawProofs_ConnFamHolds
+import Definitions.hex_a7.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExactKeyFormulaProof
+import Theorems.hex_bc.hex_63.Thm_GlobalTheory_KeyFam_connFam_of_polFam
+import Theorems.hex_35.hex_76.Thm_GlobalTheory_KeyFam_polFam
+import Theorems.hex_04.hex_2b.Thm_GlobalTheory_abelianSchemeLaws_all
+import Theorems.hex_7f.hex_8f.Thm_GlobalTheory_keyFormula_of_connFam
+import Theorems.hex_22.hex_00.Thm_GlobalTheory_thetaUnifAV_closed
+import Theorems.hex_25.hex_8f.Thm_GlobalTheory_torusAlgebraic_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj MeasureTheory
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory.AbLaw
+open GlobalTheory.KeyPow GlobalTheory.KeyKa
+open GlobalTheory GlobalTheory.KeyFam
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj MeasureTheory
+attribute [local instance] Over.cartesianMonoidalCategory
+namespace GlobalTheory.KeyFam
+namespace _root_.GlobalTheory.KeyFam
+theorem _root_.solution : _root_.ReciprocityTheory.ChartRestriction.G.Geo.Tor.KeyFormula :=
+  _root_.GlobalTheory.keyFormula_of_connFam
+    (_root_.GlobalTheory.KeyFam.connFam_of_polFam _root_.GlobalTheory.abelianSchemeLaws_all.1
+      _root_.GlobalTheory.abelianSchemeLaws_all.2
+      (_root_.GlobalTheory.KeyFam.polFam _root_.GlobalTheory.abelianSchemeLaws_all.1 _root_.GlobalTheory.abelianSchemeLaws_all.2
+        _root_.GlobalTheory.thetaUnifAV_closed _root_.GlobalTheory.torusAlgebraic_holds))
+end _root_.GlobalTheory.KeyFam
+end GlobalTheory.KeyFam

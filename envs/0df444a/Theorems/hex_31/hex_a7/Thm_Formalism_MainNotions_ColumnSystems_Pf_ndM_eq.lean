@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a7.Thm_Formalism_MainNotions_ColumnSystems_Pf_ndM_eq
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ndM_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:41:35.138084+00:00
 -- url     : https://prove2.me/theorems/31a7cb8d-152b-55ca-9189-5d6ee47812d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_27.Thm_Formalism_L2_Col_qth_mulVec
 -- name    : Formalism.L2.Col.qth_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:45:36.460478+00:00
 -- url     : https://prove2.me/theorems/0f27f320-a59b-56f1-a6e9-ffefd5711257

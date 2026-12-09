@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_dd.Thm_GlobalTheory_MBLow_isPullback_gen
 -- name    : GlobalTheory.MBLow.isPullback_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:23:22.453665+00:00
 -- url     : https://prove2.me/theorems/bdddb9fa-6e3e-56ba-b6ba-42b4b59f2b88

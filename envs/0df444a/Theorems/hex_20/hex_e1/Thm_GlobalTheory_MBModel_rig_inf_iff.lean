@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e1.Thm_GlobalTheory_MBModel_rig_inf_iff
 -- name    : GlobalTheory.MBModel.rig_inf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:34:22.050202+00:00
 -- url     : https://prove2.me/theorems/20e161f8-c506-524c-ae28-c5758d666834

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a8.Thm_PauliWeylQuantumRicci_k4_Lu2_pos_on_unit
 -- name    : PauliWeylQuantumRicci.k4_Lu2_pos_on_unit
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:35:09.230358+00:00
 -- url     : https://prove2.me/theorems/d3a87caf-8c46-56c9-b953-d1b920cdcb9b

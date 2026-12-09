@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_80.Thm_Noba2021_Bridges_firstMarkCoreExitExpectation
 -- name    : Noba2021.Bridges.firstMarkCoreExitExpectation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:24.46294+00:00
 -- url     : https://prove2.me/theorems/0880a775-25af-5f06-8a32-e3483d6df42c

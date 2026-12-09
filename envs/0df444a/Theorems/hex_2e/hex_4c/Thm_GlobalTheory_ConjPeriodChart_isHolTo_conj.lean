@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_4c.Thm_GlobalTheory_ConjPeriodChart_isHolTo_conj
 -- name    : GlobalTheory.ConjPeriodChart.isHolTo_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:31:26.226793+00:00
 -- url     : https://prove2.me/theorems/2e4c0c89-0550-500e-b499-e74a557e0a53

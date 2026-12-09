@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_96.Thm_PauliWeylQuantumRicci_depolarizing_d_exact_values
 -- name    : PauliWeylQuantumRicci.depolarizing_d_exact_values
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:34:50.900067+00:00
 -- url     : https://prove2.me/theorems/9a962a74-be4f-5875-b956-7bb4bbba0f0b

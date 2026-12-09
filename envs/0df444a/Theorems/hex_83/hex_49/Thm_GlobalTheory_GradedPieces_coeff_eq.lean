@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_49.Thm_GlobalTheory_GradedPieces_coeff_eq
 -- name    : GlobalTheory.GradedPieces.coeff_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:47:23.419139+00:00
 -- url     : https://prove2.me/theorems/8349b93e-1e56-5e19-8e1e-bd99d8f19e09

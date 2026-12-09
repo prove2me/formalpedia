@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b7.Thm_Formalism_MainNotions_ColumnSystems_Pf_ch_cases
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ch_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:12:48.74927+00:00
 -- url     : https://prove2.me/theorems/1db7acf3-df97-537f-a3b9-d8a15e9f41d1

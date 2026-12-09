@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_08.Thm_GlobalTheory_MBLow_coords_integral_of_closed_indep
 -- name    : GlobalTheory.MBLow.coords_integral_of_closed_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:20:44.872205+00:00
 -- url     : https://prove2.me/theorems/8e08437f-789d-514f-ab42-674e43498bb5

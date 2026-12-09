@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f6.Thm_Formalism_L2_Col_twAn_psiInvX
 -- name    : Formalism.L2.Col.twAn_psiInvX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:24:15.33384+00:00
 -- url     : https://prove2.me/theorems/a7f6f5b7-fb97-544a-bb56-d2241acebb8a

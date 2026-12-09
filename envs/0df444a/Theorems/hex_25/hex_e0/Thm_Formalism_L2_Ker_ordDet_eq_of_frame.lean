@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_e0.Thm_Formalism_L2_Ker_ordDet_eq_of_frame
 -- name    : Formalism.L2.Ker.ordDet_eq_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:05:55.965789+00:00
 -- url     : https://prove2.me/theorems/25e04b97-2cf8-586c-bc36-fa6348a8aea2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_83.Thm_GlobalTheory_CompanionTheory_Conc_WeightedCauchySchwarzLintegral_eventually_lintegral_translate_le
 -- name    : GlobalTheory.CompanionTheory.Conc.WeightedCauchySchwarzLintegral.eventually_lintegral_translate_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:11:33.560561+00:00
 -- url     : https://prove2.me/theorems/058351d8-77f3-5a53-8d25-2accaf36016b

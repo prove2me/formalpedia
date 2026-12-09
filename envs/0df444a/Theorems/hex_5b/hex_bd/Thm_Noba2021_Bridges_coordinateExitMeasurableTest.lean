@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_bd.Thm_Noba2021_Bridges_coordinateExitMeasurableTest
 -- name    : Noba2021.Bridges.coordinateExitMeasurableTest
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:32.248531+00:00
 -- url     : https://prove2.me/theorems/5bbd2ad5-6613-5671-ae5e-075bf9c1cec4

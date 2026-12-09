@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d5.Thm_Noba2021_Bridges_finiteNegativeJumpTimeLaplaceLaw
 -- name    : Noba2021.Bridges.finiteNegativeJumpTimeLaplaceLaw
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:01.086279+00:00
 -- url     : https://prove2.me/theorems/dfd5aaed-4377-5e9a-b592-580a80993363

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_93.Thm_GlobalTheory_ShFam_Descent_Wit_ov
 -- name    : GlobalTheory.ShFam.Descent.Wit.ov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:52:10.607242+00:00
 -- url     : https://prove2.me/theorems/f993b2cb-dfff-56bd-b8b1-605b34c34791

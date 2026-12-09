@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_18.Thm_GlobalTheory_FlatSup_rat_cancel
 -- name    : GlobalTheory.FlatSup.rat_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:17:42.250682+00:00
 -- url     : https://prove2.me/theorems/ac1865e1-2377-55cf-a1c4-ce6e0743d96a

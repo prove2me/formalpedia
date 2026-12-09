@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_5f.Thm_Noba2021_Bridges_smoothInjectionChordLimit
 -- name    : Noba2021.Bridges.smoothInjectionChordLimit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:32:58.624487+00:00
 -- url     : https://prove2.me/theorems/fd5f789c-89ff-57fa-8355-baf5703ab506

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_57.Thm_Formalism_MainNotions_Ext_Lw_finrank_pi_const
 -- name    : Formalism.MainNotions.Ext.Lw.finrank_pi_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:48:10.75098+00:00
 -- url     : https://prove2.me/theorems/ea572671-ef76-513c-aa28-72977e7699a4

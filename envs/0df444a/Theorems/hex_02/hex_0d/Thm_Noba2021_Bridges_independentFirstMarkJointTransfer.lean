@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_0d.Thm_Noba2021_Bridges_independentFirstMarkJointTransfer
 -- name    : Noba2021.Bridges.independentFirstMarkJointTransfer
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:31.109917+00:00
 -- url     : https://prove2.me/theorems/020d47ff-a397-5408-ad8c-d75c95f8d5b9

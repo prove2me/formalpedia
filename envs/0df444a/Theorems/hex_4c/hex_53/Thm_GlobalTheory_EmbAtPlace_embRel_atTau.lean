@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_53.Thm_GlobalTheory_EmbAtPlace_embRel_atTau
 -- name    : GlobalTheory.EmbAtPlace.embRel_atTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:49:00.569732+00:00
 -- url     : https://prove2.me/theorems/4c539ec0-0288-5736-a22a-02d36481bee0

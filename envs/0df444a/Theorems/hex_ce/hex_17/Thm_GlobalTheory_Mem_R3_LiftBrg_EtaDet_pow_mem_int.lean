@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_17.Thm_GlobalTheory_Mem_R3_LiftBrg_EtaDet_pow_mem_int
 -- name    : GlobalTheory.Mem.R3.LiftBrg.EtaDet.pow_mem_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:24:57.061685+00:00
 -- url     : https://prove2.me/theorems/ce1736e4-25ec-5276-a12c-082a71d630e9

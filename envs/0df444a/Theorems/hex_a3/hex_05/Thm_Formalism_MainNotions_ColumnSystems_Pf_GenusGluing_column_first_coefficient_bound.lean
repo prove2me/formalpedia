@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_05.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_column_first_coefficient_bound
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.column_first_coefficient_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:13:05.072223+00:00
 -- url     : https://prove2.me/theorems/a3057722-fe98-5fe6-bf70-d188df8aa5e2

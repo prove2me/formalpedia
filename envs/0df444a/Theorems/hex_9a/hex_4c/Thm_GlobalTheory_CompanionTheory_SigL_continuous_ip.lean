@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_4c.Thm_GlobalTheory_CompanionTheory_SigL_continuous_ip
 -- name    : GlobalTheory.CompanionTheory.SigL.continuous_ip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:06:57.520555+00:00
 -- url     : https://prove2.me/theorems/9a4c2702-e474-5d45-968c-c6ad8a3e9b13

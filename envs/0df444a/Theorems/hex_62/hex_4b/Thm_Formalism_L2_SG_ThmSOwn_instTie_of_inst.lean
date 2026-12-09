@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4b.Thm_Formalism_L2_SG_ThmSOwn_instTie_of_inst
 -- name    : Formalism.L2.SG.ThmSOwn.instTie_of_inst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:10:42.475564+00:00
 -- url     : https://prove2.me/theorems/624b1b4d-a3aa-5bb6-b2b6-9f165b12ce3a

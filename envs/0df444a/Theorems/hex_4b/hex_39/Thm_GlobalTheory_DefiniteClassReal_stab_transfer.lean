@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_39.Thm_GlobalTheory_DefiniteClassReal_stab_transfer
 -- name    : GlobalTheory.DefiniteClassReal.stab_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:08:25.11427+00:00
 -- url     : https://prove2.me/theorems/4b399f0d-362b-5891-9999-d235cc4a9fab

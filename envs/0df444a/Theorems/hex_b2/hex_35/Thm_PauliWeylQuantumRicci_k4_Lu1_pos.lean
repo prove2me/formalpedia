@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_35.Thm_PauliWeylQuantumRicci_k4_Lu1_pos
 -- name    : PauliWeylQuantumRicci.k4_Lu1_pos
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:36:40.191711+00:00
 -- url     : https://prove2.me/theorems/b2357451-00b9-5149-b2e8-2d8cc7fba4ad

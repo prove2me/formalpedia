@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f4.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_AR_good_of_okc
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.AR.good_of_okc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:00:17.717725+00:00
 -- url     : https://prove2.me/theorems/6bf47c2d-a394-5099-9cfb-ed3e40547462

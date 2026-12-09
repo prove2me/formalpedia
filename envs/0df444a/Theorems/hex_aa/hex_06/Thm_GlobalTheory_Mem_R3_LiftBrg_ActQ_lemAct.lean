@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_06.Thm_GlobalTheory_Mem_R3_LiftBrg_ActQ_lemAct
 -- name    : GlobalTheory.Mem.R3.LiftBrg.ActQ.lemAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:39:59.883759+00:00
 -- url     : https://prove2.me/theorems/aa06d92c-2cea-5a83-85fd-cb1e82b9427d

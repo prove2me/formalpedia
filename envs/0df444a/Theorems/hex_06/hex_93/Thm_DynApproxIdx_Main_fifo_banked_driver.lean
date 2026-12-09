@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_93.Thm_DynApproxIdx_Main_fifo_banked_driver
 -- name    : DynApproxIdx.Main.fifo_banked_driver
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T13:43:52.894674+00:00
 -- url     : https://prove2.me/theorems/06936634-7a97-5ca1-b00d-51896a71d38f

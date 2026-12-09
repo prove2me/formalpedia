@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_4e.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_Lat_exists_pt_of_q
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.Lat.exists_pt_of_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:08:35.117986+00:00
 -- url     : https://prove2.me/theorems/004e49fb-78c6-5c85-8b0f-efde71d09121

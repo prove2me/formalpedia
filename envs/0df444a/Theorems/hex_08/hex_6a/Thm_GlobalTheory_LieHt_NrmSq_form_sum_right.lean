@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6a.Thm_GlobalTheory_LieHt_NrmSq_form_sum_right
 -- name    : GlobalTheory.LieHt.NrmSq.form_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:14:30.040615+00:00
 -- url     : https://prove2.me/theorems/086a867c-af19-50d5-abf0-6c86e187d3d7

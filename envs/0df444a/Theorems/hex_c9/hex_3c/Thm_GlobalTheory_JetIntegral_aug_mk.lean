@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_3c.Thm_GlobalTheory_JetIntegral_aug_mk
 -- name    : GlobalTheory.JetIntegral.aug_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:52:15.977103+00:00
 -- url     : https://prove2.me/theorems/c93cc39c-642c-5e46-9d1c-41168d055abf

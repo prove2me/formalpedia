@@ -93766,16 +93766,16 @@
 {"parent": "GlobalTheory.CrysPrism.DpGood.mono_mem", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DividedPowerMonomialFrobeniusCongrPow", "via": ["solution", "statement"]}
 {"parent": "IncompatRoI.hm_dominance", "child": "IncompatRoI_Robustness", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k1277", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaFunctionMemSpanLevelTypeDifferencesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LevelAveragesThetaPairZeroWithoutCharacterStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaLiftGenerationFinitePlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaFunctionLevelTypeMemSpanTranslatesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DownwardLiftLevelActsByInverseCharacterStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaFunctionLevelTypeMemSpanAveragesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IntegrableOnDownwardThetaLiftIntegrandStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HeisOAdd", "via": ["statement"]}
+{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaFunctionMemSpanLevelTypeDifferencesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LevelAveragesThetaPairZeroWithoutCharacterStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaLiftGenerationFinitePlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaFunctionLevelTypeMemSpanTranslatesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DownwardLiftLevelActsByInverseCharacterStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaFunctionLevelTypeMemSpanAveragesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IntegrableOnDownwardThetaLiftIntegrandStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DownLift.GenFinite.genFin", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HeisOAdd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TateC.continuous_fC", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TateLocalL1", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TateC.continuous_fC", "child": "GroundTheory_GlobalFields_TateThesis_GaussianComplexFourier", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TateC.continuous_fC", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_LocallyConstantMajorants_GammaSplitting_FunctionalEquationGL2GL1Complex", "via": ["solution", "statement"]}

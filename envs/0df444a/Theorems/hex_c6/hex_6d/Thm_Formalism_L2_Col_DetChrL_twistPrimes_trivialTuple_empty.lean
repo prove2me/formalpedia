@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6d.Thm_Formalism_L2_Col_DetChrL_twistPrimes_trivialTuple_empty
 -- name    : Formalism.L2.Col.DetChrL.twistPrimes_trivialTuple_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:02:31.100221+00:00
 -- url     : https://prove2.me/theorems/c66de108-d915-58a1-873c-74713aba4b4d

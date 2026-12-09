@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e7.Thm_GlobalTheory_UnipKill_transvMat_mul_self
 -- name    : GlobalTheory.UnipKill.transvMat_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:14:24.77326+00:00
 -- url     : https://prove2.me/theorems/57e7ff3b-4bfb-553d-af9b-49515c04273f

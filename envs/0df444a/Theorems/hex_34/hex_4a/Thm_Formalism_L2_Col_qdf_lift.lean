@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_4a.Thm_Formalism_L2_Col_qdf_lift
 -- name    : Formalism.L2.Col.qdf_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:41:33.596116+00:00
 -- url     : https://prove2.me/theorems/344ab46a-8a01-5128-8bb0-eb6991271c48

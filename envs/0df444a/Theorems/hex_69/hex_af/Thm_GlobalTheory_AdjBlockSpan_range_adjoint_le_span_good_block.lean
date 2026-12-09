@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_af.Thm_GlobalTheory_AdjBlockSpan_range_adjoint_le_span_good_block
 -- name    : GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T17:02:24.545754+00:00
 -- url     : https://prove2.me/theorems/69afb631-b2e0-5c52-ba6d-eef7b1864443

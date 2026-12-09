@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_bc.Thm_GlobalTheory_CompanionTheory_Ar_Flat_FinAll_dvd_prime
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.FinAll.dvd_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:06:56.059037+00:00
 -- url     : https://prove2.me/theorems/acbc4a3b-c228-5503-a762-c06c6349bc5b

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Noba2021.main_results
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-09T13:09:00.243843+00:00
 -- url     : https://prove2.me/submissions/b7806aac-f3c7-4ef7-a305-15d468cccdc6
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_bb.hex_f0.Thm_Noba2021_finite_first_moment
 import Theorems.hex_dd.hex_72.Thm_Noba2021_exit_continuity

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_87.Thm_GlobalTheory_MBLow_exists_keyAtMap_of_isGrpPullback
 -- name    : GlobalTheory.MBLow.exists_keyAtMap_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:22:36.133493+00:00
 -- url     : https://prove2.me/theorems/d9870fa0-97d3-5cf3-a0fe-08d8e100f0d2

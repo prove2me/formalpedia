@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_5c.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_TI_trOK_zero
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.TI.trOK_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:04:54.619044+00:00
 -- url     : https://prove2.me/theorems/8e5c6ef9-13b5-52d2-a54d-782c76260449

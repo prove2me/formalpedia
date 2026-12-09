@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b8.Thm_GlobalTheory_T_flagRelativeTangentTopChern_dvd_of_differences_dvd
 -- name    : GlobalTheory.T.flagRelativeTangentTopChern_dvd_of_differences_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:34:32.110392+00:00
 -- url     : https://prove2.me/theorems/9bb81412-7d28-58a2-b3b7-76bdbef888f6

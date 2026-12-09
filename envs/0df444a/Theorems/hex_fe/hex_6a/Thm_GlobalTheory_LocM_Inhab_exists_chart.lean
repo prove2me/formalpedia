@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_6a.Thm_GlobalTheory_LocM_Inhab_exists_chart
 -- name    : GlobalTheory.LocM.Inhab.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:10:27.870165+00:00
 -- url     : https://prove2.me/theorems/fe6a1909-d2ad-5c89-a515-aff08d5a46bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_78.Thm_GlobalTheory_T_exists_semi_abelian_exponential_along_disc
 -- name    : GlobalTheory.T.exists_semi_abelian_exponential_along_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:09:21.703858+00:00
 -- url     : https://prove2.me/theorems/d0781926-a902-5493-85b5-cbd7be76da06

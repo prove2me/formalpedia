@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_9e.Thm_GlobalTheory_LieHt_NrmSq_hermForm_expand
 -- name    : GlobalTheory.LieHt.NrmSq.hermForm_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:10:08.976425+00:00
 -- url     : https://prove2.me/theorems/ae9e6036-cd31-5418-9bfa-bbf16d0d63d4

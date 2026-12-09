@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a8.Thm_GlobalTheory_CompanionTheory_Conc_WeightedCauchySchwarzLintegral_enorm_translate_sub_le
 -- name    : GlobalTheory.CompanionTheory.Conc.WeightedCauchySchwarzLintegral.enorm_translate_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:09:31.253804+00:00
 -- url     : https://prove2.me/theorems/e0a82c46-345f-54b5-bd75-36239e1554cd

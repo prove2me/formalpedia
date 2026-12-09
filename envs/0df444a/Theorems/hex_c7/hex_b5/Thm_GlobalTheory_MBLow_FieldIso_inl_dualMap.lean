@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b5.Thm_GlobalTheory_MBLow_FieldIso_inl_dualMap
 -- name    : GlobalTheory.MBLow.FieldIso.inl_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:11:18.95316+00:00
 -- url     : https://prove2.me/theorems/c7b5f9fc-5d74-5a64-8df4-40351fd83115

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_57.Thm_Formalism_L2_DIV_Arith4S_mul_rpow_le_exp_rpow
 -- name    : Formalism.L2.DIV.Arith4S.mul_rpow_le_exp_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:06:36.345179+00:00
 -- url     : https://prove2.me/theorems/d1576639-36d7-514d-9a70-76358ff8a6b1

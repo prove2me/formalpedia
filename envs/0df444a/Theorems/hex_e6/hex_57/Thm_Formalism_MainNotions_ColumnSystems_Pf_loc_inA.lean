@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_57.Thm_Formalism_MainNotions_ColumnSystems_Pf_loc_inA
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.loc_inA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:07:59.061668+00:00
 -- url     : https://prove2.me/theorems/e6572300-a6ce-5bb0-a91b-0a10344ea1b1

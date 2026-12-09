@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_18.Thm_Formalism_L2_Col_qth_vq_le
 -- name    : Formalism.L2.Col.qth_vq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:46:35.278011+00:00
 -- url     : https://prove2.me/theorems/3518ffe6-b52b-5b12-af81-19f768994045

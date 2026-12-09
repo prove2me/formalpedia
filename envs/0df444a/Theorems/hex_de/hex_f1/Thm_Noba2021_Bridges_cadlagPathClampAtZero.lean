@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f1.Thm_Noba2021_Bridges_cadlagPathClampAtZero
 -- name    : Noba2021.Bridges.cadlagPathClampAtZero
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:40.021309+00:00
 -- url     : https://prove2.me/theorems/def14edb-7324-50d8-ba09-4f85e67a8934

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_57.Thm_Formalism_L2_DIV_eigenvalue_sum_le_closed_of
 -- name    : Formalism.L2.DIV.eigenvalue_sum_le_closed_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:04:35.833169+00:00
 -- url     : https://prove2.me/theorems/44577714-44cb-52f3-8c1e-7b4b83b23999

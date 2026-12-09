@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_15.Thm_GlobalTheory_KaehlerFamily_mem_ptsIn_conj
 -- name    : GlobalTheory.KaehlerFamily.mem_ptsIn_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:15:31.083629+00:00
 -- url     : https://prove2.me/theorems/971562af-82b3-54a8-9242-acae41eb1e65

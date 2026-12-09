@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_1b.Thm_GlobalTheory_Mem_HFld_Transp_splits_of_roots_mem
 -- name    : GlobalTheory.Mem.HFld.Transp.splits_of_roots_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:27:04.175921+00:00
 -- url     : https://prove2.me/theorems/a51b2495-3253-5a8a-86fd-020758710ac0

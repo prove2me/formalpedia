@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_71.Thm_GlobalTheory_Mean4O_ReadsProj_chernOn
 -- name    : GlobalTheory.Mean4O.ReadsProj.chernOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:44:01.263501+00:00
 -- url     : https://prove2.me/theorems/2371409d-ae86-51e3-9242-f11721b0db5c

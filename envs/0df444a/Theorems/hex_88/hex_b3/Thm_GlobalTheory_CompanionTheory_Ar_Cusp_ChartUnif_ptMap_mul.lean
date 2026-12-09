@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b3.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_ChartUnif_ptMap_mul
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.ChartUnif.ptMap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:46:04.474052+00:00
 -- url     : https://prove2.me/theorems/88b30bca-9aba-5fa7-9b0b-e2974703a0b6

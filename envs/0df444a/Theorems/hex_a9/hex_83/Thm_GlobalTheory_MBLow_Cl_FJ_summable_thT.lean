@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_83.Thm_GlobalTheory_MBLow_Cl_FJ_summable_thT
 -- name    : GlobalTheory.MBLow.Cl.FJ.summable_thT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:54:54.101313+00:00
 -- url     : https://prove2.me/theorems/a9831cb8-9fbb-54e3-a1c8-4a8aef14c940

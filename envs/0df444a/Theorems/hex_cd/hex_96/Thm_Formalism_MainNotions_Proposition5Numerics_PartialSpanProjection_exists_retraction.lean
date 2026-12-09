@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_96.Thm_Formalism_MainNotions_Proposition5Numerics_PartialSpanProjection_exists_retraction
 -- name    : Formalism.MainNotions.Proposition5Numerics.PartialSpanProjection.exists_retraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:12:52.133573+00:00
 -- url     : https://prove2.me/theorems/cd961967-e7f4-5161-9791-439562e467d2

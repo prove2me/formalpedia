@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_85.Thm_GlobalTheory_RegSchProj_hasSum_sch
 -- name    : GlobalTheory.RegSchProj.hasSum_sch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:32:12.574137+00:00
 -- url     : https://prove2.me/theorems/c485e583-532e-5bf6-b988-30bb4c9c7e2e

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.compile_fifo_with_retirement
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-09T13:45:08.817986+00:00
 -- url     : https://prove2.me/submissions/86d706a5-5784-41e8-bcbb-94496d8ad162
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_06.hex_93.Thm_DynApproxIdx_Main_fifo_banked_driver
 import Theorems.hex_91.hex_78.Thm_DynBrooks_lower_sparse_bank_program

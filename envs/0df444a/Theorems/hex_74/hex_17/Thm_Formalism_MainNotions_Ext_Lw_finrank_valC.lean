@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_17.Thm_Formalism_MainNotions_Ext_Lw_finrank_valC
 -- name    : Formalism.MainNotions.Ext.Lw.finrank_valC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:47:02.631484+00:00
 -- url     : https://prove2.me/theorems/741745af-5174-57b6-92f8-9a5202e51bdb

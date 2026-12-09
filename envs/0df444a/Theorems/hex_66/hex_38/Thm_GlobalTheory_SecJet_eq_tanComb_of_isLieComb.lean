@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_38.Thm_GlobalTheory_SecJet_eq_tanComb_of_isLieComb
 -- name    : GlobalTheory.SecJet.eq_tanComb_of_isLieComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:32:10.192485+00:00
 -- url     : https://prove2.me/theorems/66381f52-4efc-5605-a478-333343e5194f

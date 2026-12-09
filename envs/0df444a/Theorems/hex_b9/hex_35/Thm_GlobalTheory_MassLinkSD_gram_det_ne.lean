@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_35.Thm_GlobalTheory_MassLinkSD_gram_det_ne
 -- name    : GlobalTheory.MassLinkSD.gram_det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:49:52.402243+00:00
 -- url     : https://prove2.me/theorems/b935ef37-e9fd-5a09-a565-1761ef6facb9

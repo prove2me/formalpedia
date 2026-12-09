@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_95.Thm_GlobalTheory_MBLow_Cl_Exp_exp_two_pi_add
 -- name    : GlobalTheory.MBLow.Cl.Exp.exp_two_pi_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:52:00.377908+00:00
 -- url     : https://prove2.me/theorems/ff95ca1e-7a41-590f-be1d-7488e28f4468

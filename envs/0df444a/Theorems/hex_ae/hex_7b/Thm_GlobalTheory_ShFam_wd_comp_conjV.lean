@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_7b.Thm_GlobalTheory_ShFam_wd_comp_conjV
 -- name    : GlobalTheory.ShFam.wd_comp_conjV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:10:32.763459+00:00
 -- url     : https://prove2.me/theorems/ae7b0dc3-3511-51bd-bb0e-f867a5a6da08

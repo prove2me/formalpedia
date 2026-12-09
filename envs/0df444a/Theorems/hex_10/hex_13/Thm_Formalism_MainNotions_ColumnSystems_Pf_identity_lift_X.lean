@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_13.Thm_Formalism_MainNotions_ColumnSystems_Pf_identity_lift_X
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.identity_lift_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:01:14.482685+00:00
 -- url     : https://prove2.me/theorems/1013a191-a006-54b5-bee5-8fe04a1d9d61

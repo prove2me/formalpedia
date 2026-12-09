@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_4e.Thm_GlobalTheory_GradedPieces_diagAt_iff
 -- name    : GlobalTheory.GradedPieces.diagAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:43:39.590016+00:00
 -- url     : https://prove2.me/theorems/794e1d73-b4f9-5e78-93bc-4ef71713687e

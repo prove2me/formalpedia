@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_38.Thm_GlobalTheory_TotalFrame_exists_basis
 -- name    : GlobalTheory.TotalFrame.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:52:26.72449+00:00
 -- url     : https://prove2.me/theorems/e838b384-cd87-564d-ad8b-045480f65e9a

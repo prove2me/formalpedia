@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.scheduled_word_ram_replay
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-09T13:23:34.549006+00:00
 -- url     : https://prove2.me/submissions/38f5f938-a537-47a9-91b7-733d5e7c7af1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_45.hex_12.Thm_DynApproxIdx_Main_canonical_replay_scripts
 import Theorems.hex_24.hex_8d.Thm_DynApproxIdx_Main_fifo_replay_at_switch

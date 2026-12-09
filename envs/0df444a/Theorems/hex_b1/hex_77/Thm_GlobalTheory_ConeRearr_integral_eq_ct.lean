@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_77.Thm_GlobalTheory_ConeRearr_integral_eq_ct
 -- name    : GlobalTheory.ConeRearr.integral_eq_ct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:35:20.723266+00:00
 -- url     : https://prove2.me/theorems/b1778756-dcf7-5c39-9b2e-66f48fa40514

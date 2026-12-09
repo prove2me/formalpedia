@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_91.Thm_Noba2021_Bridges_killedKernelMassC1
 -- name    : Noba2021.Bridges.killedKernelMassC1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:15.03116+00:00
 -- url     : https://prove2.me/theorems/6e91adf9-af96-573f-a724-f635c0791ea3

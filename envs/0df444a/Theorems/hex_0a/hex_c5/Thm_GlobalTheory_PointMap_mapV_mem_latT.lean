@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c5.Thm_GlobalTheory_PointMap_mapV_mem_latT
 -- name    : GlobalTheory.PointMap.mapV_mem_latT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:31:41.233295+00:00
 -- url     : https://prove2.me/theorems/0ac5ef80-8bc6-5f30-bac5-df11ec5ead2b

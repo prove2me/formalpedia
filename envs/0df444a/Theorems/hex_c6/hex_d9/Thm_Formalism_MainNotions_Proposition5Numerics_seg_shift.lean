@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d9.Thm_Formalism_MainNotions_Proposition5Numerics_seg_shift
 -- name    : Formalism.MainNotions.Proposition5Numerics.seg_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:47:51.469247+00:00
 -- url     : https://prove2.me/theorems/c6d9bd21-10c3-5727-80ed-3897bade92b9

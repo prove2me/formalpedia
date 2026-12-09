@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_2a.Thm_Noba2021_Bridges_uniformGridDetectsPositiveJump
 -- name    : Noba2021.Bridges.uniformGridDetectsPositiveJump
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:32:52.42788+00:00
 -- url     : https://prove2.me/theorems/8f2a002f-bdec-5ea5-b72d-bbb4d8f77b1d

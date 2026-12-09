@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_31.Thm_GlobalTheory_ShFam_Descent_lift_frame
 -- name    : GlobalTheory.ShFam.Descent.lift_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:50:25.01+00:00
 -- url     : https://prove2.me/theorems/0f318743-de5b-50fe-b00c-cb6869ecfa92

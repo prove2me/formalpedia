@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_98.Thm_GlobalTheory_SUVolLower_zprod_le
 -- name    : GlobalTheory.SUVolLower.zprod_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:16:12.996836+00:00
 -- url     : https://prove2.me/theorems/fb98a04b-b14b-5f4c-92cb-43912b17f162

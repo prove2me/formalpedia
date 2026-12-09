@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_74.Thm_GlobalTheory_SplitLinAt_lawAt
 -- name    : GlobalTheory.SplitLinAt.lawAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:03:14.109178+00:00
 -- url     : https://prove2.me/theorems/5f741094-6631-578e-aac8-9b3f090a2690

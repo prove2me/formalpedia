@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f6.Thm_GlobalTheory_T_twistEulerFactors_restore_quotientLValues
 -- name    : GlobalTheory.T.twistEulerFactors_restore_quotientLValues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:32:50.268405+00:00
 -- url     : https://prove2.me/theorems/41f65147-72e5-591e-9311-490dde8a535d

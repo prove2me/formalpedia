@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_df.Thm_GlobalTheory_PointSig_conj_rt_ne
 -- name    : GlobalTheory.PointSig.conj_rt_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:32:04.474985+00:00
 -- url     : https://prove2.me/theorems/c9dfd4e1-1417-5d14-a4c9-279746a2ac54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_98.Thm_GlobalTheory_Mem_R3_LiftBrg_LevSplitAt_lev_split_at
 -- name    : GlobalTheory.Mem.R3.LiftBrg.LevSplitAt.lev_split_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:32:18.869096+00:00
 -- url     : https://prove2.me/theorems/7a98da5b-e9b5-51da-827d-c9a1ee028714

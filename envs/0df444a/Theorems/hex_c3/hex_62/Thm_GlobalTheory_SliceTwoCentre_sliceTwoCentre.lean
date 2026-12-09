@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_62.Thm_GlobalTheory_SliceTwoCentre_sliceTwoCentre
 -- name    : GlobalTheory.SliceTwoCentre.sliceTwoCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:32:10.909477+00:00
 -- url     : https://prove2.me/theorems/c3620af3-fad8-56f1-814e-1fe76bb7f9ae

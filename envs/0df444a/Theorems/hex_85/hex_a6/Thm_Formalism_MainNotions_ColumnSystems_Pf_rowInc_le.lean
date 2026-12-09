@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a6.Thm_Formalism_MainNotions_ColumnSystems_Pf_rowInc_le
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.rowInc_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:01:20.970194+00:00
 -- url     : https://prove2.me/theorems/85a680b6-3997-53fd-982d-c938c92840d7

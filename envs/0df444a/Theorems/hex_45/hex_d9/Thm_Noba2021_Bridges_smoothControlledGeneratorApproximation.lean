@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d9.Thm_Noba2021_Bridges_smoothControlledGeneratorApproximation
 -- name    : Noba2021.Bridges.smoothControlledGeneratorApproximation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:34:20.697664+00:00
 -- url     : https://prove2.me/theorems/45d96ad6-c895-50e1-b4f3-e63eeddb583b

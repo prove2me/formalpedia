@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_09.Thm_GlobalTheory_LiftAndFactorization_exists_factor
 -- name    : GlobalTheory.LiftAndFactorization.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:49:16.401905+00:00
 -- url     : https://prove2.me/theorems/eb09f58b-9b56-5e8f-88a3-00fd021e37e5

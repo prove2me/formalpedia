@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_73.Thm_Formalism_MainNotions_ColumnSystems_Pf_block_y_zero_le_of_bound
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.block_y_zero_le_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:01:55.709734+00:00
 -- url     : https://prove2.me/theorems/17735ebc-3fa3-58d8-b6d9-da187cd0ee6a

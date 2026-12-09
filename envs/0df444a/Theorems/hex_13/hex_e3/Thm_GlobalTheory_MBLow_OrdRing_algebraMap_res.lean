@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e3.Thm_GlobalTheory_MBLow_OrdRing_algebraMap_res
 -- name    : GlobalTheory.MBLow.OrdRing.algebraMap_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:49:59.914725+00:00
 -- url     : https://prove2.me/theorems/13e3eb2d-6f59-5b3f-9823-b76ef3193f99

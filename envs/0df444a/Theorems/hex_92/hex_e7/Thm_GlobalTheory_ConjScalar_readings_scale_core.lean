@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e7.Thm_GlobalTheory_ConjScalar_readings_scale_core
 -- name    : GlobalTheory.ConjScalar.readings_scale_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:19:17.998302+00:00
 -- url     : https://prove2.me/theorems/92e7e0ec-63ea-5031-8767-685ac365d495

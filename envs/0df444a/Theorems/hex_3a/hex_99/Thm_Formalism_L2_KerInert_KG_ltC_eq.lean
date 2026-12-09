@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_99.Thm_Formalism_L2_KerInert_KG_ltC_eq
 -- name    : Formalism.L2.KerInert.KG.ltC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:47:32.964976+00:00
 -- url     : https://prove2.me/theorems/3a99e0df-ead2-5731-875d-7e32e47283e6

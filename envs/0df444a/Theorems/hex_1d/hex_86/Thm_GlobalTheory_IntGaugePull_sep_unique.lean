@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_86.Thm_GlobalTheory_IntGaugePull_sep_unique
 -- name    : GlobalTheory.IntGaugePull.sep_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:13:50.655059+00:00
 -- url     : https://prove2.me/theorems/1d861a33-a6b1-5dd2-99dc-6e6d5ff58ff9

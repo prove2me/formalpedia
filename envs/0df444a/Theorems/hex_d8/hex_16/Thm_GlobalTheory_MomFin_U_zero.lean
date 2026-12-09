@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_16.Thm_GlobalTheory_MomFin_U_zero
 -- name    : GlobalTheory.MomFin.U_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:33:09.213352+00:00
 -- url     : https://prove2.me/theorems/d816ad5d-69a5-5fcd-abeb-3de05e45e45a

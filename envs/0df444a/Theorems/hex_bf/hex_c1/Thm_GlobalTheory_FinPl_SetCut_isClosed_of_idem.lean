@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c1.Thm_GlobalTheory_FinPl_SetCut_isClosed_of_idem
 -- name    : GlobalTheory.FinPl.SetCut.isClosed_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:14:32.002571+00:00
 -- url     : https://prove2.me/theorems/bfc1e222-3cfb-5f65-944a-e0756ba9f431

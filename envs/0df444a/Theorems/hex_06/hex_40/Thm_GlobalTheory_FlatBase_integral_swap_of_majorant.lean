@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_40.Thm_GlobalTheory_FlatBase_integral_swap_of_majorant
 -- name    : GlobalTheory.FlatBase.integral_swap_of_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:48:04.71786+00:00
 -- url     : https://prove2.me/theorems/064034b1-a484-5ac1-9d8c-54c1e9dec7b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_03.Thm_Formalism_L2_Col_mhl_smul_locP_P
 -- name    : Formalism.L2.Col.mhl_smul_locP_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:05:30.168496+00:00
 -- url     : https://prove2.me/theorems/d9036d4a-e031-5cac-bbe1-de7c7962c9e8

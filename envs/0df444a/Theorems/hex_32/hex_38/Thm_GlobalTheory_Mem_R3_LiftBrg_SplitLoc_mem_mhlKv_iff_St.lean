@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_38.Thm_GlobalTheory_Mem_R3_LiftBrg_SplitLoc_mem_mhlKv_iff_St
 -- name    : GlobalTheory.Mem.R3.LiftBrg.SplitLoc.mem_mhlKv_iff_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:51:20.700896+00:00
 -- url     : https://prove2.me/theorems/323875ea-9e30-5695-a2f8-1f23de6e4bbb

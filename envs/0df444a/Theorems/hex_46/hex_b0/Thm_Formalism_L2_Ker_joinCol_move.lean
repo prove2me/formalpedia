@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b0.Thm_Formalism_L2_Ker_joinCol_move
 -- name    : Formalism.L2.Ker.joinCol_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:04:10.38557+00:00
 -- url     : https://prove2.me/theorems/46b0483a-cdb2-5c16-886b-62456274c7ba

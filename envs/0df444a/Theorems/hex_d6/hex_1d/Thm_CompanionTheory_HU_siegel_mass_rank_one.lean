@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1d.Thm_CompanionTheory_HU_siegel_mass_rank_one
 -- name    : CompanionTheory.HU.siegel_mass_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:51:40.558227+00:00
 -- url     : https://prove2.me/theorems/d61dca7a-8bba-58c0-8b73-769439f172a3

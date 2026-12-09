@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_42.Thm_GlobalTheory_RegSchProj_realSize_mul_le
 -- name    : GlobalTheory.RegSchProj.realSize_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:28:10.016522+00:00
 -- url     : https://prove2.me/theorems/18422eb6-b9cc-5aad-a1b3-38ba427a16e5

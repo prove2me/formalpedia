@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_87.Thm_PauliWeylQuantumRicci_k4_x2_sos_identity
 -- name    : PauliWeylQuantumRicci.k4_x2_sos_identity
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:34:56.638988+00:00
 -- url     : https://prove2.me/theorems/b08758f8-52dd-55a2-972d-4d67de632fdd

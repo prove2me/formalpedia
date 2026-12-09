@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_24.Thm_Formalism_L2_Ker_md_coe_ne
 -- name    : Formalism.L2.Ker.md_coe_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:46:47.439042+00:00
 -- url     : https://prove2.me/theorems/20245c88-7eb7-5791-bad4-2412e56a41b5

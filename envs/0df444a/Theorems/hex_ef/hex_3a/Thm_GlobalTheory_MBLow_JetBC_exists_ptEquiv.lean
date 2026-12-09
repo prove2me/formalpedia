@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_3a.Thm_GlobalTheory_MBLow_JetBC_exists_ptEquiv
 -- name    : GlobalTheory.MBLow.JetBC.exists_ptEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:25:33.593569+00:00
 -- url     : https://prove2.me/theorems/ef3a18ec-ceb6-561a-9023-501ab2a7fd0d

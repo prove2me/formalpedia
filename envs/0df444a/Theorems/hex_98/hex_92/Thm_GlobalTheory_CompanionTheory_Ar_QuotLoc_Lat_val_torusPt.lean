@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_92.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_Lat_val_torusPt
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.Lat.val_torusPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:53:21.818791+00:00
 -- url     : https://prove2.me/theorems/98927f42-c290-591f-b594-912745d9ca1f

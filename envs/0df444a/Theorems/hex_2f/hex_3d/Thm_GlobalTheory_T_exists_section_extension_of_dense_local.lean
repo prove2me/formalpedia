@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_3d.Thm_GlobalTheory_T_exists_section_extension_of_dense_local
 -- name    : GlobalTheory.T.exists_section_extension_of_dense_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:03:47.152752+00:00
 -- url     : https://prove2.me/theorems/2f3ddd69-1e38-5998-9e8a-5357a3cde90b

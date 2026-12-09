@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c3.Thm_GlobalTheory_ShFam_Descent_hom_eq
 -- name    : GlobalTheory.ShFam.Descent.hom_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:52:22.050222+00:00
 -- url     : https://prove2.me/theorems/66c3b7b7-0992-5e51-bbe8-219bb83acbee

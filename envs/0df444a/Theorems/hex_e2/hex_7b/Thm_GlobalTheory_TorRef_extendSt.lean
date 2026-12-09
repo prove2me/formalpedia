@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_7b.Thm_GlobalTheory_TorRef_extendSt
 -- name    : GlobalTheory.TorRef.extendSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:18:24.763229+00:00
 -- url     : https://prove2.me/theorems/e27bf1f8-91da-5a4e-8949-45f8ece17073

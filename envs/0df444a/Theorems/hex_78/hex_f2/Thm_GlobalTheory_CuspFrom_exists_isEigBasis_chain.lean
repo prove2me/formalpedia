@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f2.Thm_GlobalTheory_CuspFrom_exists_isEigBasis_chain
 -- name    : GlobalTheory.CuspFrom.exists_isEigBasis_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:42:09.56538+00:00
 -- url     : https://prove2.me/theorems/78f27346-3421-5e48-9353-500664126136

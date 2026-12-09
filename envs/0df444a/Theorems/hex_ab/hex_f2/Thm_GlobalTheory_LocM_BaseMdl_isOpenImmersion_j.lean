@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f2.Thm_GlobalTheory_LocM_BaseMdl_isOpenImmersion_j
 -- name    : GlobalTheory.LocM.BaseMdl.isOpenImmersion_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:46:47.524642+00:00
 -- url     : https://prove2.me/theorems/abf28cf7-3224-5c97-8d69-1f9c7d738831

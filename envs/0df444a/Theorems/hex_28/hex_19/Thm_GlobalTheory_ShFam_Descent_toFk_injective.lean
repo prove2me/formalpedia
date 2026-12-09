@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_19.Thm_GlobalTheory_ShFam_Descent_toFk_injective
 -- name    : GlobalTheory.ShFam.Descent.toFk_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:50:49.062033+00:00
 -- url     : https://prove2.me/theorems/28199a1b-55f2-56e8-83e0-682d1b3ec4a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f1.Thm_DynApproxIdx_Main_native_fifo_instruction_count
 -- name    : DynApproxIdx.Main.native_fifo_instruction_count
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T17:06:36.242301+00:00
 -- url     : https://prove2.me/theorems/e4f1a910-0455-54e0-b2cf-af37fbc9f838

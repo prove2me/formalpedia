@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a8.Thm_GlobalTheory_ShFam_Descent_dual_comp
 -- name    : GlobalTheory.ShFam.Descent.dual_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:56:03.861344+00:00
 -- url     : https://prove2.me/theorems/66a8f967-51c4-5c62-9cc7-2f269d9a6b63

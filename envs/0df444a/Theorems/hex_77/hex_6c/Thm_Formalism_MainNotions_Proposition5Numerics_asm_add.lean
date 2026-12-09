@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_6c.Thm_Formalism_MainNotions_Proposition5Numerics_asm_add
 -- name    : Formalism.MainNotions.Proposition5Numerics.asm_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:05:51.272356+00:00
 -- url     : https://prove2.me/theorems/776c2fee-bbdc-5e34-85a3-71fa31040ed4

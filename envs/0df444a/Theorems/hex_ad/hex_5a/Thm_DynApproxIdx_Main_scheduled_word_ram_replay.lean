@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_5a.Thm_DynApproxIdx_Main_scheduled_word_ram_replay
 -- name    : DynApproxIdx.Main.scheduled_word_ram_replay
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T12:28:21.746137+00:00
 -- url     : https://prove2.me/theorems/ad5a9b11-ea33-5931-813a-2169bdadf4a4

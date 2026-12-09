@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_48.Thm_Formalism_L2_Col_mhs_decoOf_out
 -- name    : Formalism.L2.Col.mhs_decoOf_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:41:41.391072+00:00
 -- url     : https://prove2.me/theorems/7d48dc18-6ed7-5858-9dbb-6c69aaefcef3

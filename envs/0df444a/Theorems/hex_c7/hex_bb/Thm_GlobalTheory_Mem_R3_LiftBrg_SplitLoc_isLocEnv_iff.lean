@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_bb.Thm_GlobalTheory_Mem_R3_LiftBrg_SplitLoc_isLocEnv_iff
 -- name    : GlobalTheory.Mem.R3.LiftBrg.SplitLoc.isLocEnv_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:50:33.228201+00:00
 -- url     : https://prove2.me/theorems/c7bb9e8a-2a16-5bac-a9e5-7afe3a393501

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a8.Thm_GlobalTheory_CompanionTheory_Ar_Rec_CompOver_fnAlgClosed_of_card
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.CompOver.fnAlgClosed_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:17:26.97801+00:00
 -- url     : https://prove2.me/theorems/8da894e5-c304-5898-8b81-1b4da1059a66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_87.Thm_GlobalTheory_BigTop_Fun_LeafMMTie_mm_tie
 -- name    : GlobalTheory.BigTop.Fun.LeafMMTie.mm_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:34:34.798712+00:00
 -- url     : https://prove2.me/theorems/8e87aaa5-e0ee-50a6-b453-d1df4a3065ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b5.Thm_GlobalTheory_OneMapRef_FinDatum_thetaVector_eq_sum_translates_of_core_five
 -- name    : GlobalTheory.OneMapRef.FinDatum.thetaVector_eq_sum_translates_of_core_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:36:31.417123+00:00
 -- url     : https://prove2.me/theorems/3eb5a3e7-2875-5274-8cd7-e2cc966dd46f

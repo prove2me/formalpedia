@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_54.Thm_GlobalTheory_T_witt_frame_local_langlands_unitary
 -- name    : GlobalTheory.T.witt_frame_local_langlands_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:53:13.953639+00:00
 -- url     : https://prove2.me/theorems/c554e2f5-5130-587e-89f1-57c7ce424ce5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4f.Thm_PauliWeylQuantumRicci_ancilla_1q_null_vector_11
 -- name    : PauliWeylQuantumRicci.ancilla_1q_null_vector_11
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:34:08.87511+00:00
 -- url     : https://prove2.me/theorems/324f191b-dfaf-5248-83d1-b6cd4c2877d9

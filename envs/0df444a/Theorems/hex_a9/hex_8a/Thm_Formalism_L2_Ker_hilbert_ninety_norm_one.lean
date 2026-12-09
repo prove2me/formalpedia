@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_8a.Thm_Formalism_L2_Ker_hilbert_ninety_norm_one
 -- name    : Formalism.L2.Ker.hilbert_ninety_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:03:48.270897+00:00
 -- url     : https://prove2.me/theorems/a98a57c3-64c3-5882-9fe7-b86caa512fd4

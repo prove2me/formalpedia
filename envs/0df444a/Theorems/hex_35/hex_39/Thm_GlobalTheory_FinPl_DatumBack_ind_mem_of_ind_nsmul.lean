@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_39.Thm_GlobalTheory_FinPl_DatumBack_ind_mem_of_ind_nsmul
 -- name    : GlobalTheory.FinPl.DatumBack.ind_mem_of_ind_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:08:47.686578+00:00
 -- url     : https://prove2.me/theorems/35397cd3-ba81-59c6-9b28-ea7e3191bd7d

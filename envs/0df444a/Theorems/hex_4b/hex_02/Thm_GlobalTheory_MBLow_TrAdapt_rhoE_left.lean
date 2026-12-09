@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_02.Thm_GlobalTheory_MBLow_TrAdapt_rhoE_left
 -- name    : GlobalTheory.MBLow.TrAdapt.rhoE_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:52:29.895998+00:00
 -- url     : https://prove2.me/theorems/4b02ad09-6e38-5ce1-b24e-44959323178d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b8.Thm_GlobalTheory_LieGram_gram_det_re_eq
 -- name    : GlobalTheory.LieGram.gram_det_re_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:12:48.127468+00:00
 -- url     : https://prove2.me/theorems/4cb829c2-c984-594d-8253-6407f1fb0bec

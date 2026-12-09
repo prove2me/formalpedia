@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ba.Thm_GlobalTheory_JetIntegral_topCoeff_mk
 -- name    : GlobalTheory.JetIntegral.topCoeff_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:54:47.533355+00:00
 -- url     : https://prove2.me/theorems/bbbaaf65-d8f9-5a4a-9964-e2837f717241

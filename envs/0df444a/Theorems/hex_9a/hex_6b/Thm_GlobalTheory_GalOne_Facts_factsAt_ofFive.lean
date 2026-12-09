@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_6b.Thm_GlobalTheory_GalOne_Facts_factsAt_ofFive
 -- name    : GlobalTheory.GalOne.Facts.factsAt_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:09:39.914307+00:00
 -- url     : https://prove2.me/theorems/9a6be4d5-a8b3-5de1-a56f-5177a18522b0

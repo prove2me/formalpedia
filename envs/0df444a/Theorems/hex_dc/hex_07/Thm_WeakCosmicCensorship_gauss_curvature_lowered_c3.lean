@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_07.Thm_WeakCosmicCensorship_gauss_curvature_lowered_c3
 -- name    : WeakCosmicCensorship.gauss_curvature_lowered_c3
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-06T22:44:48.71471+00:00
 -- url     : https://prove2.me/theorems/dc075b66-baf0-5aab-9fbd-ca0558a5d092

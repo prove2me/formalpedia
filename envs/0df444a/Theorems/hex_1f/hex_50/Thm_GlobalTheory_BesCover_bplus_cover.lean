@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_50.Thm_GlobalTheory_BesCover_bplus_cover
 -- name    : GlobalTheory.BesCover.bplus_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:03:37.960651+00:00
 -- url     : https://prove2.me/theorems/1f50e37c-043f-57bf-b321-1997fd93d417

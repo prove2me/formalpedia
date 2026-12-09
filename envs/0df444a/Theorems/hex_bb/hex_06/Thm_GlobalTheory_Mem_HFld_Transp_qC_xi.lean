@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_06.Thm_GlobalTheory_Mem_HFld_Transp_qC_xi
 -- name    : GlobalTheory.Mem.HFld.Transp.qC_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:27:15.76325+00:00
 -- url     : https://prove2.me/theorems/bb06bbda-3dc8-50f9-9315-ed91bc1452b7

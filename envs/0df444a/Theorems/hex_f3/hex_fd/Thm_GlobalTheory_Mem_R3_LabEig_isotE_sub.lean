@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_fd.Thm_GlobalTheory_Mem_R3_LabEig_isotE_sub
 -- name    : GlobalTheory.Mem.R3.LabEig.isotE_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:52:04.006514+00:00
 -- url     : https://prove2.me/theorems/f3fdca27-3b6f-5972-a20e-812657721767

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e3.Thm_GlobalTheory_T_haar_right_invariant_totally_complex
 -- name    : GlobalTheory.T.haar_right_invariant_totally_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:59:14.308995+00:00
 -- url     : https://prove2.me/theorems/b9e3b994-dfe9-5acd-b464-0882f7951caa

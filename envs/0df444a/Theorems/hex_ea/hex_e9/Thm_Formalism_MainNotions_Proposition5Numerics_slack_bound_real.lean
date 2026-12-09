@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e9.Thm_Formalism_MainNotions_Proposition5Numerics_slack_bound_real
 -- name    : Formalism.MainNotions.Proposition5Numerics.slack_bound_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:14:13.474309+00:00
 -- url     : https://prove2.me/theorems/eae98f66-bc68-58e0-a7a8-ac7a9d29dcff

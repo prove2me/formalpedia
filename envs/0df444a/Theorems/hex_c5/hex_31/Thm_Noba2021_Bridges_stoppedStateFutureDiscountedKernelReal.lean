@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_31.Thm_Noba2021_Bridges_stoppedStateFutureDiscountedKernelReal
 -- name    : Noba2021.Bridges.stoppedStateFutureDiscountedKernelReal
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:53.053649+00:00
 -- url     : https://prove2.me/theorems/c531c0ea-65c3-5f97-b0bc-668f839c1b49

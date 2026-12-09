@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c7.Thm_GlobalTheory_Mem_R3_LiftBrg_EtaDet_prod_diag_inv
 -- name    : GlobalTheory.Mem.R3.LiftBrg.EtaDet.prod_diag_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:25:48.210726+00:00
 -- url     : https://prove2.me/theorems/e7c73b13-2833-5cd3-af77-954b47006447

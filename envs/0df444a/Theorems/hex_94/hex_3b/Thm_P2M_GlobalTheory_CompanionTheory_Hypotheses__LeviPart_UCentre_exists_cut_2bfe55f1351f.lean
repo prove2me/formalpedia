@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_3b.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_exists_cut_2bfe55f1351f
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_exists_cut_2bfe55f1351f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:41:48.977159+00:00
 -- url     : https://prove2.me/theorems/943bc646-318d-58e6-9d96-7c3a5caf4de0

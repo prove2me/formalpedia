@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_8c.Thm_GlobalTheory_IntFam_CoordPow_rig_unit
 -- name    : GlobalTheory.IntFam.CoordPow.rig_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:41:14.457054+00:00
 -- url     : https://prove2.me/theorems/108c1d99-5a2e-5d98-acb3-2ade5e3d28a9

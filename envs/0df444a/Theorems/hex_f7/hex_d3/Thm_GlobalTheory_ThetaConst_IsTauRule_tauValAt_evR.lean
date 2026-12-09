@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d3.Thm_GlobalTheory_ThetaConst_IsTauRule_tauValAt_evR
 -- name    : GlobalTheory.ThetaConst.IsTauRule.tauValAt_evR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:48:57.3798+00:00
 -- url     : https://prove2.me/theorems/f7d3e1da-3b7b-5c31-a3bd-f8d546271a60

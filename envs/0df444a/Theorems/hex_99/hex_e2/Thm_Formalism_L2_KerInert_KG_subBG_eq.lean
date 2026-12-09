@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e2.Thm_Formalism_L2_KerInert_KG_subBG_eq
 -- name    : Formalism.L2.KerInert.KG.subBG_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:49:44.264755+00:00
 -- url     : https://prove2.me/theorems/99e2592f-4ba5-5daf-8357-4b6c98f02d23

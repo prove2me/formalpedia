@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_41.Thm_GlobalTheory_LieHt_exists_isLieBasis_isVecOver_of_isPolFibre
 -- name    : GlobalTheory.LieHt.exists_isLieBasis_isVecOver_of_isPolFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:13:38.227413+00:00
 -- url     : https://prove2.me/theorems/9c41247d-a96c-50d7-8476-17601333e040

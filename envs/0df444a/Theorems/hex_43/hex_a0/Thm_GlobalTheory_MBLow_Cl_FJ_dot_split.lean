@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a0.Thm_GlobalTheory_MBLow_Cl_FJ_dot_split
 -- name    : GlobalTheory.MBLow.Cl.FJ.dot_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:52:43.750128+00:00
 -- url     : https://prove2.me/theorems/43a07f39-20c0-5c3a-a2e3-ea0df1883ab8

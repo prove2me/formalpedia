@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d8.Thm_GlobalTheory_HodgeSmooth_isCInf_of_isDualRiemann
 -- name    : GlobalTheory.HodgeSmooth.isCInf_of_isDualRiemann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:37:40.467013+00:00
 -- url     : https://prove2.me/theorems/c5d87c40-d76a-5758-976b-6c1683a36315

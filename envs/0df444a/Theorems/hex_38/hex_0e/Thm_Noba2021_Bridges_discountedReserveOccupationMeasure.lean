@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_0e.Thm_Noba2021_Bridges_discountedReserveOccupationMeasure
 -- name    : Noba2021.Bridges.discountedReserveOccupationMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:34:00.99934+00:00
 -- url     : https://prove2.me/theorems/380e0463-175c-5e32-98ec-147933480a12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_91.Thm_GlobalTheory_ShFam_FlagCheck_cover
 -- name    : GlobalTheory.ShFam.FlagCheck.cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:15:32.799476+00:00
 -- url     : https://prove2.me/theorems/449182b1-c64e-5703-9112-a8b3f7355d57

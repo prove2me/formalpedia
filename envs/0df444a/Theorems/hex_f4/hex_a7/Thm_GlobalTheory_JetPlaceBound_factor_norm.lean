@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a7.Thm_GlobalTheory_JetPlaceBound_factor_norm
 -- name    : GlobalTheory.JetPlaceBound.factor_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:19:33.163733+00:00
 -- url     : https://prove2.me/theorems/f4a7ea8c-f6c7-5ebe-b6d0-7c7f223dcb37

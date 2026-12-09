@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_97.Thm_GlobalTheory_IntGaugePull_spMap_comp_spMap
 -- name    : GlobalTheory.IntGaugePull.spMap_comp_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:49:43.42063+00:00
 -- url     : https://prove2.me/theorems/6997c0d3-9348-5887-b9b6-0431b26ab1e2

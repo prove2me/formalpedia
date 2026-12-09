@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c1.Thm_GlobalTheory_MBLow_Cl_PsiFrame_eu_add
 -- name    : GlobalTheory.MBLow.Cl.PsiFrame.eu_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:19:07.000344+00:00
 -- url     : https://prove2.me/theorems/78c1ffa8-2496-52ee-ab20-51867cf8409d

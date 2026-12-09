@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_eb.Thm_Formalism_MainNotions_Proposition5Numerics_PartialSpanProjection_monomial_mem
 -- name    : Formalism.MainNotions.Proposition5Numerics.PartialSpanProjection.monomial_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:10:07.315601+00:00
 -- url     : https://prove2.me/theorems/c0eb93c0-5805-5173-827f-bcc270fd4281

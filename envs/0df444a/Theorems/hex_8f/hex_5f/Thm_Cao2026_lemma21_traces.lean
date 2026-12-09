@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_5f.Thm_Cao2026_lemma21_traces
 -- name    : Cao2026.lemma21_traces
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:44:52.942893+00:00
 -- url     : https://prove2.me/theorems/8f5fb6c1-4f5e-5c6e-a562-aa8b2a0f2e21

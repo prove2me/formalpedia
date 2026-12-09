@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_81.Thm_GlobalTheory_GradedPieces_Diag_symm
 -- name    : GlobalTheory.GradedPieces.Diag.symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:47:17.913204+00:00
 -- url     : https://prove2.me/theorems/f281467e-9033-5dc8-b86e-43d0bfa990dc

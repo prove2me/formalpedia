@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a3.Thm_Formalism_L2_Ker_intM_sandwich
 -- name    : Formalism.L2.Ker.intM_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:42:32.173319+00:00
 -- url     : https://prove2.me/theorems/94a36015-33e4-56e3-bd9b-c173fa5ad3b0

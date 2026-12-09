@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f8.Thm_GlobalTheory_FinPl_BoxDatum_symm_add_left
 -- name    : GlobalTheory.FinPl.BoxDatum.symm_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:08:28.407582+00:00
 -- url     : https://prove2.me/theorems/43f8a52b-c767-5b9e-bbc8-5026629e31ff

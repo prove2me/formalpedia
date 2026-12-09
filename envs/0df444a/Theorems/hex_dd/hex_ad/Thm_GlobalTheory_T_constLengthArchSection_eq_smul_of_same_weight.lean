@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ad.Thm_GlobalTheory_T_constLengthArchSection_eq_smul_of_same_weight
 -- name    : GlobalTheory.T.constLengthArchSection_eq_smul_of_same_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:10:36.442245+00:00
 -- url     : https://prove2.me/theorems/ddad09e8-80b3-5dc3-9503-8c2b3c4ea2bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c1.Thm_GlobalTheory_GalOne_vec_eq_mean_translates_ofFive
 -- name    : GlobalTheory.GalOne.vec_eq_mean_translates_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:40:01.662639+00:00
 -- url     : https://prove2.me/theorems/0fc1136b-1e21-5e44-a93c-b91f83fbe4a6

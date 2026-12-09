@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f0.Thm_GlobalTheory_RealRatAct_conj_mem_galFld
 -- name    : GlobalTheory.RealRatAct.conj_mem_galFld
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:44:39.583519+00:00
 -- url     : https://prove2.me/theorems/b9f0b4b1-ca20-5869-81c6-40627e835cd5

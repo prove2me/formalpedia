@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_51.Thm_GlobalTheory_CompanionTheory_TotalTrace_total_trace_eq_zero
 -- name    : GlobalTheory.CompanionTheory.TotalTrace.total_trace_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:42:47.993437+00:00
 -- url     : https://prove2.me/theorems/ae51cbec-992f-5f03-9da2-71a64299649d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_16.Thm_KeylQIT_Channels_corollary_2_3_3
 -- name    : KeylQIT.Channels.corollary_2_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:18:47.409223+00:00
 -- url     : https://prove2.me/theorems/9d163506-ef92-5053-9ff1-44208d465ccc

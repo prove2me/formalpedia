@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e4.Thm_Formalism_L2_DIV_levelSix_fixed_eq
 -- name    : Formalism.L2.DIV.levelSix_fixed_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:04:58.703465+00:00
 -- url     : https://prove2.me/theorems/74e44d98-b018-597c-93e8-7e5a2ef136ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a7.Thm_Formalism_L2_Ker_psi_localQ
 -- name    : Formalism.L2.Ker.psi_localQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:04:39.885301+00:00
 -- url     : https://prove2.me/theorems/27a791bd-d03e-5dcb-a70e-7a86402fe0cf

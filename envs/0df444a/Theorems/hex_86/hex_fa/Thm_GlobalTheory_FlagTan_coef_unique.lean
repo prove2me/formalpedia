@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_fa.Thm_GlobalTheory_FlagTan_coef_unique
 -- name    : GlobalTheory.FlagTan.coef_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:34:10.490612+00:00
 -- url     : https://prove2.me/theorems/86fa99e7-16e2-58ce-9941-3b07a7b00969

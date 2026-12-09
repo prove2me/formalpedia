@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d2.Thm_PauliWeylQuantumRicci_k4_x2_sos_nonneg
 -- name    : PauliWeylQuantumRicci.k4_x2_sos_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:36:33.497408+00:00
 -- url     : https://prove2.me/theorems/32d20b20-d40c-52c5-ab81-45ccd49e7fe4

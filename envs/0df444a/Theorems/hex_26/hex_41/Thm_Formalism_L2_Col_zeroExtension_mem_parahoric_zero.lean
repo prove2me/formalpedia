@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_41.Thm_Formalism_L2_Col_zeroExtension_mem_parahoric_zero
 -- name    : Formalism.L2.Col.zeroExtension_mem_parahoric_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:06:01.4921+00:00
 -- url     : https://prove2.me/theorems/26417651-374d-5d82-9274-b315a6f584fd

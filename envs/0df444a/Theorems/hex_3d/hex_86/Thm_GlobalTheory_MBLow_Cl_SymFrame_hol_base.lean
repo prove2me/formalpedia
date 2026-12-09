@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_86.Thm_GlobalTheory_MBLow_Cl_SymFrame_hol_base
 -- name    : GlobalTheory.MBLow.Cl.SymFrame.hol_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:10:22.397751+00:00
 -- url     : https://prove2.me/theorems/3d861bc7-71aa-5677-9252-09a289aca559

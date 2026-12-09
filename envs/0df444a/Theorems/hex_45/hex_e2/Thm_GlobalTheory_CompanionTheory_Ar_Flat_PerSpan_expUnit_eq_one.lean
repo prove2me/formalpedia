@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e2.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_expUnit_eq_one
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.expUnit_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:55:28.872697+00:00
 -- url     : https://prove2.me/theorems/45e2ab67-971f-5cde-8897-142a424bfd6c

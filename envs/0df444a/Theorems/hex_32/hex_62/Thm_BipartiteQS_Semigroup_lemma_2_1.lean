@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_62.Thm_BipartiteQS_Semigroup_lemma_2_1
 -- name    : BipartiteQS.Semigroup.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:00:02.747382+00:00
 -- url     : https://prove2.me/theorems/3262f5a6-af24-568f-b34f-8fd7fbb5acef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_2c.Thm_Formalism_L2_DIV_closedScale3_fix
 -- name    : Formalism.L2.DIV.closedScale3_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:47:16.868062+00:00
 -- url     : https://prove2.me/theorems/c42ce14b-4745-5d5c-bdd5-f0707585a1e7

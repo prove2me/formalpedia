@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_42.Thm_GlobalTheory_MomFin_kap_transport
 -- name    : GlobalTheory.MomFin.kap_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:30:17.728255+00:00
 -- url     : https://prove2.me/theorems/27425456-bd5b-5460-a84d-0663c9b91256

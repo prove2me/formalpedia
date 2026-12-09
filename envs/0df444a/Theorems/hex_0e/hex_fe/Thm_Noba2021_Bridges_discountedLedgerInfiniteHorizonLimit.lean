@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fe.Thm_Noba2021_Bridges_discountedLedgerInfiniteHorizonLimit
 -- name    : Noba2021.Bridges.discountedLedgerInfiniteHorizonLimit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:27.220957+00:00
 -- url     : https://prove2.me/theorems/0efeb02f-8cb4-5ba8-a01e-0b9b5df33e22

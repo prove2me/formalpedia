@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_40.Thm_GlobalTheory_MBLow_TanLift_dualMap_over
 -- name    : GlobalTheory.MBLow.TanLift.dualMap_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:53:23.503476+00:00
 -- url     : https://prove2.me/theorems/7c40cd1d-8a4f-529b-9e84-87670819d31f

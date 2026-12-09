@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a5.Thm_Formalism_MainNotions_ColumnSystems_Pf_mem_Pol_iff
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.mem_Pol_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:43:48.860636+00:00
 -- url     : https://prove2.me/theorems/49a523c0-db2d-5088-9ff0-48caaa86fec9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_10.Thm_P2M_GlobalTheory_HandTame_handP__242b06366ac8
 -- name    : P2M_GlobalTheory_HandTame_handP__242b06366ac8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:02:19.73219+00:00
 -- url     : https://prove2.me/theorems/7810795e-500a-5c97-8ff3-e45ced09dfe3

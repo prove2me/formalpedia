@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_df.Thm_GlobalTheory_T_exists_finiteSupport_mul_latticeStabilizer
 -- name    : GlobalTheory.T.exists_finiteSupport_mul_latticeStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:48:58.219668+00:00
 -- url     : https://prove2.me/theorems/e9df3ffc-ea35-5d87-96ab-0bf280abec26

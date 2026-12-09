@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_3e.Thm_GlobalTheory_ShFam_exists_frPt_ptF_over_of_eigFrame
 -- name    : GlobalTheory.ShFam.exists_frPt_ptF_over_of_eigFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:21:09.521486+00:00
 -- url     : https://prove2.me/theorems/623e8556-2226-5a79-ae61-301c4ea11571

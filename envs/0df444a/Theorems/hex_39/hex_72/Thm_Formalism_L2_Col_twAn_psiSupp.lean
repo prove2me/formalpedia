@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_72.Thm_Formalism_L2_Col_twAn_psiSupp
 -- name    : Formalism.L2.Col.twAn_psiSupp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:20:03.232798+00:00
 -- url     : https://prove2.me/theorems/3972cc5f-cbcf-5263-9279-13ce6e9bfbb6

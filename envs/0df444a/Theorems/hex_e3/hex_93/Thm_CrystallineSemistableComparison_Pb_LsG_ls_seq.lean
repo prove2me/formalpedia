@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_93.Thm_CrystallineSemistableComparison_Pb_LsG_ls_seq
 -- name    : CrystallineSemistableComparison.Pb.LsG.ls_seq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:21:08.968902+00:00
 -- url     : https://prove2.me/theorems/e393a4df-33be-5510-8306-3c1611d32b81

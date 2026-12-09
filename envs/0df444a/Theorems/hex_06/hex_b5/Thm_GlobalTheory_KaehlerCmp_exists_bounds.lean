@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b5.Thm_GlobalTheory_KaehlerCmp_exists_bounds
 -- name    : GlobalTheory.KaehlerCmp.exists_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:35:41.811112+00:00
 -- url     : https://prove2.me/theorems/06b50bc8-b3df-5abd-9b32-0e2daf2039a3

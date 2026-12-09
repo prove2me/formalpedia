@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_aa.Thm_GlobalTheory_Mem_SuppOffPlace_prV_entry_eq_zero
 -- name    : GlobalTheory.Mem.SuppOffPlace.prV_entry_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:32:36.921866+00:00
 -- url     : https://prove2.me/theorems/d7aa0e67-c95b-5eb5-b654-5106e9a5a1ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e6.Thm_GlobalTheory_T_biVacuumOperator_zero_or_left_invertible
 -- name    : GlobalTheory.T.biVacuumOperator_zero_or_left_invertible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:43:32.124588+00:00
 -- url     : https://prove2.me/theorems/bce645c0-74a0-541e-9744-006202303cd5

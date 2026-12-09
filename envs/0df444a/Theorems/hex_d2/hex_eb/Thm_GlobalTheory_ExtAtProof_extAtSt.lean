@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_eb.Thm_GlobalTheory_ExtAtProof_extAtSt
 -- name    : GlobalTheory.ExtAtProof.extAtSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:11:14.553261+00:00
 -- url     : https://prove2.me/theorems/d2ebb003-1f4b-5c5a-bdf2-8bb37605d2f6

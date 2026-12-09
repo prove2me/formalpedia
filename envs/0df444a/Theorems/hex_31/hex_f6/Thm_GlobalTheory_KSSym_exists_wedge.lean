@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f6.Thm_GlobalTheory_KSSym_exists_wedge
 -- name    : GlobalTheory.KSSym.exists_wedge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:15:36.930461+00:00
 -- url     : https://prove2.me/theorems/31f6d6c9-e7d2-550d-94e5-44c096cf6355

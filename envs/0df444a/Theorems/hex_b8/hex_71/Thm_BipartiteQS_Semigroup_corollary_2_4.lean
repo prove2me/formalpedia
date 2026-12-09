@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_71.Thm_BipartiteQS_Semigroup_corollary_2_4
 -- name    : BipartiteQS.Semigroup.corollary_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:00:06.951112+00:00
 -- url     : https://prove2.me/theorems/b87180d0-ae12-5392-b246-72f09d1afd8b

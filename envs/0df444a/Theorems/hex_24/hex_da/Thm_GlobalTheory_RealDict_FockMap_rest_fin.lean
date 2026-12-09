@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_da.Thm_GlobalTheory_RealDict_FockMap_rest_fin
 -- name    : GlobalTheory.RealDict.FockMap.rest_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:47:35.835828+00:00
 -- url     : https://prove2.me/theorems/24dae63d-b1d6-57b1-83d1-b5354a3fce02

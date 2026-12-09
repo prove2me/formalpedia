@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a0.Thm_Kyprianou_Ch10_Round33_concrete_mechanism_refutes_corollary_10_6
 -- name    : Kyprianou.Ch10.Round33.concrete_mechanism_refutes_corollary_10_6
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-09T19:41:53.171019+00:00
 -- url     : https://prove2.me/theorems/14a09ca8-0843-5b26-a6bb-aa08e9f238f5

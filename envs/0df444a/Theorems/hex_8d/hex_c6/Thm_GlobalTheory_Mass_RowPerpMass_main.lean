@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c6.Thm_GlobalTheory_Mass_RowPerpMass_main
 -- name    : GlobalTheory.Mass.RowPerpMass.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:46:43.814644+00:00
 -- url     : https://prove2.me/theorems/8dc6eb7f-7fd7-5400-bbb7-9fc468e8985a

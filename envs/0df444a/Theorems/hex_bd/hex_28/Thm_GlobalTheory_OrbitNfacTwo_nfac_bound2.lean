@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_28.Thm_GlobalTheory_OrbitNfacTwo_nfac_bound2
 -- name    : GlobalTheory.OrbitNfacTwo.nfac_bound2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:41:12.018853+00:00
 -- url     : https://prove2.me/theorems/bd280bc5-8a88-5d17-9b68-b9b911c5f39c

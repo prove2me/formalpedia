@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b4.Thm_GlobalTheory_ShFam_Descent_exists_lift_open
 -- name    : GlobalTheory.ShFam.Descent.exists_lift_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:52:30.504321+00:00
 -- url     : https://prove2.me/theorems/f7b43b20-1d0c-5da5-a832-19672ae8c2e2

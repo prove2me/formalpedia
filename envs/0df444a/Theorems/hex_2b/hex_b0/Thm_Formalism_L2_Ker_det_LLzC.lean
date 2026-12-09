@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_b0.Thm_Formalism_L2_Ker_det_LLzC
 -- name    : Formalism.L2.Ker.det_LLzC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:03:58.381962+00:00
 -- url     : https://prove2.me/theorems/2bb00f52-6ae2-5a66-b665-c3c78e6be93d

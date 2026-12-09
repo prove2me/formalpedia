@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_40.Thm_Noba2021_Bridges_zeroBarrierGeneratorAnchor
 -- name    : Noba2021.Bridges.zeroBarrierGeneratorAnchor
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:38.072734+00:00
 -- url     : https://prove2.me/theorems/2c40616e-8e54-5833-921a-38c4ac6008aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e4.Thm_GlobalTheory_MBLow_exists_factor_dualMap
 -- name    : GlobalTheory.MBLow.exists_factor_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:25:04.436698+00:00
 -- url     : https://prove2.me/theorems/d9e4469e-bfe7-5fe0-bc51-c784b007fd80

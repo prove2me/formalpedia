@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_05.Thm_P2M_GlobalTheory_MBLow_JetBC_val_rigT__d20043cbc3b0
 -- name    : P2M_GlobalTheory_MBLow_JetBC_val_rigT__d20043cbc3b0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:06:39.645521+00:00
 -- url     : https://prove2.me/theorems/b005d7dc-7497-5812-b3a5-4721bcb8502b

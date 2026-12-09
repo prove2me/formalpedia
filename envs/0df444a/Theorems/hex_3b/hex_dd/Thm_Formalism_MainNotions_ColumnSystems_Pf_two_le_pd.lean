@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_dd.Thm_Formalism_MainNotions_ColumnSystems_Pf_two_le_pd
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.two_le_pd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:45:46.519611+00:00
 -- url     : https://prove2.me/theorems/3bdd427c-1ac8-5f75-8673-f4e33f1760ed

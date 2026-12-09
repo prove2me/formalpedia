@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ff.Thm_Noba2021_Bridges_triplePositiveAverageGeneratorExact
 -- name    : Noba2021.Bridges.triplePositiveAverageGeneratorExact
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:33.81807+00:00
 -- url     : https://prove2.me/theorems/e3ffa783-33c0-5568-b0b3-7b085672a18d

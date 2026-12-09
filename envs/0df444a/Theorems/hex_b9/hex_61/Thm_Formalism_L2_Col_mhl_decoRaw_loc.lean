@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_61.Thm_Formalism_L2_Col_mhl_decoRaw_loc
 -- name    : Formalism.L2.Col.mhl_decoRaw_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:05:12.274606+00:00
 -- url     : https://prove2.me/theorems/b9615d44-1ee5-5915-9aba-910b9a026bc0

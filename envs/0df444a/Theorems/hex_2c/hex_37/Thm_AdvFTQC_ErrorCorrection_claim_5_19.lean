@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_37.Thm_AdvFTQC_ErrorCorrection_claim_5_19
 -- name    : AdvFTQC.ErrorCorrection.claim_5_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T08:12:23.708165+00:00
 -- url     : https://prove2.me/theorems/2c378b08-c300-51e6-bb80-00cbe3e3c88d

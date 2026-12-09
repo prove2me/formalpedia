@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_8a.Thm_GlobalTheory_DefStep_finOf_mul_fin
 -- name    : GlobalTheory.DefStep.finOf_mul_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:05:36.748747+00:00
 -- url     : https://prove2.me/theorems/268af88d-1a29-5dab-89cf-c687c583bdcc

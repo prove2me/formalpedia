@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_70.Thm_GlobalTheory_DblTargetTheta_thetaDiag_transD
 -- name    : GlobalTheory.DblTargetTheta.thetaDiag_transD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:12:21.970646+00:00
 -- url     : https://prove2.me/theorems/fc70e5b9-6871-54db-9f6f-1a36f762b72c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_56.Thm_GlobalTheory_MBLow_TrAdapt_bKey_map
 -- name    : GlobalTheory.MBLow.TrAdapt.bKey_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:17:48.943017+00:00
 -- url     : https://prove2.me/theorems/77568ea5-6905-5f67-bde7-21575d3211c6

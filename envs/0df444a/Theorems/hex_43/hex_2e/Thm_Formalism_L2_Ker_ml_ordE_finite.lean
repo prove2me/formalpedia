@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_2e.Thm_Formalism_L2_Ker_ml_ordE_finite
 -- name    : Formalism.L2.Ker.ml_ordE_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:01:59.042783+00:00
 -- url     : https://prove2.me/theorems/432e15bc-d152-52d9-bbc2-70d0c90cfff2

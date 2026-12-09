@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_5b.Thm_GlobalTheory_MBLow_Cl_SymFrame_rg_ne
 -- name    : GlobalTheory.MBLow.Cl.SymFrame.rg_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:56:27.144776+00:00
 -- url     : https://prove2.me/theorems/cf5b6ac3-46c2-5266-810d-14d97673f9d3

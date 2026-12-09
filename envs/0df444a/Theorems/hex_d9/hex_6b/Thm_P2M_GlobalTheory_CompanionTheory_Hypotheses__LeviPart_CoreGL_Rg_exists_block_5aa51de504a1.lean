@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_6b.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_exists_block_5aa51de504a1
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_exists_block_5aa51de504a1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:36:16.289637+00:00
 -- url     : https://prove2.me/theorems/d96bb963-6a4a-5ac6-a193-9fd11e41de39

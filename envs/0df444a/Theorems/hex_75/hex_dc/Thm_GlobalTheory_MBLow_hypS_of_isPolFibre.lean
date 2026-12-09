@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_dc.Thm_GlobalTheory_MBLow_hypS_of_isPolFibre
 -- name    : GlobalTheory.MBLow.hypS_of_isPolFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:25:15.143317+00:00
 -- url     : https://prove2.me/theorems/75dc5bcb-e7a2-5cef-be9f-44ddfd0dea6f

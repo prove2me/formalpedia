@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_45.Thm_Formalism_MainNotions_Proposition5Numerics_LL_sub_letters
 -- name    : Formalism.MainNotions.Proposition5Numerics.LL_sub_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:47:13.379874+00:00
 -- url     : https://prove2.me/theorems/534561f4-8ac8-5773-a8fb-d36af2b0b999

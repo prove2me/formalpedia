@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8d.Thm_GlobalTheory_LinCoords_piW_liftT
 -- name    : GlobalTheory.LinCoords.piW_liftT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:52:19.179927+00:00
 -- url     : https://prove2.me/theorems/428d8ab6-72ad-5821-9577-9f1008f7f533

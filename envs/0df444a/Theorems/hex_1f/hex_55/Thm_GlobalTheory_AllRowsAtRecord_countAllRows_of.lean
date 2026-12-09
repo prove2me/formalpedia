@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_55.Thm_GlobalTheory_AllRowsAtRecord_countAllRows_of
 -- name    : GlobalTheory.AllRowsAtRecord.countAllRows_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:10:07.189583+00:00
 -- url     : https://prove2.me/theorems/1f55252a-aa96-5840-8c9a-b3bcd01e2950

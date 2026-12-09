@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_5c.Thm_GlobalTheory_SecJet_TanComb_zeroPt_prod
 -- name    : GlobalTheory.SecJet.TanComb.zeroPt_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:32:10.90376+00:00
 -- url     : https://prove2.me/theorems/b25c2f49-530a-5733-b03f-8e3bec919438

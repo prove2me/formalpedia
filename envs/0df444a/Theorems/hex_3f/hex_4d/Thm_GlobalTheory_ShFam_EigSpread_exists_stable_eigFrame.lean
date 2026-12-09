@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_4d.Thm_GlobalTheory_ShFam_EigSpread_exists_stable_eigFrame
 -- name    : GlobalTheory.ShFam.EigSpread.exists_stable_eigFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:19:04.354257+00:00
 -- url     : https://prove2.me/theorems/3f4df9a7-9e0d-537c-b45e-bf7ed11c8562

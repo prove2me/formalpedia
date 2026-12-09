@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_81.Thm_Noba2021_Bridges_uniformGridRegulatorCellChord
 -- name    : Noba2021.Bridges.uniformGridRegulatorCellChord
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:35.37633+00:00
 -- url     : https://prove2.me/theorems/5b810cff-4279-55eb-ae73-439ec688c378

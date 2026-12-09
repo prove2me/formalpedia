@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d1.Thm_GlobalTheory_Mem_R3_LiftBrg_SplitLoc_conj_eq_one_iff
 -- name    : GlobalTheory.Mem.R3.LiftBrg.SplitLoc.conj_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:34:28.818393+00:00
 -- url     : https://prove2.me/theorems/59d1707b-c918-5156-b485-843590a2e9fe

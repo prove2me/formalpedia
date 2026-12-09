@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c7.Thm_UpperTheory_exists_prime_non_divisible
 -- name    : UpperTheory.exists_prime_non_divisible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:11:05.420725+00:00
 -- url     : https://prove2.me/theorems/e5c74fa5-3196-5e76-a0cb-2bf35a5cf878

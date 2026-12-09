@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_32.Thm_Noba2021_Bridges_negativeJumpMeasureDominatesDrop
 -- name    : Noba2021.Bridges.negativeJumpMeasureDominatesDrop
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:18.710895+00:00
 -- url     : https://prove2.me/theorems/a532bcdf-90b3-526a-a96a-6fdfcf03b765

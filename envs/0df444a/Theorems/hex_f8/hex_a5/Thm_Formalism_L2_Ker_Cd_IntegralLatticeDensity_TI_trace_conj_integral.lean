@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_a5.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_TI_trace_conj_integral
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.TI.trace_conj_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:44:59.191614+00:00
 -- url     : https://prove2.me/theorems/f8a537cb-d688-51a2-808d-f0212f8f5bf8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_bd.Thm_Formalism_MainNotions_Proposition5Numerics_notMem_sDegs_iff
 -- name    : Formalism.MainNotions.Proposition5Numerics.notMem_sDegs_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:06:44.536702+00:00
 -- url     : https://prove2.me/theorems/2fbd6ec5-7185-5638-a9c5-229a6b415bd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e6.Thm_GlobalTheory_AltJet_hasFDerivAt_prod_zpow_of_eq_one
 -- name    : GlobalTheory.AltJet.hasFDerivAt_prod_zpow_of_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:11:42.973469+00:00
 -- url     : https://prove2.me/theorems/c6e6c588-54f3-5499-b784-d6790334d720

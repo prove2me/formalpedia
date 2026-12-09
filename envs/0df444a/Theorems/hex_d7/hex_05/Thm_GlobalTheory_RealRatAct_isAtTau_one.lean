@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_05.Thm_GlobalTheory_RealRatAct_isAtTau_one
 -- name    : GlobalTheory.RealRatAct.isAtTau_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:09:26.594187+00:00
 -- url     : https://prove2.me/theorems/d70511c9-93bf-56eb-8890-43df10d6dedc

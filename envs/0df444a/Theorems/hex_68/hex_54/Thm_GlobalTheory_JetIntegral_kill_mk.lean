@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_54.Thm_GlobalTheory_JetIntegral_kill_mk
 -- name    : GlobalTheory.JetIntegral.kill_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:49:57.24013+00:00
 -- url     : https://prove2.me/theorems/68547520-5ab5-5431-b184-3525805e21c3

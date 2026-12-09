@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_9b.Thm_Formalism_MainNotions_TestSideWords_memCondition_of_theoremII
 -- name    : Formalism.MainNotions.TestSideWords.memCondition_of_theoremII
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:26:38.115497+00:00
 -- url     : https://prove2.me/theorems/479beb3d-89e1-5df2-a3fe-4db488eb03b9

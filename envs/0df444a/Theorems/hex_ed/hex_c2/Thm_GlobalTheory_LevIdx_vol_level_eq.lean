@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c2.Thm_GlobalTheory_LevIdx_vol_level_eq
 -- name    : GlobalTheory.LevIdx.vol_level_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:06:20.101507+00:00
 -- url     : https://prove2.me/theorems/edc2e566-9f31-5541-99b6-49f343e9c1dd

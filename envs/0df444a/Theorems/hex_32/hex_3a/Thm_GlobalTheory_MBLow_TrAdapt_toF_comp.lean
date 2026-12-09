@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_3a.Thm_GlobalTheory_MBLow_TrAdapt_toF_comp
 -- name    : GlobalTheory.MBLow.TrAdapt.toF_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:28:59.309324+00:00
 -- url     : https://prove2.me/theorems/323a0421-f79a-513f-8f72-691016b363ba

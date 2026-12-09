@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_25.Thm_GlobalTheory_CompanionTheory_SigL_intOff_congr
 -- name    : GlobalTheory.CompanionTheory.SigL.intOff_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:51:39.700189+00:00
 -- url     : https://prove2.me/theorems/59252e20-a221-5bdc-a1cb-25c5878097bd

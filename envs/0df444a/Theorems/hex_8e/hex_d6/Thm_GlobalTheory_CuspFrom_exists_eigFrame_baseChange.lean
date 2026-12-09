@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d6.Thm_GlobalTheory_CuspFrom_exists_eigFrame_baseChange
 -- name    : GlobalTheory.CuspFrom.exists_eigFrame_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:03:08.302687+00:00
 -- url     : https://prove2.me/theorems/8ed68aac-0975-53f8-a49f-eacc5d48043f

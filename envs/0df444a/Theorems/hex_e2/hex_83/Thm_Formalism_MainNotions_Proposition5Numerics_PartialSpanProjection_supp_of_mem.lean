@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_83.Thm_Formalism_MainNotions_Proposition5Numerics_PartialSpanProjection_supp_of_mem
 -- name    : Formalism.MainNotions.Proposition5Numerics.PartialSpanProjection.supp_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:46:39.896678+00:00
 -- url     : https://prove2.me/theorems/e2838abc-11dc-5ab1-912c-fdc7f23fbfb9

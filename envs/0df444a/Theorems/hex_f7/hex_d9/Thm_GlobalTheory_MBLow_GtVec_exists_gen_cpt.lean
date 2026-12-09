@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d9.Thm_GlobalTheory_MBLow_GtVec_exists_gen_cpt
 -- name    : GlobalTheory.MBLow.GtVec.exists_gen_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:27:06.804379+00:00
 -- url     : https://prove2.me/theorems/f7d9ad07-36d4-5fcb-b6e1-22e73a7140d0

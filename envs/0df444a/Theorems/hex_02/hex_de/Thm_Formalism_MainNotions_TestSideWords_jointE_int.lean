@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_de.Thm_Formalism_MainNotions_TestSideWords_jointE_int
 -- name    : Formalism.MainNotions.TestSideWords.jointE_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:29:38.440986+00:00
 -- url     : https://prove2.me/theorems/02dec2b9-5952-5f2d-b2d6-e463ca3f8a7d

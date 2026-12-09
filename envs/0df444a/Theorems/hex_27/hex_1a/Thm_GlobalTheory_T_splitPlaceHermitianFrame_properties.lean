@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1a.Thm_GlobalTheory_T_splitPlaceHermitianFrame_properties
 -- name    : GlobalTheory.T.splitPlaceHermitianFrame_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T05:48:18.768501+00:00
 -- url     : https://prove2.me/theorems/271a257c-c017-5ace-9e59-b41eb1112c92

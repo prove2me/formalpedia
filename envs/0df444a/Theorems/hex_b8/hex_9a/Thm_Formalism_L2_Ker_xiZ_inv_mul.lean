@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_9a.Thm_Formalism_L2_Ker_xiZ_inv_mul
 -- name    : Formalism.L2.Ker.xiZ_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:05:05.614485+00:00
 -- url     : https://prove2.me/theorems/b89aa899-4a4c-547d-8241-e4e7cb832d7a

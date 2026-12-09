@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_58.Thm_GlobalTheory_ShFam_Descent_Chart_over_j
 -- name    : GlobalTheory.ShFam.Descent.Chart.over_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:53:57.595018+00:00
 -- url     : https://prove2.me/theorems/f8580cd8-2229-5787-8350-454d1b5823a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4b.Thm_GlobalTheory_SplitLinAt_latO_le
 -- name    : GlobalTheory.SplitLinAt.latO_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:52:22.140801+00:00
 -- url     : https://prove2.me/theorems/c24be663-bedc-5c24-8230-64c7cbba2446

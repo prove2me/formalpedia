@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8d.Thm_Formalism_L2_DIV_Arith4S_initialBound_le_cube
 -- name    : Formalism.L2.DIV.Arith4S.initialBound_le_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:05:53.806494+00:00
 -- url     : https://prove2.me/theorems/798d6089-5267-5c82-b8c9-36de12784a5e

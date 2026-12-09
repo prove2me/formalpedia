@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a8.Thm_GlobalTheory_T_exists_moduliPoint_trivSqZeroExt_tangentBasis
 -- name    : GlobalTheory.T.exists_moduliPoint_trivSqZeroExt_tangentBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:59:34.278656+00:00
 -- url     : https://prove2.me/theorems/83a83a13-c444-51d9-b224-eb6437b76def

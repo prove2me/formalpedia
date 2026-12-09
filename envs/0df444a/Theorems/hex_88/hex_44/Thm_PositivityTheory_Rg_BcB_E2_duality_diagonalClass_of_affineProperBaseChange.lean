@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_44.Thm_PositivityTheory_Rg_BcB_E2_duality_diagonalClass_of_affineProperBaseChange
 -- name    : PositivityTheory.Rg.BcB.E2.duality_diagonalClass_of_affineProperBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:41:42.325953+00:00
 -- url     : https://prove2.me/theorems/8844e32a-fd24-5fb0-a1db-cd382ad7fdb0

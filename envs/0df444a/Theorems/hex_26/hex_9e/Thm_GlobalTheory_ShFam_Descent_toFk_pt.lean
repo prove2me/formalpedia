@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_9e.Thm_GlobalTheory_ShFam_Descent_toFk_pt
 -- name    : GlobalTheory.ShFam.Descent.toFk_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:55:00.856522+00:00
 -- url     : https://prove2.me/theorems/269e09a0-2695-5d03-bfef-373b8f3064b4

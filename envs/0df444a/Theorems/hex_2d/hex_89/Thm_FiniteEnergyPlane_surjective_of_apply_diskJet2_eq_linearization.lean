@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_89.Thm_FiniteEnergyPlane_surjective_of_apply_diskJet2_eq_linearization
 -- name    : FiniteEnergyPlane.surjective_of_apply_diskJet2_eq_linearization
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-06T18:46:18.99698+00:00
 -- url     : https://prove2.me/theorems/2d89b346-29a4-5a9e-9fd6-f47440be2ece

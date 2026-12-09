@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ba.Thm_GlobalTheory_Hk3_typesSep3_of_pin
 -- name    : GlobalTheory.Hk3.typesSep3_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:26:56.264531+00:00
 -- url     : https://prove2.me/theorems/eaba281c-1f23-5af0-a493-2153b8f9da5f

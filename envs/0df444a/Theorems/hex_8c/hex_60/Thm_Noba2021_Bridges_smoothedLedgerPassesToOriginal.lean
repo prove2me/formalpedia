@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_60.Thm_Noba2021_Bridges_smoothedLedgerPassesToOriginal
 -- name    : Noba2021.Bridges.smoothedLedgerPassesToOriginal
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:25.938729+00:00
 -- url     : https://prove2.me/theorems/8c60dcaf-2111-5b8b-8b73-8a004a25916d

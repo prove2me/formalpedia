@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_46.Thm_P2M_GlobalTheory_ShFam_spMap_inj__2a3f4de9823f
 -- name    : P2M_GlobalTheory_ShFam_spMap_inj__2a3f4de9823f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:51:23.989016+00:00
 -- url     : https://prove2.me/theorems/fc4691b2-ce23-5214-8798-ec7ac4264591

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_89.Thm_Formalism_MainNotions_Ext_Lw_isUnit_atInf
 -- name    : Formalism.MainNotions.Ext.Lw.isUnit_atInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:46:52.414434+00:00
 -- url     : https://prove2.me/theorems/8989459b-d6b6-54d5-8169-78cfbe5f45fe

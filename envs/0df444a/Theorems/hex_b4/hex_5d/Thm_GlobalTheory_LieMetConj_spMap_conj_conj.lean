@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_5d.Thm_GlobalTheory_LieMetConj_spMap_conj_conj
 -- name    : GlobalTheory.LieMetConj.spMap_conj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:17:16.235792+00:00
 -- url     : https://prove2.me/theorems/b45d3c0e-945b-5dcd-bf2a-539848e80f4f

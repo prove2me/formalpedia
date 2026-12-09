@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_06.Thm_Formalism_L2_Ker_mh_val_sq
 -- name    : Formalism.L2.Ker.mh_val_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:06:28.269169+00:00
 -- url     : https://prove2.me/theorems/9b065c92-afb4-5f23-a95a-a6ecd62aeb47

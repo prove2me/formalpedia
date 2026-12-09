@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_6f.Thm_PauliWeylQuantumRicci_bloch_c3_nonneg
 -- name    : PauliWeylQuantumRicci.bloch_c3_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:36:21.178225+00:00
 -- url     : https://prove2.me/theorems/1a6f02dd-6a60-513c-b9c2-0af007ca175b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_00.Thm_GlobalTheory_Mem_R3_LiftBrg_SplitChi_chi_loc_lift
 -- name    : GlobalTheory.Mem.R3.LiftBrg.SplitChi.chi_loc_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:51:08.700779+00:00
 -- url     : https://prove2.me/theorems/7d0040a9-3916-5a77-8a78-5d53b645fd1f

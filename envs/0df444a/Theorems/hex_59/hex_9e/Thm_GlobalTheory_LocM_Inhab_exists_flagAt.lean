@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_9e.Thm_GlobalTheory_LocM_Inhab_exists_flagAt
 -- name    : GlobalTheory.LocM.Inhab.exists_flagAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:07:48.976129+00:00
 -- url     : https://prove2.me/theorems/599eb4ca-6e6f-5bac-83ad-bebd06c26bfd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_8b.Thm_Formalism_L2_Ker_single_castAdd_inX
 -- name    : Formalism.L2.Ker.single_castAdd_inX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:03:42.451289+00:00
 -- url     : https://prove2.me/theorems/1e8b29e8-13ef-56cb-9e0f-4ffd7c727a53

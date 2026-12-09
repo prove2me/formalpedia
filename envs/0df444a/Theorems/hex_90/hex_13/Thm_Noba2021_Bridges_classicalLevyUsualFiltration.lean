@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_13.Thm_Noba2021_Bridges_classicalLevyUsualFiltration
 -- name    : Noba2021.Bridges.classicalLevyUsualFiltration
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:45.43822+00:00
 -- url     : https://prove2.me/theorems/90139e55-af91-5346-bf1f-c54a5fbd244d

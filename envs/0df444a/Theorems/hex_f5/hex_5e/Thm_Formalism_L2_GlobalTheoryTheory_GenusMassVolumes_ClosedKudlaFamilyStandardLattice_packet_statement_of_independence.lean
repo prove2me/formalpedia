@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_5e.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_ClosedKudlaFamilyStandardLattice_packet_statement_of_independence
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.ClosedKudlaFamilyStandardLattice.packet_statement_of_independence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:05:38.756167+00:00
 -- url     : https://prove2.me/theorems/f55e14ea-4ff7-52a4-b5fc-d51f5aecf0d0

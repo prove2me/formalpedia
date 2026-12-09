@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_21.Thm_Noba2021_Bridges_uniformPayoffSmoothingExpectationLimit
 -- name    : Noba2021.Bridges.uniformPayoffSmoothingExpectationLimit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:38.90523+00:00
 -- url     : https://prove2.me/theorems/3c212cc0-a82a-5538-a0c8-790c5f838a05

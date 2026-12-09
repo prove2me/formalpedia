@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b8.Thm_Noba2021_Bridges_uniformGridCellMassPositiveAE
 -- name    : Noba2021.Bridges.uniformGridCellMassPositiveAE
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:01.165062+00:00
 -- url     : https://prove2.me/theorems/1ab8fc3e-1b8b-55bc-84d0-7c49d5ce3ba9

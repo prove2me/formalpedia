@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_84.Thm_GlobalTheory_MixedAbsGrowth_mixed_abs_growth
 -- name    : GlobalTheory.MixedAbsGrowth.mixed_abs_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:10:52.360213+00:00
 -- url     : https://prove2.me/theorems/9f845c2e-606f-5fcc-96b0-471f0557d830

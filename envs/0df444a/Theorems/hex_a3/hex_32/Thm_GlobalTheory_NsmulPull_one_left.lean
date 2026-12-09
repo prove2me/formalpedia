@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_32.Thm_GlobalTheory_NsmulPull_one_left
 -- name    : GlobalTheory.NsmulPull.one_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:49:41.561963+00:00
 -- url     : https://prove2.me/theorems/a332523f-8f7e-5534-b04a-6a92e38104d6

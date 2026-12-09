@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_58.Thm_GlobalTheory_SeeSaw_DenseRel_sobCont_add
 -- name    : GlobalTheory.SeeSaw.DenseRel.sobCont_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:30:06.976619+00:00
 -- url     : https://prove2.me/theorems/5c58b74b-e45a-592a-a4fd-e20c3a2d6580

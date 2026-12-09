@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_41.Thm_GlobalTheory_CompanionTheory_MM_LowerRows_lowerRows_onto
 -- name    : GlobalTheory.CompanionTheory.MM.LowerRows.lowerRows_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:00:45.423189+00:00
 -- url     : https://prove2.me/theorems/44412959-46f3-549e-8e33-0a23e01f9816

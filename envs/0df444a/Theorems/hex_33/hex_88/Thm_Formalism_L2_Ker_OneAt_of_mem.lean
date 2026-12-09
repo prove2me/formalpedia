@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_88.Thm_Formalism_L2_Ker_OneAt_of_mem
 -- name    : Formalism.L2.Ker.OneAt.of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:46:11.967478+00:00
 -- url     : https://prove2.me/theorems/33889e45-8941-56ab-bd47-ed5ae7c11555

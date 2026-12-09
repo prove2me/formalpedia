@@ -78718,7 +78718,7 @@
 {"parent": "GlobalTheory.AbHomDesc.iota_redEquiv_symm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IotaCompTrans", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.weilRepresentation_split_support_projects_vacuum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilRepresentationSplitSupportProjectsVacuumStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.weilRepresentation_split_support_projects_vacuum", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_MarkAd", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.weilRepresentation_split_support_projects_vacuum", "child": "Formalism.L2.Host.Frame.sqrtMinusD", "via": ["statement"]}
+{"parent": "GlobalTheory.T.weilRepresentation_split_support_projects_vacuum", "child": "Formalism.L2.Host.Frame.sqrtMinusD", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.weilRepresentation_split_support_projects_vacuum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilRepresentationSplitSupportProjectsVacuum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.weilRepresentation_split_support_projects_vacuum", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_PerCEmb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdmBK.blochKato_dimFormula_all_finiteExt_coeffField", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FiniteQuotientPow", "via": ["solution", "statement"]}

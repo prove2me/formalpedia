@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_9c.Thm_GlobalTheory_HorizontalChange_dflat_change_eq_zero
 -- name    : GlobalTheory.HorizontalChange.dflat_change_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:40:30.652775+00:00
 -- url     : https://prove2.me/theorems/869c8ff6-1467-558a-a6b0-801451d42f45

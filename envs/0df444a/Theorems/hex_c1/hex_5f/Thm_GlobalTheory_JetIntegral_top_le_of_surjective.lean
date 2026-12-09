@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5f.Thm_GlobalTheory_JetIntegral_top_le_of_surjective
 -- name    : GlobalTheory.JetIntegral.top_le_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:53:37.521878+00:00
 -- url     : https://prove2.me/theorems/c15fe67b-5299-583f-bdb2-60202115b489

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_25.Thm_GlobalTheory_Mem_Col2_TC_dn_locP_lat
 -- name    : GlobalTheory.Mem.Col2.TC.dn_locP_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:32:39.025052+00:00
 -- url     : https://prove2.me/theorems/a725160f-b5b9-570f-9771-3cd1a63b6e03

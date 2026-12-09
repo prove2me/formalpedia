@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_7c.Thm_GlobalTheory_MBLow_exists_eighthPower_semiAbelianScheme
 -- name    : GlobalTheory.MBLow.exists_eighthPower_semiAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:16:24.569255+00:00
 -- url     : https://prove2.me/theorems/0f7c9fc8-013d-5d43-b156-155cc708308b

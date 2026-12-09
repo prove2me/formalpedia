@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9c.Thm_Noba2021_Bridges_runningLowerRegulatorAtomicBound
 -- name    : Noba2021.Bridges.runningLowerRegulatorAtomicBound
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:25.93437+00:00
 -- url     : https://prove2.me/theorems/c09cd26d-8b96-59d5-88e3-3f8e0cfb8330

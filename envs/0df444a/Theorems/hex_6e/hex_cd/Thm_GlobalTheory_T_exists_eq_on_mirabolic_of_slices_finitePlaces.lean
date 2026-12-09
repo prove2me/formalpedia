@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_cd.Thm_GlobalTheory_T_exists_eq_on_mirabolic_of_slices_finitePlaces
 -- name    : GlobalTheory.T.exists_eq_on_mirabolic_of_slices_finitePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:07:28.869829+00:00
 -- url     : https://prove2.me/theorems/6ecdd41e-d3bb-5b57-9556-88da8ae51953

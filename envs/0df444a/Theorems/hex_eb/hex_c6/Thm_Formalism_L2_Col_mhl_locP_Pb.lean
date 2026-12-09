@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c6.Thm_Formalism_L2_Col_mhl_locP_Pb
 -- name    : Formalism.L2.Col.mhl_locP_Pb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:05:36.769964+00:00
 -- url     : https://prove2.me/theorems/ebc6ec64-0d1f-595b-beb1-d028e8ed3e78

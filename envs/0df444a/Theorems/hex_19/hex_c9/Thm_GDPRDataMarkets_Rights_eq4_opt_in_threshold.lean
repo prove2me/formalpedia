@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c9.Thm_GDPRDataMarkets_Rights_eq4_opt_in_threshold
 -- name    : GDPRDataMarkets.Rights.eq4_opt_in_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T23:00:10.154557+00:00
 -- url     : https://prove2.me/theorems/19c9258a-9de6-4cd8-a383-295692e5fdd2

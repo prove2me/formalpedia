@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_3b.Thm_GlobalTheory_MBLow_Cl_Exp_cube_val
 -- name    : GlobalTheory.MBLow.Cl.Exp.cube_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:53:52.976763+00:00
 -- url     : https://prove2.me/theorems/9f3b7805-b0b3-50bf-a422-d3564a668a7a

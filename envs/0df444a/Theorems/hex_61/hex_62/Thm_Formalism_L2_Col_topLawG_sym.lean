@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_62.Thm_Formalism_L2_Col_topLawG_sym
 -- name    : Formalism.L2.Col.topLawG_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:43:28.429131+00:00
 -- url     : https://prove2.me/theorems/61629830-cacc-5e84-be2d-39b534f1a88c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b0.Thm_GlobalTheory_PlaceTensor_placeModels
 -- name    : GlobalTheory.PlaceTensor.placeModels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:46:17.208531+00:00
 -- url     : https://prove2.me/theorems/70b09bf9-bbeb-557d-8172-93bda2a30915

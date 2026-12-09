@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_26.Thm_GlobalTheory_CompanionTheory_SigL_measurable_left
 -- name    : GlobalTheory.CompanionTheory.SigL.measurable_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:18:07.880024+00:00
 -- url     : https://prove2.me/theorems/43260e2a-51fd-55d2-a4ec-787278fff506

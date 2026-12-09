@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_37.Thm_RamanujanPetersson_EtOrth_lpsi_count_affineLine_tensor_free
 -- name    : RamanujanPetersson.EtOrth.lpsi_count_affineLine_tensor_free
--- status  : Open
+-- status  : Proved
 -- author  : @Nickrobbins95
 -- created : 2026-12-09T18:25:32.544971+00:00
 -- url     : https://prove2.me/theorems/cd37d60a-b0ce-5504-80c1-0bb9862babd4

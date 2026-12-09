@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ee.Thm_GlobalTheory_RepBound_le_mul_pow_of_le
 -- name    : GlobalTheory.RepBound.le_mul_pow_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:34:35.159044+00:00
 -- url     : https://prove2.me/theorems/cbee146d-a709-53c7-a802-20fbbd189b85

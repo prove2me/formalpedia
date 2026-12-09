@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_4a.Thm_GlobalTheory_FlagZ_permute_comp
 -- name    : GlobalTheory.FlagZ.permute_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:14:35.065953+00:00
 -- url     : https://prove2.me/theorems/0e4a63cf-de22-5bd0-84eb-e3ddb98485b7

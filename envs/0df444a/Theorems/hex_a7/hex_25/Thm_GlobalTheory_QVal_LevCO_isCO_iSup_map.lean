@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_25.Thm_GlobalTheory_QVal_LevCO_isCO_iSup_map
 -- name    : GlobalTheory.QVal.LevCO.isCO_iSup_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:07:49.852053+00:00
 -- url     : https://prove2.me/theorems/a7258df6-1e09-556f-93cf-a5775f2a6dbb

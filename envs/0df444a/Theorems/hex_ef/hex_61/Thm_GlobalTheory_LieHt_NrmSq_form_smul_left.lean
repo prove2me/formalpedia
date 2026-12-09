@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_61.Thm_GlobalTheory_LieHt_NrmSq_form_smul_left
 -- name    : GlobalTheory.LieHt.NrmSq.form_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:15:44.164066+00:00
 -- url     : https://prove2.me/theorems/ef61d0ad-e341-51d5-a368-59c98c0732ed

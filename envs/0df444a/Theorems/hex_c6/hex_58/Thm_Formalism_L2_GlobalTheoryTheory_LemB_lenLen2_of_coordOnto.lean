@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_58.Thm_Formalism_L2_GlobalTheoryTheory_LemB_lenLen2_of_coordOnto
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.lenLen2_of_coordOnto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:07:54.241296+00:00
 -- url     : https://prove2.me/theorems/c65848b2-41dc-562d-8782-46a371f87089

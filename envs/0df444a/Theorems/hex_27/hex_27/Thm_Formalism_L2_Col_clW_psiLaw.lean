@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_27.Thm_Formalism_L2_Col_clW_psiLaw
 -- name    : Formalism.L2.Col.clW_psiLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:59:22.40186+00:00
 -- url     : https://prove2.me/theorems/27279cc5-58ed-54fb-a7cb-99ad5ec17c15

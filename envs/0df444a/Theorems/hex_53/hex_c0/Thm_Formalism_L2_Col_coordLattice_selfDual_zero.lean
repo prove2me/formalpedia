@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_c0.Thm_Formalism_L2_Col_coordLattice_selfDual_zero
 -- name    : Formalism.L2.Col.coordLattice_selfDual_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:57:42.865487+00:00
 -- url     : https://prove2.me/theorems/53c0d5a6-b046-5c83-9c09-7038cee6944b

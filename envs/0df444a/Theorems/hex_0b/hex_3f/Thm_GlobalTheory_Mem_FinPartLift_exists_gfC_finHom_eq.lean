@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_3f.Thm_GlobalTheory_Mem_FinPartLift_exists_gfC_finHom_eq
 -- name    : GlobalTheory.Mem.FinPartLift.exists_gfC_finHom_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:47:11.352262+00:00
 -- url     : https://prove2.me/theorems/0b3f9f2d-9116-5405-ba2b-a1f9a0017b1d

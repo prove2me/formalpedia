@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_33.Thm_GlobalTheory_T_flagRelativeTangentTopChern_rename_block_perm
 -- name    : GlobalTheory.T.flagRelativeTangentTopChern_rename_block_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:40:20.0681+00:00
 -- url     : https://prove2.me/theorems/e53315fc-d95e-5741-9d86-658c6fa62bb9

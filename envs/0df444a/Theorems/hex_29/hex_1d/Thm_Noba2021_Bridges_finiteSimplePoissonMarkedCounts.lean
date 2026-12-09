@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1d.Thm_Noba2021_Bridges_finiteSimplePoissonMarkedCounts
 -- name    : Noba2021.Bridges.finiteSimplePoissonMarkedCounts
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:01.269724+00:00
 -- url     : https://prove2.me/theorems/291da66e-40a4-56e0-8537-1d54f78ba952

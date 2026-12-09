@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_70.Thm_P2M_GlobalTheory_MBLow_BasisChange_comp_prod__205c6db2b524
 -- name    : P2M_GlobalTheory_MBLow_BasisChange_comp_prod__205c6db2b524
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:11:32.29295+00:00
 -- url     : https://prove2.me/theorems/a0707197-1edf-5bc1-8f43-c8df626e587f

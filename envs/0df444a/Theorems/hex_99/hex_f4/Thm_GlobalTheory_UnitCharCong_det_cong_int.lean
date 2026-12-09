@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f4.Thm_GlobalTheory_UnitCharCong_det_cong_int
 -- name    : GlobalTheory.UnitCharCong.det_cong_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:05:19.487527+00:00
 -- url     : https://prove2.me/theorems/99f446ba-bc1c-5cd9-af52-4dbfddf95dab

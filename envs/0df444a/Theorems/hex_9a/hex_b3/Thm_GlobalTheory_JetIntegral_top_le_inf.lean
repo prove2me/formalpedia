@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b3.Thm_GlobalTheory_JetIntegral_top_le_inf
 -- name    : GlobalTheory.JetIntegral.top_le_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:52:34.110485+00:00
 -- url     : https://prove2.me/theorems/9ab3dd27-6dc3-5221-bd1f-f192d10248ad

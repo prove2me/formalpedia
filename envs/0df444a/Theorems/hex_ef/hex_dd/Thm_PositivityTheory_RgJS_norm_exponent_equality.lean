@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_dd.Thm_PositivityTheory_RgJS_norm_exponent_equality
 -- name    : PositivityTheory.RgJS.norm_exponent_equality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:05:32.362024+00:00
 -- url     : https://prove2.me/theorems/efdd42f2-5159-5ca2-94ce-c9ef769b6db3

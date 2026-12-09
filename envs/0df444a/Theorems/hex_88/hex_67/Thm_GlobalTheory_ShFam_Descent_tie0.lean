@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_67.Thm_GlobalTheory_ShFam_Descent_tie0
 -- name    : GlobalTheory.ShFam.Descent.tie0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:54:30.215088+00:00
 -- url     : https://prove2.me/theorems/8867f274-921a-527b-b484-8d46a47dd7b0

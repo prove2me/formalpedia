@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6f.Thm_Noba2021_Bridges_rawStrictPassageClockStopping
 -- name    : Noba2021.Bridges.rawStrictPassageClockStopping
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:22.079875+00:00
 -- url     : https://prove2.me/theorems/e76f7919-22af-5d86-af33-dc2ae7521b4c

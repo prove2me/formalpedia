@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b9.Thm_GlobalTheory_LastSrcSlice_col_mem_SB
 -- name    : GlobalTheory.LastSrcSlice.col_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:13:31.57939+00:00
 -- url     : https://prove2.me/theorems/2db92239-5575-59ca-81dd-5e77c70126a1

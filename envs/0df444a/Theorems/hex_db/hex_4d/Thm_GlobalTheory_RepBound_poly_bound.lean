@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_4d.Thm_GlobalTheory_RepBound_poly_bound
 -- name    : GlobalTheory.RepBound.poly_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:49:49.051321+00:00
 -- url     : https://prove2.me/theorems/db4dd60a-f159-5fdd-8d64-5a3d227a1cd7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_22.Thm_Formalism_L2_DIV_Fj_ofRecord_eq
 -- name    : Formalism.L2.DIV.Fj_ofRecord_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:06:14.824504+00:00
 -- url     : https://prove2.me/theorems/c0225130-fd62-5005-8230-2e30ccee7185

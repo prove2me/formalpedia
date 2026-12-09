@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_13.Thm_GlobalTheory_StripBorel_isClosed_Sset
 -- name    : GlobalTheory.StripBorel.isClosed_Sset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:12:09.395244+00:00
 -- url     : https://prove2.me/theorems/31137e95-672d-5d7f-ba69-bd04541b1665

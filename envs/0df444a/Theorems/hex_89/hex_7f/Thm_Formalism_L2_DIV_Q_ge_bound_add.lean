@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_7f.Thm_Formalism_L2_DIV_Q_ge_bound_add
 -- name    : Formalism.L2.DIV.Q_ge_bound_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:07:05.850565+00:00
 -- url     : https://prove2.me/theorems/897fbaef-8cef-5d21-8014-fcfbb0352499

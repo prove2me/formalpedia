@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_2d.Thm_Formalism_L2_DIV_divSize_eq_unitE
 -- name    : Formalism.L2.DIV.divSize_eq_unitE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:04:26.480338+00:00
 -- url     : https://prove2.me/theorems/9a2d1492-e08d-5c6d-836c-a2cb85277454

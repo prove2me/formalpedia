@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_40.Thm_GlobalTheory_MBLow_BasisChange_comb_iff
 -- name    : GlobalTheory.MBLow.BasisChange.comb_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:57:06.077755+00:00
 -- url     : https://prove2.me/theorems/cf40d5c8-13a1-543e-a482-7a22f0df9cc1

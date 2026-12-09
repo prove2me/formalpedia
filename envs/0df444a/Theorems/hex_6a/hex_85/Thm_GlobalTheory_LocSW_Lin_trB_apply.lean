@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_85.Thm_GlobalTheory_LocSW_Lin_trB_apply
 -- name    : GlobalTheory.LocSW.Lin.trB_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:51:46.068198+00:00
 -- url     : https://prove2.me/theorems/6a8528a0-445c-568d-961d-41bb58cbb379

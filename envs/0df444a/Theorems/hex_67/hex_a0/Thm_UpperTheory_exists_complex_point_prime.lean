@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a0.Thm_UpperTheory_exists_complex_point_prime
 -- name    : UpperTheory.exists_complex_point_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:09:53.368667+00:00
 -- url     : https://prove2.me/theorems/67a068e7-4d3c-5907-9808-6dadbf28f5a1

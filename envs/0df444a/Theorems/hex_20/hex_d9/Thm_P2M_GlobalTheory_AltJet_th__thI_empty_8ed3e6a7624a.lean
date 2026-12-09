@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d9.Thm_P2M_GlobalTheory_AltJet_th__thI_empty_8ed3e6a7624a
 -- name    : P2M_GlobalTheory_AltJet_th__thI_empty_8ed3e6a7624a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:40:13.244755+00:00
 -- url     : https://prove2.me/theorems/20d977b4-ce7b-5706-849d-57eb01bd2561

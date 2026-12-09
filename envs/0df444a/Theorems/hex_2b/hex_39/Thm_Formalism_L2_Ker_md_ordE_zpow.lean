@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_39.Thm_Formalism_L2_Ker_md_ordE_zpow
 -- name    : Formalism.L2.Ker.md_ordE_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:08:03.697313+00:00
 -- url     : https://prove2.me/theorems/2b396cae-f7b7-5a11-b15f-4733cf1b469b

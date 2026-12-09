@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_81.Thm_Noba2021_Bridges_rightAverageLocallyBoundedMeasurable
 -- name    : Noba2021.Bridges.rightAverageLocallyBoundedMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:29.492862+00:00
 -- url     : https://prove2.me/theorems/0481d9d7-c18b-54f9-b689-b5d1059f47df

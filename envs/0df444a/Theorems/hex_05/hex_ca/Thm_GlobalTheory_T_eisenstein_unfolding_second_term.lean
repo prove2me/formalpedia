@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ca.Thm_GlobalTheory_T_eisenstein_unfolding_second_term
 -- name    : GlobalTheory.T.eisenstein_unfolding_second_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:43:53.60658+00:00
 -- url     : https://prove2.me/theorems/05ca5a07-8d08-52a7-af53-c439692bf028

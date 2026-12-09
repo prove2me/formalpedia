@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_75.Thm_GlobalTheory_Mem_R3_LiftBrg_EtaDet_prV_det_eta
 -- name    : GlobalTheory.Mem.R3.LiftBrg.EtaDet.prV_det_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:25:07.350747+00:00
 -- url     : https://prove2.me/theorems/77754183-585c-58d5-b05c-c6684737ca38

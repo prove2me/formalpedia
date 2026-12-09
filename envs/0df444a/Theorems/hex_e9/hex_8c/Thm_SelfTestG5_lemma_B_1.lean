@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_8c.Thm_SelfTestG5_lemma_B_1
 -- name    : SelfTestG5.lemma_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T03:37:44.729008+00:00
 -- url     : https://prove2.me/theorems/e98c8a27-0002-5e31-a518-ed81315db4f4

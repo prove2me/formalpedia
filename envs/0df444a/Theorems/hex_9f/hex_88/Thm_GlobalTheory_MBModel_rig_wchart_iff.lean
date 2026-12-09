@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_88.Thm_GlobalTheory_MBModel_rig_wchart_iff
 -- name    : GlobalTheory.MBModel.rig_wchart_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:52:52.63138+00:00
 -- url     : https://prove2.me/theorems/9f88b67e-4ef9-58ac-bf43-2cad8621c169

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a1.Thm_GlobalTheory_RankCoinv_exists_soLoc_sub_mem_augAt
 -- name    : GlobalTheory.RankCoinv.exists_soLoc_sub_mem_augAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:47:03.345596+00:00
 -- url     : https://prove2.me/theorems/47a1af61-ab85-5fdc-a0b5-e59691791858

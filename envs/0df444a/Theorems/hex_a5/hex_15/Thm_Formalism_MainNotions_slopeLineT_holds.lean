@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_15.Thm_Formalism_MainNotions_slopeLineT_holds
 -- name    : Formalism.MainNotions.slopeLineT_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:45:07.103326+00:00
 -- url     : https://prove2.me/theorems/a515fa13-8b33-5040-9264-3ca2c87d0e9b

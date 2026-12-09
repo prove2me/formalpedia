@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e5.Thm_Noba2021_Bridges_measurableIntegralCompletion
 -- name    : Noba2021.Bridges.measurableIntegralCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:56.22605+00:00
 -- url     : https://prove2.me/theorems/ede56acb-2203-554e-a348-33a41f2e9dd4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_39.Thm_GlobalTheory_MBLow_Cl_Exp_ex_perV
 -- name    : GlobalTheory.MBLow.Cl.Exp.ex_perV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:54:51.779034+00:00
 -- url     : https://prove2.me/theorems/9439a9b7-e9b1-54ad-bcd7-743dbe707d76

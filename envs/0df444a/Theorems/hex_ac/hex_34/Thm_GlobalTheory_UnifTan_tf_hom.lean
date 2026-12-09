@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_34.Thm_GlobalTheory_UnifTan_tf_hom
 -- name    : GlobalTheory.UnifTan.tf_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:53:21.838297+00:00
 -- url     : https://prove2.me/theorems/ac349ae8-a2f5-5f7b-aad0-c0a86029250a

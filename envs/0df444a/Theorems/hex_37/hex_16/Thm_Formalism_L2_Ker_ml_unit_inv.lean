@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_16.Thm_Formalism_L2_Ker_ml_unit_inv
 -- name    : Formalism.L2.Ker.ml_unit_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:42:22.69438+00:00
 -- url     : https://prove2.me/theorems/37169eaf-bffb-5904-96d0-4345b8359066

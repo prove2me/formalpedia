@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_52.Thm_GlobalTheory_DblTargetTheta_isCovolOne_map
 -- name    : GlobalTheory.DblTargetTheta.isCovolOne_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:11:17.402251+00:00
 -- url     : https://prove2.me/theorems/b752dd6a-a8dc-5f8a-a8e7-3e96a1fb7b07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a6.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_TI_trace_isIntegral
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.TI.trace_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:04:35.533654+00:00
 -- url     : https://prove2.me/theorems/3aa6f1f0-521c-5d58-8fa1-40b2e908073c

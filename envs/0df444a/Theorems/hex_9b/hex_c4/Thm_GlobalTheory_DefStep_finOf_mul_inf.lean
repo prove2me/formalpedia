@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c4.Thm_GlobalTheory_DefStep_finOf_mul_inf
 -- name    : GlobalTheory.DefStep.finOf_mul_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:46:45.051422+00:00
 -- url     : https://prove2.me/theorems/9bc49de5-123b-54dc-82fa-984d88913ec1

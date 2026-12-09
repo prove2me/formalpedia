@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_18.Thm_GlobalTheory_JetIntegral_top_le_comp
 -- name    : GlobalTheory.JetIntegral.top_le_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:51:18.525476+00:00
 -- url     : https://prove2.me/theorems/7a1869d3-7d24-57fa-b6fa-c8b76b7960d1

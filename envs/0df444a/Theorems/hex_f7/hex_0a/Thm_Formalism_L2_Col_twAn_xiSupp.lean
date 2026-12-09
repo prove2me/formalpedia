@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_0a.Thm_Formalism_L2_Col_twAn_xiSupp
 -- name    : Formalism.L2.Col.twAn_xiSupp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:18:29.762419+00:00
 -- url     : https://prove2.me/theorems/f70a25fb-51b1-5228-9ee3-53e99f5353a1

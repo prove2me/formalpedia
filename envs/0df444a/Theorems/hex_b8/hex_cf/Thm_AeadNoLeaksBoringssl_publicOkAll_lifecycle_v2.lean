@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_cf.Thm_AeadNoLeaksBoringssl_publicOkAll_lifecycle_v2
 -- name    : AeadNoLeaksBoringssl.publicOkAll_lifecycle_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-09T15:07:38.880205+00:00
 -- url     : https://prove2.me/theorems/b8cf7af3-67de-5750-a779-0b10c23c50b6

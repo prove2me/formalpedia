@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_cc.Thm_Formalism_L2_KerInert_unitSubstLoc_of
 -- name    : Formalism.L2.KerInert.unitSubstLoc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:06:54.220057+00:00
 -- url     : https://prove2.me/theorems/1bccf630-0322-5486-a48d-9ba9c529f1a4

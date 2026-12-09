@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a8.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_compact_alt_alt
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.compact_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:19:10.372975+00:00
 -- url     : https://prove2.me/theorems/79a8c7db-369e-5998-b5f6-ed9e11936cb7

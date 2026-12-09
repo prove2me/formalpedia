@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_60.Thm_Formalism_L2_Ker_locChr_prod
 -- name    : Formalism.L2.Ker.locChr_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:07:37.330787+00:00
 -- url     : https://prove2.me/theorems/5f60380a-8957-51b5-8502-53d6cd4e3d19

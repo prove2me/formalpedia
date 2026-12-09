@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b6.Thm_GlobalTheory_T_split_place_rank_cut_of_alternative
 -- name    : GlobalTheory.T.split_place_rank_cut_of_alternative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:54:43.988485+00:00
 -- url     : https://prove2.me/theorems/8bb6d2dc-4951-5e46-b46e-361048bc6f58

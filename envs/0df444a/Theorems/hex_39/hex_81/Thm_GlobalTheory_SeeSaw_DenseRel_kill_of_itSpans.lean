@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_81.Thm_GlobalTheory_SeeSaw_DenseRel_kill_of_itSpans
 -- name    : GlobalTheory.SeeSaw.DenseRel.kill_of_itSpans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:31:37.303862+00:00
 -- url     : https://prove2.me/theorems/3981b68e-a67b-5633-a0dd-890a451d6b5e

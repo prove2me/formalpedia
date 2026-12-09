@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_1d.Thm_P2M_GlobalTheory_IntFam_TermLift_gB_trT_fam_T_7e73a0beb412
 -- name    : P2M_GlobalTheory_IntFam_TermLift_gB_trT_fam_T_7e73a0beb412
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:47:44.951591+00:00
 -- url     : https://prove2.me/theorems/7a1de8b8-53d5-5d1a-a331-30287ea29ce0

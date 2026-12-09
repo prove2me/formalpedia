@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_0d.Thm_GlobalTheory_ShFam_Descent_dual_eps
 -- name    : GlobalTheory.ShFam.Descent.dual_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:31:37.75408+00:00
 -- url     : https://prove2.me/theorems/a10dae0a-e6fc-515f-8b76-f072472ab9e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_94.Thm_GlobalTheory_MassLinkSD_herm_eq
 -- name    : GlobalTheory.MassLinkSD.herm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:28:45.766538+00:00
 -- url     : https://prove2.me/theorems/6b94191b-4671-5233-bfe6-ede74f52c3e1

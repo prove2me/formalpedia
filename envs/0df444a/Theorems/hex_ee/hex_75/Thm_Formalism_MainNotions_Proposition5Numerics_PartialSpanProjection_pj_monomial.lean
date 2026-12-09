@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_75.Thm_Formalism_MainNotions_Proposition5Numerics_PartialSpanProjection_pj_monomial
 -- name    : Formalism.MainNotions.Proposition5Numerics.PartialSpanProjection.pj_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:09:14.287032+00:00
 -- url     : https://prove2.me/theorems/ee751fb3-d4cb-55cc-975b-e62f99f217e9

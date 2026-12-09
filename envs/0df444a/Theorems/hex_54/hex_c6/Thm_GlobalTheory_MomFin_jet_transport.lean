@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c6.Thm_GlobalTheory_MomFin_jet_transport
 -- name    : GlobalTheory.MomFin.jet_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:32:15.144926+00:00
 -- url     : https://prove2.me/theorems/54c6d8d1-c3db-543b-a59b-5b5c30dbc771

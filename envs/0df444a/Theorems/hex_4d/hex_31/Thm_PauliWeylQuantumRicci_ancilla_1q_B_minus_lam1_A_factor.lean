@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_31.Thm_PauliWeylQuantumRicci_ancilla_1q_B_minus_lam1_A_factor
 -- name    : PauliWeylQuantumRicci.ancilla_1q_B_minus_lam1_A_factor
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:33:50.908457+00:00
 -- url     : https://prove2.me/theorems/4d31155c-3402-55cb-8467-7d075a946d52

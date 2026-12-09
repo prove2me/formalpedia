@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_87.Thm_GlobalTheory_RepBound_lieNorm_nonneg
 -- name    : GlobalTheory.RepBound.lieNorm_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:30:08.045222+00:00
 -- url     : https://prove2.me/theorems/7b87b095-0c7d-5cde-9cfb-8c32d871d1ce

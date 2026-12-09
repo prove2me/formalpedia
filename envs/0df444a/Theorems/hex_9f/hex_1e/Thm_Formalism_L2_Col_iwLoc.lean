@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_1e.Thm_Formalism_L2_Col_iwLoc
 -- name    : Formalism.L2.Col.iwLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:59:09.897107+00:00
 -- url     : https://prove2.me/theorems/9f1eaf96-8619-5175-8711-a0b6eee37d3b

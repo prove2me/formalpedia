@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_4e.Thm_GlobalTheory_SecJet_scaleA_mk
 -- name    : GlobalTheory.SecJet.scaleA_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:55:53.002969+00:00
 -- url     : https://prove2.me/theorems/084e2226-3f6b-5daa-b64f-e56d18791132

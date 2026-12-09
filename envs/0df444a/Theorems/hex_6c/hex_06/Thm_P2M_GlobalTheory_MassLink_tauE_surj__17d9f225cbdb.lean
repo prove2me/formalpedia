@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_06.Thm_P2M_GlobalTheory_MassLink_tauE_surj__17d9f225cbdb
 -- name    : P2M_GlobalTheory_MassLink_tauE_surj__17d9f225cbdb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:13:42.305619+00:00
 -- url     : https://prove2.me/theorems/6c06bf96-fa1e-5b26-a183-316611cfefd2

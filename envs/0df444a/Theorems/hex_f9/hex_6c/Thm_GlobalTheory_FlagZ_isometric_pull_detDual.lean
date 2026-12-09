@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_6c.Thm_GlobalTheory_FlagZ_isometric_pull_detDual
 -- name    : GlobalTheory.FlagZ.isometric_pull_detDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:15:46.541384+00:00
 -- url     : https://prove2.me/theorems/f96c65f8-7f5e-5da6-ad97-0ad245b2cb51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d1.Thm_GlobalTheory_OrthFrames_exists_perm_initial
 -- name    : GlobalTheory.OrthFrames.exists_perm_initial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:35:00.162501+00:00
 -- url     : https://prove2.me/theorems/b2d1c9dc-44fa-5143-9252-ad1002b487f0

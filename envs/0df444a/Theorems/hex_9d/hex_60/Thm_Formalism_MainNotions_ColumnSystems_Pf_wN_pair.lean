@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_60.Thm_Formalism_MainNotions_ColumnSystems_Pf_wN_pair
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.wN_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:06:19.663956+00:00
 -- url     : https://prove2.me/theorems/9d6070d3-23a0-5d17-addf-4fe4b871ca88

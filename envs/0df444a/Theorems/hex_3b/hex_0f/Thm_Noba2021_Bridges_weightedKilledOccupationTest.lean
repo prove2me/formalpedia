@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0f.Thm_Noba2021_Bridges_weightedKilledOccupationTest
 -- name    : Noba2021.Bridges.weightedKilledOccupationTest
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:32:54.741155+00:00
 -- url     : https://prove2.me/theorems/3b0fddef-5595-5bfa-b22c-a7b4ab071c94

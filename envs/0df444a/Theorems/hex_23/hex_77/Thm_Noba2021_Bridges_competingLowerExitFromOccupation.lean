@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_77.Thm_Noba2021_Bridges_competingLowerExitFromOccupation
 -- name    : Noba2021.Bridges.competingLowerExitFromOccupation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:58.399783+00:00
 -- url     : https://prove2.me/theorems/23771be9-58ab-544c-89d3-da859e110446

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b3.Thm_GlobalTheory_MiTop_PairingL2_pairForm_alt
 -- name    : GlobalTheory.MiTop.PairingL2.pairForm_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:43:30.108892+00:00
 -- url     : https://prove2.me/theorems/5db37bf0-b658-55f4-b588-a9cc63864c47

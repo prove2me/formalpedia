@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_b2.Thm_Formalism_L2_DIV_two_sumTw_eq_Fo
 -- name    : Formalism.L2.DIV.two_sumTw_eq_Fo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:41:08.298808+00:00
 -- url     : https://prove2.me/theorems/99b2ad84-86c3-5567-9c93-c348d53a26fa

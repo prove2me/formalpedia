@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1e.Thm_GlobalTheory_DblTargetTheta_ruleFac_absE
 -- name    : GlobalTheory.DblTargetTheta.ruleFac_absE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:09:56.97283+00:00
 -- url     : https://prove2.me/theorems/791e0f8e-d968-56be-8552-c06ddd3d5efd

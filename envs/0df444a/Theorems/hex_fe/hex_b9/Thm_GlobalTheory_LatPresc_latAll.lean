@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b9.Thm_GlobalTheory_LatPresc_latAll
 -- name    : GlobalTheory.LatPresc.latAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:20:33.164188+00:00
 -- url     : https://prove2.me/theorems/feb903d4-4162-5e9d-8b11-e1cedc9e98ab

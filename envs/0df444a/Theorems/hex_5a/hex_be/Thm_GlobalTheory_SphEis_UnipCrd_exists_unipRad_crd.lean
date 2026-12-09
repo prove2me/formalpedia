@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_be.Thm_GlobalTheory_SphEis_UnipCrd_exists_unipRad_crd
 -- name    : GlobalTheory.SphEis.UnipCrd.exists_unipRad_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:19:56.391365+00:00
 -- url     : https://prove2.me/theorems/5abecad3-2e2b-51be-9023-833643a796a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_93.Thm_PositivityTheory_Rg_Rsw_L_LThCoef_thS_eq
 -- name    : PositivityTheory.Rg.Rsw.L.LThCoef.thS_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:27:15.343251+00:00
 -- url     : https://prove2.me/theorems/1693f09b-ef49-5488-ac75-c9b392e2c9c8

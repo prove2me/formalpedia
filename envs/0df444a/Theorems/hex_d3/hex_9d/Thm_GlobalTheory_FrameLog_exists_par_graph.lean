@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_9d.Thm_GlobalTheory_FrameLog_exists_par_graph
 -- name    : GlobalTheory.FrameLog.exists_par_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:39:12.804301+00:00
 -- url     : https://prove2.me/theorems/d39d6970-09c5-55d0-a177-446ef23a25b3

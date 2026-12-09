@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_41.Thm_Noba2021_Bridges_bvActualResidualDriftSeries
 -- name    : Noba2021.Bridges.bvActualResidualDriftSeries
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:34:22.510608+00:00
 -- url     : https://prove2.me/theorems/ae417e37-1708-556f-80f9-6aa5e361b87b

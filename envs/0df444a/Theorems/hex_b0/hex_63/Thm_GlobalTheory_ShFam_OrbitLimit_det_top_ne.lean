@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_63.Thm_GlobalTheory_ShFam_OrbitLimit_det_top_ne
 -- name    : GlobalTheory.ShFam.OrbitLimit.det_top_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:21:08.534023+00:00
 -- url     : https://prove2.me/theorems/b0638a27-4497-5412-888e-1257759a312c

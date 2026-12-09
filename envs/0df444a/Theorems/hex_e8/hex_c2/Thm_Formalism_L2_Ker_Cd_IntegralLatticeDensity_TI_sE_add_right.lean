@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c2.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_TI_sE_add_right
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.TI.sE_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:45:18.741612+00:00
 -- url     : https://prove2.me/theorems/e8c2dcdf-2fe2-53c1-9670-90c54a9afc94

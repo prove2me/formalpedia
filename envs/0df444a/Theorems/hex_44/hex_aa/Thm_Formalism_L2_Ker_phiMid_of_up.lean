@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_aa.Thm_Formalism_L2_Ker_phiMid_of_up
 -- name    : Formalism.L2.Ker.phiMid_of_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:05:01.025663+00:00
 -- url     : https://prove2.me/theorems/44aa9934-a609-518c-93b7-bdc2bb7774ff

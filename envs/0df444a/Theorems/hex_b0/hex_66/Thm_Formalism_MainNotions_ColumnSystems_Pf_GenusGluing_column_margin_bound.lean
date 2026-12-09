@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_66.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_column_margin_bound
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.column_margin_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:10:58.777278+00:00
 -- url     : https://prove2.me/theorems/b066e81a-99b4-5359-9733-dc98d3efc82a

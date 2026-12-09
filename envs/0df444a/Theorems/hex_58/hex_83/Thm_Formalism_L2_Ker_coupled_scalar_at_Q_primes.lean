@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_83.Thm_Formalism_L2_Ker_coupled_scalar_at_Q_primes
 -- name    : Formalism.L2.Ker.coupled_scalar_at_Q_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:00:01.062222+00:00
 -- url     : https://prove2.me/theorems/588369d5-fb34-5f19-8b2b-d5061630fde7

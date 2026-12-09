@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_57.Thm_GlobalTheory_TotalFrame_dualMap_epsMul
 -- name    : GlobalTheory.TotalFrame.dualMap_epsMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:35:28.025414+00:00
 -- url     : https://prove2.me/theorems/605739c7-13ae-5294-880c-06c0b6a2ef8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e8.Thm_Formalism_L2_Ker_entB_allIntB
 -- name    : Formalism.L2.Ker.entB_allIntB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:07:05.45768+00:00
 -- url     : https://prove2.me/theorems/1ee8cda2-b113-596a-814a-e4ea3a11a6dc

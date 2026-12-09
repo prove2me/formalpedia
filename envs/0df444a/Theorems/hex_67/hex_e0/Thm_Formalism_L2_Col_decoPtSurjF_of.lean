@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e0.Thm_Formalism_L2_Col_decoPtSurjF_of
 -- name    : Formalism.L2.Col.decoPtSurjF_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:04:25.015135+00:00
 -- url     : https://prove2.me/theorems/67e07af6-46c8-5e3d-b235-d6b651a67526

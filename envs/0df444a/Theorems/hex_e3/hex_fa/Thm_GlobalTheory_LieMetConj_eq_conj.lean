@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_fa.Thm_GlobalTheory_LieMetConj_eq_conj
 -- name    : GlobalTheory.LieMetConj.eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:10:53.341484+00:00
 -- url     : https://prove2.me/theorems/e3faf046-ea76-55c8-8115-df508a1c0387

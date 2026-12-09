@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_2a.Thm_GlobalTheory_AltJet_vsum_2
 -- name    : GlobalTheory.AltJet.vsum_2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:53:07.392048+00:00
 -- url     : https://prove2.me/theorems/052ad650-3ca5-5a14-923d-38bccb3e4366

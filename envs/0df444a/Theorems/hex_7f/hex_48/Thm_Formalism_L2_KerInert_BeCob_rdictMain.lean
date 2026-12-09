@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_48.Thm_Formalism_L2_KerInert_BeCob_rdictMain
 -- name    : Formalism.L2.KerInert.BeCob.rdictMain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:45:23.166713+00:00
 -- url     : https://prove2.me/theorems/7f481afc-209c-59e0-a903-9ca4dbc30e38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_5a.Thm_P2M_Formalism_L2_Ker_LocSys_map__59f6432df98b
 -- name    : P2M_Formalism_L2_Ker_LocSys_map__59f6432df98b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:33:02.019738+00:00
 -- url     : https://prove2.me/theorems/4d5ac286-251e-5828-8a99-8f3fdbd1590e

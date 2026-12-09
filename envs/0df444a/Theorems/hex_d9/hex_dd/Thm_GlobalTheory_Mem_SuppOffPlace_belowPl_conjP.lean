@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_dd.Thm_GlobalTheory_Mem_SuppOffPlace_belowPl_conjP
 -- name    : GlobalTheory.Mem.SuppOffPlace.belowPl_conjP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:25:52.195851+00:00
 -- url     : https://prove2.me/theorems/d9dd1d15-d6d0-5b73-9a17-fbff4171c2bf

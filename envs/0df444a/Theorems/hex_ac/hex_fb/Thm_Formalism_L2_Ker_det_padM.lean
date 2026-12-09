@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fb.Thm_Formalism_L2_Ker_det_padM
 -- name    : Formalism.L2.Ker.det_padM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:03:27.007469+00:00
 -- url     : https://prove2.me/theorems/acfb1077-8a60-5b09-8634-76bcc2939b2f

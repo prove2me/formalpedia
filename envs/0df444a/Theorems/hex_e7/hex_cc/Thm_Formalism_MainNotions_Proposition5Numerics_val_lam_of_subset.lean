@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_cc.Thm_Formalism_MainNotions_Proposition5Numerics_val_lam_of_subset
 -- name    : Formalism.MainNotions.Proposition5Numerics.val_lam_of_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:47:59.354838+00:00
 -- url     : https://prove2.me/theorems/e7cc1825-0c8c-5ff5-bdfc-058ea8b915bf

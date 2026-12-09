@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2d.Thm_GlobalTheory_ShFam_BdArc_exists_eq_mul_pow_of_tendsto_zero
 -- name    : GlobalTheory.ShFam.BdArc.exists_eq_mul_pow_of_tendsto_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:45:30.091169+00:00
 -- url     : https://prove2.me/theorems/6d2d7018-f3b8-5b16-8fa7-74a66c20ea73

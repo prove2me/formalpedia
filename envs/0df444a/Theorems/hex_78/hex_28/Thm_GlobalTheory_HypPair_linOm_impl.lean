@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_28.Thm_GlobalTheory_HypPair_linOm_impl
 -- name    : GlobalTheory.HypPair.linOm_impl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:11:58.177585+00:00
 -- url     : https://prove2.me/theorems/782805b1-2140-5ef9-8508-14d1f44b6518

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ca.Thm_GlobalTheory_CompanionTheory_SigL_mat_shear_apply
 -- name    : GlobalTheory.CompanionTheory.SigL.mat_shear_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:18:20.871155+00:00
 -- url     : https://prove2.me/theorems/95cae7ee-34c9-57ba-a2fb-c4a03b55c793

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_0e.Thm_Formalism_L2_DIV_Arith4S_bigX_of
 -- name    : Formalism.L2.DIV.Arith4S.bigX_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:08:03.548673+00:00
 -- url     : https://prove2.me/theorems/af0e1520-cbcb-56bb-a83f-1d18abb813a1

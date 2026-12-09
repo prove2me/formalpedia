@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5c.Thm_PauliWeylQuantumRicci_ancilla_1q_pencil_det
 -- name    : PauliWeylQuantumRicci.ancilla_1q_pencil_det
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:33:59.228703+00:00
 -- url     : https://prove2.me/theorems/795c79b5-71df-5909-879a-67cd33114139

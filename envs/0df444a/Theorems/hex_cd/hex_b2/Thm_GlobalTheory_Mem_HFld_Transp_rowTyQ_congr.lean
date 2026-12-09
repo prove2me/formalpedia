@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b2.Thm_GlobalTheory_Mem_HFld_Transp_rowTyQ_congr
 -- name    : GlobalTheory.Mem.HFld.Transp.rowTyQ_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:26:46.770347+00:00
 -- url     : https://prove2.me/theorems/cdb249dc-46c2-58ef-9c9a-61f4c567d7fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1d.Thm_Formalism_L2_Ker_LLz_mul
 -- name    : Formalism.L2.Ker.LLz.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:41:45.968223+00:00
 -- url     : https://prove2.me/theorems/291dffbf-c55a-55dc-8101-d448f2909e8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1b.Thm_Formalism_L2_GlobalTheoryTheory_ConcN_irreducible_of_count
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcN.irreducible_of_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:00:21.771125+00:00
 -- url     : https://prove2.me/theorems/401b5222-2379-54ed-bfef-0a244f8b4cc8

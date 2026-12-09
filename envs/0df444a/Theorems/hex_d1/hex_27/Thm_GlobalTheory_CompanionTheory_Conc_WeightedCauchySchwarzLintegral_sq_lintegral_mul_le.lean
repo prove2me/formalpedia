@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_27.Thm_GlobalTheory_CompanionTheory_Conc_WeightedCauchySchwarzLintegral_sq_lintegral_mul_le
 -- name    : GlobalTheory.CompanionTheory.Conc.WeightedCauchySchwarzLintegral.sq_lintegral_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:06:02.580848+00:00
 -- url     : https://prove2.me/theorems/d1271d6a-d024-57d0-b03f-f5507ed33675

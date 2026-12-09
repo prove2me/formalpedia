@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_dc.Thm_GlobalTheory_JetIntegral_valR_pull_g
 -- name    : GlobalTheory.JetIntegral.valR_pull_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:15:27.106121+00:00
 -- url     : https://prove2.me/theorems/89dceafc-1e3f-540f-87e5-ad8c461ec9d1

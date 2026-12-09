@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_fa.Thm_GlobalTheory_FlagRealUnip_conj_gram
 -- name    : GlobalTheory.FlagRealUnip.conj_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:09:02.401715+00:00
 -- url     : https://prove2.me/theorems/21fa59a6-fe7d-57d0-a926-49d6924a74bd

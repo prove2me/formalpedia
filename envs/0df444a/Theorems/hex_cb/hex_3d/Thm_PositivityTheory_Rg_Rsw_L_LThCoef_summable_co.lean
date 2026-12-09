@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_3d.Thm_PositivityTheory_Rg_Rsw_L_LThCoef_summable_co
 -- name    : PositivityTheory.Rg.Rsw.L.LThCoef.summable_co
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:51:28.010878+00:00
 -- url     : https://prove2.me/theorems/cb3da226-f4fa-599a-baa7-3a89e37998ad

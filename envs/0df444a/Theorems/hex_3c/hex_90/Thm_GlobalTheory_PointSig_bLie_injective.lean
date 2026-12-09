@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_90.Thm_GlobalTheory_PointSig_bLie_injective
 -- name    : GlobalTheory.PointSig.bLie_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:49:51.727003+00:00
 -- url     : https://prove2.me/theorems/3c90676f-6c55-5f0c-99c2-e58b1b1c136a

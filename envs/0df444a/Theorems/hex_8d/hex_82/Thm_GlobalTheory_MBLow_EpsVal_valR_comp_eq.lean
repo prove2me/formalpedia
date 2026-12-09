@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_82.Thm_GlobalTheory_MBLow_EpsVal_valR_comp_eq
 -- name    : GlobalTheory.MBLow.EpsVal.valR_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:10:59.200688+00:00
 -- url     : https://prove2.me/theorems/8d8257c9-fcc3-5602-bea5-7bf6e98cb4fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_11.Thm_P2M_GlobalTheory_MassLink_sqrt_d_pos__936c84dd511a
 -- name    : P2M_GlobalTheory_MassLink_sqrt_d_pos__936c84dd511a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:36:13.876905+00:00
 -- url     : https://prove2.me/theorems/7a1109d9-e956-5e1e-b123-a4a376ac959b

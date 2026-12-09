@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_10.Thm_GlobalTheory_FinPl_BoxDatum_isLattice_span
 -- name    : GlobalTheory.FinPl.BoxDatum.isLattice_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:11:33.991215+00:00
 -- url     : https://prove2.me/theorems/08106b6d-2c97-5515-8dc5-a56fe5738597

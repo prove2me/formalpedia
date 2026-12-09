@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1c.Thm_GlobalTheory_AltJet_thI_down
 -- name    : GlobalTheory.AltJet.thI_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:49:57.987064+00:00
 -- url     : https://prove2.me/theorems/231cd273-6241-5405-8f3c-fbc28dd31ff1

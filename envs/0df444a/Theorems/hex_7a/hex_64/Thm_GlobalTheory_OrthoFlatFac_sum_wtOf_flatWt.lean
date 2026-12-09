@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_64.Thm_GlobalTheory_OrthoFlatFac_sum_wtOf_flatWt
 -- name    : GlobalTheory.OrthoFlatFac.sum_wtOf_flatWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:31:16.971701+00:00
 -- url     : https://prove2.me/theorems/7a64a091-c8c0-5b12-93df-8d2309d4c833

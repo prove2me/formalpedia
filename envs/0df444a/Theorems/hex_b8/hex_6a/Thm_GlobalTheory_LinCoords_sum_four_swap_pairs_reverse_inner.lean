@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_6a.Thm_GlobalTheory_LinCoords_sum_four_swap_pairs_reverse_inner
 -- name    : GlobalTheory.LinCoords.sum_four_swap_pairs_reverse_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:14:22.105523+00:00
 -- url     : https://prove2.me/theorems/b86ae516-4e02-5e47-a5bc-937d02117aad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_44.Thm_Formalism_L2_Ker_levQ_lam_eq
 -- name    : Formalism.L2.Ker.levQ_lam_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:04:44.330026+00:00
 -- url     : https://prove2.me/theorems/78445a66-beb4-5931-bbe6-ce77ec9bb7b0

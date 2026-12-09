@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_0b.Thm_GlobalTheory_ModelPresentation_nonempty_ofMod_toMod_iso
 -- name    : GlobalTheory.ModelPresentation.nonempty_ofMod_toMod_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:48:20.188167+00:00
 -- url     : https://prove2.me/theorems/8d0bf62e-7694-5db2-a847-db7c7e22ae68

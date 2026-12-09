@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b3.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_epow_eq_pow__29104130be7a
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_epow_eq_pow__29104130be7a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:35:28.24117+00:00
 -- url     : https://prove2.me/theorems/55b3dd79-29f3-5ed1-9ce6-c81ec336aee5

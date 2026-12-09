@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_2f.Thm_GlobalTheory_LieMetConj_cjForm_apply
 -- name    : GlobalTheory.LieMetConj.cjForm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:51:47.546714+00:00
 -- url     : https://prove2.me/theorems/a52fe9ac-bef6-5d9f-b5ca-8571ab2d4217

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b4.Thm_GlobalTheory_OrthFrames_gram_eq_transpose
 -- name    : GlobalTheory.OrthFrames.gram_eq_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:29:32.430928+00:00
 -- url     : https://prove2.me/theorems/c5b404f1-c706-55e4-905e-012cf3037ab5

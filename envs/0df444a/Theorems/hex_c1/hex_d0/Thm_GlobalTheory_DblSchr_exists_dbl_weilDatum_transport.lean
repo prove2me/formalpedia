@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d0.Thm_GlobalTheory_DblSchr_exists_dbl_weilDatum_transport
 -- name    : GlobalTheory.DblSchr.exists_dbl_weilDatum_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:00:54.762585+00:00
 -- url     : https://prove2.me/theorems/c1d07994-d71d-53dc-aca0-19b4b022551c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ab.Thm_GlobalTheory_RealDict_FockMap_eq_sum_lineAt
 -- name    : GlobalTheory.RealDict.FockMap.eq_sum_lineAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:51:31.052725+00:00
 -- url     : https://prove2.me/theorems/d4ab63db-6238-55a1-967f-900c78774562

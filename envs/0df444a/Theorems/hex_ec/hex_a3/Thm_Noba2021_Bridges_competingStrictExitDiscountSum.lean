@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_a3.Thm_Noba2021_Bridges_competingStrictExitDiscountSum
 -- name    : Noba2021.Bridges.competingStrictExitDiscountSum
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:34:19.881463+00:00
 -- url     : https://prove2.me/theorems/eca339ba-3f8e-5e2a-818f-14907a81e415

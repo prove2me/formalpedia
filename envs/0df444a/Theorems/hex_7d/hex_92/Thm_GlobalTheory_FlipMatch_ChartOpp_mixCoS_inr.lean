@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_92.Thm_GlobalTheory_FlipMatch_ChartOpp_mixCoS_inr
 -- name    : GlobalTheory.FlipMatch.ChartOpp.mixCoS_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:44:02.173827+00:00
 -- url     : https://prove2.me/theorems/7d92302d-f061-5f19-9447-325ba2ca9ad0

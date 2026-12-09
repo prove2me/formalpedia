@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e8.Thm_P2M_GlobalTheory_UnifTan_valR_eq_valAt__e34a10af8369
 -- name    : P2M_GlobalTheory_UnifTan_valR_eq_valAt__e34a10af8369
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:08:03.236715+00:00
 -- url     : https://prove2.me/theorems/01e835b4-0449-50f7-8c07-815f1d223358

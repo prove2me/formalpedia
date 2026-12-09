@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_50.Thm_GlobalTheory_Mem_R3_LiftBrg_SplitLoc_bc_castGL
 -- name    : GlobalTheory.Mem.R3.LiftBrg.SplitLoc.bc_castGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:51:07.690895+00:00
 -- url     : https://prove2.me/theorems/6750d518-2a05-5da5-906d-b90d4b86e9cc

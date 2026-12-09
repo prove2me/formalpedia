@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e7.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_ChartUnif_ptMap_injective
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.ChartUnif.ptMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:06:12.460127+00:00
 -- url     : https://prove2.me/theorems/60e7011c-4631-5d8e-ba84-3a485672b646

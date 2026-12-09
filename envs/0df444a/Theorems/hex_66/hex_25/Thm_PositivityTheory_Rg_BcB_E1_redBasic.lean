@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_25.Thm_PositivityTheory_Rg_BcB_E1_redBasic
 -- name    : PositivityTheory.Rg.BcB.E1.redBasic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:44:33.262807+00:00
 -- url     : https://prove2.me/theorems/662598ed-c257-53e4-aa73-3d9e27ef3005

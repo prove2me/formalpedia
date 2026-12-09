@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9e.Thm_GlobalTheory_ConstDeform_constDeformation_act_eq
 -- name    : GlobalTheory.ConstDeform.constDeformation_act_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:08:39.457896+00:00
 -- url     : https://prove2.me/theorems/109efa56-b3cd-5f0e-8c84-e2e50d758eb4

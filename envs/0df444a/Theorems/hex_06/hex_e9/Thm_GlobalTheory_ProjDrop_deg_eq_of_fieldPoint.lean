@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e9.Thm_GlobalTheory_ProjDrop_deg_eq_of_fieldPoint
 -- name    : GlobalTheory.ProjDrop.deg_eq_of_fieldPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:45:01.949378+00:00
 -- url     : https://prove2.me/theorems/06e970d0-d7dd-53be-81e4-0f06c77d93a5

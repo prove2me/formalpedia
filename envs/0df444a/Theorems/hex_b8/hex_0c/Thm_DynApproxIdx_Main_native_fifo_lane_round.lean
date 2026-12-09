@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0c.Thm_DynApproxIdx_Main_native_fifo_lane_round
 -- name    : DynApproxIdx.Main.native_fifo_lane_round
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T19:35:43.804391+00:00
 -- url     : https://prove2.me/theorems/b80c6eb3-7f4d-59e7-87d4-52acc63de1ea

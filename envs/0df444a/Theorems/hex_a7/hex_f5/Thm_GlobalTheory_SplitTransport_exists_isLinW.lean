@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f5.Thm_GlobalTheory_SplitTransport_exists_isLinW
 -- name    : GlobalTheory.SplitTransport.exists_isLinW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:52:44.93367+00:00
 -- url     : https://prove2.me/theorems/a7f544be-f6b1-5dd0-a399-81bf3a142c02

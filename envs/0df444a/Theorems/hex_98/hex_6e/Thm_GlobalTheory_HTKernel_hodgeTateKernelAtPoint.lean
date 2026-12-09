@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_6e.Thm_GlobalTheory_HTKernel_hodgeTateKernelAtPoint
 -- name    : GlobalTheory.HTKernel.hodgeTateKernelAtPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:49:30.962268+00:00
 -- url     : https://prove2.me/theorems/986e1a13-4694-55d6-bb5d-c4f04b981d4f

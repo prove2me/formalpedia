@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_57.Thm_GlobalTheory_T_meromorphic_germ_vanishes_of_periodic_exp_modulus
 -- name    : GlobalTheory.T.meromorphic_germ_vanishes_of_periodic_exp_modulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:10:34.999388+00:00
 -- url     : https://prove2.me/theorems/bb57fb33-6e0d-5243-b6de-410712b6e3a0

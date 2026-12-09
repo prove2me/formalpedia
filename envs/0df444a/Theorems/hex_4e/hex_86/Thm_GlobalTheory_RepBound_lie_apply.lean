@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_86.Thm_GlobalTheory_RepBound_lie_apply
 -- name    : GlobalTheory.RepBound.lie_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:49:22.34623+00:00
 -- url     : https://prove2.me/theorems/4e86b640-94d6-55db-9095-89213b66c195

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_70.Thm_GlobalTheory_GalOne_VecConj_vec_conj_ofFive
 -- name    : GlobalTheory.GalOne.VecConj.vec_conj_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:10:00.867478+00:00
 -- url     : https://prove2.me/theorems/f27049c3-065b-5110-ac95-a35610f66be2

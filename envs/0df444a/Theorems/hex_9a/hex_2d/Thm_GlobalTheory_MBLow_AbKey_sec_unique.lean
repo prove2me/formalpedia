@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_2d.Thm_GlobalTheory_MBLow_AbKey_sec_unique
 -- name    : GlobalTheory.MBLow.AbKey.sec_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:16:04.922177+00:00
 -- url     : https://prove2.me/theorems/9a2d63af-c825-559c-a10a-25f35e10f51d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c0.Thm_GlobalTheory_LinCoords_at_mat_iff
 -- name    : GlobalTheory.LinCoords.at_mat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:52:24.117805+00:00
 -- url     : https://prove2.me/theorems/0bc033eb-587f-5c0a-8ef1-6d64c15861ae

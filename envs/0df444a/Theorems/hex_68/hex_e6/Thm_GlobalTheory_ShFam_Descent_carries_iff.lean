@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e6.Thm_GlobalTheory_ShFam_Descent_carries_iff
 -- name    : GlobalTheory.ShFam.Descent.carries_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:50:05.532456+00:00
 -- url     : https://prove2.me/theorems/68e6be0a-0bc3-53e1-9313-0e0797b729a7

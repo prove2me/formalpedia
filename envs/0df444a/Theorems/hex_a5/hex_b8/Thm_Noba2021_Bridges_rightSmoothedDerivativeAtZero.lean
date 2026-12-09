@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b8.Thm_Noba2021_Bridges_rightSmoothedDerivativeAtZero
 -- name    : Noba2021.Bridges.rightSmoothedDerivativeAtZero
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:30.444724+00:00
 -- url     : https://prove2.me/theorems/a5b85435-60bb-5161-8b4b-2facc3fade2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_1a.Thm_Formalism_L2_Ker_offCoupling_top_invariance
 -- name    : Formalism.L2.Ker.offCoupling_top_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:06:30.334356+00:00
 -- url     : https://prove2.me/theorems/6b1a452d-0f98-5480-a2b3-76d949561d3b

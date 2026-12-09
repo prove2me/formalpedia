@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_45.Thm_GlobalTheory_T_negW_local_functions_theta_pure_tensor
 -- name    : GlobalTheory.T.negW_local_functions_theta_pure_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:16:17.829997+00:00
 -- url     : https://prove2.me/theorems/3045977f-74ad-5910-8338-a4f64b119e2b

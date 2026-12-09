@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c1.Thm_GlobalTheory_GradedPieces_dual_comp
 -- name    : GlobalTheory.GradedPieces.dual_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:48:34.972476+00:00
 -- url     : https://prove2.me/theorems/dec1c1d2-24e7-5610-9dbf-995cade12de2

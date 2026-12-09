@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_6a.Thm_GlobalTheory_T_thetaLift_periods_isTameThetaFunctional
 -- name    : GlobalTheory.T.thetaLift_periods_isTameThetaFunctional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:41:36.967385+00:00
 -- url     : https://prove2.me/theorems/3e6a9663-e6b1-5cd8-b1a3-ff77bff59d3e

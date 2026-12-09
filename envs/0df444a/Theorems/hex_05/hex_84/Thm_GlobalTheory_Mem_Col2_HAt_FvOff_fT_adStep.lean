@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_84.Thm_GlobalTheory_Mem_Col2_HAt_FvOff_fT_adStep
 -- name    : GlobalTheory.Mem.Col2.HAt.FvOff.fT_adStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:42:06.686994+00:00
 -- url     : https://prove2.me/theorems/05842e37-d0e0-5e13-ab77-7a5e55c23174

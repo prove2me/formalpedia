@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_84.Thm_GlobalTheory_MBLow_TrSec_snd_inv
 -- name    : GlobalTheory.MBLow.TrSec.snd_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:27:29.730356+00:00
 -- url     : https://prove2.me/theorems/53849a03-2133-5e2d-8fe0-35a8b368037a

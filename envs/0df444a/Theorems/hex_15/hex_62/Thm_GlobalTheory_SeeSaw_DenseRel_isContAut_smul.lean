@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_62.Thm_GlobalTheory_SeeSaw_DenseRel_isContAut_smul
 -- name    : GlobalTheory.SeeSaw.DenseRel.isContAut_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:27:52.808619+00:00
 -- url     : https://prove2.me/theorems/15628429-95c5-582a-8f2a-f870c6fef44f

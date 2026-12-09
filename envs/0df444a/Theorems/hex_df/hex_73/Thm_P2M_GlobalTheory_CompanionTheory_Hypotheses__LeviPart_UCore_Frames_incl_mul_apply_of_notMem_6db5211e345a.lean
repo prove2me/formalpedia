@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_73.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_incl_mul_apply_of_notMem_6db5211e345a
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_incl_mul_apply_of_notMem_6db5211e345a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:32:33.491053+00:00
 -- url     : https://prove2.me/theorems/df73c0bf-69c5-5f0e-95b2-5f44bb2c611a

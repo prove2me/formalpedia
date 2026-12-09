@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e6.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SD_alg_step
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SD.alg_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:19:50.077599+00:00
 -- url     : https://prove2.me/theorems/7fe6e898-4fd8-5e15-b00a-1b70358a01d4

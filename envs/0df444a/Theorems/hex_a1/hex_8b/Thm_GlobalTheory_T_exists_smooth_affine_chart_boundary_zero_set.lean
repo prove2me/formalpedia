@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8b.Thm_GlobalTheory_T_exists_smooth_affine_chart_boundary_zero_set
 -- name    : GlobalTheory.T.exists_smooth_affine_chart_boundary_zero_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:59:59.585244+00:00
 -- url     : https://prove2.me/theorems/a18bd57c-024c-5801-a40e-3920a0e2eb8b

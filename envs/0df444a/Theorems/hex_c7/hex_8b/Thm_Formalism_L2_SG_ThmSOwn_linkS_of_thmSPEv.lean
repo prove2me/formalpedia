@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_8b.Thm_Formalism_L2_SG_ThmSOwn_linkS_of_thmSPEv
 -- name    : Formalism.L2.SG.ThmSOwn.linkS_of_thmSPEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:45:28.66849+00:00
 -- url     : https://prove2.me/theorems/c78b4b2c-590e-5a7e-8dbe-edd70bf63f26

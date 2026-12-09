@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b5.Thm_GlobalTheory_HCF_Equi_absDetA_mul
 -- name    : GlobalTheory.HCF.Equi.absDetA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:42:17.188836+00:00
 -- url     : https://prove2.me/theorems/70b55701-23b2-5918-935d-66f88c124a37

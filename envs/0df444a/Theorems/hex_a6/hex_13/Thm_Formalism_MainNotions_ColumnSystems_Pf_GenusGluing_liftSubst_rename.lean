@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_13.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_liftSubst_rename
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.liftSubst_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:42:39.924341+00:00
 -- url     : https://prove2.me/theorems/a61343d1-83a8-548d-9ecf-50e1eb8efbca

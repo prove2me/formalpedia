@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_87.Thm_GlobalTheory_MBLow_TranslBound_gs_const
 -- name    : GlobalTheory.MBLow.TranslBound.gs_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:55:39.104321+00:00
 -- url     : https://prove2.me/theorems/1287a8ee-d4db-5b86-a22a-79af47106254

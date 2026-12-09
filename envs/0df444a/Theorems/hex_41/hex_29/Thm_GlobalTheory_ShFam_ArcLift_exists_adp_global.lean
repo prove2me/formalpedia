@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_29.Thm_GlobalTheory_ShFam_ArcLift_exists_adp_global
 -- name    : GlobalTheory.ShFam.ArcLift.exists_adp_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:15:08.140178+00:00
 -- url     : https://prove2.me/theorems/412900ed-6c1c-5795-8e9e-9390a07d3806

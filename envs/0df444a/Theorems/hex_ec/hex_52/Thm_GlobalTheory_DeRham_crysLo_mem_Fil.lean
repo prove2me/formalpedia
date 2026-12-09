@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_52.Thm_GlobalTheory_DeRham_crysLo_mem_Fil
 -- name    : GlobalTheory.DeRham.crysLo_mem_Fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:44:23.429435+00:00
 -- url     : https://prove2.me/theorems/ec52cb44-2aee-5179-8ff2-24f2646a5b08

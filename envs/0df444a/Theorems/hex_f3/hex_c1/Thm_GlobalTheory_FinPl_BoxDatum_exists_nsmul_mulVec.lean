@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c1.Thm_GlobalTheory_FinPl_BoxDatum_exists_nsmul_mulVec
 -- name    : GlobalTheory.FinPl.BoxDatum.exists_nsmul_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:10:16.577791+00:00
 -- url     : https://prove2.me/theorems/f3c1a9d7-dcf1-56af-8b61-1630983f81ca

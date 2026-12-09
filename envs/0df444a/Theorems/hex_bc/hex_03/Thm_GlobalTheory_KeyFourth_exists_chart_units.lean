@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_03.Thm_GlobalTheory_KeyFourth_exists_chart_units
 -- name    : GlobalTheory.KeyFourth.exists_chart_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:53:02.857589+00:00
 -- url     : https://prove2.me/theorems/bc03a822-9d6b-5704-b467-1e316dab4e05

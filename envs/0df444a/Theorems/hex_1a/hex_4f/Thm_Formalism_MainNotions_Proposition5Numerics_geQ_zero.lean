@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_4f.Thm_Formalism_MainNotions_Proposition5Numerics_geQ_zero
 -- name    : Formalism.MainNotions.Proposition5Numerics.geQ_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:42:24.694724+00:00
 -- url     : https://prove2.me/theorems/1a4ff911-579e-5318-8a32-738f10903a0a

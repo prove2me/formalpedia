@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_78.Thm_GlobalTheory_DiagThetaRule_mt_epsD
 -- name    : GlobalTheory.DiagThetaRule.mt_epsD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:49:11.638262+00:00
 -- url     : https://prove2.me/theorems/b0785b5e-fe69-533b-b246-5d6649257505

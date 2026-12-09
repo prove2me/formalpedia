@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4e.Thm_GlobalTheory_ProjDrop_residueDegree_eq_zero
 -- name    : GlobalTheory.ProjDrop.residueDegree_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:09:24.028039+00:00
 -- url     : https://prove2.me/theorems/ae4ee118-177c-5423-8bb2-1dba4253a41c

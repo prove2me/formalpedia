@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_58.Thm_GlobalTheory_ShFam_EigFrame_exists_baseChange
 -- name    : GlobalTheory.ShFam.EigFrame.exists_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:14:52.896812+00:00
 -- url     : https://prove2.me/theorems/6e581ddb-9e1c-5077-9d65-e7458cbe6e26

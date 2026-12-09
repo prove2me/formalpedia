@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_6e.Thm_GlobalTheory_SplitVacAlg_split_algComb
 -- name    : GlobalTheory.SplitVacAlg.split_algComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:48:47.416492+00:00
 -- url     : https://prove2.me/theorems/f96e2a5d-4392-5ddc-add6-47fa2c604949

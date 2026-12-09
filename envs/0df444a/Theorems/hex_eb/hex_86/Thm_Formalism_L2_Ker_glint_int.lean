@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_86.Thm_Formalism_L2_Ker_glint_int
 -- name    : Formalism.L2.Ker.glint_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:43:15.674129+00:00
 -- url     : https://prove2.me/theorems/eb861914-b7d4-54ba-b6d9-fd0ba73b56b4

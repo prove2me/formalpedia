@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_31.Thm_GlobalTheory_ShFam_Descent_x_eq_of_over
 -- name    : GlobalTheory.ShFam.Descent.x_eq_of_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:49:43.964843+00:00
 -- url     : https://prove2.me/theorems/3d315381-5eff-5627-99da-f360e0677025

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_20.Thm_GlobalTheory_SplitLinAt_unram_inv
 -- name    : GlobalTheory.SplitLinAt.unram_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:09:34.361909+00:00
 -- url     : https://prove2.me/theorems/af20879a-b2d5-5d2b-b080-66fbb22623a9

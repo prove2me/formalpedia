@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a2.Thm_Formalism_MainNotions_Ext_Lw_atInf_mul
 -- name    : Formalism.MainNotions.Ext.Lw.atInf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:10:27.658566+00:00
 -- url     : https://prove2.me/theorems/38a2476a-378a-58fd-ac6d-c0aa8e3a56e6

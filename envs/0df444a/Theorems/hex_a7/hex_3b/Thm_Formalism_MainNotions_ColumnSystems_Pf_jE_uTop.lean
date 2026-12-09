@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3b.Thm_Formalism_MainNotions_ColumnSystems_Pf_jE_uTop
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.jE_uTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:13:33.740426+00:00
 -- url     : https://prove2.me/theorems/a73b5805-8856-5de1-b329-5bd32c75681a

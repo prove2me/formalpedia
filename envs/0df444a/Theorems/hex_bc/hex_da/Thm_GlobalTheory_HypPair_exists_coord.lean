@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_da.Thm_GlobalTheory_HypPair_exists_coord
 -- name    : GlobalTheory.HypPair.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:07:02.881874+00:00
 -- url     : https://prove2.me/theorems/bcda1a06-40b9-5dcf-845b-b96da677747e

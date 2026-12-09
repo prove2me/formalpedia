@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_49.Thm_GlobalTheory_LieBasis_card_frameIdx
 -- name    : GlobalTheory.LieBasis.card_frameIdx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:13:19.210585+00:00
 -- url     : https://prove2.me/theorems/51490670-d10b-55aa-923f-5f205a0ac1ec

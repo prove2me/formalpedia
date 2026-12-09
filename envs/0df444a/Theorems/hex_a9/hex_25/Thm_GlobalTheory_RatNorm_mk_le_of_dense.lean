@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_25.Thm_GlobalTheory_RatNorm_mk_le_of_dense
 -- name    : GlobalTheory.RatNorm.mk_le_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:30:47.789532+00:00
 -- url     : https://prove2.me/theorems/a9253053-f458-55e8-8996-38a265a214d1

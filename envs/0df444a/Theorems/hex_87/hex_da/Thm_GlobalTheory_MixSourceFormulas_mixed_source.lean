@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_da.Thm_GlobalTheory_MixSourceFormulas_mixed_source
 -- name    : GlobalTheory.MixSourceFormulas.mixed_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:14:11.037986+00:00
 -- url     : https://prove2.me/theorems/87dab32f-f43a-58f7-af33-c4f3d02d871a

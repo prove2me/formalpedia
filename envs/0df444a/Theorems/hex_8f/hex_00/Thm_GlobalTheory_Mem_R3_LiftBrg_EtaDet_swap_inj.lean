@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_00.Thm_GlobalTheory_Mem_R3_LiftBrg_EtaDet_swap_inj
 -- name    : GlobalTheory.Mem.R3.LiftBrg.EtaDet.swap_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:31:10.34429+00:00
 -- url     : https://prove2.me/theorems/8f004752-0bf5-5949-823d-4897a513ef9d

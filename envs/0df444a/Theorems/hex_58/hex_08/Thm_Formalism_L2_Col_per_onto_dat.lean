@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_08.Thm_Formalism_L2_Col_per_onto_dat
 -- name    : Formalism.L2.Col.per_onto_dat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:42:55.067379+00:00
 -- url     : https://prove2.me/theorems/5808c3df-5287-54ab-94b1-c60310968b0a

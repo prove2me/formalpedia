@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_35.Thm_PauliWeylQuantumRicci_symplectic_q_schemes_cmlsi_lb
 -- name    : PauliWeylQuantumRicci.symplectic_q_schemes_cmlsi_lb
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:35:51.376634+00:00
 -- url     : https://prove2.me/theorems/433520a7-d746-5036-b12e-fea79bd71609

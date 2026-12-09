@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_0a.Thm_GlobalTheory_T_doubled_lagrangian_unitary
 -- name    : GlobalTheory.T.doubled_lagrangian_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:10:00.62338+00:00
 -- url     : https://prove2.me/theorems/520a3310-1843-5dad-b992-31fd02021347

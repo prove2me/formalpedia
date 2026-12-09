@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_7f.Thm_GlobalTheory_LieBasisRing_lifts_basis_mod_fil
 -- name    : GlobalTheory.LieBasisRing.lifts_basis_mod_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:10:39.982506+00:00
 -- url     : https://prove2.me/theorems/dd7faa6b-3894-5018-b9b7-c8ea2bddcc8f

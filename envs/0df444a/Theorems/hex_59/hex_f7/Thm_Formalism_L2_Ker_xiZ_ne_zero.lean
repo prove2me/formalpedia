@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f7.Thm_Formalism_L2_Ker_xiZ_ne_zero
 -- name    : Formalism.L2.Ker.xiZ_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:07:18.644296+00:00
 -- url     : https://prove2.me/theorems/59f71d90-893b-5dc4-ba32-10245a126a77

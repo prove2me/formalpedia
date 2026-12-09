@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_09.Thm_Formalism_L2_SG_Pf_rowMainEquation_of_family
 -- name    : Formalism.L2.SG.Pf.rowMainEquation_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:28:55.336198+00:00
 -- url     : https://prove2.me/theorems/b009590b-e979-5c8b-819e-d55a2db13c5e

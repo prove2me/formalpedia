@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b6.Thm_Formalism_MainNotions_ColumnSystems_Pf_dEps_chW_eq_sum
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.dEps_chW_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:00:31.794775+00:00
 -- url     : https://prove2.me/theorems/6ab69e59-7861-58c5-bf94-fc9e51f11fcb

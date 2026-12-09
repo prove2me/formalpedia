@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_30.Thm_GlobalTheory_KeyFourth_exists_eq_smul_pow
 -- name    : GlobalTheory.KeyFourth.exists_eq_smul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:51:45.629069+00:00
 -- url     : https://prove2.me/theorems/b83059d9-def0-5727-8b1c-eead143b4b80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d4.Thm_GlobalTheory_MBLow_Cl_SymFrame_const_of_periodic
 -- name    : GlobalTheory.MBLow.Cl.SymFrame.const_of_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:15:11.222823+00:00
 -- url     : https://prove2.me/theorems/9fd4646f-91ec-5c3c-ae1c-ab131bd5018c

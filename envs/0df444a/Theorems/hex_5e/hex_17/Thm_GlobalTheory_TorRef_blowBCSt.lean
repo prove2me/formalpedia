@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_17.Thm_GlobalTheory_TorRef_blowBCSt
 -- name    : GlobalTheory.TorRef.blowBCSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:17:08.598294+00:00
 -- url     : https://prove2.me/theorems/5e171443-d671-54c3-b159-08c18be85421

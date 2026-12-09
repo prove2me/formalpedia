@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e8.Thm_Formalism_MainNotions_ColumnSystems_Pf_wN_vecS
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.wN_vecS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:46:45.916634+00:00
 -- url     : https://prove2.me/theorems/04e80b94-1c15-5e2f-af9a-9f520b38a420

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_fc.Thm_Formalism_L2_DIV_twentyEight_le_constant
 -- name    : Formalism.L2.DIV.twentyEight_le_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:05:35.520614+00:00
 -- url     : https://prove2.me/theorems/9dfc1497-f838-519c-8e91-67cd8e5b480b

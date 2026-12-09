@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ec.Thm_Formalism_MainNotions_ColumnSystems_Pf_normal_weight_covector_zero
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.normal_weight_covector_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:46:09.463493+00:00
 -- url     : https://prove2.me/theorems/32ecd183-5539-5b6d-b74c-8357f37e6851

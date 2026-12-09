@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a3.Thm_GlobalTheory_GalLift_conjChars_five
 -- name    : GlobalTheory.GalLift.conjChars_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:14:49.239995+00:00
 -- url     : https://prove2.me/theorems/63a396b7-9781-56b6-9ef2-b0988eedbe8c

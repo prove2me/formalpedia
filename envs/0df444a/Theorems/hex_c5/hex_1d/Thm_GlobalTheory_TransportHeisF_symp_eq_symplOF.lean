@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_1d.Thm_GlobalTheory_TransportHeisF_symp_eq_symplOF
 -- name    : GlobalTheory.TransportHeisF.symp_eq_symplOF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:58:30.8138+00:00
 -- url     : https://prove2.me/theorems/c51dc5db-56ba-534a-b2e6-a298c94b044b

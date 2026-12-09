@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_96.Thm_GlobalTheory_ShFam_DatOf_exists_datum
 -- name    : GlobalTheory.ShFam.DatOf.exists_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:12:51.067407+00:00
 -- url     : https://prove2.me/theorems/0e96d405-87c0-54f9-b344-17607e7cdc16

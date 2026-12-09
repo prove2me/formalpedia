@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_87.Thm_GlobalTheory_ShFam_Descent_isEqn_LEx
 -- name    : GlobalTheory.ShFam.Descent.isEqn_LEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:56:36.90954+00:00
 -- url     : https://prove2.me/theorems/7587f476-e94d-55ab-a586-62b47dc387fd

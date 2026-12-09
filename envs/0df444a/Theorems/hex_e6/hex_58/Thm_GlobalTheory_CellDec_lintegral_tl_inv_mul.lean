@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_58.Thm_GlobalTheory_CellDec_lintegral_tl_inv_mul
 -- name    : GlobalTheory.CellDec.lintegral_tl_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:27:24.721349+00:00
 -- url     : https://prove2.me/theorems/e6585cbc-9ea0-5b0c-8c26-c766ba2624ad

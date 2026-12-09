@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_0f.Thm_GlobalTheory_T_seeSaw_flatMap_contraction_support_at_level_place
 -- name    : GlobalTheory.T.seeSaw_flatMap_contraction_support_at_level_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:09:26.12792+00:00
 -- url     : https://prove2.me/theorems/190fe40a-ed60-5b79-9626-69732ec53013

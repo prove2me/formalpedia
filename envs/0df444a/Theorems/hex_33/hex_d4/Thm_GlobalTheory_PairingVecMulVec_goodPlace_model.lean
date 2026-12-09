@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d4.Thm_GlobalTheory_PairingVecMulVec_goodPlace_model
 -- name    : GlobalTheory.PairingVecMulVec.goodPlace_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:43:40.241874+00:00
 -- url     : https://prove2.me/theorems/33d4c435-b8b2-59cd-a1a9-da2b65acd1e1

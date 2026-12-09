@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_5d.Thm_GlobalTheory_AutGrowth_SmoothFinite_left_mem
 -- name    : GlobalTheory.AutGrowth.SmoothFinite.left_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:05:17.203589+00:00
 -- url     : https://prove2.me/theorems/505d2886-3657-581e-a155-d3a427a5c38d

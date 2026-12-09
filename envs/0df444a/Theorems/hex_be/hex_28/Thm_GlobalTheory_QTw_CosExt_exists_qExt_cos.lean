@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_28.Thm_GlobalTheory_QTw_CosExt_exists_qExt_cos
 -- name    : GlobalTheory.QTw.CosExt.exists_qExt_cos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:30:37.510118+00:00
 -- url     : https://prove2.me/theorems/be289533-a552-55c1-acd6-8d6c15778967

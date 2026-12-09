@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_81.Thm_P2M_GlobalTheory_MBLow_Cl_ptSecT_snd__1cb4524cfe44
 -- name    : P2M_GlobalTheory_MBLow_Cl_ptSecT_snd__1cb4524cfe44
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:11:02.843883+00:00
 -- url     : https://prove2.me/theorems/cf811650-4126-57c4-8340-b988958f2ab1

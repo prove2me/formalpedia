@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_20.Thm_GlobalTheory_IntEigTransport_transport
 -- name    : GlobalTheory.IntEigTransport.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:13:53.310606+00:00
 -- url     : https://prove2.me/theorems/69200ed3-47f1-5412-8a3e-a25c7914f729

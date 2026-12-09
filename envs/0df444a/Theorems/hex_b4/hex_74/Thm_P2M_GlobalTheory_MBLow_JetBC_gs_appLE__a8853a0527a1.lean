@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_74.Thm_P2M_GlobalTheory_MBLow_JetBC_gs_appLE__a8853a0527a1
 -- name    : P2M_GlobalTheory_MBLow_JetBC_gs_appLE__a8853a0527a1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:54:38.311322+00:00
 -- url     : https://prove2.me/theorems/b4740624-4feb-5ed9-8e25-c81fb3eb84c4

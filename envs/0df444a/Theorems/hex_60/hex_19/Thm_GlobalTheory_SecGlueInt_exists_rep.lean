@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_19.Thm_GlobalTheory_SecGlueInt_exists_rep
 -- name    : GlobalTheory.SecGlueInt.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:44:56.596788+00:00
 -- url     : https://prove2.me/theorems/60192b72-e283-5d05-a6cb-2ff67d95714d

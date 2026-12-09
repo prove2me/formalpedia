@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_aa.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_TI_trOK_mul
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.TI.trOK_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:03:36.681294+00:00
 -- url     : https://prove2.me/theorems/23aad303-afde-5e20-aa6f-8959508dbf7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_fd.Thm_GlobalTheory_CompanionTheory_Ar_GenEx_frame_matrix
 -- name    : GlobalTheory.CompanionTheory.Ar.GenEx.frame_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:12:32.676529+00:00
 -- url     : https://prove2.me/theorems/7afd84af-bc66-5c6a-8320-e67d5ade1d54

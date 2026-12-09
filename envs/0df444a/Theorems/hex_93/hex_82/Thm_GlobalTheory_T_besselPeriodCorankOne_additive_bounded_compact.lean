@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_82.Thm_GlobalTheory_T_besselPeriodCorankOne_additive_bounded_compact
 -- name    : GlobalTheory.T.besselPeriodCorankOne_additive_bounded_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:03:38.47432+00:00
 -- url     : https://prove2.me/theorems/93829535-bf4d-5aa5-99fe-df198d1390e5

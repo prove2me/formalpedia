@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_29.Thm_GlobalTheory_CompanionTheory_PcFc_chn_per
 -- name    : GlobalTheory.CompanionTheory.PcFc.chn_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:08:03.863995+00:00
 -- url     : https://prove2.me/theorems/65294726-9732-56be-a92d-04bc3e1fe7f8

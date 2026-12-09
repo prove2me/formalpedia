@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_94.Thm_GlobalTheory_MBLow_FieldIso_stalk_vL
 -- name    : GlobalTheory.MBLow.FieldIso.stalk_vL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:15:13.571984+00:00
 -- url     : https://prove2.me/theorems/ee942619-f574-56fe-b73d-5927315de3f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d3.Thm_GlobalTheory_ChainOnto_std_cayley_of_inert
 -- name    : GlobalTheory.ChainOnto.std_cayley_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:58:49.744904+00:00
 -- url     : https://prove2.me/theorems/52d393e9-8fc2-558e-845d-8050f808dd50

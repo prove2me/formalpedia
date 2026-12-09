@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ff.Thm_GlobalTheory_CenAvg_ker_avg
 -- name    : GlobalTheory.CenAvg.ker_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:05:51.216681+00:00
 -- url     : https://prove2.me/theorems/dcff4a06-067a-532f-81c0-72748bb3f4fc

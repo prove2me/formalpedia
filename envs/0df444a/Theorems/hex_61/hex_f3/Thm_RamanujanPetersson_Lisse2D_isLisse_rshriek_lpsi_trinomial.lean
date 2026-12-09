@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f3.Thm_RamanujanPetersson_Lisse2D_isLisse_rshriek_lpsi_trinomial
 -- name    : RamanujanPetersson.Lisse2D.isLisse_rshriek_lpsi_trinomial
--- status  : Open
+-- status  : Proved
 -- author  : @Nickrobbins95
 -- created : 2026-12-09T17:36:56.37278+00:00
 -- url     : https://prove2.me/theorems/61f3daa9-8ffb-54a5-8e14-a57743b9887c

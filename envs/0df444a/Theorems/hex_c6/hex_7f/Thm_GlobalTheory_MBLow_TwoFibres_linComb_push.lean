@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_7f.Thm_GlobalTheory_MBLow_TwoFibres_linComb_push
 -- name    : GlobalTheory.MBLow.TwoFibres.linComb_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:24:04.506725+00:00
 -- url     : https://prove2.me/theorems/c67fe9fa-558a-57d9-862e-e1c75fbc1613

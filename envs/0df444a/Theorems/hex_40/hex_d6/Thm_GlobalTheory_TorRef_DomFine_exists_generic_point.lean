@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d6.Thm_GlobalTheory_TorRef_DomFine_exists_generic_point
 -- name    : GlobalTheory.TorRef.DomFine.exists_generic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:49:08.887922+00:00
 -- url     : https://prove2.me/theorems/40d6bca1-7877-5d2b-a270-88f74ba84c5a

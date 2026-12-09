@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_6d.Thm_GlobalTheory_Mem_R3_LiftBrg_SplitLoc_castGL_symm_apply
 -- name    : GlobalTheory.Mem.R3.LiftBrg.SplitLoc.castGL_symm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:29:29.025521+00:00
 -- url     : https://prove2.me/theorems/e56d5850-fbc5-564f-916d-578c8176166e

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.native_fifo_lane_refinement
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-09T19:36:31.345913+00:00
 -- url     : https://prove2.me/submissions/d108f749-5789-49fa-abc1-742c08281a16
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_f5.hex_a6.Thm_DynApproxIdx_Main_native_fifo_lane_boot
 import Theorems.hex_b8.hex_0c.Thm_DynApproxIdx_Main_native_fifo_lane_round

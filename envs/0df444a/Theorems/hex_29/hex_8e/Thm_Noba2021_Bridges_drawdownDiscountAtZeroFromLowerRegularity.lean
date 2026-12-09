@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_8e.Thm_Noba2021_Bridges_drawdownDiscountAtZeroFromLowerRegularity
 -- name    : Noba2021.Bridges.drawdownDiscountAtZeroFromLowerRegularity
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:42.910764+00:00
 -- url     : https://prove2.me/theorems/298e3b05-fdad-54c9-bbe1-16ca061b1382

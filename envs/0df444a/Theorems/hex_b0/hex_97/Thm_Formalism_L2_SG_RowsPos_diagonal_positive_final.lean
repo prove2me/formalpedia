@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_97.Thm_Formalism_L2_SG_RowsPos_diagonal_positive_final
 -- name    : Formalism.L2.SG.RowsPos.diagonal_positive_final
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:04:04.20392+00:00
 -- url     : https://prove2.me/theorems/b0974cbe-e4ee-5b11-b001-edd8ac6461c2

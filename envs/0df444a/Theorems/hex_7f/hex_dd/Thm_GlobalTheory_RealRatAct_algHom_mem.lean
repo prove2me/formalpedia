@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_dd.Thm_GlobalTheory_RealRatAct_algHom_mem
 -- name    : GlobalTheory.RealRatAct.algHom_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:14:07.289523+00:00
 -- url     : https://prove2.me/theorems/7fddc14c-1729-5596-80b0-41e0015ab4f2

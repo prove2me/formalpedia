@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_58.Thm_GlobalTheory_CompanionTheory_SigL_rh_of_idem
 -- name    : GlobalTheory.CompanionTheory.SigL.rh_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:13:40.192916+00:00
 -- url     : https://prove2.me/theorems/8458aba9-4e54-5def-85b1-a7cedfd14c90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_2b.Thm_Formalism_L2_Col_twAn_deep
 -- name    : Formalism.L2.Col.twAn_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:21:41.286551+00:00
 -- url     : https://prove2.me/theorems/aa2bc5cc-d359-5017-b596-758009c0d124

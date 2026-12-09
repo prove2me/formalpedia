@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_89.Thm_GlobalTheory_T_jacobiActionFunction_isUnfolding_noCompactCore
 -- name    : GlobalTheory.T.jacobiActionFunction_isUnfolding_noCompactCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:26:47.221871+00:00
 -- url     : https://prove2.me/theorems/89899721-9458-5921-a804-42bf056d7165

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_0f.Thm_Formalism_MainNotions_ColumnSystems_Pf_normal_weight_vector_zero_eq_zero
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.normal_weight_vector_zero_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:45:46.516672+00:00
 -- url     : https://prove2.me/theorems/8e0f54b2-6ad5-57ba-927a-639644a3ac82

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9e.Thm_GlobalTheory_PolAdjoint_isChern_cube
 -- name    : GlobalTheory.PolAdjoint.isChern_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:12:46.559404+00:00
 -- url     : https://prove2.me/theorems/c09e05d2-b09a-5785-b7fd-2a9e1a4aed3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_01.Thm_Formalism_L2_GlobalTheoryTheory_ConcN_weight_numbers_bound
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcN.weight_numbers_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:42:03.546965+00:00
 -- url     : https://prove2.me/theorems/4a012491-548e-5b39-bef5-1d671acd2d6a

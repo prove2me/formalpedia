@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_2b.Thm_GlobalTheory_GradedPieces_linInd_of_basis
 -- name    : GlobalTheory.GradedPieces.linInd_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:49:12.162097+00:00
 -- url     : https://prove2.me/theorems/e42b18a8-a6de-5ceb-ae9a-9615e714a526

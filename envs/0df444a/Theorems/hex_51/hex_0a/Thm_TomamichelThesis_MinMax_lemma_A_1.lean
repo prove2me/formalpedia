@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_0a.Thm_TomamichelThesis_MinMax_lemma_A_1
 -- name    : TomamichelThesis.MinMax.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T14:32:47.748484+00:00
 -- url     : https://prove2.me/theorems/510aabb0-f16c-575a-be8d-1f6ea0c4a23c

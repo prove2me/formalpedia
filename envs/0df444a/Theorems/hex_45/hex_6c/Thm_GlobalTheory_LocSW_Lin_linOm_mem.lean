@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6c.Thm_GlobalTheory_LocSW_Lin_linOm_mem
 -- name    : GlobalTheory.LocSW.Lin.linOm_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:54:17.137368+00:00
 -- url     : https://prove2.me/theorems/456cd51d-dfea-519a-beb9-1be3bdbd142c

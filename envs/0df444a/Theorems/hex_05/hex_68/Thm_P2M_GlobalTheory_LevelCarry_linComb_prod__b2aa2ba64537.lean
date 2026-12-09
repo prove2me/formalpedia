@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_68.Thm_P2M_GlobalTheory_LevelCarry_linComb_prod__b2aa2ba64537
 -- name    : P2M_GlobalTheory_LevelCarry_linComb_prod__b2aa2ba64537
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:36:19.332097+00:00
 -- url     : https://prove2.me/theorems/05688cb9-12d4-5e7b-87de-b8323e161cf2

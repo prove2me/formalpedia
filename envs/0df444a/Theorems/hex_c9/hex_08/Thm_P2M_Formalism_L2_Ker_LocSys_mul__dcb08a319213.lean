@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_08.Thm_P2M_Formalism_L2_Ker_LocSys_mul__dcb08a319213
 -- name    : P2M_Formalism_L2_Ker_LocSys_mul__dcb08a319213
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:33:21.160603+00:00
 -- url     : https://prove2.me/theorems/c908fece-05a0-560e-83a6-b253904477e5

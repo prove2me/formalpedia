@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ae.Thm_Formalism_L2_Col_twNormRep
 -- name    : Formalism.L2.Col.twNormRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:06:19.706705+00:00
 -- url     : https://prove2.me/theorems/94aefa8a-998b-53a0-a021-4c19b397976f

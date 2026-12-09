@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_cf.Thm_GlobalTheory_CompanionTheory_Ar_Flat_FinAll_exists_smul_iotaMulti
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.FinAll.exists_smul_iotaMulti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:04:57.111937+00:00
 -- url     : https://prove2.me/theorems/98cff873-4191-5560-9ad8-ff5e3c06a3ad

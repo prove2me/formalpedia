@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_f3.Thm_GlobalTheory_MBLow_Cl_Exp_leftComponent_intCast
 -- name    : GlobalTheory.MBLow.Cl.Exp.leftComponent_intCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:50:09.062814+00:00
 -- url     : https://prove2.me/theorems/80f31090-fca1-5984-8eed-393203d8c63e

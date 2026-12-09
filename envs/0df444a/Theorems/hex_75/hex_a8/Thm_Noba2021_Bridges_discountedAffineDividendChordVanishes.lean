@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a8.Thm_Noba2021_Bridges_discountedAffineDividendChordVanishes
 -- name    : Noba2021.Bridges.discountedAffineDividendChordVanishes
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:51.700522+00:00
 -- url     : https://prove2.me/theorems/75a86177-292e-58b9-b56a-97818d83648f

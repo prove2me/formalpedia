@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_bb.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_iso_core
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IL.iso_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:00:49.55355+00:00
 -- url     : https://prove2.me/theorems/d1bb4e64-40d3-5114-8694-3168d0461500

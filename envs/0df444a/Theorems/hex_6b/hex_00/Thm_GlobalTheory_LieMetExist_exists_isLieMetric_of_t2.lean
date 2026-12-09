@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_00.Thm_GlobalTheory_LieMetExist_exists_isLieMetric_of_t2
 -- name    : GlobalTheory.LieMetExist.exists_isLieMetric_of_t2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:45:06.202709+00:00
 -- url     : https://prove2.me/theorems/6b008f7c-dbfd-5f33-9f79-97c10c144114

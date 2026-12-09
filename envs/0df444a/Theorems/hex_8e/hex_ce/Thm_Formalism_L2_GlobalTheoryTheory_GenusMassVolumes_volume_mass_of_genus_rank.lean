@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ce.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_volume_mass_of_genus_rank
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.volume_mass_of_genus_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:07:12.053521+00:00
 -- url     : https://prove2.me/theorems/8ece3a34-8506-5981-ba37-2ea89ac342a6

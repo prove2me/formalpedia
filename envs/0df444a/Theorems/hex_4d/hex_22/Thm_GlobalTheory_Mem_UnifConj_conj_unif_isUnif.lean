@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_22.Thm_GlobalTheory_Mem_UnifConj_conj_unif_isUnif
 -- name    : GlobalTheory.Mem.UnifConj.conj_unif_isUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:31:40.954212+00:00
 -- url     : https://prove2.me/theorems/4d224fa9-8520-5222-82b9-dba78580eb90

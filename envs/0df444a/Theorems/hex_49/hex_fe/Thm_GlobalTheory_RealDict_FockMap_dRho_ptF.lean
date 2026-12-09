@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_fe.Thm_GlobalTheory_RealDict_FockMap_dRho_ptF
 -- name    : GlobalTheory.RealDict.FockMap.dRho_ptF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:47:38.544982+00:00
 -- url     : https://prove2.me/theorems/49fec6f4-a545-534c-9cec-01680d96ba00

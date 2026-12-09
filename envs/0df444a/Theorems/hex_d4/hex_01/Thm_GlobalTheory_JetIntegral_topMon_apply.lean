@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_01.Thm_GlobalTheory_JetIntegral_topMon_apply
 -- name    : GlobalTheory.JetIntegral.topMon_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:07:41.441022+00:00
 -- url     : https://prove2.me/theorems/d40187e6-8162-559f-9928-ac17be6f4525

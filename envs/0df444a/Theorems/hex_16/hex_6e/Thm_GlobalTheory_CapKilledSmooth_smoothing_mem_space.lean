@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_6e.Thm_GlobalTheory_CapKilledSmooth_smoothing_mem_space
 -- name    : GlobalTheory.CapKilledSmooth.smoothing_mem_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:12:42.957601+00:00
 -- url     : https://prove2.me/theorems/166e638e-ee9e-5c16-b33c-9691c581bd09

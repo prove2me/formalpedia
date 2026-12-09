@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e6.Thm_GlobalTheory_UnipKill_herm_sub_right
 -- name    : GlobalTheory.UnipKill.herm_sub_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:18:02.515937+00:00
 -- url     : https://prove2.me/theorems/3fe6058d-a735-52a0-b224-ae9a95f23908

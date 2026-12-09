@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_84.Thm_GlobalTheory_T_cuspidal_eq_twist_normalised
 -- name    : GlobalTheory.T.cuspidal_eq_twist_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:06:47.07961+00:00
 -- url     : https://prove2.me/theorems/3d84a8bb-b829-5a14-bb21-80f62b28427b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d7.Thm_GlobalTheory_Mem_R3_LiftBrg_FrameEquiv_bc_swapAE_injective
 -- name    : GlobalTheory.Mem.R3.LiftBrg.FrameEquiv.bc_swapAE_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:48:28.36556+00:00
 -- url     : https://prove2.me/theorems/79d7e208-88f0-53b5-b549-14e5d0eedb6f

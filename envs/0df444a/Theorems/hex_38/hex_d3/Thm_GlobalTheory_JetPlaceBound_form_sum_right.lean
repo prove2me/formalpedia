@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d3.Thm_GlobalTheory_JetPlaceBound_form_sum_right
 -- name    : GlobalTheory.JetPlaceBound.form_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:15:13.794119+00:00
 -- url     : https://prove2.me/theorems/38d3e068-53d4-55b3-838f-804ca8f8ad40

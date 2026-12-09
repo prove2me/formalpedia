@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f2.Thm_BipartiteQS_Semigroup_corollary_2_5
 -- name    : BipartiteQS.Semigroup.corollary_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:00:06.250582+00:00
 -- url     : https://prove2.me/theorems/46f23080-b856-5c76-9f3c-b3347142b42b

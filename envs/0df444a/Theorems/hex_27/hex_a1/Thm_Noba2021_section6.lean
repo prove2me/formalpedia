@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a1.Thm_Noba2021_section6
 -- name    : Noba2021.section6
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:37:36.539487+00:00
 -- url     : https://prove2.me/theorems/27a13cb0-3db3-5ac1-917d-14bffac28fb6

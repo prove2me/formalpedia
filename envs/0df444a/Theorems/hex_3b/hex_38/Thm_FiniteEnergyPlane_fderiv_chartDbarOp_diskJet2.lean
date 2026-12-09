@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_38.Thm_FiniteEnergyPlane_fderiv_chartDbarOp_diskJet2
 -- name    : FiniteEnergyPlane.fderiv_chartDbarOp_diskJet2
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-06T18:46:14.108202+00:00
 -- url     : https://prove2.me/theorems/3b384acd-d13c-5973-9a58-e6885238ebc4

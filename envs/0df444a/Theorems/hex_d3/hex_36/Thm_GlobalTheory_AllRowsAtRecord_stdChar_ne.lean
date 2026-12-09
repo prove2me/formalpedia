@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_36.Thm_GlobalTheory_AllRowsAtRecord_stdChar_ne
 -- name    : GlobalTheory.AllRowsAtRecord.stdChar_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:10:26.842822+00:00
 -- url     : https://prove2.me/theorems/d3369e83-caf8-5b2c-aa9a-33e5098300c6

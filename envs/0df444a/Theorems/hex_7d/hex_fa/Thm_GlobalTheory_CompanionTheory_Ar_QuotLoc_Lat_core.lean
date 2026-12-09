@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_fa.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_Lat_core
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.Lat.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:50:35.950179+00:00
 -- url     : https://prove2.me/theorems/7dfafae5-02b1-5d73-a287-2bd968847572

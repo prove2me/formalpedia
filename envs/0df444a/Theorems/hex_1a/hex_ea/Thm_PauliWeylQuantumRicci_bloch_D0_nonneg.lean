@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ea.Thm_PauliWeylQuantumRicci_bloch_D0_nonneg
 -- name    : PauliWeylQuantumRicci.bloch_D0_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:36:52.40302+00:00
 -- url     : https://prove2.me/theorems/1aea2fa8-45ff-5164-8b29-f866c6e7171a

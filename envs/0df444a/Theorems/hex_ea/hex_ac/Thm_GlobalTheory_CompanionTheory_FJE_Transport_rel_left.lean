@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ac.Thm_GlobalTheory_CompanionTheory_FJE_Transport_rel_left
 -- name    : GlobalTheory.CompanionTheory.FJE.Transport.rel_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:45:00.643437+00:00
 -- url     : https://prove2.me/theorems/eaac3ea9-445d-5ab5-b2c6-0458a9f44e58

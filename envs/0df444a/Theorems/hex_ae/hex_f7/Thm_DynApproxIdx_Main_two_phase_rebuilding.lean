@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f7.Thm_DynApproxIdx_Main_two_phase_rebuilding
 -- name    : DynApproxIdx.Main.two_phase_rebuilding
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T11:53:30.358121+00:00
 -- url     : https://prove2.me/theorems/aef740b5-3f07-5828-ba74-670693443a85

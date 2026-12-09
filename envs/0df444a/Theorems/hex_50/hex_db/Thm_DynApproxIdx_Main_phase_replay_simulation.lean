@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_db.Thm_DynApproxIdx_Main_phase_replay_simulation
 -- name    : DynApproxIdx.Main.phase_replay_simulation
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T12:06:33.567596+00:00
 -- url     : https://prove2.me/theorems/50dbba6a-beec-5748-8c89-2d064755aa78

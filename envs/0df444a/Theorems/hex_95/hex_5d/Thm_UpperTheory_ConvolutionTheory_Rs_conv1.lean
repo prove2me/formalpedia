@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5d.Thm_UpperTheory_ConvolutionTheory_Rs_conv1
 -- name    : UpperTheory.ConvolutionTheory.Rs.conv1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:47:11.13979+00:00
 -- url     : https://prove2.me/theorems/955d0ca5-a340-5583-9e49-cbbba8414eed

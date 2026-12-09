@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_a6.Thm_Formalism_L2_Col_twAn_xiInv
 -- name    : Formalism.L2.Col.twAn_xiInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:20:55.057656+00:00
 -- url     : https://prove2.me/theorems/16a6efb8-0013-58ca-af33-a53cea8ff1fe

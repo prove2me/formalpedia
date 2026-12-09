@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_db.Thm_GlobalTheory_T_complex_embedding_section_pullback
 -- name    : GlobalTheory.T.complex_embedding_section_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:34:56.290608+00:00
 -- url     : https://prove2.me/theorems/eadb27c0-564a-578b-a607-bd6acab5a0ac

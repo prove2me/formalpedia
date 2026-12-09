@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_97.Thm_GlobalTheory_ShortModelTheta_thetaTie_holds
 -- name    : GlobalTheory.ShortModelTheta.thetaTie_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:38:50.818544+00:00
 -- url     : https://prove2.me/theorems/2b972342-05c4-5fef-844e-ae628f3cf84e

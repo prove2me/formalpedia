@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_38.Thm_PositivityTheory_Rg_BcB_E_E3_centeig_holds
 -- name    : PositivityTheory.Rg.BcB.E.E3.centeig_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:45:08.629735+00:00
 -- url     : https://prove2.me/theorems/11388d6a-f984-5953-9d1e-09d1175e2b67

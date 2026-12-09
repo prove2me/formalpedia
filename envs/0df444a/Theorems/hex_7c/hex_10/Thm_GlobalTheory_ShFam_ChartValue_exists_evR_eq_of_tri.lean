@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_10.Thm_GlobalTheory_ShFam_ChartValue_exists_evR_eq_of_tri
 -- name    : GlobalTheory.ShFam.ChartValue.exists_evR_eq_of_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:10:36.522913+00:00
 -- url     : https://prove2.me/theorems/7c10a1fb-95de-5e41-9dc5-61581cd86d14

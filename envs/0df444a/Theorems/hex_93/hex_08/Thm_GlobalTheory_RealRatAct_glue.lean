@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_08.Thm_GlobalTheory_RealRatAct_glue
 -- name    : GlobalTheory.RealRatAct.glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:44:48.404219+00:00
 -- url     : https://prove2.me/theorems/9308745f-7f45-52ce-98c6-a919d15eabf9

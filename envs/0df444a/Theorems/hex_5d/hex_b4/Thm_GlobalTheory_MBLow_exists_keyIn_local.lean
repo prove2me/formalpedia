@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b4.Thm_GlobalTheory_MBLow_exists_keyIn_local
 -- name    : GlobalTheory.MBLow.exists_keyIn_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:17:23.113137+00:00
 -- url     : https://prove2.me/theorems/5db47bce-d4ba-54a6-bac7-fad4bd94c745

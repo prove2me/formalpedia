@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_25.Thm_Formalism_MainNotions_Proposition5Numerics_geQ_add
 -- name    : Formalism.MainNotions.Proposition5Numerics.geQ_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:42:07.100601+00:00
 -- url     : https://prove2.me/theorems/e925572c-2010-5e65-8156-c3886712e4b8

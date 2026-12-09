@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_96.Thm_GlobalTheory_T_seesaw_first_flatMap_support_at_level_place
 -- name    : GlobalTheory.T.seesaw_first_flatMap_support_at_level_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:10:35.975018+00:00
 -- url     : https://prove2.me/theorems/b8962a76-a21b-5dd5-b90c-e2242f199788

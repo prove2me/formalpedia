@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_38.Thm_Formalism_L2_Ker_phiMid_of_dn
 -- name    : Formalism.L2.Ker.phiMid_of_dn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:06:08.203429+00:00
 -- url     : https://prove2.me/theorems/be383dd3-5762-5ffd-b6dd-fee04ef5b0c4

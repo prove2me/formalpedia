@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_92.Thm_DynApproxIdx_Main_native_fifo_lane_refinement
 -- name    : DynApproxIdx.Main.native_fifo_lane_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T17:06:36.154537+00:00
 -- url     : https://prove2.me/theorems/b492ad3b-3313-565a-9daf-e99cb9530fd2

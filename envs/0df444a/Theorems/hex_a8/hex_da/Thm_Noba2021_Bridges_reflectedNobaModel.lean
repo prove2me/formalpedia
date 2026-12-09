@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_da.Thm_Noba2021_Bridges_reflectedNobaModel
 -- name    : Noba2021.Bridges.reflectedNobaModel
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:34:18.81393+00:00
 -- url     : https://prove2.me/theorems/a8dab510-8d44-538e-85f1-1515dbb07076

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_0f.Thm_Formalism_L2_Col_zeroExtension_mem_R1
 -- name    : Formalism.L2.Col.zeroExtension_mem_R1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:06:37.441414+00:00
 -- url     : https://prove2.me/theorems/1f0fe494-4bfd-5500-aa1f-b0a77c183a8c

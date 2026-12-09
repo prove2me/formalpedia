@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ec.Thm_RamanujanPetersson_AuxSheaf_isLisse_rshriek_tensor_lpsi_trinomial
 -- name    : RamanujanPetersson.AuxSheaf.isLisse_rshriek_tensor_lpsi_trinomial
--- status  : Open
+-- status  : Proved
 -- author  : @Nickrobbins95
 -- created : 2026-12-09T17:35:30.437242+00:00
 -- url     : https://prove2.me/theorems/f6ec17d6-3904-52e3-b3c4-3abfb5594d36

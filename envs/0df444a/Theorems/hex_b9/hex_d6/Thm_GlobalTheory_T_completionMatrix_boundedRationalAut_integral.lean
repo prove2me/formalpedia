@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d6.Thm_GlobalTheory_T_completionMatrix_boundedRationalAut_integral
 -- name    : GlobalTheory.T.completionMatrix_boundedRationalAut_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:13:30.560786+00:00
 -- url     : https://prove2.me/theorems/b9d62ae9-8baa-505b-81fc-cd5fdec69d7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ad.Thm_PauliWeylQuantumRicci_k4_schur_quartic_pos
 -- name    : PauliWeylQuantumRicci.k4_schur_quartic_pos
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:36:46.452967+00:00
 -- url     : https://prove2.me/theorems/c5ad27ed-e4d1-5c61-a31d-55846cb9c8b3

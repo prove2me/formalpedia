@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ec.Thm_GlobalTheory_JetIntegral_epsIncl_apply
 -- name    : GlobalTheory.JetIntegral.epsIncl_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:56:27.801673+00:00
 -- url     : https://prove2.me/theorems/cbec0f56-59e3-58d3-9fd6-06f4c333c2cc

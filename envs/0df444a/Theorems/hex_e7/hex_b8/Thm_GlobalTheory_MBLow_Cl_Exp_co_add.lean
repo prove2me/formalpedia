@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b8.Thm_GlobalTheory_MBLow_Cl_Exp_co_add
 -- name    : GlobalTheory.MBLow.Cl.Exp.co_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:53:52.036651+00:00
 -- url     : https://prove2.me/theorems/e7b821cd-e91c-5c05-a43b-a911aab3bcc3

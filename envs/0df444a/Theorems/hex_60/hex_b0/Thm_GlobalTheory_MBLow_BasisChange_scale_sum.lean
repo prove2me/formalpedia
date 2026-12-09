@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b0.Thm_GlobalTheory_MBLow_BasisChange_scale_sum
 -- name    : GlobalTheory.MBLow.BasisChange.scale_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:12:18.420822+00:00
 -- url     : https://prove2.me/theorems/60b034c1-d2d0-5bc8-a74f-7beff36f6414

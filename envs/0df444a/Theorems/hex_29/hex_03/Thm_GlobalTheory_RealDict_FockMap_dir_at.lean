@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_03.Thm_GlobalTheory_RealDict_FockMap_dir_at
 -- name    : GlobalTheory.RealDict.FockMap.dir_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:49:06.700293+00:00
 -- url     : https://prove2.me/theorems/2903d690-3507-5abc-bb94-09db70f17905

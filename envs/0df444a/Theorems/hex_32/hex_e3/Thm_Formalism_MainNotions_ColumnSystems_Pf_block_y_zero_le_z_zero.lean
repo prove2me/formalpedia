@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_e3.Thm_Formalism_MainNotions_ColumnSystems_Pf_block_y_zero_le_z_zero
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.block_y_zero_le_z_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:05:21.640407+00:00
 -- url     : https://prove2.me/theorems/32e3ba6f-4c85-5db9-b47d-9f90e6bbfcfc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_1e.Thm_GlobalTheory_SplitLinAt_offAct
 -- name    : GlobalTheory.SplitLinAt.offAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:29:00.978489+00:00
 -- url     : https://prove2.me/theorems/941e1f65-9120-5310-ad56-c13f0744fa39

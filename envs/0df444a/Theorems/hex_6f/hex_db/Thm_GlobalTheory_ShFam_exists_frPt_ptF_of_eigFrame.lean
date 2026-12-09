@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_db.Thm_GlobalTheory_ShFam_exists_frPt_ptF_of_eigFrame
 -- name    : GlobalTheory.ShFam.exists_frPt_ptF_of_eigFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:20:10.321941+00:00
 -- url     : https://prove2.me/theorems/6fdb4721-773c-5015-a871-32a120bead35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_32.Thm_GlobalTheory_KernelIntegral_bound_num
 -- name    : GlobalTheory.KernelIntegral.bound_num
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:12:28.625493+00:00
 -- url     : https://prove2.me/theorems/28320e93-b611-509d-8c44-1a6024c19ee6

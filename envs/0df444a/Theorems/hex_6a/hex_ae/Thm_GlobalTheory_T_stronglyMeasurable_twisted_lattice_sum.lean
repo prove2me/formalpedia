@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ae.Thm_GlobalTheory_T_stronglyMeasurable_twisted_lattice_sum
 -- name    : GlobalTheory.T.stronglyMeasurable_twisted_lattice_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:14:36.161652+00:00
 -- url     : https://prove2.me/theorems/6aaebdf2-b5fc-5f3b-b269-85f0b10ad5ec

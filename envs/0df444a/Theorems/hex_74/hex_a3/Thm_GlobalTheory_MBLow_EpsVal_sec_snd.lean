@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a3.Thm_GlobalTheory_MBLow_EpsVal_sec_snd
 -- name    : GlobalTheory.MBLow.EpsVal.sec_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:10:26.100893+00:00
 -- url     : https://prove2.me/theorems/74a35733-842b-50ac-923c-5d13ea7e4a38

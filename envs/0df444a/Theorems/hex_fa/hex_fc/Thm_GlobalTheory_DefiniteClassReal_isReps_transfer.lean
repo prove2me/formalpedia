@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_fc.Thm_GlobalTheory_DefiniteClassReal_isReps_transfer
 -- name    : GlobalTheory.DefiniteClassReal.isReps_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:48:03.389103+00:00
 -- url     : https://prove2.me/theorems/fafcbdb8-9683-5a1f-8266-d1f0d0e3414e

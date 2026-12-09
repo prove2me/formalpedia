@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_db.Thm_GlobalTheory_RepBound_aeval_adjPoly
 -- name    : GlobalTheory.RepBound.aeval_adjPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:28:02.543303+00:00
 -- url     : https://prove2.me/theorems/eadbc841-d86d-5435-8b45-c24e56ec454f

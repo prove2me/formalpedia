@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_06.Thm_GlobalTheory_MBLow_exists_level_algClosed_charZero
 -- name    : GlobalTheory.MBLow.exists_level_algClosed_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:17:51.687175+00:00
 -- url     : https://prove2.me/theorems/1b06ac30-a404-5d59-8b1d-e2dcaace686e

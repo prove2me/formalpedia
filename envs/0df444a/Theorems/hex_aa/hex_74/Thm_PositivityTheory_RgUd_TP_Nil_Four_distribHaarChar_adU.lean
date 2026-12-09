@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_74.Thm_PositivityTheory_RgUd_TP_Nil_Four_distribHaarChar_adU
 -- name    : PositivityTheory.RgUd.TP.Nil.Four.distribHaarChar_adU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:37:23.681935+00:00
 -- url     : https://prove2.me/theorems/aa747e5d-d994-576a-8123-560c8d141b89

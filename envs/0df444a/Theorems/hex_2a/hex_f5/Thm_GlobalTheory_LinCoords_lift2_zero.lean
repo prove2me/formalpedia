@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f5.Thm_GlobalTheory_LinCoords_lift2_zero
 -- name    : GlobalTheory.LinCoords.lift2_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:51:31.074208+00:00
 -- url     : https://prove2.me/theorems/2af5c267-f32a-5f42-8ac1-c7d318ebd32a

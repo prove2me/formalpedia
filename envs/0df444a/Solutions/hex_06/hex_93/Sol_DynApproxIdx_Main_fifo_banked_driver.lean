@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.fifo_banked_driver
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-09T17:14:26.020986+00:00
 -- url     : https://prove2.me/submissions/77b2a070-5a81-4ea8-972a-b8e779bfc66f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_da.hex_76.Thm_DynApproxIdx_Main_native_fifo_blocks_linked
 import Theorems.hex_c4.hex_d3.Thm_DynApproxIdx_Main_native_fifo_intercoin_trace

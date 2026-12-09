@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4d.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_column_partial_sum_S
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.column_partial_sum_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:12:13.953114+00:00
 -- url     : https://prove2.me/theorems/a84d5f0c-2622-52ed-90f4-106bbc306c39

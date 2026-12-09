@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_41.Thm_GlobalTheory_Mem_R3_LiftBrg_FrameEquiv_castGL_castGL_symm
 -- name    : GlobalTheory.Mem.R3.LiftBrg.FrameEquiv.castGL_castGL_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:47:36.241965+00:00
 -- url     : https://prove2.me/theorems/12410429-f5f0-5ee9-a8bb-d239c84e5e7d

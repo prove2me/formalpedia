@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9f.Thm_GlobalTheory_GalOne_ClassConj_class_scalar_conj_ofFive
 -- name    : GlobalTheory.GalOne.ClassConj.class_scalar_conj_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:39:24.015543+00:00
 -- url     : https://prove2.me/theorems/e59fe3a9-9518-5791-8471-02a0368bf12f

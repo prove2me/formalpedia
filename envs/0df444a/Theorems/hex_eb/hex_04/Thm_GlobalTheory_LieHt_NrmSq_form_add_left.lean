@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_04.Thm_GlobalTheory_LieHt_NrmSq_form_add_left
 -- name    : GlobalTheory.LieHt.NrmSq.form_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:19:05.916778+00:00
 -- url     : https://prove2.me/theorems/eb043710-d30f-5cb6-9d71-74af72a969fa

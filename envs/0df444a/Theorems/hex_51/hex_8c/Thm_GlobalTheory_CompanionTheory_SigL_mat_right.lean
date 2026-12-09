@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_8c.Thm_GlobalTheory_CompanionTheory_SigL_mat_right
 -- name    : GlobalTheory.CompanionTheory.SigL.mat_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:11:08.618606+00:00
 -- url     : https://prove2.me/theorems/518c88ad-58a2-5598-b0b1-df1d5a9fc0cd

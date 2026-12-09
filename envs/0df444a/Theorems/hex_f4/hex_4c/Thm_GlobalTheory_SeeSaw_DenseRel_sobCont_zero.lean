@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4c.Thm_GlobalTheory_SeeSaw_DenseRel_sobCont_zero
 -- name    : GlobalTheory.SeeSaw.DenseRel.sobCont_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:33:45.558537+00:00
 -- url     : https://prove2.me/theorems/f44c9c54-db06-545c-b11b-3b4bb4199155

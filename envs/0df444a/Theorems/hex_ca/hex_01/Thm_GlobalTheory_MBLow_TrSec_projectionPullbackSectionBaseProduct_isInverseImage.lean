@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_01.Thm_GlobalTheory_MBLow_TrSec_projectionPullbackSectionBaseProduct_isInverseImage
 -- name    : GlobalTheory.MBLow.TrSec.projectionPullbackSectionBaseProduct_isInverseImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:49:50.861529+00:00
 -- url     : https://prove2.me/theorems/ca018c4d-5070-59b5-af03-fa743f0a280f

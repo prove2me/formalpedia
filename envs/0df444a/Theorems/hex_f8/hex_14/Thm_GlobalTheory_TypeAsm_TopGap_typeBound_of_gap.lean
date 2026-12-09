@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_14.Thm_GlobalTheory_TypeAsm_TopGap_typeBound_of_gap
 -- name    : GlobalTheory.TypeAsm.TopGap.typeBound_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:42:05.661404+00:00
 -- url     : https://prove2.me/theorems/f814d02a-fc25-5718-9547-98a034ad8bd9

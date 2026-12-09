@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_76.Thm_Noba2021_Bridges_finiteMeasureCumulativeStieltjes
 -- name    : Noba2021.Bridges.finiteMeasureCumulativeStieltjes
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:16.585468+00:00
 -- url     : https://prove2.me/theorems/bd768ff1-c76b-5681-8462-39c6fa424e6b

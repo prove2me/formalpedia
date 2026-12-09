@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d4.Thm_GlobalTheory_IntGaugePull_spMap_subtype_cancel
 -- name    : GlobalTheory.IntGaugePull.spMap_subtype_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:14:25.384595+00:00
 -- url     : https://prove2.me/theorems/5fd45c73-b48c-5296-8d3f-6a8948ea8403

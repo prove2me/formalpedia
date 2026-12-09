@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8d.Thm_Formalism_L2_Col_localLevelIsKOne_everywhere
 -- name    : Formalism.L2.Col.localLevelIsKOne_everywhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:00:33.124951+00:00
 -- url     : https://prove2.me/theorems/fa8d1789-0e7d-519b-b956-0c3eef7c3ef2

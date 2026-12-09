@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_72.Thm_GlobalTheory_MiTop_PairingL2_pairForm
 -- name    : GlobalTheory.MiTop.PairingL2.pairForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:08:43.425703+00:00
 -- url     : https://prove2.me/theorems/c772f118-bb0d-55ac-83a1-420948af310b

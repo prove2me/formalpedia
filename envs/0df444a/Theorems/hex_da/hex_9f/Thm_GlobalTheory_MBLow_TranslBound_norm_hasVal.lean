@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_9f.Thm_GlobalTheory_MBLow_TranslBound_norm_hasVal
 -- name    : GlobalTheory.MBLow.TranslBound.norm_hasVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:53:12.614803+00:00
 -- url     : https://prove2.me/theorems/da9f47a1-aa45-5999-a22a-7edf54c02144

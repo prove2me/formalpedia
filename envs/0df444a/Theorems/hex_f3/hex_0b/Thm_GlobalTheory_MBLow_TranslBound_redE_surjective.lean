@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_0b.Thm_GlobalTheory_MBLow_TranslBound_redE_surjective
 -- name    : GlobalTheory.MBLow.TranslBound.redE_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:22:04.73096+00:00
 -- url     : https://prove2.me/theorems/f30b2209-977f-5d10-91a7-bd039b7759dd

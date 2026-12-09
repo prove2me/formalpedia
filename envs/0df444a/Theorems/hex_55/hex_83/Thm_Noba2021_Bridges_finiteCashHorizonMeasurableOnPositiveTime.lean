@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_83.Thm_Noba2021_Bridges_finiteCashHorizonMeasurableOnPositiveTime
 -- name    : Noba2021.Bridges.finiteCashHorizonMeasurableOnPositiveTime
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:34:10.975622+00:00
 -- url     : https://prove2.me/theorems/55837069-db89-513a-94a0-73a91de3dbc1

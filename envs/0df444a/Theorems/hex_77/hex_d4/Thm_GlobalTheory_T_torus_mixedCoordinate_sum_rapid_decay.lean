@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d4.Thm_GlobalTheory_T_torus_mixedCoordinate_sum_rapid_decay
 -- name    : GlobalTheory.T.torus_mixedCoordinate_sum_rapid_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:44:06.981198+00:00
 -- url     : https://prove2.me/theorems/77d43e5c-cc21-5f9b-9b57-246d2dcf0223

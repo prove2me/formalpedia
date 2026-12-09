@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_9b.Thm_Formalism_L2_SG_Pf_NcAllC_ncTieC_of_closed
 -- name    : Formalism.L2.SG.Pf.NcAllC.ncTieC_of_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:44:00.672458+00:00
 -- url     : https://prove2.me/theorems/749bbbee-23bf-5060-b8c3-2413c0148964

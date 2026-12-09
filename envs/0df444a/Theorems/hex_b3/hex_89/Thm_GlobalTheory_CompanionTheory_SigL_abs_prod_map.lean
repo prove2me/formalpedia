@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_89.Thm_GlobalTheory_CompanionTheory_SigL_abs_prod_map
 -- name    : GlobalTheory.CompanionTheory.SigL.abs_prod_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:50:45.211478+00:00
 -- url     : https://prove2.me/theorems/b389998c-c8c8-5c76-b9bc-e06f9783de40

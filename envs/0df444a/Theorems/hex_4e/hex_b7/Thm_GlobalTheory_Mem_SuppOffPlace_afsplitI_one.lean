@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b7.Thm_GlobalTheory_Mem_SuppOffPlace_afsplitI_one
 -- name    : GlobalTheory.Mem.SuppOffPlace.afsplitI_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:32:15.430416+00:00
 -- url     : https://prove2.me/theorems/4eb7eb57-48c3-5cd3-bd84-53028eca1980

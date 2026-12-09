@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_cc.Thm_PauliWeylQuantumRicci_depolarizing_d_sandwich
 -- name    : PauliWeylQuantumRicci.depolarizing_d_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:34:44.717133+00:00
 -- url     : https://prove2.me/theorems/e1cccb8b-1c5b-5a11-b058-c1ef39253bd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_03.Thm_GlobalTheory_SplitLinAt_sbSubst
 -- name    : GlobalTheory.SplitLinAt.sbSubst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:03:48.1979+00:00
 -- url     : https://prove2.me/theorems/4e032778-c6f5-5f08-bf92-ce50b6f5190b

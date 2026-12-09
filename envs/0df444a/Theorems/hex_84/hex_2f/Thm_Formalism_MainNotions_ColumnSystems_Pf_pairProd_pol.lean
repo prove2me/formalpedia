@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_2f.Thm_Formalism_MainNotions_ColumnSystems_Pf_pairProd_pol
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.pairProd_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:30:54.351254+00:00
 -- url     : https://prove2.me/theorems/842f833d-afa2-5e76-8b54-db49d820aca2

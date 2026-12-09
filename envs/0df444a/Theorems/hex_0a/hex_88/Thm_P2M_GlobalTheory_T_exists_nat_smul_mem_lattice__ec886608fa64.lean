@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_88.Thm_P2M_GlobalTheory_T_exists_nat_smul_mem_lattice__ec886608fa64
 -- name    : P2M_GlobalTheory_T_exists_nat_smul_mem_lattice__ec886608fa64
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:02:27.6226+00:00
 -- url     : https://prove2.me/theorems/0a885d02-4eb3-57b0-820c-cc54ce1b1011

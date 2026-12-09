@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_51.Thm_GlobalTheory_T_lie_central_element_trace
 -- name    : GlobalTheory.T.lie_central_element_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:06:11.846911+00:00
 -- url     : https://prove2.me/theorems/f1511bc8-5143-5d45-97f3-33f11529927c

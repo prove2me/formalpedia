@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b0.Thm_GlobalTheory_TorusCocompact_exists_isCompact_mod_torusPts
 -- name    : GlobalTheory.TorusCocompact.exists_isCompact_mod_torusPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:43:27.128603+00:00
 -- url     : https://prove2.me/theorems/9eb0ec27-00ea-5bdb-9c87-a97c2087fe58

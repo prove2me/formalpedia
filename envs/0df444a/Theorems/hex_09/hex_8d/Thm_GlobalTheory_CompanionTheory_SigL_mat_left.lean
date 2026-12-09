@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_8d.Thm_GlobalTheory_CompanionTheory_SigL_mat_left
 -- name    : GlobalTheory.CompanionTheory.SigL.mat_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:10:32.847888+00:00
 -- url     : https://prove2.me/theorems/098ddad6-a274-5ef7-ab03-8086fa6ebc46

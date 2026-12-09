@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_82.Thm_GlobalTheory_TransportHeisF_map_cA_eq
 -- name    : GlobalTheory.TransportHeisF.map_cA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:58:30.286641+00:00
 -- url     : https://prove2.me/theorems/f7821251-7bdb-5653-aea9-bcad64ff30be

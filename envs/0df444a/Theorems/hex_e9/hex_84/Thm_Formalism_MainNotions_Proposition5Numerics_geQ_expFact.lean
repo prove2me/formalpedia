@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_84.Thm_Formalism_MainNotions_Proposition5Numerics_geQ_expFact
 -- name    : Formalism.MainNotions.Proposition5Numerics.geQ_expFact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:59:53.40832+00:00
 -- url     : https://prove2.me/theorems/e984454c-60e3-5607-9fbd-317cfe9c73e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_90.Thm_GlobalTheory_MBLow_TwoFibres_ofLevel_lab
 -- name    : GlobalTheory.MBLow.TwoFibres.ofLevel_lab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:49:16.531577+00:00
 -- url     : https://prove2.me/theorems/d390738c-ee3e-57c7-a545-945fe125a8e6

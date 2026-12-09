@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_04.Thm_GlobalTheory_MBLow_isTangent_of_isPointOf
 -- name    : GlobalTheory.MBLow.isTangent_of_isPointOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:19:59.40893+00:00
 -- url     : https://prove2.me/theorems/a5041a2d-ef75-51d5-8057-35ab6c3480fe

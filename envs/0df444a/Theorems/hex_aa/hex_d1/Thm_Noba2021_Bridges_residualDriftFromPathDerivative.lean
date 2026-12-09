@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d1.Thm_Noba2021_Bridges_residualDriftFromPathDerivative
 -- name    : Noba2021.Bridges.residualDriftFromPathDerivative
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:12.351307+00:00
 -- url     : https://prove2.me/theorems/aad159f7-8f9f-58cb-981e-2efd79224204

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_cb.Thm_GlobalTheory_ShFam_CarriesAt_exists_adapted
 -- name    : GlobalTheory.ShFam.CarriesAt.exists_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:11:30.613104+00:00
 -- url     : https://prove2.me/theorems/65cb3c34-3a93-5ff7-92fa-365d07e6bdaa

@@ -12647,22 +12647,22 @@
 {"parent": "GlobalTheory.ChainOnto.Model.exists_com", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GoodParParBLast", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainOnto.Model.exists_com", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsUnitaryOfOrderDvd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainOnto.Model.exists_com", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCharOfTrace", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FormalDegreeUpperC", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConjugateDatumLiftJointEigenspaceIntoOnePartStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Formalism.MainNotions.WeightFamilies.AdmFK.toF", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "GlobalTheory.ArcPull.IsFibreIso.fam", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AdjointApplyOfOrthogonalKer", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalLiftReadingsScaleClassSumEigenspaces", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InnerConjFormsEqCsumAt", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Formalism.L2.Col.LocOp.adjoint", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingsExistRow", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Counterexamples_RotationExamples_PhaseBreaksTargetParts", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ConjScalarAtOf", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InnerEqZeroOfMemRangeAdjoint", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Formalism.MainNotions.WeightFamilies.MeanLogSupLowerBoundFamilyGivenPolynomial.toF", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SemilinearInjectiveOfIndep", "via": ["statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FormalDegreeUpperC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConjugateDatumLiftJointEigenspaceIntoOnePartStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Formalism.MainNotions.WeightFamilies.AdmFK.toF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "GlobalTheory.ArcPull.IsFibreIso.fam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AdjointApplyOfOrthogonalKer", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalLiftReadingsScaleClassSumEigenspaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InnerConjFormsEqCsumAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Formalism.L2.Col.LocOp.adjoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingsExistRow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Counterexamples_RotationExamples_PhaseBreaksTargetParts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ConjScalarAtOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InnerEqZeroOfMemRangeAdjoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Formalism.MainNotions.WeightFamilies.MeanLogSupLowerBoundFamilyGivenPolynomial.toF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjScalar.readings_scale_core", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SemilinearInjectiveOfIndep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.DualCusp.norm_toL_transpose_le", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothConjugateInverseMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.DualCusp.norm_toL_transpose_le", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ChartStarInvT", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.DualCusp.norm_toL_transpose_le", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspFormConjugateInverse", "via": ["solution", "statement"]}
@@ -99633,24 +99633,24 @@
 {"parent": "GlobalTheory.CrysEval.approx_zero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NatCastNeZeroPs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CrysEval.approx_zero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RingHomExtDense", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CrysEval.approx_zero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PadicValNatFactorialBound", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinRepApply", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoreClausesOfWeakCharacterisation", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftsEquivariantTwistedAndPlainModelsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RangeAdjointCompositeLiftLeSpanBlockEigenspacesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RangeAdjointThLeSpanGood", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftsEquivariant", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RangeAdjointLeSpanGoodBlock", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Formalism.L2.Col.LocOp.adjoint", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpanImageInfOfLinearIndependent", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RangeAdjointThetaLiftLeBlockEigenspaceSpanStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Formalism_LocalToGlobal_Divisibility_TrivialExtensionSideWellFormed", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Formalism_LocalToGlobal_IndefiniteReal_BaseLiftsPackageOfPrimitiveLinks", "via": ["statement"]}
-{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RangeAdjointLeSpan", "via": ["statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinRepApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoreClausesOfWeakCharacterisation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftsEquivariantTwistedAndPlainModelsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RangeAdjointCompositeLiftLeSpanBlockEigenspacesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RangeAdjointThLeSpanGood", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftsEquivariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RangeAdjointLeSpanGoodBlock", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Formalism.L2.Col.LocOp.adjoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpanImageInfOfLinearIndependent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RangeAdjointThetaLiftLeBlockEigenspaceSpanStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Formalism_LocalToGlobal_Divisibility_TrivialExtensionSideWellFormed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Formalism_LocalToGlobal_IndefiniteReal_BaseLiftsPackageOfPrimitiveLinks", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdjBlockSpan.range_adjoint_le_span_good_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RangeAdjointLeSpan", "via": ["solution", "statement"]}
 {"parent": "OV87.pg32_gamma_le_6", "child": "OV87", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k3528", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CrysPrism.PPSet_mul", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DividedTwoVariableSubringSubsetGeneratorSet", "via": ["solution", "statement"]}

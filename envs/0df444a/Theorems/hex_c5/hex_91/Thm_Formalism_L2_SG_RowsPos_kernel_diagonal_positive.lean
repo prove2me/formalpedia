@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_91.Thm_Formalism_L2_SG_RowsPos_kernel_diagonal_positive
 -- name    : Formalism.L2.SG.RowsPos.kernel_diagonal_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:04:22.775652+00:00
 -- url     : https://prove2.me/theorems/c591efd5-2ba3-57ed-9354-2b85ebfa4d52

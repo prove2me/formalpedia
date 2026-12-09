@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_db.Thm_GlobalTheory_CompanionTheory_EGlue_LeafB_norm_sum_le
 -- name    : GlobalTheory.CompanionTheory.EGlue.LeafB.norm_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:13:33.17034+00:00
 -- url     : https://prove2.me/theorems/79db5d8c-052b-59cb-ae4b-fd9ea1da0c1b

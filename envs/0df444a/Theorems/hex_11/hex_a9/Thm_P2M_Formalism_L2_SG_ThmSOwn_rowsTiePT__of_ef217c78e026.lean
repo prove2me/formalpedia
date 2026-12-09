@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a9.Thm_P2M_Formalism_L2_SG_ThmSOwn_rowsTiePT__of_ef217c78e026
 -- name    : P2M_Formalism_L2_SG_ThmSOwn_rowsTiePT__of_ef217c78e026
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:39:55.469742+00:00
 -- url     : https://prove2.me/theorems/11a92ff6-f590-560f-8dea-9dbf86631810

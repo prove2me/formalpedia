@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e0.Thm_GlobalTheory_AutGrowth_SmoothFinite_fixed_mem
 -- name    : GlobalTheory.AutGrowth.SmoothFinite.fixed_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:01:40.790188+00:00
 -- url     : https://prove2.me/theorems/74e007c1-1229-50fa-81f2-ecbd7f2bf915

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d6.Thm_GlobalTheory_JetIntegral_one_left
 -- name    : GlobalTheory.JetIntegral.one_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:50:10.561067+00:00
 -- url     : https://prove2.me/theorems/aad6225e-81ef-53ba-9030-cb8635396bfd

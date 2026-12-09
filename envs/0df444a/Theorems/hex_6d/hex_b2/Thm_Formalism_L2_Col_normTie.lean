@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b2.Thm_Formalism_L2_Col_normTie
 -- name    : Formalism.L2.Col.normTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:44:27.557516+00:00
 -- url     : https://prove2.me/theorems/6db2bf01-4385-53a2-b2e1-7027102c867d

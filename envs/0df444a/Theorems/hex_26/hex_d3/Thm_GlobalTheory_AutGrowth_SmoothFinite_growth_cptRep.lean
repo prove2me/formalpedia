@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d3.Thm_GlobalTheory_AutGrowth_SmoothFinite_growth_cptRep
 -- name    : GlobalTheory.AutGrowth.SmoothFinite.growth_cptRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:42:28.342571+00:00
 -- url     : https://prove2.me/theorems/26d3b299-f23f-5c0c-aba9-aa4e1423e3b6

@@ -23544,7 +23544,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReconfiguredTripleIntegralEqualityStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReconfiguredTripleIntegralEquality", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SiegelCompactTranslateBoundStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SiegelCompactTranslateBound", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SiegelCompactTranslateBoundStatement", "child": "Development_WeilBound_ThetaLifts_Reductions_SiegelCore", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.fderiv_chartDbarOp_diskJet2", "child": "FiniteEnergyPlane_DiskSobolevJets", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.fderiv_chartDbarOp_diskJet2", "child": "FiniteEnergyPlane_DiskSobolevJets", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.HeightDict.ev_lat_latO", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_HeightLattices_FinAlg", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.HeightDict.ev_lat_latO", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_HeightLattices_EvLatLatO", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.HeightDict.ev_lat_latO", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_HeightLattices_IsModuleTopologyTens", "via": ["solution", "statement"]}
@@ -51718,7 +51718,7 @@
 {"parent": "GlobalTheory.VacShiftB.mem_conjI_iff_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSchroedingerEigenvectorCompactCocycle", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacShiftB.mem_conjI_iff_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodModelEigenContinuous", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacShiftB.mem_conjI_iff_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocCharEqValZpow", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.surjective_of_apply_diskJet2_eq_linearization", "child": "FiniteEnergyPlane_DiskSobolevJets", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.surjective_of_apply_diskJet2_eq_linearization", "child": "FiniteEnergyPlane_DiskSobolevJets", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GelfSymm.prod_map_neg", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RightTranslateCommutesCenterAction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GelfSymm.prod_map_neg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSumOfMemMultSpan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GelfSymm.prod_map_neg", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SmoothAutomorphicFormRightTranslateFiniteAdelic", "via": ["solution", "statement"]}
@@ -84478,41 +84478,41 @@
 {"parent": "UpperTheory.V.Ws.Par.mul", "child": "Formalism.L2.Col.IntAt.mul", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Ws.Par.mul", "child": "GlobalTheory.StepData.IntM.mul", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Ws.Par.mul", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_FlagsAndDiagonals_WMConjDiagonal", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVectorsPureTensorsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVacuaLocalFactorsStableHeisenbergAwayStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaChainStepVectorLocalPureTensorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InertPlaceStabilizersFixWeilLatticeVacuumStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CmAdeleIdempotentOfPlacePropertiesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVacuumMatrixCoefficientEvenStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockOperatorActsByNoncompactQuadraticOpsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralMulConjSelf", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_PureTensorLIntertwine", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsWeilDatumOneParameterGeneratorCommutatorsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVacuumMaximalCompactCharacterRealPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DerivEqZeroOfEven", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitPlaceAdjointMatrixIsCoordinateEquivariantStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_HasDerivAtZeroAndIsTheta", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaInnerProductHermitianStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilRepActsOnPureTensorsPlacewiseStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsPureTensorBaseVectorAndLocalFactorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MaximalCompactActsOnFockVectorsBySubstitutionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsUniquePureTensorRestrictedFamilyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergTranslatesSpanDenseThetaFunctionsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AeZeroOfSmall", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeisThetaLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitPlaceMatrixCoordinateOnHalfStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RestrictedTensorBasePointNormSq", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitIdempotentBaseFunctionIdentityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PureTensorInnerProductEqFinprodLocalInnerProductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchrodingerModelIsometryHalfLatticeVolumeOneStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LocalFactorStableUnitaryGroupsAtPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergOperatorPureTensorPlaceByPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVectorsInnerEqFockInnerProductMulNormStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchrodingerModelCoordinatesBijOnAndWeilLinearStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitPlaceThetaLatticeHalvesSelfDualFramesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitPlaceLatticeStabilisersFixWeilVacuumStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContinuousMeanSquareNormWeilRepSubStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DefiniteThetaLiftLocalVectorStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVectorsPureTensorsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVacuaLocalFactorsStableHeisenbergAwayStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaChainStepVectorLocalPureTensorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InertPlaceStabilizersFixWeilLatticeVacuumStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CmAdeleIdempotentOfPlacePropertiesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVacuumMatrixCoefficientEvenStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockOperatorActsByNoncompactQuadraticOpsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralMulConjSelf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_PureTensorLIntertwine", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsWeilDatumOneParameterGeneratorCommutatorsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVacuumMaximalCompactCharacterRealPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DerivEqZeroOfEven", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitPlaceAdjointMatrixIsCoordinateEquivariantStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_HasDerivAtZeroAndIsTheta", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaInnerProductHermitianStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilRepActsOnPureTensorsPlacewiseStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsPureTensorBaseVectorAndLocalFactorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MaximalCompactActsOnFockVectorsBySubstitutionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsUniquePureTensorRestrictedFamilyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergTranslatesSpanDenseThetaFunctionsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AeZeroOfSmall", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeisThetaLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitPlaceMatrixCoordinateOnHalfStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RestrictedTensorBasePointNormSq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitIdempotentBaseFunctionIdentityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PureTensorInnerProductEqFinprodLocalInnerProductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchrodingerModelIsometryHalfLatticeVolumeOneStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LocalFactorStableUnitaryGroupsAtPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergOperatorPureTensorPlaceByPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVectorsInnerEqFockInnerProductMulNormStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchrodingerModelCoordinatesBijOnAndWeilLinearStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitPlaceThetaLatticeHalvesSelfDualFramesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitPlaceLatticeStabilisersFixWeilVacuumStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContinuousMeanSquareNormWeilRepSubStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceTensor.placeModels", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DefiniteThetaLiftLocalVectorStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipMixed.heisO_add_rat", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSplitSupportedUnitaryComponent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipMixed.heisO_add_rat", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_AdjointIsotropicDecomposition", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipMixed.heisO_add_rat", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_MemLatOIffExistsActO", "via": ["solution", "statement"]}

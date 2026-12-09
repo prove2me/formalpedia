@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ea.Thm_GlobalTheory_DblTargetTheta_keepsDiag_of_diagCols
 -- name    : GlobalTheory.DblTargetTheta.keepsDiag_of_diagCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:14:30.556124+00:00
 -- url     : https://prove2.me/theorems/a7ea0dac-1691-51f7-bc66-3e5623d90b36

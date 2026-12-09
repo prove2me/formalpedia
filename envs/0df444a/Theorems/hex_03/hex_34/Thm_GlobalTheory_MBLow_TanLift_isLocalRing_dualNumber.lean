@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_34.Thm_GlobalTheory_MBLow_TanLift_isLocalRing_dualNumber
 -- name    : GlobalTheory.MBLow.TanLift.isLocalRing_dualNumber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:56:19.026348+00:00
 -- url     : https://prove2.me/theorems/0334d55b-6498-59a9-8ca9-227486dc97d8

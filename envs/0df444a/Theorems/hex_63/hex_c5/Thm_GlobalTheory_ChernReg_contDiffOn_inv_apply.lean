@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c5.Thm_GlobalTheory_ChernReg_contDiffOn_inv_apply
 -- name    : GlobalTheory.ChernReg.contDiffOn_inv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:09:31.859591+00:00
 -- url     : https://prove2.me/theorems/63c5e4d9-95fd-56f9-bc11-800283dc65d0

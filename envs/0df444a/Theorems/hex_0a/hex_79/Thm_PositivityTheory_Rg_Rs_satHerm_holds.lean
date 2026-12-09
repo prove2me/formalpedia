@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_79.Thm_PositivityTheory_Rg_Rs_satHerm_holds
 -- name    : PositivityTheory.Rg.Rs.satHerm_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:05:09.899171+00:00
 -- url     : https://prove2.me/theorems/0a795f3b-69d8-5e48-898f-09b88e3277bb

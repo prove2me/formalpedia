@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_7c.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_cT_gram_mul_apply_1a8b41157c80
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_cT_gram_mul_apply_1a8b41157c80
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:05:18.870005+00:00
 -- url     : https://prove2.me/theorems/0c7cf6e8-9f0b-5a0a-94a1-6bb2ac6bbb0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_31.Thm_GlobalTheory_SecJet_topCoeff_mk
 -- name    : GlobalTheory.SecJet.topCoeff_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:34:31.899485+00:00
 -- url     : https://prove2.me/theorems/1731ba4a-3c8a-5265-80e8-d750f5d07da0

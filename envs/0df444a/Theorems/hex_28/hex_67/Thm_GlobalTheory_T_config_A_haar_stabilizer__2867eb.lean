@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_67.Thm_GlobalTheory_T_config_A_haar_stabilizer__2867eb
 -- name    : GlobalTheory.T.config_A_haar_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:12:40.688226+00:00
 -- url     : https://prove2.me/theorems/2867eb48-cd6b-5ef2-a398-d1cb4c58a9ee

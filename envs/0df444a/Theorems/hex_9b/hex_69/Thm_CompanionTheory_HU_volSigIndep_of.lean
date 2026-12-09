@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_69.Thm_CompanionTheory_HU_volSigIndep_of
 -- name    : CompanionTheory.HU.volSigIndep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:04:09.809481+00:00
 -- url     : https://prove2.me/theorems/9b691845-06f1-5215-957d-6f47286aa27d

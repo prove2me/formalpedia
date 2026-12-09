@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_45.Thm_GlobalTheory_SeeSaw_DenseRel_isContAut_add
 -- name    : GlobalTheory.SeeSaw.DenseRel.isContAut_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:33:38.376271+00:00
 -- url     : https://prove2.me/theorems/9e45f281-381d-5746-a527-95e5efb81983

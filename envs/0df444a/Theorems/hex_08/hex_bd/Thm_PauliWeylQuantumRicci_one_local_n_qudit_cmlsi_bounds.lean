@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_bd.Thm_PauliWeylQuantumRicci_one_local_n_qudit_cmlsi_bounds
 -- name    : PauliWeylQuantumRicci.one_local_n_qudit_cmlsi_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:35:45.190351+00:00
 -- url     : https://prove2.me/theorems/08bd47e5-0bb4-5ed0-8f61-9b6d7b42db8e

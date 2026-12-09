@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_63.Thm_GlobalTheory_MBLow_FieldIso_good_field
 -- name    : GlobalTheory.MBLow.FieldIso.good_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:52:03.17942+00:00
 -- url     : https://prove2.me/theorems/7863b804-bccd-5691-b56b-3c4fa1a71532

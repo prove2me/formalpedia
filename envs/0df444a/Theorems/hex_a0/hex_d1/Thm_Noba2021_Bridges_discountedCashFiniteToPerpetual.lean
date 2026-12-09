@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d1.Thm_Noba2021_Bridges_discountedCashFiniteToPerpetual
 -- name    : Noba2021.Bridges.discountedCashFiniteToPerpetual
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:34:06.522242+00:00
 -- url     : https://prove2.me/theorems/a0d1d7b7-419b-5e6e-a793-d2977d0dc86c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_8d.Thm_GlobalTheory_MBLow_JetBC_exists_gauge
 -- name    : GlobalTheory.MBLow.JetBC.exists_gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:49:51.05137+00:00
 -- url     : https://prove2.me/theorems/a58d1ee3-72f2-5147-8471-9e0193aebd44

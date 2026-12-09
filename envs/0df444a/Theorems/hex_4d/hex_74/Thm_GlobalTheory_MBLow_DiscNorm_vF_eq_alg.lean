@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_74.Thm_GlobalTheory_MBLow_DiscNorm_vF_eq_alg
 -- name    : GlobalTheory.MBLow.DiscNorm.vF_eq_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:08:42.596525+00:00
 -- url     : https://prove2.me/theorems/4d7467ee-af50-5ece-9e49-252ab9ee52a4

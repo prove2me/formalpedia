@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_2b.Thm_Noba2021_Bridges_realReserveMeasurableCadlagVersion
 -- name    : Noba2021.Bridges.realReserveMeasurableCadlagVersion
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:34:08.992765+00:00
 -- url     : https://prove2.me/theorems/862ba947-d85f-5ee8-918a-0dc3d42ed113

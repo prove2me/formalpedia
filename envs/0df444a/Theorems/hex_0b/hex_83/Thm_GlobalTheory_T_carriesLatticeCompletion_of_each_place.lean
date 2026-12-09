@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_83.Thm_GlobalTheory_T_carriesLatticeCompletion_of_each_place
 -- name    : GlobalTheory.T.carriesLatticeCompletion_of_each_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T05:48:33.121145+00:00
 -- url     : https://prove2.me/theorems/0b83e3aa-62f8-51fb-a01e-7f25e2035102

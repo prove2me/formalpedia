@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_11.Thm_Noba2021_Bridges_smoothedLowerCashCorrectionVanishes
 -- name    : Noba2021.Bridges.smoothedLowerCashCorrectionVanishes
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:29.325306+00:00
 -- url     : https://prove2.me/theorems/5211c1de-2027-59cb-8a47-82188c5713ea

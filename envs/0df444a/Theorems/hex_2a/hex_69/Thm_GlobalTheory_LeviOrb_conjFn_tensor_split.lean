@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_69.Thm_GlobalTheory_LeviOrb_conjFn_tensor_split
 -- name    : GlobalTheory.LeviOrb.conjFn_tensor_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:15:25.352868+00:00
 -- url     : https://prove2.me/theorems/2a69792c-3cb5-53ac-bc17-09224e303a13

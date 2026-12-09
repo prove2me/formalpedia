@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_22.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_gelfA_conj_42d4972a58ec
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_gelfA_conj_42d4972a58ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:40:17.98849+00:00
 -- url     : https://prove2.me/theorems/e722151b-f7ce-5e96-8087-a597360945d8

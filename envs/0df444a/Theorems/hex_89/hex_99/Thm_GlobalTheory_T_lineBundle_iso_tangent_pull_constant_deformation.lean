@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_99.Thm_GlobalTheory_T_lineBundle_iso_tangent_pull_constant_deformation
 -- name    : GlobalTheory.T.lineBundle_iso_tangent_pull_constant_deformation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:59:47.473143+00:00
 -- url     : https://prove2.me/theorems/8999678e-15d8-5492-9ba7-584528ab6f1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_32.Thm_GlobalTheory_DblTargetTheta_ratMx_transpose
 -- name    : GlobalTheory.DblTargetTheta.ratMx_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:14:37.217857+00:00
 -- url     : https://prove2.me/theorems/f532d115-54d6-59b2-8fae-b6cca2b36aae

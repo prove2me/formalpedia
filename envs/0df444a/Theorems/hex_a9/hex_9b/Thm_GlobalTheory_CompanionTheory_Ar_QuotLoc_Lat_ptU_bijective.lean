@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_9b.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_Lat_ptU_bijective
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.Lat.ptU_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:14:48.593756+00:00
 -- url     : https://prove2.me/theorems/a99bd24f-ea6d-592a-9787-df836eced6a4

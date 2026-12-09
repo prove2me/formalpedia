@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_39.Thm_GlobalTheory_MBLow_TwoFibres_unitS_spMap_eq
 -- name    : GlobalTheory.MBLow.TwoFibres.unitS_spMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:19:17.165138+00:00
 -- url     : https://prove2.me/theorems/9b39b685-0d78-53b0-8438-b9cd1e380d2e

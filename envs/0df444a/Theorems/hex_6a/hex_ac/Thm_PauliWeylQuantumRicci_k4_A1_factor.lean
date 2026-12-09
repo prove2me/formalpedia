@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ac.Thm_PauliWeylQuantumRicci_k4_A1_factor
 -- name    : PauliWeylQuantumRicci.k4_A1_factor
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:35:03.184554+00:00
 -- url     : https://prove2.me/theorems/6aacf18d-1f92-5f12-9639-93c34b668130

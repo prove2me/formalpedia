@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_91.Thm_Noba2021_Bridges_killedKernelExpectationRearrangement
 -- name    : Noba2021.Bridges.killedKernelExpectationRearrangement
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:48.080635+00:00
 -- url     : https://prove2.me/theorems/c991ea09-74e7-5e46-a3b3-c88eb3349e64

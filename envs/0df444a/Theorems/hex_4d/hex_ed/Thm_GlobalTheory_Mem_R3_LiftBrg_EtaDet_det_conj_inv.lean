@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ed.Thm_GlobalTheory_Mem_R3_LiftBrg_EtaDet_det_conj_inv
 -- name    : GlobalTheory.Mem.R3.LiftBrg.EtaDet.det_conj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:24:38.806767+00:00
 -- url     : https://prove2.me/theorems/4ded22bd-f1d3-5a0c-bbc5-2f28df65b9d2

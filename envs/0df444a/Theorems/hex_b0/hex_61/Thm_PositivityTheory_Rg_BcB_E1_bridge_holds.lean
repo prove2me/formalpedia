@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_61.Thm_PositivityTheory_Rg_BcB_E1_bridge_holds
 -- name    : PositivityTheory.Rg.BcB.E1.bridge_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:48:10.541085+00:00
 -- url     : https://prove2.me/theorems/b0611263-668b-5c8e-9fe8-e2959e9c149d

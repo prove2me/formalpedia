@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_46.Thm_Formalism_MainNotions_Proposition5Numerics_llPos_surj
 -- name    : Formalism.MainNotions.Proposition5Numerics.llPos_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:12:29.790724+00:00
 -- url     : https://prove2.me/theorems/a846bd00-e72b-5572-820f-287ac56a7fd2

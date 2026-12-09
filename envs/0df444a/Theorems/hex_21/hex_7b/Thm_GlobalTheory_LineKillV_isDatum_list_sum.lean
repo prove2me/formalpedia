@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_7b.Thm_GlobalTheory_LineKillV_isDatum_list_sum
 -- name    : GlobalTheory.LineKillV.isDatum_list_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:50:57.723649+00:00
 -- url     : https://prove2.me/theorems/217be959-2524-5ebb-8059-bed489bb723c

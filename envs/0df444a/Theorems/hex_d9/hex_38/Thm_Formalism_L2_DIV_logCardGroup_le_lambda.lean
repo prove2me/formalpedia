@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_38.Thm_Formalism_L2_DIV_logCardGroup_le_lambda
 -- name    : Formalism.L2.DIV.logCardGroup_le_lambda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:08:28.86391+00:00
 -- url     : https://prove2.me/theorems/d9386172-4e95-5dec-b9d5-43fe5ae5b61b

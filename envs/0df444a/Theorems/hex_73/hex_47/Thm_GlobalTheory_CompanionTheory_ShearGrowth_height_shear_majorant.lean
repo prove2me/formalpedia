@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_47.Thm_GlobalTheory_CompanionTheory_ShearGrowth_height_shear_majorant
 -- name    : GlobalTheory.CompanionTheory.ShearGrowth.height_shear_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:39:52.564304+00:00
 -- url     : https://prove2.me/theorems/7347fa47-ae74-5388-aa28-402fd0bcb8da

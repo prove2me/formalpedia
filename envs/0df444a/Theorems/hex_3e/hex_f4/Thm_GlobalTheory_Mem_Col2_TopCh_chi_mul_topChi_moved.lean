@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f4.Thm_GlobalTheory_Mem_Col2_TopCh_chi_mul_topChi_moved
 -- name    : GlobalTheory.Mem.Col2.TopCh.chi_mul_topChi_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:44:46.91525+00:00
 -- url     : https://prove2.me/theorems/3ef4b353-ba21-5094-a13b-4c1604b3a698

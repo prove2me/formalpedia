@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ac.Thm_GlobalTheory_GradedPieces_comb_map
 -- name    : GlobalTheory.GradedPieces.comb_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:47:51.35371+00:00
 -- url     : https://prove2.me/theorems/e7ac2980-04a1-5f49-b27a-3a0cd190b0dc

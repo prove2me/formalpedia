@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_03.Thm_GlobalTheory_FinPl_BoxDatum_isTheta_comb
 -- name    : GlobalTheory.FinPl.BoxDatum.isTheta_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:18:50.949877+00:00
 -- url     : https://prove2.me/theorems/dd03d4d1-daa4-5a7d-b361-e0b50e47cc9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ef.Thm_GlobalTheory_MBLow_JetGeo_valR_app
 -- name    : GlobalTheory.MBLow.JetGeo.valR_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:52:19.021968+00:00
 -- url     : https://prove2.me/theorems/f2ef30b4-231c-57e9-8c1d-7cdcf5ca11be

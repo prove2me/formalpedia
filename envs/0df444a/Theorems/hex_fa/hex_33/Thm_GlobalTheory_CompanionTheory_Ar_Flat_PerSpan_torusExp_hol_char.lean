@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_33.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_torusExp_hol_char
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.torusExp_hol_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:50:18.724129+00:00
 -- url     : https://prove2.me/theorems/fa3330b2-99f6-5e76-ab9c-dbeed484738c

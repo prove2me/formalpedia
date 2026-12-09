@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e8.Thm_GlobalTheory_MajHarnack_herm_split
 -- name    : GlobalTheory.MajHarnack.herm_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:16:25.42391+00:00
 -- url     : https://prove2.me/theorems/56e8f877-c89e-5f35-8f8d-c7f6dcae949f

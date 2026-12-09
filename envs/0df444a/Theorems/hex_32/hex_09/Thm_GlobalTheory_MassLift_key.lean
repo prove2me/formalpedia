@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_09.Thm_GlobalTheory_MassLift_key
 -- name    : GlobalTheory.MassLift.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:54:59.807504+00:00
 -- url     : https://prove2.me/theorems/320915a5-df1d-5cd7-9993-8998f83d408b

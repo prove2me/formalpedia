@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d8.Thm_Noba2021_Bridges_positiveBarrierActualCanonicalPaths
 -- name    : Noba2021.Bridges.positiveBarrierActualCanonicalPaths
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:48.168491+00:00
 -- url     : https://prove2.me/theorems/d9d811b8-cc5f-515e-8c2f-70d1c0078d2d

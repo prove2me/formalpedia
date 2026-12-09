@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_60.Thm_GlobalTheory_MBLow_Cl_Exp_leftComponent_assemble
 -- name    : GlobalTheory.MBLow.Cl.Exp.leftComponent_assemble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:52:54.569952+00:00
 -- url     : https://prove2.me/theorems/8260969a-86ad-5de8-aa5e-c1d207ae27fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_76.Thm_GlobalTheory_MBLow_OrdRing_evLoc_algebraMap
 -- name    : GlobalTheory.MBLow.OrdRing.evLoc_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:52:34.779068+00:00
 -- url     : https://prove2.me/theorems/7e76dbe2-6c82-506d-9fe9-11335f074f49

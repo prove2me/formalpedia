@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2b.Thm_PositivityTheory_Rg_BcB_E1_kernel_operator_exists_holds
 -- name    : PositivityTheory.Rg.BcB.E1.kernel_operator_exists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:05:02.018554+00:00
 -- url     : https://prove2.me/theorems/3b2bcc4b-44f0-5d06-a7b6-243cb744495f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f3.Thm_PauliWeylQuantumRicci_ancilla_1q_strict_drop
 -- name    : PauliWeylQuantumRicci.ancilla_1q_strict_drop
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-09T17:37:03.004887+00:00
 -- url     : https://prove2.me/theorems/0bf34fcc-493a-5053-a6f5-eb00ebef660f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_02.Thm_GlobalTheory_ThetaConst_IsTauRule_mem_sec
 -- name    : GlobalTheory.ThetaConst.IsTauRule.mem_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:49:41.963973+00:00
 -- url     : https://prove2.me/theorems/2302d10e-cb12-57b5-8beb-b48667968687

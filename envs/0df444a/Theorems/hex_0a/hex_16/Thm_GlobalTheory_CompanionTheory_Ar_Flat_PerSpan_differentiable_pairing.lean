@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_16.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_differentiable_pairing
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.differentiable_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:19:38.646635+00:00
 -- url     : https://prove2.me/theorems/0a16da1b-c01b-5c47-95f0-56a12753fc09

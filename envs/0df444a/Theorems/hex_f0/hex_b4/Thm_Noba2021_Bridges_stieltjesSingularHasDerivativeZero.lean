@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b4.Thm_Noba2021_Bridges_stieltjesSingularHasDerivativeZero
 -- name    : Noba2021.Bridges.stieltjesSingularHasDerivativeZero
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:11.249374+00:00
 -- url     : https://prove2.me/theorems/f0b4f638-0750-5216-9fbd-ffec1063681f

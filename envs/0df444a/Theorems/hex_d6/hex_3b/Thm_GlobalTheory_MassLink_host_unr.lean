@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_3b.Thm_GlobalTheory_MassLink_host_unr
 -- name    : GlobalTheory.MassLink.host_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:26:54.35115+00:00
 -- url     : https://prove2.me/theorems/d63bd391-f29f-552b-bca0-0435bceacd4d

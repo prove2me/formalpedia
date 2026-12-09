@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6a.Thm_Formalism_L2_Col_clXQ_xiLawQ_ev
 -- name    : Formalism.L2.Col.clXQ_xiLawQ_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:01:29.45166+00:00
 -- url     : https://prove2.me/theorems/566aa3e5-d339-544c-9109-6f9627f717e5

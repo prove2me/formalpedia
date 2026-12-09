@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_0e.Thm_GlobalTheory_IkedaSch_integrable_slice
 -- name    : GlobalTheory.IkedaSch.integrable_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:17:05.745676+00:00
 -- url     : https://prove2.me/theorems/010ee457-1ddc-517f-978f-2709de1b2a72

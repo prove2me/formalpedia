@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f6.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_three_level_le_eps_prime
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.three_level_le_eps_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:09:10.04138+00:00
 -- url     : https://prove2.me/theorems/0cf606db-bc84-5917-81c9-e1c8d2a48151

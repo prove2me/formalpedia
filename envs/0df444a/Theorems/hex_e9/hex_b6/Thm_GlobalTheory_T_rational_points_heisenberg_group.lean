@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_b6.Thm_GlobalTheory_T_rational_points_heisenberg_group
 -- name    : GlobalTheory.T.rational_points_heisenberg_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:46:57.389003+00:00
 -- url     : https://prove2.me/theorems/e9b6460a-3c22-5c88-a3f5-790f4c99f388

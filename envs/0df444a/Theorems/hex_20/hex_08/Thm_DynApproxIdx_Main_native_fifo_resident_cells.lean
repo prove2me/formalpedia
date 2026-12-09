@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_08.Thm_DynApproxIdx_Main_native_fifo_resident_cells
 -- name    : DynApproxIdx.Main.native_fifo_resident_cells
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-09T17:06:00.231906+00:00
 -- url     : https://prove2.me/theorems/2008a756-9440-5cc0-bac0-904d5cb984e7

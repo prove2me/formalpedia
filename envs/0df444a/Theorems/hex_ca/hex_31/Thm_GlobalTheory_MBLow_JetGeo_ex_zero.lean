@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_31.Thm_GlobalTheory_MBLow_JetGeo_ex_zero
 -- name    : GlobalTheory.MBLow.JetGeo.ex_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:49:50.463783+00:00
 -- url     : https://prove2.me/theorems/ca31b99a-1e1c-56e8-a732-dfd5f1adc215

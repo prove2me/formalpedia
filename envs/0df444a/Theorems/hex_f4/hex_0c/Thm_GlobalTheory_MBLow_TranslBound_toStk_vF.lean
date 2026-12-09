@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0c.Thm_GlobalTheory_MBLow_TranslBound_toStk_vF
 -- name    : GlobalTheory.MBLow.TranslBound.toStk_vF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:18:23.751368+00:00
 -- url     : https://prove2.me/theorems/f40c5a1f-9f28-5f21-81e8-b209afeb9f21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_33.Thm_Noba2021_Bridges_independentMarkTimeAETransfer
 -- name    : Noba2021.Bridges.independentMarkTimeAETransfer
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:46.207665+00:00
 -- url     : https://prove2.me/theorems/ea33e0ce-0d9e-532c-816c-069bc227de37

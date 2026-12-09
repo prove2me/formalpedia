@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8d.Thm_GlobalTheory_CompanionTheory_SigL_abs_shear
 -- name    : GlobalTheory.CompanionTheory.SigL.abs_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:06:26.958846+00:00
 -- url     : https://prove2.me/theorems/cd8dfab3-ceee-5eef-b899-3ee21743f01c

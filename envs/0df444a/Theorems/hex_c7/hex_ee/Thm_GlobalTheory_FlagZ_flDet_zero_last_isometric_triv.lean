@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ee.Thm_GlobalTheory_FlagZ_flDet_zero_last_isometric_triv
 -- name    : GlobalTheory.FlagZ.flDet_zero_last_isometric_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:18:38.032355+00:00
 -- url     : https://prove2.me/theorems/c7eef8e6-197c-50e4-a01d-109f50d1626d

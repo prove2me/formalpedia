@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_35.Thm_Noba2021_Bridges_triplePositiveAverageLocalBound
 -- name    : Noba2021.Bridges.triplePositiveAverageLocalBound
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T18:22:08.579745+00:00
 -- url     : https://prove2.me/theorems/84354f83-bb7a-59f7-a26a-6c091a6b3c53

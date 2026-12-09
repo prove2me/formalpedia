@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_63.Thm_Formalism_L2_DIV_delta_mul_Q_le_one
 -- name    : Formalism.L2.DIV.delta_mul_Q_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:07:36.209991+00:00
 -- url     : https://prove2.me/theorems/6b63064d-0103-50dc-9c94-c2aa669b8281

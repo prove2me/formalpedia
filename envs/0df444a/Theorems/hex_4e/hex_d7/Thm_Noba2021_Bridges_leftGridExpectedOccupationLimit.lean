@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d7.Thm_Noba2021_Bridges_leftGridExpectedOccupationLimit
 -- name    : Noba2021.Bridges.leftGridExpectedOccupationLimit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:02.972085+00:00
 -- url     : https://prove2.me/theorems/4ed74340-0957-5683-8ee8-eca802ef3a48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b2.Thm_GlobalTheory_FixLev_fixLev_compact_open
 -- name    : GlobalTheory.FixLev.fixLev_compact_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:09:33.917794+00:00
 -- url     : https://prove2.me/theorems/d6b22456-52aa-56ef-bbf7-71fa6c0157fa

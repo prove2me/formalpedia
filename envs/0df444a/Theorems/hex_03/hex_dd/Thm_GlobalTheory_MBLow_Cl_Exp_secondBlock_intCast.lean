@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_dd.Thm_GlobalTheory_MBLow_Cl_Exp_secondBlock_intCast
 -- name    : GlobalTheory.MBLow.Cl.Exp.secondBlock_intCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:52:54.869604+00:00
 -- url     : https://prove2.me/theorems/03ddb07e-441a-5ee8-aecf-d1e702fc03ea

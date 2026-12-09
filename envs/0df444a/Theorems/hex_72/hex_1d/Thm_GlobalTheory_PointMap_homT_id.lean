@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_1d.Thm_GlobalTheory_PointMap_homT_id
 -- name    : GlobalTheory.PointMap.homT_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:30:28.466507+00:00
 -- url     : https://prove2.me/theorems/721da55c-ce79-5120-beec-4821f8290aa5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_16.Thm_GlobalTheory_LastSrcSlice_sb_of_sbHalf
 -- name    : GlobalTheory.LastSrcSlice.sb_of_sbHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:22:51.746627+00:00
 -- url     : https://prove2.me/theorems/6216f73a-1991-5532-925b-2f6663e9ba6c

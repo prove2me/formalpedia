@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ea.Thm_GlobalTheory_FlipVac_exists_gauss_vac
 -- name    : GlobalTheory.FlipVac.exists_gauss_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:07:27.725117+00:00
 -- url     : https://prove2.me/theorems/f2eac8bc-3f51-5495-877a-3891e7afab73

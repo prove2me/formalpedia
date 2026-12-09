@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_80.Thm_GlobalTheory_CompanionTheory_SigL_rh_add_zero
 -- name    : GlobalTheory.CompanionTheory.SigL.rh_add_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:49:16.517847+00:00
 -- url     : https://prove2.me/theorems/6b80250e-f331-522d-ac20-e8f7107bde98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ce.Thm_Formalism_MainNotions_Proposition5Numerics_Bo_ge
 -- name    : Formalism.MainNotions.Proposition5Numerics.Bo_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:46:43.17729+00:00
 -- url     : https://prove2.me/theorems/fcce8c0b-112b-589c-875a-f4ea74cd51e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f8.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_foldr_slice_2605704ecc79
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_foldr_slice_2605704ecc79
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:35:35.240237+00:00
 -- url     : https://prove2.me/theorems/16f88ed8-db92-564b-a2ed-9a85c4a4a773

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_5a.Thm_GlobalTheory_T_truncation_family_levi_shift
 -- name    : GlobalTheory.T.truncation_family_levi_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:12:34.800259+00:00
 -- url     : https://prove2.me/theorems/365ae068-fb9d-5e1f-983b-4dd5d62a826b

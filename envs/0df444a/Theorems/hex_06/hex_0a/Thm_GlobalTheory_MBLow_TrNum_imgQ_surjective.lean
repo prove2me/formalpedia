@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_0a.Thm_GlobalTheory_MBLow_TrNum_imgQ_surjective
 -- name    : GlobalTheory.MBLow.TrNum.imgQ_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:22:28.344029+00:00
 -- url     : https://prove2.me/theorems/060af6a8-5840-53d2-8fb1-0eb0f5450333

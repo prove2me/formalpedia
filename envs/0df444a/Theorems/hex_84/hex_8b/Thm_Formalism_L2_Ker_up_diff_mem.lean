@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_8b.Thm_Formalism_L2_Ker_up_diff_mem
 -- name    : Formalism.L2.Ker.up_diff_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:07:03.272473+00:00
 -- url     : https://prove2.me/theorems/848b6d4d-78f6-5f28-a9b5-05ea871c5cc4

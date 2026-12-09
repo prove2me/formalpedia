@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_6d.Thm_GlobalTheory_FlatSup_sfinite_fin
 -- name    : GlobalTheory.FlatSup.sfinite_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:17:21.143279+00:00
 -- url     : https://prove2.me/theorems/db6d2623-bddb-5280-9ff1-310c430da229

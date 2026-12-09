@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_cf.Thm_GlobalTheory_FinPl_BoxDatum_boxMap_apply
 -- name    : GlobalTheory.FinPl.BoxDatum.boxMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:53:25.867689+00:00
 -- url     : https://prove2.me/theorems/44cfb646-ddaf-5714-b4e1-895de4789def

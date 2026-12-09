@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_39.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_standard_three_block_index_c619b290c33d
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_standard_three_block_index_c619b290c33d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:05:43.282863+00:00
 -- url     : https://prove2.me/theorems/be399291-31fc-5fe9-8014-9b7f7f0b671f

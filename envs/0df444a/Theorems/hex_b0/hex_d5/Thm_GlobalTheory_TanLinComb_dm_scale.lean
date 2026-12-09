@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d5.Thm_GlobalTheory_TanLinComb_dm_scale
 -- name    : GlobalTheory.TanLinComb.dm_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:35:27.380413+00:00
 -- url     : https://prove2.me/theorems/b0d5029c-cbc5-5947-bd36-726323b935dc

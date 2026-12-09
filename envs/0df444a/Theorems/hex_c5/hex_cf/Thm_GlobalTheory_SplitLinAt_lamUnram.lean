@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_cf.Thm_GlobalTheory_SplitLinAt_lamUnram
 -- name    : GlobalTheory.SplitLinAt.lamUnram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:57:50.677823+00:00
 -- url     : https://prove2.me/theorems/c5cf730f-4a86-5112-8931-769a0e022a43

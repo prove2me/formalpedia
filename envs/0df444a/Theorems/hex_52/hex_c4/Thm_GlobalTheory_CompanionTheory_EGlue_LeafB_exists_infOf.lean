@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c4.Thm_GlobalTheory_CompanionTheory_EGlue_LeafB_exists_infOf
 -- name    : GlobalTheory.CompanionTheory.EGlue.LeafB.exists_infOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:13:29.607982+00:00
 -- url     : https://prove2.me/theorems/52c496c7-06b9-598c-9980-68c448bda8ad

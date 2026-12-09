@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ac.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_ofFibre_mul
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.ofFibre_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:52:20.297473+00:00
 -- url     : https://prove2.me/theorems/eeac17ae-477b-5f83-9cc2-5982f1f5f650

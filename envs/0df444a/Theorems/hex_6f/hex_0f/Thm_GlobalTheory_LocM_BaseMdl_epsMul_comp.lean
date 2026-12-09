@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_0f.Thm_GlobalTheory_LocM_BaseMdl_epsMul_comp
 -- name    : GlobalTheory.LocM.BaseMdl.epsMul_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:44:50.708082+00:00
 -- url     : https://prove2.me/theorems/6f0f1c74-54ca-54dc-be1f-8434ad18c23d

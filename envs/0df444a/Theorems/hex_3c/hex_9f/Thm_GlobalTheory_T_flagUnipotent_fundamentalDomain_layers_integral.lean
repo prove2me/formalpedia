@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_9f.Thm_GlobalTheory_T_flagUnipotent_fundamentalDomain_layers_integral
 -- name    : GlobalTheory.T.flagUnipotent_fundamentalDomain_layers_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:14:30.509881+00:00
 -- url     : https://prove2.me/theorems/3c9fec6f-5bd9-5e1a-9a39-cbab565b91f6

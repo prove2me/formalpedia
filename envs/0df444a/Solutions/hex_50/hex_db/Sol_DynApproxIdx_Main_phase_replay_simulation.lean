@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.phase_replay_simulation
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-09T12:29:28.273648+00:00
 -- url     : https://prove2.me/submissions/562bc0e3-c592-4b87-9752-00a9e0a59476
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_04.hex_df.Thm_DynBrooks_adaptive_coin_routing
 import Theorems.hex_75.hex_fc.Thm_DynApproxIdx_Main_replay_queue_catches_up

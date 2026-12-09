@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_0b.Thm_GlobalTheory_MBLow_exists_form_of_discrete_norms
 -- name    : GlobalTheory.MBLow.exists_form_of_discrete_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:22:19.276746+00:00
 -- url     : https://prove2.me/theorems/1e0b0f8e-fc48-5b47-88f2-439ec1fd7962

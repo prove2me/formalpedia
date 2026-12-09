@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_16.Thm_Noba2021_Bridges_independentDiffuseAvoidsCountablePathSet
 -- name    : Noba2021.Bridges.independentDiffuseAvoidsCountablePathSet
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T19:33:17.030836+00:00
 -- url     : https://prove2.me/theorems/bb16dfe9-f1c1-5cb5-af32-2c1b18715dce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_2a.Thm_GlobalTheory_MBLow_trF_dualPoint_of_isPull
 -- name    : GlobalTheory.MBLow.trF_dualPoint_of_isPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:23:24.419421+00:00
 -- url     : https://prove2.me/theorems/092a4341-c079-5eb7-b753-88077ca3e919

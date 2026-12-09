@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0f.Thm_GlobalTheory_MBLow_Cl_Exp_dotProduct_mulVec_eq_transpose_mulVec
 -- name    : GlobalTheory.MBLow.Cl.Exp.dotProduct_mulVec_eq_transpose_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:55:38.592402+00:00
 -- url     : https://prove2.me/theorems/030fe2c9-0d6d-5105-9f96-a727efc3b6c1

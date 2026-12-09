@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_89.Thm_GlobalTheory_SplitTransportPair_shape
 -- name    : GlobalTheory.SplitTransportPair.shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:11:15.162429+00:00
 -- url     : https://prove2.me/theorems/cc89897c-4540-5816-9c07-c369aa50cb34

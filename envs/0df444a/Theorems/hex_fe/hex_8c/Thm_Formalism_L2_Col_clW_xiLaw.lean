@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_8c.Thm_Formalism_L2_Col_clW_xiLaw
 -- name    : Formalism.L2.Col.clW_xiLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:01:52.344156+00:00
 -- url     : https://prove2.me/theorems/fe8cc4a9-a44b-50dc-b607-065fda5301d3

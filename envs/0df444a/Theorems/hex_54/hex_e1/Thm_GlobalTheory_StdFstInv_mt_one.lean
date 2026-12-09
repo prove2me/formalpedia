@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e1.Thm_GlobalTheory_StdFstInv_mt_one
 -- name    : GlobalTheory.StdFstInv.mt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:09:37.94293+00:00
 -- url     : https://prove2.me/theorems/54e1dda7-ca40-55ee-8b91-96a6db93c9b1
