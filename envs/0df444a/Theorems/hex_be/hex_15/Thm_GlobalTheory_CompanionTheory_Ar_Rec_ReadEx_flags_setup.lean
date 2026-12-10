@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_15.Thm_GlobalTheory_CompanionTheory_Ar_Rec_ReadEx_flags_setup
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.ReadEx.flags_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:10:49.10074+00:00
 -- url     : https://prove2.me/theorems/be151c03-d77f-5cda-a281-ddf098317775

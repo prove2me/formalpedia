@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_10.Thm_GlobalTheory_Fam_OffLevel_latV_eq_of_moves
 -- name    : GlobalTheory.Fam.OffLevel.latV_eq_of_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:31:41.29362+00:00
 -- url     : https://prove2.me/theorems/4810a68a-9762-5254-9623-72a2080e53ca

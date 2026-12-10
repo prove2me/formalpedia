@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_04.Thm_Mata2024_Bridges_levySmallTimeMixedMomentFromUnitMoment
 -- name    : Mata2024.Bridges.levySmallTimeMixedMomentFromUnitMoment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:48:45.237636+00:00
 -- url     : https://prove2.me/theorems/d804280e-bc5e-5ad8-8721-a97189d5a8e3

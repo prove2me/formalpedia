@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a1.Thm_GlobalTheory_Mem_JPin_seeEx_joinPin
 -- name    : GlobalTheory.Mem.JPin.seeEx_joinPin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:58:57.709681+00:00
 -- url     : https://prove2.me/theorems/fea1fff5-fee8-5c81-b4a9-fd9ed5a8673a

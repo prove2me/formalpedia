@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d1.Thm_GlobalTheory_T_isIntegral_smoothProjectiveModification_of_nonempty
 -- name    : GlobalTheory.T.isIntegral_smoothProjectiveModification_of_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:09:52.881538+00:00
 -- url     : https://prove2.me/theorems/2fd111da-888f-55fc-9c60-d8775e40b5a7

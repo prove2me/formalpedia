@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_2c.Thm_Mata2024_barrier_terminal_derivative
 -- name    : Mata2024.barrier_terminal_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:18:27.566169+00:00
 -- url     : https://prove2.me/theorems/462c48c0-3632-503f-b3f0-5b8ba3cad411

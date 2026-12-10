@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_bb.Thm_GlobalTheory_Mem_Col2_TC_piSide_std
 -- name    : GlobalTheory.Mem.Col2.TC.piSide_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:35:10.025568+00:00
 -- url     : https://prove2.me/theorems/d8bb0e0f-fa41-5b2a-b2e6-6457ca349846

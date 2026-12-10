@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e0.Thm_GlobalTheory_T_chainStep_weight_arithmetic
 -- name    : GlobalTheory.T.chainStep_weight_arithmetic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:44:55.284921+00:00
 -- url     : https://prove2.me/theorems/c8e024c7-8325-56b9-8bbb-a2017f2f84d4

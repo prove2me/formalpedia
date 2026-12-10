@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_47.Thm_GlobalTheory_AdicConverge_jetCoef_add
 -- name    : GlobalTheory.AdicConverge.jetCoef_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:39:35.454752+00:00
 -- url     : https://prove2.me/theorems/8d471d44-2434-531d-849d-faadfc57819d

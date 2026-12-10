@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_3e.Thm_GlobalTheory_CompanionTheory_HyperbolicDecompositionLaw_exists_block
 -- name    : GlobalTheory.CompanionTheory.HyperbolicDecompositionLaw.exists_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:52:51.25647+00:00
 -- url     : https://prove2.me/theorems/cf3e3137-a1a2-5bc7-a556-9144aa09a5b4

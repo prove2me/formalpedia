@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_21.Thm_GlobalTheory_PDivGroup_ker_verschiebung_le_of_residueField
 -- name    : GlobalTheory.PDivGroup.ker_verschiebung_le_of_residueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:07:28.051686+00:00
 -- url     : https://prove2.me/theorems/ce21f0e1-456e-5352-b74b-f1d084f83f26

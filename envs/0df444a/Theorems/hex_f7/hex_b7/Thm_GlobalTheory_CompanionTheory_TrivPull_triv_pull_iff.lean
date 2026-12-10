@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b7.Thm_GlobalTheory_CompanionTheory_TrivPull_triv_pull_iff
 -- name    : GlobalTheory.CompanionTheory.TrivPull.triv_pull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:54:08.255382+00:00
 -- url     : https://prove2.me/theorems/f7b799ee-3a96-5b4d-a9ad-85227b5feeb0

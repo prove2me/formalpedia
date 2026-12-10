@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_29.Thm_P2M_GlobalTheory_NefCuspGrowth_cls_L__nsmul_07dbdab99bce
 -- name    : P2M_GlobalTheory_NefCuspGrowth_cls_L__nsmul_07dbdab99bce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:57:32.238253+00:00
 -- url     : https://prove2.me/theorems/6d29289a-5a19-5a4f-9f21-bb097dd7bbde

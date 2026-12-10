@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d3.Thm_GlobalTheory_FieldPolyZ_exists_isHomogeneous_secZ
 -- name    : GlobalTheory.FieldPolyZ.exists_isHomogeneous_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:39:16.038985+00:00
 -- url     : https://prove2.me/theorems/e6d312e6-81c3-5dc4-ba10-d16549c8f45c

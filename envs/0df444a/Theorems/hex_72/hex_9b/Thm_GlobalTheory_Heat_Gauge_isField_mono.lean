@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_9b.Thm_GlobalTheory_Heat_Gauge_isField_mono
 -- name    : GlobalTheory.Heat.Gauge.isField_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:29:46.894673+00:00
 -- url     : https://prove2.me/theorems/729bd184-f8cd-5b4f-aa97-6c4e8003c6e5

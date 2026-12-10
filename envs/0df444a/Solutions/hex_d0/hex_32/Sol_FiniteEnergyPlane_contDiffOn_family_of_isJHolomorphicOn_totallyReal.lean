@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.contDiffOn_family_of_isJHolomorphicOn_totallyReal
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-10T09:35:54.420764+00:00
 -- url     : https://prove2.me/submissions/f13f2cb8-9eb8-42f0-9ccb-312eaa15cf5f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_15.hex_9a.Def_JHolomorphic_Setting
 import Theorems.hex_54.hex_9f.Thm_FiniteEnergyPlane_exists_deriv_sequence_of_clm_family

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_4a.Thm_GlobalTheory_Mem_Top_Bl_FTypeG_of_kapDef
 -- name    : GlobalTheory.Mem.Top.Bl.FTypeG_of_kapDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:44:55.029186+00:00
 -- url     : https://prove2.me/theorems/114a979a-a3ad-50e5-b531-b8588dba10cd

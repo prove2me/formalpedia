@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d8.Thm_GlobalTheory_formallyUnramified_of_dvr_of_essFiniteType
 -- name    : GlobalTheory.formallyUnramified_of_dvr_of_essFiniteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:57:05.301149+00:00
 -- url     : https://prove2.me/theorems/e3d8f51e-d7b3-5eb5-b6aa-6d36e7c74de9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f1.Thm_GlobalTheory_PDivGroup_exists_prim_pow
 -- name    : GlobalTheory.PDivGroup.exists_prim_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:11:24.326984+00:00
 -- url     : https://prove2.me/theorems/4ef1e0eb-9f47-54cd-bcdc-b064d7434c37

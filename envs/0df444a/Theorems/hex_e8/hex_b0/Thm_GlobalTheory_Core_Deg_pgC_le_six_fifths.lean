@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b0.Thm_GlobalTheory_Core_Deg_pgC_le_six_fifths
 -- name    : GlobalTheory.Core.Deg.pgC_le_six_fifths
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:52:47.153238+00:00
 -- url     : https://prove2.me/theorems/e8b057ac-4395-5718-a835-8505ad7dc1c6

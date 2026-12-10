@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_9f.Thm_GlobalTheory_TwV_Xc_sameOff_of_isPt
 -- name    : GlobalTheory.TwV.Xc.sameOff_of_isPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:48:18.065807+00:00
 -- url     : https://prove2.me/theorems/929ffce1-a064-5bb3-b5cd-65ba8d09545b

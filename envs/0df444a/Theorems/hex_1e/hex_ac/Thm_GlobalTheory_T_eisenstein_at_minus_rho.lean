@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ac.Thm_GlobalTheory_T_eisenstein_at_minus_rho
 -- name    : GlobalTheory.T.eisenstein_at_minus_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:21:55.129307+00:00
 -- url     : https://prove2.me/theorems/1eacd40c-eb4f-505e-b7fe-32bfd2387e7c

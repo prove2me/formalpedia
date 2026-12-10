@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e1.Thm_GlobalTheory_RefGlob_exists_integer_congr
 -- name    : GlobalTheory.RefGlob.exists_integer_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:00:55.847155+00:00
 -- url     : https://prove2.me/theorems/30e15189-573a-5fe0-85b7-6f5387e06759

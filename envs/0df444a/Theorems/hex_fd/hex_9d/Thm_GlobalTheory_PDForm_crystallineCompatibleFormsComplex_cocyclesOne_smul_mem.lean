@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_9d.Thm_GlobalTheory_PDForm_crystallineCompatibleFormsComplex_cocyclesOne_smul_mem
 -- name    : GlobalTheory.PDForm.crystallineCompatibleFormsComplex_cocyclesOne_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:51:35.40625+00:00
 -- url     : https://prove2.me/theorems/fd9d15d6-56c9-572b-b3fd-d49878d2026c

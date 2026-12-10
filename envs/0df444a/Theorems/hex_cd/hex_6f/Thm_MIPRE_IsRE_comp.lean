@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_6f.Thm_MIPRE_IsRE_comp
 -- name    : MIPRE.IsRE.comp
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T14:08:37.60674+00:00
 -- url     : https://prove2.me/theorems/cd6f5a4b-6da5-5adc-866d-0954683464da

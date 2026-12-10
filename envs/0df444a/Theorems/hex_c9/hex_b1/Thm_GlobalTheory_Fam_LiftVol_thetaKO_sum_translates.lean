@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_b1.Thm_GlobalTheory_Fam_LiftVol_thetaKO_sum_translates
 -- name    : GlobalTheory.Fam.LiftVol.thetaKO_sum_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:10:42.380695+00:00
 -- url     : https://prove2.me/theorems/c9b1c29b-57f4-526d-ac90-c3e4d550f8c7

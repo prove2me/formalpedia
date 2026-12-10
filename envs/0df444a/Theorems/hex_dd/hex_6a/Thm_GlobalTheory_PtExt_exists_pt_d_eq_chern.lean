@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_6a.Thm_GlobalTheory_PtExt_exists_pt_d_eq_chern
 -- name    : GlobalTheory.PtExt.exists_pt_d_eq_chern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:17:29.594562+00:00
 -- url     : https://prove2.me/theorems/dd6a255c-fb66-5ab7-9553-bb6fa770e206

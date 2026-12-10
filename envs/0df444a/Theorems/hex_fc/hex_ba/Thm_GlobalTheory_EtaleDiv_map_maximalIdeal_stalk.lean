@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ba.Thm_GlobalTheory_EtaleDiv_map_maximalIdeal_stalk
 -- name    : GlobalTheory.EtaleDiv.map_maximalIdeal_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:35:21.199796+00:00
 -- url     : https://prove2.me/theorems/fcba93da-1224-55ea-8652-81ec8df2715d

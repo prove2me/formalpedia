@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_3f.Thm_GlobalTheory_TanLiftPull_toUnit_left_eq
 -- name    : GlobalTheory.TanLiftPull.toUnit_left_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:56:34.627724+00:00
 -- url     : https://prove2.me/theorems/cf3f2468-40cf-5ee8-90e1-60540602f90d

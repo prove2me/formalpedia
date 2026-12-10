@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_82.Thm_GlobalTheory_KZ_ES_CoprimeDescent_exists_lift
 -- name    : GlobalTheory.KZ.ES.CoprimeDescent.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:30:51.723804+00:00
 -- url     : https://prove2.me/theorems/e0825be9-5cce-52e0-8e07-f5bba886090a

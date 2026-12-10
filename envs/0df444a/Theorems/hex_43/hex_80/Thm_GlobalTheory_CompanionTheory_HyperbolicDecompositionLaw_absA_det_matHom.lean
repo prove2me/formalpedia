@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_80.Thm_GlobalTheory_CompanionTheory_HyperbolicDecompositionLaw_absA_det_matHom
 -- name    : GlobalTheory.CompanionTheory.HyperbolicDecompositionLaw.absA_det_matHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:53:28.948022+00:00
 -- url     : https://prove2.me/theorems/4380e847-ae75-507e-9fec-881618231029

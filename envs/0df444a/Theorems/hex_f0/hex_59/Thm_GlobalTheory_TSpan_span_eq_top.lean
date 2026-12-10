@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_59.Thm_GlobalTheory_TSpan_span_eq_top
 -- name    : GlobalTheory.TSpan.span_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:23:06.376268+00:00
 -- url     : https://prove2.me/theorems/f059839d-35ae-5874-933a-57cb097bc753

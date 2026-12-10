@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_fa.Thm_SheetDecomposition_cover_seq
 -- name    : SheetDecomposition.cover_seq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:14:45.45321+00:00
 -- url     : https://prove2.me/theorems/0cfa2c99-3d7c-57fa-b503-8c7fba679c19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_49.Thm_GlobalTheory_LatMoveStd_unitary
 -- name    : GlobalTheory.LatMoveStd.unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:28:43.296819+00:00
 -- url     : https://prove2.me/theorems/5749aae1-7f56-56dd-b5b6-5d1c604a865f

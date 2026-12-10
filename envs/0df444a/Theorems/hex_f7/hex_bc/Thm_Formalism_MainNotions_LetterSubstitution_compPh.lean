@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_bc.Thm_Formalism_MainNotions_LetterSubstitution_compPh
 -- name    : Formalism.MainNotions.LetterSubstitution.compPh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:48:19.809427+00:00
 -- url     : https://prove2.me/theorems/f7bcccca-801e-55e8-afab-30980b16aafa

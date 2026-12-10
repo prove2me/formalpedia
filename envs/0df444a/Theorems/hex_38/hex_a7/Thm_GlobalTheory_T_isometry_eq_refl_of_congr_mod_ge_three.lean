@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a7.Thm_GlobalTheory_T_isometry_eq_refl_of_congr_mod_ge_three
 -- name    : GlobalTheory.T.isometry_eq_refl_of_congr_mod_ge_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:12:56.430933+00:00
 -- url     : https://prove2.me/theorems/38a79af1-9ece-5f04-9ba9-8d88edb1a041

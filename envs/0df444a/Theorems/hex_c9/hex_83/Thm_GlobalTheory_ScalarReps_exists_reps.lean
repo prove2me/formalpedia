@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_83.Thm_GlobalTheory_ScalarReps_exists_reps
 -- name    : GlobalTheory.ScalarReps.exists_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:05:19.851057+00:00
 -- url     : https://prove2.me/theorems/c983ad13-51a0-5061-99c4-37c81e2267ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_45.Thm_P2M_GlobalTheory_MiTop_AtReal_heq_fin__cdcdda45a7f1
 -- name    : P2M_GlobalTheory_MiTop_AtReal_heq_fin__cdcdda45a7f1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:03:11.205617+00:00
 -- url     : https://prove2.me/theorems/d945e5b4-a3b6-5e76-9b44-f91960a24f87

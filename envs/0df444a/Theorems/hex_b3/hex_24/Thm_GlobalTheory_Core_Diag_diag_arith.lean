@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_24.Thm_GlobalTheory_Core_Diag_diag_arith
 -- name    : GlobalTheory.Core.Diag.diag_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:59:27.781325+00:00
 -- url     : https://prove2.me/theorems/b324a213-75e9-51b7-9d3d-a064eb0edbdd

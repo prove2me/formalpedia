@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1b.Thm_GlobalTheory_T_finiteDimensional_cuspForms_definiteUnitaryFlagDomain
 -- name    : GlobalTheory.T.finiteDimensional_cuspForms_definiteUnitaryFlagDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:46:33.140483+00:00
 -- url     : https://prove2.me/theorems/8f1b81c9-814f-58f9-830e-5762c936acc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f2.Thm_GlobalTheory_DefPt_ArchVal_exists_homN_eq
 -- name    : GlobalTheory.DefPt.ArchVal.exists_homN_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:55:38.903177+00:00
 -- url     : https://prove2.me/theorems/d7f295b0-abf5-55f4-9b12-bb9b0c8a4392

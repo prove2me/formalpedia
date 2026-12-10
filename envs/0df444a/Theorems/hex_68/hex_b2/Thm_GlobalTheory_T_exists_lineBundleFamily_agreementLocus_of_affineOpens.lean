@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b2.Thm_GlobalTheory_T_exists_lineBundleFamily_agreementLocus_of_affineOpens
 -- name    : GlobalTheory.T.exists_lineBundleFamily_agreementLocus_of_affineOpens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:01:19.124729+00:00
 -- url     : https://prove2.me/theorems/68b225f0-9d9c-5be6-a62a-8fbb6371988f

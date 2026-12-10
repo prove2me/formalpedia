@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f5.Thm_GlobalTheory_LocMod_PinEx_sym_order
 -- name    : GlobalTheory.LocMod.PinEx.sym_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:01:00.285678+00:00
 -- url     : https://prove2.me/theorems/d7f545e4-69a5-52b7-b2d4-2b2828c8211a

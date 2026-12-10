@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d9.Thm_GlobalTheory_ConjRefTup_conjFun_lin
 -- name    : GlobalTheory.ConjRefTup.conjFun_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:25:07.065822+00:00
 -- url     : https://prove2.me/theorems/07d9a45e-fd64-54f0-a14b-f9199357130e

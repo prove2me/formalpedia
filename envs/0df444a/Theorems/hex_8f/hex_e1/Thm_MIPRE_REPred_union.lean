@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e1.Thm_MIPRE_REPred_union
 -- name    : MIPRE.REPred.union
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T14:49:15.669488+00:00
 -- url     : https://prove2.me/theorems/8fe17ef8-7c45-5cd1-87f7-92699b473b7a

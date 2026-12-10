@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4e.Thm_GlobalTheory_SeeSaw_LevelTest_trace_iff
 -- name    : GlobalTheory.SeeSaw.LevelTest.trace_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:49:49.731743+00:00
 -- url     : https://prove2.me/theorems/814e85d1-649d-53ff-bb61-a1faa739a9b6

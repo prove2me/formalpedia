@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_92.Thm_Mata2024_Bridges_discountedModulus
 -- name    : Mata2024.Bridges.discountedModulus
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:50:22.963249+00:00
 -- url     : https://prove2.me/theorems/d992e40b-bd16-5320-ac16-095a2a72711e

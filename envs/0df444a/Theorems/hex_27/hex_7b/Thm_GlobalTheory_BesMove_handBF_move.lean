@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_7b.Thm_GlobalTheory_BesMove_handBF_move
 -- name    : GlobalTheory.BesMove.handBF_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:48:08.394144+00:00
 -- url     : https://prove2.me/theorems/277ba2ce-5c21-56f8-a9bb-999064413894

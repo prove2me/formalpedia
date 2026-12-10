@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ce.Thm_GlobalTheory_frVec_of_integral_frame
 -- name    : GlobalTheory.frVec_of_integral_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:59:47.169148+00:00
 -- url     : https://prove2.me/theorems/1fce9d47-8e88-557a-ab31-15ab20c59504

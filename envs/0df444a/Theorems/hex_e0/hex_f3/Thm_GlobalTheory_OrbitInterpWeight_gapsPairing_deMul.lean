@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f3.Thm_GlobalTheory_OrbitInterpWeight_gapsPairing_deMul
 -- name    : GlobalTheory.OrbitInterpWeight.gapsPairing_deMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:49:02.024807+00:00
 -- url     : https://prove2.me/theorems/e0f380fd-598e-5bae-a3ff-b35e534ef5a6

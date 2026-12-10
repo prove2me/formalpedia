@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_49.Thm_GlobalTheory_Poinc_eq_adjoint_apply_of_qW_polar
 -- name    : GlobalTheory.Poinc.eq_adjoint_apply_of_qW_polar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:53:21.261868+00:00
 -- url     : https://prove2.me/theorems/5b497412-fabb-5274-b666-2116f2da6d2a

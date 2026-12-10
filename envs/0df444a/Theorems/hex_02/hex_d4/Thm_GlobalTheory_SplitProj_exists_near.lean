@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_d4.Thm_GlobalTheory_SplitProj_exists_near
 -- name    : GlobalTheory.SplitProj.exists_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:43:35.855247+00:00
 -- url     : https://prove2.me/theorems/02d4ab1c-8d53-5157-9ede-785a23b1dc73

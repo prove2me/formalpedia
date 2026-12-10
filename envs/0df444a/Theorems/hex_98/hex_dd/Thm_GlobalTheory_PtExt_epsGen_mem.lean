@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_dd.Thm_GlobalTheory_PtExt_epsGen_mem
 -- name    : GlobalTheory.PtExt.epsGen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:19:40.65576+00:00
 -- url     : https://prove2.me/theorems/98dd4fd1-81e9-5589-805d-14bdf3acb29c

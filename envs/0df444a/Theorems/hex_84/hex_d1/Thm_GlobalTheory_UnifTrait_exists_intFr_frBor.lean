@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d1.Thm_GlobalTheory_UnifTrait_exists_intFr_frBor
 -- name    : GlobalTheory.UnifTrait.exists_intFr_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:51:44.217653+00:00
 -- url     : https://prove2.me/theorems/84d1dfde-3a56-51f0-bd6e-613cf63e7ca4

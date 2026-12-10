@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_8c.Thm_GlobalTheory_PolFan_cones_eq_min_linear
 -- name    : GlobalTheory.PolFan.cones_eq_min_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:00:45.414516+00:00
 -- url     : https://prove2.me/theorems/6b8c1d11-31cb-5139-ab4d-a495dfcc8e78

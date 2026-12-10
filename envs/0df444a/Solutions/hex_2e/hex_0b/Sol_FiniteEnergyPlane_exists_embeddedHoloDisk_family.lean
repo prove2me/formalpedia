@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_embeddedHoloDisk_family
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-06T12:51:58.524535+00:00
 -- url     : https://prove2.me/submissions/1e3a1356-cdf4-4380-8414-ffd8884140e2
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Theorems.hex_af.hex_01.Thm_FiniteEnergyPlane_exists_holoDisk_family_of_linearization_onto

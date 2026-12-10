@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_7b.Thm_GlobalTheory_T_tangent_letters_integralLieBasis_eigenframe_relation
 -- name    : GlobalTheory.T.tangent_letters_integralLieBasis_eigenframe_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:59:46.70594+00:00
 -- url     : https://prove2.me/theorems/467b153c-c72a-52c1-8af5-d50ba46723d4

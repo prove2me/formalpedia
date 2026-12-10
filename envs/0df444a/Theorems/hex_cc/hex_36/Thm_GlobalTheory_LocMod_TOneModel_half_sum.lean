@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_36.Thm_GlobalTheory_LocMod_TOneModel_half_sum
 -- name    : GlobalTheory.LocMod.TOneModel.half_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:56:43.604182+00:00
 -- url     : https://prove2.me/theorems/cc36d2b1-8d75-5fc8-9c89-dd4593457b17

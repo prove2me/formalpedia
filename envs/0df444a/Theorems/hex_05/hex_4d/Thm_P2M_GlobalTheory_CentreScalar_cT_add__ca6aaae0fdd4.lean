@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_4d.Thm_P2M_GlobalTheory_CentreScalar_cT_add__ca6aaae0fdd4
 -- name    : P2M_GlobalTheory_CentreScalar_cT_add__ca6aaae0fdd4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:40:29.271593+00:00
 -- url     : https://prove2.me/theorems/054d910a-584f-5a0b-b795-8eea1312f7eb

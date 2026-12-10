@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_da.Thm_GlobalTheory_CompanionTheory_SwUnf_cosetCell_rmulEquiv
 -- name    : GlobalTheory.CompanionTheory.SwUnf.cosetCell_rmulEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:11:19.093265+00:00
 -- url     : https://prove2.me/theorems/21da4359-c0df-5cca-ae0b-b4ddf4a4b4f4

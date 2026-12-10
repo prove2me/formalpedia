@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_06.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_isometry_linkage_trivial_level
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.isometry_linkage_trivial_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:29:55.430068+00:00
 -- url     : https://prove2.me/theorems/bb06fc7a-24e0-56d1-a705-01c9903d2a00

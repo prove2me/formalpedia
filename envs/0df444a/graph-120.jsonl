@@ -65018,34 +65018,34 @@
 {"parent": "Formalism.MainNotions.DIV.Proofs.height_bound_of_slope_fullness", "child": "Formalism_SharpRestriction_Divisibility_SlopeExcess_ConstRankBaseLePolyFourth", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.DIV.Proofs.height_bound_of_slope_fullness", "child": "Formalism_SharpRestriction_AdmissibleParameterJoins_SumLogPrimeFactorsLe", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.DIV.Proofs.height_bound_of_slope_fullness", "child": "Formalism_SharpRestriction_Divisibility_SlopeExcess_HeightBoundOfComponentBounds", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LatPAddRight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDegenerationDataAlgebraicPointModelStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HasDataCondition", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ParCanon", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FamilyUniformisationBasePointOrthogonalBis", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepLaws", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDegenerationDataAlgebraicPointModel", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degeneration_data_algebraic_point_model", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FrameClassTermCountLeCardAut", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_RowsMeanC", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FrameClassTermCountLeCardAut", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_EquivFramesSameSecondLatticeFiberProofStatement", "via": ["statement"]}

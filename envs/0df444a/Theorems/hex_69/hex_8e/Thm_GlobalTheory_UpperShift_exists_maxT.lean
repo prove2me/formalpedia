@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_8e.Thm_GlobalTheory_UpperShift_exists_maxT
 -- name    : GlobalTheory.UpperShift.exists_maxT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:58:20.429438+00:00
 -- url     : https://prove2.me/theorems/698e6fc1-1e64-57e4-9c96-bd02f30652b3

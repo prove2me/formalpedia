@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_37.Thm_P2M_GlobalTheory_LatMoveStd_cA_cA___a42d4a3e8d42
 -- name    : P2M_GlobalTheory_LatMoveStd_cA_cA___a42d4a3e8d42
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:53:22.021719+00:00
 -- url     : https://prove2.me/theorems/e237e43c-4f3a-5388-b1c3-483eaadf741d

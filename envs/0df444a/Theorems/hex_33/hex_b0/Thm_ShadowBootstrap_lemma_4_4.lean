@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b0.Thm_ShadowBootstrap_lemma_4_4
 -- name    : ShadowBootstrap.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T12:24:56.917521+00:00
 -- url     : https://prove2.me/theorems/33b0d3a6-1c24-47c4-bbda-4b31dbcbaf47

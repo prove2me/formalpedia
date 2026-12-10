@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_18.Thm_GlobalTheory_SeeSaw_BaseLatTest_lat_not_selfDual
 -- name    : GlobalTheory.SeeSaw.BaseLatTest.lat_not_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:48:39.394768+00:00
 -- url     : https://prove2.me/theorems/52187812-c328-530d-b45d-2656e374d7d2

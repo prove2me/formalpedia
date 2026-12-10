@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ee.Thm_GlobalTheory_GalEqCls_galRul_isSum
 -- name    : GlobalTheory.GalEqCls.galRul_isSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:11:07.681812+00:00
 -- url     : https://prove2.me/theorems/b4ee614f-1d51-5851-aef5-07de4396581d

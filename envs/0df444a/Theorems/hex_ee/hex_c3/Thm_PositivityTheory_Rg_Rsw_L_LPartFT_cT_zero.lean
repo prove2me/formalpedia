@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c3.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_cT_zero
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.cT_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:25:44.157973+00:00
 -- url     : https://prove2.me/theorems/eec33ea8-536b-515a-97bd-3ff9bcafe3ab

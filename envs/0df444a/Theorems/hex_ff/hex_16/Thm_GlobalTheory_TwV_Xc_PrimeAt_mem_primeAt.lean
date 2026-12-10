@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_16.Thm_GlobalTheory_TwV_Xc_PrimeAt_mem_primeAt
 -- name    : GlobalTheory.TwV.Xc.PrimeAt.mem_primeAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:56:19.327341+00:00
 -- url     : https://prove2.me/theorems/ff164e7f-c2f6-57ca-8f20-4842a1d15898

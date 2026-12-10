@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_95.Thm_GlobalTheory_MovedDat_card_of_ix
 -- name    : GlobalTheory.MovedDat.card_of_ix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:41:26.681166+00:00
 -- url     : https://prove2.me/theorems/5c959621-976d-5cd3-8818-291ba94f8591

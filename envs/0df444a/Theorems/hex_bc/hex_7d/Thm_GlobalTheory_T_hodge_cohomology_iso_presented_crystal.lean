@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_7d.Thm_GlobalTheory_T_hodge_cohomology_iso_presented_crystal
 -- name    : GlobalTheory.T.hodge_cohomology_iso_presented_crystal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:26:35.307883+00:00
 -- url     : https://prove2.me/theorems/bc7df160-c2a7-52d5-9e80-5208e556c4ae

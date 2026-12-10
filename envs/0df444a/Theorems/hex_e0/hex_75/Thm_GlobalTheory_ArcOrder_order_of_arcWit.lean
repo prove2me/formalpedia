@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_75.Thm_GlobalTheory_ArcOrder_order_of_arcWit
 -- name    : GlobalTheory.ArcOrder.order_of_arcWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:58:52.011099+00:00
 -- url     : https://prove2.me/theorems/e0752f1a-042e-5c52-9deb-bda60819adad

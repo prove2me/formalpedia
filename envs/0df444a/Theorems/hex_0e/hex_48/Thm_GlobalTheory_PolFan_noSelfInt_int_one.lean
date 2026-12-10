@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_48.Thm_GlobalTheory_PolFan_noSelfInt_int_one
 -- name    : GlobalTheory.PolFan.noSelfInt_int_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:15:13.428653+00:00
 -- url     : https://prove2.me/theorems/0e48e02d-2646-5f18-a4f5-c5fb866262ff

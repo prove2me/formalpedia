@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_17.Thm_GlobalTheory_PtExt_isSec_sub_root_eq
 -- name    : GlobalTheory.PtExt.isSec_sub_root_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:10:52.560905+00:00
 -- url     : https://prove2.me/theorems/ee171cb6-31ad-5d8f-bec0-e3d7cae63bcb

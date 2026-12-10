@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ce.Thm_GlobalTheory_SlopeDesc_exists_coord
 -- name    : GlobalTheory.SlopeDesc.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:00:33.419511+00:00
 -- url     : https://prove2.me/theorems/afcee0fc-4d0c-5ff5-b37d-d2e0e146750b

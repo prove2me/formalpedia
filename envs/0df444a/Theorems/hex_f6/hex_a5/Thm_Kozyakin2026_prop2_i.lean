@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a5.Thm_Kozyakin2026_prop2_i
 -- name    : Kozyakin2026.prop2_i
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:57:55.017001+00:00
 -- url     : https://prove2.me/theorems/f6a592d4-1a70-519c-88f8-724c313e1abd

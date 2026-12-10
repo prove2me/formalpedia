@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_a6.Thm_GlobalTheory_TopInt_xiTop_intOff
 -- name    : GlobalTheory.TopInt.xiTop_intOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:01:41.361714+00:00
 -- url     : https://prove2.me/theorems/39a65899-bc75-5708-a2ea-11e8a2446e86

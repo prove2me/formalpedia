@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a5.Thm_GlobalTheory_SplitDualElt_lift_add
 -- name    : GlobalTheory.SplitDualElt.lift_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:50:11.450987+00:00
 -- url     : https://prove2.me/theorems/cba50e3a-47c3-5c4f-b0f4-df9b7d484714

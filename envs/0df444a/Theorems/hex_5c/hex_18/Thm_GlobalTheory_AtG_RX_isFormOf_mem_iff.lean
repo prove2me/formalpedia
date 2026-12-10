@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_18.Thm_GlobalTheory_AtG_RX_isFormOf_mem_iff
 -- name    : GlobalTheory.AtG.RX.isFormOf_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:59:17.753123+00:00
 -- url     : https://prove2.me/theorems/5c18954c-db43-560a-8e22-6359e00a063c

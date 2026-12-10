@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_31.Thm_GlobalTheory_Mem_Top_Bl_Model3_fk_zero
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.fk_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:03:34.235565+00:00
 -- url     : https://prove2.me/theorems/f43102a4-5014-55c0-9c91-1037adabc2eb

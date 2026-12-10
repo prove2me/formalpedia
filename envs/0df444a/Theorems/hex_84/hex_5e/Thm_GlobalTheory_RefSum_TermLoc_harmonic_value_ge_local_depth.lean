@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_5e.Thm_GlobalTheory_RefSum_TermLoc_harmonic_value_ge_local_depth
 -- name    : GlobalTheory.RefSum.TermLoc.harmonic_value_ge_local_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:21:35.653485+00:00
 -- url     : https://prove2.me/theorems/845e70f9-92d5-5797-ad0a-6cd6db8d1718

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_31.Thm_GlobalTheory_T_archimedeanExistence_of_complex_isomorphic_field
 -- name    : GlobalTheory.T.archimedeanExistence_of_complex_isomorphic_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:16:32.112867+00:00
 -- url     : https://prove2.me/theorems/7631c89f-d505-589d-9667-8ec58182ec35

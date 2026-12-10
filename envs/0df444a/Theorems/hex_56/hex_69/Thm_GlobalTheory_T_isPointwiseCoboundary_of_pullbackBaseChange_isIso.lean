@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_69.Thm_GlobalTheory_T_isPointwiseCoboundary_of_pullbackBaseChange_isIso
 -- name    : GlobalTheory.T.isPointwiseCoboundary_of_pullbackBaseChange_isIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:00:16.625612+00:00
 -- url     : https://prove2.me/theorems/56693d88-76a5-5e97-ae42-1f97cbc3892d

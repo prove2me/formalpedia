@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_17.Thm_GlobalTheory_CovTop_GramPt_embedding_eq_or
 -- name    : GlobalTheory.CovTop.GramPt.embedding_eq_or
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:05:24.083394+00:00
 -- url     : https://prove2.me/theorems/e41704e7-762d-58b4-87cb-ff5b1ecd54a1

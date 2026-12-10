@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a7.Thm_OpenPitMIP_Hourglass_theorem_6
 -- name    : OpenPitMIP.Hourglass.theorem_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T10:56:27.498739+00:00
 -- url     : https://prove2.me/theorems/9fa746eb-bf18-4e49-aeb9-cc59c7543d9b

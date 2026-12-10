@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_fb.Thm_GlobalTheory_LBObs_exists_lift_of_isObL_zero
 -- name    : GlobalTheory.LBObs.exists_lift_of_isObL_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:08:14.508903+00:00
 -- url     : https://prove2.me/theorems/a3fb61e6-32ef-520b-b92b-82ebd8b38a70

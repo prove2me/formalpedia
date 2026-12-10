@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ea.Thm_Kyprianou_Ch02_prmLevyMeasureBoundedBandSecondMomentV1
 -- name    : Kyprianou.Ch02.prmLevyMeasureBoundedBandSecondMomentV1
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T11:59:31.232501+00:00
 -- url     : https://prove2.me/theorems/dcea5622-fb66-5e35-87f0-8299dbe4efa5

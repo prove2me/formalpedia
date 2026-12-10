@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d9.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_isStable_indFin
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Trees.isStable_indFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:19:03.675527+00:00
 -- url     : https://prove2.me/theorems/a0d919a2-0a0c-5824-87a9-aea7e324a01a

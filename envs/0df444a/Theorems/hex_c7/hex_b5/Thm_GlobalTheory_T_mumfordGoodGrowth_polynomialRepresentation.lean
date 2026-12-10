@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b5.Thm_GlobalTheory_T_mumfordGoodGrowth_polynomialRepresentation
 -- name    : GlobalTheory.T.mumfordGoodGrowth_polynomialRepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:07:03.560949+00:00
 -- url     : https://prove2.me/theorems/c7b5a7e6-a397-5f2c-b67b-e753bd6c25ff

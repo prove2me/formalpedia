@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_20.Thm_MindUpload_ParticipantSpread_sharpRepeatedTestConcentration
 -- name    : MindUpload.ParticipantSpread.sharpRepeatedTestConcentration
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-10T14:08:07.86553+00:00
 -- url     : https://prove2.me/theorems/2a20c427-e368-549d-a913-d0f05d06f8fc

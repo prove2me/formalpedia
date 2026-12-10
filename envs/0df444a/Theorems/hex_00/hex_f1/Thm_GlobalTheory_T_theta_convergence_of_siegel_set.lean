@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f1.Thm_GlobalTheory_T_theta_convergence_of_siegel_set
 -- name    : GlobalTheory.T.theta_convergence_of_siegel_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:28:19.463286+00:00
 -- url     : https://prove2.me/theorems/00f16825-9f95-53cf-a656-5c9e03841ba4

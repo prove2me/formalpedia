@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_08.Thm_GlobalTheory_LocM_KF_exists_rule_eq
 -- name    : GlobalTheory.LocM.KF.exists_rule_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:05:08.498241+00:00
 -- url     : https://prove2.me/theorems/eb08f0bf-d7b2-54a1-90c5-7443db400ede

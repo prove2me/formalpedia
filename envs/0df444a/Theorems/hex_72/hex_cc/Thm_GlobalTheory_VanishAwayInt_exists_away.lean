@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_cc.Thm_GlobalTheory_VanishAwayInt_exists_away
 -- name    : GlobalTheory.VanishAwayInt.exists_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:53:08.393226+00:00
 -- url     : https://prove2.me/theorems/72cc0589-f9aa-5f1e-9614-876769ce427c

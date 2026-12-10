@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_01.Thm_GlobalTheory_IntegralityCompare_twSub_mem_ratSpan
 -- name    : GlobalTheory.IntegralityCompare.twSub_mem_ratSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:47:37.504611+00:00
 -- url     : https://prove2.me/theorems/c40132b3-2787-5a06-96da-cf9e5fc3beb3

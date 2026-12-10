@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_8d.Thm_GlobalTheory_Mem_Col2_TC_trueWeight_lastStep_trueColumns
 -- name    : GlobalTheory.Mem.Col2.TC.trueWeight_lastStep_trueColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:28:37.004059+00:00
 -- url     : https://prove2.me/theorems/178d66d7-cce8-5ffb-b7ac-844e67374f9d

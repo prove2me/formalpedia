@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c6.Thm_GlobalTheory_SmallFix_suppAt_one
 -- name    : GlobalTheory.SmallFix.suppAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:20:35.343946+00:00
 -- url     : https://prove2.me/theorems/93c67093-a38f-5e19-9b83-f3e80ba91ff6

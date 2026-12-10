@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_01.Thm_FiniteEnergyPlane_exists_holoDisk_family_of_linearization_onto
 -- name    : FiniteEnergyPlane.exists_holoDisk_family_of_linearization_onto
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-06T12:37:34.625956+00:00
 -- url     : https://prove2.me/theorems/af0166fd-5435-5ccc-9d6b-5c1eb31ee20f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_6f.Thm_GlobalTheory_T_compactAverageProjection_theta_schrodinger
 -- name    : GlobalTheory.T.compactAverageProjection_theta_schrodinger
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:12:39.015469+00:00
 -- url     : https://prove2.me/theorems/6b6f6b50-5dee-5b06-a55c-fc7709a88fbe

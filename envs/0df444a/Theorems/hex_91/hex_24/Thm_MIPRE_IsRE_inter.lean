@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_24.Thm_MIPRE_IsRE_inter
 -- name    : MIPRE.IsRE.inter
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T15:16:33.614097+00:00
 -- url     : https://prove2.me/theorems/9124f840-b1d6-5e41-a770-e0eadade6ac3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_38.Thm_GlobalTheory_T_jet_order_one_tangent_decomp
 -- name    : GlobalTheory.T.jet_order_one_tangent_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:50:00.185686+00:00
 -- url     : https://prove2.me/theorems/5f3807ac-0338-5325-9589-9b8a8bf3cf5d

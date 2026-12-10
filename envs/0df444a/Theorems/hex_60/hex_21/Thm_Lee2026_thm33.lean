@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_21.Thm_Lee2026_thm33
 -- name    : Lee2026.thm33
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:37:37.987049+00:00
 -- url     : https://prove2.me/theorems/60210ec3-bba8-5dcd-9132-4e62c2813ef0

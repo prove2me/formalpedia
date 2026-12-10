@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_cb.Thm_GlobalTheory_CompanionTheory_FJE_LawW_mat_conj
 -- name    : GlobalTheory.CompanionTheory.FJE.LawW.mat_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:53:30.303799+00:00
 -- url     : https://prove2.me/theorems/f8cb4902-44d9-522a-920c-ff6e9ee9bcfe

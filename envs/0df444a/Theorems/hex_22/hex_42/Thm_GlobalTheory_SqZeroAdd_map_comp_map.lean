@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_42.Thm_GlobalTheory_SqZeroAdd_map_comp_map
 -- name    : GlobalTheory.SqZeroAdd.map_comp_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:40:29.795595+00:00
 -- url     : https://prove2.me/theorems/22426797-8d59-5a18-a59a-927da209ba4b

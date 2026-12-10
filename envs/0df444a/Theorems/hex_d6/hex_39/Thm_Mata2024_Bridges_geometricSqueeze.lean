@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_39.Thm_Mata2024_Bridges_geometricSqueeze
 -- name    : Mata2024.Bridges.geometricSqueeze
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:48:53.059652+00:00
 -- url     : https://prove2.me/theorems/d6392cbe-f848-5ef3-96d0-10d0cae67d0b

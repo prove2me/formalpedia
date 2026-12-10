@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_7d.Thm_GlobalTheory_FlatValue_exists_reduced_frameRing
 -- name    : GlobalTheory.FlatValue.exists_reduced_frameRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:24:02.970964+00:00
 -- url     : https://prove2.me/theorems/177d39da-b586-5480-9917-f7fc6b715b39

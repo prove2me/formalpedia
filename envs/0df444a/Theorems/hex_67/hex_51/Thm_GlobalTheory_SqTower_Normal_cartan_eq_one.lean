@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_51.Thm_GlobalTheory_SqTower_Normal_cartan_eq_one
 -- name    : GlobalTheory.SqTower.Normal.cartan_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:50:49.975497+00:00
 -- url     : https://prove2.me/theorems/67517a20-8418-560f-bba2-611481b05f55

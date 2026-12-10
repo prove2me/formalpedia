@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c3.Thm_P2M_GlobalTheory_CompHS_charZero_stalk_Y__a6d41d5dc082
 -- name    : P2M_GlobalTheory_CompHS_charZero_stalk_Y__a6d41d5dc082
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:04:55.259618+00:00
 -- url     : https://prove2.me/theorems/52c3e3bd-c28a-530b-9f20-c719af1fd579

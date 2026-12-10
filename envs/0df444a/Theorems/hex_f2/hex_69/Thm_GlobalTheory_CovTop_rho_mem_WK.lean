@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_69.Thm_GlobalTheory_CovTop_rho_mem_WK
 -- name    : GlobalTheory.CovTop.rho_mem_WK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:06:27.951791+00:00
 -- url     : https://prove2.me/theorems/f269ff56-ea32-5a3f-a446-ecb2340f66de

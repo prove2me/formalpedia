@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b7.Thm_GlobalTheory_BaseChain_levChi_datYt_zero_eq_dat0
 -- name    : GlobalTheory.BaseChain.levChi_datYt_zero_eq_dat0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:04:15.367528+00:00
 -- url     : https://prove2.me/theorems/60b78435-6da8-54de-b75a-9a991cdb9b80

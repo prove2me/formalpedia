@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_de.Thm_PositivityTheory_Rg_BcB_E1_sBound_holds
 -- name    : PositivityTheory.Rg.BcB.E1.sBound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:22:56.2665+00:00
 -- url     : https://prove2.me/theorems/10dec5f7-4f5b-5dbf-8e49-037eb650e4b0

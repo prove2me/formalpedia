@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e4.Thm_GlobalTheory_ResLift_exists_mem_only
 -- name    : GlobalTheory.ResLift.exists_mem_only
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:43:48.953487+00:00
 -- url     : https://prove2.me/theorems/76e44886-a914-5c3f-9cab-9d85644263d9

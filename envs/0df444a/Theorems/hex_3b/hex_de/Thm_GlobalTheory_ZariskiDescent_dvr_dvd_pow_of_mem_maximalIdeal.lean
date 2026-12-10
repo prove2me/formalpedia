@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_de.Thm_GlobalTheory_ZariskiDescent_dvr_dvd_pow_of_mem_maximalIdeal
 -- name    : GlobalTheory.ZariskiDescent.dvr_dvd_pow_of_mem_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:46:48.980072+00:00
 -- url     : https://prove2.me/theorems/3bdee260-6792-5610-accb-fb5eff7988b2

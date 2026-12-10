@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_0d.Thm_Formalism_MainNotions_Proposition5Numerics_diagK_binomCombF
 -- name    : Formalism.MainNotions.Proposition5Numerics.diagK_binomCombF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:35:27.827328+00:00
 -- url     : https://prove2.me/theorems/6c0d4619-5105-520e-918b-6549f003e742

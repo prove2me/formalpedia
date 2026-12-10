@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_5d.Thm_GlobalTheory_Unf_orbit_sum_moderate_growth
 -- name    : GlobalTheory.Unf.orbit_sum_moderate_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:16:55.343938+00:00
 -- url     : https://prove2.me/theorems/685de128-5d1c-5a6d-b5cf-9abf41137b36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_15.Thm_Ilic2026_lemma21_inequalities
 -- name    : Ilic2026.lemma21_inequalities
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:25:42.441701+00:00
 -- url     : https://prove2.me/theorems/59158f55-d760-52b6-82b5-58e0e0783064

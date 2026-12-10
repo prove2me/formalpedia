@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_12.Thm_GlobalTheory_T_abelianScheme_isIso_of_mono_same_dimension
 -- name    : GlobalTheory.T.abelianScheme_isIso_of_mono_same_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:27:27.985118+00:00
 -- url     : https://prove2.me/theorems/4c12e4a9-1b84-54ed-ba37-738f7ef3b9e6

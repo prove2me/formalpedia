@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_67.Thm_GlobalTheory_Obs_isOb2_natural
 -- name    : GlobalTheory.Obs.isOb2_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:13:44.327539+00:00
 -- url     : https://prove2.me/theorems/5367cc3c-abb6-560c-af9a-8a0d11a70a22

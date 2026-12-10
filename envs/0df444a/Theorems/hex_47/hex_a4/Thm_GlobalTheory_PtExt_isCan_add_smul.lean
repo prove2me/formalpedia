@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a4.Thm_GlobalTheory_PtExt_isCan_add_smul
 -- name    : GlobalTheory.PtExt.isCan_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:24:19.710079+00:00
 -- url     : https://prove2.me/theorems/47a43c25-fe1a-5b7d-b9cd-d5dc2384b780

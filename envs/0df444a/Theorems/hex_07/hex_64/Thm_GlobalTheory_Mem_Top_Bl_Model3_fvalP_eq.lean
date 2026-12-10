@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_64.Thm_GlobalTheory_Mem_Top_Bl_Model3_fvalP_eq
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.fvalP_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:03:10.183857+00:00
 -- url     : https://prove2.me/theorems/0764210e-58a4-5a6d-b11a-ad09c9ca9462

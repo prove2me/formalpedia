@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_96.Thm_GlobalTheory_Mem_Col2_TC_trueRowWeight_trueColumns
 -- name    : GlobalTheory.Mem.Col2.TC.trueRowWeight_trueColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:28:28.934348+00:00
 -- url     : https://prove2.me/theorems/4196c750-e532-56f9-a419-a660ac330086

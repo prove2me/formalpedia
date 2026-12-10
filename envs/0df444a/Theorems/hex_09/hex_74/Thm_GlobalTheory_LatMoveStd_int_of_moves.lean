@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_74.Thm_GlobalTheory_LatMoveStd_int_of_moves
 -- name    : GlobalTheory.LatMoveStd.int_of_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:25:22.767069+00:00
 -- url     : https://prove2.me/theorems/09749cdc-df16-5590-acb5-f2c667726b39

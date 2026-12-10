@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_38.Thm_GlobalTheory_Mem_Top_Bl_PinW_valsRoots
 -- name    : GlobalTheory.Mem.Top.Bl.PinW.valsRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:02:29.38168+00:00
 -- url     : https://prove2.me/theorems/3938f2a3-4ba9-5bfa-9264-f5169f477fb1

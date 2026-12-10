@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_66.Thm_GlobalTheory_CovTop_VolUp_exists_measurableSet_reps_covolume
 -- name    : GlobalTheory.CovTop.VolUp.exists_measurableSet_reps_covolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:59:20.02049+00:00
 -- url     : https://prove2.me/theorems/0c66aa51-7239-54c8-adc8-2647640e1ccc

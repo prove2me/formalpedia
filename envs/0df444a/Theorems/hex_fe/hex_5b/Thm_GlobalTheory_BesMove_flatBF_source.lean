@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_5b.Thm_GlobalTheory_BesMove_flatBF_source
 -- name    : GlobalTheory.BesMove.flatBF_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:47:30.995675+00:00
 -- url     : https://prove2.me/theorems/fe5b61b7-7aa6-572c-a89f-80ce2fed60c0

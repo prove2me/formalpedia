@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_65.Thm_GlobalTheory_FrameDenseZ_exists_frame_evR_ne_zero_of_complex
 -- name    : GlobalTheory.FrameDenseZ.exists_frame_evR_ne_zero_of_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:29:29.42223+00:00
 -- url     : https://prove2.me/theorems/38658aee-773c-59e8-9870-35e40cb1ad07

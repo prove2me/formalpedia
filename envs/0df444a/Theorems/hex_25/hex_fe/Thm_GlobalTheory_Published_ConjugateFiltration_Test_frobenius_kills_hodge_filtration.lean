@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_fe.Thm_GlobalTheory_Published_ConjugateFiltration_Test_frobenius_kills_hodge_filtration
 -- name    : GlobalTheory.Published.ConjugateFiltration.Test.frobenius_kills_hodge_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:51:01.433405+00:00
 -- url     : https://prove2.me/theorems/25fe2dbf-37df-5c47-b1a7-96fdbc11af7f

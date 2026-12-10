@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_5c.Thm_ObliviousUnambiguousHierarchy_existsOUPos_oup_sub_oup
 -- name    : ObliviousUnambiguousHierarchy.existsOUPos_oup_sub_oup
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T11:59:17.145361+00:00
 -- url     : https://prove2.me/theorems/6f5cc9fa-7b06-5ef6-a628-14a11decbb71

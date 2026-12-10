@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f8.Thm_GlobalTheory_AdForm_toEAf_liftFin
 -- name    : GlobalTheory.AdForm.toEAf_liftFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:27:47.954114+00:00
 -- url     : https://prove2.me/theorems/e6f84936-e239-5c2e-af67-728ba8e7137e

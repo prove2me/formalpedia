@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_0b.Thm_P2M_GlobalTheory_CompanionTheory_WzLevi_adj_zero__8d45608c7ad3
 -- name    : P2M_GlobalTheory_CompanionTheory_WzLevi_adj_zero__8d45608c7ad3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:59:57.036065+00:00
 -- url     : https://prove2.me/theorems/790bd8b9-d509-5ee1-abd9-85b863de5903

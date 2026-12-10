@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_09.Thm_GlobalTheory_ZariskiDescent_comap_nonunits_iff
 -- name    : GlobalTheory.ZariskiDescent.comap_nonunits_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:54:17.774126+00:00
 -- url     : https://prove2.me/theorems/980946e9-7857-5b86-bc31-089446928385

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_15.Thm_GlobalTheory_CharConjFixed_finrank_AE
 -- name    : GlobalTheory.CharConjFixed.finrank_AE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:51:31.1556+00:00
 -- url     : https://prove2.me/theorems/7415444d-e9a9-5148-8ae6-ec424d56ed05

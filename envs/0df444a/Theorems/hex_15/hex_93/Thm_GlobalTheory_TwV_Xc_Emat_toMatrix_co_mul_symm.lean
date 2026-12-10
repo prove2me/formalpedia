@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_93.Thm_GlobalTheory_TwV_Xc_Emat_toMatrix_co_mul_symm
 -- name    : GlobalTheory.TwV.Xc.Emat.toMatrix_co_mul_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:44:51.705859+00:00
 -- url     : https://prove2.me/theorems/15930473-e7c7-5059-b3ed-126afcfbc5c9

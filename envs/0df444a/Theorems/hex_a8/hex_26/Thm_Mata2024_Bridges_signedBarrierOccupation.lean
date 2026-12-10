@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_26.Thm_Mata2024_Bridges_signedBarrierOccupation
 -- name    : Mata2024.Bridges.signedBarrierOccupation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:49:42.051379+00:00
 -- url     : https://prove2.me/theorems/a82613e0-3c1b-5d80-9a60-fbaab16e436d

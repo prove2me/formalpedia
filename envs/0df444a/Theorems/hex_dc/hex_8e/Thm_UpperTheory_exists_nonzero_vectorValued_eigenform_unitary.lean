@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_8e.Thm_UpperTheory_exists_nonzero_vectorValued_eigenform_unitary
 -- name    : UpperTheory.exists_nonzero_vectorValued_eigenform_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:55:13.660547+00:00
 -- url     : https://prove2.me/theorems/dc8e357e-0a85-5598-9b51-b67d8255a14c

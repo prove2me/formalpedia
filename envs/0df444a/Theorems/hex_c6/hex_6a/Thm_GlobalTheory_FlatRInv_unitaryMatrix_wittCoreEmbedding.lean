@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6a.Thm_GlobalTheory_FlatRInv_unitaryMatrix_wittCoreEmbedding
 -- name    : GlobalTheory.FlatRInv.unitaryMatrix_wittCoreEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:24:05.654648+00:00
 -- url     : https://prove2.me/theorems/c66aed81-0929-5059-a459-6af90bc62321

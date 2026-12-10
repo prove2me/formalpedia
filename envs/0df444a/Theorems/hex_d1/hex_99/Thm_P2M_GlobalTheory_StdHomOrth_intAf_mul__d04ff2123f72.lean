@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_99.Thm_P2M_GlobalTheory_StdHomOrth_intAf_mul__d04ff2123f72
 -- name    : P2M_GlobalTheory_StdHomOrth_intAf_mul__d04ff2123f72
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:59:04.797513+00:00
 -- url     : https://prove2.me/theorems/d1991218-98b4-544d-90a3-fb7db2487855

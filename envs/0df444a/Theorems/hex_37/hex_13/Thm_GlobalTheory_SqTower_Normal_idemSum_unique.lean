@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_13.Thm_GlobalTheory_SqTower_Normal_idemSum_unique
 -- name    : GlobalTheory.SqTower.Normal.idemSum_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:44:06.721579+00:00
 -- url     : https://prove2.me/theorems/3713cdd1-8726-5d3f-89bc-2edbacd4e8e2

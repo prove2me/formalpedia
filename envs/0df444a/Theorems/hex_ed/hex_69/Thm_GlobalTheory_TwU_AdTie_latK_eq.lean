@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_69.Thm_GlobalTheory_TwU_AdTie_latK_eq
 -- name    : GlobalTheory.TwU.AdTie.latK_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:59:13.442237+00:00
 -- url     : https://prove2.me/theorems/ed691f65-a6bb-570b-a272-f40c5b5d3b55

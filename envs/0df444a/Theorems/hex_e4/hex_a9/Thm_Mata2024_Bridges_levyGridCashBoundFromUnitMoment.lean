@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a9.Thm_Mata2024_Bridges_levyGridCashBoundFromUnitMoment
 -- name    : Mata2024.Bridges.levyGridCashBoundFromUnitMoment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:48:26.202459+00:00
 -- url     : https://prove2.me/theorems/e4a98679-91ec-5bea-875f-32c55efec8f5

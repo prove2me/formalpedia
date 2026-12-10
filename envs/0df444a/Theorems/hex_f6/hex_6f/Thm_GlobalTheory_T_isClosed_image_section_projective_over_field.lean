@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6f.Thm_GlobalTheory_T_isClosed_image_section_projective_over_field
 -- name    : GlobalTheory.T.isClosed_image_section_projective_over_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:01:31.116464+00:00
 -- url     : https://prove2.me/theorems/f66fa482-35d1-56ab-9c66-7950c440500c

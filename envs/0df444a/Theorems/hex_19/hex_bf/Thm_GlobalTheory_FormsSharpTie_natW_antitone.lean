@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_bf.Thm_GlobalTheory_FormsSharpTie_natW_antitone
 -- name    : GlobalTheory.FormsSharpTie.natW_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:24:05.352023+00:00
 -- url     : https://prove2.me/theorems/19bf0486-e52b-5c7f-ae96-be702936c5aa

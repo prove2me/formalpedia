@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_08.Thm_GlobalTheory_T_representsAdditiveLineBundleFamilies_compare
 -- name    : GlobalTheory.T.representsAdditiveLineBundleFamilies_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:01:42.397174+00:00
 -- url     : https://prove2.me/theorems/22084d46-56fb-5161-a12f-2e9aa30537c8

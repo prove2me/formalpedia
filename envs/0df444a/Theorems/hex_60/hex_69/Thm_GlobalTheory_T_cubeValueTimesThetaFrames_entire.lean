@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_69.Thm_GlobalTheory_T_cubeValueTimesThetaFrames_entire
 -- name    : GlobalTheory.T.cubeValueTimesThetaFrames_entire
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:24:26.032988+00:00
 -- url     : https://prove2.me/theorems/606925eb-4d6f-5138-af1b-df14f09cdb85

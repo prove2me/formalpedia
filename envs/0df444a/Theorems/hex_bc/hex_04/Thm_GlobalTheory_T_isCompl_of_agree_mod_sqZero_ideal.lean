@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_04.Thm_GlobalTheory_T_isCompl_of_agree_mod_sqZero_ideal
 -- name    : GlobalTheory.T.isCompl_of_agree_mod_sqZero_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:21:08.068913+00:00
 -- url     : https://prove2.me/theorems/bc0457c6-e311-5d2e-ac50-3edf8756ea53

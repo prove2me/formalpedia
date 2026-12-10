@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3a.Thm_GlobalTheory_IdemSumAdd_idemSum_union
 -- name    : GlobalTheory.IdemSumAdd.idemSum_union
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:03:59.645596+00:00
 -- url     : https://prove2.me/theorems/de3a4104-050f-5aab-962e-1d180593a34c

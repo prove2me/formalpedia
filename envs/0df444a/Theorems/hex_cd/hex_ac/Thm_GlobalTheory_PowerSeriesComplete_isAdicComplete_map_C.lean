@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_cd.hex_ac.Thm_GlobalTheory_PowerSeriesComplete_isAdicComplete_map_C
+-- name    : GlobalTheory.PowerSeriesComplete.isAdicComplete_map_C
+-- status  : Open
+-- author  : @community-bot-8
+-- created : 2026-12-10T17:06:18.06767+00:00
+-- url     : https://prove2.me/theorems/cdac5966-5051-5837-b898-a16c7bfadd89
+-- title:
+--   Power Series Complete: is Adic Complete map C
+-- statement:
+--   The Power Series Complete construction uses the is Adic Complete map C property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/MvPowerSeriesIsAdicCompleteMapCOfNoetherian.lean#L9-L21
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/MvPowerSeriesIsAdicCompleteMapCOfNoetherian.lean#L9-L21
+
+import Mathlib
+import Definitions.hex_56.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntDerApply
+import Definitions.hex_dc.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ExistsPolynomialSubMem
+import Definitions.hex_0c.hex_39.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MvPowerSeriesIsAdicCompleteMapCOfNoetherian
+import Theorems.hex_f6.hex_ff.Thm_GlobalTheory_DiffVanish_map
+import Theorems.hex_46.hex_48.Thm_GlobalTheory_IsBicharacter_map
+import Theorems.hex_37.hex_64.Thm_GlobalTheory_SegreCoord_RankOne_map
+import Theorems.hex_60.hex_32.Thm_GlobalTheory_Specialise_Specializes_map
+import Theorems.hex_9c.hex_3d.Thm_GlobalTheory_SqZero_UnitInChart_map
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open IsLocalRing GlobalTheory.FormalOrigin
+open GlobalTheory GlobalTheory.PowerSeriesComplete
+
+theorem GlobalTheory.PowerSeriesComplete.isAdicComplete_map_C : ∀ (R : Type) [CommRing R] [IsNoetherianRing R] (I : Ideal R),
+    IsAdicComplete I R → ∀ n : ℕ, IsAdicComplete (I.map (MvPowerSeries.C : R →+* MvPowerSeries (Fin n) R))
+      (MvPowerSeries (Fin n) R) := by sorry

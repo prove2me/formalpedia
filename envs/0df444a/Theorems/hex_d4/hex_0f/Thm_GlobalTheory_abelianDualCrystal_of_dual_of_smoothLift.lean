@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_0f.Thm_GlobalTheory_abelianDualCrystal_of_dual_of_smoothLift
 -- name    : GlobalTheory.abelianDualCrystal_of_dual_of_smoothLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:15:33.302647+00:00
 -- url     : https://prove2.me/theorems/d40fd802-5a85-5b45-8a4f-9966784fb379

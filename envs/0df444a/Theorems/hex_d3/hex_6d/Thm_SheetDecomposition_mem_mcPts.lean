@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6d.Thm_SheetDecomposition_mem_mcPts
 -- name    : SheetDecomposition.mem_mcPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:05:37.10561+00:00
 -- url     : https://prove2.me/theorems/d36dadf2-0a36-5c0d-b966-92732631e12e

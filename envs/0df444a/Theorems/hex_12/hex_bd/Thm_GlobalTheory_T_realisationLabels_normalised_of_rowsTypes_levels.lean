@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_bd.Thm_GlobalTheory_T_realisationLabels_normalised_of_rowsTypes_levels
 -- name    : GlobalTheory.T.realisationLabels_normalised_of_rowsTypes_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:27:19.8312+00:00
 -- url     : https://prove2.me/theorems/12bda076-2a84-57ea-86e4-987431bbf482

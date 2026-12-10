@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_98.Thm_Ilic2026_lemma21_equality
 -- name    : Ilic2026.lemma21_equality
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:59:22.417469+00:00
 -- url     : https://prove2.me/theorems/3198ce40-34d2-53f6-82fb-639ed5b4066f

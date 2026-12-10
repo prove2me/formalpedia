@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_96.Thm_GlobalTheory_StdHomOrth_incA_eq
 -- name    : GlobalTheory.StdHomOrth.incA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:02:30.925517+00:00
 -- url     : https://prove2.me/theorems/d396a56f-3dae-5eed-86e8-5f8682d3374d

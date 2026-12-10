@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_13.Thm_UpperTheory_Lit_Rallis_ThetaAbsGrowth_absTheta_modGrowth
 -- name    : UpperTheory.Lit.Rallis.ThetaAbsGrowth.absTheta_modGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:39:56.693353+00:00
 -- url     : https://prove2.me/theorems/28133594-00c6-5300-8a13-0b7467db2b55

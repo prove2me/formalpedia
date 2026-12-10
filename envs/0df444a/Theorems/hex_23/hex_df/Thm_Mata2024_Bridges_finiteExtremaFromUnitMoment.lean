@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_df.Thm_Mata2024_Bridges_finiteExtremaFromUnitMoment
 -- name    : Mata2024.Bridges.finiteExtremaFromUnitMoment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:48:35.651336+00:00
 -- url     : https://prove2.me/theorems/23df4508-240b-55aa-8b15-d923d962d4e6

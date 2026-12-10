@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_13.Thm_GlobalTheory_CompanionTheory_Ar_Flat_hodgeGram_det_log_bounds
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.hodgeGram_det_log_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:37:25.319778+00:00
 -- url     : https://prove2.me/theorems/8a13cc7f-7a8a-5ce5-9660-38525d9cb7e3

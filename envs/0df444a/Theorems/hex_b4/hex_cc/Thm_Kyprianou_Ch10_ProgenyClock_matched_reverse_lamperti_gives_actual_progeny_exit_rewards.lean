@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_cc.Thm_Kyprianou_Ch10_ProgenyClock_matched_reverse_lamperti_gives_actual_progeny_exit_rewards
 -- name    : Kyprianou.Ch10.ProgenyClock.matched_reverse_lamperti_gives_actual_progeny_exit_rewards
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T15:20:38.667623+00:00
 -- url     : https://prove2.me/theorems/b4cc58f8-f2f1-5224-a805-49c7a92b111e

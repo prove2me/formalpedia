@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_33.Thm_GlobalTheory_SplitDualElt_trace_generator_split_section
 -- name    : GlobalTheory.SplitDualElt.trace_generator_split_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:50:25.750396+00:00
 -- url     : https://prove2.me/theorems/ec33961b-ba0a-5289-b2e3-69a06180fa30

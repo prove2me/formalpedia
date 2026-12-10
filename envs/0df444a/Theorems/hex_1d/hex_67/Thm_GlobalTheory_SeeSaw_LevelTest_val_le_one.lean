@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_67.Thm_GlobalTheory_SeeSaw_LevelTest_val_le_one
 -- name    : GlobalTheory.SeeSaw.LevelTest.val_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:25:41.692857+00:00
 -- url     : https://prove2.me/theorems/1d67fe0d-dbe3-5506-b45d-f9ae40159272

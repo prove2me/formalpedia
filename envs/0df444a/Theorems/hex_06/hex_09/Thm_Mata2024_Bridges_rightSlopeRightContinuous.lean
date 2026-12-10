@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_09.Thm_Mata2024_Bridges_rightSlopeRightContinuous
 -- name    : Mata2024.Bridges.rightSlopeRightContinuous
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:15:51.965481+00:00
 -- url     : https://prove2.me/theorems/0609530e-506f-5a41-9d3a-635e59600aad

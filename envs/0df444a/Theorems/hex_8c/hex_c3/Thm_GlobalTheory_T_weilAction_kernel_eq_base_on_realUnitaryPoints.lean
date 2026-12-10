@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c3.Thm_GlobalTheory_T_weilAction_kernel_eq_base_on_realUnitaryPoints
 -- name    : GlobalTheory.T.weilAction_kernel_eq_base_on_realUnitaryPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:21:50.61295+00:00
 -- url     : https://prove2.me/theorems/8cc3f688-34f3-5f77-8872-e8f307956bc2

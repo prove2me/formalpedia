@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b3.Thm_GlobalTheory_CompanionTheory_StdChart_rx_kGL
 -- name    : GlobalTheory.CompanionTheory.StdChart.rx_kGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:49:25.548676+00:00
 -- url     : https://prove2.me/theorems/f0b3091f-049f-59f4-83c5-3d173c041a02

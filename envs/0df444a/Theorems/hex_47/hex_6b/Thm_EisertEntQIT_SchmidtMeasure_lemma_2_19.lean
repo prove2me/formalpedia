@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6b.Thm_EisertEntQIT_SchmidtMeasure_lemma_2_19
 -- name    : EisertEntQIT.SchmidtMeasure.lemma_2_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:08:37.177663+00:00
 -- url     : https://prove2.me/theorems/476bc3c0-df0d-51d5-9880-1b19750514e5

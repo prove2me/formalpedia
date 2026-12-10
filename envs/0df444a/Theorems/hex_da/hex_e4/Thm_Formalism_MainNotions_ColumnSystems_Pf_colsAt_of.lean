@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e4.Thm_Formalism_MainNotions_ColumnSystems_Pf_colsAt_of
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.colsAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:30:48.662957+00:00
 -- url     : https://prove2.me/theorems/dae45207-aaa3-54d2-a841-b8a1fe3e8620

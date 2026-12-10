@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_18.Thm_GlobalTheory_Core_Diag_exp_neg_le_two_fifths
 -- name    : GlobalTheory.Core.Diag.exp_neg_le_two_fifths
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:59:47.748106+00:00
 -- url     : https://prove2.me/theorems/7b1851eb-07ac-506b-917e-d95763205d2e

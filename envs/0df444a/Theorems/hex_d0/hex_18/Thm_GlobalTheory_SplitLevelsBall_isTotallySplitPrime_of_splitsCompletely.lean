@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_18.Thm_GlobalTheory_SplitLevelsBall_isTotallySplitPrime_of_splitsCompletely
 -- name    : GlobalTheory.SplitLevelsBall.isTotallySplitPrime_of_splitsCompletely
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:05:03.955427+00:00
 -- url     : https://prove2.me/theorems/d01856c0-f5d0-5c1b-aa2f-b76f8e89d828

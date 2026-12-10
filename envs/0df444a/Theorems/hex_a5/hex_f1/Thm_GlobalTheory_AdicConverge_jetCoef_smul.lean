@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f1.Thm_GlobalTheory_AdicConverge_jetCoef_smul
 -- name    : GlobalTheory.AdicConverge.jetCoef_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:36:32.195284+00:00
 -- url     : https://prove2.me/theorems/a5f1e2fd-17d2-5dee-bdf7-84c66fcbf6a5

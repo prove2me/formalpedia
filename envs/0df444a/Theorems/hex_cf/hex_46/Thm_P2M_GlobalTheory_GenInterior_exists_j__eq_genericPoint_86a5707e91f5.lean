@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_46.Thm_P2M_GlobalTheory_GenInterior_exists_j__eq_genericPoint_86a5707e91f5
 -- name    : P2M_GlobalTheory_GenInterior_exists_j__eq_genericPoint_86a5707e91f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:27:14.441109+00:00
 -- url     : https://prove2.me/theorems/cf465849-017e-51f6-85a1-5074843deba9

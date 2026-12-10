@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_13.Thm_GlobalTheory_exists_sabMap_model_of_integral_frPt
 -- name    : GlobalTheory.exists_sabMap_model_of_integral_frPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:57:54.321643+00:00
 -- url     : https://prove2.me/theorems/54133bad-ef5e-5da7-b2d0-51656804fd6f

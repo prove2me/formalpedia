@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3e.Thm_GlobalTheory_SlopeDesc_natCast_mem_iff
 -- name    : GlobalTheory.SlopeDesc.natCast_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:24:28.915742+00:00
 -- url     : https://prove2.me/theorems/a43ea1ff-6830-51dc-9aa4-5a15d96b6697

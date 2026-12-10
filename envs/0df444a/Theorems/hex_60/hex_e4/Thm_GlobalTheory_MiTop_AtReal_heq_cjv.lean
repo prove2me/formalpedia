@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e4.Thm_GlobalTheory_MiTop_AtReal_heq_cjv
 -- name    : GlobalTheory.MiTop.AtReal.heq_cjv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:57:59.711919+00:00
 -- url     : https://prove2.me/theorems/60e43428-4d42-5561-af77-6dd6dd755332

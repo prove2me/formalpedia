@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a9.Thm_GlobalTheory_ff_descent_pairs
 -- name    : GlobalTheory.ff_descent_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:17:53.526679+00:00
 -- url     : https://prove2.me/theorems/12a9dfb5-5841-5a2d-89f5-ffe5a33b7006

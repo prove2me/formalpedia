@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_03.Thm_GlobalTheory_AdForm_CongAtIdem_adAt_toEAf_of_isIdemSum
 -- name    : GlobalTheory.AdForm.CongAtIdem.adAt_toEAf_of_isIdemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:41:53.83472+00:00
 -- url     : https://prove2.me/theorems/7d039e0c-c5c5-5e2f-acdd-85a18f293d7f

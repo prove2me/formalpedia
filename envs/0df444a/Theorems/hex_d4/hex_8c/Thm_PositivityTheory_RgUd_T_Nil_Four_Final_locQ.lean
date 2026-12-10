@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_8c.Thm_PositivityTheory_RgUd_T_Nil_Four_Final_locQ
 -- name    : PositivityTheory.RgUd.T.Nil.Four.Final.locQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:09:27.107126+00:00
 -- url     : https://prove2.me/theorems/d48cfdc9-c210-5cc3-8b8a-8162367565e7

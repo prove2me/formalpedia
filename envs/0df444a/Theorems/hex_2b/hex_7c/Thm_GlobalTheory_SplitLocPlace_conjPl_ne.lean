@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_7c.Thm_GlobalTheory_SplitLocPlace_conjPl_ne
 -- name    : GlobalTheory.SplitLocPlace.conjPl_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:59:51.848229+00:00
 -- url     : https://prove2.me/theorems/2b7cf2ea-84da-5f20-b691-9493ed80012a

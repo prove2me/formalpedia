@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_0c.Thm_DynApproxIdx_Main_native_intern_weighted_substring_runs
 -- name    : DynApproxIdx.Main.native_intern_weighted_substring_runs
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T15:17:28.655712+00:00
 -- url     : https://prove2.me/theorems/0e0c740c-f100-5fef-a4d4-ddfcbea987d8

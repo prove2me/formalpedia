@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_b6.Thm_GlobalTheory_KJInf_jetP_eq_jetL
 -- name    : GlobalTheory.KJInf.jetP_eq_jetL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:49:06.683682+00:00
 -- url     : https://prove2.me/theorems/0db6f633-723c-5a10-9da3-ce376818e0a3

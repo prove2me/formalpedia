@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e9.Thm_BipartiteQS_SchurWeyl_corollary_1_4
 -- name    : BipartiteQS.SchurWeyl.corollary_1_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:59:55.881833+00:00
 -- url     : https://prove2.me/theorems/2ee9f675-f290-5f77-a8f6-669aa23266f0

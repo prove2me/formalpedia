@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_11.Thm_GlobalTheory_BCT_StabDenom_cLoc_val
 -- name    : GlobalTheory.BCT.StabDenom.cLoc_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:12:15.816386+00:00
 -- url     : https://prove2.me/theorems/f611cc88-6f15-526f-87a3-af789a5a69b0

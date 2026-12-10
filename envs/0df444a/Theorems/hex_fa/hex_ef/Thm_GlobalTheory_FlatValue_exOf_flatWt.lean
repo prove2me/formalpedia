@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ef.Thm_GlobalTheory_FlatValue_exOf_flatWt
 -- name    : GlobalTheory.FlatValue.exOf_flatWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:36:25.39504+00:00
 -- url     : https://prove2.me/theorems/faef6686-cd57-56bd-99bb-2ce4632639ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_56.Thm_GlobalTheory_T_exists_kodairaSpencerMatrix_firstOrderDeformation
 -- name    : GlobalTheory.T.exists_kodairaSpencerMatrix_firstOrderDeformation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:24:16.217156+00:00
 -- url     : https://prove2.me/theorems/7356b14c-3245-52a0-a5f6-418f86075e16

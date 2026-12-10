@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_22.Thm_GlobalTheory_T_nondegenerate_pairing_of_generic_fibre
 -- name    : GlobalTheory.T.nondegenerate_pairing_of_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:17:17.315158+00:00
 -- url     : https://prove2.me/theorems/5b2202db-1ccc-54d8-8066-3c454e0b85ce

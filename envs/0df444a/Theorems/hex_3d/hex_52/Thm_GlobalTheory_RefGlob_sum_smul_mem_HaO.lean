@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_52.Thm_GlobalTheory_RefGlob_sum_smul_mem_HaO
 -- name    : GlobalTheory.RefGlob.sum_smul_mem_HaO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:09:46.463277+00:00
 -- url     : https://prove2.me/theorems/3d52105f-4f3d-5c81-b8bd-494044b9dace

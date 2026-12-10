@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_0b.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_theta_norm_indep_of_pair
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.theta_norm_indep_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:40:57.243817+00:00
 -- url     : https://prove2.me/theorems/fb0bb1b5-49f6-5770-96f1-1bb884bc4910

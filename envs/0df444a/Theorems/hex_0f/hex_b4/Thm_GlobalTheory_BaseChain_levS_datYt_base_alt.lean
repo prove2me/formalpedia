@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b4.Thm_GlobalTheory_BaseChain_levS_datYt_base_alt
 -- name    : GlobalTheory.BaseChain.levS_datYt_base_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:04:46.737708+00:00
 -- url     : https://prove2.me/theorems/0fb48b4d-d887-54c0-a74d-0f0172ebb51f

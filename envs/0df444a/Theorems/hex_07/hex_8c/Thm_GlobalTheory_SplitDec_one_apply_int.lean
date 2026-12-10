@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8c.Thm_GlobalTheory_SplitDec_one_apply_int
 -- name    : GlobalTheory.SplitDec.one_apply_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:34:56.228491+00:00
 -- url     : https://prove2.me/theorems/078cbf7e-9836-5dbb-b507-3fcf1de0cabc

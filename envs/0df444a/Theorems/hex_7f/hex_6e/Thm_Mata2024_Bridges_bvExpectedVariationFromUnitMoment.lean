@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_6e.Thm_Mata2024_Bridges_bvExpectedVariationFromUnitMoment
 -- name    : Mata2024.Bridges.bvExpectedVariationFromUnitMoment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:49:08.365568+00:00
 -- url     : https://prove2.me/theorems/7f6ee146-ef4c-50ad-bc0c-9c57088556a0

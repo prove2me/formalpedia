@@ -2948,7 +2948,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.productSSAEquality", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.purification", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.purifiedSSA", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.strongSubadditivity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.strongSubadditivity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.subadditivity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P52.exponential_trace_bound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P52", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P52.joint_trace_concavity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P52", "via": ["statement"]}

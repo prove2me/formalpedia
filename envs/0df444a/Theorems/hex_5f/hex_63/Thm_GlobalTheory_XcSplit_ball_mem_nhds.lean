@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_63.Thm_GlobalTheory_XcSplit_ball_mem_nhds
 -- name    : GlobalTheory.XcSplit.ball_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:50:41.57113+00:00
 -- url     : https://prove2.me/theorems/5f63301f-9866-5717-8c72-2b1f129ab577

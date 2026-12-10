@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e6.Thm_GlobalTheory_HSApp_hasGram_of_injective
 -- name    : GlobalTheory.HSApp.hasGram_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:47:06.265919+00:00
 -- url     : https://prove2.me/theorems/e7e6445a-ba73-541e-b65d-f15ba9f6ecae

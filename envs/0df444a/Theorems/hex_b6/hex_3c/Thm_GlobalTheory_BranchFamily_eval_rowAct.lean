@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_3c.Thm_GlobalTheory_BranchFamily_eval_rowAct
 -- name    : GlobalTheory.BranchFamily.eval_rowAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:23:05.071793+00:00
 -- url     : https://prove2.me/theorems/b63c2734-5eee-51c0-9d30-d624071371b3

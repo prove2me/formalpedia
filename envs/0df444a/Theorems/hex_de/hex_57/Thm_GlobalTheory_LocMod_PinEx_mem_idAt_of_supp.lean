@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_57.Thm_GlobalTheory_LocMod_PinEx_mem_idAt_of_supp
 -- name    : GlobalTheory.LocMod.PinEx.mem_idAt_of_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:03:56.614579+00:00
 -- url     : https://prove2.me/theorems/de575c47-f575-589d-a238-27304464baa2

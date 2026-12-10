@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_63.Thm_GlobalTheory_Poinc_polFn_eq_min_linear
 -- name    : GlobalTheory.Poinc.polFn_eq_min_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:59:11.235106+00:00
 -- url     : https://prove2.me/theorems/8163b3ee-f08f-5cf8-8a9d-71c0aa83a52b

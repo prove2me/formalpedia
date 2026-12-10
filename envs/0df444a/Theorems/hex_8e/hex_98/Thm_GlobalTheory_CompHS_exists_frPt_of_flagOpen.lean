@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_98.Thm_GlobalTheory_CompHS_exists_frPt_of_flagOpen
 -- name    : GlobalTheory.CompHS.exists_frPt_of_flagOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:10:44.3149+00:00
 -- url     : https://prove2.me/theorems/8e9830a8-861a-5b1f-9bcb-cc43b01faa65

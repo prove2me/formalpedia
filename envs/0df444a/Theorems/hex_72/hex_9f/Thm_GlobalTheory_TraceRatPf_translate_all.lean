@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_9f.Thm_GlobalTheory_TraceRatPf_translate_all
 -- name    : GlobalTheory.TraceRatPf.translate_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:59:03.348638+00:00
 -- url     : https://prove2.me/theorems/729f0e6f-348d-5112-abd9-0c2ba310b438

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ce.Thm_GlobalTheory_SplitDualElt_sec_comp
 -- name    : GlobalTheory.SplitDualElt.sec_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:50:19.95474+00:00
 -- url     : https://prove2.me/theorems/5aced7b6-a37f-5b03-a257-39dac5be42e1

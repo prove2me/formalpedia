@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d7.Thm_GlobalTheory_VacScalar_eig_ne
 -- name    : GlobalTheory.VacScalar.eig_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:04:25.416824+00:00
 -- url     : https://prove2.me/theorems/33d7bd81-7f73-578a-a90d-71934411a084

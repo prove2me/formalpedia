@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_74.Thm_GlobalTheory_HSApp_NormProd_homN_le_of_berg
 -- name    : GlobalTheory.HSApp.NormProd.homN_le_of_berg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:47:36.70846+00:00
 -- url     : https://prove2.me/theorems/da74f853-caae-591a-b7a2-ae3694c64ad3

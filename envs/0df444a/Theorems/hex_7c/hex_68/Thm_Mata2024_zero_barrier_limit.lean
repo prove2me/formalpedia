@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_68.Thm_Mata2024_zero_barrier_limit
 -- name    : Mata2024.zero_barrier_limit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:18:41.169414+00:00
 -- url     : https://prove2.me/theorems/7c6823b1-f05c-5969-8e45-3955b158b6f2

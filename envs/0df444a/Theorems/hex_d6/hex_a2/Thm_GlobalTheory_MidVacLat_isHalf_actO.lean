@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_a2.Thm_GlobalTheory_MidVacLat_isHalf_actO
 -- name    : GlobalTheory.MidVacLat.isHalf_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:22:25.890507+00:00
 -- url     : https://prove2.me/theorems/d6a2318c-3c03-562d-ac4a-fd93aa8a67b7

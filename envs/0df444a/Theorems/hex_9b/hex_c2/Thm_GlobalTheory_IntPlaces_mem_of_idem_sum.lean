@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c2.Thm_GlobalTheory_IntPlaces_mem_of_idem_sum
 -- name    : GlobalTheory.IntPlaces.mem_of_idem_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:06:32.704004+00:00
 -- url     : https://prove2.me/theorems/9bc294f5-d472-50a6-b109-cf4042cf3a05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_bf.Thm_GlobalTheory_T_hilbert90_finite_rightAction_charZero_field
 -- name    : GlobalTheory.T.hilbert90_finite_rightAction_charZero_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:08:56.729043+00:00
 -- url     : https://prove2.me/theorems/31bf34c8-3838-5bdf-b80d-a379794ac84c

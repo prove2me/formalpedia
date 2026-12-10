@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_60.Thm_GlobalTheory_Mem_Top_Bl_TieModel_rx_io
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.rx_io
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:54:27.049547+00:00
 -- url     : https://prove2.me/theorems/28602ccc-f2f2-5a0f-a1a6-c1d54c8efd12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_56.Thm_GlobalTheory_T_exists_rationalMatrix_of_mem_periodLattice
 -- name    : GlobalTheory.T.exists_rationalMatrix_of_mem_periodLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:51:47.859464+00:00
 -- url     : https://prove2.me/theorems/ad568701-acec-5da6-b518-91042b75a56d

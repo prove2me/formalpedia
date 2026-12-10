@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_40.Thm_GlobalTheory_CompanionTheory_WzLevi_exists_lv
 -- name    : GlobalTheory.CompanionTheory.WzLevi.exists_lv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:59:51.002809+00:00
 -- url     : https://prove2.me/theorems/8540cd64-1097-54c1-aff7-c1091775347a

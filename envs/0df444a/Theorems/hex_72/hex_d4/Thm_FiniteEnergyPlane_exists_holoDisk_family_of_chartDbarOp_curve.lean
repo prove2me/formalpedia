@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d4.Thm_FiniteEnergyPlane_exists_holoDisk_family_of_chartDbarOp_curve
 -- name    : FiniteEnergyPlane.exists_holoDisk_family_of_chartDbarOp_curve
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-06T18:45:17.808988+00:00
 -- url     : https://prove2.me/theorems/72d4a527-ac61-52d2-8b98-bac286c71818

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9a.Thm_GlobalTheory_CompanionTheory_RkCoef_rank_cg
 -- name    : GlobalTheory.CompanionTheory.RkCoef.rank_cg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:25:03.366487+00:00
 -- url     : https://prove2.me/theorems/ce9ad53f-0761-5b53-8920-9396877f5963

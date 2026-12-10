@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d5.Thm_GlobalTheory_LocM_IsGrLB_lbIso
 -- name    : GlobalTheory.LocM.IsGrLB.lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:52:08.760828+00:00
 -- url     : https://prove2.me/theorems/48d56f4d-3754-5825-8088-f3979804a2f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_48.Thm_GlobalTheory_CompanionTheory_WzHeis_mat_u
 -- name    : GlobalTheory.CompanionTheory.WzHeis.mat_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:35:50.23596+00:00
 -- url     : https://prove2.me/theorems/a54869b4-f022-56db-bfc1-8a3e2cc11a29

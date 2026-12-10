@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_36.Thm_GlobalTheory_T_doubleMixedModel_valueAtZero_equivariant
 -- name    : GlobalTheory.T.doubleMixedModel_valueAtZero_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:24:59.535761+00:00
 -- url     : https://prove2.me/theorems/3e367d86-1bf0-5f31-a9c3-700b856a640e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_7c.Thm_GlobalTheory_FinPl_overBasic
 -- name    : GlobalTheory.FinPl.overBasic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:32:33.98638+00:00
 -- url     : https://prove2.me/theorems/057c5539-06d9-57af-9b2e-3ac4b9920008

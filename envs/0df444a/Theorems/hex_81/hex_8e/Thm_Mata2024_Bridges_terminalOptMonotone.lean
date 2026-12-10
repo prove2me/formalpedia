@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_8e.Thm_Mata2024_Bridges_terminalOptMonotone
 -- name    : Mata2024.Bridges.terminalOptMonotone
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:48:54.721587+00:00
 -- url     : https://prove2.me/theorems/818edaab-0df4-5f02-b6be-dc35518a9bd8

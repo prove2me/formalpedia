@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_25.Thm_GlobalTheory_XcSplit_exists_frac
 -- name    : GlobalTheory.XcSplit.exists_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:50:31.877166+00:00
 -- url     : https://prove2.me/theorems/20251750-f538-58e5-96c7-bf9b978c218f

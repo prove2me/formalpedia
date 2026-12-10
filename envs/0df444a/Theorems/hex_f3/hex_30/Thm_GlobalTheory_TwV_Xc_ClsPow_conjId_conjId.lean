@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_30.Thm_GlobalTheory_TwV_Xc_ClsPow_conjId_conjId
 -- name    : GlobalTheory.TwV.Xc.ClsPow.conjId_conjId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:47:55.486479+00:00
 -- url     : https://prove2.me/theorems/f330a30c-6559-5183-be4a-947517162394

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_3f.Thm_Formalism_IndefR_LevelRealisationRankEquality_indefinite_realisation_mu_eq
 -- name    : Formalism.IndefR.LevelRealisationRankEquality.indefinite_realisation_mu_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:57:31.547508+00:00
 -- url     : https://prove2.me/theorems/9b3f33ea-9413-501c-8725-6cf7a4b2c132

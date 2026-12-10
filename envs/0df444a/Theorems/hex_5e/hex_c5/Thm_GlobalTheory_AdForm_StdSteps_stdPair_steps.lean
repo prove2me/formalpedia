@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c5.Thm_GlobalTheory_AdForm_StdSteps_stdPair_steps
 -- name    : GlobalTheory.AdForm.StdSteps.stdPair_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:29:38.495023+00:00
 -- url     : https://prove2.me/theorems/5ec5ca4e-1324-5973-9fac-57e556fcfa04

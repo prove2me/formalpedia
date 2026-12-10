@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e6.Thm_GlobalTheory_Mem_CanonicalSurjection_bidFns_eq_minors
 -- name    : GlobalTheory.Mem.CanonicalSurjection.bidFns_eq_minors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:46:25.136595+00:00
 -- url     : https://prove2.me/theorems/bbe60733-b855-5751-8242-ae5165df919c

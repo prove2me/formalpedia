@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_7e.Thm_GlobalTheory_PinchLift_ratio_tele
 -- name    : GlobalTheory.PinchLift.ratio_tele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:45:22.642881+00:00
 -- url     : https://prove2.me/theorems/e97e3432-51fa-57fc-92b6-0b8047ad8d3f

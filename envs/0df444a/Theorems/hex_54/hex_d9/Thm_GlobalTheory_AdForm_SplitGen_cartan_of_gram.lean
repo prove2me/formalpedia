@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d9.Thm_GlobalTheory_AdForm_SplitGen_cartan_of_gram
 -- name    : GlobalTheory.AdForm.SplitGen.cartan_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:25:52.735265+00:00
 -- url     : https://prove2.me/theorems/54d9168e-5de2-5632-a61b-1ee42e7f8d2a

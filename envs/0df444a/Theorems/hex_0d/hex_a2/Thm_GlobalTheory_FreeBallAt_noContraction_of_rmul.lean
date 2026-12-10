@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a2.Thm_GlobalTheory_FreeBallAt_noContraction_of_rmul
 -- name    : GlobalTheory.FreeBallAt.noContraction_of_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:05:02.272667+00:00
 -- url     : https://prove2.me/theorems/0da20f97-603b-5540-84ac-6a1eeba5fd00

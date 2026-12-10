@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7a.Thm_GlobalTheory_Mem_Top_Bl_TieModel_rank_V
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.rank_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:40:07.960477+00:00
 -- url     : https://prove2.me/theorems/657a04cf-9beb-5142-94f4-8218f5b7e21c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_fb.Thm_P2M_GlobalTheory_HighWtEmb_NabInter___rename_self_ca8eda18477a
 -- name    : P2M_GlobalTheory_HighWtEmb_NabInter___rename_self_ca8eda18477a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:49:34.764016+00:00
 -- url     : https://prove2.me/theorems/eafb99ba-d567-5511-ba54-1d4db4c25071

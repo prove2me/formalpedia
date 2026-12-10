@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_3e.Thm_GlobalTheory_FockIsotypic_decomp
 -- name    : GlobalTheory.FockIsotypic.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:05:07.699672+00:00
 -- url     : https://prove2.me/theorems/983efaaa-69c6-5acb-85be-3d49d0d56e30

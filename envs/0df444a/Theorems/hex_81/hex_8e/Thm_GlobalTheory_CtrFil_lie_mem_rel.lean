@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_8e.Thm_GlobalTheory_CtrFil_lie_mem_rel
 -- name    : GlobalTheory.CtrFil.lie_mem_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:41:21.368305+00:00
 -- url     : https://prove2.me/theorems/818ea691-676d-5daf-bee0-8365f47bf06e

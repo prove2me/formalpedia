@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_95.Thm_GlobalTheory_Mem_Col2_LowerTie_lastAll_transpose
 -- name    : GlobalTheory.Mem.Col2.LowerTie.lastAll_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:43:16.719516+00:00
 -- url     : https://prove2.me/theorems/f495cdc8-1601-5c97-81ad-d3f39e72ffe6

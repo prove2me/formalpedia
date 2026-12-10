@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_69.Thm_GlobalTheory_LogKSDiv_SpreadFrame_basis_of_split
 -- name    : GlobalTheory.LogKSDiv.SpreadFrame.basis_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:39:50.820659+00:00
 -- url     : https://prove2.me/theorems/c069e091-9dd2-5192-a8ce-d32c4d491387

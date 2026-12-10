@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_92.Thm_GlobalTheory_T_exists_kernelAction_triple_overlap
 -- name    : GlobalTheory.T.exists_kernelAction_triple_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:31:44.547104+00:00
 -- url     : https://prove2.me/theorems/4992c466-eae1-506f-93e2-c5f3cf2bfcce

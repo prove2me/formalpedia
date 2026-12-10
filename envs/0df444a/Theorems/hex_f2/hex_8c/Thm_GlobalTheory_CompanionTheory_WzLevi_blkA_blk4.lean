@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_8c.Thm_GlobalTheory_CompanionTheory_WzLevi_blkA_blk4
 -- name    : GlobalTheory.CompanionTheory.WzLevi.blkA_blk4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:58:12.995044+00:00
 -- url     : https://prove2.me/theorems/f28cbe8a-9cf1-539f-b1d0-922020da1a31

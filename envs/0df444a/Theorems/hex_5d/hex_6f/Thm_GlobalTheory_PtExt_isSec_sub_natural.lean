@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_6f.Thm_GlobalTheory_PtExt_isSec_sub_natural
 -- name    : GlobalTheory.PtExt.isSec_sub_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:58:48.610159+00:00
 -- url     : https://prove2.me/theorems/5d6ff963-e392-5209-8e13-bb0607d610e5

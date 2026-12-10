@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1d.Thm_GlobalTheory_SplitLocPlace_exists_transport
 -- name    : GlobalTheory.SplitLocPlace.exists_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:09:56.711624+00:00
 -- url     : https://prove2.me/theorems/e01d1c2b-df61-5984-a23e-5dfb0802376a

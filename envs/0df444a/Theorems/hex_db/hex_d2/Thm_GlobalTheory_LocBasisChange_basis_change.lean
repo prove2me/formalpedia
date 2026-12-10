@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d2.Thm_GlobalTheory_LocBasisChange_basis_change
 -- name    : GlobalTheory.LocBasisChange.basis_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:47:15.463687+00:00
 -- url     : https://prove2.me/theorems/dbd2ba3d-dc15-576a-8fdf-50713b8171a6

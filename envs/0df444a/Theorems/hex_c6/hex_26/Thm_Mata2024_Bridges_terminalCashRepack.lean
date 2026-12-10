@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_26.Thm_Mata2024_Bridges_terminalCashRepack
 -- name    : Mata2024.Bridges.terminalCashRepack
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:15:39.172923+00:00
 -- url     : https://prove2.me/theorems/c626179d-08b2-57c6-be5a-a3c9fa4ff53d

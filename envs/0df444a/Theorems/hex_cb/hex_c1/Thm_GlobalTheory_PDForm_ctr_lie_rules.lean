@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c1.Thm_GlobalTheory_PDForm_ctr_lie_rules
 -- name    : GlobalTheory.PDForm.ctr_lie_rules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:54:20.21659+00:00
 -- url     : https://prove2.me/theorems/cbc1589c-9860-5d81-a50e-9cdcbda96290

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_41.Thm_Kozyakin2026_remark1_correction
 -- name    : Kozyakin2026.remark1_correction
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:57:44.244431+00:00
 -- url     : https://prove2.me/theorems/914112d6-b597-5c07-bb6d-937a8a637d34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_3c.Thm_GlobalTheory_NabBC_span_vmap_colLat
 -- name    : GlobalTheory.NabBC.span_vmap_colLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:07:13.301728+00:00
 -- url     : https://prove2.me/theorems/553c2e64-73eb-5d4a-a29c-19ea8422381e

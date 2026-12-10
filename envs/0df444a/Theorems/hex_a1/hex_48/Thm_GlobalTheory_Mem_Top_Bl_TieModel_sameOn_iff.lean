@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_48.Thm_GlobalTheory_Mem_Top_Bl_TieModel_sameOn_iff
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.sameOn_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:45:47.983042+00:00
 -- url     : https://prove2.me/theorems/a1480872-53cb-5e2a-b3b5-112fce828331

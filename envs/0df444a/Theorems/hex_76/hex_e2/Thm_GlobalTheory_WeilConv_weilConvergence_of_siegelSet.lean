@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e2.Thm_GlobalTheory_WeilConv_weilConvergence_of_siegelSet
 -- name    : GlobalTheory.WeilConv.weilConvergence_of_siegelSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:22:19.546027+00:00
 -- url     : https://prove2.me/theorems/76e25445-fa57-52a8-a396-d8cbbdc07791

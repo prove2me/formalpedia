@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_90.Thm_GlobalTheory_IopRead_mem_of_oToS
 -- name    : GlobalTheory.IopRead.mem_of_oToS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:24:40.228479+00:00
 -- url     : https://prove2.me/theorems/1e904d97-dbb6-54ea-9069-7de22059aa7b

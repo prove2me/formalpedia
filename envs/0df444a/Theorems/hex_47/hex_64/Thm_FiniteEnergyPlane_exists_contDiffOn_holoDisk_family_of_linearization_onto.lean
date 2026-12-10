@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_64.Thm_FiniteEnergyPlane_exists_contDiffOn_holoDisk_family_of_linearization_onto
 -- name    : FiniteEnergyPlane.exists_contDiffOn_holoDisk_family_of_linearization_onto
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-06T17:10:09.445377+00:00
 -- url     : https://prove2.me/theorems/476499c0-db91-5ee7-b826-2ffaa31599ce

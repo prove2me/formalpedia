@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_28.Thm_GlobalTheory_KLat_inv_eq_cT
 -- name    : GlobalTheory.KLat.inv_eq_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:27:20.040488+00:00
 -- url     : https://prove2.me/theorems/7d2820c2-84d0-51e0-9a1a-6bb9159b7db0

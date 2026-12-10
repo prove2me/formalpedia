@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_35.Thm_GlobalTheory_AdForm_HalfPairing_conj_comp_mem
 -- name    : GlobalTheory.AdForm.HalfPairing.conj_comp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:26:37.427581+00:00
 -- url     : https://prove2.me/theorems/a8352451-9688-5780-b4c4-ce35c8e91f7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_91.Thm_GlobalTheory_PolExt_tanPull_pullBasis
 -- name    : GlobalTheory.PolExt.tanPull_pullBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:02:47.966195+00:00
 -- url     : https://prove2.me/theorems/8a91cf5b-f046-5fa5-8b02-cc0d47bbf3d2

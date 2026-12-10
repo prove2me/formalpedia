@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b2.Thm_Formalism_MainNotions_LetterSubstitution_fdigPh
 -- name    : Formalism.MainNotions.LetterSubstitution.fdigPh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:49:21.856045+00:00
 -- url     : https://prove2.me/theorems/a1b286fa-6f02-510b-a9ad-fc66d1a3166f

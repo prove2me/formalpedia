@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d7.Thm_GlobalTheory_RowChain_perp_diag
 -- name    : GlobalTheory.RowChain.perp_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:43:38.048655+00:00
 -- url     : https://prove2.me/theorems/4cd7250b-2aaf-5f01-a35d-dd7c7438daa8

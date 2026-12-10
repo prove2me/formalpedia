@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d8.Thm_PositivityTheory_Rg_BcB_F_Rd_B_realise_commuting_family
 -- name    : PositivityTheory.Rg.BcB.F.Rd.B.realise_commuting_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:37:09.24219+00:00
 -- url     : https://prove2.me/theorems/bad83f1d-05c6-5a23-9a10-ae77a2c4eb69

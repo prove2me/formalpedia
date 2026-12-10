@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_78.Thm_GlobalTheory_T_jet_value_tangent_combination_smul
 -- name    : GlobalTheory.T.jet_value_tangent_combination_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:09:24.407166+00:00
 -- url     : https://prove2.me/theorems/1c78dd5a-35eb-5901-b3c6-5ec5f268739b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_47.Thm_GlobalTheory_T_central_element_moves_coefficient_lattice_by_prime_pow
 -- name    : GlobalTheory.T.central_element_moves_coefficient_lattice_by_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:21:12.553996+00:00
 -- url     : https://prove2.me/theorems/b64715b2-cb79-5730-afed-39ac4bb1033e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_2e.Thm_DynApproxIdx_Main_native_assemble_clipped_substring_rows
 -- name    : DynApproxIdx.Main.native_assemble_clipped_substring_rows
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T15:20:36.628479+00:00
 -- url     : https://prove2.me/theorems/9c2e52f8-9a9f-5fcb-807b-bd572a2cb279

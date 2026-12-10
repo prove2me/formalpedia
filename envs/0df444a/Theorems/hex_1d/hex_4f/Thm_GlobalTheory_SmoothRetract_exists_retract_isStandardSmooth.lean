@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_4f.Thm_GlobalTheory_SmoothRetract_exists_retract_isStandardSmooth
 -- name    : GlobalTheory.SmoothRetract.exists_retract_isStandardSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:21:58.130457+00:00
 -- url     : https://prove2.me/theorems/1d4f120d-ac2b-5115-b7f7-938ef532940d

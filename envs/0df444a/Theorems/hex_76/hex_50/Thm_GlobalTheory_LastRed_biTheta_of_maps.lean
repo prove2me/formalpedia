@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_50.Thm_GlobalTheory_LastRed_biTheta_of_maps
 -- name    : GlobalTheory.LastRed.biTheta_of_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:55:26.056479+00:00
 -- url     : https://prove2.me/theorems/7650d00a-8e58-5383-8335-22e50d534ef2

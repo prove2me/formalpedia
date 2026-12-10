@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_0b.Thm_FiniteEnergyPlane_exists_embeddedHoloDisk_family
 -- name    : FiniteEnergyPlane.exists_embeddedHoloDisk_family
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T19:43:21.649305+00:00
 -- url     : https://prove2.me/theorems/2e0b83f7-76a3-5eab-950d-4125c8f585cc

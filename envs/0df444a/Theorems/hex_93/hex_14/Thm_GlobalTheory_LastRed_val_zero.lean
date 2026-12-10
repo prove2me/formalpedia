@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_14.Thm_GlobalTheory_LastRed_val_zero
 -- name    : GlobalTheory.LastRed.val_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:35:24.849607+00:00
 -- url     : https://prove2.me/theorems/93147078-bedc-5411-801c-49b77030d654

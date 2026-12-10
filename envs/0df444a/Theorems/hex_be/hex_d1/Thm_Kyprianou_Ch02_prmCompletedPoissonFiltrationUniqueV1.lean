@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d1.Thm_Kyprianou_Ch02_prmCompletedPoissonFiltrationUniqueV1
 -- name    : Kyprianou.Ch02.prmCompletedPoissonFiltrationUniqueV1
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T12:00:15.375556+00:00
 -- url     : https://prove2.me/theorems/bed15857-5c38-5379-9504-1b3e5990d69c

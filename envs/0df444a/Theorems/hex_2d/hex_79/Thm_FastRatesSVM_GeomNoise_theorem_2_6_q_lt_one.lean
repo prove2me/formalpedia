@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_79.Thm_FastRatesSVM_GeomNoise_theorem_2_6_q_lt_one
 -- name    : FastRatesSVM.GeomNoise.theorem_2_6_q_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:54:20.073882+00:00
 -- url     : https://prove2.me/theorems/2d79068a-5d3c-4ef1-9428-0cdf3c21a0c3

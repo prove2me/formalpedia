@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_81.Thm_GlobalTheory_JSW_BumpShintani_exists_bump_shintani
 -- name    : GlobalTheory.JSW.BumpShintani.exists_bump_shintani
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:22:16.208948+00:00
 -- url     : https://prove2.me/theorems/7d817b77-3ccb-5c8c-838c-b42a5662ec7e

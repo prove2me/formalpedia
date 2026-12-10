@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e7.Thm_GlobalTheory_FinPl_HandInvPf_handBF_heis
 -- name    : GlobalTheory.FinPl.HandInvPf.handBF_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:46:36.79585+00:00
 -- url     : https://prove2.me/theorems/ffe7ccee-c656-5c82-b813-d182b3cff435

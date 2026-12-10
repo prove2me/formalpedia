@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_36.Thm_GlobalTheory_CovTop_VolUp_permM_conj
 -- name    : GlobalTheory.CovTop.VolUp.permM_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:58:46.422824+00:00
 -- url     : https://prove2.me/theorems/ec369b85-8462-5c91-af30-5696fe5d7f00

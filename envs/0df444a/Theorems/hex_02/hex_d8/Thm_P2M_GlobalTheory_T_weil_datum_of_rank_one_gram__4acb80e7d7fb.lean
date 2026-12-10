@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_d8.Thm_P2M_GlobalTheory_T_weil_datum_of_rank_one_gram__4acb80e7d7fb
 -- name    : P2M_GlobalTheory_T_weil_datum_of_rank_one_gram__4acb80e7d7fb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:00:19.974464+00:00
 -- url     : https://prove2.me/theorems/02d8575c-babf-590f-9fa9-7ee7f54aba01

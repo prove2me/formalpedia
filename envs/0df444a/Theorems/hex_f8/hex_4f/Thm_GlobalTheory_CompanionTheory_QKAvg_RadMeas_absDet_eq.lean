@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_4f.Thm_GlobalTheory_CompanionTheory_QKAvg_RadMeas_absDet_eq
 -- name    : GlobalTheory.CompanionTheory.QKAvg.RadMeas.absDet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:25:49.216782+00:00
 -- url     : https://prove2.me/theorems/f84fba35-ba4b-5f39-9bb9-25b6a8731729

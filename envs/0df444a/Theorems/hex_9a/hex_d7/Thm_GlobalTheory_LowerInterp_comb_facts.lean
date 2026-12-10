@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_d7.Thm_GlobalTheory_LowerInterp_comb_facts
 -- name    : GlobalTheory.LowerInterp.comb_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:10:39.611117+00:00
 -- url     : https://prove2.me/theorems/9ad75be0-2ba5-5565-9a6b-0534426d2ab4

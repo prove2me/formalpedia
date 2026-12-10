@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_42.Thm_SheetDecomposition_interior_iff
 -- name    : SheetDecomposition.interior_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:59:56.627541+00:00
 -- url     : https://prove2.me/theorems/22428394-9a3c-5a89-9f72-db74059a2b2b

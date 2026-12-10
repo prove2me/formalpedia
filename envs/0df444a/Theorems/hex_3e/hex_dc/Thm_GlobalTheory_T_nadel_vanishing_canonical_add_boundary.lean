@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_dc.Thm_GlobalTheory_T_nadel_vanishing_canonical_add_boundary
 -- name    : GlobalTheory.T.nadel_vanishing_canonical_add_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:57:47.717602+00:00
 -- url     : https://prove2.me/theorems/3edc65dd-f024-5d84-b3e0-6f92a2fb0366

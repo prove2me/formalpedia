@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_4f.Thm_GlobalTheory_TwV_Xc_exists_pow_div_mem
 -- name    : GlobalTheory.TwV.Xc.exists_pow_div_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:50:36.475934+00:00
 -- url     : https://prove2.me/theorems/2d4f0e72-e5ae-5491-9745-da2c470e8163

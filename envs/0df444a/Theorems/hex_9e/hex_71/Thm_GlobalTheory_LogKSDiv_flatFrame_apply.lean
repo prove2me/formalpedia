@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_71.Thm_GlobalTheory_LogKSDiv_flatFrame_apply
 -- name    : GlobalTheory.LogKSDiv.flatFrame_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:36:38.109634+00:00
 -- url     : https://prove2.me/theorems/9e7186bd-23c6-585c-bea5-a76010221922

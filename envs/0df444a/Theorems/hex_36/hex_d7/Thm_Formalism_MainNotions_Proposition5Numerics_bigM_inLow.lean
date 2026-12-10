@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d7.Thm_Formalism_MainNotions_Proposition5Numerics_bigM_inLow
 -- name    : Formalism.MainNotions.Proposition5Numerics.bigM_inLow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:42:13.227907+00:00
 -- url     : https://prove2.me/theorems/36d7ac4c-e7c2-5b55-addd-e2810c1472bb

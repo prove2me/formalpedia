@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8f.Thm_Mata2024_Bridges_upperPotentialAffine
 -- name    : Mata2024.Bridges.upperPotentialAffine
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:16:29.964367+00:00
 -- url     : https://prove2.me/theorems/588fdaa4-aa92-5706-a079-ca0c5542ae62

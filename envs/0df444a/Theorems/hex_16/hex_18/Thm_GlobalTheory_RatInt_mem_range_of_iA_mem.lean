@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_18.Thm_GlobalTheory_RatInt_mem_range_of_iA_mem
 -- name    : GlobalTheory.RatInt.mem_range_of_iA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:27:45.685899+00:00
 -- url     : https://prove2.me/theorems/1618eb10-40db-545f-a5a4-f59e6d3eff06

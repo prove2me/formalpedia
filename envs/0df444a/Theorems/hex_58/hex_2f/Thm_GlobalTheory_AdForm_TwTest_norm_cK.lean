@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_2f.Thm_GlobalTheory_AdForm_TwTest_norm_cK
 -- name    : GlobalTheory.AdForm.TwTest.norm_cK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:48:22.482128+00:00
 -- url     : https://prove2.me/theorems/582f7290-0396-5588-94e5-d3ad7bbd20e0

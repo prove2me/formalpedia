@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f7.Thm_GlobalTheory_T_om_pureTensorO_comm
 -- name    : GlobalTheory.T.om_pureTensorO_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:46:26.773705+00:00
 -- url     : https://prove2.me/theorems/b4f7b743-2af6-5275-9fed-82abc2c9a1d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_29.Thm_GlobalTheory_CongFlag_core
 -- name    : GlobalTheory.CongFlag.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:07:59.793717+00:00
 -- url     : https://prove2.me/theorems/f929e6e0-3cae-58f7-b48f-a50ccd5e5ee5

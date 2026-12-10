@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_2e.Thm_GlobalTheory_SplitDec_isOpen_intM
 -- name    : GlobalTheory.SplitDec.isOpen_intM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:58:57.722087+00:00
 -- url     : https://prove2.me/theorems/b32e6c27-51c0-5b9e-8b99-8843f8123384

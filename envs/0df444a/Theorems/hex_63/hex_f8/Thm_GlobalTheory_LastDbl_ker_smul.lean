@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f8.Thm_GlobalTheory_LastDbl_ker_smul
 -- name    : GlobalTheory.LastDbl.ker_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:33:53.883073+00:00
 -- url     : https://prove2.me/theorems/63f8a8d1-e34d-5017-be53-81edede21818

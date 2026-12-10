@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_34.Thm_GlobalTheory_ConjNorm_norm_conj_of_not_good
 -- name    : GlobalTheory.ConjNorm.norm_conj_of_not_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:46:34.820247+00:00
 -- url     : https://prove2.me/theorems/4234b206-dbd0-5713-8c54-fe29b10ed58d

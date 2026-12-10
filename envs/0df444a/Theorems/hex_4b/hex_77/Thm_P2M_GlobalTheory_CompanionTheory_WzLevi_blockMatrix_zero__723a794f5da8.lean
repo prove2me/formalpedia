@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_77.Thm_P2M_GlobalTheory_CompanionTheory_WzLevi_blockMatrix_zero__723a794f5da8
 -- name    : P2M_GlobalTheory_CompanionTheory_WzLevi_blockMatrix_zero__723a794f5da8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:57:14.204955+00:00
 -- url     : https://prove2.me/theorems/4b77a819-4f0b-5005-a1aa-68c98987fac6

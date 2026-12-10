@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_0c.Thm_GlobalTheory_T_isNefLineBundle_baseChange_field_extension
 -- name    : GlobalTheory.T.isNefLineBundle_baseChange_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:07:00.677182+00:00
 -- url     : https://prove2.me/theorems/eb0c69e2-9be7-58cb-b620-d35a1e1f0585

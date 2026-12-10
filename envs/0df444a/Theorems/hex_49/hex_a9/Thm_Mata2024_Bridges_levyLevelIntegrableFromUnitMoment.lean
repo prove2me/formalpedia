@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a9.Thm_Mata2024_Bridges_levyLevelIntegrableFromUnitMoment
 -- name    : Mata2024.Bridges.levyLevelIntegrableFromUnitMoment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:48:34.029484+00:00
 -- url     : https://prove2.me/theorems/49a94ded-d22e-589f-98f9-c00b4d8b647d

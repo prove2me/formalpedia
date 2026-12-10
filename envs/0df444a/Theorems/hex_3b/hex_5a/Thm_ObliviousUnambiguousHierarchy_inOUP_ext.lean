@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_5a.Thm_ObliviousUnambiguousHierarchy_inOUP_ext
 -- name    : ObliviousUnambiguousHierarchy.inOUP_ext
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T13:42:24.749485+00:00
 -- url     : https://prove2.me/theorems/3b5a05d0-d91a-5d55-bc6f-506ea5f4e6d4

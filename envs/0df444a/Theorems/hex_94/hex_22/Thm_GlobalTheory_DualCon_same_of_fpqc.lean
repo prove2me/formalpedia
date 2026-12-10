@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_22.Thm_GlobalTheory_DualCon_same_of_fpqc
 -- name    : GlobalTheory.DualCon.same_of_fpqc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:07:10.196976+00:00
 -- url     : https://prove2.me/theorems/94222f5a-81b0-51a7-9586-c6ce48078528

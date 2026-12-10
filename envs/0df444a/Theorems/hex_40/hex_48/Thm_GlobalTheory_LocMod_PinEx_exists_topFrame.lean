@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_48.Thm_GlobalTheory_LocMod_PinEx_exists_topFrame
 -- name    : GlobalTheory.LocMod.PinEx.exists_topFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:04:04.185497+00:00
 -- url     : https://prove2.me/theorems/404866ea-9842-53dc-a614-0a7ab3f7aba4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_79.Thm_GlobalTheory_PtExt_root_spOver
 -- name    : GlobalTheory.PtExt.root_spOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:59:09.972652+00:00
 -- url     : https://prove2.me/theorems/19796c25-5b0c-57e3-9e8b-9ecb397b50fd

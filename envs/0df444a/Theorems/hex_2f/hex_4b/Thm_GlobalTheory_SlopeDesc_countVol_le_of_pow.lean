@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_4b.Thm_GlobalTheory_SlopeDesc_countVol_le_of_pow
 -- name    : GlobalTheory.SlopeDesc.countVol_le_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:57:20.745745+00:00
 -- url     : https://prove2.me/theorems/2f4b4183-77bc-5b61-aacc-ccaab3357859

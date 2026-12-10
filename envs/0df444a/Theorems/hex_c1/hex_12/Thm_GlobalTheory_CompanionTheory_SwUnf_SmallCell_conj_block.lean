@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_12.Thm_GlobalTheory_CompanionTheory_SwUnf_SmallCell_conj_block
 -- name    : GlobalTheory.CompanionTheory.SwUnf.SmallCell.conj_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:59:31.127873+00:00
 -- url     : https://prove2.me/theorems/c112c6bf-e37c-517e-ae08-ce214562c008

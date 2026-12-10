@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_63.Thm_GlobalTheory_PerfPairField_isPerfPair_of_kernel_conditions
 -- name    : GlobalTheory.PerfPairField.isPerfPair_of_kernel_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:04:08.673962+00:00
 -- url     : https://prove2.me/theorems/eb634aaa-eea1-5394-85ff-35bdfbd09f02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_96.Thm_GlobalTheory_T_tangentVectorOfDualPoint_additive_lieComb
 -- name    : GlobalTheory.T.tangentVectorOfDualPoint_additive_lieComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:15:22.840166+00:00
 -- url     : https://prove2.me/theorems/b396362e-0e7b-558a-aeb2-f6a974f7889c

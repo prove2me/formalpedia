@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d0.Thm_GlobalTheory_TopVac_isWeil_top_alt
 -- name    : GlobalTheory.TopVac.isWeil_top_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:47:56.195484+00:00
 -- url     : https://prove2.me/theorems/18d000d7-ed07-519a-a8b5-115600fde902

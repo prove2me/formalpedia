@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_7c.Thm_GlobalTheory_FreeBallAt_opNormLe_of_ball
 -- name    : GlobalTheory.FreeBallAt.opNormLe_of_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:04:46.677264+00:00
 -- url     : https://prove2.me/theorems/587c1e8b-b1db-56d3-bce5-aa9090dfb999

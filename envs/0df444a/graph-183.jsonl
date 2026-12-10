@@ -43987,9 +43987,9 @@
 {"parent": "UpperTheory.TP.W.resEta_mul", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.TP.W.resEta_mul", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_DatumK", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.TP.W.resEta_mul", "child": "Formalism.IndefR.Cx.CxCore.h2", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch10.ProgenyClock.matched_reverse_lamperti_gives_actual_progeny_exit_rewards", "child": "Kyprianou_Ch10_Core03", "via": ["statement"]}
-{"parent": "Kyprianou.Ch10.ProgenyClock.matched_reverse_lamperti_gives_actual_progeny_exit_rewards", "child": "Kyprianou_Ch08_StageCFoundation_B", "via": ["statement"]}
-{"parent": "Kyprianou.Ch10.ProgenyClock.matched_reverse_lamperti_gives_actual_progeny_exit_rewards", "child": "Kyprianou_Ch10_ProgenyExitRepairV3", "via": ["statement"]}
+{"parent": "Kyprianou.Ch10.ProgenyClock.matched_reverse_lamperti_gives_actual_progeny_exit_rewards", "child": "Kyprianou_Ch10_Core03", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch10.ProgenyClock.matched_reverse_lamperti_gives_actual_progeny_exit_rewards", "child": "Kyprianou_Ch08_StageCFoundation_B", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch10.ProgenyClock.matched_reverse_lamperti_gives_actual_progeny_exit_rewards", "child": "Kyprianou_Ch10_ProgenyExitRepairV3", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.row_hInstR_of_hU", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_DivisionSecondComplementAtConstructedPoints", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.row_hInstR_of_hU", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_VolumeSignatureIndepAndClassNumberItemsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.row_hInstR_of_hU", "child": "Formalism_SharpRestriction_GlobalSchurBounds_MassRatioUnfoldedOfTheoremTwo", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_00.Thm_GlobalTheory_AdForm_exists_nsmul_mem_stdHom
 -- name    : GlobalTheory.AdForm.exists_nsmul_mem_stdHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:27:55.138338+00:00
 -- url     : https://prove2.me/theorems/c2004273-957e-5513-ae10-de2b9e2503cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_23.Thm_GlobalTheory_LocMod_TOneModel_half_sum_conj
 -- name    : GlobalTheory.LocMod.TOneModel.half_sum_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:55:47.780384+00:00
 -- url     : https://prove2.me/theorems/b32374fe-584c-5fe2-81c5-a77f22a41050

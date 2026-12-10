@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_bb.Thm_BipartiteQS_SchurWeyl_corollary_1_23
 -- name    : BipartiteQS.SchurWeyl.corollary_1_23
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:03:52.246698+00:00
 -- url     : https://prove2.me/theorems/5abb57d2-eb51-58d0-bf31-57c7099e5aaf

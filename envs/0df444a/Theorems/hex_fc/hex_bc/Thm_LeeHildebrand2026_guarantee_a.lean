@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_bc.Thm_LeeHildebrand2026_guarantee_a
 -- name    : LeeHildebrand2026.guarantee_a
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:24:03.942065+00:00
 -- url     : https://prove2.me/theorems/fcbcd142-5be6-52a2-ba66-6820ea254409

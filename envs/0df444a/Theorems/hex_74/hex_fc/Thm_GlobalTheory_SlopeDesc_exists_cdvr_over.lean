@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_fc.Thm_GlobalTheory_SlopeDesc_exists_cdvr_over
 -- name    : GlobalTheory.SlopeDesc.exists_cdvr_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:44:22.627263+00:00
 -- url     : https://prove2.me/theorems/74fcfc59-9802-58ef-ab4a-d93e977ffd8c

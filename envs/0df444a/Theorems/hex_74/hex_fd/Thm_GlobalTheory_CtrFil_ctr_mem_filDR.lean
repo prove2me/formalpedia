@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_fd.Thm_GlobalTheory_CtrFil_ctr_mem_filDR
 -- name    : GlobalTheory.CtrFil.ctr_mem_filDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:14:45.730525+00:00
 -- url     : https://prove2.me/theorems/74fd70c1-598b-5cfc-a09d-7793bdfe40e5

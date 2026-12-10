@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f8.Thm_GlobalTheory_T_free_closed_holds
 -- name    : GlobalTheory.T.free_closed_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:21:27.336356+00:00
 -- url     : https://prove2.me/theorems/cff8813c-a910-5e69-b431-aea2cb611895

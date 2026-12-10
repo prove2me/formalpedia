@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_12.Thm_GlobalTheory_ShareOn_Reading_ss_transport
 -- name    : GlobalTheory.ShareOn.Reading.ss_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:16:02.233491+00:00
 -- url     : https://prove2.me/theorems/eb12163b-9827-5c61-bb7a-80bc161fce60

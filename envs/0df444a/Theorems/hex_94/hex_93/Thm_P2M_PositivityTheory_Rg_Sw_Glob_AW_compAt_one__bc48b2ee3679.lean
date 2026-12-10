@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_93.Thm_P2M_PositivityTheory_Rg_Sw_Glob_AW_compAt_one__bc48b2ee3679
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_AW_compAt_one__bc48b2ee3679
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:37:50.883764+00:00
 -- url     : https://prove2.me/theorems/949320ad-7a51-551c-b878-4df28f66266f

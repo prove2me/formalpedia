@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ce.Thm_GlobalTheory_T_pointDeterminant_eq_normOneClass_of_level
 -- name    : GlobalTheory.T.pointDeterminant_eq_normOneClass_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:01:40.803521+00:00
 -- url     : https://prove2.me/theorems/32ce80ea-9581-57f8-9dcf-cdf858a5de52

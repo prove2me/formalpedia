@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_43.Thm_GlobalTheory_PDivGroup_rigOfOmega_injective_of_pow
 -- name    : GlobalTheory.PDivGroup.rigOfOmega_injective_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:17:18.322783+00:00
 -- url     : https://prove2.me/theorems/bf433a50-65bb-584d-84b9-5984f5ae8c80

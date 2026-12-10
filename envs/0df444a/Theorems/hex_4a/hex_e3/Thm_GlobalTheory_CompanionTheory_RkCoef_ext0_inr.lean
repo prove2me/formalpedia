@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e3.Thm_GlobalTheory_CompanionTheory_RkCoef_ext0_inr
 -- name    : GlobalTheory.CompanionTheory.RkCoef.ext0_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:22:27.373409+00:00
 -- url     : https://prove2.me/theorems/4ae32d2c-762c-5341-82b8-0e2e3bd6bece

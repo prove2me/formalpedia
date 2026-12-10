@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c0.Thm_GlobalTheory_T_conductorSquare_flat_baseChange_schemes
 -- name    : GlobalTheory.T.conductorSquare_flat_baseChange_schemes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:06:21.907665+00:00
 -- url     : https://prove2.me/theorems/73c0ac4f-c339-59db-b7b4-978049226823

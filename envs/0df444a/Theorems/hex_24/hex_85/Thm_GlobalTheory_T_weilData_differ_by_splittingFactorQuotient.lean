@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_85.Thm_GlobalTheory_T_weilData_differ_by_splittingFactorQuotient
 -- name    : GlobalTheory.T.weilData_differ_by_splittingFactorQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:49:50.982222+00:00
 -- url     : https://prove2.me/theorems/2485e79a-76d8-5170-b0e0-607eb8428af4

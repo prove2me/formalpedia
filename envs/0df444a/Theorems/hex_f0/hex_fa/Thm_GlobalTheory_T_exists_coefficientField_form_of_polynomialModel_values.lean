@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_fa.Thm_GlobalTheory_T_exists_coefficientField_form_of_polynomialModel_values
 -- name    : GlobalTheory.T.exists_coefficientField_form_of_polynomialModel_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:44:09.879578+00:00
 -- url     : https://prove2.me/theorems/f0fa74f8-5d7d-59d8-8d4c-3c7f11e8643e

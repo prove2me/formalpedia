@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f9.Thm_SheetDecomposition_exists_pt
 -- name    : SheetDecomposition.exists_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:14:02.908232+00:00
 -- url     : https://prove2.me/theorems/00f9a2c2-0a20-5bbb-9a85-76b8ede18782

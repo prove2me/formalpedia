@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_0b.Thm_GlobalTheory_StdHomOrth_pairFiniteAdele_zero_mul_algebraMap_base
 -- name    : GlobalTheory.StdHomOrth.pairFiniteAdele_zero_mul_algebraMap_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:03:55.528018+00:00
 -- url     : https://prove2.me/theorems/980bf8e6-89d4-5389-8a65-d0c082090f4f

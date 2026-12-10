@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_17.Thm_GlobalTheory_PinchLift_ratio_cancel_left
 -- name    : GlobalTheory.PinchLift.ratio_cancel_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:49:54.731357+00:00
 -- url     : https://prove2.me/theorems/9a171576-9216-539d-ada9-1fc635d1ae51

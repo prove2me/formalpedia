@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_bf.Thm_Mata2024_Bridges_zeroCashWidthContinuousFromUnitMoment
 -- name    : Mata2024.Bridges.zeroCashWidthContinuousFromUnitMoment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:14:10.210095+00:00
 -- url     : https://prove2.me/theorems/dbbfd306-cc85-5602-816f-e21c7098dbf7

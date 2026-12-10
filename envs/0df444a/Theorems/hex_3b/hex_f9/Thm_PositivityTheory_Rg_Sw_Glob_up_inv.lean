@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f9.Thm_PositivityTheory_Rg_Sw_Glob_up_inv
 -- name    : PositivityTheory.Rg.Sw.Glob.up_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:50:13.817459+00:00
 -- url     : https://prove2.me/theorems/3bf92860-0fb5-5d84-bfb3-4d37a50469ed

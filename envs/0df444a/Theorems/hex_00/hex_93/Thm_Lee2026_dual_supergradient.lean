@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_93.Thm_Lee2026_dual_supergradient
 -- name    : Lee2026.dual_supergradient
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:38:03.95921+00:00
 -- url     : https://prove2.me/theorems/00934adc-e8c0-5eef-8556-27e919a3baf3

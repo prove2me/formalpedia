@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_14.Thm_GlobalTheory_LinFrob_pull_frobDR
 -- name    : GlobalTheory.LinFrob.pull_frobDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:57:35.503818+00:00
 -- url     : https://prove2.me/theorems/1414d516-bf28-5546-b3ff-cef9f07f7337

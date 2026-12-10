@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_6c.Thm_GlobalTheory_Mem_Top_Bl_Model3_resChar_conj_base
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.resChar_conj_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:04:12.015719+00:00
 -- url     : https://prove2.me/theorems/536ccb8e-4d32-598a-89db-1eceba8c1eec

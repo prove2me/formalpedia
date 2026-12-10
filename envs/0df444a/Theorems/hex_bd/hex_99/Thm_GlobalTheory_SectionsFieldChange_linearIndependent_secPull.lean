@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_99.Thm_GlobalTheory_SectionsFieldChange_linearIndependent_secPull
 -- name    : GlobalTheory.SectionsFieldChange.linearIndependent_secPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:02:10.738924+00:00
 -- url     : https://prove2.me/theorems/bd99c442-cdb9-51a2-8dc2-236fb57ac9fc

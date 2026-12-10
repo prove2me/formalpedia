@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ad.Thm_GlobalTheory_FlagTan_kodaira_spencer_direct_sum
 -- name    : GlobalTheory.FlagTan.kodaira_spencer_direct_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:47:56.753238+00:00
 -- url     : https://prove2.me/theorems/6bad6a3a-16bc-5daf-8ed6-d9deb91e7e28

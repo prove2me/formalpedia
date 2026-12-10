@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_78.Thm_GlobalTheory_KZ_ES_CoprimeDescent_coe_levAct
 -- name    : GlobalTheory.KZ.ES.CoprimeDescent.coe_levAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:38:44.464193+00:00
 -- url     : https://prove2.me/theorems/31784369-f606-5312-9aa8-6ed271f62b2f

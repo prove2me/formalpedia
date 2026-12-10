@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_10.Thm_GlobalTheory_T_sum_ord_sub_one_le_ord_wedgeDifferentials
 -- name    : GlobalTheory.T.sum_ord_sub_one_le_ord_wedgeDifferentials
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:00:13.016593+00:00
 -- url     : https://prove2.me/theorems/8310f023-0ea2-5e6d-8ad0-be79e62a70a4

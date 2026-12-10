@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_df.Thm_GlobalTheory_TieIdem_tied_good_idem_alt
 -- name    : GlobalTheory.TieIdem.tied_good_idem_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:06:18.440708+00:00
 -- url     : https://prove2.me/theorems/bcdfcf19-350e-58a7-84de-5d84ab71177e

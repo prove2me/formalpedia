@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_67.Thm_GlobalTheory_TwV_Xc_Emat_orth_of_gram
 -- name    : GlobalTheory.TwV.Xc.Emat.orth_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:47:15.832913+00:00
 -- url     : https://prove2.me/theorems/63678582-1627-5274-a483-017478582133

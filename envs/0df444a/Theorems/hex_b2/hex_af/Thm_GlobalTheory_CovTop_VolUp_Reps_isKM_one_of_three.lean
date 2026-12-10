@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_af.Thm_GlobalTheory_CovTop_VolUp_Reps_isKM_one_of_three
 -- name    : GlobalTheory.CovTop.VolUp.Reps.isKM_one_of_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:06:29.315928+00:00
 -- url     : https://prove2.me/theorems/b2af7d96-db4c-57d5-a765-a49b0d2efe42

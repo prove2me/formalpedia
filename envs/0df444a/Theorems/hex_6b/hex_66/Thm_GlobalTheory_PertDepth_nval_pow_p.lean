@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_66.Thm_GlobalTheory_PertDepth_nval_pow_p
 -- name    : GlobalTheory.PertDepth.nval_pow_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:59:54.885889+00:00
 -- url     : https://prove2.me/theorems/6b661fb4-f06e-575c-a67b-2fa5ff4536ca

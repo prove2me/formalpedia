@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_78.Thm_GlobalTheory_Poinc_VSys_ordGe_of_forall
 -- name    : GlobalTheory.Poinc.VSys.ordGe_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:45:15.752501+00:00
 -- url     : https://prove2.me/theorems/4878a5f8-3ba9-50a3-9335-9ded19d4ee53

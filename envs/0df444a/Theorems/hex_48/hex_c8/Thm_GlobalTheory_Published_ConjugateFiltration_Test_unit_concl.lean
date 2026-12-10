@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c8.Thm_GlobalTheory_Published_ConjugateFiltration_Test_unit_concl
 -- name    : GlobalTheory.Published.ConjugateFiltration.Test.unit_concl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:50:57.745126+00:00
 -- url     : https://prove2.me/theorems/48c8ec7a-2a89-5c96-abea-349f8dab135f

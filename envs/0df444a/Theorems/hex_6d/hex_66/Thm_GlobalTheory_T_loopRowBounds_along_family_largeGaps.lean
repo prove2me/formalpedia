@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_66.Thm_GlobalTheory_T_loopRowBounds_along_family_largeGaps
 -- name    : GlobalTheory.T.loopRowBounds_along_family_largeGaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:10:58.383208+00:00
 -- url     : https://prove2.me/theorems/6d66f988-0dbf-597d-b3be-d383faaf3ae4

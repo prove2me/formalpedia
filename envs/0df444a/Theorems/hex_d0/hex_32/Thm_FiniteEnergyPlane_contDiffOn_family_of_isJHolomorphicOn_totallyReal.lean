@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_32.Thm_FiniteEnergyPlane_contDiffOn_family_of_isJHolomorphicOn_totallyReal
 -- name    : FiniteEnergyPlane.contDiffOn_family_of_isJHolomorphicOn_totallyReal
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-08T16:39:07.78541+00:00
 -- url     : https://prove2.me/theorems/d03228ed-9b66-5bb9-a2e9-52fd9eaf7711

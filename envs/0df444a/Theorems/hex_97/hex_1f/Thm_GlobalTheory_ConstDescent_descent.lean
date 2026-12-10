@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_1f.Thm_GlobalTheory_ConstDescent_descent
 -- name    : GlobalTheory.ConstDescent.descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:54:04.532297+00:00
 -- url     : https://prove2.me/theorems/971f1999-6d05-5ca6-bd55-6d425947b921

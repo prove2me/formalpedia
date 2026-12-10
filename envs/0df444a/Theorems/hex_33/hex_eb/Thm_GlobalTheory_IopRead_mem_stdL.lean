@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_eb.Thm_GlobalTheory_IopRead_mem_stdL
 -- name    : GlobalTheory.IopRead.mem_stdL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:23:06.647432+00:00
 -- url     : https://prove2.me/theorems/33ebc1d1-2561-5704-b8ab-fac39330ecc3

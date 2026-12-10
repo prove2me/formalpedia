@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_6a.Thm_GlobalTheory_DiagRowSubst_mono
 -- name    : GlobalTheory.DiagRowSubst.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:49:53.152785+00:00
 -- url     : https://prove2.me/theorems/c36abd8b-dbf6-5ac2-b720-182ae7c9081a

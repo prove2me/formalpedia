@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_51.Thm_GlobalTheory_BigOn_splitPartRealisationWithScalars_char_of_weak
 -- name    : GlobalTheory.BigOn.splitPartRealisationWithScalars_char_of_weak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:28:45.09878+00:00
 -- url     : https://prove2.me/theorems/d551bf19-f607-55db-b5a3-594243247961

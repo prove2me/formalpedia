@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_71.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_lev_A
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.lev_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:47:11.580492+00:00
 -- url     : https://prove2.me/theorems/827198bf-7815-5a75-854c-f9b34fec9612

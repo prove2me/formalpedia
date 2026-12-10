@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_87.Thm_UnaryQuadraticKKT_Hardness_unary_quadratic_kkt_cls_complete
 -- name    : UnaryQuadraticKKT.Hardness.unary_quadratic_kkt_cls_complete
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T15:47:14.445544+00:00
 -- url     : https://prove2.me/theorems/cb87f975-0b89-42ef-8bfe-d39c42b4419b

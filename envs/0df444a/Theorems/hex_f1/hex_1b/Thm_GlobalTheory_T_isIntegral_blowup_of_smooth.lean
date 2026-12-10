@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_1b.Thm_GlobalTheory_T_isIntegral_blowup_of_smooth
 -- name    : GlobalTheory.T.isIntegral_blowup_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:12:11.854505+00:00
 -- url     : https://prove2.me/theorems/f11b2dcc-bdff-5cde-9ebf-b1ec6f25805f

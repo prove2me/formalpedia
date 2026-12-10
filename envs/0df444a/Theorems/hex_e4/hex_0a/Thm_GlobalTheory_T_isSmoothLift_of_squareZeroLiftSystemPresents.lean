@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0a.Thm_GlobalTheory_T_isSmoothLift_of_squareZeroLiftSystemPresents
 -- name    : GlobalTheory.T.isSmoothLift_of_squareZeroLiftSystemPresents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:33:23.298782+00:00
 -- url     : https://prove2.me/theorems/e40a9184-a18c-547e-b401-0476fedfba38

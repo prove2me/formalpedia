@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_fc.Thm_GlobalTheory_T_curve_closedPoint_isCentreOfPlace
 -- name    : GlobalTheory.T.curve_closedPoint_isCentreOfPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:02:29.700571+00:00
 -- url     : https://prove2.me/theorems/5bfc583c-13e1-5dba-9c66-43892c4d52ae

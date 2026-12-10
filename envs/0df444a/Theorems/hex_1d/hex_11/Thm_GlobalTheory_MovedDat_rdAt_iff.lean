@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_11.Thm_GlobalTheory_MovedDat_rdAt_iff
 -- name    : GlobalTheory.MovedDat.rdAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:48:22.56668+00:00
 -- url     : https://prove2.me/theorems/1d1157bd-07a1-5e5b-8203-5f2fafda9527

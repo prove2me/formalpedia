@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_6b.Thm_GlobalTheory_ColMatch_col_level_match
 -- name    : GlobalTheory.ColMatch.col_level_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:47:43.446832+00:00
 -- url     : https://prove2.me/theorems/d66b3ee8-a288-5663-9e4a-27b960736ef6

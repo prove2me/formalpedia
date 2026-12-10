@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_dd.Thm_P2M_FubiniStudyChowHeightFormula__Adr_crystallineDeRham_6ade70c2442b
 -- name    : P2M_FubiniStudyChowHeightFormula__Adr_crystallineDeRham_6ade70c2442b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:20:47.277821+00:00
 -- url     : https://prove2.me/theorems/52dd5ec7-6500-5201-a9b3-b6efbb8dd3fc

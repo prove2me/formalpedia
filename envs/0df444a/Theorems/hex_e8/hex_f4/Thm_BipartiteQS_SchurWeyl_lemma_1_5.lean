@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f4.Thm_BipartiteQS_SchurWeyl_lemma_1_5
 -- name    : BipartiteQS.SchurWeyl.lemma_1_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:00:11.056414+00:00
 -- url     : https://prove2.me/theorems/e8f43803-822e-5613-a218-f39d6fd7b721

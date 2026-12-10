@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3b.Thm_Mata2024_Bridges_switchEpochBracket
 -- name    : Mata2024.Bridges.switchEpochBracket
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:50:53.637497+00:00
 -- url     : https://prove2.me/theorems/ab3bcf46-d302-5a62-b29c-8aeee2272cc2

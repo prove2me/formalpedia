@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_70.Thm_ObliviousUnambiguousHierarchy_soup_iff_oup_inter_coOUP
 -- name    : ObliviousUnambiguousHierarchy.soup_iff_oup_inter_coOUP
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T15:15:58.437458+00:00
 -- url     : https://prove2.me/theorems/da705b00-fd15-5371-a43c-16749643e764

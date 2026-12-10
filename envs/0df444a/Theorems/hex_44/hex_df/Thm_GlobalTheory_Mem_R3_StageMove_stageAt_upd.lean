@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_df.Thm_GlobalTheory_Mem_R3_StageMove_stageAt_upd
 -- name    : GlobalTheory.Mem.R3.StageMove.stageAt_upd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:11:15.146648+00:00
 -- url     : https://prove2.me/theorems/44df11de-2ffb-5cfe-a316-1902c1543719

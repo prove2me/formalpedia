@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_eb.Thm_GlobalTheory_BaseChain_stageX_is
 -- name    : GlobalTheory.BaseChain.stageX_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:33:33.887611+00:00
 -- url     : https://prove2.me/theorems/ddeb5620-49c6-5b5c-a750-603182a79c5c

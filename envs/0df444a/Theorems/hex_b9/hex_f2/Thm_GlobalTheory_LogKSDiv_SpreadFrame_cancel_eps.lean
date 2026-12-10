@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f2.Thm_GlobalTheory_LogKSDiv_SpreadFrame_cancel_eps
 -- name    : GlobalTheory.LogKSDiv.SpreadFrame.cancel_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:32:15.390943+00:00
 -- url     : https://prove2.me/theorems/b9f26f0d-1db0-5740-86f3-cb8c4e9dd0ec

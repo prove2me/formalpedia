@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_11.Thm_GlobalTheory_Unf_evalAt_xZero_yZero
 -- name    : GlobalTheory.Unf.evalAt_xZero_yZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:47:03.822466+00:00
 -- url     : https://prove2.me/theorems/c4114827-4770-58eb-ad84-e3ac35c5e33d

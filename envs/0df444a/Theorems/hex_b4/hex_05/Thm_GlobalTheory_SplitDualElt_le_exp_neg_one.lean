@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_05.Thm_GlobalTheory_SplitDualElt_le_exp_neg_one
 -- name    : GlobalTheory.SplitDualElt.le_exp_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:50:56.094895+00:00
 -- url     : https://prove2.me/theorems/b405a683-7ec1-5d19-aa4a-b4a8148c637e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_92.Thm_GlobalTheory_TanEigInt_isEigV_of_tanPull_mem
 -- name    : GlobalTheory.TanEigInt.isEigV_of_tanPull_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:02:56.424856+00:00
 -- url     : https://prove2.me/theorems/d79218a8-eb5f-52bb-a43f-56ca0a8a4bf5

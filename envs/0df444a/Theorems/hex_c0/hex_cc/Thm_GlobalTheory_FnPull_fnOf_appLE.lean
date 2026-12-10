@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_cc.Thm_GlobalTheory_FnPull_fnOf_appLE
 -- name    : GlobalTheory.FnPull.fnOf_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:32:48.162408+00:00
 -- url     : https://prove2.me/theorems/c0cc6d21-740f-52db-b1be-604930d3539e

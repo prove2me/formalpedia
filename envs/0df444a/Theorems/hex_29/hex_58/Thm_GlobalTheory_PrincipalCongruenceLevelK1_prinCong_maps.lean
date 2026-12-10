@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_58.Thm_GlobalTheory_PrincipalCongruenceLevelK1_prinCong_maps
 -- name    : GlobalTheory.PrincipalCongruenceLevelK1.prinCong_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:35:15.582368+00:00
 -- url     : https://prove2.me/theorems/2958f560-b85b-5e8e-8b0e-f0ae6859ae92

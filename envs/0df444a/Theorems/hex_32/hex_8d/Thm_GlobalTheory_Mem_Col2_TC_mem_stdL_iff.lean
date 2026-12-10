@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_8d.Thm_GlobalTheory_Mem_Col2_TC_mem_stdL_iff
 -- name    : GlobalTheory.Mem.Col2.TC.mem_stdL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:35:59.170897+00:00
 -- url     : https://prove2.me/theorems/328d14d8-05e9-5a00-8130-df1e1ba5e61c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_52.Thm_GlobalTheory_Core_Mi_MemMatch_mul_aux
 -- name    : GlobalTheory.Core.Mi.MemMatch.mul_aux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:26:36.037692+00:00
 -- url     : https://prove2.me/theorems/74525d07-dc10-5011-b78f-34c4d5554c36

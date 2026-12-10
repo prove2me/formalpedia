@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_7c.Thm_SheetDecomposition_sat_of_coords
 -- name    : SheetDecomposition.sat_of_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:07:04.399647+00:00
 -- url     : https://prove2.me/theorems/df7c796f-19d8-5269-90bc-755f14d9f1d8

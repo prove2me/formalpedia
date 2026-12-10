@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_1f.Thm_GlobalTheory_PolFin_lbIso_detLie
 -- name    : GlobalTheory.PolFin.lbIso_detLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:22:48.20339+00:00
 -- url     : https://prove2.me/theorems/ea1fe4c6-11b4-536a-8eff-a992278fa7b5

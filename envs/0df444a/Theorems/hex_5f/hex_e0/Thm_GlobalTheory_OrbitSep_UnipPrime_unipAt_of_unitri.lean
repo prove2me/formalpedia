@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_e0.Thm_GlobalTheory_OrbitSep_UnipPrime_unipAt_of_unitri
 -- name    : GlobalTheory.OrbitSep.UnipPrime.unipAt_of_unitri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:52:13.41462+00:00
 -- url     : https://prove2.me/theorems/5fe063f9-e06e-5c97-adc3-92ab02a31f28

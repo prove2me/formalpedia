@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_97.Thm_P2M_GlobalTheory_Mem_Top_Bl_TieModel_gram_X__7b8465317619
 -- name    : P2M_GlobalTheory_Mem_Top_Bl_TieModel_gram_X__7b8465317619
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:53:52.252664+00:00
 -- url     : https://prove2.me/theorems/6c97ecc4-0738-5ffd-81ef-933ea8584bba

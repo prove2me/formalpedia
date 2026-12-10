@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_10.Thm_GlobalTheory_AdForm_TwDat_int_eq_sub_half
 -- name    : GlobalTheory.AdForm.TwDat.int_eq_sub_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:03:21.506135+00:00
 -- url     : https://prove2.me/theorems/fd10ef8b-104a-5ffa-a4c8-77d1a1caf1bd

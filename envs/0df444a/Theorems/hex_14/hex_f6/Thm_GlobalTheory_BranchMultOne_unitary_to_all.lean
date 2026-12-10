@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f6.Thm_GlobalTheory_BranchMultOne_unitary_to_all
 -- name    : GlobalTheory.BranchMultOne.unitary_to_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:41:50.04861+00:00
 -- url     : https://prove2.me/theorems/14f601bb-9789-539e-85b5-12e46dfcbf53

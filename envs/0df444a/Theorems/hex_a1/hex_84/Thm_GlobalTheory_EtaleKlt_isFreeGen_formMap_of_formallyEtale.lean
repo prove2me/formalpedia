@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_84.Thm_GlobalTheory_EtaleKlt_isFreeGen_formMap_of_formallyEtale
 -- name    : GlobalTheory.EtaleKlt.isFreeGen_formMap_of_formallyEtale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:29:03.756308+00:00
 -- url     : https://prove2.me/theorems/a18480b8-21fb-57c8-9bf0-b4be853d447e

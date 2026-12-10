@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d3.Thm_GlobalTheory_CompanionTheory_ThTot_orbitMaj
 -- name    : GlobalTheory.CompanionTheory.ThTot.orbitMaj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:40:07.408875+00:00
 -- url     : https://prove2.me/theorems/bdd3477d-74f6-5287-be96-bebf15e82315

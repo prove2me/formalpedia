@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ca.Thm_Mata2024_Bridges_drawdownPotentialRightContinuous
 -- name    : Mata2024.Bridges.drawdownPotentialRightContinuous
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:16:29.785129+00:00
 -- url     : https://prove2.me/theorems/dbcae948-3e08-56ce-8383-e57878c34ea6

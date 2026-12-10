@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_94.Thm_Mata2024_Bridges_dspaceClosed
 -- name    : Mata2024.Bridges.dspaceClosed
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:49:40.738699+00:00
 -- url     : https://prove2.me/theorems/76948108-fe00-5731-96d5-37d25426342c

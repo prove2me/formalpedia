@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_7e.Thm_Formalism_IndefR_LevelRealisationRankEquality_mu_eq
 -- name    : Formalism.IndefR.LevelRealisationRankEquality.mu_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:10:20.748583+00:00
 -- url     : https://prove2.me/theorems/7a7e1424-96b5-5d12-af6f-2667d6376afd

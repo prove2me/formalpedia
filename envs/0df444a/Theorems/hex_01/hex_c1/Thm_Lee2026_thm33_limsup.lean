@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c1.Thm_Lee2026_thm33_limsup
 -- name    : Lee2026.thm33_limsup
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:37:51.668451+00:00
 -- url     : https://prove2.me/theorems/01c14ea9-c74f-5528-bedd-310ead359a0d

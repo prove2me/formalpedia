@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e0.Thm_GlobalTheory_Core_Cls_JointsStd_piBar_std
 -- name    : GlobalTheory.Core.Cls.JointsStd.piBar_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:31:10.590702+00:00
 -- url     : https://prove2.me/theorems/c2e0064f-3b39-5178-849a-9ec6480dafee

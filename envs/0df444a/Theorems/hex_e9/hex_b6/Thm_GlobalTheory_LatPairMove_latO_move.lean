@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_b6.Thm_GlobalTheory_LatPairMove_latO_move
 -- name    : GlobalTheory.LatPairMove.latO_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:35:49.197999+00:00
 -- url     : https://prove2.me/theorems/e9b6c869-a026-5ab7-a2af-ff4492a6b8bc

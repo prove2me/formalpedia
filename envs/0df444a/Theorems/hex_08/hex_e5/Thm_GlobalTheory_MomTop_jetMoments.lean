@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e5.Thm_GlobalTheory_MomTop_jetMoments
 -- name    : GlobalTheory.MomTop.jetMoments
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:14:17.872509+00:00
 -- url     : https://prove2.me/theorems/08e52e8c-e8cd-50c5-b176-f2469182a7e0

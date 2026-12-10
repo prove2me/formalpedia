@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ac.Thm_GlobalTheory_Cartier_RatSecDiv_local_of
 -- name    : GlobalTheory.Cartier.RatSecDiv.local_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:44:16.041559+00:00
 -- url     : https://prove2.me/theorems/cdace080-2ec0-5d49-a96a-c2306670f754

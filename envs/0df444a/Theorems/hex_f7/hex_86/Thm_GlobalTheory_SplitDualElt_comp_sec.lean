@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_86.Thm_GlobalTheory_SplitDualElt_comp_sec
 -- name    : GlobalTheory.SplitDualElt.comp_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:50:35.534305+00:00
 -- url     : https://prove2.me/theorems/f786007e-26b0-597b-8f1e-56b4ba5d2aa6

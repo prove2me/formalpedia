@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_86.Thm_GlobalTheory_AdForm_rdS_val
 -- name    : GlobalTheory.AdForm.rdS_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:43:48.884396+00:00
 -- url     : https://prove2.me/theorems/ed86145a-faf6-560d-a2cb-ccd4ceae3968

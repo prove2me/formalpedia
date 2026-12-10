@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_23.Thm_GlobalTheory_LiftSys_abelianLift_facts
 -- name    : GlobalTheory.LiftSys.abelianLift_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:20:51.751913+00:00
 -- url     : https://prove2.me/theorems/37234b4e-089d-5db7-9c5c-39ca09b843ae

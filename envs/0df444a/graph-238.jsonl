@@ -76230,8 +76230,8 @@
 {"parent": "QChernoffMetric.eq_73", "child": "QChernoffMetric_Basic", "via": ["statement"]}
 {"parent": "QChernoffMetric.eq_73", "child": "QChernoffMetric_Qubit", "via": ["statement"]}
 {"parent": "VojtaConjecture_Arithmetic_CompleteVarieties_Variety_Divisor_IsBigBy", "child": "VojtaConjecture_Arithmetic_CompleteVarieties_Variety_Divisor_IsSection", "via": ["statement"]}
-{"parent": "EisertEntQIT.SchmidtMeasure.lemma_2_20", "child": "EisertEntQIT_SchmidtMeasure_TensorProducts", "via": ["statement"]}
-{"parent": "EisertEntQIT.SchmidtMeasure.lemma_2_20", "child": "EisertEntQIT_SchmidtMeasure_Basic", "via": ["statement"]}
+{"parent": "EisertEntQIT.SchmidtMeasure.lemma_2_20", "child": "EisertEntQIT_SchmidtMeasure_TensorProducts", "via": ["solution", "statement"]}
+{"parent": "EisertEntQIT.SchmidtMeasure.lemma_2_20", "child": "EisertEntQIT_SchmidtMeasure_Basic", "via": ["solution", "statement"]}
 {"parent": "JencovaRuskai.theorem_17", "child": "WildeQIT_partialTrace", "via": ["statement"]}
 {"parent": "JencovaRuskai.theorem_17", "child": "JencovaRuskai_BlockStructure", "via": ["statement"]}
 {"parent": "JencovaRuskai.theorem_17", "child": "JencovaRuskai_PartialTrace", "via": ["statement"]}
@@ -77097,9 +77097,9 @@
 {"parent": "ApproxHolevo_Entropic", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["statement"]}
 {"parent": "ApproxHolevo_Entropic", "child": "ApproxHolevo_Channels", "via": ["statement"]}
 {"parent": "ConstructiveMOE.proposition_B_4", "child": "ConstructiveMOE_ConstructionB", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.lemma_1_12", "child": "BipartiteQS_SchurWeyl_Young", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.lemma_1_12", "child": "BipartiteQS_SchurWeyl_TensorActions", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.lemma_1_12", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["statement"]}
+{"parent": "BipartiteQS.SchurWeyl.lemma_1_12", "child": "BipartiteQS_SchurWeyl_Young", "via": ["solution", "statement"]}
+{"parent": "BipartiteQS.SchurWeyl.lemma_1_12", "child": "BipartiteQS_SchurWeyl_TensorActions", "via": ["solution", "statement"]}
+{"parent": "BipartiteQS.SchurWeyl.lemma_1_12", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["solution", "statement"]}
 {"parent": "VojtaConjecture_Arithmetic_CompleteVarieties_Variety_Atlas_Size", "child": "Common_Arithmetic_VojtaInequality_EffectiveForm_AlgOfSize", "via": ["statement"]}
 {"parent": "VojtaConjecture_Arithmetic_CompleteVarieties_Variety_Atlas_Size", "child": "VojtaConjecture_Arithmetic_CompleteVarieties_Variety_Atlas_u03C4", "via": ["statement"]}
 {"parent": "JencovaRuskai_PartialTrace", "child": "WildeQIT_partialTrace", "via": ["statement"]}
@@ -77547,8 +77547,8 @@
 {"parent": "SampMinEnt.lemma_6_7", "child": "SampMinEnt_Samplers", "via": ["statement"]}
 {"parent": "SampMinEnt.lemma_6_7", "child": "SampMinEnt_Entropy", "via": ["statement"]}
 {"parent": "SampMinEnt.lemma_6_7", "child": "SampMinEnt_Operators", "via": ["statement"]}
-{"parent": "EisertEntQIT.SchmidtMeasure.lemma_2_19", "child": "EisertEntQIT_SchmidtMeasure_TensorProducts", "via": ["statement"]}
-{"parent": "EisertEntQIT.SchmidtMeasure.lemma_2_19", "child": "EisertEntQIT_SchmidtMeasure_Basic", "via": ["statement"]}
+{"parent": "EisertEntQIT.SchmidtMeasure.lemma_2_19", "child": "EisertEntQIT_SchmidtMeasure_TensorProducts", "via": ["solution", "statement"]}
+{"parent": "EisertEntQIT.SchmidtMeasure.lemma_2_19", "child": "EisertEntQIT_SchmidtMeasure_Basic", "via": ["solution", "statement"]}
 {"parent": "BipartiteQS.Flower.proposition_4_24", "child": "BipartiteQS_Flower_IsFourierTransform", "via": ["statement"]}
 {"parent": "BipartiteQS.Flower.proposition_4_24", "child": "BipartiteQS_Flower_FlowerState", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4137", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -78275,9 +78275,9 @@
 {"parent": "ApproxHolevo.corollary_III_5", "child": "ApproxHolevo_Covariance", "via": ["statement"]}
 {"parent": "ApproxHolevo.corollary_III_5", "child": "ApproxHolevo_Channels", "via": ["statement"]}
 {"parent": "ApproxHolevo.corollary_III_5", "child": "ApproxHolevo_Entropic", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.corollary_1_23", "child": "BipartiteQS_SchurWeyl_Young", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.corollary_1_23", "child": "BipartiteQS_SchurWeyl_TensorActions", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.corollary_1_23", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["statement"]}
+{"parent": "BipartiteQS.SchurWeyl.corollary_1_23", "child": "BipartiteQS_SchurWeyl_Young", "via": ["solution", "statement"]}
+{"parent": "BipartiteQS.SchurWeyl.corollary_1_23", "child": "BipartiteQS_SchurWeyl_TensorActions", "via": ["solution", "statement"]}
+{"parent": "BipartiteQS.SchurWeyl.corollary_1_23", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["solution", "statement"]}
 {"parent": "ApproxHolevo_EBHadamard", "child": "ApproxHolevo_Channels", "via": ["statement"]}
 {"parent": "DCPSim_Groups", "child": "DCPSim_PhasePoly", "via": ["statement"]}
 {"parent": "DCPSim_Groups", "child": "DCPSim_Basic", "via": ["statement"]}
@@ -78700,8 +78700,8 @@
 {"parent": "EisertEntQIT.QuantumGames.example_6_7", "child": "EisertEntQIT_QuantumGames_TwoQubitGame", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3916", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ModularHypQEC_RibbonExtractor", "child": "ModularHypQEC_SeedLoop", "via": ["statement"]}
-{"parent": "EisertEntQIT.SchmidtMeasure.corollary_2_25", "child": "EisertEntQIT_SchmidtMeasure_BestSepApprox", "via": ["statement"]}
-{"parent": "EisertEntQIT.SchmidtMeasure.corollary_2_25", "child": "EisertEntQIT_SchmidtMeasure_Basic", "via": ["statement"]}
+{"parent": "EisertEntQIT.SchmidtMeasure.corollary_2_25", "child": "EisertEntQIT_SchmidtMeasure_BestSepApprox", "via": ["solution", "statement"]}
+{"parent": "EisertEntQIT.SchmidtMeasure.corollary_2_25", "child": "EisertEntQIT_SchmidtMeasure_Basic", "via": ["solution", "statement"]}
 {"parent": "WitnessExpansion.lemma_3", "child": "WitnessExpansion_Entanglement", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3854", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "FueterPolyaConjecture_Arithmetic_Roth_Subspace_kappa19", "child": "FueterPolyaConjecture_Arithmetic_Roth_Subspace_kappa18", "via": ["statement"]}
@@ -79282,7 +79282,7 @@
 {"parent": "BombieriLangHeights_Arithmetic_Hyperbolic_Log_IsLogGeneralType", "child": "BombieriLangHeights_Arithmetic_Hyperbolic_Log_IsLogOn", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4245", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SharpMordellConjecture_Arithmetic_MilnorWood_IsMarkedDisc", "child": "SharpMordellConjecture_Arithmetic_MilnorWood_IsPointedCurve", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.corollary_1_4", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["statement"]}
+{"parent": "BipartiteQS.SchurWeyl.corollary_1_4", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["solution", "statement"]}
 {"parent": "GaussFlowTest.lemma_F_5", "child": "GaussFlowTest_Boson", "via": ["statement"]}
 {"parent": "PolynomialValues_Sectors_v2", "child": "PolynomialValues_Arithmetic_Deduction_AnySector_DegreeTwo_v2", "via": ["statement"]}
 {"parent": "PolynomialValues_Sectors_v2", "child": "PolynomialValues_Arithmetic_Deduction_SectorPacking", "via": ["statement"]}
@@ -80757,9 +80757,9 @@
 {"parent": "ZilberPinkHeights_PureShimuraBounds_towerBound", "child": "ZilberPinkHeights_PureShimuraBounds_iteratedTower", "via": ["statement"]}
 {"parent": "ZilberPinkHeights_PureShimuraBounds_towerBound", "child": "Common_MixedShimura_FrameMatrix", "via": ["statement"]}
 {"parent": "MatDiffQ.eq_A28", "child": "MatDiffQ_Basic", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.lemma_1_21", "child": "BipartiteQS_SchurWeyl_Young", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.lemma_1_21", "child": "BipartiteQS_SchurWeyl_TensorActions", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.lemma_1_21", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["statement"]}
+{"parent": "BipartiteQS.SchurWeyl.lemma_1_21", "child": "BipartiteQS_SchurWeyl_Young", "via": ["solution", "statement"]}
+{"parent": "BipartiteQS.SchurWeyl.lemma_1_21", "child": "BipartiteQS_SchurWeyl_TensorActions", "via": ["solution", "statement"]}
+{"parent": "BipartiteQS.SchurWeyl.lemma_1_21", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["solution", "statement"]}
 {"parent": "SharpQCap.eq_48", "child": "SharpQCap_Examples", "via": ["statement"]}
 {"parent": "SharpQCap.eq_48", "child": "WildeQIT_QChannel", "via": ["statement"]}
 {"parent": "SharpQCap.eq_48", "child": "SharpQCap_Codes", "via": ["statement"]}
@@ -80927,8 +80927,8 @@
 {"parent": "ChanTomoPT.corollary_6_4", "child": "ChanTomoPT_Tester", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4086", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "QReadingCap_Protocols", "child": "QReadingCap_Operators", "via": ["statement"]}
-{"parent": "EisertEntQIT.SchmidtMeasure.lemma_2_21", "child": "EisertEntQIT_SchmidtMeasure_TensorProducts", "via": ["statement"]}
-{"parent": "EisertEntQIT.SchmidtMeasure.lemma_2_21", "child": "EisertEntQIT_SchmidtMeasure_Basic", "via": ["statement"]}
+{"parent": "EisertEntQIT.SchmidtMeasure.lemma_2_21", "child": "EisertEntQIT_SchmidtMeasure_TensorProducts", "via": ["solution", "statement"]}
+{"parent": "EisertEntQIT.SchmidtMeasure.lemma_2_21", "child": "EisertEntQIT_SchmidtMeasure_Basic", "via": ["solution", "statement"]}
 {"parent": "BPQMLDPC.lemma_28", "child": "QaryBPQM_Measures", "via": ["statement"]}
 {"parent": "BPQMLDPC.lemma_28", "child": "BPQMLDPC_Trees", "via": ["statement"]}
 {"parent": "BPQMLDPC.lemma_28", "child": "BPQMLDPC_Circuit", "via": ["statement"]}
@@ -84006,9 +84006,9 @@
 {"parent": "SymBreakQGT.proposition_J_30", "child": "SymBreakQGT_QLAN", "via": ["statement"]}
 {"parent": "SymBreakQGT.proposition_J_30", "child": "SymBreakQGT_SchurBlock", "via": ["statement"]}
 {"parent": "SymBreakQGT.proposition_J_30", "child": "SymBreakQGT_Excitation", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.lemma_1_11", "child": "BipartiteQS_SchurWeyl_Young", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.lemma_1_11", "child": "BipartiteQS_SchurWeyl_TensorActions", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.lemma_1_11", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["statement"]}
+{"parent": "BipartiteQS.SchurWeyl.lemma_1_11", "child": "BipartiteQS_SchurWeyl_Young", "via": ["solution", "statement"]}
+{"parent": "BipartiteQS.SchurWeyl.lemma_1_11", "child": "BipartiteQS_SchurWeyl_TensorActions", "via": ["solution", "statement"]}
+{"parent": "BipartiteQS.SchurWeyl.lemma_1_11", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["solution", "statement"]}
 {"parent": "HarrowThesis.QuantumTypes.eq_6_24", "child": "HarrowThesis_QuantumTypes_Basic", "via": ["statement"]}
 {"parent": "LangSilvermanConjecture_Arithmetic_AbelianHeights_Neron_SmoothModel_IsNeron", "child": "LangSilvermanConjecture_Arithmetic_AbelianHeights_Neron_SmoothModel", "via": ["statement"]}
 {"parent": "BombieriLangHeights_Arithmetic_ProjectiveHeights_HyperbolicWith", "child": "BombieriLangHeights_Arithmetic_ProjectiveHeights_zerosAt", "via": ["statement"]}
@@ -84194,7 +84194,7 @@
 {"parent": "SpecBeyondKW.proposition_6_2", "child": "SpecBeyondKW_Tomography", "via": ["statement"]}
 {"parent": "OracleDistill.lemma_7", "child": "OracleDistill_Entropy", "via": ["statement"]}
 {"parent": "SkolemPositivity_Arithmetic_Roth_Positivity_SignThresholdEffective", "child": "SkolemPositivity_Arithmetic_Roth_Positivity_SignThresholdWith", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.lemma_1_5", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["statement"]}
+{"parent": "BipartiteQS.SchurWeyl.lemma_1_5", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["solution", "statement"]}
 {"parent": "ProductStateApprox.theorem_8", "child": "ProductStateApprox_Hamiltonian", "via": ["statement"]}
 {"parent": "DenserPlanarSC.lemma_5", "child": "DenserPlanarSC_MultiplexedRotation", "via": ["statement"]}
 {"parent": "DenserPlanarSC.lemma_5", "child": "DenserPlanarSC_PhaseGradient", "via": ["statement"]}
@@ -87191,7 +87191,7 @@
 {"parent": "RobustLindbladLearn.proposition_6_1", "child": "RobustLindbladLearn_Protocol", "via": ["statement"]}
 {"parent": "RobustLindbladLearn.proposition_6_1", "child": "RobustLindbladLearn_Cost", "via": ["statement"]}
 {"parent": "RobustLindbladLearn.proposition_6_1", "child": "RobustLindbladLearn_Geometry", "via": ["statement"]}
-{"parent": "KeylQIT.Channels.proposition_2_2_4", "child": "KeylQIT_Channels_IsHybridState", "via": ["statement"]}
+{"parent": "KeylQIT.Channels.proposition_2_2_4", "child": "KeylQIT_Channels_IsHybridState", "via": ["solution", "statement"]}
 {"parent": "HarrowThesis.Coherent.theorem_3_3", "child": "HarrowThesis_Coherent_Decoupled", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2514", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4620", "child": "GoldbachSieve", "via": ["solution", "statement"]}

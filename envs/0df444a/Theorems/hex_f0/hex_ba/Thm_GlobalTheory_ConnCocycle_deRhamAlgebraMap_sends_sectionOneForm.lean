@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ba.Thm_GlobalTheory_ConnCocycle_deRhamAlgebraMap_sends_sectionOneForm
 -- name    : GlobalTheory.ConnCocycle.deRhamAlgebraMap_sends_sectionOneForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:25:43.97416+00:00
 -- url     : https://prove2.me/theorems/f0bae42c-4d8b-51c3-a4f1-7d386039a26a

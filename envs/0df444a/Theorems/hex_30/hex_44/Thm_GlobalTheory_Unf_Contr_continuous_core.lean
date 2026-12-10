@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_44.Thm_GlobalTheory_Unf_Contr_continuous_core
 -- name    : GlobalTheory.Unf.Contr.continuous_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:10:36.383108+00:00
 -- url     : https://prove2.me/theorems/30448065-e2b7-5266-9f10-dfae9f5d6518

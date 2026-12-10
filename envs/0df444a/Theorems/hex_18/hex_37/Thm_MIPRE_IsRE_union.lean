@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_37.Thm_MIPRE_IsRE_union
 -- name    : MIPRE.IsRE.union
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T15:15:55.66007+00:00
 -- url     : https://prove2.me/theorems/1837ab1e-af55-5246-85cb-d88c518ece87

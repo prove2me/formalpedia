@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_12.Thm_Formalism_L2_RowDataTransport_inpAt_of_alt
 -- name    : Formalism.L2.RowDataTransport.inpAt_of_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:03:29.902483+00:00
 -- url     : https://prove2.me/theorems/cf1204c5-bf2f-5389-87e9-b4c40014e16b

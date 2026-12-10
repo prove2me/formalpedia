@@ -2531,17 +2531,17 @@
 {"parent": "GlobalTheory.UnifTan.ex_zero", "child": "GlobalTheory.PowUnif.ex_zero", "via": ["statement"]}
 {"parent": "GlobalTheory.UnifTan.ex_zero", "child": "GlobalTheory.OriginValue.ex_zero", "via": ["statement"]}
 {"parent": "GlobalTheory.UnifTan.ex_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicUniformizationComplexBaseChange", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.IsPol.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "GlobalTheory.Mem.Col2.IsSubLev.rat", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AdelicStripSetMeasurableReadOnRealPart", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AdelicStripSetMeasurableReadOnRealPartStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
+{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.IsPol.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "GlobalTheory.Mem.Col2.IsSubLev.rat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AdelicStripSetMeasurableReadOnRealPart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AdelicStripSetMeasurableReadOnRealPartStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicStripSet_measurable_read_on_realPart", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.Cl.fst_vE_eq_one", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsPolAVSectionInverseImage", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.Cl.fst_vE_eq_one", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GermDerivationUniformisedAbelianVarietyUniqueVec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.Cl.fst_vE_eq_one", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ToricPeriodBlockIsSymm", "via": ["solution", "statement"]}

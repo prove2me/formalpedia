@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_38.Thm_GlobalTheory_Mem_Top_Bl_Model3_datGood_vol
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.datGood_vol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:11:51.211486+00:00
 -- url     : https://prove2.me/theorems/1d3879b7-278f-5faf-a3f0-4e96d7fe4d01

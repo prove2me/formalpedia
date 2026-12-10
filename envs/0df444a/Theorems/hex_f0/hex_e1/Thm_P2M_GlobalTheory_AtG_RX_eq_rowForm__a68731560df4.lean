@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e1.Thm_P2M_GlobalTheory_AtG_RX_eq_rowForm__a68731560df4
 -- name    : P2M_GlobalTheory_AtG_RX_eq_rowForm__a68731560df4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:58:51.791963+00:00
 -- url     : https://prove2.me/theorems/f0e17730-3382-53a8-abf9-e2a9ce72668b

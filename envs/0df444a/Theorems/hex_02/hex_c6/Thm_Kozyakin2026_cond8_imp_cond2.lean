@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c6.Thm_Kozyakin2026_cond8_imp_cond2
 -- name    : Kozyakin2026.cond8_imp_cond2
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:57:31.956541+00:00
 -- url     : https://prove2.me/theorems/02c6f908-ba97-5d79-9673-5217d4ca4e3a

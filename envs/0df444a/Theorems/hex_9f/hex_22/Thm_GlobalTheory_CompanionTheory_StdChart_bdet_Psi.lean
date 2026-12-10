@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_22.Thm_GlobalTheory_CompanionTheory_StdChart_bdet_Psi
 -- name    : GlobalTheory.CompanionTheory.StdChart.bdet_Psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:22:44.881545+00:00
 -- url     : https://prove2.me/theorems/9f22c4ff-9e5a-5427-8ea3-d9ed1d1a1cc4

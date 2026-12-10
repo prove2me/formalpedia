@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_80.Thm_GlobalTheory_SeeSaw_LevelTest_under_auto
 -- name    : GlobalTheory.SeeSaw.LevelTest.under_auto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:44:08.619663+00:00
 -- url     : https://prove2.me/theorems/7480ab97-3dcf-5b52-81af-d131b9630ad4

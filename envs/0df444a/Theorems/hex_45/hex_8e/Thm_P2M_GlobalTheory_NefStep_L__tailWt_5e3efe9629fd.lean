@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8e.Thm_P2M_GlobalTheory_NefStep_L__tailWt_5e3efe9629fd
 -- name    : P2M_GlobalTheory_NefStep_L__tailWt_5e3efe9629fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:36:49.658557+00:00
 -- url     : https://prove2.me/theorems/458e863d-4b72-5790-9f13-2521ad267c70

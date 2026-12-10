@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c0.Thm_GlobalTheory_T_lineBundleFamilyAtPoint_lambda_trivial
 -- name    : GlobalTheory.T.lineBundleFamilyAtPoint_lambda_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:24:40.828566+00:00
 -- url     : https://prove2.me/theorems/81c0be62-90e9-5ac3-8fca-cfd07f286cb6

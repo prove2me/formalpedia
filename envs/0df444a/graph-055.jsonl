@@ -66370,7 +66370,7 @@
 {"parent": "GlobalTheory.FramesCover.lead_eq_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FourierCoefficientDomain", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FramesCover.lead_eq_zero", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PeriodCoordinatesQuadraticRelation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FramesCover.lead_eq_zero", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FibreUniformisationLevelTwo", "via": ["solution", "statement"]}
-{"parent": "OpenProblems.QEDE138.claim", "child": "QED_E138", "via": ["statement"]}
+{"parent": "OpenProblems.QEDE138.claim", "child": "QED_E138", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Cell.cell_row_column_partitions", "child": "GroundTheory_AutomorphicForms_GeometricLemma", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Cell.cell_row_column_partitions", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockCountReindexEquivs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Cell.cell_row_column_partitions", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_GeometricLemmaFiltration", "via": ["solution", "statement"]}

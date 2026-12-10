@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_45.Thm_GlobalTheory_LocMod_TOneModel_hO_zero
 -- name    : GlobalTheory.LocMod.TOneModel.hO_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:01:23.580802+00:00
 -- url     : https://prove2.me/theorems/c645f0cc-ff80-5199-9eaf-9762e65e9b2c

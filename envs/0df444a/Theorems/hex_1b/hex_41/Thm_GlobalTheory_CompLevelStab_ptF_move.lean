@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_41.Thm_GlobalTheory_CompLevelStab_ptF_move
 -- name    : GlobalTheory.CompLevelStab.ptF_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:34:34.969653+00:00
 -- url     : https://prove2.me/theorems/1b411163-561d-5641-a3f1-cd402a871121

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_1d.Thm_GlobalTheory_DetRootRead_chr_at_detRoot
 -- name    : GlobalTheory.DetRootRead.chr_at_detRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:30:50.154421+00:00
 -- url     : https://prove2.me/theorems/1c1d83fb-02d4-52a5-977b-6e433b0092f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c2.Thm_GlobalTheory_T_exists_sub_one_mem_mul_ker_nakayama_flat
 -- name    : GlobalTheory.T.exists_sub_one_mem_mul_ker_nakayama_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:06:13.104407+00:00
 -- url     : https://prove2.me/theorems/4fc29a19-3544-5854-a45b-37f23576920b

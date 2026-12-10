@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d7.Thm_GlobalTheory_DilKer_mem_int_of_mul
 -- name    : GlobalTheory.DilKer.mem_int_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:12:32.099575+00:00
 -- url     : https://prove2.me/theorems/fdd79caf-2e8b-5ace-9ae1-e00ae4ec2775

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f7.Thm_GlobalTheory_Unf_cut_gram_base
 -- name    : GlobalTheory.Unf.cut_gram_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:16:30.606374+00:00
 -- url     : https://prove2.me/theorems/32f74925-7236-58b1-8e95-ebec49cfd3cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_61.Thm_FuchsThesis_Holevo_eq_3_156
 -- name    : FuchsThesis.Holevo.eq_3_156
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-30T15:57:03.005514+00:00
 -- url     : https://prove2.me/theorems/fa6134d0-3ac7-4d16-b0d4-2f82a09a0d91

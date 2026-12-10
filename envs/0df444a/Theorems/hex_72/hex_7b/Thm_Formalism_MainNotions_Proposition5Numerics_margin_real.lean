@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_7b.Thm_Formalism_MainNotions_Proposition5Numerics_margin_real
 -- name    : Formalism.MainNotions.Proposition5Numerics.margin_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:30:27.08468+00:00
 -- url     : https://prove2.me/theorems/727b9d95-3cc2-5ab4-b36e-1e8576d837cc

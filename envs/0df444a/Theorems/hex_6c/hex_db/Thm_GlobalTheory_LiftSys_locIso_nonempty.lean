@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_db.Thm_GlobalTheory_LiftSys_locIso_nonempty
 -- name    : GlobalTheory.LiftSys.locIso_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:53:21.249478+00:00
 -- url     : https://prove2.me/theorems/6cdbf1e5-3705-5b59-aae8-0d4d45ca837e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7c.Thm_GlobalTheory_AdForm_RdLaw_infPart_eps
 -- name    : GlobalTheory.AdForm.RdLaw.infPart_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:26:29.5594+00:00
 -- url     : https://prove2.me/theorems/877cddbf-1b61-5ada-b537-894bd3f0ffa7

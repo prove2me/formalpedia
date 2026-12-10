@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_00.Thm_GlobalTheory_MovedTransLat_AA_le_Iid
 -- name    : GlobalTheory.MovedTransLat.AA_le_Iid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:48:30.991481+00:00
 -- url     : https://prove2.me/theorems/dc0068c5-5565-5336-8f4b-de8bffc62f34

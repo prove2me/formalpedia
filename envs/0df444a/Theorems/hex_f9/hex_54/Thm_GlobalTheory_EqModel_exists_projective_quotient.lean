@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_54.Thm_GlobalTheory_EqModel_exists_projective_quotient
 -- name    : GlobalTheory.EqModel.exists_projective_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:02:26.414796+00:00
 -- url     : https://prove2.me/theorems/f9544ff2-5edb-59d5-b7ba-f51d03dfb3b5

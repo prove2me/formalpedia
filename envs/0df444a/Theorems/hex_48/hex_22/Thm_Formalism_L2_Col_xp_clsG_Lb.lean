@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_22.Thm_Formalism_L2_Col_xp_clsG_Lb
 -- name    : Formalism.L2.Col.xp_clsG_Lb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:56:22.800126+00:00
 -- url     : https://prove2.me/theorems/4822b055-4f5d-542e-b13b-5c4e54f2e802

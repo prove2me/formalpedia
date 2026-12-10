@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_40.Thm_GlobalTheory_TwV_Xc_exists_nat_mul_isIntegral
 -- name    : GlobalTheory.TwV.Xc.exists_nat_mul_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:51:01.559506+00:00
 -- url     : https://prove2.me/theorems/ec4055a8-61bc-5fcf-be3e-b55a0e389c5a

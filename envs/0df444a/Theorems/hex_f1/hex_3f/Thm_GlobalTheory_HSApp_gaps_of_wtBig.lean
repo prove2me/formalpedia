@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_3f.Thm_GlobalTheory_HSApp_gaps_of_wtBig
 -- name    : GlobalTheory.HSApp.gaps_of_wtBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:44:14.934319+00:00
 -- url     : https://prove2.me/theorems/f13f52f8-e7f0-5850-ace9-622246df0f60

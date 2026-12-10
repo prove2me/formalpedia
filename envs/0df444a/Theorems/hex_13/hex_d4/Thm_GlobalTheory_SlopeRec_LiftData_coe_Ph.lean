@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d4.Thm_GlobalTheory_SlopeRec_LiftData_coe_Ph
 -- name    : GlobalTheory.SlopeRec.LiftData.coe_Ph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:06:36.4709+00:00
 -- url     : https://prove2.me/theorems/13d4f9cc-176b-5d33-a13f-c64cfae2fbf1

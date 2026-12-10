@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ea.Thm_GlobalTheory_SlopeDesc_rulBC_mem_secZ
 -- name    : GlobalTheory.SlopeDesc.rulBC_mem_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:39:06.919324+00:00
 -- url     : https://prove2.me/theorems/3dea501a-0019-543b-816e-47cb19de6b39

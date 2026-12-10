@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_81.Thm_GlobalTheory_LocM_At_degPiece_eq_zero
 -- name    : GlobalTheory.LocM.At.degPiece_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:09:31.462484+00:00
 -- url     : https://prove2.me/theorems/04817799-b5be-5b84-88fc-475f70f8bdab

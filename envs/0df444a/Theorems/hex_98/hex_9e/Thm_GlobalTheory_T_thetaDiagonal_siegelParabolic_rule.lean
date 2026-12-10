@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_9e.Thm_GlobalTheory_T_thetaDiagonal_siegelParabolic_rule
 -- name    : GlobalTheory.T.thetaDiagonal_siegelParabolic_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:10:42.157277+00:00
 -- url     : https://prove2.me/theorems/989e5d2f-d6f7-5d25-81be-36834c079535

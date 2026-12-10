@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_42.Thm_GlobalTheory_EtaleDiv_isFreeGen_formMap
 -- name    : GlobalTheory.EtaleDiv.isFreeGen_formMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:24:13.319746+00:00
 -- url     : https://prove2.me/theorems/6342b659-d469-5610-b598-d63b22352b19

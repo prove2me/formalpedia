@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_61.Thm_Mata2024_Bridges_positiveCashWidthContinuousFromUnitMoment
 -- name    : Mata2024.Bridges.positiveCashWidthContinuousFromUnitMoment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:14:16.029586+00:00
 -- url     : https://prove2.me/theorems/5c61f16e-dbed-537e-9620-cf739a6e31d6

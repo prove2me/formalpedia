@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d9.Thm_DynApproxIdx_Main_native_query_side_lookup_register_frame
 -- name    : DynApproxIdx.Main.native_query_side_lookup_register_frame
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T15:16:55.065033+00:00
 -- url     : https://prove2.me/theorems/06d942b9-7ac4-58ae-aa73-1f4e554a4da4

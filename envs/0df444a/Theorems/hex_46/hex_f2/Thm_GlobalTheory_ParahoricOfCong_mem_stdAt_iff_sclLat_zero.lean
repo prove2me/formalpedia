@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f2.Thm_GlobalTheory_ParahoricOfCong_mem_stdAt_iff_sclLat_zero
 -- name    : GlobalTheory.ParahoricOfCong.mem_stdAt_iff_sclLat_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:50:26.963084+00:00
 -- url     : https://prove2.me/theorems/46f2c2da-e686-5791-8d3b-27975b6c8e48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_40.Thm_BipartiteQS_SchurWeyl_lemma_1_11
 -- name    : BipartiteQS.SchurWeyl.lemma_1_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:04:07.82449+00:00
 -- url     : https://prove2.me/theorems/d7400d81-b99f-5482-9f6c-a1d7085c0387

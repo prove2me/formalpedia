@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3e.Thm_GlobalTheory_AdaptedFrame_exists_adapted_frame
 -- name    : GlobalTheory.AdaptedFrame.exists_adapted_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:37:58.372806+00:00
 -- url     : https://prove2.me/theorems/f03e1f19-11b2-5a1b-bb8a-ac826816d474

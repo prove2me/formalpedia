@@ -30096,7 +30096,7 @@
 {"parent": "GlobalTheory.ConeProper.omega_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TriplePairPeriodIdentityCaseATwo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeProper.omega_sub", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeProper.omega_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigATwoTriplesIdentitySecond", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CutOff.eventually_rowGL", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AnnihilatorAdelicLatticeCompactStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CutOff.eventually_rowGL", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HasCompactSupportEtaOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CutOff.eventually_rowGL", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteAdelicLatticeOpenCompactStatement", "via": ["solution", "statement"]}

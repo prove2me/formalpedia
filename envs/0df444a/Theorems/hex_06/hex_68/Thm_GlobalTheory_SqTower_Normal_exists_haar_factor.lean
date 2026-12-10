@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_68.Thm_GlobalTheory_SqTower_Normal_exists_haar_factor
 -- name    : GlobalTheory.SqTower.Normal.exists_haar_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:44:00.542565+00:00
 -- url     : https://prove2.me/theorems/0668a66f-26d3-510a-a83a-2c905071c327

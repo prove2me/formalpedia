@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ae.Thm_GlobalTheory_T_row_good_lattice_ne_bot_of_conditions
 -- name    : GlobalTheory.T.row_good_lattice_ne_bot_of_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:50:45.387178+00:00
 -- url     : https://prove2.me/theorems/87aecdf7-1f7d-53cf-88c5-abc08a8db706

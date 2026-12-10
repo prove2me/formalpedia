@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_39.Thm_Formalism_IndefR_LevelRealisationRankEquality_base_rank_eq_of_realisation
 -- name    : Formalism.IndefR.LevelRealisationRankEquality.base_rank_eq_of_realisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:16:26.755014+00:00
 -- url     : https://prove2.me/theorems/c039a468-35fd-5655-9e2e-af0c897a5edf

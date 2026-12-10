@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_81.Thm_P2M_GlobalTheory_CompanionTheory_StdChart_arch_iff__b7b5ee6ade05
 -- name    : P2M_GlobalTheory_CompanionTheory_StdChart_arch_iff__b7b5ee6ade05
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:57:14.05506+00:00
 -- url     : https://prove2.me/theorems/938112d7-ac0d-5006-bd45-9b506ee1a779

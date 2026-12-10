@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_fd.Thm_GlobalTheory_T_fockPolynomial_lieDerivative_equivariant
 -- name    : GlobalTheory.T.fockPolynomial_lieDerivative_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:09:50.300003+00:00
 -- url     : https://prove2.me/theorems/e1fddc04-0da2-5340-bba4-ff55ff2e16dc

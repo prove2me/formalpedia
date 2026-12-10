@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_5e.Thm_Mata2024_Bridges_positiveBarrierCashFromUnitMoment
 -- name    : Mata2024.Bridges.positiveBarrierCashFromUnitMoment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:48:55.940177+00:00
 -- url     : https://prove2.me/theorems/385ed697-3375-5bf7-b0e3-a46fcc4bb2aa

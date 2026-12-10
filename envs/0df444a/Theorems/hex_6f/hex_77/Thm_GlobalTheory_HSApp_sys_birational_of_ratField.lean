@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_77.Thm_GlobalTheory_HSApp_sys_birational_of_ratField
 -- name    : GlobalTheory.HSApp.sys_birational_of_ratField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:55:14.097876+00:00
 -- url     : https://prove2.me/theorems/6f776d27-964e-59ff-9ed8-3d3b886660b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_cc.Thm_GlobalTheory_RouteSeesaw_splitFac_ratio
 -- name    : GlobalTheory.RouteSeesaw.splitFac_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:50:02.041479+00:00
 -- url     : https://prove2.me/theorems/0fcc9bb8-1917-5d4e-bc2e-abddd547cf20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0b.Thm_GlobalTheory_T_germ_mem_range_stalk_of_pullback_mul_localIso
 -- name    : GlobalTheory.T.germ_mem_range_stalk_of_pullback_mul_localIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:51:50.082524+00:00
 -- url     : https://prove2.me/theorems/030b1b42-3532-5a5f-8622-add15484415c

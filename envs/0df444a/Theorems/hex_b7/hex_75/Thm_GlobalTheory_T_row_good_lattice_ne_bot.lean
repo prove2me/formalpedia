@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_75.Thm_GlobalTheory_T_row_good_lattice_ne_bot
 -- name    : GlobalTheory.T.row_good_lattice_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:37:38.659935+00:00
 -- url     : https://prove2.me/theorems/b7757da4-9e7b-5b81-ba9a-a9ed5cfc5a0d

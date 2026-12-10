@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_95.Thm_GlobalTheory_LBObs_obAt_pairPull
 -- name    : GlobalTheory.LBObs.obAt_pairPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:24:09.598885+00:00
 -- url     : https://prove2.me/theorems/299555b3-c80b-5d4e-8647-ec2c9b85e4ef

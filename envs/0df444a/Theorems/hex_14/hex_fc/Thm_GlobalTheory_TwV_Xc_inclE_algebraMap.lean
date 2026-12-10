@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_fc.Thm_GlobalTheory_TwV_Xc_inclE_algebraMap
 -- name    : GlobalTheory.TwV.Xc.inclE_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:50:38.816483+00:00
 -- url     : https://prove2.me/theorems/14fcc50e-52e8-59ec-8769-5005bbc75206

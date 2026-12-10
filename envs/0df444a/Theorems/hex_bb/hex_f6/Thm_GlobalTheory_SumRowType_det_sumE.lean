@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f6.Thm_GlobalTheory_SumRowType_det_sumE
 -- name    : GlobalTheory.SumRowType.det_sumE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:01:55.009303+00:00
 -- url     : https://prove2.me/theorems/bbf6ae37-38f6-5fcf-b35c-e87641547888

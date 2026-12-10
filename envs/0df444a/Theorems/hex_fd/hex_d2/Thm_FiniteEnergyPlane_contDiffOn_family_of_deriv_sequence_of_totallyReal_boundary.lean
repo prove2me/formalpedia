@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d2.Thm_FiniteEnergyPlane_contDiffOn_family_of_deriv_sequence_of_totallyReal_boundary
 -- name    : FiniteEnergyPlane.contDiffOn_family_of_deriv_sequence_of_totallyReal_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-10T09:29:13.530042+00:00
 -- url     : https://prove2.me/theorems/fdd2055f-17c3-556f-8f2c-e42a077947eb

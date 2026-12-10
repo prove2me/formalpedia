@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_44.Thm_LeeHildebrand2026_isNash_iff
 -- name    : LeeHildebrand2026.isNash_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:23:51.366763+00:00
 -- url     : https://prove2.me/theorems/7b4457c4-2998-5773-af27-af90ef2bdadd

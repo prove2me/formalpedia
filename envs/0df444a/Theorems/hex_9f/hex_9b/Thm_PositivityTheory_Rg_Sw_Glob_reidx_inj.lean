@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_9b.Thm_PositivityTheory_Rg_Sw_Glob_reidx_inj
 -- name    : PositivityTheory.Rg.Sw.Glob.reidx_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:53:02.541757+00:00
 -- url     : https://prove2.me/theorems/9f9b93cd-50aa-5382-840d-29bb89869005

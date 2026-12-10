@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_77.Thm_GlobalTheory_StdHomOrth_pairFiniteAdele_zero_mul_pairFiniteAdele_zero
 -- name    : GlobalTheory.StdHomOrth.pairFiniteAdele_zero_mul_pairFiniteAdele_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:04:01.125028+00:00
 -- url     : https://prove2.me/theorems/d97771bc-1788-5615-9acf-57dee07b52b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_60.Thm_EisertEntQIT_SchmidtMeasure_lemma_2_21
 -- name    : EisertEntQIT.SchmidtMeasure.lemma_2_21
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:08:34.303753+00:00
 -- url     : https://prove2.me/theorems/6760a70d-c66d-5f57-be8d-0a0b27a29a12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_2d.Thm_GlobalTheory_PtExt_SumMulFacts_main
 -- name    : GlobalTheory.PtExt.SumMulFacts.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:27:07.326128+00:00
 -- url     : https://prove2.me/theorems/1f2d0174-ac6b-5de1-ade2-29e0fdb62881

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_fc.Thm_ProjLikeRetr_FixedRank_sv_lipschitz
 -- name    : ProjLikeRetr.FixedRank.sv_lipschitz
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T03:03:08.840892+00:00
 -- url     : https://prove2.me/theorems/29fcc707-ffe0-4f1f-bd68-c51341346e4f

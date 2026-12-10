@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_cd.Thm_GlobalTheory_DRFlag_exists_adapted_emb
 -- name    : GlobalTheory.DRFlag.exists_adapted_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:34:39.369966+00:00
 -- url     : https://prove2.me/theorems/05cdf2bd-1aad-57d2-979b-503585f2e8eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ab.Thm_GlobalTheory_GLOneVol_glOne_finvol
 -- name    : GlobalTheory.GLOneVol.glOne_finvol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:45:18.221714+00:00
 -- url     : https://prove2.me/theorems/51ab63de-5e70-5d0b-a771-5c8cc092f13b

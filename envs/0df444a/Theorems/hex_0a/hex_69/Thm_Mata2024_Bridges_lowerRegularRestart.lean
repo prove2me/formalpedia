@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_69.Thm_Mata2024_Bridges_lowerRegularRestart
 -- name    : Mata2024.Bridges.lowerRegularRestart
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:16:05.743494+00:00
 -- url     : https://prove2.me/theorems/0a696818-1356-50a6-98c8-7e2b26aaf27d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_92.Thm_GlobalTheory_SqLift_NilExp_eq_sqDP
 -- name    : GlobalTheory.SqLift.NilExp.eq_sqDP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:06:58.391595+00:00
 -- url     : https://prove2.me/theorems/c692cca7-4e1b-5edf-959f-fc82bbd70117

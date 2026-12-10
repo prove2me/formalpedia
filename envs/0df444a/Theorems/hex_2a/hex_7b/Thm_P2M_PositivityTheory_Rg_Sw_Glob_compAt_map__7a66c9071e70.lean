@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_7b.Thm_P2M_PositivityTheory_Rg_Sw_Glob_compAt_map__7a66c9071e70
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_compAt_map__7a66c9071e70
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:45:46.330753+00:00
 -- url     : https://prove2.me/theorems/2a7be80f-6e8b-5603-b6b8-985781295090

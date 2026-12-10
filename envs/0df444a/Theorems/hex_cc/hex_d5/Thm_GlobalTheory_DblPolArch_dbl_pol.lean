@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d5.Thm_GlobalTheory_DblPolArch_dbl_pol
 -- name    : GlobalTheory.DblPolArch.dbl_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:04:16.450072+00:00
 -- url     : https://prove2.me/theorems/ccd58e6d-6f8a-50a0-816b-8a48554343ce

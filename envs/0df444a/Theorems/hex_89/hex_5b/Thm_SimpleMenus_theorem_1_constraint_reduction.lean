@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_5b.Thm_SimpleMenus_theorem_1_constraint_reduction
 -- name    : SimpleMenus.theorem_1_constraint_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T13:37:47.655555+00:00
 -- url     : https://prove2.me/theorems/895b44cf-c12b-4e52-a93f-68f0a82cdb67

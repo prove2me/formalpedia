@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_58.Thm_GlobalTheory_LocMod_PinEx_unram_idl
 -- name    : GlobalTheory.LocMod.PinEx.unram_idl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:08:40.015262+00:00
 -- url     : https://prove2.me/theorems/15588c56-1d63-58ee-aa85-ebb1dcf57608

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b9.Thm_Kozyakin2026_theorem2
 -- name    : Kozyakin2026.theorem2
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:57:18.566264+00:00
 -- url     : https://prove2.me/theorems/bab9ea36-d92e-5be7-acdc-25cafdde5abb

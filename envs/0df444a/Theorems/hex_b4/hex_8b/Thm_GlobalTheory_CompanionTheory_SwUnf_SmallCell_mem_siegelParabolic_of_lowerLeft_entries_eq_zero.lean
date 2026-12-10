@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_8b.Thm_GlobalTheory_CompanionTheory_SwUnf_SmallCell_mem_siegelParabolic_of_lowerLeft_entries_eq_zero
 -- name    : GlobalTheory.CompanionTheory.SwUnf.SmallCell.mem_siegelParabolic_of_lowerLeft_entries_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:51:16.959735+00:00
 -- url     : https://prove2.me/theorems/b48bb9e0-8edc-5842-9df2-d39bacb082c7

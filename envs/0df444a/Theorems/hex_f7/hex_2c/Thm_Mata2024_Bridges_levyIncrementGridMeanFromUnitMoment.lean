@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_2c.Thm_Mata2024_Bridges_levyIncrementGridMeanFromUnitMoment
 -- name    : Mata2024.Bridges.levyIncrementGridMeanFromUnitMoment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:49:10.022548+00:00
 -- url     : https://prove2.me/theorems/f72cd8b2-9f9c-5258-88e6-93bc35c9cc41

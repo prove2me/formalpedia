@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_15.Thm_GlobalTheory_ResLift_exists_unit_lift
 -- name    : GlobalTheory.ResLift.exists_unit_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:42:44.231965+00:00
 -- url     : https://prove2.me/theorems/1215f6fa-b7b6-5906-bf58-078dd779cb3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e5.Thm_FiniteEnergyPlane_contDiffOn_prod_of_deriv_slices
 -- name    : FiniteEnergyPlane.contDiffOn_prod_of_deriv_slices
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-10T11:15:59.169487+00:00
 -- url     : https://prove2.me/theorems/30e58a29-3387-55f3-83a1-1fcb36915509

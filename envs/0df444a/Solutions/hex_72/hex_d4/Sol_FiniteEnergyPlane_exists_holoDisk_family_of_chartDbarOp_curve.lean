@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_holoDisk_family_of_chartDbarOp_curve
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-08T16:52:16.766146+00:00
 -- url     : https://prove2.me/submissions/49ebb34a-90b7-409f-810d-1de2a3f215e7
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_9e.hex_c8.Def_FiniteEnergyPlane_DiskSobolevJets
 import Theorems.hex_ac.hex_ff.Thm_FiniteEnergyPlane_exists_clm_rep_of_diskW2p

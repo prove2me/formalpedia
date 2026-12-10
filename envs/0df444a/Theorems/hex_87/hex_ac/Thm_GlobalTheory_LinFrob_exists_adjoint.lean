@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ac.Thm_GlobalTheory_LinFrob_exists_adjoint
 -- name    : GlobalTheory.LinFrob.exists_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:12:56.501513+00:00
 -- url     : https://prove2.me/theorems/87acef2e-ba3b-539d-9acf-6c0f842a651a

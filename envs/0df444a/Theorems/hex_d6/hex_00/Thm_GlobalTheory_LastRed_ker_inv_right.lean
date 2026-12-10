@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_00.Thm_GlobalTheory_LastRed_ker_inv_right
 -- name    : GlobalTheory.LastRed.ker_inv_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:35:11.010527+00:00
 -- url     : https://prove2.me/theorems/d6000dd7-32b7-5c11-8e7a-8d086e10c85f

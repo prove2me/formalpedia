@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_4b.Thm_MIPRE_isRE_empty
 -- name    : MIPRE.isRE_empty
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T14:09:54.718222+00:00
 -- url     : https://prove2.me/theorems/e54b118b-b66d-527c-b39c-0760b69ab983

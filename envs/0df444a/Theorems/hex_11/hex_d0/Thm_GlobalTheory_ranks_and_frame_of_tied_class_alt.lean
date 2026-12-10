@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d0.Thm_GlobalTheory_ranks_and_frame_of_tied_class_alt
 -- name    : GlobalTheory.ranks_and_frame_of_tied_class_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:38:50.501688+00:00
 -- url     : https://prove2.me/theorems/11d0b4b3-17f3-5277-9d9e-f5a00b098246

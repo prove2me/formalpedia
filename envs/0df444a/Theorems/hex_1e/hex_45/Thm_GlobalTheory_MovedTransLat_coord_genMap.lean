@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_45.Thm_GlobalTheory_MovedTransLat_coord_genMap
 -- name    : GlobalTheory.MovedTransLat.coord_genMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:50:59.645715+00:00
 -- url     : https://prove2.me/theorems/1e45dfaa-a9d1-5aa5-a50f-1c70731f59d2

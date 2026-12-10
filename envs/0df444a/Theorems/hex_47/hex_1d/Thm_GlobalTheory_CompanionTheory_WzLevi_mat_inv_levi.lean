@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_1d.Thm_GlobalTheory_CompanionTheory_WzLevi_mat_inv_levi
 -- name    : GlobalTheory.CompanionTheory.WzLevi.mat_inv_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:04:59.74572+00:00
 -- url     : https://prove2.me/theorems/471d917c-32e4-5640-92e0-3132b01100d7

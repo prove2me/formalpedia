@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_42.Thm_GlobalTheory_IopRead_toEAf_ext
 -- name    : GlobalTheory.IopRead.toEAf_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:29:02.630582+00:00
 -- url     : https://prove2.me/theorems/75420ea5-1c9d-5b82-8cda-e6fb2bc47a2d

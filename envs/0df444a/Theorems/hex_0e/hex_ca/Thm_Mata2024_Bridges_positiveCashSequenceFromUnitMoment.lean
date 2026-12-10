@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ca.Thm_Mata2024_Bridges_positiveCashSequenceFromUnitMoment
 -- name    : Mata2024.Bridges.positiveCashSequenceFromUnitMoment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:14:22.072063+00:00
 -- url     : https://prove2.me/theorems/0eca3b48-dd51-5b5e-a85f-ec0aac78b265

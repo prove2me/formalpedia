@@ -1,0 +1,71 @@
+-- Prove2me | solution 1 for Kozyakin2026.lemma1
+-- status  : ACCEPTED   (prove)
+-- author  : @garyholm
+-- created : 2026-12-10T15:02:51.834464+00:00
+-- url     : https://prove2.me/submissions/b76726ef-cc47-420e-9377-a31af15e1f95
+
+import Definitions.hex_47.hex_8f.Def_Kozyakin2026_Defs
+import Mathlib
+open Kozyakin2026
+
+theorem solution {𝕜 : Type*} [RCLike 𝕜] {N M : ℕ} (𝒜 : Set (Matrix (Fin N) (Fin M) 𝕜)) (ℬ : Set (Matrix (Fin M) (Fin N) 𝕜))
+    (h𝒜 : 𝒜.Finite) (hℬ : ℬ.Finite) (nrm : Matrix (Fin N) (Fin N) 𝕜 → ℝ) (C : ℝ) :
+    IsClosed (setAN 𝒜 ℬ nrm C) := by
+  classical
+  haveI : Finite 𝒜 := h𝒜.to_subtype
+  haveI : Finite ℬ := hℬ.to_subtype
+  have key : ∀ {ι : Type} (P : ι → (ℕ → Matrix (Fin N) (Fin M) 𝕜) → (ℕ → Matrix (Fin M) (Fin N) 𝕜) → Prop)
+      (K : ι → ℕ), (∀ k A A' B B', (∀ i < K k, A i = A' i ∧ B i = B' i) → P k A B → P k A' B') →
+      IsClosed {a : ℕ → 𝒜 | ∃ b : ℕ → ℬ, ∀ k, P k (fun i => (a i : Matrix (Fin N) (Fin M) 𝕜))
+        (fun i => (b i : Matrix (Fin M) (Fin N) 𝕜))} := by
+    intro ι P K hP
+    let S : Set ((ℕ → 𝒜) × (ℕ → ℬ)) := {p | ∀ k, P k (fun i => (p.1 i : Matrix (Fin N) (Fin M) 𝕜))
+        (fun i => (p.2 i : Matrix (Fin M) (Fin N) 𝕜))}
+    have hS : IsClosed S := by
+      have hSe : S = ⋂ k, {p : (ℕ → 𝒜) × (ℕ → ℬ) | P k (fun i => (p.1 i : Matrix (Fin N) (Fin M) 𝕜))
+          (fun i => (p.2 i : Matrix (Fin M) (Fin N) 𝕜))} := by
+        ext p; simp [S]
+      rw [hSe]
+      refine isClosed_iInter fun k => ?_
+      let g : (ℕ → 𝒜) × (ℕ → ℬ) → (Fin (K k) → 𝒜) × (Fin (K k) → ℬ) :=
+        fun p => (fun i => p.1 i, fun i => p.2 i)
+      have hg : Continuous g := by
+        refine Continuous.prodMk ?_ ?_ <;> refine continuous_pi fun i => ?_
+        · exact (continuous_apply _).comp continuous_fst
+        · exact (continuous_apply _).comp continuous_snd
+      let T : Set ((ℕ → 𝒜) × (ℕ → ℬ)) := {p | P k (fun i => (p.1 i : Matrix (Fin N) (Fin M) 𝕜))
+          (fun i => (p.2 i : Matrix (Fin M) (Fin N) 𝕜))}
+      have hT : T = g ⁻¹' (g '' T) := by
+        ext p; constructor
+        · intro hp; exact ⟨p, hp, rfl⟩
+        · rintro ⟨q, hq, hqp⟩
+          refine hP k _ _ _ _ ?_ hq
+          intro i hi
+          have h1 := congrFun (congrArg Prod.fst hqp) ⟨i, hi⟩
+          have h2 := congrFun (congrArg Prod.snd hqp) ⟨i, hi⟩
+          simp only [g] at h1 h2
+          exact ⟨by rw [h1], by rw [h2]⟩
+      show IsClosed T
+      rw [hT]
+      exact (isClosed_discrete _).preimage hg
+    have himg : {a : ℕ → 𝒜 | ∃ b : ℕ → ℬ, ∀ k, P k (fun i => (a i : Matrix (Fin N) (Fin M) 𝕜))
+        (fun i => (b i : Matrix (Fin M) (Fin N) 𝕜))} = Prod.fst '' S := by
+      ext a; constructor
+      · rintro ⟨b, hb⟩; exact ⟨(a, b), hb, rfl⟩
+      · rintro ⟨⟨a', b⟩, hb, rfl⟩; exact ⟨b, hb⟩
+    rw [himg]
+    exact isClosedMap_fst_of_compactSpace _ hS
+  have hdep : ∀ (A A' : ℕ → Matrix (Fin N) (Fin M) 𝕜) (B B' : ℕ → Matrix (Fin M) (Fin N) 𝕜) (m j : ℕ),
+      (∀ i < m + j, A i = A' i ∧ B i = B' i) → segProd A B m j = segProd A' B' m j := by
+    intro A A' B B' m j h
+    induction j with
+    | zero => rfl
+    | succ j ih =>
+      simp only [segProd]
+      rw [ih (fun i hi => h i (by omega)), (h (m + j) (by omega)).1, (h (m + j) (by omega)).2]
+  exact key (fun n A B => nrm (segProd A B 0 (n + 1)) ≤ C) (fun n => n + 1)
+    (fun k A A' B B' h hk => by
+      show nrm (segProd A' B' 0 (k + 1)) ≤ C
+      rw [← hdep A A' B B' 0 (k + 1) (fun i hi => h i (by omega))]; exact hk)
+
+

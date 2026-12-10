@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_65.Thm_GlobalTheory_PolExt_isAffineOpen_snd_inf_fst
 -- name    : GlobalTheory.PolExt.isAffineOpen_snd_inf_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:57:29.367134+00:00
 -- url     : https://prove2.me/theorems/8c656e83-ab86-598e-a2a8-cc569df65f22

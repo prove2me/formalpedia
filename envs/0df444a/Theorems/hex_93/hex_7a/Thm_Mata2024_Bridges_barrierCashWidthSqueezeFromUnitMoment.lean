@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_7a.Thm_Mata2024_Bridges_barrierCashWidthSqueezeFromUnitMoment
 -- name    : Mata2024.Bridges.barrierCashWidthSqueezeFromUnitMoment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:48:32.808562+00:00
 -- url     : https://prove2.me/theorems/937ad950-f13b-5b45-b286-849b8c8e24d1

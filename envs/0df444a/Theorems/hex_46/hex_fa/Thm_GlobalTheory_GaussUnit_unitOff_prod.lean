@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_fa.Thm_GlobalTheory_GaussUnit_unitOff_prod
 -- name    : GlobalTheory.GaussUnit.unitOff_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:52:11.463432+00:00
 -- url     : https://prove2.me/theorems/46fad373-618c-5b2d-81a9-904ed6ff8bdd

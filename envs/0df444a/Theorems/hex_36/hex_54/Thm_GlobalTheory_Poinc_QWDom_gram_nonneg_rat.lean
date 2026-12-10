@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_54.Thm_GlobalTheory_Poinc_QWDom_gram_nonneg_rat
 -- name    : GlobalTheory.Poinc.QWDom.gram_nonneg_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:52:26.046558+00:00
 -- url     : https://prove2.me/theorems/36546790-f710-586c-932e-c118001c3786

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_43.Thm_GlobalTheory_T_low_part_le_fixed_part_image
 -- name    : GlobalTheory.T.low_part_le_fixed_part_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:30:09.169561+00:00
 -- url     : https://prove2.me/theorems/5a430599-1d25-5439-8825-12588e3d0eb0

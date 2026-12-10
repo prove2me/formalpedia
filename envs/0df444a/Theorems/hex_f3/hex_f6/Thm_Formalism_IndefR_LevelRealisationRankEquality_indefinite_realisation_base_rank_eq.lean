@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f6.Thm_Formalism_IndefR_LevelRealisationRankEquality_indefinite_realisation_base_rank_eq
 -- name    : Formalism.IndefR.LevelRealisationRankEquality.indefinite_realisation_base_rank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:00:58.488122+00:00
 -- url     : https://prove2.me/theorems/f3f6358c-0837-58b6-adc4-bd8180e63928

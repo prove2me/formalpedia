@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_2b.Thm_GlobalTheory_LiftSpan_value_mem_span
 -- name    : GlobalTheory.LiftSpan.value_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:04:44.863948+00:00
 -- url     : https://prove2.me/theorems/592b49f0-825c-55ac-bcbd-aa5c7a109b6e

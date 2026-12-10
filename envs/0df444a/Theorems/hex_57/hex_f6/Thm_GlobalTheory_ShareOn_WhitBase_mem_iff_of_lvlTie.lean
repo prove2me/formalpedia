@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f6.Thm_GlobalTheory_ShareOn_WhitBase_mem_iff_of_lvlTie
 -- name    : GlobalTheory.ShareOn.WhitBase.mem_iff_of_lvlTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:39:12.358921+00:00
 -- url     : https://prove2.me/theorems/57f62aba-8936-5f5a-b922-e2240d4e8ff7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ab.Thm_Formalism_L2_GlobalTheoryTheory_Br_dualLoc_of
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.dualLoc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:42:14.800389+00:00
 -- url     : https://prove2.me/theorems/38ab99ae-e9f5-547c-8e2a-c768f71ae7ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_2c.Thm_GlobalTheory_CharConjFixed_trace_mem
 -- name    : GlobalTheory.CharConjFixed.trace_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:50:36.546208+00:00
 -- url     : https://prove2.me/theorems/992cc273-89b3-5a98-9dcb-020435211e3c

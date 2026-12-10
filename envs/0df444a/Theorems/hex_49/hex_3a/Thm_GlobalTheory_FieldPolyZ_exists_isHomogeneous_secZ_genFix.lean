@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_3a.Thm_GlobalTheory_FieldPolyZ_exists_isHomogeneous_secZ_genFix
 -- name    : GlobalTheory.FieldPolyZ.exists_isHomogeneous_secZ_genFix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:54:15.043622+00:00
 -- url     : https://prove2.me/theorems/493a5899-beef-522b-86d7-2d7dbd1edd76

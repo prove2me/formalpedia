@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ca.Thm_GlobalTheory_RefGlob_isCols_map
 -- name    : GlobalTheory.RefGlob.isCols_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:01:23.529064+00:00
 -- url     : https://prove2.me/theorems/1aca59fd-9f9f-54b6-bbce-6650b55c418c

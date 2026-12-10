@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c2.Thm_Formalism_MainNotions_Proposition5Numerics_monomial_mem_pol
 -- name    : Formalism.MainNotions.Proposition5Numerics.monomial_mem_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:55:18.273793+00:00
 -- url     : https://prove2.me/theorems/63c2988d-adda-5539-9018-cae619e9d410

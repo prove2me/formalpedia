@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_90.Thm_GlobalTheory_AffinePairingGlue_bijective_toDual_app
 -- name    : GlobalTheory.AffinePairingGlue.bijective_toDual_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:15:51.323979+00:00
 -- url     : https://prove2.me/theorems/6190b215-1b78-5274-aa77-b92d70942721

@@ -62135,14 +62135,14 @@
 {"parent": "FastRatesSVM.GeomNoise.theorem_2_6", "child": "FastRatesSVM_GeomNoise_GeometricNoise", "via": ["solution", "statement"]}
 {"parent": "FastRatesSVM.GeomNoise.theorem_2_6", "child": "FastRatesSVM_GeomNoise_Tau", "via": ["solution", "statement"]}
 {"parent": "FastRatesSVM.GeomNoise.theorem_2_6", "child": "FastRatesSVM_GeomNoise_TsybakovNoise", "via": ["solution", "statement"]}
-{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_ge_one", "child": "FastRatesSVM_GeomNoise_Envelope", "via": ["statement"]}
-{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_ge_one", "child": "FastRatesSVM_GeomNoise_GeometricNoise", "via": ["statement"]}
-{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_ge_one", "child": "FastRatesSVM_GeomNoise_Tau", "via": ["statement"]}
-{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_ge_one", "child": "FastRatesSVM_GeomNoise_TsybakovNoise", "via": ["statement"]}
-{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_lt_one", "child": "FastRatesSVM_GeomNoise_Envelope", "via": ["statement"]}
-{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_lt_one", "child": "FastRatesSVM_GeomNoise_GeometricNoise", "via": ["statement"]}
-{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_lt_one", "child": "FastRatesSVM_GeomNoise_Tau", "via": ["statement"]}
-{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_lt_one", "child": "FastRatesSVM_GeomNoise_TsybakovNoise", "via": ["statement"]}
+{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_ge_one", "child": "FastRatesSVM_GeomNoise_Envelope", "via": ["solution", "statement"]}
+{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_ge_one", "child": "FastRatesSVM_GeomNoise_GeometricNoise", "via": ["solution", "statement"]}
+{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_ge_one", "child": "FastRatesSVM_GeomNoise_Tau", "via": ["solution", "statement"]}
+{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_ge_one", "child": "FastRatesSVM_GeomNoise_TsybakovNoise", "via": ["solution", "statement"]}
+{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_lt_one", "child": "FastRatesSVM_GeomNoise_Envelope", "via": ["solution", "statement"]}
+{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_lt_one", "child": "FastRatesSVM_GeomNoise_GeometricNoise", "via": ["solution", "statement"]}
+{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_lt_one", "child": "FastRatesSVM_GeomNoise_Tau", "via": ["solution", "statement"]}
+{"parent": "FastRatesSVM.GeomNoise.theorem_2_6_q_lt_one", "child": "FastRatesSVM_GeomNoise_TsybakovNoise", "via": ["solution", "statement"]}
 {"parent": "FastRatesSVM.Rates.lemma_4_1", "child": "FastRatesSVM_Rates_Extension", "via": ["solution", "statement"]}
 {"parent": "FastRatesSVM.Rates.theorem_2_1", "child": "FastRatesSVM_Rates_Cover", "via": ["statement"]}
 {"parent": "FastRatesSVM.Rates.theorem_2_7", "child": "FastRatesSVM_Rates_RKHS", "via": ["statement"]}

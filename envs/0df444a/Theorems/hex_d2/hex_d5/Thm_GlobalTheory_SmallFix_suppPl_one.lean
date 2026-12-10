@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_d5.Thm_GlobalTheory_SmallFix_suppPl_one
 -- name    : GlobalTheory.SmallFix.suppPl_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:20:03.147862+00:00
 -- url     : https://prove2.me/theorems/d2d5c76c-f672-5837-a96a-af0e03564165

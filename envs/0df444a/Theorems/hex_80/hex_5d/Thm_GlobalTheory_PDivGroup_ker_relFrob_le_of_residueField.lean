@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_5d.Thm_GlobalTheory_PDivGroup_ker_relFrob_le_of_residueField
 -- name    : GlobalTheory.PDivGroup.ker_relFrob_le_of_residueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:56:35.229763+00:00
 -- url     : https://prove2.me/theorems/805d22e6-9c9b-5923-8487-7d9be43c2c3f

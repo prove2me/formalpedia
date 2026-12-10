@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_bf.Thm_GlobalTheory_T_cotVal_sub_eq_dUnit_of_d0_eq_sub
 -- name    : GlobalTheory.T.cotVal_sub_eq_dUnit_of_d0_eq_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:16:11.923825+00:00
 -- url     : https://prove2.me/theorems/0cbf0755-e0b2-5c93-9506-2fe76dbe880d

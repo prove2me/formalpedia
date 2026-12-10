@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_94.Thm_Formalism_L2_Col_xp_clsPG_Lb
 -- name    : Formalism.L2.Col.xp_clsPG_Lb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:51:56.774054+00:00
 -- url     : https://prove2.me/theorems/fe942e63-e882-59da-aafc-21898c179719

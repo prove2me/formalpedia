@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_55.Thm_GlobalTheory_HighWt_jointWt_perm
 -- name    : GlobalTheory.HighWt.jointWt_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:47:26.73369+00:00
 -- url     : https://prove2.me/theorems/c855e6bc-9dd3-51be-8fa9-cb7914edb92d

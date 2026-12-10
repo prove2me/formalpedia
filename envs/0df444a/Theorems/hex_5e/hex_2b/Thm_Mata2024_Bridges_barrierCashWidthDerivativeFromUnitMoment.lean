@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_2b.Thm_Mata2024_Bridges_barrierCashWidthDerivativeFromUnitMoment
 -- name    : Mata2024.Bridges.barrierCashWidthDerivativeFromUnitMoment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:48:53.966029+00:00
 -- url     : https://prove2.me/theorems/5e2b66f3-b3b8-548b-b7d9-6e74e9f2642c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e6.Thm_GlobalTheory_Poinc_SumSqFunctional_continuous_quadR
 -- name    : GlobalTheory.Poinc.SumSqFunctional.continuous_quadR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:21:45.003096+00:00
 -- url     : https://prove2.me/theorems/73e6812d-95ba-5da0-801a-baa5285a20af

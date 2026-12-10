@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_95.Thm_GlobalTheory_Mem_Col2_TC_StdKerEmpty_chiRec_bot
 -- name    : GlobalTheory.Mem.Col2.TC.StdKerEmpty.chiRec_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:24:16.842663+00:00
 -- url     : https://prove2.me/theorems/7695efe8-0273-5da2-b6a9-0b04ac856d8b

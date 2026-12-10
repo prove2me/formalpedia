@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ef.Thm_GlobalTheory_T_crystallineCocycleOnPoints_isCocycle_and_eval_eq
 -- name    : GlobalTheory.T.crystallineCocycleOnPoints_isCocycle_and_eval_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:34:20.394264+00:00
 -- url     : https://prove2.me/theorems/d9efbb60-071c-5ef2-b58b-49eb17dc06c3

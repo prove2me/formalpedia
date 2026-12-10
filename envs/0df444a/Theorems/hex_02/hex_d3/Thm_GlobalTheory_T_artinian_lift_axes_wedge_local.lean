@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_d3.Thm_GlobalTheory_T_artinian_lift_axes_wedge_local
 -- name    : GlobalTheory.T.artinian_lift_axes_wedge_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:23:39.431511+00:00
 -- url     : https://prove2.me/theorems/02d31889-2084-5937-af62-1a84c27cd3be

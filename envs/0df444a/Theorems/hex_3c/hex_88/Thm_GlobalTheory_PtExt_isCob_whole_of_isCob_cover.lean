@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_88.Thm_GlobalTheory_PtExt_isCob_whole_of_isCob_cover
 -- name    : GlobalTheory.PtExt.isCob_whole_of_isCob_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:04:16.535667+00:00
 -- url     : https://prove2.me/theorems/3c88bbe6-9d41-549a-91f8-b7cd850e5da6

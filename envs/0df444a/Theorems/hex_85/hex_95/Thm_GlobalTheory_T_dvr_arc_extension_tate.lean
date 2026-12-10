@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_95.Thm_GlobalTheory_T_dvr_arc_extension_tate
 -- name    : GlobalTheory.T.dvr_arc_extension_tate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:25:45.010419+00:00
 -- url     : https://prove2.me/theorems/8595f54d-4b17-5aaa-acd8-d703ddface78

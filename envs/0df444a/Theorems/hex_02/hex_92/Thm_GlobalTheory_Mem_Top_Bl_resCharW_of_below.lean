@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_92.Thm_GlobalTheory_Mem_Top_Bl_resCharW_of_below
 -- name    : GlobalTheory.Mem.Top.Bl.resCharW_of_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:41:40.295045+00:00
 -- url     : https://prove2.me/theorems/02929448-df07-5ec9-8040-3c8b9351e5cf

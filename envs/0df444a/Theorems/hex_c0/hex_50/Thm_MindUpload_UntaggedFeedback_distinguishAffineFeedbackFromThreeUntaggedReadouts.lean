@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_50.Thm_MindUpload_UntaggedFeedback_distinguishAffineFeedbackFromThreeUntaggedReadouts
 -- name    : MindUpload.UntaggedFeedback.distinguishAffineFeedbackFromThreeUntaggedReadouts
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-10T16:21:44.125715+00:00
 -- url     : https://prove2.me/theorems/c0503152-cc55-5acb-9405-1b6c3cbf141d

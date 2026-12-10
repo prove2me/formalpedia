@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_13.Thm_GlobalTheory_PeriodMinPos_phi_pos
 -- name    : GlobalTheory.PeriodMinPos.phi_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:55:56.111159+00:00
 -- url     : https://prove2.me/theorems/91136ee4-1669-58dd-bd51-84b09336a36a

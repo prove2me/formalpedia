@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_7f.Thm_GlobalTheory_SplitDualElt_infPart_fj
 -- name    : GlobalTheory.SplitDualElt.infPart_fj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:50:14.417144+00:00
 -- url     : https://prove2.me/theorems/b37f7e41-637b-50cc-802c-51e0c52083b7

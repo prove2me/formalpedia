@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_59.Thm_GlobalTheory_LocMod_PinEx_pr_e
 -- name    : GlobalTheory.LocMod.PinEx.pr_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:03:14.764298+00:00
 -- url     : https://prove2.me/theorems/5d59a243-2f0d-508a-9f59-3177cb9dce4b

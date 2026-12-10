@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_7c.Thm_GlobalTheory_CovTop_WtShape_toNat_floor_cast
 -- name    : GlobalTheory.CovTop.WtShape.toNat_floor_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:38:07.374579+00:00
 -- url     : https://prove2.me/theorems/4b7c6a8a-8c44-55b4-a460-05a290b2c6a0

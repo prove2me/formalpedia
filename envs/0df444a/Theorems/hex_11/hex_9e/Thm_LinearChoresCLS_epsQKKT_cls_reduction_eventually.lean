@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_9e.Thm_LinearChoresCLS_epsQKKT_cls_reduction_eventually
 -- name    : LinearChoresCLS.epsQKKT_cls_reduction_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-27T02:41:55.518936+00:00
 -- url     : https://prove2.me/theorems/119e304b-9c34-54df-ae6a-92996ed410f0

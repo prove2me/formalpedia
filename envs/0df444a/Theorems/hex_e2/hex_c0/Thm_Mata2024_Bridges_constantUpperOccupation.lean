@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c0.Thm_Mata2024_Bridges_constantUpperOccupation
 -- name    : Mata2024.Bridges.constantUpperOccupation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:16:45.253847+00:00
 -- url     : https://prove2.me/theorems/e2c0a688-7cc7-5fae-9bbe-33211778e58c

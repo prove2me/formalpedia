@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4d.Thm_GlobalTheory_GoodFix_e_zero_theta_descent_eval
 -- name    : GlobalTheory.GoodFix.e_zero_theta_descent_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:17:27.287476+00:00
 -- url     : https://prove2.me/theorems/3e4dbbf7-7479-5586-869e-04707378b241

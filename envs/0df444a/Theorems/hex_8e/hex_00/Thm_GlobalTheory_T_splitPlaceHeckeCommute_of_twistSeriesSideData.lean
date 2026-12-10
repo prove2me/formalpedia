@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_00.Thm_GlobalTheory_T_splitPlaceHeckeCommute_of_twistSeriesSideData
 -- name    : GlobalTheory.T.splitPlaceHeckeCommute_of_twistSeriesSideData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:26:54.748869+00:00
 -- url     : https://prove2.me/theorems/8e00b8b1-fafb-5f38-a320-a6a2004a99c3

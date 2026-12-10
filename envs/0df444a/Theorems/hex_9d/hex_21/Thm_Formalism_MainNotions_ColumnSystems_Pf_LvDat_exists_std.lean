@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_21.Thm_Formalism_MainNotions_ColumnSystems_Pf_LvDat_exists_std
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.LvDat.exists_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:40:23.551093+00:00
 -- url     : https://prove2.me/theorems/9d21c420-6473-51f1-abef-b7ca56d40782

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b1.Thm_GlobalTheory_LocW_exists_den
 -- name    : GlobalTheory.LocW.exists_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:50:18.282162+00:00
 -- url     : https://prove2.me/theorems/79b137ab-0999-5734-ad51-ae08bc6b8e95

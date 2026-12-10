@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c1.Thm_GlobalTheory_AdForm_SplitGen_xiN_smul
 -- name    : GlobalTheory.AdForm.SplitGen.xiN_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:24:43.183702+00:00
 -- url     : https://prove2.me/theorems/35c15c45-8493-51b3-af2b-6b77d3277d67

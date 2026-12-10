@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b3.Thm_GlobalTheory_T_adelicStripSet_measurable_read_on_realPart
 -- name    : GlobalTheory.T.adelicStripSet_measurable_read_on_realPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:47:26.524165+00:00
 -- url     : https://prove2.me/theorems/8fb39a2f-d5ff-516d-88a3-9d60f9c81a94

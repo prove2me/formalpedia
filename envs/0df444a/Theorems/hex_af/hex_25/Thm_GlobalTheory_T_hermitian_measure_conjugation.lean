@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_25.Thm_GlobalTheory_T_hermitian_measure_conjugation
 -- name    : GlobalTheory.T.hermitian_measure_conjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:00:42.558799+00:00
 -- url     : https://prove2.me/theorems/af25c5dd-139a-550f-a992-f6c8117ce184

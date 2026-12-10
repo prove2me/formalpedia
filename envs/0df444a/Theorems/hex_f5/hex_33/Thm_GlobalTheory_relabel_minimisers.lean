@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_33.Thm_GlobalTheory_relabel_minimisers
 -- name    : GlobalTheory.relabel_minimisers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:59:16.157737+00:00
 -- url     : https://prove2.me/theorems/f5338c05-3b77-5647-bd5e-e5b744c16c7e

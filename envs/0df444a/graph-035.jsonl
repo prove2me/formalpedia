@@ -88916,15 +88916,15 @@
 {"parent": "ProjLikeRetr.FixedRank.eckart_young_unique", "child": "ProjLikeRetr_FixedRank_SVD", "via": ["statement"]}
 {"parent": "ProjLikeRetr.FixedRank.eckart_young_unique", "child": "ProjLikeRetr_FixedRank_rankSet", "via": ["statement"]}
 {"parent": "ProjLikeRetr.FixedRank.eckart_young_unique", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["statement"]}
-{"parent": "ProjLikeRetr.FixedRank.gap_3_8", "child": "ProjLikeRetr_FixedRank_SVD", "via": ["statement"]}
-{"parent": "ProjLikeRetr.FixedRank.gap_3_8", "child": "ProjLikeRetr_FixedRank_rankSet", "via": ["statement"]}
-{"parent": "ProjLikeRetr.FixedRank.gap_3_8", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["statement"]}
+{"parent": "ProjLikeRetr.FixedRank.gap_3_8", "child": "ProjLikeRetr_FixedRank_SVD", "via": ["solution", "statement"]}
+{"parent": "ProjLikeRetr.FixedRank.gap_3_8", "child": "ProjLikeRetr_FixedRank_rankSet", "via": ["solution", "statement"]}
+{"parent": "ProjLikeRetr.FixedRank.gap_3_8", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.FixedRank.projection_fixed_rank", "child": "ProjLikeRetr_FixedRank_SVD", "via": ["statement"]}
 {"parent": "ProjLikeRetr.FixedRank.projection_fixed_rank", "child": "ProjLikeRetr_FixedRank_rankSet", "via": ["statement"]}
 {"parent": "ProjLikeRetr.FixedRank.projection_fixed_rank", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["statement"]}
-{"parent": "ProjLikeRetr.FixedRank.sv_lipschitz", "child": "ProjLikeRetr_FixedRank_SVD", "via": ["statement"]}
-{"parent": "ProjLikeRetr.FixedRank.sv_lipschitz", "child": "ProjLikeRetr_FixedRank_rankSet", "via": ["statement"]}
-{"parent": "ProjLikeRetr.FixedRank.sv_lipschitz", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["statement"]}
+{"parent": "ProjLikeRetr.FixedRank.sv_lipschitz", "child": "ProjLikeRetr_FixedRank_SVD", "via": ["solution", "statement"]}
+{"parent": "ProjLikeRetr.FixedRank.sv_lipschitz", "child": "ProjLikeRetr_FixedRank_rankSet", "via": ["solution", "statement"]}
+{"parent": "ProjLikeRetr.FixedRank.sv_lipschitz", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.Projective.lemma_3_1", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.Projective.lemma_3_1", "child": "ProjLikeRetr_Retractor_tangentBundle", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.Projective.lemma_3_1", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["solution", "statement"]}
@@ -93375,7 +93375,7 @@
 {"parent": "QAlgorithms.GottesmanIntro.output_eq_tilde", "child": "QAlgorithms_GottesmanIntro_Ch05b_Model", "via": ["statement"]}
 {"parent": "QAlgorithms.GottesmanIntro.quantumGV_exists", "child": "QAlgorithms.GottesmanIntro.quantumGV_nondegenerate_exists", "via": ["solution"]}
 {"parent": "QAlgorithms.GottesmanIntro.quantumGV_exists", "child": "QAlgorithms_Defs_FTCircuit", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.GottesmanIntro.quantumGV_nondegenerate_exists", "child": "QAlgorithms_Defs_FTCircuit", "via": ["statement"]}
+{"parent": "QAlgorithms.GottesmanIntro.quantumGV_nondegenerate_exists", "child": "QAlgorithms_Defs_FTCircuit", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.GottesmanIntro.quantumHamming_errorDimension", "child": "QAlgorithms_Defs_FTCircuit", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.GottesmanIntro.stabilizerCode_params", "child": "QAlgorithms_Defs_QECC", "via": ["statement"]}
 {"parent": "QAlgorithms.GottesmanIntro.steaneEC_claim1", "child": "QAlgorithms_Defs_BinaryStabilizer", "via": ["solution", "statement"]}
@@ -96248,7 +96248,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P48.prunedHSW", "child": "QAlgorithms_Papers_Independent_Dependency50_P48", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P48.quantumPrivateCapacityFormula", "child": "QAlgorithms_Papers_Independent_Dependency50_P48", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P48.randomCodeAverageDensity", "child": "QAlgorithms_Papers_Independent_Dependency50_P48", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Dependency50.P49.continuity_free_dilations", "child": "QAlgorithms_Papers_Independent_Dependency50_P49", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Dependency50.P49.continuity_free_dilations", "child": "QAlgorithms_Papers_Independent_Dependency50_P49", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P49.information_disturbance", "child": "QAlgorithms_Papers_Independent_Dependency50_P49", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P49.no_broadcasting", "child": "QAlgorithms_Papers_Independent_Dependency50_P49", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P49.norm_separation", "child": "QAlgorithms_Papers_Independent_Dependency50_P49", "via": ["solution", "statement"]}

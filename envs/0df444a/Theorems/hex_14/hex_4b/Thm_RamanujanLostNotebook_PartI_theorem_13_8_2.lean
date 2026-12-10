@@ -1,0 +1,24 @@
+-- Prove2me | Theorems.hex_14.hex_4b.Thm_RamanujanLostNotebook_PartI_theorem_13_8_2
+-- name    : RamanujanLostNotebook.PartI.theorem_13_8_2
+-- status  : Proved
+-- author  : @FormallyCorrect
+-- created : 2026-10-11T10:46:28.857963+00:00
+-- url     : https://prove2.me/theorems/144ba3b1-1efc-4c29-b14b-dd700ebd0f86
+-- title:
+--   Positive grid values of p_n
+-- statement:
+--   For real 0<q<1 and 0≤m<n, p_n(-q^(-2m-1)) is positive. Differs from the printed source: we use the polynomial continuation of (13.8.1), cancelling the apparent a-dependent poles as in the proof of Theorem 13.8.2, p.298. This is our explicit representation of the source polynomial, and changes totalized quotient values at its removable singularities; at n=1, q=1/5, a=-5 the normalized polynomial is 1/25 whereas the uncancelled quotient gives zero. Independent pre-compile audit confirmation: regular evaluations of (13.8.1), p.298, agree within 1.61e-86. At n=1,q=.2,a=-5 the full polynomial value, including (q²;q²)_∞, is 0.0383360041025536; its normalized value is 1/25, while the uncancelled totalized quotient gives 0. The polynomial continuation and existing domains are retained.
+--
+--   **Discrepancy from the printed source.** Differs from the printed source: we use the polynomial continuation of (13.8.1), cancelling the apparent a-dependent poles as in the proof of Theorem 13.8.2, p.298. This is our explicit representation of the source polynomial, and changes totalized quotient values at its removable singularities; at n=1, q=1/5, a=-5 the normalized polynomial is 1/25 whereas the uncancelled quotient gives zero. Independent pre-compile audit confirmation: regular evaluations of (13.8.1), p.298, agree within 1.61e-86. At n=1,q=.2,a=-5 the full polynomial value, including (q²;q²)_∞, is 0.0383360041025536; its normalized value is 1/25, while the uncancelled totalized quotient gives 0. The polynomial continuation and existing domains are retained.
+-- source:
+--   G. E. Andrews and B. C. Berndt, Ramanujan's Lost Notebook, Part I, Springer 2005, Chapter 13, Theorem 13.8.2, p. 298.
+
+import Mathlib
+import Definitions.hex_88.hex_a9.Def_RamanujanLostNotebook_PartI_ch13_ch13Gaussian
+import Definitions.hex_2d.hex_2d.Def_RamanujanLostNotebook_PartI_ch13_ch13P
+import Definitions.hex_c6.hex_5f.Def_RamanujanLostNotebook_PartI_shared_qPochInf
+
+namespace RamanujanLostNotebook.PartI
+theorem theorem_13_8_2 (q : ℝ) (hq0 : 0 < q) (hq1 : q < 1) (m n : ℕ) (hm : m < n) :
+    0 < (ch13P (q : ℂ) n ((-(q ^ (2 * m + 1))⁻¹ : ℝ) : ℂ)).re := by sorry
+end RamanujanLostNotebook.PartI

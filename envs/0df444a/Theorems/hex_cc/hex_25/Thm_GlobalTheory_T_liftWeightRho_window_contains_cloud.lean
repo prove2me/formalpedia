@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_25.Thm_GlobalTheory_T_liftWeightRho_window_contains_cloud
 -- name    : GlobalTheory.T.liftWeightRho_window_contains_cloud
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:23:37.480824+00:00
 -- url     : https://prove2.me/theorems/cc25a9a9-8157-5a26-9b15-00a239c5f1d1

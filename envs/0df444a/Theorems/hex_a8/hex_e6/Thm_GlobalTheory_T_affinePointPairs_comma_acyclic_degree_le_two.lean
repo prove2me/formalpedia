@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e6.Thm_GlobalTheory_T_affinePointPairs_comma_acyclic_degree_le_two
 -- name    : GlobalTheory.T.affinePointPairs_comma_acyclic_degree_le_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:18:38.452523+00:00
 -- url     : https://prove2.me/theorems/a8e639bc-9696-5eea-96f1-734e0e837af4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_04.Thm_GlobalTheory_Obs_exists_cochain_of_isOb1_zero
 -- name    : GlobalTheory.Obs.exists_cochain_of_isOb1_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:20:42.283363+00:00
 -- url     : https://prove2.me/theorems/240411c3-bcbe-50b0-ab3c-1e17896dca8b

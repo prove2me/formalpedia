@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a2.Thm_GlobalTheory_Pinch_exists_locGen_of_secFam
 -- name    : GlobalTheory.Pinch.exists_locGen_of_secFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:13:14.544479+00:00
 -- url     : https://prove2.me/theorems/9aa24392-2a1f-5403-ba2f-23b1790ad6b1

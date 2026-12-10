@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_19.Thm_P2M_PositivityTheory_Rg_Sw_Glob_AW_compAt_zero__d02c53eb2348
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_AW_compAt_zero__d02c53eb2348
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:32:38.431708+00:00
 -- url     : https://prove2.me/theorems/c01917ad-939a-55a7-a13f-536f11b6473a

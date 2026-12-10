@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_9e.Thm_GlobalTheory_LocMod_TOneModel_up_down_eq
 -- name    : GlobalTheory.LocMod.TOneModel.up_down_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:01:58.17641+00:00
 -- url     : https://prove2.me/theorems/219e9d2a-b208-5476-b8b3-795a88b21927

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_aa.Thm_GlobalTheory_T_abelianDeRhamFree_of_crystalline_comparison
 -- name    : GlobalTheory.T.abelianDeRhamFree_of_crystalline_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:25:21.143681+00:00
 -- url     : https://prove2.me/theorems/e4aa5415-f097-5724-86ef-56705221ae9b

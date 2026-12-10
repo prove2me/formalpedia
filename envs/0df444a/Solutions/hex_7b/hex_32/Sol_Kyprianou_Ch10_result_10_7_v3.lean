@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch10.result_10_7_v3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-07T15:28:40.684473+00:00
 -- url     : https://prove2.me/submissions/52fb0749-54c3-48c5-8ee1-e1d3d6743a44
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_14.hex_92.Thm_Kyprianou_Ch10_ProgenyClock_original_population_exit_formulas_from_matched_driver_rewards
 import Theorems.hex_b4.hex_cc.Thm_Kyprianou_Ch10_ProgenyClock_matched_reverse_lamperti_gives_actual_progeny_exit_rewards

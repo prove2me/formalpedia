@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c4.Thm_GlobalTheory_T_weight_line_selfIntersection_zero_of_equal
 -- name    : GlobalTheory.T.weight_line_selfIntersection_zero_of_equal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:15:17.468276+00:00
 -- url     : https://prove2.me/theorems/c8c42cfa-e70d-5777-a70c-501d2d1342b3

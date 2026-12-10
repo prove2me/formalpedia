@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2a.Thm_MIPRE_isRE_univ
 -- name    : MIPRE.isRE_univ
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T14:46:37.377417+00:00
 -- url     : https://prove2.me/theorems/b82a3970-d1d4-586e-b5f1-6ef749261561

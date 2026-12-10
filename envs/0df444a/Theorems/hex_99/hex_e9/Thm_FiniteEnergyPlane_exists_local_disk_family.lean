@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e9.Thm_FiniteEnergyPlane_exists_local_disk_family
 -- name    : FiniteEnergyPlane.exists_local_disk_family
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-11-25T20:37:11.791441+00:00
 -- url     : https://prove2.me/theorems/99e96097-92fd-5402-bd74-e57a1f9f2320

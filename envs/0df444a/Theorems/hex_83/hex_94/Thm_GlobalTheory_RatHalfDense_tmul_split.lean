@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_94.Thm_GlobalTheory_RatHalfDense_tmul_split
 -- name    : GlobalTheory.RatHalfDense.tmul_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:07:00.329895+00:00
 -- url     : https://prove2.me/theorems/83941a30-004e-5ef7-83a2-c27765b003fc

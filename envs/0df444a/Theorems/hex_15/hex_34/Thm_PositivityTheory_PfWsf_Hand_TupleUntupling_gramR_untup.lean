@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_34.Thm_PositivityTheory_PfWsf_Hand_TupleUntupling_gramR_untup
 -- name    : PositivityTheory.PfWsf.Hand.TupleUntupling.gramR_untup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:02:35.922577+00:00
 -- url     : https://prove2.me/theorems/15340f6b-8783-5247-a867-cc21d6cd4d94

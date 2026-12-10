@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_64.Thm_GlobalTheory_exists_sec_mem_nonzeroLocus_of_isolated_zero_else
 -- name    : GlobalTheory.exists_sec_mem_nonzeroLocus_of_isolated_zero_else
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:28:28.190489+00:00
 -- url     : https://prove2.me/theorems/26649c85-da69-5aa7-9353-ef27b8908453

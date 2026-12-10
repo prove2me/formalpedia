@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_40.Thm_GlobalTheory_TwV_Xc_ClsPow_sigR_mem_RInt
 -- name    : GlobalTheory.TwV.Xc.ClsPow.sigR_mem_RInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:47:21.714171+00:00
 -- url     : https://prove2.me/theorems/7840c24b-b953-574e-95a9-47031afe422d

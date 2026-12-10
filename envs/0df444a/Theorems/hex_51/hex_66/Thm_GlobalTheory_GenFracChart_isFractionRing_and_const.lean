@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_66.Thm_GlobalTheory_GenFracChart_isFractionRing_and_const
 -- name    : GlobalTheory.GenFracChart.isFractionRing_and_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:57:50.495195+00:00
 -- url     : https://prove2.me/theorems/5166713a-5207-5823-8d08-99f2803d4fe5

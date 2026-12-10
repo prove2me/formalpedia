@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f7.Thm_P2M_PositivityTheory_Rg_Sw_Glob_AW_compAt_mul__b6f147b62362
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_AW_compAt_mul__b6f147b62362
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:36:34.263524+00:00
 -- url     : https://prove2.me/theorems/18f79a22-49db-59de-932a-cdb8b412a666

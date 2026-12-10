@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_2d.Thm_GlobalTheory_T_fock_degree_le_span_invariant_vectors
 -- name    : GlobalTheory.T.fock_degree_le_span_invariant_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:43:30.421329+00:00
 -- url     : https://prove2.me/theorems/4c2d4b55-40e0-5b78-aa1c-cba67a026e4c

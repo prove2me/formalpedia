@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_23.Thm_GlobalTheory_GenCoef_expr_mul
 -- name    : GlobalTheory.GenCoef.expr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:26:41.112798+00:00
 -- url     : https://prove2.me/theorems/e123248d-c0a0-5136-a23f-8c19c69fd8f7

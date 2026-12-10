@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_2c.Thm_GlobalTheory_packing_set_covolume_le
 -- name    : GlobalTheory.packing_set_covolume_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:22:01.237055+00:00
 -- url     : https://prove2.me/theorems/812c524b-933a-5d7d-b383-3e7b56030869

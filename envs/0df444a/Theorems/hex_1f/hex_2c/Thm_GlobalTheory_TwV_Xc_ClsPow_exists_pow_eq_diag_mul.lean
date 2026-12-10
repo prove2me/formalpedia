@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_2c.Thm_GlobalTheory_TwV_Xc_ClsPow_exists_pow_eq_diag_mul
 -- name    : GlobalTheory.TwV.Xc.ClsPow.exists_pow_eq_diag_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:44:51.356045+00:00
 -- url     : https://prove2.me/theorems/1f2cfd99-1a13-5332-b72b-9fd7de772744

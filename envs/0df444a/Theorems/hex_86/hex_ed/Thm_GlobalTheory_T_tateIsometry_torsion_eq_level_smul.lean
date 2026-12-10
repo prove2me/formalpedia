@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ed.Thm_GlobalTheory_T_tateIsometry_torsion_eq_level_smul
 -- name    : GlobalTheory.T.tateIsometry_torsion_eq_level_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:02:51.768362+00:00
 -- url     : https://prove2.me/theorems/86ed8323-0926-5291-a711-6fbd59aeec2b

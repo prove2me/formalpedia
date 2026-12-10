@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_07.Thm_GlobalTheory_T_hasProperSmoothDualRepresentative_grpPullback_iff
 -- name    : GlobalTheory.T.hasProperSmoothDualRepresentative_grpPullback_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:27:03.535769+00:00
 -- url     : https://prove2.me/theorems/0807fc75-21fe-5810-863e-d0cda745c0b5

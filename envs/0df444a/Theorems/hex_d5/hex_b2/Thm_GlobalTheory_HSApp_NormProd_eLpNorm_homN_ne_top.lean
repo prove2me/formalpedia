@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b2.Thm_GlobalTheory_HSApp_NormProd_eLpNorm_homN_ne_top
 -- name    : GlobalTheory.HSApp.NormProd.eLpNorm_homN_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:57:29.992667+00:00
 -- url     : https://prove2.me/theorems/d5b23a9c-f291-5bd0-9241-e827b5ab9b38

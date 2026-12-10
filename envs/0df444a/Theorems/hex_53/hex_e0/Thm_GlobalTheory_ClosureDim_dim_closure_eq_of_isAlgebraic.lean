@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e0.Thm_GlobalTheory_ClosureDim_dim_closure_eq_of_isAlgebraic
 -- name    : GlobalTheory.ClosureDim.dim_closure_eq_of_isAlgebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:30:10.355217+00:00
 -- url     : https://prove2.me/theorems/53e0fb69-0db8-5192-a80d-0ad649886da8

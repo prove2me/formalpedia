@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_bc.Thm_GlobalTheory_Core_Mi_MemMatch_conj_mul_distrib
 -- name    : GlobalTheory.Core.Mi.MemMatch.conj_mul_distrib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:30:10.882487+00:00
 -- url     : https://prove2.me/theorems/8bbc8ee0-2104-5c4c-af7f-0feae762b9e8

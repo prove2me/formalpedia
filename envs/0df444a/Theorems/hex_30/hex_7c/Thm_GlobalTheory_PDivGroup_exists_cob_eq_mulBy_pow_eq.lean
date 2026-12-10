@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7c.Thm_GlobalTheory_PDivGroup_exists_cob_eq_mulBy_pow_eq
 -- name    : GlobalTheory.PDivGroup.exists_cob_eq_mulBy_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:55:05.582246+00:00
 -- url     : https://prove2.me/theorems/307c9447-aefa-5893-921d-5195462fdd72

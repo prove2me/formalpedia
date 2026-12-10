@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_fb.Thm_GlobalTheory_LocMod_PinEx_exists_latFrame
 -- name    : GlobalTheory.LocMod.PinEx.exists_latFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:01:48.239341+00:00
 -- url     : https://prove2.me/theorems/97fb7b1d-c2c0-59d9-89f2-4be3cdb93661

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e8.Thm_GlobalTheory_TwV_Xc_OrdA_ordA_mul
 -- name    : GlobalTheory.TwV.Xc.OrdA.ordA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:45:39.072519+00:00
 -- url     : https://prove2.me/theorems/e6e86231-4a34-5b08-bd8b-3ebea93579fa

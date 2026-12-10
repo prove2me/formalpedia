@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_45.Thm_GlobalTheory_RowBesChar_hA_fR_nxt_zero
 -- name    : GlobalTheory.RowBesChar.hA_fR_nxt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:55:35.94396+00:00
 -- url     : https://prove2.me/theorems/cc45685a-7f41-57ad-ad2a-13eb6f8861ab

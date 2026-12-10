@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1d.Thm_GlobalTheory_Mem_Top_Bl_resCharW_conjPl
 -- name    : GlobalTheory.Mem.Top.Bl.resCharW_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:45:57.490007+00:00
 -- url     : https://prove2.me/theorems/341d6430-296c-5bfb-b604-c09f668dd534

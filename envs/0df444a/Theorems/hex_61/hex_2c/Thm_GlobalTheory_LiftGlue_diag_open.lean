@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_2c.Thm_GlobalTheory_LiftGlue_diag_open
 -- name    : GlobalTheory.LiftGlue.diag_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:49:14.863768+00:00
 -- url     : https://prove2.me/theorems/612c0ccf-a590-5bdc-b923-f9fb5fef5987

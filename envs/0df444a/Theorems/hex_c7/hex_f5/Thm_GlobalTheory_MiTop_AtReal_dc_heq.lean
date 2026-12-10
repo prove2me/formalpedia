@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f5.Thm_GlobalTheory_MiTop_AtReal_dc_heq
 -- name    : GlobalTheory.MiTop.AtReal.dc_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:04:23.252392+00:00
 -- url     : https://prove2.me/theorems/c7f5c1e8-5e19-5778-b3f8-2d987a2d7c9f

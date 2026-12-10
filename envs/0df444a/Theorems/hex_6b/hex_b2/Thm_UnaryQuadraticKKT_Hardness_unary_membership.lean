@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b2.Thm_UnaryQuadraticKKT_Hardness_unary_membership
 -- name    : UnaryQuadraticKKT.Hardness.unary_membership
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-27T02:56:15.532815+00:00
 -- url     : https://prove2.me/theorems/6bb2ab66-66c4-5943-8d2f-c89c58eb723a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f3.Thm_GlobalTheory_IopRead_isSelfDualC_of_sd
 -- name    : GlobalTheory.IopRead.isSelfDualC_of_sd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:33:47.477395+00:00
 -- url     : https://prove2.me/theorems/0ff3e603-1ad8-5607-a7ba-d31200049bcc

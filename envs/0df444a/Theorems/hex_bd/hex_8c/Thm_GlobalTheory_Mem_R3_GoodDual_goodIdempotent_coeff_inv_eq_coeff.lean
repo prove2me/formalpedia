@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8c.Thm_GlobalTheory_Mem_R3_GoodDual_goodIdempotent_coeff_inv_eq_coeff
 -- name    : GlobalTheory.Mem.R3.GoodDual.goodIdempotent_coeff_inv_eq_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:26:06.92842+00:00
 -- url     : https://prove2.me/theorems/bd8c949b-0d38-5767-ab98-dd06667e21b1

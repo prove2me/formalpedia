@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_7d.Thm_GlobalTheory_SeeSaw_eq_coordHom_iff
 -- name    : GlobalTheory.SeeSaw.eq_coordHom_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:28:38.047176+00:00
 -- url     : https://prove2.me/theorems/e47d71ee-68cc-5cac-ac89-4b5d964a825f

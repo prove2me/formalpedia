@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_70.Thm_GlobalTheory_EtaleDiv_formallyEtale_of_bijective
 -- name    : GlobalTheory.EtaleDiv.formallyEtale_of_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:22:35.492133+00:00
 -- url     : https://prove2.me/theorems/33704de9-98c6-577d-a364-fef980807f47

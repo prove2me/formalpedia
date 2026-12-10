@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_1a.Thm_GlobalTheory_AdForm_TwTest_finite_charts
 -- name    : GlobalTheory.AdForm.TwTest.finite_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:47:58.590524+00:00
 -- url     : https://prove2.me/theorems/f51a9e7f-fd18-5d08-8b95-61631cef204f

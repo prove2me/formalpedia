@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_aa.Thm_Formalism_MainNotions_Proposition5Numerics_vBB_monomial_one
 -- name    : Formalism.MainNotions.Proposition5Numerics.vBB_monomial_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:53:40.485359+00:00
 -- url     : https://prove2.me/theorems/52aae4c1-a1b0-5a79-ba3e-21af36d8f650

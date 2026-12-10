@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_94.Thm_GlobalTheory_AdForm_RatLat_mem_latRat_iff_perO
 -- name    : GlobalTheory.AdForm.RatLat.mem_latRat_iff_perO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:29:15.363485+00:00
 -- url     : https://prove2.me/theorems/de94ff57-80a5-5a8d-a178-43e11d68360a

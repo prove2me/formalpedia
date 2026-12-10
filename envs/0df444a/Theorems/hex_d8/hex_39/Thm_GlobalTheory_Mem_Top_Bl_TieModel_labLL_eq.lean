@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_39.Thm_GlobalTheory_Mem_Top_Bl_TieModel_labLL_eq
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.labLL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:46:34.692794+00:00
 -- url     : https://prove2.me/theorems/d839fb3e-42c8-54f8-bed1-dcaf7c6a3262

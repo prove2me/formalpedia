@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c0.Thm_Mata2024_Bridges_levyPositiveBarrierBoundFromUnitMoment
 -- name    : Mata2024.Bridges.levyPositiveBarrierBoundFromUnitMoment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:48:50.612091+00:00
 -- url     : https://prove2.me/theorems/1ec0e49d-b351-5e1d-b343-b7c61df9c8fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_2d.Thm_Ilic2026_zwF_gt
 -- name    : Ilic2026.zwF_gt
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:02:18.197555+00:00
 -- url     : https://prove2.me/theorems/ca2da47b-623e-5548-804b-8a13f0d3f9a5

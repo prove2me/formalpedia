@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_23.Thm_GlobalTheory_T_groupLaw_glue_over_coprod_base
 -- name    : GlobalTheory.T.groupLaw_glue_over_coprod_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:31:50.727826+00:00
 -- url     : https://prove2.me/theorems/fd23e1a8-b593-5da5-8184-fd9ea05e0af0

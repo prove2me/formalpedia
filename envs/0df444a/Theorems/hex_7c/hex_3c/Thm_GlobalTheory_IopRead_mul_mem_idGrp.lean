@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_3c.Thm_GlobalTheory_IopRead_mul_mem_idGrp
 -- name    : GlobalTheory.IopRead.mul_mem_idGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:32:19.564345+00:00
 -- url     : https://prove2.me/theorems/7c3c4d5d-45a5-5fb9-b64c-a5b2a4cd0cc7

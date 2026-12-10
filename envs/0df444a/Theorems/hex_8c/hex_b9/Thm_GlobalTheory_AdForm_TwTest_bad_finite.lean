@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b9.Thm_GlobalTheory_AdForm_TwTest_bad_finite
 -- name    : GlobalTheory.AdForm.TwTest.bad_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:50:06.46847+00:00
 -- url     : https://prove2.me/theorems/8cb9d135-f956-5c49-a0ca-82ae91854537

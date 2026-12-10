@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d6.Thm_QAlgorithms_Papers_Independent_Gap48_P40_sharpLowerBound
 -- name    : QAlgorithms.Papers.Independent.Gap48.P40.sharpLowerBound
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T05:27:06.125075+00:00
 -- url     : https://prove2.me/theorems/a0d60ed4-6404-4461-a6f4-35e32af50245

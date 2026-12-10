@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_df.Thm_GlobalTheory_T_haar_skew_matrices_conj_scaling
 -- name    : GlobalTheory.T.haar_skew_matrices_conj_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:06:19.108477+00:00
 -- url     : https://prove2.me/theorems/e5df2183-aa15-5819-bf37-d29528bdc286

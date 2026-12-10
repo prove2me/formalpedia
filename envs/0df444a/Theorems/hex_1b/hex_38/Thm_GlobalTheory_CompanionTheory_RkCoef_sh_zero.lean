@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_38.Thm_GlobalTheory_CompanionTheory_RkCoef_sh_zero
 -- name    : GlobalTheory.CompanionTheory.RkCoef.sh_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:24:16.804716+00:00
 -- url     : https://prove2.me/theorems/1b382488-d6b2-5113-9091-ae532facdb6c

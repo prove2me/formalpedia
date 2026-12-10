@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_13.Thm_GlobalTheory_FieldPolyZ_exists_frChg_one_evR_eq
 -- name    : GlobalTheory.FieldPolyZ.exists_frChg_one_evR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:59:39.265426+00:00
 -- url     : https://prove2.me/theorems/101346b2-6754-50e1-9190-df6705558898

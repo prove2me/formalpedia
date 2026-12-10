@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_4c.Thm_GlobalTheory_AscFlatEqui_flBF_om
 -- name    : GlobalTheory.AscFlatEqui.flBF_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:44:38.692614+00:00
 -- url     : https://prove2.me/theorems/974c16d1-a216-54a8-94c1-ec58aabd45fe

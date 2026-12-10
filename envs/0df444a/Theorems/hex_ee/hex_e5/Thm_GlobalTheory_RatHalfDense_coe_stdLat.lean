@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e5.Thm_GlobalTheory_RatHalfDense_coe_stdLat
 -- name    : GlobalTheory.RatHalfDense.coe_stdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:58:46.601658+00:00
 -- url     : https://prove2.me/theorems/eee50517-9ad3-5458-a5ec-82afe6d4eb7b

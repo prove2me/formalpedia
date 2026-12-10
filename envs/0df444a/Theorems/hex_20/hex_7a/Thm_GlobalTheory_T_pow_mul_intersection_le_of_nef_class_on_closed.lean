@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7a.Thm_GlobalTheory_T_pow_mul_intersection_le_of_nef_class_on_closed
 -- name    : GlobalTheory.T.pow_mul_intersection_le_of_nef_class_on_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:05:15.513614+00:00
 -- url     : https://prove2.me/theorems/207a4b77-838e-5453-8134-a2ac675d1cea

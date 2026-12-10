@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_92.Thm_GlobalTheory_AbInterior_mem_interior_of_mem_abLocus
 -- name    : GlobalTheory.AbInterior.mem_interior_of_mem_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:59:19.827289+00:00
 -- url     : https://prove2.me/theorems/9d9297a4-6df7-57b3-b91d-5c4c023a5acf

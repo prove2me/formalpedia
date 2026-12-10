@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_70.Thm_GlobalTheory_ParahoricOfCong_map_mem_of_cong
 -- name    : GlobalTheory.ParahoricOfCong.map_mem_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:42:37.006513+00:00
 -- url     : https://prove2.me/theorems/06708964-b242-5661-b17c-ef4e705a44b8

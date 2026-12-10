@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_9e.Thm_GlobalTheory_LocM_isGrLB_grLB
 -- name    : GlobalTheory.LocM.isGrLB_grLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:52:46.830328+00:00
 -- url     : https://prove2.me/theorems/579e888b-c25e-5377-959e-772793aed9c3

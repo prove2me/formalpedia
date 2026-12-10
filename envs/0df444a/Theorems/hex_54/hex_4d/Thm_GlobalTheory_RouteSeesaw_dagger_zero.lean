@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_4d.Thm_GlobalTheory_RouteSeesaw_dagger_zero
 -- name    : GlobalTheory.RouteSeesaw.dagger_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:43:38.933066+00:00
 -- url     : https://prove2.me/theorems/544d1760-b09d-5f6d-ba7c-e40c8bd8d83d

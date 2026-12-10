@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ae.Thm_GlobalTheory_HalfSplit_noConj_of_idemSum
 -- name    : GlobalTheory.HalfSplit.noConj_of_idemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:30:16.222866+00:00
 -- url     : https://prove2.me/theorems/19aec96b-5574-5c3d-bc94-c8e59aa2fd91

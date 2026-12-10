@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_80.Thm_GlobalTheory_T_unitCocycleLiftObstruction_pullback_naturality
 -- name    : GlobalTheory.T.unitCocycleLiftObstruction_pullback_naturality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:15:18.215628+00:00
 -- url     : https://prove2.me/theorems/9980eafb-3c69-57f8-82f7-20b6dd8a6dc0

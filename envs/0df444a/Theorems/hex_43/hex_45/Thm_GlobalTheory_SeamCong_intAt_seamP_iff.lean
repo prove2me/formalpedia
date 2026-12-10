@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_45.Thm_GlobalTheory_SeamCong_intAt_seamP_iff
 -- name    : GlobalTheory.SeamCong.intAt_seamP_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:56:23.430082+00:00
 -- url     : https://prove2.me/theorems/434577e3-0e14-5806-a076-6b686f143006

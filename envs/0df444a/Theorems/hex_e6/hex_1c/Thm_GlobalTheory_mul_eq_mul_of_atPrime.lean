@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_1c.Thm_GlobalTheory_mul_eq_mul_of_atPrime
 -- name    : GlobalTheory.mul_eq_mul_of_atPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:48:26.689429+00:00
 -- url     : https://prove2.me/theorems/e61c37cd-4245-592f-97bd-edeaf1b1e190

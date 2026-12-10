@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_49.Thm_GlobalTheory_T_coreConstants_eq_vacuumIdentity_up_to_phase
 -- name    : GlobalTheory.T.coreConstants_eq_vacuumIdentity_up_to_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:22:57.551415+00:00
 -- url     : https://prove2.me/theorems/284975f1-d06c-50c5-ba3f-0add4c161608

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_cc.Thm_GlobalTheory_T_section_over_field_eq_of_closedPoint_image_eq
 -- name    : GlobalTheory.T.section_over_field_eq_of_closedPoint_image_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:53:59.335608+00:00
 -- url     : https://prove2.me/theorems/b9ccf800-637c-516b-a669-91cf593c461c

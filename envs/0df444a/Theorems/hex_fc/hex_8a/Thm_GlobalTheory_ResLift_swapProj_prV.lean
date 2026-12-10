@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_8a.Thm_GlobalTheory_ResLift_swapProj_prV
 -- name    : GlobalTheory.ResLift.swapProj_prV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:31:09.127044+00:00
 -- url     : https://prove2.me/theorems/fc8a6cf2-7b48-5367-bcd2-246f04b7467e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c4.Thm_GlobalTheory_CongFlag_res_eq
 -- name    : GlobalTheory.CongFlag.res_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:04:15.669003+00:00
 -- url     : https://prove2.me/theorems/7dc4cc4e-2e4c-5bcb-8f48-3b1af3f99045

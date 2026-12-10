@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_b6.Thm_GlobalTheory_QCong_conj_extE_cong
 -- name    : GlobalTheory.QCong.conj_extE_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:50:04.440689+00:00
 -- url     : https://prove2.me/theorems/ceb6b71c-ceae-558e-bdff-290c708a1505

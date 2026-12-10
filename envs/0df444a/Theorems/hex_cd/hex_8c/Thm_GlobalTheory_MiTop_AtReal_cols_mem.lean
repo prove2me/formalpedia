@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8c.Thm_GlobalTheory_MiTop_AtReal_cols_mem
 -- name    : GlobalTheory.MiTop.AtReal.cols_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:03:43.49246+00:00
 -- url     : https://prove2.me/theorems/cd8cb969-db03-5302-bd67-6e32fcbcf934

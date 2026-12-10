@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_86.Thm_P2M_PositivityTheory_Rg_Rsw_L_LPartFT__e_symm_ee_inr_0b8b6fa69851
 -- name    : P2M_PositivityTheory_Rg_Rsw_L_LPartFT__e_symm_ee_inr_0b8b6fa69851
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:05:39.449808+00:00
 -- url     : https://prove2.me/theorems/b186a7bc-a87e-5122-8efd-819908c775d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_95.Thm_Mata2024_Bridges_affineConcave
 -- name    : Mata2024.Bridges.affineConcave
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:49:30.252825+00:00
 -- url     : https://prove2.me/theorems/85958b9a-1bbd-570d-92d4-05f1ccd5d3bf

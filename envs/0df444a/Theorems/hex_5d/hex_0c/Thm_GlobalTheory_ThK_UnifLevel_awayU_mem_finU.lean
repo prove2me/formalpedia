@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_0c.Thm_GlobalTheory_ThK_UnifLevel_awayU_mem_finU
 -- name    : GlobalTheory.ThK.UnifLevel.awayU_mem_finU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:05:58.188087+00:00
 -- url     : https://prove2.me/theorems/5d0ca5d9-6c51-5b9b-9ebf-749b72007488

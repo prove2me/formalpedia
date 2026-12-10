@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_1e.Thm_GlobalTheory_RowBesChar_mem_GfC_of_suppAt
 -- name    : GlobalTheory.RowBesChar.mem_GfC_of_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:00:10.153459+00:00
 -- url     : https://prove2.me/theorems/971ec591-50e0-554e-b563-c31024d00380

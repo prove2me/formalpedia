@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_80.Thm_GlobalTheory_valuationSubring_fractions_of_essFiniteType
 -- name    : GlobalTheory.valuationSubring_fractions_of_essFiniteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:58:18.939352+00:00
 -- url     : https://prove2.me/theorems/98804e94-6bc4-5c4f-b985-7eb74e0dda91

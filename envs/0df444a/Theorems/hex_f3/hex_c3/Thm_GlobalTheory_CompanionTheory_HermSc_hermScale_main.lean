@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c3.Thm_GlobalTheory_CompanionTheory_HermSc_hermScale_main
 -- name    : GlobalTheory.CompanionTheory.HermSc.hermScale_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:54:25.320686+00:00
 -- url     : https://prove2.me/theorems/f3c3e5c6-2606-55db-a547-e8d936cc7aa9

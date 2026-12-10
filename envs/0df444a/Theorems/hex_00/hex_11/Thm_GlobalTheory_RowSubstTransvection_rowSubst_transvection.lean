@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_11.Thm_GlobalTheory_RowSubstTransvection_rowSubst_transvection
 -- name    : GlobalTheory.RowSubstTransvection.rowSubst_transvection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:55:34.312506+00:00
 -- url     : https://prove2.me/theorems/0011ad20-174f-5b65-b1b7-820c036b2f4f

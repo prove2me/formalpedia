@@ -9010,8 +9010,8 @@
 {"parent": "GuhaBroadcast_holevo", "child": "QAlgorithms_Papers_Independent_Next46_P32", "via": ["statement"]}
 {"parent": "GuhaBroadcast_mixture", "child": "QAlgorithms_Papers_Independent_Next46_P32", "via": ["statement"]}
 {"parent": "GuhaBroadcast_modeMeanPhotons", "child": "QAlgorithms_Papers_Independent_Next46_P32", "via": ["statement"]}
-{"parent": "GuhaEPnI.MinOutput.epni_pure_lower_bound", "child": "EntropyPhotonNumber", "via": ["statement"]}
-{"parent": "GuhaEPnI.MinOutput.epni_pure_lower_bound", "child": "GuhaEPnI_MinOutput_States", "via": ["statement"]}
+{"parent": "GuhaEPnI.MinOutput.epni_pure_lower_bound", "child": "EntropyPhotonNumber", "via": ["solution", "statement"]}
+{"parent": "GuhaEPnI.MinOutput.epni_pure_lower_bound", "child": "GuhaEPnI_MinOutput_States", "via": ["solution", "statement"]}
 {"parent": "GuhaEPnI.MinOutput.gInv_properties", "child": "EntropyPhotonNumber", "via": ["solution", "statement"]}
 {"parent": "GuhaEPnI.MinOutput.g_properties", "child": "EntropyPhotonNumber", "via": ["solution", "statement"]}
 {"parent": "GuhaEPnI.MinOutput.minimum_output_entropy_conjectures", "child": "EntropyPhotonNumber", "via": ["solution", "statement"]}
@@ -25579,7 +25579,7 @@
 {"parent": "HeilmanMax3Cut_ust", "child": "HeilmanMax3Cut_Kst", "via": ["statement"]}
 {"parent": "HeilmanMax3Cut_ust", "child": "HeilmanMax3Cut_nuExp", "via": ["statement"]}
 {"parent": "HeilmanPropeller.case_k2_bound", "child": "GaussianPropeller", "via": ["solution", "statement"]}
-{"parent": "HeilmanPropeller.case_k3_equality", "child": "GaussianPropeller", "via": ["statement"]}
+{"parent": "HeilmanPropeller.case_k3_equality", "child": "GaussianPropeller", "via": ["solution", "statement"]}
 {"parent": "HeilmanPropeller.case_k4_strict", "child": "GaussianPropeller", "via": ["statement"]}
 {"parent": "HeilmanPropeller.case_k4_strict", "child": "OAI_Probability_GaussianPropeller_Dual", "via": ["statement"]}
 {"parent": "HeilmanPropeller.eq_6_11", "child": "GaussianPropeller", "via": ["statement"]}

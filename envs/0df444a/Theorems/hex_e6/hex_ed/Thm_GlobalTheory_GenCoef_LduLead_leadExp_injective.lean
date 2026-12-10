@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ed.Thm_GlobalTheory_GenCoef_LduLead_leadExp_injective
 -- name    : GlobalTheory.GenCoef.LduLead.leadExp_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:50:19.096763+00:00
 -- url     : https://prove2.me/theorems/e6ed2a65-d03e-5462-8e58-89715d5f5c6b

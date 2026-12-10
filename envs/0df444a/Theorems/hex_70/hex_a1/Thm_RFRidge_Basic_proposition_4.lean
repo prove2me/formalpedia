@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a1.Thm_RFRidge_Basic_proposition_4
 -- name    : RFRidge.Basic.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T00:48:10.952531+00:00
 -- url     : https://prove2.me/theorems/70a1ef2b-8315-4a99-9fce-b194e4b9f4d2

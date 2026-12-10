@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ca.Thm_GlobalTheory_T_h2_structure_base_change_extension
 -- name    : GlobalTheory.T.h2_structure_base_change_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:49:27.983048+00:00
 -- url     : https://prove2.me/theorems/b7cae2cf-3e04-5727-98df-aa6303e02703

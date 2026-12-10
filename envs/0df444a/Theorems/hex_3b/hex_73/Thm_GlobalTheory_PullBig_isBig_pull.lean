@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_73.Thm_GlobalTheory_PullBig_isBig_pull
 -- name    : GlobalTheory.PullBig.isBig_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:54:34.300577+00:00
 -- url     : https://prove2.me/theorems/3b7387ac-657f-5671-bd00-6fa78903d53c

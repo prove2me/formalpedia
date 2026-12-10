@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_de.Thm_GlobalTheory_Mem_Col2_TC_xiOver_eq_topG
 -- name    : GlobalTheory.Mem.Col2.TC.xiOver_eq_topG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:23:33.171292+00:00
 -- url     : https://prove2.me/theorems/92de30a5-9552-55a3-a348-42c4bba260ce

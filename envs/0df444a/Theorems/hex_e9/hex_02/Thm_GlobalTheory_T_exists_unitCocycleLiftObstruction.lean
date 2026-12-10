@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_02.Thm_GlobalTheory_T_exists_unitCocycleLiftObstruction
 -- name    : GlobalTheory.T.exists_unitCocycleLiftObstruction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:07:58.424558+00:00
 -- url     : https://prove2.me/theorems/e902762b-701e-5dc8-8210-94dabaf38a30

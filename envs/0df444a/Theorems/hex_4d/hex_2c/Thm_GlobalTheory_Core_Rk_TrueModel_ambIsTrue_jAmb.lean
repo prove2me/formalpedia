@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_2c.Thm_GlobalTheory_Core_Rk_TrueModel_ambIsTrue_jAmb
 -- name    : GlobalTheory.Core.Rk.TrueModel.ambIsTrue_jAmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:53:45.314526+00:00
 -- url     : https://prove2.me/theorems/4d2c6a45-4189-5fb4-8dba-331a619dca4e

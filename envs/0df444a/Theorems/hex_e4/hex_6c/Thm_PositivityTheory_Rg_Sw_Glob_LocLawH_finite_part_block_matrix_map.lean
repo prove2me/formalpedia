@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6c.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_finite_part_block_matrix_map
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.finite_part_block_matrix_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:25:27.694848+00:00
 -- url     : https://prove2.me/theorems/e46cb2e2-74dd-57d1-99bc-d895407f9e20

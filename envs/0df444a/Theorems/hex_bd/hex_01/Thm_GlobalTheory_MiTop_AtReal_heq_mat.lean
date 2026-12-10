@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_01.Thm_GlobalTheory_MiTop_AtReal_heq_mat
 -- name    : GlobalTheory.MiTop.AtReal.heq_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:03:20.647181+00:00
 -- url     : https://prove2.me/theorems/bd015cdf-53f1-52d4-8429-ad7a66668193

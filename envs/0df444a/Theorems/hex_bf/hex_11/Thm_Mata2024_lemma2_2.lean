@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_11.Thm_Mata2024_lemma2_2
 -- name    : Mata2024.lemma2_2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:16:36.042762+00:00
 -- url     : https://prove2.me/theorems/bf11985b-5fee-5a61-bbb7-eb8b7e8096c7

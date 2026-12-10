@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_36.Thm_GlobalTheory_Mem_Top_Bl_Fval_eq_FK
 -- name    : GlobalTheory.Mem.Top.Bl.Fval_eq_FK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:01:20.886046+00:00
 -- url     : https://prove2.me/theorems/4b3661e6-df55-5097-934f-181f800451fd

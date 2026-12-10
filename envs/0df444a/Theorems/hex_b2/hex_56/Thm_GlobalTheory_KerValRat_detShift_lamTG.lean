@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_56.Thm_GlobalTheory_KerValRat_detShift_lamTG
 -- name    : GlobalTheory.KerValRat.detShift_lamTG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:25:50.87509+00:00
 -- url     : https://prove2.me/theorems/b2562a02-0bea-52c9-b202-d41f4e72d371

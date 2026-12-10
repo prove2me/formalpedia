@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f1.Thm_GlobalTheory_T_polynomial_support_holds
 -- name    : GlobalTheory.T.polynomial_support_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:28:29.450603+00:00
 -- url     : https://prove2.me/theorems/2bf17085-1994-59fa-b484-48f5a0ed99ec

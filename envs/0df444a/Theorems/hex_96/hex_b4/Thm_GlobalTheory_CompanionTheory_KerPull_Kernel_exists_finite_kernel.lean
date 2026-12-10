@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b4.Thm_GlobalTheory_CompanionTheory_KerPull_Kernel_exists_finite_kernel
 -- name    : GlobalTheory.CompanionTheory.KerPull.Kernel.exists_finite_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:13:26.293418+00:00
 -- url     : https://prove2.me/theorems/96b42c60-d30f-5e2f-b37d-2a3a0215c84c

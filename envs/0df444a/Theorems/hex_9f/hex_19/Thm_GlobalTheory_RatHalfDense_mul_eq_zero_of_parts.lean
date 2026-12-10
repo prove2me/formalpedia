@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_19.Thm_GlobalTheory_RatHalfDense_mul_eq_zero_of_parts
 -- name    : GlobalTheory.RatHalfDense.mul_eq_zero_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:57:59.215036+00:00
 -- url     : https://prove2.me/theorems/9f19ed67-863f-5001-9847-98bb6f70c7c4

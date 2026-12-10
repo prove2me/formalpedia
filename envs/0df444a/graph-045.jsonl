@@ -9748,9 +9748,9 @@
 {"parent": "RamanujanLostNotebook.PartI.entry_3_3_1_a", "child": "RamanujanLostNotebook_PartI_ch03_ch03CubicConverges", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_3_3_1_a", "child": "RamanujanLostNotebook_PartI_ch03_ch03SequenceValue", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_3_3_1_a", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_4_4_1_a", "child": "RamanujanLostNotebook_PartI_ch04_ch04C", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_4_4_1_a", "child": "RamanujanLostNotebook_PartI_ch04_ch04LambertTerm", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_4_4_1_a", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_4_4_1_a", "child": "RamanujanLostNotebook_PartI_ch04_ch04C", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_4_4_1_a", "child": "RamanujanLostNotebook_PartI_ch04_ch04LambertTerm", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_4_4_1_a", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_5_2_1", "child": "RamanujanLostNotebook_PartI_ch05_ch05Continuants", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_5_2_1", "child": "RamanujanLostNotebook_PartI_ch05_ch05P", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_5_2_1", "child": "RamanujanLostNotebook_PartI_ch05_ch05Q", "via": ["solution", "statement"]}

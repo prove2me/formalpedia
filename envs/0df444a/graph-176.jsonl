@@ -10741,7 +10741,7 @@
 {"parent": "RamanujanLostNotebook.PartI.entry_2_6_1_b_complex", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_2_6_1_b_complex", "child": "RamanujanLostNotebook_PartI_shared_rrG", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_2_6_1_b_complex", "child": "RamanujanLostNotebook_PartI_ch02_ch02R", "via": ["solution", "statement"]}
-{"parent": "HaoNing2026.sharpness", "child": "HaoNing2026_Defs", "via": ["statement"]}
+{"parent": "HaoNing2026.sharpness", "child": "HaoNing2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagLeviProj.levi_proj", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipParLeUnipFlag", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagLeviProj.levi_proj", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagLeviProj.levi_proj", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsSquareIntegrableIffMemL2", "via": ["solution", "statement"]}

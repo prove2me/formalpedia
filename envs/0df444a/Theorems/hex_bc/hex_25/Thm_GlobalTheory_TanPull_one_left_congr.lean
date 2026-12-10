@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_25.Thm_GlobalTheory_TanPull_one_left_congr
 -- name    : GlobalTheory.TanPull.one_left_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:57:47.358757+00:00
 -- url     : https://prove2.me/theorems/bc259609-df8a-53ba-9f12-6082afdcf20e

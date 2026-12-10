@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_2c.Thm_GlobalTheory_T_exists_smooth_kFinite_unit_highestWeight_vector
 -- name    : GlobalTheory.T.exists_smooth_kFinite_unit_highestWeight_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:45:05.919637+00:00
 -- url     : https://prove2.me/theorems/fd2c3d30-a6c2-511d-9c0f-28d06ad772c3

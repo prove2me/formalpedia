@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_9d.Thm_GlobalTheory_T_exists_conj_mem_standardLevi_of_reducible_charpoly
 -- name    : GlobalTheory.T.exists_conj_mem_standardLevi_of_reducible_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:20:17.308246+00:00
 -- url     : https://prove2.me/theorems/149d65fc-5bb4-5f4e-bd52-08439c20ea3e

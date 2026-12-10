@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_fe.Thm_GlobalTheory_NPartConj_term_cong
 -- name    : GlobalTheory.NPartConj.term_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:56:58.269403+00:00
 -- url     : https://prove2.me/theorems/6ffe550a-12b8-5a9f-9f53-9c8f759aeb28

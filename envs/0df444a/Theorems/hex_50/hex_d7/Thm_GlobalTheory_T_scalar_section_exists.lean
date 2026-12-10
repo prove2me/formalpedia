@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d7.Thm_GlobalTheory_T_scalar_section_exists
 -- name    : GlobalTheory.T.scalar_section_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:09:26.740715+00:00
 -- url     : https://prove2.me/theorems/50d7120a-cb1b-5ed3-9dcf-ef917d714f5a

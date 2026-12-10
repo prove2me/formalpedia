@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f5.Thm_GlobalTheory_ShareOn_Decomp_pullRep_onComp
 -- name    : GlobalTheory.ShareOn.Decomp.pullRep_onComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:58:33.186559+00:00
 -- url     : https://prove2.me/theorems/a7f58f20-a18a-5481-878d-b404fbec1b45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ae.Thm_GlobalTheory_SlopeDesc_val_vw_nonneg_iff
 -- name    : GlobalTheory.SlopeDesc.val_vw_nonneg_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:45:58.412361+00:00
 -- url     : https://prove2.me/theorems/65ae2136-7b71-5331-b383-685b746b7013

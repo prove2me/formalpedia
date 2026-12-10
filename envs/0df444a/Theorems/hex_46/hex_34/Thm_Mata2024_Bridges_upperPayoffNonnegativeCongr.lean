@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_34.Thm_Mata2024_Bridges_upperPayoffNonnegativeCongr
 -- name    : Mata2024.Bridges.upperPayoffNonnegativeCongr
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:16:31.067569+00:00
 -- url     : https://prove2.me/theorems/46344798-e544-5841-9e4e-924d962343bd

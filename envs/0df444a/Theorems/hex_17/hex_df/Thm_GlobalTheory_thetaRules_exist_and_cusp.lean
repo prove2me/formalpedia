@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_df.Thm_GlobalTheory_thetaRules_exist_and_cusp
 -- name    : GlobalTheory.thetaRules_exist_and_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:03:17.565483+00:00
 -- url     : https://prove2.me/theorems/17df135e-3b41-5b34-960e-08c486488dc6

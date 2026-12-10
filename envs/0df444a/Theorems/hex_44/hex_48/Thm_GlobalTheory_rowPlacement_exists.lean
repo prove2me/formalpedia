@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_48.Thm_GlobalTheory_rowPlacement_exists
 -- name    : GlobalTheory.rowPlacement_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:23:13.310288+00:00
 -- url     : https://prove2.me/theorems/44487d69-6182-5163-9637-9ff56a434e21

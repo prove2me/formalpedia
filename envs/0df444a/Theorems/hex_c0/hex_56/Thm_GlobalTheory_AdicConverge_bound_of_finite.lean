@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_56.Thm_GlobalTheory_AdicConverge_bound_of_finite
 -- name    : GlobalTheory.AdicConverge.bound_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:38:19.386472+00:00
 -- url     : https://prove2.me/theorems/c05651e9-30fb-5106-ace6-bf33b3eb8eea

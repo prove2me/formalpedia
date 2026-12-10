@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_5c.Thm_GlobalTheory_SquareAlg_datumA_mem_algF
 -- name    : GlobalTheory.SquareAlg.datumA_mem_algF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:19:29.603308+00:00
 -- url     : https://prove2.me/theorems/dc5c1540-d839-5bb2-8b58-0a5e4a2e6256

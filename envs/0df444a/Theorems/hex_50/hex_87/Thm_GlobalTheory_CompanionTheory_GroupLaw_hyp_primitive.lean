@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_87.Thm_GlobalTheory_CompanionTheory_GroupLaw_hyp_primitive
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.hyp_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:18:21.004305+00:00
 -- url     : https://prove2.me/theorems/50875406-b6a6-5cda-8bbb-f2b5abc434ed

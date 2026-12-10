@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_13.Thm_GlobalTheory_HalfLabels_halfAt_all
 -- name    : GlobalTheory.HalfLabels.halfAt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:46:25.325241+00:00
 -- url     : https://prove2.me/theorems/ac13c01f-d22a-5d19-a770-13627bea301f

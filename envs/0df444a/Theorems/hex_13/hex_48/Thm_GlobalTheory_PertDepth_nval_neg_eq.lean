@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_48.Thm_GlobalTheory_PertDepth_nval_neg_eq
 -- name    : GlobalTheory.PertDepth.nval_neg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:00:28.831408+00:00
 -- url     : https://prove2.me/theorems/13482e29-82e3-508a-9c21-829138e0685a

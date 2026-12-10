@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_56.Thm_GlobalTheory_Mem_Col2_TC_tw_lat_at
 -- name    : GlobalTheory.Mem.Col2.TC.tw_lat_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:52:07.148007+00:00
 -- url     : https://prove2.me/theorems/e156b22f-74d3-5cc5-ab81-b3e489d71a06

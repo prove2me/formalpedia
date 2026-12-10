@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_42.Thm_GlobalTheory_CompHt_finrank_eigW_embInt_eq_mult
 -- name    : GlobalTheory.CompHt.finrank_eigW_embInt_eq_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:18:04.723546+00:00
 -- url     : https://prove2.me/theorems/884214d9-9b5c-59bd-a9d6-def777da2eeb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_45.Thm_GlobalTheory_TwV_Xc_not_dvd_absDifferent_of_not_mem_sq
 -- name    : GlobalTheory.TwV.Xc.not_dvd_absDifferent_of_not_mem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:02:52.149332+00:00
 -- url     : https://prove2.me/theorems/41458058-a0fd-589f-ad28-a1d46adbcab1

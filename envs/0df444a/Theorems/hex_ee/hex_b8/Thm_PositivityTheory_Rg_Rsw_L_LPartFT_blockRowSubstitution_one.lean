@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b8.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_blockRowSubstitution_one
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.blockRowSubstitution_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:41:47.137327+00:00
 -- url     : https://prove2.me/theorems/eeb89313-91cb-5c26-b3a7-2cf23d18b42f

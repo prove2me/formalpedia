@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fa.Thm_GlobalTheory_Mem_Top_Bl_Model3_builtC_forget
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.builtC_forget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:12:00.758641+00:00
 -- url     : https://prove2.me/theorems/c2fa1520-7285-5346-afe3-9cc20685d270

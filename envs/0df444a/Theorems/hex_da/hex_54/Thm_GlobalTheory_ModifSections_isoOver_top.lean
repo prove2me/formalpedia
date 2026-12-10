@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_54.Thm_GlobalTheory_ModifSections_isoOver_top
 -- name    : GlobalTheory.ModifSections.isoOver_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:55:02.402109+00:00
 -- url     : https://prove2.me/theorems/da540102-7875-50e3-a4f5-4a1a36617e37

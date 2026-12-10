@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_75.Thm_GlobalTheory_BigOn_Exp_adaptEx_alt
 -- name    : GlobalTheory.BigOn.Exp.adaptEx_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:58:06.594079+00:00
 -- url     : https://prove2.me/theorems/e775d981-1d47-5bff-a5e1-662216802aad

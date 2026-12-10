@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_24.Thm_Lee2026_lemma32_lp
 -- name    : Lee2026.lemma32_lp
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:38:17.106994+00:00
 -- url     : https://prove2.me/theorems/80240a1b-5f22-5153-a5e2-9f03d92ab02b

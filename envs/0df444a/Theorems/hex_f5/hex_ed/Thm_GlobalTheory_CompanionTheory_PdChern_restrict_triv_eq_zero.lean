@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ed.Thm_GlobalTheory_CompanionTheory_PdChern_restrict_triv_eq_zero
 -- name    : GlobalTheory.CompanionTheory.PdChern.restrict_triv_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:03:35.620866+00:00
 -- url     : https://prove2.me/theorems/f5ed3087-92e5-5fe1-9ac0-b0b82ea7f6bd

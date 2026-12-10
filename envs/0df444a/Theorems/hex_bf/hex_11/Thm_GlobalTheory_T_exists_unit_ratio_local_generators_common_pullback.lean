@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_11.Thm_GlobalTheory_T_exists_unit_ratio_local_generators_common_pullback
 -- name    : GlobalTheory.T.exists_unit_ratio_local_generators_common_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:11:53.884269+00:00
 -- url     : https://prove2.me/theorems/bf115931-30c3-5c21-84b7-0810770e93b6

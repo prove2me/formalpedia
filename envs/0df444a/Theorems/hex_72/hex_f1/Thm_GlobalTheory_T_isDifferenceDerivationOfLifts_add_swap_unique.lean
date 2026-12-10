@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f1.Thm_GlobalTheory_T_isDifferenceDerivationOfLifts_add_swap_unique
 -- name    : GlobalTheory.T.isDifferenceDerivationOfLifts_add_swap_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:15:41.030939+00:00
 -- url     : https://prove2.me/theorems/72f17d89-bb31-56a0-bb8e-2da4d746de2b

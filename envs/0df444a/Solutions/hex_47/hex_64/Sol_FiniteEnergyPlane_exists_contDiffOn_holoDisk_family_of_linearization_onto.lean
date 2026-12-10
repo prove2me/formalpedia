@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_contDiffOn_holoDisk_family_of_linearization_onto
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-06T18:52:50.12003+00:00
 -- url     : https://prove2.me/submissions/ddb94bb7-988f-48d7-b131-3160eb4b6d45
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_9e.hex_c8.Def_FiniteEnergyPlane_DiskSobolevJets
 import Theorems.hex_6c.hex_3c.Thm_FiniteEnergyPlane_exists_boundary_chart_of_isEmbeddedHoloDisk

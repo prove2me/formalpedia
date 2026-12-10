@@ -87634,13 +87634,13 @@
 {"parent": "PositivityTheory.Rg.BcB.F.Inert.UniformizerOfValuationOne.v_of_ordL_eq_one", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.Inert.UniformizerOfValuationOne.v_of_ordL_eq_one", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameInert", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.Inert.UniformizerOfValuationOne.v_of_ordL_eq_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaceConjugationPropertiesCmFieldStatement", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.labelSet_ev_of_geo_of_not_dvd_discr", "child": "Development_AutomorphicArithmetic_OrbitLabellings_RowDefs", "via": ["statement"]}
-{"parent": "UpperTheory.labelSet_ev_of_geo_of_not_dvd_discr", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieFlagS", "via": ["statement"]}
-{"parent": "UpperTheory.labelSet_ev_of_geo_of_not_dvd_discr", "child": "Development_AutomorphicArithmetic_OrbitLabellings_LabelSetEvOfGeoOfNotDvdDiscr", "via": ["statement"]}
-{"parent": "UpperTheory.labelSet_ev_of_geo_of_not_dvd_discr", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieMemCFin", "via": ["statement"]}
-{"parent": "UpperTheory.labelSet_ev_of_geo_of_not_dvd_discr", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieUpFBrFin", "via": ["statement"]}
-{"parent": "UpperTheory.labelSet_ev_of_geo_of_not_dvd_discr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsRestBis", "via": ["statement"]}
-{"parent": "UpperTheory.labelSet_ev_of_geo_of_not_dvd_discr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsRestTer", "via": ["statement"]}
+{"parent": "UpperTheory.labelSet_ev_of_geo_of_not_dvd_discr", "child": "Development_AutomorphicArithmetic_OrbitLabellings_RowDefs", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.labelSet_ev_of_geo_of_not_dvd_discr", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieFlagS", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.labelSet_ev_of_geo_of_not_dvd_discr", "child": "Development_AutomorphicArithmetic_OrbitLabellings_LabelSetEvOfGeoOfNotDvdDiscr", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.labelSet_ev_of_geo_of_not_dvd_discr", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieMemCFin", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.labelSet_ev_of_geo_of_not_dvd_discr", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieUpFBrFin", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.labelSet_ev_of_geo_of_not_dvd_discr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsRestBis", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.labelSet_ev_of_geo_of_not_dvd_discr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsRestTer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DiagThetaRatInv.dot_elim", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_SqNormIntegralFundamentalDomainEqL2NormSq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DiagThetaRatInv.dot_elim", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MeasurableThetaSumOfSchrodinger", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DiagThetaRatInv.dot_elim", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ParsevalFundamentalDomainTheta", "via": ["solution", "statement"]}

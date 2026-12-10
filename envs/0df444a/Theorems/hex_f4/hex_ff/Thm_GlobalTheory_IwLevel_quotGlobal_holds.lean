@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ff.Thm_GlobalTheory_IwLevel_quotGlobal_holds
 -- name    : GlobalTheory.IwLevel.quotGlobal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:59:09.251553+00:00
 -- url     : https://prove2.me/theorems/f4ff1ebb-81df-52e4-bea8-5def50c9ecc7

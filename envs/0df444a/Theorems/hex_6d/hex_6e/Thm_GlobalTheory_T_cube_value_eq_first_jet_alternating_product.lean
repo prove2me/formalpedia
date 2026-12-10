@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6e.Thm_GlobalTheory_T_cube_value_eq_first_jet_alternating_product
 -- name    : GlobalTheory.T.cube_value_eq_first_jet_alternating_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:24:51.945221+00:00
 -- url     : https://prove2.me/theorems/6d6ebc88-1ffd-5c98-8291-1a05b00c0c3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_8f.Thm_GlobalTheory_Cartier_CommonEqnOpen_exists_regularAt
 -- name    : GlobalTheory.Cartier.CommonEqnOpen.exists_regularAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:54:12.756576+00:00
 -- url     : https://prove2.me/theorems/558f7a41-dacb-5362-906c-854efe106c4e

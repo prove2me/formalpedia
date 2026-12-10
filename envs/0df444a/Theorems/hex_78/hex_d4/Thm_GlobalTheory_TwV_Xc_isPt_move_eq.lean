@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d4.Thm_GlobalTheory_TwV_Xc_isPt_move_eq
 -- name    : GlobalTheory.TwV.Xc.isPt_move_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:51:23.785477+00:00
 -- url     : https://prove2.me/theorems/78d461ef-64bd-5737-84ac-8ee7b9493620

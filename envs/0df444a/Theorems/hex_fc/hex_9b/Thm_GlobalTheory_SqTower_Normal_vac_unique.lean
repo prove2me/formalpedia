@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_9b.Thm_GlobalTheory_SqTower_Normal_vac_unique
 -- name    : GlobalTheory.SqTower.Normal.vac_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:27:29.889118+00:00
 -- url     : https://prove2.me/theorems/fc9b9596-44e8-5557-89f6-a82ddec32930

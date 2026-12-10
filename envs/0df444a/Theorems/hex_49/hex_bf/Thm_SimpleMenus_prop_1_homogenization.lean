@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_bf.Thm_SimpleMenus_prop_1_homogenization
 -- name    : SimpleMenus.prop_1_homogenization
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T13:38:40.608412+00:00
 -- url     : https://prove2.me/theorems/49bfc5d4-3fd5-46d0-ad6f-809757fe72bb

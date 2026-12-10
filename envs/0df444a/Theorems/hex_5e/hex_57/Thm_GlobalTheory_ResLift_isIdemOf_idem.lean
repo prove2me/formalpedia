@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_57.Thm_GlobalTheory_ResLift_isIdemOf_idem
 -- name    : GlobalTheory.ResLift.isIdemOf_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:42:44.903292+00:00
 -- url     : https://prove2.me/theorems/5e574e44-9524-524f-ba35-9a9fe5639a8a

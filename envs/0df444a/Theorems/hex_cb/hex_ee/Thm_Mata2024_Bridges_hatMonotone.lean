@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ee.Thm_Mata2024_Bridges_hatMonotone
 -- name    : Mata2024.Bridges.hatMonotone
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:48:54.666415+00:00
 -- url     : https://prove2.me/theorems/cbeecfd9-9393-5cb5-b166-fc1a72c7e6ea

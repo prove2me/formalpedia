@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_60.Thm_Mata2024_Bridges_gDecomposition
 -- name    : Mata2024.Bridges.gDecomposition
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:16:21.518976+00:00
 -- url     : https://prove2.me/theorems/6960ffea-9852-503e-b248-30840ff65370

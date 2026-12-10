@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_95.Thm_GlobalTheory_RowBesChar_smul_fact
 -- name    : GlobalTheory.RowBesChar.smul_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:01:06.873918+00:00
 -- url     : https://prove2.me/theorems/ea95f5ca-ea72-55c3-969d-a59cfa5006f7

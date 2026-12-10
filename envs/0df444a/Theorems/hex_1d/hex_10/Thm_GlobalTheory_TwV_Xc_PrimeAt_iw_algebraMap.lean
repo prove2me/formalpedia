@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_10.Thm_GlobalTheory_TwV_Xc_PrimeAt_iw_algebraMap
 -- name    : GlobalTheory.TwV.Xc.PrimeAt.iw_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:49:51.401743+00:00
 -- url     : https://prove2.me/theorems/1d10b415-a50f-592a-9509-44fa50e39a36

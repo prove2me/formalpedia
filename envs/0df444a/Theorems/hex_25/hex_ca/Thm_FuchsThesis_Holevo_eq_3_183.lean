@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ca.Thm_FuchsThesis_Holevo_eq_3_183
 -- name    : FuchsThesis.Holevo.eq_3_183
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-30T15:57:50.684924+00:00
 -- url     : https://prove2.me/theorems/25cad0b2-a709-4afd-9bc8-595002f8fdcc

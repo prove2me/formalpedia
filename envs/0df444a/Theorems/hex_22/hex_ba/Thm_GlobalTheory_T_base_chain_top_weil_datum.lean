@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ba.Thm_GlobalTheory_T_base_chain_top_weil_datum
 -- name    : GlobalTheory.T.base_chain_top_weil_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:44:10.191228+00:00
 -- url     : https://prove2.me/theorems/22ba5c94-7ca4-54bb-89f2-84c6cb3f978a

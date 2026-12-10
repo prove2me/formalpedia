@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_db.Thm_GlobalTheory_RowChain_all_splitFam
 -- name    : GlobalTheory.RowChain.all_splitFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:49:20.566833+00:00
 -- url     : https://prove2.me/theorems/81db91f6-9334-5559-90cb-e471bb4e2ec1

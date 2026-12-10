@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_9d.Thm_GlobalTheory_Mem_Col2_TC_Chart0_red0
 -- name    : GlobalTheory.Mem.Col2.TC.Chart0.red0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:47:46.883128+00:00
 -- url     : https://prove2.me/theorems/209d0f75-4633-5021-b07c-f4664fcd802f

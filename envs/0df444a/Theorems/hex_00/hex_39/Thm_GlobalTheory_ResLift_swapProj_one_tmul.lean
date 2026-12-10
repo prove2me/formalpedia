@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_39.Thm_GlobalTheory_ResLift_swapProj_one_tmul
 -- name    : GlobalTheory.ResLift.swapProj_one_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:43:04.997595+00:00
 -- url     : https://prove2.me/theorems/00390dcd-de8f-59b4-a74b-6c81f842e85f

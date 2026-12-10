@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_54.Thm_GlobalTheory_CompHS_exists_extZero
 -- name    : GlobalTheory.CompHS.exists_extZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:49:47.786478+00:00
 -- url     : https://prove2.me/theorems/7a544795-5c3a-5c96-b758-086a20bdf027

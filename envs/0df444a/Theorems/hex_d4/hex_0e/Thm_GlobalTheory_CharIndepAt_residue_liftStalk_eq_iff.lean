@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_0e.Thm_GlobalTheory_CharIndepAt_residue_liftStalk_eq_iff
 -- name    : GlobalTheory.CharIndepAt.residue_liftStalk_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:58:48.156772+00:00
 -- url     : https://prove2.me/theorems/d40e6c99-07dc-5005-88f5-a1f9e1fb9011

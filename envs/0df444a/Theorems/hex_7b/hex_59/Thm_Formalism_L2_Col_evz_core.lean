@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_59.Thm_Formalism_L2_Col_evz_core
 -- name    : Formalism.L2.Col.evz_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:12:00.205862+00:00
 -- url     : https://prove2.me/theorems/7b596219-44da-58c6-a65a-a1df41aa783c

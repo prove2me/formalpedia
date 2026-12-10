@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_42.Thm_GlobalTheory_LogKSDiv_germ_appLE_apply
 -- name    : GlobalTheory.LogKSDiv.germ_appLE_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:36:39.500689+00:00
 -- url     : https://prove2.me/theorems/bd428af6-0189-511d-8003-c77cf2fe3bd4

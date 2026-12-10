@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_20.Thm_GlobalTheory_SplitDualElt_finPart_eq_zero_of_toEAf
 -- name    : GlobalTheory.SplitDualElt.finPart_eq_zero_of_toEAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:50:45.177244+00:00
 -- url     : https://prove2.me/theorems/ce20655a-32aa-5883-88f5-2967ede841ce

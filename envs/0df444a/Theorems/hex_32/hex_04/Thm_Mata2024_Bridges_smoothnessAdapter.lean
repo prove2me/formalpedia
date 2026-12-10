@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_04.Thm_Mata2024_Bridges_smoothnessAdapter
 -- name    : Mata2024.Bridges.smoothnessAdapter
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:51:10.529757+00:00
 -- url     : https://prove2.me/theorems/3204aa83-f3c6-5776-b137-8eb28b50bce6

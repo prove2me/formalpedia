@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_91.Thm_GlobalTheory_ShFam_nonempty_toroidal_boundary_data
 -- name    : GlobalTheory.ShFam.nonempty_toroidal_boundary_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:06:34.327235+00:00
 -- url     : https://prove2.me/theorems/3b9117b5-48c9-5d61-9f16-b1a68af7739c

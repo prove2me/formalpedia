@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b4.Thm_GlobalTheory_T_weil_top_grid_stage_exists
 -- name    : GlobalTheory.T.weil_top_grid_stage_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:11:32.143685+00:00
 -- url     : https://prove2.me/theorems/43b456ab-d838-5751-b45e-461f782b99c0

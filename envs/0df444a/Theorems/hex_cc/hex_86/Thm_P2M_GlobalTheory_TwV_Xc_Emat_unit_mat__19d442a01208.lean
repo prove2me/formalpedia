@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_86.Thm_P2M_GlobalTheory_TwV_Xc_Emat_unit_mat__19d442a01208
 -- name    : P2M_GlobalTheory_TwV_Xc_Emat_unit_mat__19d442a01208
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:44:24.855475+00:00
 -- url     : https://prove2.me/theorems/cc8603d7-b0d9-5ed4-853c-6d65dd57330d

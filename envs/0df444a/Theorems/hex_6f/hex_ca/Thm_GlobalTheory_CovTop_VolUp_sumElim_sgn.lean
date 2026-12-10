@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ca.Thm_GlobalTheory_CovTop_VolUp_sumElim_sgn
 -- name    : GlobalTheory.CovTop.VolUp.sumElim_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:05:41.762905+00:00
 -- url     : https://prove2.me/theorems/6fca7670-e33f-50aa-b62f-4fb77522922a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_72.Thm_GlobalTheory_SplitDec_intM_of_finHom
 -- name    : GlobalTheory.SplitDec.intM_of_finHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:58:27.314947+00:00
 -- url     : https://prove2.me/theorems/fa729f4d-0023-5c1d-b73c-07419aa10233

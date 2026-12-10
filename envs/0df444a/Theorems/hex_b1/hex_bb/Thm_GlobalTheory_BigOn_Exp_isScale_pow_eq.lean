@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_bb.Thm_GlobalTheory_BigOn_Exp_isScale_pow_eq
 -- name    : GlobalTheory.BigOn.Exp.isScale_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:36:08.519619+00:00
 -- url     : https://prove2.me/theorems/b1bbf410-1444-5c51-a1cd-5c328d5467e2

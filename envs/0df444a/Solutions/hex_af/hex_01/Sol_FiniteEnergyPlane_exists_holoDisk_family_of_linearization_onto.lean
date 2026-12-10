@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_holoDisk_family_of_linearization_onto
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-06T17:12:36.682483+00:00
 -- url     : https://prove2.me/submissions/82216319-5709-4a11-a35f-7b58b301ad35
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Theorems.hex_47.hex_64.Thm_FiniteEnergyPlane_exists_contDiffOn_holoDisk_family_of_linearization_onto

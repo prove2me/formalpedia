@@ -6555,9 +6555,9 @@
 {"parent": "GlobalTheory.MtRead.half_eq_qpOf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ResidueCharacterArtinTameGaloisEqTameValueStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MtRead.half_eq_qpOf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsStandardFrameKeepsMatricesStatement", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch10.Bridges.constant_driver_refutes_exercise_10_2_ii", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.hodgeTate_inclusion_raynaudExtension_algebraicPoint", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLatBasisHtLatIffSpanEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hodgeTate_inclusion_raynaudExtension_algebraicPoint", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HodgeTateInclusionRaynaudExtensionAlgebraicPoint", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hodgeTate_inclusion_raynaudExtension_algebraicPoint", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HodgeTateInclusionRaynaudExtensionAlgebraicPointStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hodgeTate_inclusion_raynaudExtension_algebraicPoint", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLatBasisHtLatIffSpanEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hodgeTate_inclusion_raynaudExtension_algebraicPoint", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HodgeTateInclusionRaynaudExtensionAlgebraicPoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hodgeTate_inclusion_raynaudExtension_algebraicPoint", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HodgeTateInclusionRaynaudExtensionAlgebraicPointStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RedCov.Bridge.cvec_ne_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RatVInjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RedCov.Bridge.cvec_ne_zero", "child": "GroundTheory_AutomorphicForms_AnisotropicUnitaryCompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RedCov.Bridge.cvec_ne_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CvecSurjective", "via": ["solution", "statement"]}

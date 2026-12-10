@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_24.Thm_GlobalTheory_T_exists_symLift_torsionPoint_classical_action
 -- name    : GlobalTheory.T.exists_symLift_torsionPoint_classical_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:25:48.827555+00:00
 -- url     : https://prove2.me/theorems/12247efd-3314-59bc-b710-ca3ceb97e980

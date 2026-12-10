@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_9a.Thm_P2M_GlobalTheory_SqStepK_PiLocalization__stage_first_a8b14b66d988
 -- name    : P2M_GlobalTheory_SqStepK_PiLocalization__stage_first_a8b14b66d988
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:23:21.721142+00:00
 -- url     : https://prove2.me/theorems/589aed32-8860-551d-8e7a-842b7874af5b

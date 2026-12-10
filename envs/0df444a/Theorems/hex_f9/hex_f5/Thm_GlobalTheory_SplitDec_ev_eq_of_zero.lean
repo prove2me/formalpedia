@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f5.Thm_GlobalTheory_SplitDec_ev_eq_of_zero
 -- name    : GlobalTheory.SplitDec.ev_eq_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:57:01.531647+00:00
 -- url     : https://prove2.me/theorems/f9f50704-ee26-5b17-800c-51dfee3d5b5d

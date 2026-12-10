@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_6d.Thm_GlobalTheory_Mem_Top_Bl_Model3_fTypeG_ne
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.fTypeG_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:04:04.676634+00:00
 -- url     : https://prove2.me/theorems/2c6d0769-721b-55e1-bdd1-30f399888c40

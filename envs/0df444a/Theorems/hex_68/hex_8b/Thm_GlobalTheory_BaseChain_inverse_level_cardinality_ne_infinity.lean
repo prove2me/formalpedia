@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_8b.Thm_GlobalTheory_BaseChain_inverse_level_cardinality_ne_infinity
 -- name    : GlobalTheory.BaseChain.inverse_level_cardinality_ne_infinity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:25:06.20263+00:00
 -- url     : https://prove2.me/theorems/688b079c-e376-5209-87d4-b75eb32c5fcf

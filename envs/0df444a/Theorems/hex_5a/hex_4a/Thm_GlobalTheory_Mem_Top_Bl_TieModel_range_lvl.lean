@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_4a.Thm_GlobalTheory_Mem_Top_Bl_TieModel_range_lvl
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.range_lvl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:22:22.863725+00:00
 -- url     : https://prove2.me/theorems/5a4a6f53-8a61-557b-8049-fbca8f78ad56

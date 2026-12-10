@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_71.Thm_GlobalTheory_TieIdem_tied_good_idem
 -- name    : GlobalTheory.TieIdem.tied_good_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:08:36.484674+00:00
 -- url     : https://prove2.me/theorems/69710fd6-0a94-5d48-9fd6-5d8168fd8ea8

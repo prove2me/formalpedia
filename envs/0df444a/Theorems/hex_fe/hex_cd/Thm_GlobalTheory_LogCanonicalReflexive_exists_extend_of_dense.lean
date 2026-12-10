@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_cd.Thm_GlobalTheory_LogCanonicalReflexive_exists_extend_of_dense
 -- name    : GlobalTheory.LogCanonicalReflexive.exists_extend_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:57:28.003495+00:00
 -- url     : https://prove2.me/theorems/fecd718a-dec9-51d8-834e-ca343431cea9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_2e.Thm_GlobalTheory_PinchLift_glues_whiskerLeft
 -- name    : GlobalTheory.PinchLift.glues_whiskerLeft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:23:06.228021+00:00
 -- url     : https://prove2.me/theorems/6b2e76b6-7f1e-5056-aa29-154fc5341367

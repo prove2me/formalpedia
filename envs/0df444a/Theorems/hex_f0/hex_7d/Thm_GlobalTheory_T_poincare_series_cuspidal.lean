@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_7d.Thm_GlobalTheory_T_poincare_series_cuspidal
 -- name    : GlobalTheory.T.poincare_series_cuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:21:44.342334+00:00
 -- url     : https://prove2.me/theorems/f07db9c7-bf40-5657-854e-c17e060acd4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_3e.Thm_GlobalTheory_ResidueEisenstein_ModConj_modulus_conj_flow
 -- name    : GlobalTheory.ResidueEisenstein.ModConj.modulus_conj_flow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:12:03.448577+00:00
 -- url     : https://prove2.me/theorems/853e942e-63bd-59ee-ad11-c89cdb3c20e9

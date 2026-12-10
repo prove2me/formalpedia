@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_af.Thm_GlobalTheory_TwV_Xc_PrimeAt_toW_spec
 -- name    : GlobalTheory.TwV.Xc.PrimeAt.toW_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:54:37.738621+00:00
 -- url     : https://prove2.me/theorems/15af7ed8-6909-5ba5-9ba6-216b041b74f2

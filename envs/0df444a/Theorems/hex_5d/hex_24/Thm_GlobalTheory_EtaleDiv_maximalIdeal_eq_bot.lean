@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_24.Thm_GlobalTheory_EtaleDiv_maximalIdeal_eq_bot
 -- name    : GlobalTheory.EtaleDiv.maximalIdeal_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:24:34.504306+00:00
 -- url     : https://prove2.me/theorems/5d24c252-abf3-51a3-9aa2-bc546c0721ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e0.Thm_GlobalTheory_Mem_Col2_LowerTie_pi_mul_star
 -- name    : GlobalTheory.Mem.Col2.LowerTie.pi_mul_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:39:16.518374+00:00
 -- url     : https://prove2.me/theorems/75e0d456-dcc5-5650-86b1-a92885f84909

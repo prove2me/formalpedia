@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_73.Thm_GlobalTheory_IntSpanCmp_map_smul_map
 -- name    : GlobalTheory.IntSpanCmp.map_smul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:27:33.943346+00:00
 -- url     : https://prove2.me/theorems/0d73a7da-dd7d-5480-b740-6fe2152996e1

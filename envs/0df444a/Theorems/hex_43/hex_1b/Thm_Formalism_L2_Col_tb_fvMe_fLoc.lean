@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1b.Thm_Formalism_L2_Col_tb_fvMe_fLoc
 -- name    : Formalism.L2.Col.tb_fvMe_fLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:12:47.523481+00:00
 -- url     : https://prove2.me/theorems/431b2a6f-fca7-5d8d-b79d-81bb5ccb930b

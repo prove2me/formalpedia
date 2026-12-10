@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_83.Thm_P2M_GlobalTheory_CompanionTheory_StdChart_fin_iff__c70bd34f477b
 -- name    : P2M_GlobalTheory_CompanionTheory_StdChart_fin_iff__c70bd34f477b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:02:01.085+00:00
 -- url     : https://prove2.me/theorems/8583f82c-741a-540c-a72d-17cf9efad20d

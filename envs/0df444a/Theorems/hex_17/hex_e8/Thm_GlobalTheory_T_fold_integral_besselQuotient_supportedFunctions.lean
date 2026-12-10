@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e8.Thm_GlobalTheory_T_fold_integral_besselQuotient_supportedFunctions
 -- name    : GlobalTheory.T.fold_integral_besselQuotient_supportedFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:19:58.503928+00:00
 -- url     : https://prove2.me/theorems/17e89e03-f250-5ea6-99d2-f03e7eaa2254

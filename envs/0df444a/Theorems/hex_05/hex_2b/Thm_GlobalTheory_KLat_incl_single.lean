@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_2b.Thm_GlobalTheory_KLat_incl_single
 -- name    : GlobalTheory.KLat.incl_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:23:13.997475+00:00
 -- url     : https://prove2.me/theorems/052b0655-e71b-57ae-b16a-88aee97feadc

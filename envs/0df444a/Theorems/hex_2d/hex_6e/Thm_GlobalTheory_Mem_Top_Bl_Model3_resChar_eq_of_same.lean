@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6e.Thm_GlobalTheory_Mem_Top_Bl_Model3_resChar_eq_of_same
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.resChar_eq_of_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:01:02.266323+00:00
 -- url     : https://prove2.me/theorems/2d6ea0e2-e2d4-5f41-92e1-fbe224049d1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_76.Thm_GlobalTheory_BigOn_Exp_TwConj_twLat_le
 -- name    : GlobalTheory.BigOn.Exp.TwConj.twLat_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:50:19.284487+00:00
 -- url     : https://prove2.me/theorems/5376cc2b-dbd3-5c48-94d8-66139f9b5e49

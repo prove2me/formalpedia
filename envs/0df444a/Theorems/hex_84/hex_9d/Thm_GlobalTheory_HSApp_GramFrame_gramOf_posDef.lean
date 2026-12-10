@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_9d.Thm_GlobalTheory_HSApp_GramFrame_gramOf_posDef
 -- name    : GlobalTheory.HSApp.GramFrame.gramOf_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:47:36.22196+00:00
 -- url     : https://prove2.me/theorems/849d857d-4a35-51f7-9069-15eff41bf949

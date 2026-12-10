@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_8d.Thm_GlobalTheory_T_frame_adapted_subspace_unitary_group
 -- name    : GlobalTheory.T.frame_adapted_subspace_unitary_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:08:21.448326+00:00
 -- url     : https://prove2.me/theorems/178da2ef-e230-5c69-b129-14bd4a598b19

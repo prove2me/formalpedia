@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_85.Thm_GlobalTheory_StdHomOrth_gen_mem
 -- name    : GlobalTheory.StdHomOrth.gen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:01:14.628754+00:00
 -- url     : https://prove2.me/theorems/e4850c41-f567-5d83-bd98-8ee94ab57e7d

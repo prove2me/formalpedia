@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_23.Thm_GlobalTheory_LastRed_ker_inv_left
 -- name    : GlobalTheory.LastRed.ker_inv_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:32:49.496269+00:00
 -- url     : https://prove2.me/theorems/ea234a33-ee7b-53a7-9265-63caafc9ec40

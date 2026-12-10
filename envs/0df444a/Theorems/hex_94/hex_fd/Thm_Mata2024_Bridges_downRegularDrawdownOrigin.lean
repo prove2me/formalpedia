@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_fd.Thm_Mata2024_Bridges_downRegularDrawdownOrigin
 -- name    : Mata2024.Bridges.downRegularDrawdownOrigin
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:16:00.514774+00:00
 -- url     : https://prove2.me/theorems/94fd6541-e857-5f70-83d1-8cc6f5dddeb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_fd.Thm_GlobalTheory_ShFam_OrbitUnip_exists_isOrbit_unipotent
 -- name    : GlobalTheory.ShFam.OrbitUnip.exists_isOrbit_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:12:58.252812+00:00
 -- url     : https://prove2.me/theorems/a1fd9e97-f778-5e53-ac7d-c72337b4005f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_67.Thm_GlobalTheory_FrameRelBC_relation_baseChange_field
 -- name    : GlobalTheory.FrameRelBC.relation_baseChange_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:13:03.606405+00:00
 -- url     : https://prove2.me/theorems/3367d6e0-9043-59cd-b981-a4f9d63a1e7b

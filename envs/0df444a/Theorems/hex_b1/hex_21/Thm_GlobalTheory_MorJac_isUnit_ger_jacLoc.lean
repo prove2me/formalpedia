@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_21.Thm_GlobalTheory_MorJac_isUnit_ger_jacLoc
 -- name    : GlobalTheory.MorJac.isUnit_ger_jacLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:13:33.893851+00:00
 -- url     : https://prove2.me/theorems/b1212447-3d92-5e21-bf69-ac636fb1d373

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b5.Thm_GlobalTheory_Core_Cls_JointsStd_idem_comp
 -- name    : GlobalTheory.Core.Cls.JointsStd.idem_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:22:41.424743+00:00
 -- url     : https://prove2.me/theorems/48b5c9b0-0a6e-514d-96bf-4a7bd3f294d0

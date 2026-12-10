@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_bc.Thm_GlobalTheory_MiTop_AtReal_df_eq
 -- name    : GlobalTheory.MiTop.AtReal.df_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:07:57.349858+00:00
 -- url     : https://prove2.me/theorems/3dbc6fc4-9fb9-5556-b654-4ad6d92d604e

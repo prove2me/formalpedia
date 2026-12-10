@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_38.Thm_GlobalTheory_Mem_Top_Bl_TieModel_rowForm_eq
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.rowForm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:54:43.291483+00:00
 -- url     : https://prove2.me/theorems/063876a5-0d94-5eaf-ad56-e38bc1f6491f

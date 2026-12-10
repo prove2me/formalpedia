@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_7d.Thm_GlobalTheory_PinchLift_near_matched
 -- name    : GlobalTheory.PinchLift.near_matched
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:22:12.033723+00:00
 -- url     : https://prove2.me/theorems/cc7db661-2245-5900-b5d9-19b2c592eb5c

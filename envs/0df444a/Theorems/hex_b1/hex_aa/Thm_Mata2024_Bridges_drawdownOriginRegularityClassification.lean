@@ -1,0 +1,26 @@
+-- Prove2me | Theorems.hex_b1.hex_aa.Thm_Mata2024_Bridges_drawdownOriginRegularityClassification
+-- name    : Mata2024.Bridges.drawdownOriginRegularityClassification
+-- status  : Open
+-- author  : @WillR
+-- created : 2026-12-10T17:35:30.981515+00:00
+-- url     : https://prove2.me/theorems/b1aa5e8c-4a1e-5522-a159-4865a2485ee1
+-- title:
+--   Drawdown Origin Regularity Classification
+-- statement:
+--   Drawdown Origin Regularity Classification. Exact supporting result for the arbitrary-policy dynamic programming principle.
+-- source:
+--   Mata López et al. (2024), support for regime-switching dividend strategies.
+
+import Definitions.hex_56.hex_ce.Def_Mata2024_RegimeSwitching_Model
+import Definitions.hex_6c.hex_32.Def_Noba2021_DoubleBarrier_Model
+import Mathlib
+open MeasureTheory ProbabilityTheory Set Filter Function Mata2024
+open scoped ENNReal NNReal Topology
+noncomputable section
+set_option autoImplicit false
+
+theorem Mata2024.Bridges.drawdownOriginRegularityClassification {Ω : Type} [mΩ : MeasurableSpace Ω] {P : Measure Ω}
+    [IsProbabilityMeasure P] {F : Filtration ℝ≥0 mΩ} (M : Model P F)
+    (hM : Base M)
+    (h : ¬ (BV M ∧ 0 ≤ adjustedDrift M ∧ M.ν (Iio (0:ℝ)) < ⊤)) :
+    ∀ᵐ ω ∂P, strictBelow (upper M 0 0) 0 ω = 0 := by sorry

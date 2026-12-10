@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_41.Thm_GlobalTheory_PtExt_isSymCoc_of_isAdd
 -- name    : GlobalTheory.PtExt.isSymCoc_of_isAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:08:18.562483+00:00
 -- url     : https://prove2.me/theorems/1941d711-8273-5691-8261-49d9ec11551b

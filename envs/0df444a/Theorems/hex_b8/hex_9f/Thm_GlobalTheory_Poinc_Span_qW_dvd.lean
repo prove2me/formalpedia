@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_9f.Thm_GlobalTheory_Poinc_Span_qW_dvd
 -- name    : GlobalTheory.Poinc.Span.qW_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:10:54.409042+00:00
 -- url     : https://prove2.me/theorems/b89fb4f5-c112-5e83-8a5b-9714c6e12414

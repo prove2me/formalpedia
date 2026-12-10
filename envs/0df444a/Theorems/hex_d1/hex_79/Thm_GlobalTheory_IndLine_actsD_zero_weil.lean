@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_79.Thm_GlobalTheory_IndLine_actsD_zero_weil
 -- name    : GlobalTheory.IndLine.actsD_zero_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:58:28.664064+00:00
 -- url     : https://prove2.me/theorems/d17907b1-8c98-534e-b7fa-2a2b298c0665

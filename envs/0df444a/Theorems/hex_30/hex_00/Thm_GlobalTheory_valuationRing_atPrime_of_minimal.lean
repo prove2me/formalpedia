@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_00.Thm_GlobalTheory_valuationRing_atPrime_of_minimal
 -- name    : GlobalTheory.valuationRing_atPrime_of_minimal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:56:57.825143+00:00
 -- url     : https://prove2.me/theorems/3000e93d-d0f9-5c7c-b1c3-f0135c94e13d

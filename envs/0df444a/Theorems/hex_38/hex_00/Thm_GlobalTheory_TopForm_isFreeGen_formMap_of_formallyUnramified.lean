@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_00.Thm_GlobalTheory_TopForm_isFreeGen_formMap_of_formallyUnramified
 -- name    : GlobalTheory.TopForm.isFreeGen_formMap_of_formallyUnramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:47:47.304012+00:00
 -- url     : https://prove2.me/theorems/3800fecf-8f14-5acf-8750-185d262daca2

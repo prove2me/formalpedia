@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_2d.Thm_GlobalTheory_T_schwartz_functional_archimedean_factor_alt
 -- name    : GlobalTheory.T.schwartz_functional_archimedean_factor_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:28:46.264642+00:00
 -- url     : https://prove2.me/theorems/2e2dc6cb-e7de-593c-ac56-31cae920596b

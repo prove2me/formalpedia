@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_bd.Thm_GlobalTheory_PDForm_D_mem_closure
 -- name    : GlobalTheory.PDForm.D_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:46:26.566487+00:00
 -- url     : https://prove2.me/theorems/9abda110-3fd9-5a8a-90f6-c706a54a398e

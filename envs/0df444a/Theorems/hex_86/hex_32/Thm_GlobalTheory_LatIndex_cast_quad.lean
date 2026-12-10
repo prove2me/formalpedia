@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_32.Thm_GlobalTheory_LatIndex_cast_quad
 -- name    : GlobalTheory.LatIndex.cast_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:42:48.681709+00:00
 -- url     : https://prove2.me/theorems/86327912-947c-5bc4-b5ca-85add1e076dc

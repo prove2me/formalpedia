@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a2.Thm_GlobalTheory_DStepCell_LeftOne_vac_empty
 -- name    : GlobalTheory.DStepCell.LeftOne.vac_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:27:08.272465+00:00
 -- url     : https://prove2.me/theorems/a1a2aa8f-386a-58b4-bb7c-16e3e8e514cb

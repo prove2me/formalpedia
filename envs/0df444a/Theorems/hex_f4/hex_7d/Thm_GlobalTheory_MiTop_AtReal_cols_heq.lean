@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_7d.Thm_GlobalTheory_MiTop_AtReal_cols_heq
 -- name    : GlobalTheory.MiTop.AtReal.cols_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:04:21.311777+00:00
 -- url     : https://prove2.me/theorems/f47d8ebe-859c-5ba9-a9e9-fdb14a744992

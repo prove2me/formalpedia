@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ea.Thm_GlobalTheory_LeviCT_exists_finset_eq_zero
 -- name    : GlobalTheory.LeviCT.exists_finset_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:23:53.690072+00:00
 -- url     : https://prove2.me/theorems/d0eaf8db-d4e4-554b-b3d6-a8840acb6607

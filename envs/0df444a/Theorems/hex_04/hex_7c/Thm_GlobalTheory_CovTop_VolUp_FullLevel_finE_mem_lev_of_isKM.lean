@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_7c.Thm_GlobalTheory_CovTop_VolUp_FullLevel_finE_mem_lev_of_isKM
 -- name    : GlobalTheory.CovTop.VolUp.FullLevel.finE_mem_lev_of_isKM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:00:33.605903+00:00
 -- url     : https://prove2.me/theorems/047c4c7b-da06-506b-b581-aad3f2674f19

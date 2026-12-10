@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_1d.Thm_GlobalTheory_LocMod_PinEx_continuous_idl
 -- name    : GlobalTheory.LocMod.PinEx.continuous_idl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:03:42.444912+00:00
 -- url     : https://prove2.me/theorems/f11dd3f3-6f87-5d89-a3ce-fd056769ff34

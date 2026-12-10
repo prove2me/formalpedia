@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_dd.Thm_GlobalTheory_Obs_PairExt_pairRes_ext_bijective
 -- name    : GlobalTheory.Obs.PairExt.pairRes_ext_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:21:36.038971+00:00
 -- url     : https://prove2.me/theorems/afdd26d4-2384-593b-8f01-05302c00cdd9

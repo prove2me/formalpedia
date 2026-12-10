@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3e.Thm_Mata2024_barrier_cash_derivatives
 -- name    : Mata2024.barrier_cash_derivatives
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:18:09.206381+00:00
 -- url     : https://prove2.me/theorems/653e4a28-842c-58ca-bad8-8fccc2716b00

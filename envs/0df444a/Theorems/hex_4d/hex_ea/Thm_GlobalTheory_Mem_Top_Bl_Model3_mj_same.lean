@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ea.Thm_GlobalTheory_Mem_Top_Bl_Model3_mj_same
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.mj_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:03:22.024399+00:00
 -- url     : https://prove2.me/theorems/4dea6ec8-13ea-5fd8-aab1-4f6d27b3ddc9

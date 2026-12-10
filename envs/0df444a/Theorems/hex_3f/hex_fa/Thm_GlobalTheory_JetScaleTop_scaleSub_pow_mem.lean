@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_fa.Thm_GlobalTheory_JetScaleTop_scaleSub_pow_mem
 -- name    : GlobalTheory.JetScaleTop.scaleSub_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:54:37.872901+00:00
 -- url     : https://prove2.me/theorems/3ffae93c-b523-5258-9320-e8488aa3e4bb

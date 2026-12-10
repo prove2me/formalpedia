@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_38.Thm_GlobalTheory_EtaleDiv_log_ordFrac_map
 -- name    : GlobalTheory.EtaleDiv.log_ordFrac_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:22:45.565062+00:00
 -- url     : https://prove2.me/theorems/05383706-525e-5e61-bf44-abbb05f2ab84

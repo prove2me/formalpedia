@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for UnaryQuadraticKKT.Hardness.unary_cls_reduction_eventually
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-11-27T04:10:05.616636+00:00
 -- url     : https://prove2.me/submissions/225b11d7-e21d-49bd-b43e-edb0f1fae12a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_1a.hex_f6.Def_UnaryQuadraticKKT_Hardness_Output

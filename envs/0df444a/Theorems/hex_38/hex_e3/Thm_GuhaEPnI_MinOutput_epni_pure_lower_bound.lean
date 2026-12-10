@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e3.Thm_GuhaEPnI_MinOutput_epni_pure_lower_bound
 -- name    : GuhaEPnI.MinOutput.epni_pure_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:27:56.550014+00:00
 -- url     : https://prove2.me/theorems/38e38df2-5e25-4f53-b17f-bcd48c6cda40

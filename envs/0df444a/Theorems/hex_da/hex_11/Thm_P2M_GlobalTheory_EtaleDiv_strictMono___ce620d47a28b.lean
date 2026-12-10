@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_11.Thm_P2M_GlobalTheory_EtaleDiv_strictMono___ce620d47a28b
 -- name    : P2M_GlobalTheory_EtaleDiv_strictMono___ce620d47a28b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:54:07.839988+00:00
 -- url     : https://prove2.me/theorems/da116267-2c72-5128-ac7a-ae2840ea27df

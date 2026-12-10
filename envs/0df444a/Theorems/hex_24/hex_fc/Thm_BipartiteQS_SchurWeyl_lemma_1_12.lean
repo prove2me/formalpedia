@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_fc.Thm_BipartiteQS_SchurWeyl_lemma_1_12
 -- name    : BipartiteQS.SchurWeyl.lemma_1_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:03:50.799765+00:00
 -- url     : https://prove2.me/theorems/24fceb5f-c91d-50e1-b1e1-64ef1754bce7

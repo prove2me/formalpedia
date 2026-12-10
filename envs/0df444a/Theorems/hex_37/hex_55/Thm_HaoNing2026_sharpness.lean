@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_55.Thm_HaoNing2026_sharpness
 -- name    : HaoNing2026.sharpness
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-06T07:39:16.84101+00:00
 -- url     : https://prove2.me/theorems/3755f61b-07db-5dcf-b117-44f898f99bd3

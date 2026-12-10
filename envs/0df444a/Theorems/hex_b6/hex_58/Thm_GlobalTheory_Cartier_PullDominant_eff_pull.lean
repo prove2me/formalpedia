@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_58.Thm_GlobalTheory_Cartier_PullDominant_eff_pull
 -- name    : GlobalTheory.Cartier.PullDominant.eff_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:43:57.928618+00:00
 -- url     : https://prove2.me/theorems/b65878a6-bdd5-55fb-983f-f5d1aac57a21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_60.Thm_GlobalTheory_StdHomOrth_star_int
 -- name    : GlobalTheory.StdHomOrth.star_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:59:31.286784+00:00
 -- url     : https://prove2.me/theorems/0c609ec5-16f9-5a1a-9af4-64c9b4d875ea

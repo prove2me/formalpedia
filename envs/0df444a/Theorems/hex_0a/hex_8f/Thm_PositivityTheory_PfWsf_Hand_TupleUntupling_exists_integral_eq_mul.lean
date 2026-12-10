@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_8f.Thm_PositivityTheory_PfWsf_Hand_TupleUntupling_exists_integral_eq_mul
 -- name    : PositivityTheory.PfWsf.Hand.TupleUntupling.exists_integral_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:01:55.753675+00:00
 -- url     : https://prove2.me/theorems/0a8ff0b5-e131-5e89-89a3-3b670263c842

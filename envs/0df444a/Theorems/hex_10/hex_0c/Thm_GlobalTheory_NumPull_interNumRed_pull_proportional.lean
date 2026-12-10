@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_0c.Thm_GlobalTheory_NumPull_interNumRed_pull_proportional
 -- name    : GlobalTheory.NumPull.interNumRed_pull_proportional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:01:52.795221+00:00
 -- url     : https://prove2.me/theorems/100c85ec-1d5f-5ed6-9f76-f2d124038515

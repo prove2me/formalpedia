@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4b.Thm_GlobalTheory_RealPtsFock_real_points_fock
 -- name    : GlobalTheory.RealPtsFock.real_points_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:21:41.511733+00:00
 -- url     : https://prove2.me/theorems/c24b0123-b452-572f-9425-666853dad850

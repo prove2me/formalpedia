@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_93.Thm_GlobalTheory_StdHomOrth_exists_den
 -- name    : GlobalTheory.StdHomOrth.exists_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:02:09.929809+00:00
 -- url     : https://prove2.me/theorems/4793d5fe-c44a-5d27-ba5e-a63eda5aa8c7

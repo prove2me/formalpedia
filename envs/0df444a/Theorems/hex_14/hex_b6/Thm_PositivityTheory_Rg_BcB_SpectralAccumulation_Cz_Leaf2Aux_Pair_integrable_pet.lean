@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b6.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_Pair_integrable_pet
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Pair.integrable_pet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:37:06.481807+00:00
 -- url     : https://prove2.me/theorems/14b6e680-9c03-5fce-8720-3d165c3344ff

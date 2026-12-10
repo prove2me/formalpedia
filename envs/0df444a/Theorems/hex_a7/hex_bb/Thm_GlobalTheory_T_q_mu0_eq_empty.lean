@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_bb.Thm_GlobalTheory_T_q_mu0_eq_empty
 -- name    : GlobalTheory.T.q_mu0_eq_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:56:50.815667+00:00
 -- url     : https://prove2.me/theorems/a7bbce52-dfba-5a39-9036-c82d52fb52d5

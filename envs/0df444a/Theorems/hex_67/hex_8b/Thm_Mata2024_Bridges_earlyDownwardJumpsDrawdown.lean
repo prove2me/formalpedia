@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_8b.Thm_Mata2024_Bridges_earlyDownwardJumpsDrawdown
 -- name    : Mata2024.Bridges.earlyDownwardJumpsDrawdown
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:51:54.809734+00:00
 -- url     : https://prove2.me/theorems/678b9d53-3018-5945-9fcf-dc1850d34888

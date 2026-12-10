@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_0d.Thm_GlobalTheory_SeamCong_qOf_seamP
 -- name    : GlobalTheory.SeamCong.qOf_seamP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:01:27.375335+00:00
 -- url     : https://prove2.me/theorems/140d1b44-501f-5493-9570-fa2248c3ce00

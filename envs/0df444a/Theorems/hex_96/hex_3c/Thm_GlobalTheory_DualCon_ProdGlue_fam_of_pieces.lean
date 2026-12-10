@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_3c.Thm_GlobalTheory_DualCon_ProdGlue_fam_of_pieces
 -- name    : GlobalTheory.DualCon.ProdGlue.fam_of_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:15:22.730027+00:00
 -- url     : https://prove2.me/theorems/963ca166-c8c4-524f-9310-ca651f7bfaa0

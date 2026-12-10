@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f1.Thm_GlobalTheory_SplitLocPlace_tensCastR_one_tmul
 -- name    : GlobalTheory.SplitLocPlace.tensCastR_one_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:10:17.003466+00:00
 -- url     : https://prove2.me/theorems/ddf1a498-3b7b-5c27-b70f-82aa37069ea9

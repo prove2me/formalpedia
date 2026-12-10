@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f3.Thm_P2M_GlobalTheory_CechDR_FrobKill_eta___0d780144d8b1
 -- name    : P2M_GlobalTheory_CechDR_FrobKill_eta___0d780144d8b1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:59:48.3486+00:00
 -- url     : https://prove2.me/theorems/36f35b47-a91a-5c79-a399-793b15ec0fe0

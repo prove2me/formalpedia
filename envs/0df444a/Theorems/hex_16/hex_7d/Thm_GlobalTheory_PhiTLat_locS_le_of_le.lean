@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7d.Thm_GlobalTheory_PhiTLat_locS_le_of_le
 -- name    : GlobalTheory.PhiTLat.locS_le_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:23:33.213711+00:00
 -- url     : https://prove2.me/theorems/167d15d9-86f1-5c63-8a01-10346bcb2032

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_47.Thm_GlobalTheory_SlopeDesc_pointOver_ext
 -- name    : GlobalTheory.SlopeDesc.pointOver_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:45:25.53736+00:00
 -- url     : https://prove2.me/theorems/7547ebdc-ece2-5590-afbf-0b3a7d02a851

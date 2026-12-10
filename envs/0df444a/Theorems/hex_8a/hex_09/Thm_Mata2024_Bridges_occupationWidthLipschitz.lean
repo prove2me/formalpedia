@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_09.Thm_Mata2024_Bridges_occupationWidthLipschitz
 -- name    : Mata2024.Bridges.occupationWidthLipschitz
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:15:39.228437+00:00
 -- url     : https://prove2.me/theorems/8a09315e-6b40-5399-a888-8ceb443f83e5

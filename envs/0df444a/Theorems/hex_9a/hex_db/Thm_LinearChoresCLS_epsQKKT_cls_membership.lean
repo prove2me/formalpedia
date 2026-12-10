@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_db.Thm_LinearChoresCLS_epsQKKT_cls_membership
 -- name    : LinearChoresCLS.epsQKKT_cls_membership
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:43:46.900798+00:00
 -- url     : https://prove2.me/theorems/9adb6a1a-1ede-4f21-9f9f-431210d89802

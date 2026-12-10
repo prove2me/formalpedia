@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7c.Thm_GlobalTheory_CovTop_VolUp_fdgram_eq
 -- name    : GlobalTheory.CovTop.VolUp.fdgram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:08:28.539391+00:00
 -- url     : https://prove2.me/theorems/1c7c3b8b-037f-55f7-b5e6-82a67dc3abfe

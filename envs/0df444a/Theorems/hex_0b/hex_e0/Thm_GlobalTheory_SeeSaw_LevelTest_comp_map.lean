@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e0.Thm_GlobalTheory_SeeSaw_LevelTest_comp_map
 -- name    : GlobalTheory.SeeSaw.LevelTest.comp_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:44:05.854453+00:00
 -- url     : https://prove2.me/theorems/0be0be11-09a6-55a9-b468-b5377a257071

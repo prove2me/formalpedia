@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ea.Thm_GlobalTheory_LocM_KF_valUnit_coef
 -- name    : GlobalTheory.LocM.KF.valUnit_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:05:14.133702+00:00
 -- url     : https://prove2.me/theorems/3beafe02-c670-5fe2-b256-e4f9912d433f

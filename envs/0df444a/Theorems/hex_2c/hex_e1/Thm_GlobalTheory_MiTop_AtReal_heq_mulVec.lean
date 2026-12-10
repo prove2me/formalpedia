@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e1.Thm_GlobalTheory_MiTop_AtReal_heq_mulVec
 -- name    : GlobalTheory.MiTop.AtReal.heq_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:59:54.911743+00:00
 -- url     : https://prove2.me/theorems/2ce1c9ea-a98c-56ee-9634-caa5d26ff3c9

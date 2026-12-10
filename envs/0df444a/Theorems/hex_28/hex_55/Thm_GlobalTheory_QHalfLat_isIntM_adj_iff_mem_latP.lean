@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_55.Thm_GlobalTheory_QHalfLat_isIntM_adj_iff_mem_latP
 -- name    : GlobalTheory.QHalfLat.isIntM_adj_iff_mem_latP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:38:18.829753+00:00
 -- url     : https://prove2.me/theorems/28556a7d-64b4-5118-a923-652eb20c5ec0

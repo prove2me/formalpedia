@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a4.Thm_GlobalTheory_KLat_inclE_mem_IA
 -- name    : GlobalTheory.KLat.inclE_mem_IA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:22:35.36877+00:00
 -- url     : https://prove2.me/theorems/90a456d6-d267-5ccd-ba9b-e0e11a5ad736

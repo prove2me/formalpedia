@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_34.Thm_GlobalTheory_DualWeylDeg_totalDegree_le_of_mem_dualWeyl
 -- name    : GlobalTheory.DualWeylDeg.totalDegree_le_of_mem_dualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:52:08.292479+00:00
 -- url     : https://prove2.me/theorems/2934af09-13d2-5491-bef8-37d0edde82f9

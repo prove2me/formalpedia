@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b4.Thm_GlobalTheory_AdForm_HeisRead_omO_eq_im
 -- name    : GlobalTheory.AdForm.HeisRead.omO_eq_im
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:45:22.960692+00:00
 -- url     : https://prove2.me/theorems/b6b4fa1e-6013-55c9-bbd6-a59be9051822

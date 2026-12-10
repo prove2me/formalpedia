@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_38.Thm_P2M_GlobalTheory_AdForm_TwDat_rho__eq_0ba371813466
 -- name    : P2M_GlobalTheory_AdForm_TwDat_rho__eq_0ba371813466
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:48:53.634024+00:00
 -- url     : https://prove2.me/theorems/cd3856eb-4b95-508b-b9ef-9e5c321c7dbb

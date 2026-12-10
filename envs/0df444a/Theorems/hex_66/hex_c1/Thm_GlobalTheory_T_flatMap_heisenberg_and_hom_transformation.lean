@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c1.Thm_GlobalTheory_T_flatMap_heisenberg_and_hom_transformation
 -- name    : GlobalTheory.T.flatMap_heisenberg_and_hom_transformation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:51:35.866976+00:00
 -- url     : https://prove2.me/theorems/66c1fb50-1f27-5d50-b585-30153a28a423

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c6.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_Pair_integrable_descend_supP
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Pair.integrable_descend_supP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:12:49.132217+00:00
 -- url     : https://prove2.me/theorems/04c68efd-9729-5b93-86f2-fb788e310bd0

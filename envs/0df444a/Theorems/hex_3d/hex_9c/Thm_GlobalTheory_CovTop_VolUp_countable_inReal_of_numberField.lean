@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_9c.Thm_GlobalTheory_CovTop_VolUp_countable_inReal_of_numberField
 -- name    : GlobalTheory.CovTop.VolUp.countable_inReal_of_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:57:31.397237+00:00
 -- url     : https://prove2.me/theorems/3d9cca52-fb96-583e-8649-6f53cc8e8bdd

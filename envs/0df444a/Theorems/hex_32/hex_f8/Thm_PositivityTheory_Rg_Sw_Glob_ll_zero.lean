@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f8.Thm_PositivityTheory_Rg_Sw_Glob_ll_zero
 -- name    : PositivityTheory.Rg.Sw.Glob.ll_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:54:00.606189+00:00
 -- url     : https://prove2.me/theorems/32f81ea0-8d69-5546-bcae-143af8c88c4f

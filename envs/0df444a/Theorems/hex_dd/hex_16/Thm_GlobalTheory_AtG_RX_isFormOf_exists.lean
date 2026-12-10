@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_16.Thm_GlobalTheory_AtG_RX_isFormOf_exists
 -- name    : GlobalTheory.AtG.RX.isFormOf_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:52:17.625979+00:00
 -- url     : https://prove2.me/theorems/dd164da0-5775-5aa8-8756-45be56c81bdd

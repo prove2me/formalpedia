@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_22.Thm_PositivityTheory_Rg_Sw_Glob_gIdil_of
 -- name    : PositivityTheory.Rg.Sw.Glob.gIdil_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:24:21.703607+00:00
 -- url     : https://prove2.me/theorems/9a2263fc-9a88-53f4-83be-75ea12c587c0

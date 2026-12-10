@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ce.Thm_PositivityTheory_Xgp_c_bm_exists_period_model_periods
 -- name    : PositivityTheory.Xgp.c_bm_exists_period.model_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:02:28.840161+00:00
 -- url     : https://prove2.me/theorems/6ccefe39-00bb-5602-9712-34c3873be65f

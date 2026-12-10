@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_57.Thm_GlobalTheory_PolExt_lbIso_pull_tens
 -- name    : GlobalTheory.PolExt.lbIso_pull_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:11:00.753228+00:00
 -- url     : https://prove2.me/theorems/c7576d02-4aec-531b-b1e0-f8a5b0f08dba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_db.Thm_GlobalTheory_T_exists_nontrivial_character_finite_comm_group
 -- name    : GlobalTheory.T.exists_nontrivial_character_finite_comm_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:28:44.758388+00:00
 -- url     : https://prove2.me/theorems/58db2cdf-2159-589d-bbab-a56b9ea84ff4

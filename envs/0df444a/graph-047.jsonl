@@ -12164,7 +12164,7 @@
 {"parent": "ShadowBootstrap.lemma_4_2", "child": "ShallowShadows_ShadowNorm_IsCliffordPrimitive", "via": ["statement"]}
 {"parent": "ShadowBootstrap.lemma_4_3", "child": "ShadowBootstrap_stagesExpect", "via": ["statement"]}
 {"parent": "ShadowBootstrap.lemma_4_3", "child": "ShallowShadows_ShadowNorm_IsCliffordPrimitive", "via": ["statement"]}
-{"parent": "ShadowBootstrap.lemma_4_4", "child": "ShadowBootstrap_stagesExpect", "via": ["statement"]}
+{"parent": "ShadowBootstrap.lemma_4_4", "child": "ShadowBootstrap_stagesExpect", "via": ["solution", "statement"]}
 {"parent": "ShadowBootstrap.lemma_5_11", "child": "ShadowBootstrap_recon", "via": ["statement"]}
 {"parent": "ShadowBootstrap.lemma_5_9", "child": "ShadowBootstrap_condEst", "via": ["statement"]}
 {"parent": "ShadowBootstrap.lemma_5_9", "child": "ShallowShadows_ShadowNorm_IsCliffordPrimitive", "via": ["statement"]}
@@ -17079,54 +17079,54 @@
 {"parent": "SimpleMechMRF_Benchmark", "child": "SimpleMechMRF_TypeDist", "via": ["statement"]}
 {"parent": "SimpleMechMRF_MRF", "child": "SimpleMechMRF_TypeDist", "via": ["statement"]}
 {"parent": "SimpleMechMRF_Mechanism", "child": "SimpleMechMRF_TypeDist", "via": ["statement"]}
-{"parent": "SimpleMenus.prop_1_homogenization", "child": "SimpleMenus_ambiguitySet", "via": ["statement"]}
-{"parent": "SimpleMenus.prop_1_homogenization", "child": "SimpleMenus_homogenizedValue", "via": ["statement"]}
-{"parent": "SimpleMenus.prop_1_homogenization", "child": "SimpleMenus_natureValue", "via": ["statement"]}
-{"parent": "SimpleMenus.prop_1_homogenization", "child": "SimpleMenus_pay", "via": ["statement"]}
-{"parent": "SimpleMenus.prop_1_homogenization", "child": "SimpleMenus_rev", "via": ["statement"]}
-{"parent": "SimpleMenus.prop_1_pointwise_duality", "child": "SimpleMenus_Assumption1", "via": ["statement"]}
-{"parent": "SimpleMenus.prop_1_pointwise_duality", "child": "SimpleMenus_ConstraintQualification", "via": ["statement"]}
-{"parent": "SimpleMenus.prop_1_pointwise_duality", "child": "SimpleMenus_IsPiece", "via": ["statement"]}
-{"parent": "SimpleMenus.prop_1_pointwise_duality", "child": "SimpleMenus_ambiguitySet", "via": ["statement"]}
-{"parent": "SimpleMenus.prop_1_pointwise_duality", "child": "SimpleMenus_homogenizedValue", "via": ["statement"]}
-{"parent": "SimpleMenus.prop_1_pointwise_duality", "child": "SimpleMenus_pay", "via": ["statement"]}
-{"parent": "SimpleMenus.prop_1_pointwise_duality", "child": "SimpleMenus_pointwiseDualValue", "via": ["statement"]}
-{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_Assumption1", "via": ["statement"]}
-{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_CR", "via": ["statement"]}
-{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_ConstraintQualification", "via": ["statement"]}
-{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_IsPiece", "via": ["statement"]}
-{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_ambiguitySet", "via": ["statement"]}
-{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_opt", "via": ["statement"]}
-{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_pay", "via": ["statement"]}
-{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_rev", "via": ["statement"]}
-{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_value3", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_BreakpointAssumption", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_ClosingSide", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_IsMergedGrid", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_IsPiece", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_Rsum", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_pay", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_phiLow", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_value3", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_valueEC8", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_BreakpointAssumption", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_CR", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_ClosingSide", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_ConstraintQualification", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_IsMergedGrid", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_IsPiece", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_Rsum", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_ambiguitySet", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_opt", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_pay", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_phiLow", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_rev", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_value4", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_lambda_reduction", "child": "SimpleMenus_IsMergedGrid", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_lambda_reduction", "child": "SimpleMenus_Rsum", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_lambda_reduction", "child": "SimpleMenus_phiLow", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_lambda_reduction", "child": "SimpleMenus_value4", "via": ["statement"]}
-{"parent": "SimpleMenus.theorem_1_lambda_reduction", "child": "SimpleMenus_valueEC8", "via": ["statement"]}
+{"parent": "SimpleMenus.prop_1_homogenization", "child": "SimpleMenus_ambiguitySet", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.prop_1_homogenization", "child": "SimpleMenus_homogenizedValue", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.prop_1_homogenization", "child": "SimpleMenus_natureValue", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.prop_1_homogenization", "child": "SimpleMenus_pay", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.prop_1_homogenization", "child": "SimpleMenus_rev", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.prop_1_pointwise_duality", "child": "SimpleMenus_Assumption1", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.prop_1_pointwise_duality", "child": "SimpleMenus_ConstraintQualification", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.prop_1_pointwise_duality", "child": "SimpleMenus_IsPiece", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.prop_1_pointwise_duality", "child": "SimpleMenus_ambiguitySet", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.prop_1_pointwise_duality", "child": "SimpleMenus_homogenizedValue", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.prop_1_pointwise_duality", "child": "SimpleMenus_pay", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.prop_1_pointwise_duality", "child": "SimpleMenus_pointwiseDualValue", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_Assumption1", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_CR", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_ConstraintQualification", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_IsPiece", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_ambiguitySet", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_opt", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_pay", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_rev", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.proposition_1", "child": "SimpleMenus_value3", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_BreakpointAssumption", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_ClosingSide", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_IsMergedGrid", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_IsPiece", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_Rsum", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_pay", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_phiLow", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_value3", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_constraint_reduction", "child": "SimpleMenus_valueEC8", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_BreakpointAssumption", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_CR", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_ClosingSide", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_ConstraintQualification", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_IsMergedGrid", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_IsPiece", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_Rsum", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_ambiguitySet", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_opt", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_pay", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_phiLow", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_rev", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_finite_lp", "child": "SimpleMenus_value4", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_lambda_reduction", "child": "SimpleMenus_IsMergedGrid", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_lambda_reduction", "child": "SimpleMenus_Rsum", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_lambda_reduction", "child": "SimpleMenus_phiLow", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_lambda_reduction", "child": "SimpleMenus_value4", "via": ["solution", "statement"]}
+{"parent": "SimpleMenus.theorem_1_lambda_reduction", "child": "SimpleMenus_valueEC8", "via": ["solution", "statement"]}
 {"parent": "SimpleMenus_Assumption1", "child": "SimpleMenus_IsPiece", "via": ["statement"]}
 {"parent": "SimpleMenus_BreakpointAssumption", "child": "SimpleMenus_IsPiece", "via": ["statement"]}
 {"parent": "SimpleMenus_CR", "child": "SimpleMenus_ambiguitySet", "via": ["statement"]}

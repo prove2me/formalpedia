@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_51.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_hasRes_mul
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.hasRes_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:53:50.127479+00:00
 -- url     : https://prove2.me/theorems/9e5174dd-96f7-53c6-aba7-9f8bf3b5561f

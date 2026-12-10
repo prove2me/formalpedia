@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b1.Thm_GlobalTheory_CompanionTheory_LbCocycle_exists_local_unit
 -- name    : GlobalTheory.CompanionTheory.LbCocycle.exists_local_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:45:11.547662+00:00
 -- url     : https://prove2.me/theorems/07b106ca-c53d-5175-80f5-a3957ef5d728

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a2.Thm_GlobalTheory_LogKSDiv_KSBasis_ksb_map_reindex
 -- name    : GlobalTheory.LogKSDiv.KSBasis.ksb_map_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:30:51.475746+00:00
 -- url     : https://prove2.me/theorems/f6a2a991-9e63-538f-b35c-ad1db3691292

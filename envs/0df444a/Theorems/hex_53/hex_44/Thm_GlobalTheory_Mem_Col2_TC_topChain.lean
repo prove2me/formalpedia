@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_44.Thm_GlobalTheory_Mem_Col2_TC_topChain
 -- name    : GlobalTheory.Mem.Col2.TC.topChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:23:17.260482+00:00
 -- url     : https://prove2.me/theorems/53445ffb-7cbb-5ee8-8d35-0c7c959e3b8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e4.Thm_GlobalTheory_Mem_Col2_Splice_isPtOf_splice
 -- name    : GlobalTheory.Mem.Col2.Splice.isPtOf_splice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:32:21.45076+00:00
 -- url     : https://prove2.me/theorems/c8e49b7a-f2c6-5a95-8836-4001348b89d6

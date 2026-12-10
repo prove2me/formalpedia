@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_30.Thm_GlobalTheory_RestrictDVR_isDiscreteValuationRing_comap
 -- name    : GlobalTheory.RestrictDVR.isDiscreteValuationRing_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:51:44.067848+00:00
 -- url     : https://prove2.me/theorems/d730bcf9-3161-5952-b910-bde936a0230c

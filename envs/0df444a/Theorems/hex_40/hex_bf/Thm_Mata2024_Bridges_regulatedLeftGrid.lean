@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_bf.Thm_Mata2024_Bridges_regulatedLeftGrid
 -- name    : Mata2024.Bridges.regulatedLeftGrid
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:50:17.717301+00:00
 -- url     : https://prove2.me/theorems/40bfbd66-fbe9-57a9-a70a-2829672af371

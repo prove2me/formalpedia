@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5f.Thm_GlobalTheory_Mem_R3_Dat_mem_auxiliaryPlaces_iff_three_parts
 -- name    : GlobalTheory.Mem.R3.Dat.mem_auxiliaryPlaces_iff_three_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:29:20.491281+00:00
 -- url     : https://prove2.me/theorems/955f84ac-a1e0-5e18-9a26-8bc1b60f82bb

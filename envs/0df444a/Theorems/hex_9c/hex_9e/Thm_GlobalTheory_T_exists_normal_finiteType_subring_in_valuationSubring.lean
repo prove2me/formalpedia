@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_9e.Thm_GlobalTheory_T_exists_normal_finiteType_subring_in_valuationSubring
 -- name    : GlobalTheory.T.exists_normal_finiteType_subring_in_valuationSubring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:50:12.024341+00:00
 -- url     : https://prove2.me/theorems/9c9e046b-e437-5caf-942c-2a7659c19216

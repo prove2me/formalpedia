@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7c.Thm_GlobalTheory_GenTrait_mem_of_dense_of_forall_specializes
 -- name    : GlobalTheory.GenTrait.mem_of_dense_of_forall_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:10:25.618689+00:00
 -- url     : https://prove2.me/theorems/4c7cdd62-c473-52f8-ae47-7d15b3cad2e5

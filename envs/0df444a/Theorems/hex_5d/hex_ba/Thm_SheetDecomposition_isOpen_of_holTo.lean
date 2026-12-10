@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ba.Thm_SheetDecomposition_isOpen_of_holTo
 -- name    : SheetDecomposition.isOpen_of_holTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:07:22.214458+00:00
 -- url     : https://prove2.me/theorems/5dbace85-9a51-56b8-886b-5d79e4487d63

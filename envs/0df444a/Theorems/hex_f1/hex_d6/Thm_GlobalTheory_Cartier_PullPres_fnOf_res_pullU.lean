@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d6.Thm_GlobalTheory_Cartier_PullPres_fnOf_res_pullU
 -- name    : GlobalTheory.Cartier.PullPres.fnOf_res_pullU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:45:01.332067+00:00
 -- url     : https://prove2.me/theorems/f1d6af7f-5db5-5760-96bd-8e6d70ad8a4e

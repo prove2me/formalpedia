@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6b.Thm_GlobalTheory_UnifTrait_charZero_residue_of_map
 -- name    : GlobalTheory.UnifTrait.charZero_residue_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:02:30.258567+00:00
 -- url     : https://prove2.me/theorems/d26be28c-1a51-5b58-937b-ace926bdc86a

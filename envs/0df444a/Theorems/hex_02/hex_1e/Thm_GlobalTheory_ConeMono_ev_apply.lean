@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_1e.Thm_GlobalTheory_ConeMono_ev_apply
 -- name    : GlobalTheory.ConeMono.ev_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:53:11.949801+00:00
 -- url     : https://prove2.me/theorems/021e9a66-f842-5f25-9510-7524bf71c6c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d0.Thm_GlobalTheory_AtG_RX_isFormOf_unique
 -- name    : GlobalTheory.AtG.RX.isFormOf_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:57:39.607568+00:00
 -- url     : https://prove2.me/theorems/5ad02bb2-00c8-529b-a643-6e2b7989acbd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_77.Thm_GlobalTheory_RefGlob_map_polyT
 -- name    : GlobalTheory.RefGlob.map_polyT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:13:22.87148+00:00
 -- url     : https://prove2.me/theorems/be77bf90-1f57-5c6a-828f-ed7532202a3a

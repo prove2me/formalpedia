@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0a.Thm_GlobalTheory_CompHS_Modif_exists_bijective_stalkMap_of_dvr
 -- name    : GlobalTheory.CompHS.Modif.exists_bijective_stalkMap_of_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:23:53.126961+00:00
 -- url     : https://prove2.me/theorems/0d0a5ffc-a02d-59a1-bc00-0614305fcc0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_2f.Thm_GlobalTheory_TwV_Xc_exists_common_nat
 -- name    : GlobalTheory.TwV.Xc.exists_common_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:50:17.413109+00:00
 -- url     : https://prove2.me/theorems/062f8427-c1e1-54bb-a221-6e3c1feb8324

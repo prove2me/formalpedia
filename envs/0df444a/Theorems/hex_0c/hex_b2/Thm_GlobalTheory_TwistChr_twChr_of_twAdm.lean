@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b2.Thm_GlobalTheory_TwistChr_twChr_of_twAdm
 -- name    : GlobalTheory.TwistChr.twChr_of_twAdm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:22:20.218253+00:00
 -- url     : https://prove2.me/theorems/0cb2f17c-88df-5f7b-bab6-4de565c9be74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_53.Thm_GlobalTheory_T_self_dual_lattice_frame_chain
 -- name    : GlobalTheory.T.self_dual_lattice_frame_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:57:22.396709+00:00
 -- url     : https://prove2.me/theorems/28530622-474e-5a20-a227-abfda3eaed04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_6b.Thm_GlobalTheory_CoverCc_exists_ccIs_cover
 -- name    : GlobalTheory.CoverCc.exists_ccIs_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:22:09.174323+00:00
 -- url     : https://prove2.me/theorems/7c6b90ea-04b8-5c3c-b1ef-983fcc906c67

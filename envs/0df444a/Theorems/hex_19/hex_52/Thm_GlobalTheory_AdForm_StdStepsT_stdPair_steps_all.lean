@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_52.Thm_GlobalTheory_AdForm_StdStepsT_stdPair_steps_all
 -- name    : GlobalTheory.AdForm.StdStepsT.stdPair_steps_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:21:14.433658+00:00
 -- url     : https://prove2.me/theorems/1952dbcc-7c24-5435-8825-c1fe423fc835

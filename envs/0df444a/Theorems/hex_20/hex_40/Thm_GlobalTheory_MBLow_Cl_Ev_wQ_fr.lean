@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_40.Thm_GlobalTheory_MBLow_Cl_Ev_wQ_fr
 -- name    : GlobalTheory.MBLow.Cl.Ev.wQ_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:07:04.81428+00:00
 -- url     : https://prove2.me/theorems/2040b8f7-1cae-5c64-a645-9e0486e08a86

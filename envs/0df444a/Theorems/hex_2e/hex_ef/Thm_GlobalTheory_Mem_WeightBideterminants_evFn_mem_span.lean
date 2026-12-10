@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ef.Thm_GlobalTheory_Mem_WeightBideterminants_evFn_mem_span
 -- name    : GlobalTheory.Mem.WeightBideterminants.evFn_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:47:43.700384+00:00
 -- url     : https://prove2.me/theorems/2eef099a-cf5a-5a83-9eaf-90908c661d77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d9.Thm_GlobalTheory_StdHomOrth_char_int
 -- name    : GlobalTheory.StdHomOrth.char_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:06:46.2067+00:00
 -- url     : https://prove2.me/theorems/83d970be-82cd-5182-85ee-3df4ee2a5afb

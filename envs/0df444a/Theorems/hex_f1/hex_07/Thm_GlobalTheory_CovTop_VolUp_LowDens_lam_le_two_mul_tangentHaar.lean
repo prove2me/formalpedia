@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_07.Thm_GlobalTheory_CovTop_VolUp_LowDens_lam_le_two_mul_tangentHaar
 -- name    : GlobalTheory.CovTop.VolUp.LowDens.lam_le_two_mul_tangentHaar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:05:29.796253+00:00
 -- url     : https://prove2.me/theorems/f1079853-6c13-540b-bf1d-2e02cc34ef5f

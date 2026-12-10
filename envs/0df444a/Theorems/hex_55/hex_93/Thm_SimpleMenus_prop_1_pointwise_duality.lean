@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_93.Thm_SimpleMenus_prop_1_pointwise_duality
 -- name    : SimpleMenus.prop_1_pointwise_duality
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T13:38:07.009194+00:00
 -- url     : https://prove2.me/theorems/55934005-167f-40f5-a9e5-ca7254b7a631

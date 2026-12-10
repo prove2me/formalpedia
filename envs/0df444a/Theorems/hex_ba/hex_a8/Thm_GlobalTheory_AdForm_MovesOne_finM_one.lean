@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a8.Thm_GlobalTheory_AdForm_MovesOne_finM_one
 -- name    : GlobalTheory.AdForm.MovesOne.finM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:00:03.674685+00:00
 -- url     : https://prove2.me/theorems/baa870b7-8800-50a1-b13e-0ae0b3711bf6

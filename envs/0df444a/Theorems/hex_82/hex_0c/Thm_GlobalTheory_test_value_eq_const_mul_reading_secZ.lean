@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_0c.Thm_GlobalTheory_test_value_eq_const_mul_reading_secZ
 -- name    : GlobalTheory.test_value_eq_const_mul_reading_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:41:41.747801+00:00
 -- url     : https://prove2.me/theorems/820c4eb3-b4df-5e30-9413-f6ce1bdb9290

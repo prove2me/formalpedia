@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_44.Thm_GlobalTheory_EssFiniteDescent_essFiniteType_of_eq_div
 -- name    : GlobalTheory.EssFiniteDescent.essFiniteType_of_eq_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:32:31.081605+00:00
 -- url     : https://prove2.me/theorems/e044ef63-d7cf-5c09-ae82-e1480ee808c0

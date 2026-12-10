@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_1e.Thm_GlobalTheory_GtBasis_main
 -- name    : GlobalTheory.GtBasis.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:10:49.653477+00:00
 -- url     : https://prove2.me/theorems/701ef5b9-8a03-56f0-8c2f-a9ec1b4e5447

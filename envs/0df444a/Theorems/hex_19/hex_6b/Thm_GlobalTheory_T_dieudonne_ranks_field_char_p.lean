@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_6b.Thm_GlobalTheory_T_dieudonne_ranks_field_char_p
 -- name    : GlobalTheory.T.dieudonne_ranks_field_char_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:23:14.231404+00:00
 -- url     : https://prove2.me/theorems/196bf0bf-e36a-5494-b973-aa6d36f21bd2

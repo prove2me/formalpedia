@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ee.Thm_Kozyakin2026_lemma1
 -- name    : Kozyakin2026.lemma1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:55:47.006297+00:00
 -- url     : https://prove2.me/theorems/bbeee493-6850-5f3f-9422-f8ca582a7290

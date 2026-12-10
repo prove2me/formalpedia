@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_4b.Thm_GlobalTheory_GrowthMul_classes_bound
 -- name    : GlobalTheory.GrowthMul.classes_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:16:54.913508+00:00
 -- url     : https://prove2.me/theorems/bf4b80a0-55eb-5824-8e58-08867dfa4afe

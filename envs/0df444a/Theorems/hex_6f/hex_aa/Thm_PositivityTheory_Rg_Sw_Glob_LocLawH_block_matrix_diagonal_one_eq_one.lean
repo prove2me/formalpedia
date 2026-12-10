@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_aa.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_block_matrix_diagonal_one_eq_one
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.block_matrix_diagonal_one_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:26:09.243947+00:00
 -- url     : https://prove2.me/theorems/6faa14ff-9893-52a0-9132-c35abbaeb618

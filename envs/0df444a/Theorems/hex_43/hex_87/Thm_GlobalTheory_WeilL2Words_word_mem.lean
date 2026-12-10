@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_87.Thm_GlobalTheory_WeilL2Words_word_mem
 -- name    : GlobalTheory.WeilL2Words.word_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:50:09.872801+00:00
 -- url     : https://prove2.me/theorems/43875560-2d74-5ffa-b775-7080e4708d36

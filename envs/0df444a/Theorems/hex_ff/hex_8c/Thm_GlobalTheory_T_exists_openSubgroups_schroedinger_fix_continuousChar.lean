@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_8c.Thm_GlobalTheory_T_exists_openSubgroups_schroedinger_fix_continuousChar
 -- name    : GlobalTheory.T.exists_openSubgroups_schroedinger_fix_continuousChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:07:52.430489+00:00
 -- url     : https://prove2.me/theorems/ff8c32b6-639a-561f-a9dc-6da68dd24bc7

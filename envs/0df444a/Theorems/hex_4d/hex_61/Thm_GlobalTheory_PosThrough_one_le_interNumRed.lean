@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_61.Thm_GlobalTheory_PosThrough_one_le_interNumRed
 -- name    : GlobalTheory.PosThrough.one_le_interNumRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:34:50.669629+00:00
 -- url     : https://prove2.me/theorems/4d61b1a8-9833-508d-a505-5b13c9dce4a0

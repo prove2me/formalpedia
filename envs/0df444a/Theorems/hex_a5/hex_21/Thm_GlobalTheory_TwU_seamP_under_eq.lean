@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_21.Thm_GlobalTheory_TwU_seamP_under_eq
 -- name    : GlobalTheory.TwU.seamP_under_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:47:30.575145+00:00
 -- url     : https://prove2.me/theorems/a521502e-a4eb-5cb2-b63e-16c059f9bfb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_46.Thm_GlobalTheory_Published_ConjugateFiltration_Test_applies
 -- name    : GlobalTheory.Published.ConjugateFiltration.Test.applies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:57:23.140883+00:00
 -- url     : https://prove2.me/theorems/f4461eb7-606e-54f8-8859-898bca218894

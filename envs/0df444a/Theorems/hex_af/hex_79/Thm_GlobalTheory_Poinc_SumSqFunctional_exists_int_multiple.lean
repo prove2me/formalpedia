@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_79.Thm_GlobalTheory_Poinc_SumSqFunctional_exists_int_multiple
 -- name    : GlobalTheory.Poinc.SumSqFunctional.exists_int_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:28:13.670403+00:00
 -- url     : https://prove2.me/theorems/af79e5e1-71cd-5b20-8efc-51afc5db0c65

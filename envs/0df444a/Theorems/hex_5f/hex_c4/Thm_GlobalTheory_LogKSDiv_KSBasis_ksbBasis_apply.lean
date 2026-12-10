@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_c4.Thm_GlobalTheory_LogKSDiv_KSBasis_ksbBasis_apply
 -- name    : GlobalTheory.LogKSDiv.KSBasis.ksbBasis_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:40:34.356091+00:00
 -- url     : https://prove2.me/theorems/5fc44175-4852-5643-9df4-ff1610ebbcad

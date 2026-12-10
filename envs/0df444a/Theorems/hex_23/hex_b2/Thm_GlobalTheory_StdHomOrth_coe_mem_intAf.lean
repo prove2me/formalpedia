@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b2.Thm_GlobalTheory_StdHomOrth_coe_mem_intAf
 -- name    : GlobalTheory.StdHomOrth.coe_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:06:55.936231+00:00
 -- url     : https://prove2.me/theorems/23b2824e-3f90-5008-94ea-d4e0a7491d8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_00.Thm_GlobalTheory_Mem_R3_GoodDual_isChar_inv
 -- name    : GlobalTheory.Mem.R3.GoodDual.isChar_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:37:10.828376+00:00
 -- url     : https://prove2.me/theorems/d000c89f-4195-5cdc-95a0-3aa3b4158da7

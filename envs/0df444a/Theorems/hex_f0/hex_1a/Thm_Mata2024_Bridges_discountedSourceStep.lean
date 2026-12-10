@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_1a.Thm_Mata2024_Bridges_discountedSourceStep
 -- name    : Mata2024.Bridges.discountedSourceStep
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:50:39.885354+00:00
 -- url     : https://prove2.me/theorems/f01a53ad-40d9-5657-86d8-ccda573a979b

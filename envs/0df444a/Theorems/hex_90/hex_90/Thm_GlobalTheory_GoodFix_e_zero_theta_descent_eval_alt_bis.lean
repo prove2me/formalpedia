@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_90.Thm_GlobalTheory_GoodFix_e_zero_theta_descent_eval_alt_bis
 -- name    : GlobalTheory.GoodFix.e_zero_theta_descent_eval_alt_bis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:04:21.746327+00:00
 -- url     : https://prove2.me/theorems/9090ca0f-4f98-545b-bcf7-e34b04a109e3

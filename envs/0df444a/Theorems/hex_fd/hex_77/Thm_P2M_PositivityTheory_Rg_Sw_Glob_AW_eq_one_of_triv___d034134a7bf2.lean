@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_77.Thm_P2M_PositivityTheory_Rg_Sw_Glob_AW_eq_one_of_triv___d034134a7bf2
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_AW_eq_one_of_triv___d034134a7bf2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:05:41.054176+00:00
 -- url     : https://prove2.me/theorems/fd778982-73ae-584f-bfff-4af75361b595

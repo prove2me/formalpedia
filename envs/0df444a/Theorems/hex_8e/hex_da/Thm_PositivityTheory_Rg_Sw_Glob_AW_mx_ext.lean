@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_da.Thm_PositivityTheory_Rg_Sw_Glob_AW_mx_ext
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.mx_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:04:18.761231+00:00
 -- url     : https://prove2.me/theorems/8edacbef-6947-5b42-8f7e-3909129c28fa

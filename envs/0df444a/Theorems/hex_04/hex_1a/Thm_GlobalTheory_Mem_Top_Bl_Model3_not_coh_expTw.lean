@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_1a.Thm_GlobalTheory_Mem_Top_Bl_Model3_not_coh_expTw
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.not_coh_expTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:04:04.550948+00:00
 -- url     : https://prove2.me/theorems/041a0c04-5d95-51ae-80df-5815c49c77d7

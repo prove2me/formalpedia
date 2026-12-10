@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_82.Thm_GlobalTheory_NabBC_tauLat_comp
 -- name    : GlobalTheory.NabBC.tauLat_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:15:27.077336+00:00
 -- url     : https://prove2.me/theorems/57827581-e723-5514-8b7c-9a144337a24d

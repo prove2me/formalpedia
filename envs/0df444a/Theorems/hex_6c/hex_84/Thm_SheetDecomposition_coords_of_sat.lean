@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_84.Thm_SheetDecomposition_coords_of_sat
 -- name    : SheetDecomposition.coords_of_sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:07:50.200491+00:00
 -- url     : https://prove2.me/theorems/6c84728f-33d7-5a98-a02d-3c123c12c51b

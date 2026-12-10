@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_50.Thm_GlobalTheory_TwV_Xc_prV_inclE
 -- name    : GlobalTheory.TwV.Xc.prV_inclE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:50:32.611793+00:00
 -- url     : https://prove2.me/theorems/0150b758-a089-5ac3-b9df-03f994ae44a8

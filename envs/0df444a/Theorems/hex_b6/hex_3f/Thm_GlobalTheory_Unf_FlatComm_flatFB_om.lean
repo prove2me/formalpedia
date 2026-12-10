@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_3f.Thm_GlobalTheory_Unf_FlatComm_flatFB_om
 -- name    : GlobalTheory.Unf.FlatComm.flatFB_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:34:31.883978+00:00
 -- url     : https://prove2.me/theorems/b63f2a89-5baa-5d9c-94bb-a22e032cdfe6

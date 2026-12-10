@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_53.Thm_GlobalTheory_CompanionTheory_RkCoef_weil_rat
 -- name    : GlobalTheory.CompanionTheory.RkCoef.weil_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:28:16.037196+00:00
 -- url     : https://prove2.me/theorems/2f5357b9-f424-5b1c-bebe-45cbfd46fe86

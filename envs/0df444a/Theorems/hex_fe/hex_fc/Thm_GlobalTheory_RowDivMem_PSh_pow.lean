@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_fc.Thm_GlobalTheory_RowDivMem_PSh_pow
 -- name    : GlobalTheory.RowDivMem.PSh.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:02:09.700876+00:00
 -- url     : https://prove2.me/theorems/fefc9a9b-ad3b-507d-9c10-81c683e0460b

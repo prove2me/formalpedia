@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_53.Thm_GlobalTheory_StdHomOrth_trace_tmul
 -- name    : GlobalTheory.StdHomOrth.trace_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:03:53.886337+00:00
 -- url     : https://prove2.me/theorems/7d531dc6-f214-5e26-a250-299013179c28

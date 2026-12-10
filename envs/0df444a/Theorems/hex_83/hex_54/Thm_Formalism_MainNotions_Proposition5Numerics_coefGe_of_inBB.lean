@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_54.Thm_Formalism_MainNotions_Proposition5Numerics_coefGe_of_inBB
 -- name    : Formalism.MainNotions.Proposition5Numerics.coefGe_of_inBB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:35:15.184579+00:00
 -- url     : https://prove2.me/theorems/835494be-e4be-585c-ab1d-dfecf0d6f0aa

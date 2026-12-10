@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_45.Thm_GlobalTheory_Mem_Col2_LowerTie_embT_eq
 -- name    : GlobalTheory.Mem.Col2.LowerTie.embT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:40:48.176646+00:00
 -- url     : https://prove2.me/theorems/2245938b-2b37-5baa-884d-feadf5203efa

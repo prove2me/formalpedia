@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_75.Thm_GlobalTheory_FinPl_SplitHalfSuppImp_mxAt_of_isHalf
 -- name    : GlobalTheory.FinPl.SplitHalfSuppImp.mxAt_of_isHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:19:37.328767+00:00
 -- url     : https://prove2.me/theorems/8075c277-a311-526c-8b0a-0c30737c320a

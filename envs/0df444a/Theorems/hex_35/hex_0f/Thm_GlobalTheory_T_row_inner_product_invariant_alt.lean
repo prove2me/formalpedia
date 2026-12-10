@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_0f.Thm_GlobalTheory_T_row_inner_product_invariant_alt
 -- name    : GlobalTheory.T.row_inner_product_invariant_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:13:25.323482+00:00
 -- url     : https://prove2.me/theorems/350f2778-0705-5570-aef8-0575a9062859

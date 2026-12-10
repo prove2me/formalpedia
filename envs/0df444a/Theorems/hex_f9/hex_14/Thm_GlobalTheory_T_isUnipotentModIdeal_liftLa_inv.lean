@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_14.Thm_GlobalTheory_T_isUnipotentModIdeal_liftLa_inv
 -- name    : GlobalTheory.T.isUnipotentModIdeal_liftLa_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:03:17.467887+00:00
 -- url     : https://prove2.me/theorems/f914363a-b1f4-5244-9f73-595671e49b27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_38.Thm_GlobalTheory_Poinc_SumSqFunctional_quadR_eq
 -- name    : GlobalTheory.Poinc.SumSqFunctional.quadR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:21:10.002525+00:00
 -- url     : https://prove2.me/theorems/eb38de7b-fa59-5887-a8c5-8c9ae0f2f5b7

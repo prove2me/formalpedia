@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1e.Thm_Mata2024_Bridges_drawdownContinuousLowerRegular
 -- name    : Mata2024.Bridges.drawdownContinuousLowerRegular
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:16:40.922137+00:00
 -- url     : https://prove2.me/theorems/f71efe42-c603-54aa-b706-ae208ad5b0a5

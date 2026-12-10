@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b1.Thm_GlobalTheory_LogDerLoc_map_mem_map
 -- name    : GlobalTheory.LogDerLoc.map_mem_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:43:58.176135+00:00
 -- url     : https://prove2.me/theorems/f3b156eb-b2a4-5955-a493-b310a04844b7

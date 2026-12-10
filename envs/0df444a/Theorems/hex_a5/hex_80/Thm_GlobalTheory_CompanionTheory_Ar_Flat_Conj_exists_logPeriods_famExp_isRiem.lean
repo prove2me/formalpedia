@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_80.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Conj_exists_logPeriods_famExp_isRiem
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Conj.exists_logPeriods_famExp_isRiem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:57:11.907284+00:00
 -- url     : https://prove2.me/theorems/a580f0d9-559d-567e-abcc-3317db9cc764

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_06.Thm_SheetDecomposition_pt_unique
 -- name    : SheetDecomposition.pt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:57:23.086995+00:00
 -- url     : https://prove2.me/theorems/db0627cd-a16b-5a0f-8872-85d64054961c

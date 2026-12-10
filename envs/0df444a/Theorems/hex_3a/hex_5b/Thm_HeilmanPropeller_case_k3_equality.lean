@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_5b.Thm_HeilmanPropeller_case_k3_equality
 -- name    : HeilmanPropeller.case_k3_equality
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T06:35:29.039395+00:00
 -- url     : https://prove2.me/theorems/3a5bfc02-29cd-44b6-98f7-14cc3032b9d4

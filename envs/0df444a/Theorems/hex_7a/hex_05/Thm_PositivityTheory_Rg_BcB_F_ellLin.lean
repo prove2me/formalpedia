@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_05.Thm_PositivityTheory_Rg_BcB_F_ellLin
 -- name    : PositivityTheory.Rg.BcB.F.ellLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:48:40.96839+00:00
 -- url     : https://prove2.me/theorems/7a05830c-a463-5ca7-95fd-9675259cf104

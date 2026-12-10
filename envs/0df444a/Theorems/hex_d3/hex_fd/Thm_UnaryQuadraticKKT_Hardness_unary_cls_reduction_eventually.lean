@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_fd.Thm_UnaryQuadraticKKT_Hardness_unary_cls_reduction_eventually
 -- name    : UnaryQuadraticKKT.Hardness.unary_cls_reduction_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-27T03:51:31.358137+00:00
 -- url     : https://prove2.me/theorems/d3fde8cb-f53e-43dd-ba9a-c37b5cf53211

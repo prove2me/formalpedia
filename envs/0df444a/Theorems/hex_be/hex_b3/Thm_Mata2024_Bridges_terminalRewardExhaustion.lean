@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b3.Thm_Mata2024_Bridges_terminalRewardExhaustion
 -- name    : Mata2024.Bridges.terminalRewardExhaustion
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:16:23.49062+00:00
 -- url     : https://prove2.me/theorems/beb3bd7f-6eb8-58d7-8150-4f8b068d1555

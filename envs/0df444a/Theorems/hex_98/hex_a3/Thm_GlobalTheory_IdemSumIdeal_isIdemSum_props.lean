@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a3.Thm_GlobalTheory_IdemSumIdeal_isIdemSum_props
 -- name    : GlobalTheory.IdemSumIdeal.isIdemSum_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:27:07.645614+00:00
 -- url     : https://prove2.me/theorems/98a3a159-66a7-5539-b79c-7fcc1dd547ac

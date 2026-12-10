@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_72.Thm_P2M_GlobalTheory_LatMoveStd_mt_mul___59a52ebe2fa9
 -- name    : P2M_GlobalTheory_LatMoveStd_mt_mul___59a52ebe2fa9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:26:58.016287+00:00
 -- url     : https://prove2.me/theorems/2d72ce1a-19ef-54b0-8e5b-d4ad45ce20ca

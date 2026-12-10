@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_8c.Thm_GlobalTheory_TwV_Xc_adic_ringEquiv_eq_self
 -- name    : GlobalTheory.TwV.Xc.adic_ringEquiv_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:46:47.22861+00:00
 -- url     : https://prove2.me/theorems/878c6fd2-d722-5843-847a-4ff6444d3d5c

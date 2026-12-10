@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e9.Thm_GlobalTheory_Core_Rk_SphGrowth_spherical_eisenstein_modGrowth
 -- name    : GlobalTheory.Core.Rk.SphGrowth.spherical_eisenstein_modGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:03:48.678484+00:00
 -- url     : https://prove2.me/theorems/13e9a7cb-5c86-5ede-a4cc-51ffb6370804

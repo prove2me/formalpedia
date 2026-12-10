@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_92.Thm_GlobalTheory_UnifTrait_exists_split_baseChange
 -- name    : GlobalTheory.UnifTrait.exists_split_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:51:58.002945+00:00
 -- url     : https://prove2.me/theorems/56927103-f4b6-50de-b34a-a472cc426b04

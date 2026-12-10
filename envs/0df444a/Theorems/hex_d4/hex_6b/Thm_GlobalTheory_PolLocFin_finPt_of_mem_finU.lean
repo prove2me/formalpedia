@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_6b.Thm_GlobalTheory_PolLocFin_finPt_of_mem_finU
 -- name    : GlobalTheory.PolLocFin.finPt_of_mem_finU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:59:34.150716+00:00
 -- url     : https://prove2.me/theorems/d46b2b36-3646-5871-ae82-830aeb9b3b1e

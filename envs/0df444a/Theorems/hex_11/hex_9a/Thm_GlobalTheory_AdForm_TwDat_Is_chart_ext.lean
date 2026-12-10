@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_9a.Thm_GlobalTheory_AdForm_TwDat_Is_chart_ext
 -- name    : GlobalTheory.AdForm.TwDat.Is.chart_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:29:26.046594+00:00
 -- url     : https://prove2.me/theorems/119a41a7-5c2b-58cb-8532-1b96002db7ef

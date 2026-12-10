@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_82.Thm_PositivityTheory_Rg_Sw_Glob_FTH_continuous_ker
 -- name    : PositivityTheory.Rg.Sw.Glob.FTH.continuous_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:50:03.853073+00:00
 -- url     : https://prove2.me/theorems/00820181-4450-5e73-b770-833513b2ded0

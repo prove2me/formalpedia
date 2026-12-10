@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9f.Thm_GlobalTheory_CharKer_triv_of_isPullGen_of_invariant
 -- name    : GlobalTheory.CharKer.triv_of_isPullGen_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:48:15.409682+00:00
 -- url     : https://prove2.me/theorems/449f1f57-eb22-5f67-a8de-dd69928ab631

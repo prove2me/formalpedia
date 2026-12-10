@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_59.Thm_EisertEntQIT_SchmidtMeasure_corollary_2_25
 -- name    : EisertEntQIT.SchmidtMeasure.corollary_2_25
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:08:49.146424+00:00
 -- url     : https://prove2.me/theorems/2c59dce8-74ae-549d-94e7-7a1d5b05f21d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ba.Thm_P2M_PositivityTheory_Rg_Rsw_L_LPartFT_block_mul__965ff49aa921
 -- name    : P2M_PositivityTheory_Rg_Rsw_L_LPartFT_block_mul__965ff49aa921
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:29:34.114682+00:00
 -- url     : https://prove2.me/theorems/b5ba21d0-2ebd-5a3a-b51e-534d4e4fa8f8

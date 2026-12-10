@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a3.Thm_GlobalTheory_Mem_Col2_LowerTie_chi_top_std
 -- name    : GlobalTheory.Mem.Col2.LowerTie.chi_top_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:53:44.454967+00:00
 -- url     : https://prove2.me/theorems/54a31f4c-ee9f-5a0f-9146-701b37c0bfb6

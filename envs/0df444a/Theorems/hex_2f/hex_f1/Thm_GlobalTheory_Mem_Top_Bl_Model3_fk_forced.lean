@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f1.Thm_GlobalTheory_Mem_Top_Bl_Model3_fk_forced
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.fk_forced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:09:42.705819+00:00
 -- url     : https://prove2.me/theorems/2ff1c961-1583-54b5-bb80-ecae97c289f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_89.Thm_GlobalTheory_Core_Mi_MemMatch_conj_central_mul_cancel
 -- name    : GlobalTheory.Core.Mi.MemMatch.conj_central_mul_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:28:14.946422+00:00
 -- url     : https://prove2.me/theorems/5e89cdc9-1591-5f5b-a6c9-3565f71ce029

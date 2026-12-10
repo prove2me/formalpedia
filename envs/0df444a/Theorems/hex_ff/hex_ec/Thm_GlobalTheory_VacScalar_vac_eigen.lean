@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ec.Thm_GlobalTheory_VacScalar_vac_eigen
 -- name    : GlobalTheory.VacScalar.vac_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:56:40.076561+00:00
 -- url     : https://prove2.me/theorems/ffec5059-8e88-581a-af55-a95db64a6c3d

@@ -1,0 +1,14 @@
+-- Prove2me | solution 1 for BinaryTrinomials.T03_M_mod_eight_eq_three
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-10T18:45:01.280625+00:00
+-- url     : https://prove2.me/submissions/d4402662-523f-4ba0-9db8-164d85214add
+
+import Definitions.hex_47.hex_91.Def_BinaryTrinomialsCert_8PBBTY
+open BinaryTrinomials
+
+theorem solution (k : Nat) (hk : 2 ≤ k) : M_mod k % 8 = 3 := by
+  obtain ⟨j, rfl⟩ := Nat.exists_eq_add_of_le hk
+  rw [Nat.add_comm]
+  simp only [M_mod, pow4]
+  omega

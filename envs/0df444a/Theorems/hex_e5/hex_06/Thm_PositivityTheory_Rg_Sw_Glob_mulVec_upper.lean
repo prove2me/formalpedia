@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_06.Thm_PositivityTheory_Rg_Sw_Glob_mulVec_upper
 -- name    : PositivityTheory.Rg.Sw.Glob.mulVec_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:53:25.132336+00:00
 -- url     : https://prove2.me/theorems/e506021a-8993-5d96-80f2-08caa61e7984

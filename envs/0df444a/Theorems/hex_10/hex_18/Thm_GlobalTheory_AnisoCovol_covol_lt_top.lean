@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_18.Thm_GlobalTheory_AnisoCovol_covol_lt_top
 -- name    : GlobalTheory.AnisoCovol.covol_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:03:43.321553+00:00
 -- url     : https://prove2.me/theorems/1018c31c-4026-591c-9884-c7b2bbf0e164

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_27.Thm_GlobalTheory_LocMod_PinEx_idAt_mono
 -- name    : GlobalTheory.LocMod.PinEx.idAt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:05:03.83356+00:00
 -- url     : https://prove2.me/theorems/c327064a-98f9-5b9d-a8b3-2d6a3748ea28

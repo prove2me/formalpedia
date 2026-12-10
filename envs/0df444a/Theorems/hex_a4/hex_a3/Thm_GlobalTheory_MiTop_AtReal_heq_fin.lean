@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a3.Thm_GlobalTheory_MiTop_AtReal_heq_fin
 -- name    : GlobalTheory.MiTop.AtReal.heq_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:02:32.560369+00:00
 -- url     : https://prove2.me/theorems/a4a3737f-d205-5a72-a9b2-eb2d8af87538

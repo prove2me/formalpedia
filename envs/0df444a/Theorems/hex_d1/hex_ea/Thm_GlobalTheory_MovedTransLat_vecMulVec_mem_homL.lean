@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ea.Thm_GlobalTheory_MovedTransLat_vecMulVec_mem_homL
 -- name    : GlobalTheory.MovedTransLat.vecMulVec_mem_homL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:42:39.386153+00:00
 -- url     : https://prove2.me/theorems/d1ea2e4b-ba6e-5e23-b0a3-7b20d42cf1c2

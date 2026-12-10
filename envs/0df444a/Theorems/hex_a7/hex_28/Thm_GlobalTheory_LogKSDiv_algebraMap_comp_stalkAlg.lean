@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_28.Thm_GlobalTheory_LogKSDiv_algebraMap_comp_stalkAlg
 -- name    : GlobalTheory.LogKSDiv.algebraMap_comp_stalkAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:28:41.808807+00:00
 -- url     : https://prove2.me/theorems/a72879a2-cff7-5c36-b291-7e23f02549c8

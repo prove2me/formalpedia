@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5f.Thm_GlobalTheory_T_irreducibilityRow_of_concreteAutomorphicData
 -- name    : GlobalTheory.T.irreducibilityRow_of_concreteAutomorphicData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:12:23.536943+00:00
 -- url     : https://prove2.me/theorems/6e5f2463-8ec7-588c-8be0-f1e6de878f4b

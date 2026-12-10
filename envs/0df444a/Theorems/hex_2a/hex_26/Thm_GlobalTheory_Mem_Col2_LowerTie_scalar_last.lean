@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_26.Thm_GlobalTheory_Mem_Col2_LowerTie_scalar_last
 -- name    : GlobalTheory.Mem.Col2.LowerTie.scalar_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:45:26.138746+00:00
 -- url     : https://prove2.me/theorems/2a266704-7e9a-568e-8108-22d6ba5d1ffe

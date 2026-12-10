@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b0.Thm_GlobalTheory_LatMoveStd_single_mem
 -- name    : GlobalTheory.LatMoveStd.single_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:28:30.33189+00:00
 -- url     : https://prove2.me/theorems/f7b0b5bf-ecdf-54af-98b0-ee50e81dd05e

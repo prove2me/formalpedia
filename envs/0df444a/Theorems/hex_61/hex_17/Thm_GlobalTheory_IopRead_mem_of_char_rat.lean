@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_17.Thm_GlobalTheory_IopRead_mem_of_char_rat
 -- name    : GlobalTheory.IopRead.mem_of_char_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:24:20.608499+00:00
 -- url     : https://prove2.me/theorems/6117cc87-3698-5fe5-a83f-1a79ee8cd606

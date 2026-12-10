@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2d.Thm_Formalism_L2_Col_xp_baseLb
 -- name    : Formalism.L2.Col.xp_baseLb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:53:53.272958+00:00
 -- url     : https://prove2.me/theorems/122dad16-5de9-576c-ba2b-240d6a2cd080

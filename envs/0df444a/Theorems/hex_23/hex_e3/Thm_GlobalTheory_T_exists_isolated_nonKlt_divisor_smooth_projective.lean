@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e3.Thm_GlobalTheory_T_exists_isolated_nonKlt_divisor_smooth_projective
 -- name    : GlobalTheory.T.exists_isolated_nonKlt_divisor_smooth_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:57:53.414792+00:00
 -- url     : https://prove2.me/theorems/23e30ef2-eb54-5879-90f7-6c96f0e79a1f

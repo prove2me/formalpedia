@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.contDiffOn_family_of_deriv_sequence_of_totallyReal_boundary
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-10T11:31:11.158115+00:00
 -- url     : https://prove2.me/submissions/270774ac-d104-4869-9b42-261d11231d59
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_15.hex_9a.Def_JHolomorphic_Setting
 import Mathlib.Analysis.Calculus.Deriv.Basic

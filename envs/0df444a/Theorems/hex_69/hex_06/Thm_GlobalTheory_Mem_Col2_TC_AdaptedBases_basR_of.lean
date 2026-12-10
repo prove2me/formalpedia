@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_06.Thm_GlobalTheory_Mem_Col2_TC_AdaptedBases_basR_of
 -- name    : GlobalTheory.Mem.Col2.TC.AdaptedBases.basR_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:48:12.23985+00:00
 -- url     : https://prove2.me/theorems/69066e21-c131-5584-b484-ec35fae3032e

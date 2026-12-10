@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_94.Thm_GlobalTheory_MidVacLat_actO_actO_inv
 -- name    : GlobalTheory.MidVacLat.actO_actO_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:22:15.49029+00:00
 -- url     : https://prove2.me/theorems/7b9475be-8206-5858-8e7d-3b7a70e57ca8

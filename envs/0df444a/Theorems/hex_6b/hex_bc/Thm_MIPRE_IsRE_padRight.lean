@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_bc.Thm_MIPRE_IsRE_padRight
 -- name    : MIPRE.IsRE.padRight
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T15:50:04.534055+00:00
 -- url     : https://prove2.me/theorems/6bbcc7c9-ec25-562a-afe6-a2db67dfc858

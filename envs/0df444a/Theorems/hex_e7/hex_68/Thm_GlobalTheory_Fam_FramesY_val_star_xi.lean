@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_68.Thm_GlobalTheory_Fam_FramesY_val_star_xi
 -- name    : GlobalTheory.Fam.FramesY.val_star_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:22:05.155508+00:00
 -- url     : https://prove2.me/theorems/e768f5e6-bd41-5462-a5a2-6902cf37ff44

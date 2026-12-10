@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_da.Thm_GlobalTheory_Fam_finite_levelPlaces_or_tuplePlaces_alt
 -- name    : GlobalTheory.Fam.finite_levelPlaces_or_tuplePlaces_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:20:17.585955+00:00
 -- url     : https://prove2.me/theorems/84da4790-e730-566a-8b80-1851e3847550

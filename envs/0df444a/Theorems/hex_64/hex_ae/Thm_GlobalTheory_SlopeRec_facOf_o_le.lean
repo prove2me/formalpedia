@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ae.Thm_GlobalTheory_SlopeRec_facOf_o_le
 -- name    : GlobalTheory.SlopeRec.facOf_o_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:00:04.312094+00:00
 -- url     : https://prove2.me/theorems/64ae9fca-2add-5c91-90a0-b451f7ff443a

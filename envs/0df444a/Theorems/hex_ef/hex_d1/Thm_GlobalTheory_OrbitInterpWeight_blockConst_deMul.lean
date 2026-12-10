@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d1.Thm_GlobalTheory_OrbitInterpWeight_blockConst_deMul
 -- name    : GlobalTheory.OrbitInterpWeight.blockConst_deMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:49:23.288997+00:00
 -- url     : https://prove2.me/theorems/efd1cc2b-c153-578f-92f0-99ffcadec31b

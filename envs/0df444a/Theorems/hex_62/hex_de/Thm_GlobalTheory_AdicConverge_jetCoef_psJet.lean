@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_de.Thm_GlobalTheory_AdicConverge_jetCoef_psJet
 -- name    : GlobalTheory.AdicConverge.jetCoef_psJet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:39:52.800549+00:00
 -- url     : https://prove2.me/theorems/62deb5bf-9261-51b6-a163-138999ebd748

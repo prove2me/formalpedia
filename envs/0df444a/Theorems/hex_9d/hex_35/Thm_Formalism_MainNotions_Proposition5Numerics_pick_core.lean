@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_35.Thm_Formalism_MainNotions_Proposition5Numerics_pick_core
 -- name    : Formalism.MainNotions.Proposition5Numerics.pick_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:38:02.155487+00:00
 -- url     : https://prove2.me/theorems/9d35eec4-2c85-51a4-974c-76126c4a8ea1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_2d.Thm_GlobalTheory_T_existsUnique_tangent_of_values
 -- name    : GlobalTheory.T.existsUnique_tangent_of_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:24:51.431472+00:00
 -- url     : https://prove2.me/theorems/362dbbd9-6e83-5265-a16d-0cf18f355c1d

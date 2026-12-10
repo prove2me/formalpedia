@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_74.Thm_GlobalTheory_TanComb_tanComb
 -- name    : GlobalTheory.TanComb.tanComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:56:31.21685+00:00
 -- url     : https://prove2.me/theorems/79744d02-b0e4-5330-a3be-b26db739a8a3

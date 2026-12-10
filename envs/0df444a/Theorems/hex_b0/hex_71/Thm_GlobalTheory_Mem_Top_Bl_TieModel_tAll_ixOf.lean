@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_71.Thm_GlobalTheory_Mem_Top_Bl_TieModel_tAll_ixOf
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.tAll_ixOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:23:08.526677+00:00
 -- url     : https://prove2.me/theorems/b071cbb6-40c7-50cf-a5ab-db712452d1e6

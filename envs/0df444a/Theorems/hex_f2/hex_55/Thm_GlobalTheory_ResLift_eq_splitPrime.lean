@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_55.Thm_GlobalTheory_ResLift_eq_splitPrime
 -- name    : GlobalTheory.ResLift.eq_splitPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:29:22.485986+00:00
 -- url     : https://prove2.me/theorems/f25569f9-12ec-52d0-b898-ae41181d2277

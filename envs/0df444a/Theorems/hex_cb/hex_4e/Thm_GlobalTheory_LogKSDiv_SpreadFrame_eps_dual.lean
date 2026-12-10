@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4e.Thm_GlobalTheory_LogKSDiv_SpreadFrame_eps_dual
 -- name    : GlobalTheory.LogKSDiv.SpreadFrame.eps_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:32:23.897422+00:00
 -- url     : https://prove2.me/theorems/cb4ede60-584a-5bdd-a755-4da2b365a2b1

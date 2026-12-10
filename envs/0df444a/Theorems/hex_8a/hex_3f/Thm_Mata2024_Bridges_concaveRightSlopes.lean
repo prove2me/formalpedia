@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_3f.Thm_Mata2024_Bridges_concaveRightSlopes
 -- name    : Mata2024.Bridges.concaveRightSlopes
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:49:03.462656+00:00
 -- url     : https://prove2.me/theorems/8a3f64a0-79ec-5010-8f0e-67ddbff94dbd

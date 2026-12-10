@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d7.Thm_GlobalTheory_TwistValues_mem_fieldRange
 -- name    : GlobalTheory.TwistValues.mem_fieldRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:24:40.763664+00:00
 -- url     : https://prove2.me/theorems/e3d723a6-111e-532e-af90-4243cda4e409

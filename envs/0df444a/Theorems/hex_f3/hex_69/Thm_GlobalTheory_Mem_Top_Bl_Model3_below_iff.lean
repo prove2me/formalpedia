@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_69.Thm_GlobalTheory_Mem_Top_Bl_Model3_below_iff
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.below_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:07:40.559781+00:00
 -- url     : https://prove2.me/theorems/f3696ca5-32ee-560f-9ed1-2fb5cf9d4f24

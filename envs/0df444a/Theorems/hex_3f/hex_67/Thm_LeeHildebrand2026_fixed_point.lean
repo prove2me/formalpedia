@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_67.Thm_LeeHildebrand2026_fixed_point
 -- name    : LeeHildebrand2026.fixed_point
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:24:50.318412+00:00
 -- url     : https://prove2.me/theorems/3f67aad4-1442-58b8-a678-c062bf927c85

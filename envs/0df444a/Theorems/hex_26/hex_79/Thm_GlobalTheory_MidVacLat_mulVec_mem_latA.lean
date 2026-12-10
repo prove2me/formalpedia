@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_79.Thm_GlobalTheory_MidVacLat_mulVec_mem_latA
 -- name    : GlobalTheory.MidVacLat.mulVec_mem_latA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:22:24.089607+00:00
 -- url     : https://prove2.me/theorems/26791ad5-dad2-5990-a5d6-815088c9b77e

@@ -90101,14 +90101,14 @@
 {"parent": "PositivityTheory.ThKW.LatB.liftF_smul_mem", "child": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_LatRepB_A", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.LatB.liftF_smul_mem", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_MemRangeOfOneTmulMem", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.LatB.liftF_smul_mem", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FiniteAdeleStrongApproximationModNat", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneMapOfOfPtIdent", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftsSpanOfClassSumsSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "GlobalTheory.IsGradedMap.liftQ", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingsIndependentAndSpan", "via": ["statement"]}
+{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneMapOfOfPtIdent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftsSpanOfClassSumsSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "GlobalTheory.IsGradedMap.liftQ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftSpan.value_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingsIndependentAndSpan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigTop.Fun.setAt_of_sizeAt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigTop.Fun.setAt_of_sizeAt", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_TieTest", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigTop.Fun.setAt_of_sizeAt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeChoiceClausesOfWeakCharacterisationAtFaceAl", "via": ["solution", "statement"]}

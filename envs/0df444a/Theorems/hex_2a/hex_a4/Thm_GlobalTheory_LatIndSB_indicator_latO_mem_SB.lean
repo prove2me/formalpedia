@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_a4.Thm_GlobalTheory_LatIndSB_indicator_latO_mem_SB
 -- name    : GlobalTheory.LatIndSB.indicator_latO_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:56:20.014946+00:00
 -- url     : https://prove2.me/theorems/2aa4cad3-eabd-5eb1-b714-6fd204dab8a4

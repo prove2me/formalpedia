@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_cb.Thm_GlobalTheory_LocMod_PinEx_mem_unipSym
 -- name    : GlobalTheory.LocMod.PinEx.mem_unipSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:04:45.772484+00:00
 -- url     : https://prove2.me/theorems/6acb66a9-c43f-5de4-ac8f-da30e4e09bc2

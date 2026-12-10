@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_36.Thm_GlobalTheory_AdForm_RdLaw_rat_mt
 -- name    : GlobalTheory.AdForm.RdLaw.rat_mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:24:32.165424+00:00
 -- url     : https://prove2.me/theorems/4a36fb38-b03a-5e18-9ef3-87ff8a618846

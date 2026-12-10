@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_e0.Thm_PositivityTheory_Rg_Sw_Glob_AW_blocks_of_away
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.blocks_of_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:10:46.885013+00:00
 -- url     : https://prove2.me/theorems/96e0d6bf-b49c-5a26-84f4-3f2bf1cf689a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_fa.Thm_GlobalTheory_T_hodgeTate_inclusion_raynaudExtension_algebraicPoint
 -- name    : GlobalTheory.T.hodgeTate_inclusion_raynaudExtension_algebraicPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:54:36.095205+00:00
 -- url     : https://prove2.me/theorems/eefaaffd-e59c-5d07-ae03-0127cbbae2e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_03.Thm_Mata2024_Bridges_positiveAverageWithSource
 -- name    : Mata2024.Bridges.positiveAverageWithSource
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:17:13.264878+00:00
 -- url     : https://prove2.me/theorems/da032700-e5a5-5bfa-ab2a-40f586bcedef

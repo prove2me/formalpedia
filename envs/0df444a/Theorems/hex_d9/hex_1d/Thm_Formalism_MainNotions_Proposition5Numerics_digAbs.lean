@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1d.Thm_Formalism_MainNotions_Proposition5Numerics_digAbs
 -- name    : Formalism.MainNotions.Proposition5Numerics.digAbs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:46:25.712615+00:00
 -- url     : https://prove2.me/theorems/d91d3dea-9363-5fbe-a497-08eb2f87c9b5

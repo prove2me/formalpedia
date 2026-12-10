@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_2c.Thm_GlobalTheory_CompanionTheory_StdChart_keep_of_low
 -- name    : GlobalTheory.CompanionTheory.StdChart.keep_of_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:46:43.978799+00:00
 -- url     : https://prove2.me/theorems/402c16d7-8a3a-5a1c-8c57-a3ae95f47584

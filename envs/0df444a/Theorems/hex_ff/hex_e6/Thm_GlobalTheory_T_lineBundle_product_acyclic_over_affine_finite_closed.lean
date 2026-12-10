@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e6.Thm_GlobalTheory_T_lineBundle_product_acyclic_over_affine_finite_closed
 -- name    : GlobalTheory.T.lineBundle_product_acyclic_over_affine_finite_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:23:45.972385+00:00
 -- url     : https://prove2.me/theorems/ffe648e6-dd66-5853-8920-76afda5b8532

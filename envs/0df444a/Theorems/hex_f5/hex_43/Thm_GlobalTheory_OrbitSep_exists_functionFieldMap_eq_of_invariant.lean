@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_43.Thm_GlobalTheory_OrbitSep_exists_functionFieldMap_eq_of_invariant
 -- name    : GlobalTheory.OrbitSep.exists_functionFieldMap_eq_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:01:42.164511+00:00
 -- url     : https://prove2.me/theorems/f543516e-0c3d-54c6-aff1-7b178268b4f5

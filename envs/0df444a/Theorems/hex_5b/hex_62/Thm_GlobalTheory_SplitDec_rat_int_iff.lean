@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_62.Thm_GlobalTheory_SplitDec_rat_int_iff
 -- name    : GlobalTheory.SplitDec.rat_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:34:22.428487+00:00
 -- url     : https://prove2.me/theorems/5b623846-1992-53b8-836c-17e1bce75236

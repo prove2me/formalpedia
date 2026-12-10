@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_2f.Thm_LeeHildebrand2026_pricing_infeasible_of_undominated_subset
 -- name    : LeeHildebrand2026.pricing_infeasible_of_undominated_subset
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:25:03.569045+00:00
 -- url     : https://prove2.me/theorems/b42fe6a5-1efc-50ef-b75b-4640c8d76890

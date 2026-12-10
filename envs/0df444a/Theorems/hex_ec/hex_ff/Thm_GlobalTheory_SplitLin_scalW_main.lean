@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ff.Thm_GlobalTheory_SplitLin_scalW_main
 -- name    : GlobalTheory.SplitLin.scalW_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:17:26.603932+00:00
 -- url     : https://prove2.me/theorems/ecfff90b-b3f5-5e06-bea2-4f4966a3de02

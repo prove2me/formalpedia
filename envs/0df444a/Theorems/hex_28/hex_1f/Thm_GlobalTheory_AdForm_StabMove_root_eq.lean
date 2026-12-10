@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1f.Thm_GlobalTheory_AdForm_StabMove_root_eq
 -- name    : GlobalTheory.AdForm.StabMove.root_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:32:03.940083+00:00
 -- url     : https://prove2.me/theorems/281f5a8e-1700-5f85-aaa1-6ab013813b4f

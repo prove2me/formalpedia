@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_44.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_T_mul_Pm
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.T_mul_Pm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:41:47.442354+00:00
 -- url     : https://prove2.me/theorems/9844c460-d2b0-532a-b614-b024a778f392

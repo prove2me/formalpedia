@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d9.Thm_GlobalTheory_T_pointwiseBound_discreteSeries_coefficients
 -- name    : GlobalTheory.T.pointwiseBound_discreteSeries_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:49:35.001703+00:00
 -- url     : https://prove2.me/theorems/14d9880f-c971-524a-8adf-14ffd0e90734

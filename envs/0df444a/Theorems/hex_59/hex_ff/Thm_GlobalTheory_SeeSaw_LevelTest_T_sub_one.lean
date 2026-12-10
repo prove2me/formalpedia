@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ff.Thm_GlobalTheory_SeeSaw_LevelTest_T_sub_one
 -- name    : GlobalTheory.SeeSaw.LevelTest.T_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:47:03.115961+00:00
 -- url     : https://prove2.me/theorems/59ffc75d-c58e-5f84-aca4-bb077ef4f2c9

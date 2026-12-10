@@ -1893,18 +1893,18 @@
 {"parent": "AeadNoLeaksBoringssl_Spec", "child": "ChachaPolyBoringssl_AeadSpecV2", "via": ["statement"]}
 {"parent": "CoherenceMaintenanceV2.tight_binding_boundary_eigenvalue_exact", "child": "CoherenceMaintenanceV2_8RZAPN", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4248", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SymplecticPairingLatticeAwaySupportedAtPlaceEqZeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceBaseVacuumDatumExistsUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IndicatorHomSelfDualComponentsSchwartzBruhatStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNsmulMemHomLatticeOfIntegralFrameCoordsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNatMulSplitHalfLatticeCoordinatesIntegralStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SchwartzBruhatMatrixUniformlyLocallyConstantBounStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchrodingerIntertwinerSchwartzBruhatIsTheta", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsSelfDualCLatFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HomLatticeIndicatorOnSplitHalfEqHalfIndicatorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ThetaAtEqSumHeisOfFourierSum", "via": ["statement"]}
+{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SymplecticPairingLatticeAwaySupportedAtPlaceEqZeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceBaseVacuumDatumExistsUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IndicatorHomSelfDualComponentsSchwartzBruhatStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNsmulMemHomLatticeOfIntegralFrameCoordsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNatMulSplitHalfLatticeCoordinatesIntegralStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SchwartzBruhatMatrixUniformlyLocallyConstantBounStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchrodingerIntertwinerSchwartzBruhatIsTheta", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsSelfDualCLatFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HomLatticeIndicatorOnSplitHalfEqHalfIndicatorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ThetaAtEqSumHeisOfFourierSum", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4693", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4280", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "CoherenceMaintenanceV2.protocol_c_work_power_dissociation_order", "child": "CoherenceMaintenanceV2_8RZAPN", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a8.Thm_GlobalTheory_Unf_DepFrames_dep_frames_mean_zero
 -- name    : GlobalTheory.Unf.DepFrames.dep_frames_mean_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:16:21.38534+00:00
 -- url     : https://prove2.me/theorems/a9a88fed-2830-5bbb-8bf5-e2256b66d2eb

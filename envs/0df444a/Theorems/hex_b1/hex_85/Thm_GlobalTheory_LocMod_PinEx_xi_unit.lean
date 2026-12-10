@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_85.Thm_GlobalTheory_LocMod_PinEx_xi_unit
 -- name    : GlobalTheory.LocMod.PinEx.xi_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:55:52.320644+00:00
 -- url     : https://prove2.me/theorems/b185b542-5e25-500c-82f7-e1623a18b8c8

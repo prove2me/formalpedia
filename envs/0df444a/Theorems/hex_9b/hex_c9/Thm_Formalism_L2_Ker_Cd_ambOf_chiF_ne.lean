@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c9.Thm_Formalism_L2_Ker_Cd_ambOf_chiF_ne
 -- name    : Formalism.L2.Ker.Cd.ambOf_chiF_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:17:17.406948+00:00
 -- url     : https://prove2.me/theorems/9bc96518-32c6-5e76-8f1b-753335a1e93c

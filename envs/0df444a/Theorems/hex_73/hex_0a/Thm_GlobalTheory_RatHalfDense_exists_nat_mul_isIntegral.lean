@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0a.Thm_GlobalTheory_RatHalfDense_exists_nat_mul_isIntegral
 -- name    : GlobalTheory.RatHalfDense.exists_nat_mul_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:59:52.458565+00:00
 -- url     : https://prove2.me/theorems/730a57eb-ec0f-5ea9-8e47-b846c9aaa98f

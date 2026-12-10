@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_98.Thm_GlobalTheory_T_cuspForm_ratios_generate_at_flagSpace_genericPoint
 -- name    : GlobalTheory.T.cuspForm_ratios_generate_at_flagSpace_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:59:16.423061+00:00
 -- url     : https://prove2.me/theorems/31980256-ca67-50ab-94ce-adeccc667375

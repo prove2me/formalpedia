@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a3.Thm_SimpleMenus_theorem_1_lambda_reduction
 -- name    : SimpleMenus.theorem_1_lambda_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T13:37:46.286275+00:00
 -- url     : https://prove2.me/theorems/6ea35963-f6cd-4eae-a293-bf0a1d24e8e1

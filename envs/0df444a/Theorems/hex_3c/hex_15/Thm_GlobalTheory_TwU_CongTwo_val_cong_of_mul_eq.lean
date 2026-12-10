@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_15.Thm_GlobalTheory_TwU_CongTwo_val_cong_of_mul_eq
 -- name    : GlobalTheory.TwU.CongTwo.val_cong_of_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:52:10.699356+00:00
 -- url     : https://prove2.me/theorems/3c15cf83-22da-5cbb-9368-95599f2e585b

@@ -10869,7 +10869,7 @@
 {"parent": "NonuniformKuramoto.CondII.theorem_V_5", "child": "NonuniformKuramoto_CondII_Model", "via": ["statement"]}
 {"parent": "NonuniformKuramoto.PhaseSync.arc_positively_invariant", "child": "NonuniformKuramoto_CondI_Model", "via": ["statement"]}
 {"parent": "NonuniformKuramoto.PhaseSync.dini_derivative_nonpos", "child": "NonuniformKuramoto_CondI_Model", "via": ["solution", "statement"]}
-{"parent": "NonuniformKuramoto.PhaseSync.rotating_frame_consensus", "child": "NonuniformKuramoto_CondI_Model", "via": ["statement"]}
+{"parent": "NonuniformKuramoto.PhaseSync.rotating_frame_consensus", "child": "NonuniformKuramoto_CondI_Model", "via": ["solution", "statement"]}
 {"parent": "NonuniformKuramoto.PhaseSync.theorem_V_10", "child": "NonuniformKuramoto_CondI_Model", "via": ["statement"]}
 {"parent": "NonuniformKuramoto.PhaseSync.theorem_V_10", "child": "NonuniformKuramoto_PhaseSync_Rate", "via": ["statement"]}
 {"parent": "NonuniformKuramoto.PhaseSync.theorem_V_10_part1", "child": "NonuniformKuramoto_CondI_Model", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f5.Thm_GlobalTheory_Core_Rk_TrueModel_span_image_eq_top
 -- name    : GlobalTheory.Core.Rk.TrueModel.span_image_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:44:32.488374+00:00
 -- url     : https://prove2.me/theorems/c2f56949-1fed-50b3-b956-9a559af2d181

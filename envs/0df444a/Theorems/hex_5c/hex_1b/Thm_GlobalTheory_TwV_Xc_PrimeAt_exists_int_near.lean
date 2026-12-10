@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1b.Thm_GlobalTheory_TwV_Xc_PrimeAt_exists_int_near
 -- name    : GlobalTheory.TwV.Xc.PrimeAt.exists_int_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:57:07.762025+00:00
 -- url     : https://prove2.me/theorems/5c1bea70-4ca3-577d-949b-e8c46ea2de29

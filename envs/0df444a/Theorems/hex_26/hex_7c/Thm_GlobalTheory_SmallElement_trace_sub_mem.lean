@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_7c.Thm_GlobalTheory_SmallElement_trace_sub_mem
 -- name    : GlobalTheory.SmallElement.trace_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:04:52.974598+00:00
 -- url     : https://prove2.me/theorems/267c32ea-c904-5c9c-9e14-0f78771a3ca7

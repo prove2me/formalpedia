@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f0.Thm_LevelTowerAlt_Val_centre_ident
 -- name    : LevelTowerAlt.Val.centre_ident
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:02:43.952298+00:00
 -- url     : https://prove2.me/theorems/5af0762b-47a8-5f3e-8bcb-cdba5eda6647

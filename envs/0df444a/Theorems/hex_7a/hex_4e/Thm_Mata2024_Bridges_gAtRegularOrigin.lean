@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_4e.Thm_Mata2024_Bridges_gAtRegularOrigin
 -- name    : Mata2024.Bridges.gAtRegularOrigin
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:16:07.049951+00:00
 -- url     : https://prove2.me/theorems/7a4e4ca4-a1a2-56d4-990f-3357a9e265de

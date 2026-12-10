@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_03.Thm_GlobalTheory_AvgLevel_act_type
 -- name    : GlobalTheory.AvgLevel.act_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:54:37.437301+00:00
 -- url     : https://prove2.me/theorems/9b035666-7701-543e-925d-f4db27d9f7ca

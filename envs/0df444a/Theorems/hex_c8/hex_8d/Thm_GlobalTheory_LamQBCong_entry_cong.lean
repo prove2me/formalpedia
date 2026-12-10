@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_8d.Thm_GlobalTheory_LamQBCong_entry_cong
 -- name    : GlobalTheory.LamQBCong.entry_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:04:14.390345+00:00
 -- url     : https://prove2.me/theorems/c88d948a-8c15-535f-b47c-8c83cbd3b27b

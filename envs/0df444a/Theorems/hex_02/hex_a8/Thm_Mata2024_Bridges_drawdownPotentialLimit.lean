@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a8.Thm_Mata2024_Bridges_drawdownPotentialLimit
 -- name    : Mata2024.Bridges.drawdownPotentialLimit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T15:16:23.111855+00:00
 -- url     : https://prove2.me/theorems/02a81b38-1a89-5b30-863b-ede9c7e86cb6

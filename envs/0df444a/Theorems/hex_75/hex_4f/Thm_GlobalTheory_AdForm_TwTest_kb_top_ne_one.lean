@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_4f.Thm_GlobalTheory_AdForm_TwTest_kb_top_ne_one
 -- name    : GlobalTheory.AdForm.TwTest.kb_top_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:48:02.061009+00:00
 -- url     : https://prove2.me/theorems/754f0127-a6eb-5ce5-a472-1e62b323a4d2

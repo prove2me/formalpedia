@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ce.Thm_MainStatements_Hodge_Pf_WedgeProjections_pairRes_pull2_injective
 -- name    : MainStatements.Hodge.Pf.WedgeProjections.pairRes_pull2_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:01:27.032051+00:00
 -- url     : https://prove2.me/theorems/38cee2b1-859a-5175-8b51-eb08f2425b98

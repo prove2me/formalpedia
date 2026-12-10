@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_2b.Thm_GlobalTheory_LocalTriv_factor_locus
 -- name    : GlobalTheory.LocalTriv.factor_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:07:40.553297+00:00
 -- url     : https://prove2.me/theorems/8f2b4c74-6e5d-5c4a-86a8-3d4c10c0e706

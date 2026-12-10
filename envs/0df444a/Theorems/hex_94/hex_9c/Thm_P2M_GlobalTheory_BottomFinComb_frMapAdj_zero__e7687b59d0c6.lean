@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_9c.Thm_P2M_GlobalTheory_BottomFinComb_frMapAdj_zero__e7687b59d0c6
 -- name    : P2M_GlobalTheory_BottomFinComb_frMapAdj_zero__e7687b59d0c6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:36:49.908939+00:00
 -- url     : https://prove2.me/theorems/949c9635-f53b-537f-b50e-424f07a6cba8

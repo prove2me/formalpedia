@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ef.Thm_GlobalTheory_T_period_frame_limits_of_orbit
 -- name    : GlobalTheory.T.period_frame_limits_of_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:33:49.042649+00:00
 -- url     : https://prove2.me/theorems/28ef5131-291c-5306-be5d-70a88db37022

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_bb.Thm_GlobalTheory_TopVac_moved_vacuum
 -- name    : GlobalTheory.TopVac.moved_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:27:55.031908+00:00
 -- url     : https://prove2.me/theorems/17bb6e34-af21-50b2-a6a2-8a8bcb3cf28a

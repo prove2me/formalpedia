@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_72.Thm_GlobalTheory_PolExt_pullBasis_toMatrix
 -- name    : GlobalTheory.PolExt.pullBasis_toMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:11:36.608434+00:00
 -- url     : https://prove2.me/theorems/bb72bf42-54c5-5271-a59d-f9ddce0c97b3

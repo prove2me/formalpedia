@@ -77827,7 +77827,7 @@
 {"parent": "OpenPitMIP.Hourglass.lifted_hourglass_MK", "child": "OpenPitMIP_Hourglass_Setting", "via": ["statement"]}
 {"parent": "OpenPitMIP.Hourglass.most_violated_set", "child": "OpenPitMIP_Hourglass_Setting", "via": ["solution", "statement"]}
 {"parent": "OpenPitMIP.Hourglass.pred_complete_of_started", "child": "OpenPitMIP_Hourglass_Setting", "via": ["statement"]}
-{"parent": "OpenPitMIP.Hourglass.theorem_6", "child": "OpenPitMIP_Hourglass_Setting", "via": ["statement"]}
+{"parent": "OpenPitMIP.Hourglass.theorem_6", "child": "OpenPitMIP_Hourglass_Setting", "via": ["solution", "statement"]}
 {"parent": "OpenPitMIP.Hourglass.theorem_8", "child": "OpenPitMIP_Hourglass_Setting", "via": ["solution", "statement"]}
 {"parent": "OpenPitMIP.UltPit.dominated_triplet", "child": "OpenPitMIP_UltPit_Setting", "via": ["solution", "statement"]}
 {"parent": "OpenPitMIP.UltPit.exists_optimal", "child": "OpenPitMIP_UltPit_Setting", "via": ["solution", "statement"]}

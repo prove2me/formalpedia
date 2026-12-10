@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_da.Thm_GlobalTheory_T_isPullbackLineBundleGenerator_additivityDefect
 -- name    : GlobalTheory.T.isPullbackLineBundleGenerator_additivityDefect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:22:22.501225+00:00
 -- url     : https://prove2.me/theorems/cedaa7e5-a978-5627-8d03-c75de94e488b

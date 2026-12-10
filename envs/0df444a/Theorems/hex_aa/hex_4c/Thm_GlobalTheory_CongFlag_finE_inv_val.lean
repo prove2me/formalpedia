@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_4c.Thm_GlobalTheory_CongFlag_finE_inv_val
 -- name    : GlobalTheory.CongFlag.finE_inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:10:58.651344+00:00
 -- url     : https://prove2.me/theorems/aa4cae4b-3ef5-5b2d-b97b-230df05ccf84

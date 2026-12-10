@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b0.Thm_GlobalTheory_exists_sec_nonzero_on_finite_of_generated
 -- name    : GlobalTheory.exists_sec_nonzero_on_finite_of_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:49:55.977408+00:00
 -- url     : https://prove2.me/theorems/24b03d35-0ac1-5f29-9193-575f4ec47ea7

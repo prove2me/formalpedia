@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e1.Thm_SheetDecomposition_labVal_of_over
 -- name    : SheetDecomposition.labVal_of_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:05:59.125682+00:00
 -- url     : https://prove2.me/theorems/ede1e203-729d-5bdf-8766-07f6ddd3df2f

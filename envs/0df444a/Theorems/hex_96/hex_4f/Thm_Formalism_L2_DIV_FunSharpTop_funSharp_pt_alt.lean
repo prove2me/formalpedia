@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_4f.Thm_Formalism_L2_DIV_FunSharpTop_funSharp_pt_alt
 -- name    : Formalism.L2.DIV.FunSharpTop.funSharp_pt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:01:14.049546+00:00
 -- url     : https://prove2.me/theorems/964f4a20-ede4-50ea-b0b2-6669dc7c4b6d

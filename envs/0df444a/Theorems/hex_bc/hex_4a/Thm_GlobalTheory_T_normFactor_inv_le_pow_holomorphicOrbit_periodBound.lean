@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4a.Thm_GlobalTheory_T_normFactor_inv_le_pow_holomorphicOrbit_periodBound
 -- name    : GlobalTheory.T.normFactor_inv_le_pow_holomorphicOrbit_periodBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:43:37.396999+00:00
 -- url     : https://prove2.me/theorems/bc4aee97-0ab5-58f4-b9bb-18f768143670

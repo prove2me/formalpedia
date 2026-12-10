@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_08.Thm_GlobalTheory_CechAway_cech_one_away_natural
 -- name    : GlobalTheory.CechAway.cech_one_away_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:41:22.911539+00:00
 -- url     : https://prove2.me/theorems/86081446-7c1a-5803-962a-e7543ad7bf3e

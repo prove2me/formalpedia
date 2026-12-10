@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_34.Thm_LinearChoresCLS_theorem_2_5
 -- name    : LinearChoresCLS.theorem_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T21:47:02.55033+00:00
 -- url     : https://prove2.me/theorems/8f342c05-fc8c-44d9-8dbf-5187f27b93e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_1e.Thm_GlobalTheory_MiTop_AtReal_heq_fnorm
 -- name    : GlobalTheory.MiTop.AtReal.heq_fnorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:55:49.367486+00:00
 -- url     : https://prove2.me/theorems/501e2d01-d6b2-5b62-9e14-c7c8aecbdd3d

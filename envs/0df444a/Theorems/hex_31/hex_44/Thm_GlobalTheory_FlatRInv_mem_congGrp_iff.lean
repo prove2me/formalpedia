@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_44.Thm_GlobalTheory_FlatRInv_mem_congGrp_iff
 -- name    : GlobalTheory.FlatRInv.mem_congGrp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:23:35.215644+00:00
 -- url     : https://prove2.me/theorems/3144f191-8486-582c-ae70-2711f2d7ead7

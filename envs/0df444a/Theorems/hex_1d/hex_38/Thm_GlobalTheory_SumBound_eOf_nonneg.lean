@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_38.Thm_GlobalTheory_SumBound_eOf_nonneg
 -- name    : GlobalTheory.SumBound.eOf_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:06:58.695235+00:00
 -- url     : https://prove2.me/theorems/1d387029-a9a5-56b9-b5f7-8bf240e0636f

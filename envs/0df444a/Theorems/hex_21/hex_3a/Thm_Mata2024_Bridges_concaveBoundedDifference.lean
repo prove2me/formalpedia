@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_3a.Thm_Mata2024_Bridges_concaveBoundedDifference
 -- name    : Mata2024.Bridges.concaveBoundedDifference
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T14:49:11.707347+00:00
 -- url     : https://prove2.me/theorems/213a6c64-c38f-5af1-9e4c-031485e459e4

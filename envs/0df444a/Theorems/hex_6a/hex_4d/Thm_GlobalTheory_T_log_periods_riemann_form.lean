@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_4d.Thm_GlobalTheory_T_log_periods_riemann_form
 -- name    : GlobalTheory.T.log_periods_riemann_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:33:34.73509+00:00
 -- url     : https://prove2.me/theorems/6a4d0707-99d0-594b-bd1a-914ace2b7291

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_86.Thm_GlobalTheory_DualCon_ZarGlue_zariski_glue
 -- name    : GlobalTheory.DualCon.ZarGlue.zariski_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:12:52.749996+00:00
 -- url     : https://prove2.me/theorems/d48622d3-d9ac-5c04-a4b9-b962891ee43c

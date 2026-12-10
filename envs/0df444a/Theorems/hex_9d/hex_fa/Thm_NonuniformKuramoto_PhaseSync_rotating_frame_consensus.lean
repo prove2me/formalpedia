@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_fa.Thm_NonuniformKuramoto_PhaseSync_rotating_frame_consensus
 -- name    : NonuniformKuramoto.PhaseSync.rotating_frame_consensus
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T13:21:35.25813+00:00
 -- url     : https://prove2.me/theorems/9dfa6454-21cb-41a5-99e2-05bedcbd0578

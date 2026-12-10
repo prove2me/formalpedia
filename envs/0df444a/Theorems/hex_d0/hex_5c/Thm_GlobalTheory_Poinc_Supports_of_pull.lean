@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_5c.Thm_GlobalTheory_Poinc_Supports_of_pull
 -- name    : GlobalTheory.Poinc.Supports.of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:55:51.661305+00:00
 -- url     : https://prove2.me/theorems/d05c37fb-afc1-5afe-8b81-e15b8702d7ec

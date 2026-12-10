@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e3.Thm_GlobalTheory_CompanionTheory_RkCoef_orb_rat
 -- name    : GlobalTheory.CompanionTheory.RkCoef.orb_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:26:10.859988+00:00
 -- url     : https://prove2.me/theorems/8ce327c4-4d33-56d3-b7d7-c9c083769887

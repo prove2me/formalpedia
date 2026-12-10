@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_3f.Thm_GlobalTheory_T_coefficientField_form_value_mem_polynomialModel
 -- name    : GlobalTheory.T.coefficientField_form_value_mem_polynomialModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:49:00.24569+00:00
 -- url     : https://prove2.me/theorems/713f95c8-62ae-53e1-9a19-8dbb733c26ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_93.Thm_UpperTheory_labelSet_ev_of_geo_of_not_dvd_discr
 -- name    : UpperTheory.labelSet_ev_of_geo_of_not_dvd_discr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:23.624183+00:00
 -- url     : https://prove2.me/theorems/8d938b78-e353-550d-a2da-249d71d4c567

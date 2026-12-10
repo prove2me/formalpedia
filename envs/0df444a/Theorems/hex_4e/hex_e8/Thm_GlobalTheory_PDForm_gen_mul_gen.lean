@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e8.Thm_GlobalTheory_PDForm_gen_mul_gen
 -- name    : GlobalTheory.PDForm.gen_mul_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:49:23.402807+00:00
 -- url     : https://prove2.me/theorems/4ee884f7-04c8-5901-aaae-a622cb061677

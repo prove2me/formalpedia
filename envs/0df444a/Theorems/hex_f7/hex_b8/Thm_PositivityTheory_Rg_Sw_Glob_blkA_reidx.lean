@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b8.Thm_PositivityTheory_Rg_Sw_Glob_blkA_reidx
 -- name    : PositivityTheory.Rg.Sw.Glob.blkA_reidx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:45:41.077651+00:00
 -- url     : https://prove2.me/theorems/f7b8d148-7f12-5ffc-a253-e8b591576d9a

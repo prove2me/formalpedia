@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a1.Thm_GlobalTheory_AdForm_CongAtIdem_inv_val_eq
 -- name    : GlobalTheory.AdForm.CongAtIdem.inv_val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:39:23.02176+00:00
 -- url     : https://prove2.me/theorems/a3a14e70-83c3-56a9-bdd1-8b7ef852c0af

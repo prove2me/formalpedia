@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_07.Thm_GlobalTheory_TwV_Xc_Unif_oneAtU_coe
 -- name    : GlobalTheory.TwV.Xc.Unif.oneAtU_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:52:32.056285+00:00
 -- url     : https://prove2.me/theorems/980703a2-4894-5c59-b824-8b43bf93f70a
