@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f8.Thm_Formalism_MainNotions_PairMembershipBlocks_updD_liftVar
 -- name    : Formalism.MainNotions.PairMembershipBlocks.updD_liftVar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:07:15.462839+00:00
 -- url     : https://prove2.me/theorems/ebf8a5a1-3d93-5f03-9d8c-d05d5f4e54c0

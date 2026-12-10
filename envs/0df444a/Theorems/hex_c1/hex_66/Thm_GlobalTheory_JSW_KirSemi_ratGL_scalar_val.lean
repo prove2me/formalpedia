@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_66.Thm_GlobalTheory_JSW_KirSemi_ratGL_scalar_val
 -- name    : GlobalTheory.JSW.KirSemi.ratGL_scalar_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:48:29.395774+00:00
 -- url     : https://prove2.me/theorems/c1667e8b-d2c7-53b9-9b1f-a8d220a66f05

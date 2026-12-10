@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_25.Thm_GongMSD_norm_gate_criterion_eq63
 -- name    : GongMSD.norm_gate_criterion_eq63
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:21:37.552032+00:00
 -- url     : https://prove2.me/theorems/ea257fd2-b367-5eb1-9954-3620f55232cb

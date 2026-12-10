@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b2.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exists_periodQuot_transport
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exists_periodQuot_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:14:53.685111+00:00
 -- url     : https://prove2.me/theorems/9db2e502-48f6-5d88-8e1a-c026b9230194

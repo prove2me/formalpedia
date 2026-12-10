@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_6a.Thm_Kyprianou_Ch02_compensatedUniformLimitStationarityFromBandsV1
 -- name    : Kyprianou.Ch02.compensatedUniformLimitStationarityFromBandsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T20:50:25.348195+00:00
 -- url     : https://prove2.me/theorems/de6a5d23-2304-4bb0-a05d-1da3457898dd

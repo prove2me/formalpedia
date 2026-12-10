@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d3.Thm_Formalism_L2_Ker_ml_zFac_support
 -- name    : Formalism.L2.Ker.ml_zFac_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:41:53.2578+00:00
 -- url     : https://prove2.me/theorems/38d36537-938c-5d29-8576-2e650049811b

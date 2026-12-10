@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_90.Thm_GlobalTheory_SplitFactorIdem_exists_coord
 -- name    : GlobalTheory.SplitFactorIdem.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:52:14.17324+00:00
 -- url     : https://prove2.me/theorems/0890d160-2778-5986-8870-281b6695945d

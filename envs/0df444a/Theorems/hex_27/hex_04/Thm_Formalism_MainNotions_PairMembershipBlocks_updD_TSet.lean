@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_04.Thm_Formalism_MainNotions_PairMembershipBlocks_updD_TSet
 -- name    : Formalism.MainNotions.PairMembershipBlocks.updD_TSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:45:15.152261+00:00
 -- url     : https://prove2.me/theorems/2704042d-0968-5221-91c1-e79ef1ea54be

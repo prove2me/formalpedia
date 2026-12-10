@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ef.Thm_Formalism_MainNotions_Proposition5Numerics_CoefGe_zero
 -- name    : Formalism.MainNotions.Proposition5Numerics.CoefGe.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:41:53.25307+00:00
 -- url     : https://prove2.me/theorems/12ef67f3-aaa2-503a-a206-b17896f37927

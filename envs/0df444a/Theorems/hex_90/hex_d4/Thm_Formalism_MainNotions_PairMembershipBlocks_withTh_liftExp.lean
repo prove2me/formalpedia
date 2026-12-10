@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d4.Thm_Formalism_MainNotions_PairMembershipBlocks_withTh_liftExp
 -- name    : Formalism.MainNotions.PairMembershipBlocks.withTh_liftExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:05:07.3706+00:00
 -- url     : https://prove2.me/theorems/90d4dfdf-4fd6-564a-896b-978424fdbb1e

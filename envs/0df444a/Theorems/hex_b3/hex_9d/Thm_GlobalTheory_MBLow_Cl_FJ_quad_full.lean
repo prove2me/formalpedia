@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9d.Thm_GlobalTheory_MBLow_Cl_FJ_quad_full
 -- name    : GlobalTheory.MBLow.Cl.FJ.quad_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:52:20.691007+00:00
 -- url     : https://prove2.me/theorems/b39dc1fd-ec55-5e19-b49a-d133a24cfbe0

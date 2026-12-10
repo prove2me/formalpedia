@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_63.Thm_Kyprianou_Ch02_compensatedSmallJumpUniformLimitHasIndependentIncrementsOfMartingaleV1
 -- name    : Kyprianou.Ch02.compensatedSmallJumpUniformLimitHasIndependentIncrementsOfMartingaleV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T20:41:12.066833+00:00
 -- url     : https://prove2.me/theorems/af63ec03-94d0-4d9a-851e-2f3c57493b17

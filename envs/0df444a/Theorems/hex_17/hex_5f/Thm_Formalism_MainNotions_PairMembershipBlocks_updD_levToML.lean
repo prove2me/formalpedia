@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5f.Thm_Formalism_MainNotions_PairMembershipBlocks_updD_levToML
 -- name    : Formalism.MainNotions.PairMembershipBlocks.updD_levToML
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:04:23.412845+00:00
 -- url     : https://prove2.me/theorems/175f6eee-b0ac-55bc-b2de-78c9495490df

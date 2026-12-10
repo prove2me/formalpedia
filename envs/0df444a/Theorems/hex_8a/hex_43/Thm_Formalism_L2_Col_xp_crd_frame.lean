@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_43.Thm_Formalism_L2_Col_xp_crd_frame
 -- name    : Formalism.L2.Col.xp_crd_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:41:27.068391+00:00
 -- url     : https://prove2.me/theorems/8a43d5ed-ee2c-500e-bb87-55bb3ddf421f

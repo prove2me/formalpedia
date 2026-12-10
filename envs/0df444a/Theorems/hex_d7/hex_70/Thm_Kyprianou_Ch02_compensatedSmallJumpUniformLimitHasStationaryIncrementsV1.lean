@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_70.Thm_Kyprianou_Ch02_compensatedSmallJumpUniformLimitHasStationaryIncrementsV1
 -- name    : Kyprianou.Ch02.compensatedSmallJumpUniformLimitHasStationaryIncrementsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T19:45:36.453967+00:00
 -- url     : https://prove2.me/theorems/d7700494-5d20-4215-b777-d82009035bad

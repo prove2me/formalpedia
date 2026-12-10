@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b2.Thm_GlobalTheory_SmallKerInv_latO_le_true
 -- name    : GlobalTheory.SmallKerInv.latO_le_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:15:08.026705+00:00
 -- url     : https://prove2.me/theorems/a2b24de7-917b-5e1d-a1f9-b74cdadc6f97

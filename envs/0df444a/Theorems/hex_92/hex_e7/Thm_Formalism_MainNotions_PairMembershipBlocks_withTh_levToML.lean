@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e7.Thm_Formalism_MainNotions_PairMembershipBlocks_withTh_levToML
 -- name    : Formalism.MainNotions.PairMembershipBlocks.withTh_levToML
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:06:59.869422+00:00
 -- url     : https://prove2.me/theorems/92e7eab4-0799-52f3-9088-36186e5eec18

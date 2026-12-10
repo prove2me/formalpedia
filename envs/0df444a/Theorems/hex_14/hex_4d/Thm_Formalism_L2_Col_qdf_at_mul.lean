@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_4d.Thm_Formalism_L2_Col_qdf_at_mul
 -- name    : Formalism.L2.Col.qdf_at_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:44:51.390122+00:00
 -- url     : https://prove2.me/theorems/144d316c-3cab-5c11-957d-d3a10cc33532

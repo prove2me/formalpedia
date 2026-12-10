@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5c.Thm_Formalism_MainNotions_Proposition5Numerics_IsMH_add
 -- name    : Formalism.MainNotions.Proposition5Numerics.IsMH.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:41:37.186418+00:00
 -- url     : https://prove2.me/theorems/175ca1a6-2f1d-5d7b-8907-7915237a10d5

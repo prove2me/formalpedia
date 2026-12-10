@@ -57775,10 +57775,10 @@
 {"parent": "WeldedTreeLB.lemma_3_17", "child": "WeldedTreeLB_Basic", "via": ["statement"]}
 {"parent": "WeldedTreeLB.lemma_3_17", "child": "WeldedTreeLB_Welded", "via": ["statement"]}
 {"parent": "WeldedTreeLB.lemma_3_17", "child": "WeldedTreeLB_Params", "via": ["statement"]}
-{"parent": "GlobalTheory.T.complexUniformisation_components_covolume_eq", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FirstIndexEqOfUnfolded", "via": ["statement"]}
-{"parent": "GlobalTheory.T.complexUniformisation_components_covolume_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplexUniformisationComponentsCovolumeEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.complexUniformisation_components_covolume_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplexUniformisationComponentsCovolumeEqStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.complexUniformisation_components_covolume_eq", "child": "Formalism_LocalToGlobal_ProjectiveLattices_UnFree", "via": ["statement"]}
+{"parent": "GlobalTheory.T.complexUniformisation_components_covolume_eq", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FirstIndexEqOfUnfolded", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.complexUniformisation_components_covolume_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplexUniformisationComponentsCovolumeEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.complexUniformisation_components_covolume_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplexUniformisationComponentsCovolumeEqStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.complexUniformisation_components_covolume_eq", "child": "Formalism_LocalToGlobal_ProjectiveLattices_UnFree", "via": ["solution", "statement"]}
 {"parent": "TDHamSim.OptimalQuery.lemma_10", "child": "TDHamSim_OptimalQuery_Continuous", "via": ["statement"]}
 {"parent": "GlobalTheory.GlueDense.ext_of_fromSpecStalk", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalSectionsFlatMonomorphism", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GlueDense.ext_of_fromSpecStalk", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
@@ -70264,13 +70264,13 @@
 {"parent": "FaginSpectra.theorem_14", "child": "FaginSpectra_Classes", "via": ["statement"]}
 {"parent": "FaginSpectra.theorem_14", "child": "FaginSpectra_Binary", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3091", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.KerInert.Rep.curve_dictionary", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_RepDict", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.Rep.curve_dictionary", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_CoeffPowEqZeroOfCc", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.Rep.curve_dictionary", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsRepDict", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.Rep.curve_dictionary", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_MMRead", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.Rep.curve_dictionary", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_FormalExponentialAgree", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.Rep.curve_dictionary", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_JetsModel", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.Rep.curve_dictionary", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_ExistsWittSeriesInverseFormalGroupIso", "via": ["statement"]}
+{"parent": "Formalism.L2.KerInert.Rep.curve_dictionary", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_RepDict", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.Rep.curve_dictionary", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_CoeffPowEqZeroOfCc", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.Rep.curve_dictionary", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsRepDict", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.Rep.curve_dictionary", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_MMRead", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.Rep.curve_dictionary", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_FormalExponentialAgree", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.Rep.curve_dictionary", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_JetsModel", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.Rep.curve_dictionary", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_ExistsWittSeriesInverseFormalGroupIso", "via": ["solution", "statement"]}
 {"parent": "TCS500_Check_7210", "child": "TCS500_D_Interaction", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.Deco.SameOff.dia", "child": "Formalism_LocalToGlobal_Columns_TiedLv", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.Deco.SameOff.dia", "child": "Formalism_LocalToGlobal_Columns_TiedUpDnLoc", "via": ["solution", "statement"]}

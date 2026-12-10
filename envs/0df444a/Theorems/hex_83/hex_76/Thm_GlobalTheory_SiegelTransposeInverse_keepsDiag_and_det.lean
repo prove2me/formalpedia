@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_76.Thm_GlobalTheory_SiegelTransposeInverse_keepsDiag_and_det
 -- name    : GlobalTheory.SiegelTransposeInverse.keepsDiag_and_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:18:18.892039+00:00
 -- url     : https://prove2.me/theorems/8376b0fa-9668-5f1e-8e2f-92b3485ebd75

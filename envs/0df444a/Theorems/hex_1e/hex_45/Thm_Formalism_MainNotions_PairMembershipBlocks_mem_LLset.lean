@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_45.Thm_Formalism_MainNotions_PairMembershipBlocks_mem_LLset
 -- name    : Formalism.MainNotions.PairMembershipBlocks.mem_LLset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:43:22.560352+00:00
 -- url     : https://prove2.me/theorems/1e45c243-af93-508d-a807-49e63fcca1a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_66.Thm_GlobalTheory_AbDual_IsCorrForm_isPolForm
 -- name    : GlobalTheory.AbDual.IsCorrForm.isPolForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:49:48.306582+00:00
 -- url     : https://prove2.me/theorems/b3661b15-43a6-5c7c-9bab-4232034e882f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_1c.Thm_GlobalTheory_T_exists_affine_stable_lie_eigenspace_frame
 -- name    : GlobalTheory.T.exists_affine_stable_lie_eigenspace_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:12:59.057795+00:00
 -- url     : https://prove2.me/theorems/031c8c79-29c1-53ca-8346-e37d83f25e7b

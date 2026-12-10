@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d6.Thm_Kyprianou_Ch02_compensatedSmallJumpUniformLimitHasIndependentIncrementsV1
 -- name    : Kyprianou.Ch02.compensatedSmallJumpUniformLimitHasIndependentIncrementsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T19:45:31.095149+00:00
 -- url     : https://prove2.me/theorems/8fd675ad-3245-4d0d-aa78-228e70255e3b

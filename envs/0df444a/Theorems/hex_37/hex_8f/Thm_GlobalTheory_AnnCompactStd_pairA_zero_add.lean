@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_8f.Thm_GlobalTheory_AnnCompactStd_pairA_zero_add
 -- name    : GlobalTheory.AnnCompactStd.pairA_zero_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:46:02.222667+00:00
 -- url     : https://prove2.me/theorems/378f4d87-8cf7-5e9b-91bc-787094c89996

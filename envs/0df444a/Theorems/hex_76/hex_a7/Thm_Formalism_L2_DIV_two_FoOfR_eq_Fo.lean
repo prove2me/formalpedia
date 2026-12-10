@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a7.Thm_Formalism_L2_DIV_two_FoOfR_eq_Fo
 -- name    : Formalism.L2.DIV.two_FoOfR_eq_Fo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:41:05.38108+00:00
 -- url     : https://prove2.me/theorems/76a78a04-93f5-5f8d-9a48-484b57dd65ee

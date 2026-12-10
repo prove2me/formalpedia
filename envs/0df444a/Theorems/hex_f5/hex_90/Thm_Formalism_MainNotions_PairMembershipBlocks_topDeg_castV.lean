@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_90.Thm_Formalism_MainNotions_PairMembershipBlocks_topDeg_castV
 -- name    : Formalism.MainNotions.PairMembershipBlocks.topDeg_castV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:45:23.911387+00:00
 -- url     : https://prove2.me/theorems/f59086f0-88fe-5f90-9fd2-282245056943

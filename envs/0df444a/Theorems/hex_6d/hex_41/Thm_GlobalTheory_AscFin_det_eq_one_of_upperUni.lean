@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_41.Thm_GlobalTheory_AscFin_det_eq_one_of_upperUni
 -- name    : GlobalTheory.AscFin.det_eq_one_of_upperUni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:43:20.574497+00:00
 -- url     : https://prove2.me/theorems/6d4130ca-199a-540c-9a0d-b818472864cf

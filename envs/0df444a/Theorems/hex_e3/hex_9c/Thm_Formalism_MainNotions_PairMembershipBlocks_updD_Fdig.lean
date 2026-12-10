@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_9c.Thm_Formalism_MainNotions_PairMembershipBlocks_updD_Fdig
 -- name    : Formalism.MainNotions.PairMembershipBlocks.updD_Fdig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:45:49.66987+00:00
 -- url     : https://prove2.me/theorems/e39ceaf0-ec14-5704-a968-e6ad3536ebfe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_7c.Thm_GlobalTheory_SwSecMem_swSec_mul
 -- name    : GlobalTheory.SwSecMem.swSec_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:14:55.708691+00:00
 -- url     : https://prove2.me/theorems/ff7c076d-9359-58e3-9d62-17b8992ab00f

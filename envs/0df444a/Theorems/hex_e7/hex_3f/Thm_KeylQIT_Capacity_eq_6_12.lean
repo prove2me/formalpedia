@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_3f.Thm_KeylQIT_Capacity_eq_6_12
 -- name    : KeylQIT.Capacity.eq_6_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:23:45.177383+00:00
 -- url     : https://prove2.me/theorems/e73ff8cc-78f5-5cf1-a564-e070bd1a4041

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a1.Thm_GlobalTheory_AbDual_push_push
 -- name    : GlobalTheory.AbDual.push_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:49:51.489483+00:00
 -- url     : https://prove2.me/theorems/0ea19855-c9a6-592c-bd83-3d0b651789d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_54.Thm_GlobalTheory_MBLow_OrdRing_dvd_of_res_dvd
 -- name    : GlobalTheory.MBLow.OrdRing.dvd_of_res_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:56:07.03758+00:00
 -- url     : https://prove2.me/theorems/e6549212-eb8e-50f1-a6e7-4bdb77bb7ef9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f4.Thm_GlobalTheory_ChernReg_rho_const
 -- name    : GlobalTheory.ChernReg.rho_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:14:56.313466+00:00
 -- url     : https://prove2.me/theorems/fef40cf1-f215-50f9-977a-8014db28f148

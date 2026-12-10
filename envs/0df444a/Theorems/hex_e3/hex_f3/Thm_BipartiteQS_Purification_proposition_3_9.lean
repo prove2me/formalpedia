@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f3.Thm_BipartiteQS_Purification_proposition_3_9
 -- name    : BipartiteQS.Purification.proposition_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:00:35.591069+00:00
 -- url     : https://prove2.me/theorems/e3f3b558-676c-53d0-81f0-4adde41c9cda

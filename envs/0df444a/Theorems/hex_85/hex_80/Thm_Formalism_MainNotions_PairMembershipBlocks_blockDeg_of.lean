@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_80.Thm_Formalism_MainNotions_PairMembershipBlocks_blockDeg_of
 -- name    : Formalism.MainNotions.PairMembershipBlocks.blockDeg_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:42:30.81009+00:00
 -- url     : https://prove2.me/theorems/8580c22d-6d37-5ad0-b55e-92b9bc2132d2

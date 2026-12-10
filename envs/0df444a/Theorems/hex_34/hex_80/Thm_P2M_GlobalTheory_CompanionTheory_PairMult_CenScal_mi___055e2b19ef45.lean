@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_80.Thm_P2M_GlobalTheory_CompanionTheory_PairMult_CenScal_mi___055e2b19ef45
 -- name    : P2M_GlobalTheory_CompanionTheory_PairMult_CenScal_mi___055e2b19ef45
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:45:54.711248+00:00
 -- url     : https://prove2.me/theorems/3480a8f7-8d82-56ac-9ce9-a5d52abf55b5

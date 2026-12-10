@@ -87483,7 +87483,7 @@
 {"parent": "TenChallenges.challenge_03_r4", "child": "TenChallenges_Challenge_03", "via": ["statement"]}
 {"parent": "TenChallenges.challenge_03_r5", "child": "TenChallenges_Challenge_03", "via": ["statement"]}
 {"parent": "TenChallenges.challenge_03_r6", "child": "TenChallenges_Challenge_03", "via": ["statement"]}
-{"parent": "TenChallenges.challenge_04", "child": "TenChallenges_Challenge_04", "via": ["statement"]}
+{"parent": "TenChallenges.challenge_04", "child": "TenChallenges_Challenge_04", "via": ["solution", "statement"]}
 {"parent": "TenChallenges.challenge_04_disproof", "child": "OAI.SidorenkoCounterexample.main", "via": ["solution"]}
 {"parent": "TenChallenges.challenge_04_disproof", "child": "TenChallenges_Challenge_04", "via": ["solution", "statement"]}
 {"parent": "TenChallenges.challenge_04_r1", "child": "TenChallenges_Challenge_04", "via": ["solution", "statement"]}

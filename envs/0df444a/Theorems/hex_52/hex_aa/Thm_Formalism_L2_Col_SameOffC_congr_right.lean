@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_aa.Thm_Formalism_L2_Col_SameOffC_congr_right
 -- name    : Formalism.L2.Col.SameOffC.congr_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:43:49.829729+00:00
 -- url     : https://prove2.me/theorems/52aa72d6-d09e-547e-85ae-832b55e93fd4

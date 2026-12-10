@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d9.Thm_GlobalTheory_EvalAtZero_det_UX
 -- name    : GlobalTheory.EvalAtZero.det_UX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:45:17.541986+00:00
 -- url     : https://prove2.me/theorems/e5d9b156-2e82-53ab-b91d-d8631c39bdab

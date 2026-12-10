@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_50.Thm_GlobalTheory_HCF_Tail_span_left
 -- name    : GlobalTheory.HCF.Tail.span_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:44:49.064172+00:00
 -- url     : https://prove2.me/theorems/8c50db4d-f60c-56f1-8627-07f6a24563a1

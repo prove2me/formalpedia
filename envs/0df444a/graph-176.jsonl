@@ -40923,37 +40923,37 @@
 {"parent": "GlobalTheory.T.exists_cotangent_frame_smooth_groupScheme", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCotangentFrameSmoothGroupScheme", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_cotangent_frame_smooth_groupScheme", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCotangentFrameSmoothGroupSchemeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_cotangent_frame_smooth_groupScheme", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_QuasiCompactZeroSec", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "Formalism.L2.Col.HiRel.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.ZM.TMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumInertPlaceStandardCayleyPair", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsPairingSingleNe", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.SmGL.IsSmoothChar.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.HeckeParts.CentralRel.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.DoubleCosetAdjoint.Rel.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "Formalism.HermitianLatticeCounting.P.GoodMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.QuadSymbol.NormIndex.Nm.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumInertPlaceStandardCayleyPairStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn", "via": ["statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "Formalism.L2.Col.HiRel.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumInertPlaceStandardCayleyPair", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsPairingSingleNe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.SmGL.IsSmoothChar.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.HeckeParts.CentralRel.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.DoubleCosetAdjoint.Rel.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "Formalism.HermitianLatticeCounting.P.GoodMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "GlobalTheory.QuadSymbol.NormIndex.Nm.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumInertPlaceStandardCayleyPairStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SqZeroPt.cotMap_ptM_rhoM", "child": "GlobalTheory.Cartier.resG_self", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SqZeroPt.cotMap_ptM_rhoM", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HopfLaurent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SqZeroPt.cotMap_ptM_rhoM", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_MulEqZeroOfAppEqZero", "via": ["solution", "statement"]}

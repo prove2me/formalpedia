@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_63.Thm_GlobalTheory_BigTop_Fun_IPbProof_one_le_b
 -- name    : GlobalTheory.BigTop.Fun.IPbProof.one_le_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:44:26.28628+00:00
 -- url     : https://prove2.me/theorems/6263a13f-c2ff-5425-b76c-70dbaba73cb5

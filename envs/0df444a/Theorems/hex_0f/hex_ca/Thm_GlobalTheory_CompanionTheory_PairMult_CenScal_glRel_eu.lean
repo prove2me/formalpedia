@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ca.Thm_GlobalTheory_CompanionTheory_PairMult_CenScal_glRel_eu
 -- name    : GlobalTheory.CompanionTheory.PairMult.CenScal.glRel_eu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:46:30.841371+00:00
 -- url     : https://prove2.me/theorems/0fca6dd0-aaa4-5325-aab2-a8d721278f5b

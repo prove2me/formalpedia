@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch02.compensatedSmallJumpUniformLimitHasStationaryIncrementsV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-23T20:52:15.413043+00:00
 -- url     : https://prove2.me/submissions/2ee0e93f-7467-4200-8f5f-e14d8b3d2979
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_3d.hex_00.Thm_Kyprianou_Ch02_compensatedBandStationaryIncrementsV1
 import Theorems.hex_de.hex_6a.Thm_Kyprianou_Ch02_compensatedUniformLimitStationarityFromBandsV1

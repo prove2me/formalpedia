@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c5.Thm_GlobalTheory_MBLow_TanGauge_top_le_wchart
 -- name    : GlobalTheory.MBLow.TanGauge.top_le_wchart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:47:08.347303+00:00
 -- url     : https://prove2.me/theorems/fdc5a7b8-3001-5b4d-bdb0-99e4712960df

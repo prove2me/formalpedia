@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d5.Thm_GlobalTheory_EvalAtZero_heisO_smul
 -- name    : GlobalTheory.EvalAtZero.heisO_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:46:38.043422+00:00
 -- url     : https://prove2.me/theorems/72d504ab-c046-594f-a9f0-cde233f87f5b

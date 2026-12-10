@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e9.Thm_GlobalTheory_ClsCoreFromMix_isThetaFunO_smul_loc
 -- name    : GlobalTheory.ClsCoreFromMix.isThetaFunO_smul_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:58:34.396229+00:00
 -- url     : https://prove2.me/theorems/c8e9fe4e-9433-5191-aae8-d9137bca23de

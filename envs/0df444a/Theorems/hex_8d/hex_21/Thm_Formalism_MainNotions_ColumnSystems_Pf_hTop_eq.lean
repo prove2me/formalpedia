@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_21.Thm_Formalism_MainNotions_ColumnSystems_Pf_hTop_eq
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.hTop_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:41:10.193946+00:00
 -- url     : https://prove2.me/theorems/8d216afa-e790-59e6-99ce-746c22d037ec

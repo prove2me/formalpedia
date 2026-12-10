@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_42.Thm_GlobalTheory_SplitFactorIdem_adj_scalar
 -- name    : GlobalTheory.SplitFactorIdem.adj_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:15:18.352009+00:00
 -- url     : https://prove2.me/theorems/b842d0a2-9b91-5b1d-b79e-fdcda5287ed1

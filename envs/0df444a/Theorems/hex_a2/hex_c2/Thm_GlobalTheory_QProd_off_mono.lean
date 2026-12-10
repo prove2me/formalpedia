@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c2.Thm_GlobalTheory_QProd_off_mono
 -- name    : GlobalTheory.QProd.off_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:14:51.116794+00:00
 -- url     : https://prove2.me/theorems/a2c2ee83-0037-50dd-910c-e2b946ad2089

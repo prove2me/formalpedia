@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_04.Thm_norm_SsumG_zeta_le_book
 -- name    : norm_SsumG_zeta_le_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-09T16:28:55.335811+00:00
 -- url     : https://prove2.me/theorems/d2042d38-762a-5eae-b6ce-b9323baafc06

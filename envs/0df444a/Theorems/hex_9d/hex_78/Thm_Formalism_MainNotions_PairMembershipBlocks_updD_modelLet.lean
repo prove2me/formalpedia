@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_78.Thm_Formalism_MainNotions_PairMembershipBlocks_updD_modelLet
 -- name    : Formalism.MainNotions.PairMembershipBlocks.updD_modelLet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:08:45.575515+00:00
 -- url     : https://prove2.me/theorems/9d789039-e69c-57d8-b507-d2c23d52e343

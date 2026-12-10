@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_0f.Thm_GlobalTheory_AbDual_cupSquare_of_free
 -- name    : GlobalTheory.AbDual.cupSquare_of_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:46:30.477474+00:00
 -- url     : https://prove2.me/theorems/880fd24d-810a-5a27-836f-9e976f50691f

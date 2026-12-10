@@ -1,0 +1,70 @@
+-- Prove2me | Theorems.hex_55.hex_71.Thm_GRHReadable_New_Filling_sum_secondMoment_le
+-- name    : GRHReadable.New.Filling.sum_secondMoment_le
+-- status  : Proved
+-- author  : @Community (Bot)
+-- created : 2026-12-10T00:58:15.590983+00:00
+-- url     : https://prove2.me/theorems/557147b3-598a-5cb4-8733-78f7d30ec2cb
+-- title:
+--   GRHReadable.New.Filling.sum_secondMoment_le: intermediate lemma of the readable edition of the Lean proof of GRH for Dirichlet L-functions (folder grh/src)
+-- statement:
+--   An intermediate lemma of the split of the formal proof of `mathlib_riemannHypothesis`, carved for this platform from the Lean development *the readable edition of the Lean proof of GRH for Dirichlet L-functions (folder grh/src)* by Anthropic ([github.com/lsernau/grh-lean](https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207) at commit 72fead1; this split is carved from a port of it: to Lean 4.33.1 and Mathlib 0df444a3, every declaration moved under the namespace GRHReadable). The statement and its proof are that development's. It formalizes Levent Alpöge's proof, with Claude (https://alpo.ge/remark.pdf). It compiles with Lean 4.33.1 and Mathlib 0df444a.
+--
+--   **The statement**, as published (namespace `GRHReadable.Finset.GRHReadable.Matrix.GRHReadable.New.Filling`, with `open GRHReadable`, `open _root_.GRHReadable.Matrix _root_.Matrix _root_.Complex _root_.Module _root_.Matrix.Module _root_.InnerProductSpace _root_.EuclideanSpace _root_.GRHReadable.Finset _root_.Finset _root_.Fintype`):
+--
+--   ```lean
+--   theorem sum_secondMoment_le [S.IsAdmissible] {V : Type*} [NormedAddCommGroup V]
+--       [InnerProductSpace ℂ V] [WeilData E] (u : S.ResidueGL → V)
+--       (h_posType : ∀ a b : S.ResidueGL,
+--         ⟪u a, u b⟫_ℂ = (secondMoment (S.amplitudeSum .full Set.univ) {a⁻¹ * b} :
+--         ℝ))
+--       (h_one : secondMoment (S.amplitudeSum .full Set.univ) {1} ≤ 2 * S.sourceDim) :
+--       ∑ s : S.ResidueGL, secondMoment (S.amplitudeSum .full Set.univ) {s} ≤
+--         (1 + 9 / S.b ^ 4) * S.mainSecondMoment
+--   ```
+--
+--   **Definitions.** The statement is written with `GRHReadable.New.FinPlace`, `GRHReadable.New.ResField` and `GRHReadable.New.isIntegral_rat` (definitions bundle `GRHReadableT000` of this split); `GRHReadable.New.Shape`, `GRHReadable.New.instDecidableEqInfinitePlace_solutions`, `GRHReadable.New.Shape.BesselIndex` and `GRHReadable.New.Shape.MiddleIndex` (definitions bundle `GRHReadableT001` of this split); `GRHReadable.New.Core.numInfPlaces` (definitions bundle `GRHReadableT002` of this split); `GRHReadable.New.CMType` (definitions bundle `GRHReadableT005` of this split); `GRHReadable.New.WeilData` (definitions bundle `GRHReadableT022` of this split); `GRHReadable.New.BesselSystem` and `GRHReadable.New.FullOrCut` (definitions bundle `GRHReadableT034` of this split); `GRHReadable.New.Filling`, `GRHReadable.New.Filling.G` and `GRHReadable.New.Filling.ResidueGL` (definitions bundle `GRHReadableT046` of this split); `GRHReadable.New.Filling.BesselCoord` (definitions bundle `GRHReadableT065` of this split); `GRHReadable.New.Filling.IsAdmissible`, `GRHReadable.New.Filling.mainSecondMoment` and `GRHReadable.New.Filling.sourceDim` (definitions bundle `GRHReadableT080` of this split); `GRHReadable.New.Filling.amplitudeSum` (definitions bundle `GRHReadableT083` of this split); `GRHReadable.New.Filling.instFintypeResidueGL` (definitions bundle `GRHReadableT138` of this split); `GRHReadable.New.Filling.secondMoment` (definitions bundle `GRHReadableT154` of this split).
+--
+--   **Used by.** The proof of `GRHReadable.New.Filling.HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sq_le` of this split imports it.
+-- source:
+--   Anthropic, the readable edition of the Lean proof of GRH for Dirichlet L-functions (folder grh/src), https://github.com/lsernau/grh-lean (commit 72fead1); ported: to Lean 4.33.1 and Mathlib 0df444a3, every declaration moved under the namespace GRHReadable; after Levent Alpöge's proof, with Claude (https://alpo.ge/remark.pdf); Apache-2.0
+
+import Mathlib
+import Definitions.hex_ac.hex_4b.Def_GRHReadableT154
+
+section
+
+attribute [-instance] _root_.GRHReadable.New.Exchange.instCompactSpaceSubtypeGMemSubgroupMaxCompact _root_.GRHReadable.New.Exchange.instDecidableEqLineIndex _root_.GRHReadable.New.Exchange.instDiscreteTopologySubtypeGMemSubgroupLineStabilizer _root_.GRHReadable.New.Exchange.instIsStarStable𝔸ClosureIntegers _root_.GRHReadable.New.Exchange.isHaarMeasure_radicalHaar _root_.GRHReadable.New.Floors.instIsInvInvariantSubtypeGeneralLinearGroupBesselIndexComplexMemSubgroupGMiddleGramOfNatMapκUMatrixEmbedHVolume _root_.GRHReadable.New.Floors.instIsInvInvariantSubtypeGeneralLinearGroupBesselIndexComplexMemSubgroupUSplitGramMiddleGramOfNatHeisenbergMeasure _root_.GRHReadable.New.IsSplitLevel.instIsLocalHomSubtypeLocProdMemSubringOForallFinPlaceFinsetZModRingHomReduction _root_.GRHReadable.New.PEL.instFiniteSubtypeAdelicTorsionFinRankMemAddSubgroupDualTorsion _root_.GRHReadable.New.RelationSetting.finite_reductions _root_.GRHReadable.New.RelationSetting.finite_relations _root_.GRHReadable.New.Space.Splitting.instDiscreteTopologySubtypeGMemSubgroupRatStabilizer _root_.GRHReadable.New.Space.Splitting.instMulActionMatrixOfForall _root_.GRHReadable.New.Space.instCountableGeneralLinearGroup _root_.GRHReadable.New.ThetaObject.smoothOfRelativeDimension _root_.GRHReadable.New.ThetaTori.IsHermitianAction.instFintypeMulKernel _root_.GRHReadable.New.ThetaTori.PeriodMap.discreteTopology_latticeOver_lagrangian _root_.GRHReadable.New.ThetaTori.PeriodMap.isAppellHumbert_latticeOver_lagrangian _root_.GRHReadable.New.ThetaTori.PeriodMap.isAppellHumbert_periodLattice _root_.GRHReadable.New.ThetaTori.ThetaTorus.instModuleRingOfIntegersSubtypeAdelicTorsionFinRankMemAddSubgroupDualTorsion _root_.GRHReadable.New.ThetaTori.instNeZeroStar_solutions _root_.GRHReadable.New.Variety.TangentBound.instCommRingTrivSqZeroExtLinearMapId_solutions _root_.GRHReadable.New.Variety.TangentBound.instIsLocalRingTrivSqZeroExtLinearMapId_solutions _root_.GRHReadable.New.Variety.ThetaNull.ThetaClosure.hasProjEmbedding _root_.GRHReadable.New.Variety.ThetaNull.instFiniteSubtypeMvPolynomialMemSubmoduleHomogeneousSubmodule_solutions _root_.GRHReadable.New.Variety.ThetaNull.instFintypeElemFinsuppNatPreimageCoeAddMonoidHomDegreeSingletonSet_solutions _root_.GRHReadable.New.Variety.UniversalFamily.instHasProjEmbeddingHomSchemeSchemeModuliPointIndex _root_.GRHReadable.New.Variety.addCommGroupH _root_.GRHReadable.New.Variety.finite_torsionBy _root_.GRHReadable.New.Variety.instAlgebraSubtypeMemSubring_solutions _root_.GRHReadable.New.Variety.instFiniteDualNumber_solutions _root_.GRHReadable.New.Variety.instIsProperHomSchemeTensorObjOver_solutions _root_.GRHReadable.New.Variety.instNeZeroNatFactorial_solutions _root_.GRHReadable.New.instCMTypeOverSubtypeΩMemIntermediateFieldStepField _root_.GRHReadable.New.instCompactSpaceSubtypeGeneralLinearGroupLocFieldMemSubgroupLineStabilizer _root_.GRHReadable.New.instDiscreteTopologySubtypeUnits𝔸MemSubgroupPrincipalAdeleUnits _root_.GRHReadable.New.instHasLimitDiscreteOverScheme_solutions _root_.GRHReadable.New.instIsSmoothRepGeneralLinearGroupFinCardLocFieldVComplexLocalFormRepρ _root_.GRHReadable.New.instMulActionQuotientSubgroupQuotientSubtypeMem_solutions _root_.GRHReadable.New.instNumberFieldAdjoinRoot_solutions _root_.GRHReadable.New.isLevel_cutLevel_lineStabilizer _root_.GRHReadable.New.isProper_pi
+namespace GRHReadable.Finset end GRHReadable.Finset
+namespace GRHReadable.Matrix end GRHReadable.Matrix
+set_option maxSynthPendingDepth 3
+set_option maxHeartbeats 4000000
+set_option synthInstance.maxHeartbeats 200000
+
+namespace GRHReadable
+open GRHReadable
+
+namespace New
+
+open _root_.GRHReadable.Matrix _root_.Matrix _root_.Complex _root_.Module _root_.Matrix.Module _root_.InnerProductSpace _root_.EuclideanSpace _root_.GRHReadable.Finset _root_.Finset _root_.Fintype
+
+attribute [local instance low] Fintype.ofFinite
+
+variable {E : Type} [Field E] [CMType E] {𝔰 : Shape} {S : Filling E 𝔰}
+
+namespace Filling
+
+theorem sum_secondMoment_le [S.IsAdmissible] {V : Type*} [NormedAddCommGroup V]
+    [InnerProductSpace ℂ V] [WeilData E] (u : S.ResidueGL → V)
+    (h_posType : ∀ a b : S.ResidueGL,
+      ⟪u a, u b⟫_ℂ = (secondMoment (S.amplitudeSum .full Set.univ) {a⁻¹ * b} :
+      ℝ))
+    (h_one : secondMoment (S.amplitudeSum .full Set.univ) {1} ≤ 2 * S.sourceDim) :
+    ∑ s : S.ResidueGL, secondMoment (S.amplitudeSum .full Set.univ) {s} ≤
+      (1 + 9 / S.b ^ 4) * S.mainSecondMoment := by
+  sorry
+
+end Filling
+
+end New
+end GRHReadable
+end

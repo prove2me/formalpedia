@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a4.Thm_GlobalTheory_AscFinSupp_eq_zero_of_parts
 -- name    : GlobalTheory.AscFinSupp.eq_zero_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:41:47.899379+00:00
 -- url     : https://prove2.me/theorems/e3a4eef3-4375-5bb4-b143-ad7ed015af16

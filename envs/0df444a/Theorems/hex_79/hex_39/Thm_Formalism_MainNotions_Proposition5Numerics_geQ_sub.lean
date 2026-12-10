@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_39.Thm_Formalism_MainNotions_Proposition5Numerics_geQ_sub
 -- name    : Formalism.MainNotions.Proposition5Numerics.geQ_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:00:52.649368+00:00
 -- url     : https://prove2.me/theorems/7939e5e0-2723-5566-aba5-f2eb02e626fb

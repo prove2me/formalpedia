@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_1c.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_TI_sE_smul_left
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.TI.sE_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:45:35.715978+00:00
 -- url     : https://prove2.me/theorems/ac1c5b82-a609-5ee4-8303-cdbeaebd640a

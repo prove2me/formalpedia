@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_52.Thm_Kyprianou_Ch10_Draft_exercise_10_3_ii_tilted_right_continuous
 -- name    : Kyprianou.Ch10.Draft.exercise_10_3_ii_tilted_right_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-09T06:07:10.811241+00:00
 -- url     : https://prove2.me/theorems/b1529310-a8dc-593f-81a2-03ec8aabe470

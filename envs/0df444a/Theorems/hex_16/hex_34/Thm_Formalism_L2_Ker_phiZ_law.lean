@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_34.Thm_Formalism_L2_Ker_phiZ_law
 -- name    : Formalism.L2.Ker.phiZ_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:42:22.668608+00:00
 -- url     : https://prove2.me/theorems/1634aee7-d81f-58e6-a18d-5893cb7f3a55

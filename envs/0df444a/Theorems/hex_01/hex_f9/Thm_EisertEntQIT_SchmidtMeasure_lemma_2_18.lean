@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f9.Thm_EisertEntQIT_SchmidtMeasure_lemma_2_18
 -- name    : EisertEntQIT.SchmidtMeasure.lemma_2_18
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:08:34.14726+00:00
 -- url     : https://prove2.me/theorems/01f9d14a-5659-51dd-99aa-496acdc4ce31

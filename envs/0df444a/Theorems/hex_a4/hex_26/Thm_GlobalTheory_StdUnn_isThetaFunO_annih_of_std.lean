@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_26.Thm_GlobalTheory_StdUnn_isThetaFunO_annih_of_std
 -- name    : GlobalTheory.StdUnn.isThetaFunO_annih_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:43:15.779939+00:00
 -- url     : https://prove2.me/theorems/a426da77-027b-5d1b-a890-f81140c612d0

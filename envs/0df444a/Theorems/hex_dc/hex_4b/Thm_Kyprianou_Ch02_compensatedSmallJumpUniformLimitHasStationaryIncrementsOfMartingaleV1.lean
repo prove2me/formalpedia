@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_4b.Thm_Kyprianou_Ch02_compensatedSmallJumpUniformLimitHasStationaryIncrementsOfMartingaleV1
 -- name    : Kyprianou.Ch02.compensatedSmallJumpUniformLimitHasStationaryIncrementsOfMartingaleV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T20:41:16.251156+00:00
 -- url     : https://prove2.me/theorems/dc4b1485-aa4f-4c53-8e03-859b875eb378

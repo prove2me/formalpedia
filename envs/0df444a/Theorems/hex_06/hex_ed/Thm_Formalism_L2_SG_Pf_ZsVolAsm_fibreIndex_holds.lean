@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ed.Thm_Formalism_L2_SG_Pf_ZsVolAsm_fibreIndex_holds
 -- name    : Formalism.L2.SG.Pf.ZsVolAsm.fibreIndex_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:06:45.987486+00:00
 -- url     : https://prove2.me/theorems/06ed15b9-49f4-5c1b-a3c4-d9aac70695eb

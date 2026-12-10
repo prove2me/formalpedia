@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e9.Thm_GlobalTheory_LocM_SharedLaws_isProper_toroidalModel_structureMap
 -- name    : GlobalTheory.LocM.SharedLaws.isProper_toroidalModel_structureMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:48:04.070677+00:00
 -- url     : https://prove2.me/theorems/51e97ab1-f173-5151-b759-41702e79406c

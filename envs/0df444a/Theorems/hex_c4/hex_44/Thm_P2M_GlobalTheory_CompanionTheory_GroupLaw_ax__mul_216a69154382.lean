@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_c4.hex_44.Thm_P2M_GlobalTheory_CompanionTheory_GroupLaw_ax__mul_216a69154382
+-- name    : P2M_GlobalTheory_CompanionTheory_GroupLaw_ax__mul_216a69154382
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-12-10T01:12:51.668373+00:00
+-- url     : https://prove2.me/theorems/c4446fbe-80f4-5518-998b-318fa0d1ad09
+-- title:
+--   P2 M Global Theory Companion Theory Group Law ax  mul 216a69154382: P2 M Global Theory Companion Theory Group Law ax  mul 216a69154382
+-- statement:
+--   The P2 M Global Theory Companion Theory Group Law ax  mul 216a69154382 construction uses the P2 M Global Theory Companion Theory Group Law ax  mul 216a69154382 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/BilinearStatementWithDescentHypotheses.lean#L522-L523
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/BilinearStatementWithDescentHypotheses.lean#L522-L523
+
+import Mathlib
+import Definitions.hex_7e.hex_2c.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_HodgeWedgeFields_H1CommutesBaseChange
+import Definitions.hex_1f.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CechTripleRestrictCompositeInjectiveSecond
+import Definitions.hex_42.hex_c5.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrystallinePull2SumCup_58eb8b9f79a66057
+import Definitions.hex_79.hex_2d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BilinearStatementWithDescentHypotheses
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TensorProduct Opposite MonoidalCategory CartesianMonoidalCategory MonObj KaehlerDifferential
+open ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.Semi GlobalTheory.CatCoh GlobalTheory.Cris GlobalTheory.CechDR MainStatements.Hodge
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.GroupLaw
+variable {R : Type} [CommRing R]
+variable (A : Over (Sp R)) [GrpObj A]
+
+theorem P2M_GlobalTheory_CompanionTheory_GroupLaw_ax__mul_216a69154382 : ax₂ A ≫ (μ : A ⊗ A ⟶ A) = 𝟙 A := by sorry
+
+alias «GlobalTheory».«CompanionTheory».«GroupLaw».«ax₂_mul» := P2M_GlobalTheory_CompanionTheory_GroupLaw_ax__mul_216a69154382

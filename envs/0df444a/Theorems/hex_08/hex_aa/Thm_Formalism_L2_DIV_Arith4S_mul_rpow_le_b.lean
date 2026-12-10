@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_aa.Thm_Formalism_L2_DIV_Arith4S_mul_rpow_le_b
 -- name    : Formalism.L2.DIV.Arith4S.mul_rpow_le_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:48:28.491388+00:00
 -- url     : https://prove2.me/theorems/08aabd50-4437-5d12-864a-55094fc5386e

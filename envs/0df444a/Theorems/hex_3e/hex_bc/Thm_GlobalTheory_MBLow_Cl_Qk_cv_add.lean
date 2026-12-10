@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_bc.Thm_GlobalTheory_MBLow_Cl_Qk_cv_add
 -- name    : GlobalTheory.MBLow.Cl.Qk.cv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:10:03.174625+00:00
 -- url     : https://prove2.me/theorems/3ebc85cc-8dcd-5e1b-8a4a-ae4dcd07f467

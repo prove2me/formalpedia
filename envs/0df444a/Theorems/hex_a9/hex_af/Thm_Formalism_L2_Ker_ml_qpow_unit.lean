@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_af.Thm_Formalism_L2_Ker_ml_qpow_unit
 -- name    : Formalism.L2.Ker.ml_qpow_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:00:18.053714+00:00
 -- url     : https://prove2.me/theorems/a9afc07d-fe4e-59cf-b4e3-8550d3fb8d1e

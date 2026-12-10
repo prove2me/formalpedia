@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_66.Thm_GlobalTheory_SepRows_SepProof_pairVec_comp_rho
 -- name    : GlobalTheory.SepRows.SepProof.pairVec_comp_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:52:29.977574+00:00
 -- url     : https://prove2.me/theorems/5a66ef3f-ea3e-5d85-8a38-814c9e7ab299

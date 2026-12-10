@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ea.Thm_Formalism_L2_Col_xp_mulLat_L
 -- name    : Formalism.L2.Col.xp_mulLat_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:41:49.136786+00:00
 -- url     : https://prove2.me/theorems/bcead9f8-cbab-5321-84e6-6dc7ca4324c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_39.Thm_GlobalTheory_SplitFactorIdem_cT_sub
 -- name    : GlobalTheory.SplitFactorIdem.cT_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:10:20.745816+00:00
 -- url     : https://prove2.me/theorems/15397ef2-bb1a-5666-a4d8-fb7cd4f057f9

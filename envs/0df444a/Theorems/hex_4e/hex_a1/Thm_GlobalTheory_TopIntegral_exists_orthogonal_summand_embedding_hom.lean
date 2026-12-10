@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a1.Thm_GlobalTheory_TopIntegral_exists_orthogonal_summand_embedding_hom
 -- name    : GlobalTheory.TopIntegral.exists_orthogonal_summand_embedding_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:47:13.210183+00:00
 -- url     : https://prove2.me/theorems/4ea1685e-743b-550e-b64f-5a9847d2d06a

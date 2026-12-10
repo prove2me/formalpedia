@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c0.Thm_Formalism_L2_Ker_entB_mcongB
 -- name    : Formalism.L2.Ker.entB_mcongB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:06:53.793153+00:00
 -- url     : https://prove2.me/theorems/22c08bb6-a066-52c6-b26c-00603b886361

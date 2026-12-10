@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_af.Thm_Kyprianou_Ch02_compensatedUniformLimitIndependenceFromBandsV1
 -- name    : Kyprianou.Ch02.compensatedUniformLimitIndependenceFromBandsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T20:58:22.796272+00:00
 -- url     : https://prove2.me/theorems/cfaf63bc-77cd-4da2-ac24-59718849a576

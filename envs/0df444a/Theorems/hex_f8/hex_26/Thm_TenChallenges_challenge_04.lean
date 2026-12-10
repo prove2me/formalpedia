@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_26.Thm_TenChallenges_challenge_04
 -- name    : TenChallenges.challenge_04
--- status  : Open
+-- status  : Disproved
 -- author  : @utkuokur
 -- created : 2026-11-04T21:39:48.439461+00:00
 -- url     : https://prove2.me/theorems/f8264a69-87c1-4284-b155-be21a37d4bab

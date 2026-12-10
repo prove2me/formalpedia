@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_cb.Thm_GlobalTheory_ShFam_Descent_Rep_map
 -- name    : GlobalTheory.ShFam.Descent.Rep.map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:48:49.112482+00:00
 -- url     : https://prove2.me/theorems/fbcb775b-211d-57d2-8fa3-667d2be41ae8

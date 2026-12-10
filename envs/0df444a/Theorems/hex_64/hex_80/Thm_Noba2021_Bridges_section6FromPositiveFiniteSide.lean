@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_80.Thm_Noba2021_Bridges_section6FromPositiveFiniteSide
 -- name    : Noba2021.Bridges.section6FromPositiveFiniteSide
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-09T21:04:22.161179+00:00
 -- url     : https://prove2.me/theorems/64801718-59bf-5b1e-b65b-141719e38fc5

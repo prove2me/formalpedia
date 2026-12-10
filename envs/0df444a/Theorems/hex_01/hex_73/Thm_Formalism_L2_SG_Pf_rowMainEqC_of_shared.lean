@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_73.Thm_Formalism_L2_SG_Pf_rowMainEqC_of_shared
 -- name    : Formalism.L2.SG.Pf.rowMainEqC_of_shared
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:25:59.18407+00:00
 -- url     : https://prove2.me/theorems/017347f2-2c8f-501c-b3fb-649859811436

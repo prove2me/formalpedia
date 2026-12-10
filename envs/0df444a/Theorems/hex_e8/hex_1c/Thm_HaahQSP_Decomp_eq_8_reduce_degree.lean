@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_1c.Thm_HaahQSP_Decomp_eq_8_reduce_degree
 -- name    : HaahQSP.Decomp.eq_8_reduce_degree
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T17:28:49.151044+00:00
 -- url     : https://prove2.me/theorems/e81ca327-1d73-4e46-8ace-ed0f84bc7112

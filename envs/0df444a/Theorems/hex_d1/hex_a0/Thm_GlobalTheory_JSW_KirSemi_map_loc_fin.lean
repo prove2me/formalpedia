@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a0.Thm_GlobalTheory_JSW_KirSemi_map_loc_fin
 -- name    : GlobalTheory.JSW.KirSemi.map_loc_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:51:02.378138+00:00
 -- url     : https://prove2.me/theorems/d1a045f9-ab67-5844-88b6-e5bc570c1930

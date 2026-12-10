@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_2b.Thm_Formalism_L2_Col_tam_ratHom
 -- name    : Formalism.L2.Col.tam_ratHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:41:37.451865+00:00
 -- url     : https://prove2.me/theorems/152b7aca-ca3c-5174-b7fd-ccce2fcaa61f

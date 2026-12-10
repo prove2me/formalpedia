@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_49.Thm_Formalism_L2_GlobalTheoryTheory_ConcN_link_irreducible_all_rows
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcN.link_irreducible_all_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:03:41.570436+00:00
 -- url     : https://prove2.me/theorems/0e490a8d-e5ed-5513-a44a-34b15e0078d2

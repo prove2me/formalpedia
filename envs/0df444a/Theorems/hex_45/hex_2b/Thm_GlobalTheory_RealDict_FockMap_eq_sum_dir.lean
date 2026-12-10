@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_2b.Thm_GlobalTheory_RealDict_FockMap_eq_sum_dir
 -- name    : GlobalTheory.RealDict.FockMap.eq_sum_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:50:27.610209+00:00
 -- url     : https://prove2.me/theorems/452b91f8-b963-5466-8c50-9417fb40e9cf

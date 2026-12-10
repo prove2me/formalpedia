@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_15.Thm_Formalism_MainNotions_PairMembershipBlocks_memAtLe_iff
 -- name    : Formalism.MainNotions.PairMembershipBlocks.memAtLe_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:41:47.156609+00:00
 -- url     : https://prove2.me/theorems/c0151afb-afcc-50e0-b2e0-1b2a5a6d15e2

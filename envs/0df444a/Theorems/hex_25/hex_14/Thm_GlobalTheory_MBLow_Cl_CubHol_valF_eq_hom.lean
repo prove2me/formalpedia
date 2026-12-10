@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_14.Thm_GlobalTheory_MBLow_Cl_CubHol_valF_eq_hom
 -- name    : GlobalTheory.MBLow.Cl.CubHol.valF_eq_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:48:22.63843+00:00
 -- url     : https://prove2.me/theorems/2514737a-ac8d-5f4c-a58a-923b2dbde46c

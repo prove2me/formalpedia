@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_8e.Thm_Formalism_MainNotions_Proposition5Numerics_IsMH_zero
 -- name    : Formalism.MainNotions.Proposition5Numerics.IsMH.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:41:36.981474+00:00
 -- url     : https://prove2.me/theorems/c18e20fd-23d9-5baf-8f84-ea01b4c92ffd

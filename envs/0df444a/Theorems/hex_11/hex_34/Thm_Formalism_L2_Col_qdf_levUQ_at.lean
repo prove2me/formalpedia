@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_34.Thm_Formalism_L2_Col_qdf_levUQ_at
 -- name    : Formalism.L2.Col.qdf_levUQ_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:42:22.301328+00:00
 -- url     : https://prove2.me/theorems/1134d9e9-0a0a-565f-b1b5-9a635edc8944

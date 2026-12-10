@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_37.Thm_GlobalTheory_JetsOne_exists_haar
 -- name    : GlobalTheory.JetsOne.exists_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:46:36.963547+00:00
 -- url     : https://prove2.me/theorems/3a378743-28eb-5bad-9286-0d28f22a3f70

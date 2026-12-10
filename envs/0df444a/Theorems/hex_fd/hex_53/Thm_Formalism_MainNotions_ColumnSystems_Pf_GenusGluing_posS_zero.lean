@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_53.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_posS_zero
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.posS_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:41:23.689026+00:00
 -- url     : https://prove2.me/theorems/fd537e0f-cea0-5388-a1eb-29ceda3884d2

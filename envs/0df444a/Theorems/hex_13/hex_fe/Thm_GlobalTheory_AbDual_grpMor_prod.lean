@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_fe.Thm_GlobalTheory_AbDual_grpMor_prod
 -- name    : GlobalTheory.AbDual.grpMor_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:44:10.645503+00:00
 -- url     : https://prove2.me/theorems/13fe5f68-aa2d-5bf7-b01a-77e397d87ba5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_1a.Thm_Formalism_MainNotions_PairMembershipBlocks_withTh_TSet
 -- name    : Formalism.MainNotions.PairMembershipBlocks.withTh_TSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:05:01.234528+00:00
 -- url     : https://prove2.me/theorems/d51a4d23-0169-5598-9cd9-b0992fec376a

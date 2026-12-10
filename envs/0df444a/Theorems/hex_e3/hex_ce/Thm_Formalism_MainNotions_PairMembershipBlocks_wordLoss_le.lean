@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ce.Thm_Formalism_MainNotions_PairMembershipBlocks_wordLoss_le
 -- name    : Formalism.MainNotions.PairMembershipBlocks.wordLoss_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:59:09.679704+00:00
 -- url     : https://prove2.me/theorems/e3ced8bf-114d-5269-8140-4685645e622e

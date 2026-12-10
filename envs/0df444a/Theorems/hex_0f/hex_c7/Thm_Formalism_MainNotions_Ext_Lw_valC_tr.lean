@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c7.Thm_Formalism_MainNotions_Ext_Lw_valC_tr
 -- name    : Formalism.MainNotions.Ext.Lw.valC_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:50:30.464691+00:00
 -- url     : https://prove2.me/theorems/0fc7292e-0fa9-52b0-83f8-275065311ded

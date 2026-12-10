@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8e.Thm_GlobalTheory_T_weilDatum_inertPlace_standard_cayley_pair
 -- name    : GlobalTheory.T.weilDatum_inertPlace_standard_cayley_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:02:28.992392+00:00
 -- url     : https://prove2.me/theorems/a68ec8fa-25b4-5fea-8848-4d53a049d395

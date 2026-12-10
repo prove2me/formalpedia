@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_79.Thm_GlobalTheory_SchrFixFin_nonarch_finAdeles
 -- name    : GlobalTheory.SchrFixFin.nonarch_finAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:12:56.948265+00:00
 -- url     : https://prove2.me/theorems/317944c8-5bad-5f2e-bdce-a5e01530a835

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_43.Thm_Formalism_MainNotions_PairMembershipBlocks_castV_inj
 -- name    : Formalism.MainNotions.PairMembershipBlocks.castV_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:41:37.411033+00:00
 -- url     : https://prove2.me/theorems/5943ba1c-f36a-5c92-873c-f7b4c5acfb0d

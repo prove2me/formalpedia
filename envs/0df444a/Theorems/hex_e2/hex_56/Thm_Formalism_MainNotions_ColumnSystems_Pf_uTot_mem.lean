@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_56.Thm_Formalism_MainNotions_ColumnSystems_Pf_uTot_mem
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.uTot_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:30:41.349349+00:00
 -- url     : https://prove2.me/theorems/e2568774-4c5f-53d9-bcfe-b5ae50e22ec5

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch02.compensatedSmallJumpUniformLimitIsLevyV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-23T19:46:29.107428+00:00
 -- url     : https://prove2.me/submissions/49632992-a6d2-4b4b-837a-6eb08bf40cc1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_8f.hex_d6.Thm_Kyprianou_Ch02_compensatedSmallJumpUniformLimitHasIndependentIncrementsV1
 import Theorems.hex_d7.hex_70.Thm_Kyprianou_Ch02_compensatedSmallJumpUniformLimitHasStationaryIncrementsV1

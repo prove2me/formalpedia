@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ff.Thm_GlobalTheory_HeckeSup_not_dvd_level
 -- name    : GlobalTheory.HeckeSup.not_dvd_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:45:05.074388+00:00
 -- url     : https://prove2.me/theorems/35ff20c4-8b2f-5319-a1e0-13b24746fe94

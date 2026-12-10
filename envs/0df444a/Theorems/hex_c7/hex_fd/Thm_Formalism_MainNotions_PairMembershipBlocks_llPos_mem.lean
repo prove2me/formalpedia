@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_fd.Thm_Formalism_MainNotions_PairMembershipBlocks_llPos_mem
 -- name    : Formalism.MainNotions.PairMembershipBlocks.llPos_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:41:49.418196+00:00
 -- url     : https://prove2.me/theorems/c7fd82cb-9517-5228-94ab-6d3387cd61d0

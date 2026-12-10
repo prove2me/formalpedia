@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_f0.Thm_DoubleCorrRME_lemma_4_5
 -- name    : DoubleCorrRME.lemma_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T09:56:24.578831+00:00
 -- url     : https://prove2.me/theorems/75f06382-9259-4a34-8d77-9495da81cac3

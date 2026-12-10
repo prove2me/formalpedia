@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_42.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_posS_succ_lt
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.posS_succ_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:42:22.525829+00:00
 -- url     : https://prove2.me/theorems/2a42b6bf-fed0-5077-97b1-d7d56de8d61b

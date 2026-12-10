@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_46.Thm_GlobalTheory_T_hodge_tate_kernel_at_point
 -- name    : GlobalTheory.T.hodge_tate_kernel_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:04:57.148828+00:00
 -- url     : https://prove2.me/theorems/2046d548-edc6-53c5-9ebe-c1e319b65abe

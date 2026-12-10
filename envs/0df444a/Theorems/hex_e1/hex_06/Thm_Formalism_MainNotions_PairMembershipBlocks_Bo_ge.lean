@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_06.Thm_Formalism_MainNotions_PairMembershipBlocks_Bo_ge
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Bo_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:43:13.992385+00:00
 -- url     : https://prove2.me/theorems/e106446c-9a81-5b25-9893-a11f66d8cc3c

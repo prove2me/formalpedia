@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a2.Thm_Formalism_MainNotions_PairMembershipBlocks_updD_chainML
 -- name    : Formalism.MainNotions.PairMembershipBlocks.updD_chainML
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:07:49.132798+00:00
 -- url     : https://prove2.me/theorems/2ba2f040-5ab3-57b3-b0f3-023cd2d00843

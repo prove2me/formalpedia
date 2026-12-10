@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_86.Thm_Formalism_L2_KerInert_Rep_curve_dictionary
 -- name    : Formalism.L2.KerInert.Rep.curve_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:45:57.592732+00:00
 -- url     : https://prove2.me/theorems/b086c891-1e46-5d21-9259-cc8955f0a32f

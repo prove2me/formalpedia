@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_35.Thm_Formalism_MainNotions_Proposition5Numerics_multideg_add
 -- name    : Formalism.MainNotions.Proposition5Numerics.multideg_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:43:22.091966+00:00
 -- url     : https://prove2.me/theorems/b535bd6f-200c-58af-9157-81b9df76d175

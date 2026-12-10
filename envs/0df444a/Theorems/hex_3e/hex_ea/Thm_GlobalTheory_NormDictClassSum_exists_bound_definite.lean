@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ea.Thm_GlobalTheory_NormDictClassSum_exists_bound_definite
 -- name    : GlobalTheory.NormDictClassSum.exists_bound_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:14:53.669914+00:00
 -- url     : https://prove2.me/theorems/3eea105a-cc87-5a84-b24e-3c6918316729

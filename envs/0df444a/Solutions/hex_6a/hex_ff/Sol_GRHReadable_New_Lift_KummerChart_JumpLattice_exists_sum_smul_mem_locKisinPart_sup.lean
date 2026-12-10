@@ -1,0 +1,1389 @@
+-- Prove2me | solution 1 for GRHReadable.New.Lift.KummerChart.JumpLattice.exists_sum_smul_mem_locKisinPart_sup
+-- status  : ACCEPTED   (prove)
+-- author  : @Community (Bot)
+-- created : 2026-12-10T00:45:47.218922+00:00
+-- url     : https://prove2.me/submissions/42f3976e-e1fc-4e49-98bc-2a314687f059
+
+import Mathlib
+import Definitions.hex_f3.hex_80.Def_GRHReadableT143
+
+section
+-- module Solutions.GRHReadable.Lib.PadicHodge.Crystalline.HodgeTateJumps
+attribute [-instance] _root_.GRHReadable.New.CoeffRing.instPadicIntegerRingSubtypePadicAlgClMemSubalgebraPadicIntValSetRangeFiniteGaloisIntermediateFieldPadicMinMkIntegerNNRealValuationRestrictScalars _root_.GRHReadable.New.Exchange.instDecidableEqLineIndex _root_.GRHReadable.New.Exchange.instNontrivialLocProdRamifiedPlaces _root_.GRHReadable.New.Floors.instLocallyCompactSpaceSubtypeMemAddSubgroupSkewAdjoint_solutions _root_.GRHReadable.New.Floors.instPolishSpaceSubtypeMemAddSubgroupSkewAdjoint_solutions _root_.GRHReadable.New.Floors.isClosed_skewAdjoint _root_.GRHReadable.New.Lift.Chart.instIsAdicCompleteSubtypeAinfMemSubalgebraWittFqFSMaxIdeal _root_.GRHReadable.New.Lift.Chart.instIsHausdorffSubtypeAinfMemSubalgebraWittFqFSMaxIdeal _root_.GRHReadable.New.Lift.Chart.instIsMaximalSubtypeAinfMemSubalgebraWittFqFSMaxIdeal _root_.GRHReadable.New.Lift.Chart.instNeZeroNatE _root_.GRHReadable.New.Lift.DiagTensor.instDistribMulActionFrobGroup _root_.GRHReadable.New.Lift.DiagTensor.instIsScalarTowerOfWittCFlat _root_.GRHReadable.New.Lift.DiagTensor.instModule _root_.GRHReadable.New.Lift.DiagTensor.instSMulCommClassFrobGroupPadicInt _root_.GRHReadable.New.Lift.DiagTensor.instSMulDistribClassFrobGroupOfWittCFlat _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.instIsTorsionFreeAinfAmbient _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.instModulePadicIntSubtypeAmbientMemSubmoduleAinfSubalgebraWittFqFSKisinLoc _root_.GRHReadable.New.Lift.KummerChart.instCoeSortCoeffsType _root_.GRHReadable.New.Lift.KummerChart.instFintypeLetter _root_.GRHReadable.New.Lift.KummerChart.instInvertiblePadicIntCastCardLetter _root_.GRHReadable.New.Lift.KummerChart.instMulSemiringActionSubtypeFrobGroupMemSubmonoidGalMonoidBdR _root_.GRHReadable.New.Lift.KummerChart.instOverGpSubtypeGMemSubgroupSubgroup _root_.GRHReadable.New.Lift.KummerChart.instSMulDistribClassSubtypeFrobGroupMemSubmonoidGalMonoidAinfBdR _root_.GRHReadable.New.Lift.instAlgebraWittFqAinf _root_.GRHReadable.New.Lift.instAlgebraWittFqWittCFlat _root_.GRHReadable.New.Lift.instCoeSortGalLatticeType _root_.GRHReadable.New.Lift.instFieldSubtypeOFlatMemSubringFlatFq _root_.GRHReadable.New.Lift.instFinitePadicIntCarrier _root_.GRHReadable.New.Lift.instFinitePadicIntWittFq _root_.GRHReadable.New.Lift.instFiniteSubtypeOFlatMemSubringFlatFq _root_.GRHReadable.New.Lift.instFreePadicIntCarrier _root_.GRHReadable.New.Lift.instHasEnoughRootsOfUnitySubtypeOFlatMemSubringFlatFqHSubNatHPowValOfNat _root_.GRHReadable.New.Lift.instMulSemiringActionFrobGroupOFlat _root_.GRHReadable.New.Lift.instSMulCommClassPadicIntAinfWittCFlat _root_.GRHReadable.New.Modulus.instDecidableEqResidueRing _root_.GRHReadable.New.Modulus.instFintypeResidueRing _root_.GRHReadable.New.Parameters.instSMulΦFinPlaceE _root_.GRHReadable.New.Period.instMulSemiringActionFrobGalTensorProductPadicIntAinf _root_.GRHReadable.New.QuadField.instNeZeroNat _root_.GRHReadable.New.Space.Splitting.instMulActionMatrixOfForall _root_.GRHReadable.New.Space.instNeZeroNatCoeMonoidWithZeroHomIdealRingOfIntegersAbsNormDifferentIdealInt _root_.GRHReadable.New.ThetaTori.IsHermitianAction.instFintypeMulKernel _root_.GRHReadable.New.ThetaTori.instNeZeroStar_solutions _root_.GRHReadable.New.Variety.MaxIdealTensor.isTorsionFree_of_isReduced _root_.GRHReadable.New.Variety.PadicTest.algebraGenericRing _root_.GRHReadable.New.Variety.PadicTest.instAlgebraOCProdRing _root_.GRHReadable.New.Variety.PadicTest.instAlgebraOFlatTiltRing _root_.GRHReadable.New.Variety.PadicTest.instCategory _root_.GRHReadable.New.Variety.PadicTest.instIsAbsIntegrallyClosedProdRing _root_.GRHReadable.New.Variety.PadicTest.instIsScalarTowerOCPadicComplexGenericRing _root_.GRHReadable.New.Variety.PadicTest.instNontrivialProdRing _root_.GRHReadable.New.Variety.PadicTest.isAdicComplete_prodRing _root_.GRHReadable.New.Variety.PadicTest.isLocalization_genericRing _root_.GRHReadable.New.Variety.PerfectLine.instMonoFunctorPadicTestAbGluingIdCommAlgOFlat _root_.GRHReadable.New.Variety.TangentBound.instCommRingTrivSqZeroExtLinearMapId_solutions _root_.GRHReadable.New.Variety.TangentBound.instIsLocalRingTrivSqZeroExtLinearMapId_solutions _root_.GRHReadable.New.Variety.ThetaNull.instFiniteSubtypeMvPolynomialMemSubmoduleHomogeneousSubmodule_solutions _root_.GRHReadable.New.Variety.ThetaNull.instFintypeElemFinsuppNatPreimageCoeAddMonoidHomDegreeSingletonSet_solutions _root_.GRHReadable.New.Variety.addCommGroupH _root_.GRHReadable.New.Variety.hasCoveringPoints_padic _root_.GRHReadable.New.Variety.instAlgebraAinfCarrierOFlat _root_.GRHReadable.New.Variety.instAlgebraAinfOC _root_.GRHReadable.New.Variety.instAlgebraAinfOFlat _root_.GRHReadable.New.Variety.instAlgebraCarrierObjCommAlgPerfectRing _root_.GRHReadable.New.Variety.instAlgebraPadicComplex_solutions _root_.GRHReadable.New.Variety.instAlgebraSubtypeMemSubring_solutions _root_.GRHReadable.New.Variety.instAlgebraThickening _root_.GRHReadable.New.Variety.instAlgebraZModCFlat _root_.GRHReadable.New.Variety.instAlgebraZModOFlat _root_.GRHReadable.New.Variety.instCoeSortCrysTestType _root_.GRHReadable.New.Variety.instCompatibleSMulPadicIntPadicCarrier_solutions _root_.GRHReadable.New.Variety.instFaithfulPadicTestCommAlgOCAlgFunctor _root_.GRHReadable.New.Variety.instFaithfulPadicTestCommAlgOFlatTilt _root_.GRHReadable.New.Variety.instFiniteDualNumber_solutions _root_.GRHReadable.New.Variety.instFlatAmaxBmax _root_.GRHReadable.New.Variety.instFlatOfIsDomainOfIsBezoutOfIsTorsionFree_solutions _root_.GRHReadable.New.Variety.instFullPadicTestCommAlgOCAlgFunctor _root_.GRHReadable.New.Variety.instFullPadicTestCommAlgOFlatTilt _root_.GRHReadable.New.Variety.instGeometricallyReducedOfSmooth_solutions _root_.GRHReadable.New.Variety.instHasUniqueDivCarrierObjCommAlgIsCompleteTorsionFree _root_.GRHReadable.New.Variety.instIsCellOC _root_.GRHReadable.New.Variety.instIsProperHomSchemeTensorObjOver_solutions _root_.GRHReadable.New.Variety.instIsScalarTowerAinfOFlatCarrier _root_.GRHReadable.New.Variety.instIsScalarTowerCarrierObjCommAlgPerfectRing _root_.GRHReadable.New.Variety.instModuleHOfCoeffAction _root_.GRHReadable.New.Variety.instNeZeroNatFactorial_solutions _root_.GRHReadable.New.Variety.instPerfectRingCarrierObjCommAlg _root_.GRHReadable.New.Variety.not_isUnit_p _root_.GRHReadable.New.Variety.perfectRing_locConstAlg _root_.GRHReadable.New.ZetaIntegral.instPolishSpaceMixedSpaceOfNumberField_solutions _root_.GRHReadable.New.fintypeLinearHom _root_.GRHReadable.New.fintypeStableSubspace _root_.GRHReadable.New.instAlgebraPointFn _root_.GRHReadable.New.instContinuousAddComplex_solutions _root_.GRHReadable.New.instDistribMulActionGForall𝔸 _root_.GRHReadable.New.instFactPrimeRingChar_solutions _root_.GRHReadable.New.instFactPrimeValNat_solutions _root_.GRHReadable.New.instFiniteResidueFieldWithZeroMultiplicativeInt_solutions _root_.GRHReadable.New.instFiniteSemidirectProduct_solutions _root_.GRHReadable.New.instFintypeElemFinPlacePlacesDividing _root_.GRHReadable.New.instHasLimitDiscreteOverScheme_solutions _root_.GRHReadable.New.instIsAddHaarMeasureProdVolume_solutions _root_.GRHReadable.New.instIsIsoSchemeLeftOfOver_solutions _root_.GRHReadable.New.instIsLocalRingSubtypeMemSubringIntegerWithZeroMultiplicativeInt_solutions _root_.GRHReadable.New.instIsProperLeftSchemeDiscretePUnitOfIsSeparatedHom_solutions _root_.GRHReadable.New.instIsSchemeTheoreticallyDominantOfEffectiveEpiSchemeOfQuasiCompact_solutions _root_.GRHReadable.New.instMulActionQuotientSubgroupQuotientSubtypeMem_solutions _root_.GRHReadable.New.instNumberFieldAdjoinRoot_solutions _root_.GRHReadable.New.instSMulCommClassComplexReal_solutions _root_.GRHReadable.New.instSmoothOfRelativeDimensionSndScheme_solutions _root_.GRHReadable.New.instTopologicalSpaceComplexPoint _root_.GRHReadable.New.isProper_pi _root_.GRHReadable.instFlatFromSpecStalk_solutions _root_.GRHReadable.instNormedSpaceComplexSubtypeMemSubmodule_solutions _root_.GRHReadable.New.instIsScalarTowerIntGradeZero
+attribute [-simp] _root_.GRHReadable.New.CMLattice.monomialDeg _root_.GRHReadable.New.CoeffRing.coe_toIntQpBar _root_.GRHReadable.New.CoeffRing.normLength_natCast_mul _root_.GRHReadable.New.DiscreteSeries.intDiagonal _root_.GRHReadable.New.Floors.FloorGroups.inverse_star_unit _root_.GRHReadable.New.FrobeniusCycle.one_add_val_sub_one_sub _root_.GRHReadable.New.IsClassFunction _root_.GRHReadable.New.Lift.Chart.ainfToBPlus_mem_bicommutant _root_.GRHReadable.New.Lift.Chart.frobEnd_pow_ainfToBPlus_z _root_.GRHReadable.New.Lift.Chart.seriesEquiv_symm_z _root_.GRHReadable.New.Lift.DiagTensor.map_mk _root_.GRHReadable.New.Lift.DiagTensor.pair_mk _root_.GRHReadable.New.Lift.DiagTensor.smul_mk _root_.GRHReadable.New.Lift.FrobGroup.snd_inr _root_.GRHReadable.New.Lift.FrobGroup.snd_phi _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.Hom.wittMap_letterProj _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.Hom.wittMap_smul _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.frobEUnit_smul _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.improvedOrders _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.inr_smul _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.letterOp_pow_mk _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.shiftedOrders _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.valueAt_zero _root_.GRHReadable.New.Lift.KummerChart.Letter.stepBack _root_.GRHReadable.New.Lift.KummerChart.coord₀_one _root_.GRHReadable.New.Lift.KummerChart.frobE_ne_zero _root_.GRHReadable.New.Lift.KummerChart.thetaPhiInv_phi_pow _root_.GRHReadable.New.Lift.card_flatFq _root_.GRHReadable.New.Lift.phiInvToBdR_eq_zero_iff _root_.GRHReadable.New.Lift.tau_ne_zero _root_.GRHReadable.New.Lift.thetaPhiInv_smul _root_.GRHReadable.New.Lift.thetaPhiInv_succ _root_.GRHReadable.New.Period.coeffEnd_tmul _root_.GRHReadable.New.Period.index_pPowMultiples _root_.GRHReadable.New.QuadField.four_dvd_d_add_one _root_.GRHReadable.New.Selmer.toGalPlus_mem_cyclotomicKerPlus_iff _root_.GRHReadable.New.SiegelWeil.qPochhammer _root_.GRHReadable.New.Variety.PadicTest.ker_theta _root_.GRHReadable.New.Variety.PerfectLine.charTwist_comp_evalZero _root_.GRHReadable.New.Variety.PerfectLine.evalZero_comp _root_.GRHReadable.New.adicFiltration _root_.GRHReadable.New.algebraMap_pow_card_pred_eq_one _root_.GRHReadable.New.circleChar_inv_apply _root_.GRHReadable.New.coe_fourierChar_eq_exp _root_.GRHReadable.New.constantCoeff_rescale _root_.GRHReadable.New.constantCoeff_subst_eq _root_.GRHReadable.New.constantCoeff_subst_of_constantCoeff_eq_zero _root_.GRHReadable.New.cyclotomicChar_conjGal _root_.GRHReadable.New.ellVal_ell _root_.GRHReadable.New.ellVal_pow _root_.GRHReadable.New.entryMask _root_.GRHReadable.New.lowerMask _root_.GRHReadable.New.mvPowerSeries_constantCoeff_eq _root_.GRHReadable.New.norm_fromBlocks_zero_zero _root_.GRHReadable.New.pderiv_subst _root_.GRHReadable.New.piUnits_val_apply_ne_zero _root_.GRHReadable.New.pow_pred_eq_one_iff _root_.GRHReadable.New.rescale_smul _root_.GRHReadable.New.sphereDensity _root_.GRHReadable.New.subst_rescale_eq_subst_smul _root_.GRHReadable.New.twoPowDiagConj _root_.GRHReadable.PeriodPair.IsIsogeny
+namespace GRHReadable.Finite end GRHReadable.Finite
+namespace GRHReadable.Finset end GRHReadable.Finset
+namespace GRHReadable.Matrix end GRHReadable.Matrix
+namespace GRHReadable.New.Period.hodgeTateMaps end GRHReadable.New.Period.hodgeTateMaps
+set_option maxSynthPendingDepth 3
+set_option maxHeartbeats 4000000
+set_option synthInstance.maxHeartbeats 200000
+
+namespace GRHReadable
+open GRHReadable
+
+
+/-!
+# Hodge frames and Hodge–Tate jumps under operations on representations
+
+This file works with the period ring B_dR⁺, its uniformiser `t` and its residue map θ to ℂ_p. An
+invertible matrix `U` of de Rham periods with `N g · g U = U` for `g` near 1 is brought into the
+form `New.Period.hodgeMatrix W k` by an algebraic change of basis, and the columns of θ(W) are then
+Hodge–Tate vectors. From this the file builds Hodge–Tate frames of potentially crystalline
+representations, counts their jumps, and computes the jumps under base change, restriction of
+scalars, twists, duals and submodules of products.
+
+## Main definitions and results
+
+* `New.Period.exists_isHodgeFrame`: an invertible `U` over B_dR with `N g · g U = U` becomes
+  `hodgeMatrix W k`, with `W` invertible over B_dR⁺, after an algebraic change of basis of
+  determinant 1.
+* `New.Period.IsPotentiallyCrystalline.exists_isHodgeTateFrame`: there is an invertible `P` over
+  `ℂ_[p]` whose columns are Hodge–Tate vectors of weights `k` (`New.Period.IsHodgeTateFrame`); the
+  `k i` are the jumps, and the rows of `P⁻¹` form a basis of Hodge–Tate maps
+  (`New.Period.hodgeTateMaps`).
+* `New.Period.IsPotentiallyCrystalline.exists_hasJumps`: the number of jumps is the rank.
+* `New.Period.jump_baseChange`, `New.Period.IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`:
+  extension, restriction of scalars.
+* `New.Period.jump_twist_of_period`, `New.Period.jump_twist_cyclotomicGp`,
+  `New.Period.hasJumps_of_cyclotomicGp_zpow`: twists shift jumps.
+* `New.Period.exists_jump_of_jointly_injective`: a jump of a submodule of ∏ S_i is a jump of some
+  S_i.
+
+Notions from other files:
+* `New.Period.BdRPlus`, `New.Period.BdR` (built for the prime p fixed by the instance `ThePrime p`,
+  hence written without `p`): the discrete valuation ring B_dR⁺, with uniformiser `t`
+  (`New.Period.tPeriod`) and residue map θ to ℂ_p (`New.Period.thetaBdR`), and its fraction field
+  B_dR.
+* `New.cyclotomicGp`: The p-adic cyclotomic character χ of G_p = Gal(Q̄_p over Q_p) (`New.Gp`);
+  `New.Period.χ` is its composite with `toGp : Γ → G_p`, the map supplied by the class `OverGp Γ p`;
+  the "open image" of `toGp` assumed in the lemmas comes with this class.
+* `New.Period.nearOne`: The filter 'near 1' on Γ: the pull-back along `toGp` of the filter of
+  neighbourhoods of the identity.
+* `New.Period.IsPotentiallyCrystalline`: ρ is potentially crystalline: the vectors of Bmax ⊗ T (Bmax
+  the crystalline period ring B_max, a ℤ_p-algebra on which G_p acts) fixed by `toGp g ⊗ ρ g` for
+  `g` near 1 span Bmax ⊗ T.
+* `New.Period.hodgeTateMaps`, `New.Period.jump`: the space of γ-semilinear forms f on T with f(g
+  x) = χ(g)^(−u) · g f(x) for g near 1, and its dimension, the multiplicity of the jump u.
+* `New.Period.overZp`: A representation of Γ on a module T over a Z_p-algebra R, regarded as a
+  Z_p-linear representation.
+* `New.Period.HasJumps`: The property of a multiset J of integers that for every integer u the
+  multiplicity of the jump u of T at γ equals its count in J.
+
+## Relation to the literature
+
+Known; see `Lib.PadicHodge.Crystalline.Regularity` for sources.
+-/
+
+noncomputable section
+
+namespace New.Period
+
+/-!
+## The Hodge frame of a Galois-invariant matrix of de Rham periods
+
+`New.Period.BdRPlus` is the discrete valuation ring B_dR⁺ with uniformiser `t`
+(`New.Period.tPeriod`; `New.Period.tUnit` as a unit of the field B_dR) and residue map
+`New.Period.thetaBdR` to ℂ_p. Galois acts on `t` by the cyclotomic character.
+
+* `New.Period.hodgeMatrix W k`: the matrix `W · diag (t ^ k i)`.
+
+Group elements are `toGp g` with `g` along a filter `F` coarser than `New.Period.nearOne Γ`.
+-/
+
+/-!
+## Hodge–Tate frames and jumps of potentially crystalline modules
+
+For `ρ` potentially crystalline (`New.Period.IsPotentiallyCrystalline`) on a free `R`-module with
+basis `e`, with `R` algebraic over `ℤ_[p]` and `toGp` of open image, the Hodge–Tate decomposition is
+written in matrices.
+
+The frame is the image under θ (`New.Period.thetaBdR`) of a basis adapted to the Hodge filtration
+(`New.Period.exists_isHodgeFrame`).
+-/
+
+/-!
+## Hodge–Tate jumps under operations on representations
+
+Here Γ maps to G_p by `toGp`, with open image, and acts on an R-module T; γ : R → ℂ_p is a
+ℤ_p-algebra map. `New.Period.hodgeTateMaps ρ γ u` is the Q̄_p-space of γ-semilinear forms f on T
+with f(g x) = χ(g)^(−u) · g f(x) for g near 1 (`New.Period.nearOne`), and `New.Period.jump ρ γ u`,
+its dimension, is the multiplicity of the jump u; so χ^c has the jump −c.
+
+* `New.Period.jump_baseChange`, `New.Period.jump_twist_of_period`: extension of scalars, twists.
+* `New.Period.exists_jump_bound`: the jumps at γ are bounded.
+* `New.Period.jump_eq_of_pairing`: duals.
+-/
+
+section Jumps
+
+open _root_.LinearEquiv _root_.Filter _root_.Module _root_.Submodule _root_.LinearMap _root_.GRHReadable.Finset _root_.Finset _root_.GRHReadable.New.Period.hodgeTateMaps _root_.Algebra _root_.RingHomClass _root_.Fintype _root_.GRHReadable.Finite _root_.Finite _root_.Module.Finite _root_.IsAlgebraic _root_.Algebra.IsAlgebraic _root_.GRHReadable.Matrix _root_.Matrix
+
+section
+
+variable {p : ℕ} [ThePrime p]
+  {Γ R T T' R' ι κ : Type*} [Group Γ] [CommRing R] [AddCommGroup T] [Module R T] [Algebra ℤ_[p] R]
+  [AddCommGroup T'] [OverGp Γ p]
+  {ρ ρ' : Representation R Γ T} [CommRing R'] [Module R' T'] [Algebra ℤ_[p] R']
+  {σ : Representation R' Γ T'} {γ' : R' →ₐ[ℤ_[p]] ℂ_[p]} {φ : R' →+* R} {u : ℤ}
+  {γ : R →ₐ[ℤ_[p]] ℂ_[p]} [Module.Finite R T]
+  [Algebra.IsAlgebraic ℤ_[p] R] [Free R T] [IsDomain R] [Fintype κ]
+  {S : ι → Type _} [∀ i, AddCommGroup (S i)] [∀ i, Module R (S i)] [∀ i, Module ℤ_[p] (S i)]
+  [∀ i, IsScalarTower ℤ_[p] R (S i)] [∀ i, Free R (S i)] [∀ i, Module.Finite R (S i)]
+  {τ : ∀ i : ι, Representation R Γ (S i)} (h_potCrys : ∀ i : ι, IsPotentiallyCrystalline (τ i))
+  (e : Basis κ R' T') {δ : ι → R →ₐ[ℤ_[p]] ℂ_[p]} [∀ i, RingHomCompTriple φ (toRingHom (δ i)) γ']
+  (f : ∀ i : ι, T' →ₛₗ[φ] S i)
+  (h_equiv : ∀ i : ι, ∀ᶠ g : Γ in nearOne Γ, ∀ x : T', f i (σ g x) = τ i g (f i x))
+  (h_indep :
+    LinearIndependent ℂ_[p] fun (a : κ) (l : Σ i : ι, Fin (finrank R (S i))) ↦
+      δ l.fst ((finBasis R (S l.fst)).coord l.snd (f l.fst (e a))))
+
+/-! ### Modules that map to a family S_i -/
+
+variable [Module ℤ_[p] T] [IsScalarTower ℤ_[p] R T] [Module ℤ_[p] T'] [FaithfulSMul ℤ_[p] R]
+  (f : ∀ i : ι, T' →ₗ[ℤ_[p]] S i) (e : Basis κ ℤ_[p] T')
+
+/-! ### Restriction of scalars from R to ℤ_p -/
+
+variable [Module.Finite ℤ_[p] R]
+
+open scoped _root_.Classical in
+/-- Let `toGp` have open image, R be a domain finite free over ℤ_p, and T be finite free over R and
+potentially crystalline. With γ running over the ℤ_p-algebra maps R → ℂ_p: (a) the multiplicity of
+the jump u of T as a ℤ_p-module is ∑_γ jump_γ(u); (b) for ζ ∈ R and w ∈ ℂ_p, a set F of ℤ_p-linear
+forms f of weight u with f(ζt) = w·f(t) spans over ℂ_p a space of dimension at most the sum of
+jump_γ(u) over the γ with γ(ζ) = w. Part (a) is the formula for the graded dimensions of D_dR as a
+sum over the embeddings of the coefficients. -/
+lemma IsPotentiallyCrystalline.sum_jump_eq_jump_overZp (h : IsPotentiallyCrystalline ρ) :
+    -- (a)
+    (∀ u : ℤ, ∑ γ : R →ₐ[ℤ_[p]] ℂ_[p], jump ρ γ u = jump (overZp ρ) (ofId ℤ_[p] ℂ_[p]) u) ∧
+    -- (b)
+    ∀ (ζ : R) (w : ℂ_[p]) (u : ℤ) (F : Set (T →ₛₗ[toRingHom (ofId ℤ_[p] ℂ_[p])] ℂ_[p])),
+      (∀ f ∈ F,
+        f ∈ hodgeTateMaps (overZp ρ) (ofId ℤ_[p] ℂ_[p]) u ∧
+        ∀ t : T, f (ζ • t) = w * f t) →
+      finrank ℂ_[p] (span ℂ_[p] F) ≤ ∑ γ : R →ₐ[ℤ_[p]] ℂ_[p] with γ ζ = w, jump ρ γ u := by
+  -- The Hodge–Tate bases `b γ` of the `γ`-semilinear maps, over all embeddings `γ`, together form a
+  -- basis `B` of the `ℤ_[p]`-linear maps: they span by `top_le_span_pullback`, and their number is
+  -- right.
+  have e : Basis (Fin (finrank ℤ_[p] R) × Fin (finrank R T)) ℤ_[p] T :=
+    (finBasis ℤ_[p] R).smulTower (finBasis R T)
+  have : Module.Finite ℤ_[p] T := of_basis e
+  -- For each embedding `γ`: weights `k γ` and a basis `b γ` of forms of these weights.
+  choose P k h_frame h_jumps b hb h_val using h.exists_isHodgeTateFrame (finBasis R T)
+  have h_inj : ∀ x : T, (∀ i : Fin 1, (![LinearMap.id] : Fin 1 → T →ₗ[ℤ_[p]] T) i x = 0) →
+      x = 0 := by
+    simp
+  -- The coordinates of `e` at all embeddings are independent over `ℂ_[p]`.
+  have h_indep : LinearIndependent ℂ_[p]
+      fun (a : Fin (finrank ℤ_[p] R) × Fin (finrank R T))
+        (l : Σ i : Fin 1 × (R →ₐ[ℤ_[p]] ℂ_[p]), Fin (finrank R T)) ↦
+        l.fst.snd ((finBasis R T).coord l.snd
+          ((![LinearMap.id] : Fin 1 → T →ₗ[ℤ_[p]] T) l.fst.fst (e a))) :=
+    linearIndependent_algHom_coord (R := R) ![LinearMap.id] e h_inj
+  let B := basisOfTopLeSpanOfCardEqFinrank _
+    (top_le_span_pullback e (asSemilinear ![LinearMap.id]) h_indep fun i ↦ b i.snd)
+    (by simp [finrank_eq (evalOnBasis e), -toRingHom_ofId])
+  have hB (y : Σ i : Fin 1 × (R →ₐ[ℤ_[p]] ℂ_[p]), Fin (finrank R T)) :
+      B y ∈ hodgeTateMaps (overZp ρ) (ofId ℤ_[p] ℂ_[p]) (k y.fst.snd y.snd) := by
+    -- `using!`: the membership for `ρ` at `γ` is the one for `overZp ρ` only up to unfolding.
+    simpa [B, asSemilinear, -toRingHom_ofId] using! hb y.fst.snd y.snd
+  have h_count (γ : R →ₐ[ℤ_[p]] ℂ_[p]) (u : ℤ) : jump ρ γ u = ∑ i, if k γ i = u then 1 else 0 := by
+    simp [h_jumps γ u, ↓Multiset.count_map, ← filter_val, eq_comm, card_filter, -sum_boole]
+  refine ⟨fun u ↦ ?_, fun ζ w u F hF ↦ ?_⟩
+  · -- Both sides count the pairs `(γ, i)` with `k γ i = u`.
+    simp [h_count, hasJumps_of_basis hB u, ↓Multiset.count_map, ← filter_val, eq_comm,
+      card_filter, Fintype.sum_sigma, sum_prod_type, -sum_boole]
+  -- Each `f ∈ F` involves only basis vectors with `γ ζ = w` and weight `u`.
+  have h_span : F ⊆ span ℂ_[p] (B '' {y | y.fst.snd ζ = w ∧ k y.fst.snd y.snd = u}) := by
+    refine fun f hf ↦ B.mem_span_image.2 fun y hy ↦ ⟨?_, ?_⟩
+    · -- Multiplication by `ζ` scales `f` by `w` and `B z` by `γ ζ`; compare coordinates at `y`.
+      have h_scale : ∑ z, B.repr f z • z.fst.snd ζ • B z = w • f := by
+        ext t
+        simpa [B, asSemilinear, (hF f hf).2, -toRingHom_ofId] using
+          DFunLike.congr_fun (B.sum_repr f) (ζ • t)
+      simpa [mul_comm w, Finsupp.mem_support_iff.1 hy, Finsupp.single_apply, -toRingHom_ofId]
+        using B.ext_elem_iff.1 h_scale y
+    · -- A form of weight `u` is spanned by the basis vectors of weight `u`.
+      exact B.mem_span_image.1
+        (span_subset_span _ _ _
+          (mem_span_same_weight hB (hF f hf).1 (by simp [-toRingHom_ofId]))) hy
+  calc
+    finrank ℂ_[p] (span ℂ_[p] F) ≤ #(B '' {y | y.fst.snd ζ = w ∧ k y.fst.snd y.snd = u}).toFinset :=
+      (finrank_mono (span_le.2 h_span)).trans (finrank_span_le_card _)
+    _ = ∑ γ with γ ζ = w, jump ρ γ u := by
+      simp [h_count, B.injective, card_image_of_injective, card_filter, Fintype.sum_sigma,
+        sum_prod_type, sum_filter, ite_and, -sum_boole, -toRingHom_ofId]
+
+end
+
+end Jumps
+
+end New.Period
+
+end
+end GRHReadable
+end
+
+section
+-- module Solutions.GRHReadable.Lib.PadicHodge.Kisin.KummerChartDeRham
+attribute [-instance] _root_.GRHReadable.New.CoeffRing.instPadicIntegerRingSubtypePadicAlgClMemSubalgebraPadicIntValSetRangeFiniteGaloisIntermediateFieldPadicMinMkIntegerNNRealValuationRestrictScalars _root_.GRHReadable.New.Floors.instLocallyCompactSpaceSubtypeMemAddSubgroupSkewAdjoint_solutions _root_.GRHReadable.New.Floors.instPolishSpaceSubtypeMemAddSubgroupSkewAdjoint_solutions _root_.GRHReadable.New.Floors.isClosed_skewAdjoint _root_.GRHReadable.New.Lift.DiagTensor.instDistribMulActionFrobGroup _root_.GRHReadable.New.Lift.DiagTensor.instIsScalarTowerOfWittCFlat _root_.GRHReadable.New.Lift.DiagTensor.instModule _root_.GRHReadable.New.Lift.DiagTensor.instSMulCommClassFrobGroupPadicInt _root_.GRHReadable.New.Lift.DiagTensor.instSMulDistribClassFrobGroupOfWittCFlat _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.instIsTorsionFreeAinfAmbient _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.instModulePadicIntSubtypeAmbientMemSubmoduleAinfSubalgebraWittFqFSKisinLoc _root_.GRHReadable.New.Lift.KummerChart.instCoeSortCoeffsType _root_.GRHReadable.New.Lift.KummerChart.instFintypeLetter _root_.GRHReadable.New.Lift.KummerChart.instInvertiblePadicIntCastCardLetter _root_.GRHReadable.New.Lift.instCoeSortGalLatticeType _root_.GRHReadable.New.Lift.instFinitePadicIntCarrier _root_.GRHReadable.New.Lift.instFreePadicIntCarrier _root_.GRHReadable.New.Lift.instSMulCommClassPadicIntAinfWittCFlat _root_.GRHReadable.New.Parameters.instSMulΦFinPlaceE _root_.GRHReadable.New.Period.instMulSemiringActionFrobGalTensorProductPadicIntAinf _root_.GRHReadable.New.QuadField.instNeZeroNat _root_.GRHReadable.New.Space.Splitting.instMulActionMatrixOfForall _root_.GRHReadable.New.Space.instNeZeroNatCoeMonoidWithZeroHomIdealRingOfIntegersAbsNormDifferentIdealInt _root_.GRHReadable.New.ThetaTori.instNeZeroStar_solutions _root_.GRHReadable.New.Variety.MaxIdealTensor.isTorsionFree_of_isReduced _root_.GRHReadable.New.Variety.PadicTest.algebraGenericRing _root_.GRHReadable.New.Variety.PadicTest.instAlgebraOCProdRing _root_.GRHReadable.New.Variety.PadicTest.instAlgebraOFlatTiltRing _root_.GRHReadable.New.Variety.PadicTest.instCategory _root_.GRHReadable.New.Variety.PadicTest.instIsAbsIntegrallyClosedProdRing _root_.GRHReadable.New.Variety.PadicTest.instIsScalarTowerOCPadicComplexGenericRing _root_.GRHReadable.New.Variety.PadicTest.instNontrivialProdRing _root_.GRHReadable.New.Variety.PadicTest.isAdicComplete_prodRing _root_.GRHReadable.New.Variety.PadicTest.isLocalization_genericRing _root_.GRHReadable.New.Variety.PerfectLine.instMonoFunctorPadicTestAbGluingIdCommAlgOFlat _root_.GRHReadable.New.Variety.TangentBound.instCommRingTrivSqZeroExtLinearMapId_solutions _root_.GRHReadable.New.Variety.TangentBound.instIsLocalRingTrivSqZeroExtLinearMapId_solutions _root_.GRHReadable.New.Variety.ThetaNull.instFiniteSubtypeMvPolynomialMemSubmoduleHomogeneousSubmodule_solutions _root_.GRHReadable.New.Variety.ThetaNull.instFintypeElemFinsuppNatPreimageCoeAddMonoidHomDegreeSingletonSet_solutions _root_.GRHReadable.New.Variety.hasCoveringPoints_padic _root_.GRHReadable.New.Variety.instAlgebraAinfCarrierOFlat _root_.GRHReadable.New.Variety.instAlgebraAinfOC _root_.GRHReadable.New.Variety.instAlgebraAinfOFlat _root_.GRHReadable.New.Variety.instAlgebraCarrierObjCommAlgPerfectRing _root_.GRHReadable.New.Variety.instAlgebraPadicComplex_solutions _root_.GRHReadable.New.Variety.instAlgebraSubtypeMemSubring_solutions _root_.GRHReadable.New.Variety.instAlgebraThickening _root_.GRHReadable.New.Variety.instAlgebraZModCFlat _root_.GRHReadable.New.Variety.instAlgebraZModOFlat _root_.GRHReadable.New.Variety.instCoeSortCrysTestType _root_.GRHReadable.New.Variety.instCompatibleSMulPadicIntPadicCarrier_solutions _root_.GRHReadable.New.Variety.instFaithfulPadicTestCommAlgOCAlgFunctor _root_.GRHReadable.New.Variety.instFaithfulPadicTestCommAlgOFlatTilt _root_.GRHReadable.New.Variety.instFiniteDualNumber_solutions _root_.GRHReadable.New.Variety.instFlatAmaxBmax _root_.GRHReadable.New.Variety.instFlatOfIsDomainOfIsBezoutOfIsTorsionFree_solutions _root_.GRHReadable.New.Variety.instFullPadicTestCommAlgOCAlgFunctor _root_.GRHReadable.New.Variety.instFullPadicTestCommAlgOFlatTilt _root_.GRHReadable.New.Variety.instGeometricallyReducedOfSmooth_solutions _root_.GRHReadable.New.Variety.instHasUniqueDivCarrierObjCommAlgIsCompleteTorsionFree _root_.GRHReadable.New.Variety.instIsCellOC _root_.GRHReadable.New.Variety.instIsProperHomSchemeTensorObjOver_solutions _root_.GRHReadable.New.Variety.instIsScalarTowerAinfOFlatCarrier _root_.GRHReadable.New.Variety.instIsScalarTowerCarrierObjCommAlgPerfectRing _root_.GRHReadable.New.Variety.instNeZeroNatFactorial_solutions _root_.GRHReadable.New.Variety.instPerfectRingCarrierObjCommAlg _root_.GRHReadable.New.Variety.not_isUnit_p _root_.GRHReadable.New.Variety.perfectRing_locConstAlg _root_.GRHReadable.New.ZetaIntegral.instPolishSpaceMixedSpaceOfNumberField_solutions _root_.GRHReadable.New.fintypeLinearHom _root_.GRHReadable.New.instAlgebraPointFn _root_.GRHReadable.New.instContinuousAddComplex_solutions _root_.GRHReadable.New.instDistribMulActionGForall𝔸 _root_.GRHReadable.New.instFactPrimeRingChar_solutions _root_.GRHReadable.New.instFactPrimeValNat_solutions _root_.GRHReadable.New.instFiniteResidueFieldWithZeroMultiplicativeInt_solutions _root_.GRHReadable.New.instFiniteSemidirectProduct_solutions _root_.GRHReadable.New.instHasLimitDiscreteOverScheme_solutions _root_.GRHReadable.New.instIsAddHaarMeasureProdVolume_solutions _root_.GRHReadable.New.instIsIsoSchemeLeftOfOver_solutions _root_.GRHReadable.New.instIsLocalRingSubtypeMemSubringIntegerWithZeroMultiplicativeInt_solutions _root_.GRHReadable.New.instIsProperLeftSchemeDiscretePUnitOfIsSeparatedHom_solutions _root_.GRHReadable.New.instIsSchemeTheoreticallyDominantOfEffectiveEpiSchemeOfQuasiCompact_solutions _root_.GRHReadable.New.instMulActionQuotientSubgroupQuotientSubtypeMem_solutions _root_.GRHReadable.New.instNumberFieldAdjoinRoot_solutions _root_.GRHReadable.New.instSMulCommClassComplexReal_solutions _root_.GRHReadable.New.instSmoothOfRelativeDimensionSndScheme_solutions _root_.GRHReadable.New.isProper_pi _root_.GRHReadable.instFlatFromSpecStalk_solutions _root_.GRHReadable.instNormedSpaceComplexSubtypeMemSubmodule_solutions _root_.GRHReadable.New.instIsScalarTowerIntGradeZero
+attribute [-simp] _root_.GRHReadable.New.CMLattice.monomialDeg _root_.GRHReadable.New.CoeffRing.coe_toIntQpBar _root_.GRHReadable.New.CoeffRing.normLength_natCast_mul _root_.GRHReadable.New.DiscreteSeries.intDiagonal _root_.GRHReadable.New.Floors.FloorGroups.inverse_star_unit _root_.GRHReadable.New.FrobeniusCycle.one_add_val_sub_one_sub _root_.GRHReadable.New.IsClassFunction _root_.GRHReadable.New.Lift.Chart.frobEnd_pow_ainfToBPlus_z _root_.GRHReadable.New.Lift.DiagTensor.map_mk _root_.GRHReadable.New.Lift.DiagTensor.pair_mk _root_.GRHReadable.New.Lift.DiagTensor.smul_mk _root_.GRHReadable.New.Lift.FrobGroup.snd_inr _root_.GRHReadable.New.Lift.FrobGroup.snd_phi _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.Hom.wittMap_letterProj _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.Hom.wittMap_smul _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.frobEUnit_smul _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.improvedOrders _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.inr_smul _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.letterOp_pow_mk _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.shiftedOrders _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.valueAt_zero _root_.GRHReadable.New.Lift.KummerChart.Letter.stepBack _root_.GRHReadable.New.Period.index_pPowMultiples _root_.GRHReadable.New.QuadField.four_dvd_d_add_one _root_.GRHReadable.New.Selmer.toGalPlus_mem_cyclotomicKerPlus_iff _root_.GRHReadable.New.SiegelWeil.qPochhammer _root_.GRHReadable.New.Variety.PadicTest.ker_theta _root_.GRHReadable.New.Variety.PerfectLine.charTwist_comp_evalZero _root_.GRHReadable.New.Variety.PerfectLine.evalZero_comp _root_.GRHReadable.New.adicFiltration _root_.GRHReadable.New.algebraMap_pow_card_pred_eq_one _root_.GRHReadable.New.circleChar_inv_apply _root_.GRHReadable.New.coe_fourierChar_eq_exp _root_.GRHReadable.New.constantCoeff_rescale _root_.GRHReadable.New.constantCoeff_subst_eq _root_.GRHReadable.New.constantCoeff_subst_of_constantCoeff_eq_zero _root_.GRHReadable.New.cyclotomicChar_conjGal _root_.GRHReadable.New.ellVal_ell _root_.GRHReadable.New.ellVal_pow _root_.GRHReadable.New.entryMask _root_.GRHReadable.New.lowerMask _root_.GRHReadable.New.mvPowerSeries_constantCoeff_eq _root_.GRHReadable.New.norm_fromBlocks_zero_zero _root_.GRHReadable.New.pderiv_subst _root_.GRHReadable.New.piUnits_val_apply_ne_zero _root_.GRHReadable.New.pow_pred_eq_one_iff _root_.GRHReadable.New.rescale_smul _root_.GRHReadable.New.sphereDensity _root_.GRHReadable.New.subst_rescale_eq_subst_smul _root_.GRHReadable.New.twoPowDiagConj _root_.GRHReadable.PeriodPair.IsIsogeny
+namespace GRHReadable.Finset end GRHReadable.Finset
+namespace GRHReadable.New.Lift.FrobGroup end GRHReadable.New.Lift.FrobGroup
+namespace GRHReadable.New.Period end GRHReadable.New.Period
+namespace GRHReadable.New.Period.BdRPlus end GRHReadable.New.Period.BdRPlus
+set_option maxSynthPendingDepth 3
+set_option maxHeartbeats 4000000
+set_option synthInstance.maxHeartbeats 200000
+
+namespace GRHReadable
+open GRHReadable
+
+
+/-!
+# Kummer charts: the different, the primes φ^a E of A_inf and their images in B_dR
+
+Fix a Kummer chart `k` (`New.Lift.KummerChart`) with ring `S ⊆ A_inf` and distinguished element `E`.
+The file studies the elements p_a = φ^a E and δ = zτ of A_inf and bounds the different of the chart.
+
+## Main definitions and results
+
+* `New.Lift.KummerChart.exists_derivative_dvd_p_pow`: a bound for the different.
+* `New.Lift.phiInvToBdR`: the map `r ↦ φ^{-a} r` from `A_inf` to `B_dR`.
+* `New.Lift.KummerChart.phiInvToBdR_mem_hodgeFil_one_iff`,
+  `New.Lift.KummerChart.phiInvToBdR_frobE_zpow_mem_hodgeFil`: it sends `r` to an element of positive
+  order exactly when `φ^a E` divides `r`, and the `m`-th power of the image of `φ^a E` has order at
+  least `m`.
+* `New.Lift.KummerChart.valueField`: the subfield `𝒦_a` of `B_dR` in which values are taken.
+* `New.Lift.KummerChart.sum_phiInvToBdR_map_mul_mem_of_mem_valueField`: `S`-linear maps `A_inf → S`
+  preserve linear relations over `𝒦_a`.
+* `New.Lift.KummerChart.smul_sub_mem_hodgeFil_of_valueField`: if `φ^a E` divides `gs − s` for all
+  `s` in `S`, then `g` fixes the elements of `𝒦_a` of order at least `0` modulo `t`; more generally,
+  the same holds for the sums `∑ l, t l s` and `∑ l, t l x`, with the `t l` in the Galois monoid.
+
+Notions from other files:
+* `New.Period.Ainf`: the ring A_inf of p-typical Witt vectors over the tilt O^♭ of the ring O_C of
+  integers of C_p.
+* `New.Period.tau`, `New.Period.xi`: τ = [ε^(1/p)] − 1, with φ τ = μ = [ε] − 1, and ξ = μ/τ.
+* `New.Lift.FrobGroup`: the group ℤ × Γ, acting on A_inf by (n, g) ↦ φ^n j(g).
+* `New.Lift.Chart.S`, `New.Lift.Chart.bicommutant`: for a chart, the Λ-subalgebra S of A_inf that is
+  the image of the chart's map Λ[[X]] → A_inf, with `k.coord₀ : A_inf → S` an S-linear retraction of
+  A_inf onto S, and the subalgebra S_B of B^+, the closure of S[E/p] with p inverted.
+* `New.Period.hodgeFil`: the step Fil^n = t^n B_dR^+ of the filtration of B_dR, for n in ℤ.
+
+## Relation to the literature
+
+Known; see `Lib.PadicHodge.Kisin.PeriodMatrixFrame` for sources.
+-/
+
+noncomputable section
+
+/-! ## The fields 𝒦_a in B_dR and linearity of coordinate maps over them -/
+
+namespace New.Lift
+
+open _root_.GRHReadable.New.Period _root_.Algebra _root_.IntermediateField _root_.IntermediateField.algebraAdjoinAdjoin _root_.GRHReadable.New.Period.BdRPlus _root_.Submodule _root_.GRHReadable.New.Lift.FrobGroup _root_.GRHReadable.Finset _root_.Finset
+
+variable {p : ℕ} [ThePrime p] [Γ : GroupOverGp p] [k : KummerChart Γ]
+  (a : ℕ) {n : ℤ} {x y : BdR} {r : Ainf}
+
+variable {a}
+
+namespace KummerChart
+
+variable (g : k.galMonoid)
+
+lemma algebraMap_bicommutant_mem_valueField (b : k.bicommutant) :
+    algebraMap k.bicommutant BdR b ∈ valueField a :=
+  subset_adjoin _ _ ⟨(b, 1), by simp⟩
+
+/-- The field `𝒦_a` is generated by the images of `S_B` and of `φ^{-a} S`. -/
+lemma valueField_eq_adjoin_union :
+    valueField a = IntermediateField.adjoin (localFieldOf k.subgroup)
+      (Set.range (algebraMap k.bicommutant BdR) ∪ Set.range fun s : k.S ↦ phiInvToBdR a s) := by
+  apply le_antisymm
+  · exact IntermediateField.adjoin_le_iff.mpr (Set.forall_mem_range.mpr fun (b, s) ↦
+      mul_mem (subset_adjoin _ _ (.inl ⟨b, rfl⟩)) (subset_adjoin _ _ (.inr ⟨s, rfl⟩)))
+  · exact IntermediateField.adjoin_le_iff.mpr (Set.union_subset
+      (Set.forall_mem_range.mpr algebraMap_bicommutant_mem_valueField)
+      (Set.forall_mem_range.mpr phiInvToBdR_mem_valueField))
+
+/-- The image in B_dR of an element `s` of S is the image of `s` under S_B → B_dR: both maps
+factor through B^+. -/
+private lemma algebraMap_ainf_eq_algebraMap_bicommutant (s : k.S) :
+    algebraMap Ainf BdR s =
+      algebraMap k.bicommutant BdR ⟨Chart.ainfToBPlus s, k.ainfToBPlus_mem_bicommutant s⟩ :=
+  rfl
+
+/-- The field `𝒦_0` is contained in `𝒦_a`. -/
+lemma valueField_zero_le : valueField 0 ≤ valueField a := by
+  rw [valueField_eq_adjoin_union (a := 0)]
+  refine IntermediateField.adjoin_le_iff.mpr (Set.union_subset
+    (Set.forall_mem_range.mpr algebraMap_bicommutant_mem_valueField)
+    (Set.forall_mem_range.mpr fun s ↦ ?_))
+  -- At level `0` the image of `S` lies in the image of `S_B`.
+  rw [show phiInvToBdR 0 (s : Ainf) = algebraMap Ainf BdR s by simp [phiInvToBdR],
+    algebraMap_ainf_eq_algebraMap_bicommutant]
+  exact algebraMap_bicommutant_mem_valueField _
+
+end KummerChart
+
+end New.Lift
+
+end
+end GRHReadable
+end
+
+section
+-- module Solutions.GRHReadable.Lib.PadicHodge.Kisin.Modules
+attribute [-instance] _root_.GRHReadable.New.CoeffRing.instPadicIntegerRingSubtypePadicAlgClMemSubalgebraPadicIntValSetRangeFiniteGaloisIntermediateFieldPadicMinMkIntegerNNRealValuationRestrictScalars _root_.GRHReadable.New.Exchange.instDecidableEqLineIndex _root_.GRHReadable.New.Exchange.instNontrivialLocProdRamifiedPlaces _root_.GRHReadable.New.Floors.instLocallyCompactSpaceSubtypeMemAddSubgroupSkewAdjoint_solutions _root_.GRHReadable.New.Floors.instPolishSpaceSubtypeMemAddSubgroupSkewAdjoint_solutions _root_.GRHReadable.New.Floors.isClosed_skewAdjoint _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.instIsTorsionFreeAinfAmbient _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.instModulePadicIntSubtypeAmbientMemSubmoduleAinfSubalgebraWittFqFSKisinLoc _root_.GRHReadable.New.Modulus.instDecidableEqResidueRing _root_.GRHReadable.New.Modulus.instFintypeResidueRing _root_.GRHReadable.New.PEL.instFiniteSubtypeAdelicTorsionFinRankMemAddSubgroupDualTorsion _root_.GRHReadable.New.Parameters.instCommGroupΦ _root_.GRHReadable.New.Parameters.instSMulΦFinPlaceE _root_.GRHReadable.New.Period.instMulSemiringActionFrobGalTensorProductPadicIntAinf _root_.GRHReadable.New.RelationSetting.finite_reductions _root_.GRHReadable.New.RelationSetting.finite_relations _root_.GRHReadable.New.Space.Splitting.instMulActionMatrixOfForall _root_.GRHReadable.New.Space.instNeZeroNatCoeMonoidWithZeroHomIdealRingOfIntegersAbsNormDifferentIdealInt _root_.GRHReadable.New.ThetaTori.IsHermitianAction.instFintypeMulKernel _root_.GRHReadable.New.ThetaTori.instNeZeroStar_solutions _root_.GRHReadable.New.Variety.MaxIdealTensor.isTorsionFree_of_isReduced _root_.GRHReadable.New.Variety.PadicTest.algebraGenericRing _root_.GRHReadable.New.Variety.PadicTest.instIsAbsIntegrallyClosedProdRing _root_.GRHReadable.New.Variety.PadicTest.instIsScalarTowerOCPadicComplexGenericRing _root_.GRHReadable.New.Variety.PadicTest.isLocalization_genericRing _root_.GRHReadable.New.Variety.PerfectLine.instMonoFunctorPadicTestAbGluingIdCommAlgOFlat _root_.GRHReadable.New.Variety.TangentBound.instCommRingTrivSqZeroExtLinearMapId_solutions _root_.GRHReadable.New.Variety.TangentBound.instIsLocalRingTrivSqZeroExtLinearMapId_solutions _root_.GRHReadable.New.Variety.ThetaNull.instFiniteSubtypeMvPolynomialMemSubmoduleHomogeneousSubmodule_solutions _root_.GRHReadable.New.Variety.ThetaNull.instFintypeElemFinsuppNatPreimageCoeAddMonoidHomDegreeSingletonSet_solutions _root_.GRHReadable.New.Variety.addCommGroupH _root_.GRHReadable.New.Variety.finite_torsionBy _root_.GRHReadable.New.Variety.hasCoveringPoints_padic _root_.GRHReadable.New.Variety.instAlgebraAinfCarrierOFlat _root_.GRHReadable.New.Variety.instAlgebraCarrierObjCommAlgPerfectRing _root_.GRHReadable.New.Variety.instAlgebraPadicComplex_solutions _root_.GRHReadable.New.Variety.instAlgebraSubtypeMemSubring_solutions _root_.GRHReadable.New.Variety.instAlgebraThickening _root_.GRHReadable.New.Variety.instCoeSortCrysTestType _root_.GRHReadable.New.Variety.instCompatibleSMulPadicIntPadicCarrier_solutions _root_.GRHReadable.New.Variety.instFaithfulPadicTestCommAlgOCAlgFunctor _root_.GRHReadable.New.Variety.instFaithfulPadicTestCommAlgOFlatTilt _root_.GRHReadable.New.Variety.instFiniteDualNumber_solutions _root_.GRHReadable.New.Variety.instFlatAmaxBmax _root_.GRHReadable.New.Variety.instFullPadicTestCommAlgOCAlgFunctor _root_.GRHReadable.New.Variety.instFullPadicTestCommAlgOFlatTilt _root_.GRHReadable.New.Variety.instGeometricallyReducedOfSmooth_solutions _root_.GRHReadable.New.Variety.instHasUniqueDivCarrierObjCommAlgIsCompleteTorsionFree _root_.GRHReadable.New.Variety.instIsProperHomSchemeTensorObjOver_solutions _root_.GRHReadable.New.Variety.instIsScalarTowerAinfOFlatCarrier _root_.GRHReadable.New.Variety.instIsScalarTowerCarrierObjCommAlgPerfectRing _root_.GRHReadable.New.Variety.instNeZeroNatFactorial_solutions _root_.GRHReadable.New.Variety.instPerfectRingCarrierObjCommAlg _root_.GRHReadable.New.fintypeLinearHom _root_.GRHReadable.New.fintypeStableSubspace _root_.GRHReadable.New.instAlgebraPointFn _root_.GRHReadable.New.instCharPResidueFieldSubtypePadicComplexMemSubringValRingCp _root_.GRHReadable.New.instDistribMulActionGForall𝔸 _root_.GRHReadable.New.instFactPrimeRingChar_solutions _root_.GRHReadable.New.instFiniteSemidirectProduct_solutions _root_.GRHReadable.New.instHasLimitDiscreteOverScheme_solutions _root_.GRHReadable.New.instIsAddHaarMeasureProdVolume_solutions _root_.GRHReadable.New.instIsIsoSchemeLeftOfOver_solutions _root_.GRHReadable.New.instIsProperLeftSchemeDiscretePUnitOfIsSeparatedHom_solutions _root_.GRHReadable.New.instIsSchemeTheoreticallyDominantOfEffectiveEpiSchemeOfQuasiCompact_solutions _root_.GRHReadable.New.instMulActionQuotientSubgroupQuotientSubtypeMem_solutions _root_.GRHReadable.New.instNumberFieldAdjoinRoot_solutions _root_.GRHReadable.New.instSmoothOfRelativeDimensionSndScheme_solutions _root_.GRHReadable.New.instTopologicalSpaceComplexPoint _root_.GRHReadable.New.isProper_pi _root_.GRHReadable.instFlatFromSpecStalk_solutions _root_.GRHReadable.New.instIsScalarTowerIntGradeZero
+attribute [-simp] _root_.GRHReadable.New.CMLattice.monomialDeg _root_.GRHReadable.New.CoeffRing.coe_toIntQpBar _root_.GRHReadable.New.CoeffRing.normLength_natCast_mul _root_.GRHReadable.New.DiscreteSeries.intDiagonal _root_.GRHReadable.New.Floors.FloorGroups.inverse_star_unit _root_.GRHReadable.New.FrobeniusCycle.one_add_val_sub_one_sub _root_.GRHReadable.New.IsClassFunction _root_.GRHReadable.New.Lift.Chart.frobEnd_pow_ainfToBPlus_z _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.improvedOrders _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.shiftedOrders _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.valueAt_zero _root_.GRHReadable.New.Selmer.toGalPlus_mem_cyclotomicKerPlus_iff _root_.GRHReadable.New.SiegelWeil.qPochhammer _root_.GRHReadable.New.Variety.PadicTest.ker_theta _root_.GRHReadable.New.Variety.PerfectLine.charTwist_comp_evalZero _root_.GRHReadable.New.Variety.PerfectLine.evalZero_comp _root_.GRHReadable.New.adicFiltration _root_.GRHReadable.New.algebraMap_pow_card_pred_eq_one _root_.GRHReadable.New.constantCoeff_rescale _root_.GRHReadable.New.constantCoeff_subst_eq _root_.GRHReadable.New.constantCoeff_subst_of_constantCoeff_eq_zero _root_.GRHReadable.New.cyclotomicChar_conjGal _root_.GRHReadable.New.ellVal_ell _root_.GRHReadable.New.ellVal_pow _root_.GRHReadable.New.entryMask _root_.GRHReadable.New.isUnit_integer_iff_norm_eq_one _root_.GRHReadable.New.lowerMask _root_.GRHReadable.New.mvPowerSeries_constantCoeff_eq _root_.GRHReadable.New.norm_fromBlocks_zero_zero _root_.GRHReadable.New.pderiv_subst _root_.GRHReadable.New.piUnits_val_apply_ne_zero _root_.GRHReadable.New.pow_pred_eq_one_iff _root_.GRHReadable.New.rescale_smul _root_.GRHReadable.New.seriesToCp_smul _root_.GRHReadable.New.sphereDensity _root_.GRHReadable.New.subst_rescale_eq_subst_smul _root_.GRHReadable.New.twoPowDiagConj
+namespace GRHReadable.Finset end GRHReadable.Finset
+namespace GRHReadable.New.Lift.FrobGroup end GRHReadable.New.Lift.FrobGroup
+namespace GRHReadable.New.Period end GRHReadable.New.Period
+namespace GRHReadable.RingHom end GRHReadable.RingHom
+namespace GRHReadable.Set end GRHReadable.Set
+set_option maxSynthPendingDepth 3
+set_option maxHeartbeats 4000000
+set_option synthInstance.maxHeartbeats 200000
+
+namespace GRHReadable
+open GRHReadable
+
+
+/-!
+# Kisin modules of Kummer charts: lattices with jump sets, letter projectors, invariant forms
+
+For a Kummer chart `k : New.Lift.KummerChart Γ` there is a ring S ⊂ A_inf, the image of Λ⟦X⟧ with
+Λ = W(𝔽_{p^f}), and a subgroup Γ' of Γ. Kisin modules are defined inside `L.Ambient = W(C^♭) ⊗ L`
+for a lattice L with prescribed jump sets. The objects are functorial in L and compatible with
+Frobenius and with Γ'. They split according to the letters `i ∈ 𝔽_{p^f}ˣ`, on which the root of
+unity ζ of the coefficients acts as the Teichmüller lift `ω i = letterTeich i`.
+
+## Main definitions and results
+
+* `New.Lift.KummerChart.Letter`: the letters, the units i of 𝔽_{p^f}. For coefficients O with
+  ζ^(p^f − 1) = 1 (`New.Lift.KummerChart.Coeffs`), the letter i cuts out the part
+  `New.Lift.KummerChart.JumpLattice.letterPart` where ζ = [i].
+* `New.Lift.KummerChart.JumpLattice`: a lattice L, crystalline over Γ', with a finite set
+  `jumpSet i` of integers for each letter that holds its jumps at the embeddings above i.
+* `New.Lift.KummerChart.JumpLattice.forms`: forms, A_inf-linear maps to B_dR that are Γ'-equivariant
+  on 1 ⊗ L.
+* `New.Lift.KummerChart.JumpLattice.kisinAinf`, `New.Lift.KummerChart.JumpLattice.kisinModule`,
+  `New.Lift.KummerChart.JumpLattice.kisinLoc`: an A_inf-module cut out by forms, the Kisin module N,
+  and N with all φ^a E inverted.
+* `New.Lift.KummerChart.JumpLattice.mem_letterPart_iff_letterProj`,
+  `New.Lift.KummerChart.JumpLattice.sum_letterProj`: `e i = letterProj i` projects onto the letter
+  `i`, and the `e i` sum to the identity.
+* `New.Lift.KummerChart.JumpLattice.exists_span_formsOfType_mod_pred`: the functionals of type `u`
+  at `i`, modulo those of type `u - 1`, are spanned over Q̄_p by at most `L.jumpMultiplicity i u` of
+  them.
+* `New.Lift.KummerChart.JumpLattice.formsOfType_subset_pred_of_notMem`: if `n ∉ L.jumpSet i`, the
+  functionals of type `n` at `i` are of type `n - 1`.
+
+Notions from other files:
+* `New.Lift.KummerChart`: a chart Λ⟦X⟧ → A_inf (ring `S`, element `E` generating ker θ,
+  `frobE a` = φ^a(E)) together with a subgroup Γ' of Γ whose fixed field it belongs to.
+* `New.Lift.GalLattice`: a finite free O-module with an O-linear representation of Γ.
+* `New.Period.WittCFlat`: the ring W(C^♭) of p-typical Witt vectors over the fraction field C^♭ of
+  the tilt O^♭ of the ring of integers of C_p.
+* `New.Period.overZp`: a representation of Γ on a module T over a Z_p-algebra R, regarded as a
+  Z_p-linear representation.
+* `New.Period.jump`: the multiplicity of a Hodge–Tate jump u of a representation at an embedding γ
+  of the coefficients into ℂ_p.
+
+## Relation to the literature
+
+Known result: Hodge–Tate weights of Kisin modules. This is the analogue, for the Kisin module of one
+Kummer chart inside A_inf, of the statements on Wach modules in the literature. This file proves
+only the bounds on the weights, not that the Galois action is trivial modulo the variable. It holds
+per unramified embedding of the coefficients, and it gives only upper bounds by the multiplicity of
+each jump.
+Source: L. Berger, Limites de représentations cristallines, Compositio Math. 140 (2004), 1473–1498,
+§III; N. Wach, Représentations p-adiques potentiellement cristallines, Bull. SMF 124 (1996),
+375–400.
+
+See also `Lib.PadicHodge.Kisin.PeriodMatrixFrame`.
+-/
+
+noncomputable section
+
+/-!
+## Letters, lattices with jump sets, forms and Kisin modules
+
+* `New.Lift.saturateBy`: the saturation of a submodule P by a submonoid M, the x with mx in P for
+  some m in M.
+* `New.Lift.KummerChart.Letter`, `New.Lift.KummerChart.Coeffs`,
+  `New.Lift.KummerChart.JumpLattice`: the letters, rings of coefficients with a root ζ, and
+  lattices with jump sets.
+* `New.Lift.KummerChart.JumpLattice.letterOp`, `letterPart`, `letterProj`: the operator ω(i)⁻¹ζ,
+  the part at the letter i, and the projector onto it.
+
+Conventions: `New.Lift.FrobGroup Γ` = ℤ × Γ acts on W(C^♭) ⊗ L, with φ the Frobenius;
+`DiagTensor.mk 1 t` is 1 ⊗ t; `hodgeFil n` is tⁿB_dR^+; E is an element of S, a generator of ker θ,
+and `k.frobE a` is φ^a E.
+-/
+
+namespace New.Lift
+
+open _root_.GRHReadable.New.Period _root_.WittVector _root_.Submodule _root_.GRHReadable.Set _root_.Set _root_.GRHReadable.New.Lift.FrobGroup _root_.Module _root_.Fintype _root_.Algebra
+
+/-! ### Saturation of a submodule -/
+
+namespace KummerChart
+
+/-! ### Letters, coefficients and lattices with jump sets -/
+
+end KummerChart
+
+end New.Lift
+
+/-!
+## Letter projectors, functoriality, and forms of a given type
+
+A functional is an `A_inf`-linear map `L.Ambient → B_dR`. It is invariant (`forms`) if it is
+`Γ'`-equivariant on `1 ⊗ L`. It is of type `u` at `i` (`formsOfType`) if moreover it maps
+`letterProj i (1 ⊗ L)` into `t ^ (-u) B_dR⁺`.
+-/
+
+namespace New.Lift.KummerChart.JumpLattice
+
+open _root_.GRHReadable.New.Period _root_.WittVector _root_.Submodule _root_.GRHReadable.Set _root_.Set _root_.GRHReadable.New.Lift.FrobGroup _root_.Module _root_.GRHReadable.RingHom _root_.RingHom _root_.GRHReadable.Finset _root_.Finset _root_.Set.Finset _root_.Algebra
+
+variable {p : ℕ} [ThePrime p] [Γ : GroupOverGp p]
+  {k : KummerChart Γ} {O : Coeffs} {L L' : JumpLattice O} {l a b : ℕ} {i i' : Letter} {n : ℤ}
+  {x : L.Ambient} (g : k.galMonoid) (F : L.Hom L') (m : FrobGroup Γ) {μ : L.Functional}
+
+/-- The map induced by an O-linear `F : L → L'` sends the A_inf-span of the `1 ⊗ y`, y in L, into
+the corresponding span for L'. -/
+lemma wittMap_mem_ainfLattice (F : L.Carrier →ₗ[O.O] L'.Carrier) :
+    x ∈ L.ainfLattice → L.wittMap L' F x ∈ L'.ainfLattice := fun hx ↦
+  mapsTo_span (f := (L.wittMap L' F).restrictScalars Ainf) (by simp) hx
+
+/-- Composing an invariant functional on `L'` with the map induced by `F` gives an invariant
+functional on `L`. -/
+lemma Hom.comp_wittMap_mem_forms {μ : L'.Functional} :
+    μ ∈ L'.forms → μ ∘ₗ F.wittMap ∈ L.forms := by
+  intro hμ t g
+  -- `F.wittMap (1 ⊗ t) = 1 ⊗ F t`, and `F` commutes with `ρ g`.
+  simpa [F.isIntertwining] using hμ (F t) g
+
+/-- Let `F : L → L'` be an equivariant map of lattices with jump sets, and let
+`F.wittMap : W(C^♭) ⊗ L → W(C^♭) ⊗ L'` be its extension of scalars. Then `F.wittMap` sends
+`L.kisinAinf` into `L'.kisinAinf`. Here `kisinAinf` is the A_inf-module of those x in A_inf[1/τ] ⊗ L
+with μ(φ^n x) ∈ B_dR^+ for all n ≥ 1 and all μ in `forms`. -/
+lemma Hom.wittMap_mem_kisinAinf : x ∈ L.kisinAinf → F.wittMap x ∈ L'.kisinAinf := by
+  rintro ⟨⟨r, hr, hrx⟩, h_fil⟩
+  -- `F.wittMap` commutes with `r` and maps the lattice of `L` into that of `L'`.
+  have h_lattice : r • F.wittMap x ∈ L'.ainfLattice := by
+    simpa using wittMap_mem_ainfLattice F.toLinearMap hrx
+  refine ⟨⟨r, hr, h_lattice⟩, fun n μ hμ ↦ ?_⟩
+  -- `F.wittMap` commutes with `φ`, and `μ ∘ F.wittMap` is again invariant
+  simpa [F.wittMap_smul] using h_fil n _ (F.comp_wittMap_mem_forms hμ)
+
+/-- The map induced by an equivariant `F : L → L'` sends the Kisin module of L into that of L'. -/
+lemma Hom.wittMap_mem_kisinModule (hx : x ∈ L.kisinModule) : F.wittMap x ∈ L'.kisinModule := by
+  obtain ⟨hx_ainf, hx_value⟩ := hx
+  exact ⟨F.wittMap_mem_kisinAinf hx_ainf, fun μ hμ ↦ hx_value _ (F.comp_wittMap_mem_forms hμ)⟩
+
+/-! ### The projectors to the letters -/
+
+/-- x lies in the part at the letter i exactly when ζ acts on it as the Teichmüller lift ω(i). -/
+lemma mem_letterPart_iff_mulZeta :
+    x ∈ letterPart i ↔ L.mulZeta.wittMap x = k.letterTeich i • x :=
+  sub_eq_zero.trans (inv_smul_eq_iff (g := k.letterTeich.toHomUnits i))
+
+/-- If `m` in ℤ × Γ sends ω(i)⁻¹ to ω(i')⁻¹, it carries the projector to the letter i into the
+projector to the letter i'. -/
+lemma smul_letterProj {m : FrobGroup Γ}
+    (h_teich : m • (k.letterTeich i⁻¹).val = k.letterTeich i'⁻¹) (x : L.Ambient) :
+    m • L.letterProj i x = L.letterProj i' (m • x) := by
+  induction x using DiagTensor.induction with
+  | h_mk a t => simp [letterProj, smul_comm m, smul_sum, smul_eq_val_smul, h_teich,
+    frobGroup_smul_smul]
+  | h_add x y hx hy => simp [hx, hy]
+
+/-- An element `g` of the Galois monoid of the chart commutes with the projector to each letter. -/
+lemma gal_smul_letterProj (x : L.Ambient) :
+    g.val • L.letterProj i x = L.letterProj i (g.val • x) := by
+  -- `g` comes from `Γ'`, which fixes the Teichmüller lift `letterTeich i⁻¹`
+  obtain ⟨γ, hγ⟩ := g.property
+  refine smul_letterProj ?_ x
+  rw [← hγ]
+  exact (fixes γ).1 _
+
+/-- φ^l sends ω(i)⁻¹ to ω(j)⁻¹, where j is the image of i under the l-th power of i ↦ i^p. -/
+lemma phi_pow_smul_letterTeich :
+    φ ^ l • (k.letterTeich i⁻¹).val = k.letterTeich ((k.letterFrob ^ l) i)⁻¹ := by
+  -- `φ ^ l` raises the Teichmüller lift `letterTeich i⁻¹` to the power `p ^ l`, as `letterFrob ^ l`
+  -- does with `i`. We use `erw`, as `frobEnd` is `x ↦ x ^ p` only up to unfolding.
+  erw [phi_pow_smul, k.letterFrob.coe_pow, pow_iterate, map_pow, k.S.coe_pow, Subtype.coe_mk,
+    map_teichmuller]
+  simp
+
+/-- The projector to the letter i takes values in the part at the letter i. -/
+lemma letterProj_mem_letterPart : L.letterProj i x ∈ letterPart i := by
+  -- Let `q` be the order of `k.Letter`. The geometric sum gives
+  -- `(letterOp i - 1) * ∑ n < q, letterOp i ^ n = letterOp i ^ q - 1`, and `letterOp i ^ q = 1`
+  -- because `ζ ^ q = 1` and `i⁻¹ ^ q = 1`.
+  have hζ : O.ζ.val ^ Fintype.card k.Letter = 1 := by simpa using O.ζ.property
+  have h_order (y : L.Ambient) : (L.letterOp i ^ Fintype.card k.Letter) y = y := by
+    induction y using DiagTensor.induction with
+    | h_mk a t => simp [← map_pow, hζ, map_one]
+    | h_add y z hy hz => rw [map_add, hy, hz]
+  change ((L.letterOp i - 1) * L.letterProj i) x = 0
+  simp [letterProj, mul_geom_sum, h_order]
+
+/-- x lies in the part at the letter i exactly when the projector to i fixes it. -/
+lemma mem_letterPart_iff_letterProj : x ∈ letterPart i ↔ L.letterProj i x = x := by
+  constructor
+  · -- if `letterOp i` fixes `x`, so do its powers, and `letterProj i` is their average
+    intro hx
+    simp_all [letterProj, End.pow_apply, letterPart, Function.iterate_fixed, sub_eq_zero,
+      invOf_smul_eq_iff, Nat.cast_smul_eq_nsmul]
+  · intro h_fixed
+    simpa [h_fixed] using (letterProj_mem_letterPart : L.letterProj i x ∈ letterPart i)
+
+/-- `φ ^ a • x` lies in the part at the letter i exactly when x lies in the part at `i.stepBack a`,
+the letter whose `p ^ a`-th power is i. -/
+lemma phi_pow_smul_mem_letterPart_iff :
+    φ ^ a • x ∈ letterPart i ↔ x ∈ letterPart (i.stepBack a) := by
+  have h_comm (y : L.Ambient) :
+      φ ^ a • L.letterProj (i.stepBack a) y = L.letterProj i (φ ^ a • y) := by
+    simpa using smul_letterProj (phi_pow_smul_letterTeich (l := a) (i := i.stepBack a)) y
+  simp [mem_letterPart_iff_letterProj, ← h_comm, smul_left_cancel_iff]
+
+/-! ### Small facts on the Kisin module and the constants -/
+
+omit Γ in
+/-- The Witt vectors of the field with p^f elements have rank f over ℤ_p. -/
+lemma finrank_wittFq {f : ℕ+} : Module.finrank ℤ_[p] (WittFq f) = f := by
+  -- Count the quotient modulo `p` in two ways: it has `p ^ finrank` elements, and it is the
+  -- residue field `flatFq f`, which has `p ^ f` elements.
+  have h_ideal : pPowMultiples (WittFq f) 1 = (Ideal.span {(p : WittFq f)}).toAddSubgroup :=
+    AddSubgroup.ext fun y ↦ by simp [mem_span_singleton, mul_comm, Nat.cast_smul_eq_nsmul]
+  have h_index : (pPowMultiples (WittFq f) 1).index = Nat.card (flatFq f) :=
+    (congrArg AddSubgroup.index h_ideal).trans (Nat.card_congr quotientPEquiv.toEquiv)
+  simpa [Nat.pow_right_inj Fact.out] using h_index
+
+/-! ### Invariant functionals and their conjugates -/
+
+/-- `valueAt a μ`, which is μ ∘ φ^{-a}, turns the action of the n-th power of the unit φ^b E into
+multiplication by the n-th power (n ∈ ℤ) of its image `phiInvToBdR a (frobE b)` in B_dR under
+φ^{-a}. -/
+lemma valueAt_frobEUnit_zpow_smul :
+    ∀ x : L.Ambient,
+      valueAt a μ (k.frobEUnit b ^ n • x) = phiInvToBdR a (k.frobE b) ^ n * valueAt a μ x := by
+  -- Replace `x` by `frobEUnit b ^ (-n).toNat • x`, so that only natural powers of `frobEUnit b`
+  -- remain.
+  refine (MulAction.surjective (k.frobEUnit b ^ (-n).toNat)).forall.2 ?_
+  cases n with
+  | ofNat n => simp [frobEUnit_pow_smul]
+  | negSucc n =>
+    -- `↓`: `smul_smul` must join the unit and its inverse before `frobEUnit_pow_smul` applies.
+    simp [↓smul_smul, frobEUnit_pow_smul]
+
+/-- The projection of `1 ⊗ t` to a letter stays in the A_inf-span of the `1 ⊗ y`. -/
+lemma letterProj_mk_mem_ainfLattice (t : Rep.of (overZp L.ρ)) :
+    L.letterProj i (DiagTensor.mk 1 t) ∈ L.ainfLattice := by
+  simp (maxDischargeDepth := 4) [letterProj, sum_mem, smul_of_tower_mem, mk_one_mem_ainfLattice]
+
+/-- An invariant functional composed with the projector to a letter is again invariant. -/
+lemma comp_letterProj_mem_forms (h : μ ∈ L.forms) : μ ∘ₗ L.letterProj i ∈ L.forms := by
+  intro t g
+  -- `μ` commutes with `g` on `fracSpan`, and `g` commutes with `letterProj i`
+  -- Elaborator: `erw`, as the goal carries `letterProj i` with its scalars restricted to A_inf.
+  erw [← form_gal_smul ⟨_, g, rfl⟩ h (mem_saturateBy_of_mem (letterProj_mk_mem_ainfLattice t)),
+    gal_smul_letterProj]
+  simp
+
+/-! ### The letters decompose the module -/
+
+/-! ### Functionals of given type and Hodge–Tate jumps -/
+
+/-- For a lattice with jump sets `L`, a letter `i` and `u : ℤ`, `formsOfType i u` is the set of
+A_inf-linear maps W(C^♭) ⊗ L → B_dR that are Γ'-equivariant on 1 ⊗ L and send the projection of
+1 ⊗ L to `i` into t^{−u}B_dR^+. `L.jumpMultiplicity i u` is the total multiplicity of the Hodge–Tate
+jump `u` over the embeddings of `O` above `i`. There are `r ≤ L.jumpMultiplicity i u` forms `ν m` of
+type `u` at `i` such that every form of type `u` at `i` is a `Q̄_p`-combination of the `ν m` modulo
+a form in `formsOfType i (u - 1)`. -/
+lemma exists_span_formsOfType_mod_pred (i : Letter) (u : ℤ) :
+    ∃ r ≤ L.jumpMultiplicity i u, ∃ ν : Fin r → L.formsOfType i u, ∀ μ ∈ L.formsOfType i u,
+      ∃ c : Fin r → PadicAlgCl p,
+      μ - ∑ m : Fin r, c m • (ν m).val ∈ formsOfType i (u - 1) := by
+  -- The symbol `f μ : L.Carrier → ℂ_p` of `μ` is its leading coefficient on the letter `i`; the
+  -- symbols are Hodge–Tate maps of weight `u`, so
+  -- `IsPotentiallyCrystalline.sum_jump_eq_jump_overZp` bounds their span. In a basis of symbols the
+  -- coordinates are Galois invariant, hence algebraic (Ax–Sen–Tate).
+  have h_type (μ : L.formsOfType i u) (t : Rep.of (overZp L.ρ)) :
+      ∃ y : BdRPlus, y • (tUnit ^ (-u)).1 = μ.1 (L.letterProj i (.mk 1 t)) :=
+    mem_span_singleton.1 (μ.property.2 t)
+  -- Write `μ (letterProj i (1 ⊗ t)) = a μ t • tUnit ^ (-u)` with `a μ t` in `B_dR⁺`.
+  choose a ha using h_type
+  -- The leading coefficient can be computed from any expression `y • tUnit ^ (-u)`.
+  have theta_a {μ : L.formsOfType i u} {t : Rep.of (overZp L.ρ)} {z : ℂ_[p]} {y : BdRPlus}
+      (h : μ.1 (L.letterProj i (.mk 1 t)) = y • (tUnit ^ (-u)).1)
+      (hz : thetaBdR y = z := by simp +zetaDelta [smul_def', -toRingHom_ofId]) :
+      thetaBdR (a μ t) = z := by
+    rw [show a μ t = y from (smul_left_inj (Units.ne_zero _)).1 ((ha μ t).trans h), hz]
+  let f (μ : L.formsOfType i u) : L.Carrier →ₛₗ[(ofId ℤ_[p] ℂ_[p] : ℤ_[p] →+* ℂ_[p])] ℂ_[p] :=
+    { toFun := thetaBdR ∘ a μ
+      map_add' _ _ := theta_a (by simp [add_smul, ← ha]) (map_add ..)
+      map_smul' c t := theta_a (y := c • a μ t) (by simp [← ha]) }
+  -- `g` multiplies `tUnit ^ (-u)` by the cyclotomic character to the power `-u`, and `ζ` acts on
+  -- the letter `i` by `letterTeich i`.
+  have f_gal (μ : L.formsOfType i u) (t : Rep.of (overZp L.ρ)) (g : k.subgroup) :
+      f μ (L.ρ g t) = (χ g ^ (-u)).1 • toGp g • f μ t :=
+    theta_a <| by
+      erw [comp_letterProj_mem_forms μ.property.1, ← ha, smul_distrib_smul, smul_tUnit_zpow,
+        smul_comm, ← smul_assoc]
+  have f_ζ (μ : L.formsOfType i u) (t : Rep.of (overZp L.ρ)) :
+      f μ (O.ζ.1 • t) = theta (k.letterTeich i) * f μ t :=
+    theta_a (by
+      erw [← mulZeta.wittMap_letterProj (.mk 1 t),
+        mem_letterPart_iff_mulZeta.1 letterProj_mem_letterPart, μ.1.map_smul, ← ha, ← smul_assoc])
+  -- A basis `b` of the span of the symbols, made of symbols `b m = f (ν m)`.
+  obtain ⟨b, hb, span_b, b_indep⟩ := exists_fun_fin_finrank_span_eq ℂ_[p] (.range f)
+  choose ν hν using hb
+  -- The symbols are Hodge–Tate maps of weight `u` on which `ζ` acts by `letterTeich i`, so their
+  -- span has dimension at most the jump multiplicity.
+  have h_rank :
+      Module.finrank ℂ_[p] (Submodule.span ℂ_[p] (Set.range f)) ≤ L.jumpMultiplicity i u :=
+    L.inClass.isPotentiallyCrystalline.sum_jump_eq_jump_overZp.2 O.ζ.1 (theta (k.letterTeich i)) u
+      (range f)
+      (forall_mem_range.2 fun μ ↦ ⟨fun t ↦ nearOne_le (f_gal μ t), f_ζ μ⟩)
+  refine ⟨_, h_rank, ν, ?_⟩
+  -- `μ` is taken as an element of the subtype `L.formsOfType i u`, the domain of `a` and `f`.
+  refine SetCoe.forall'.2 fun μ ↦ ?_
+  obtain ⟨c, hc⟩ : ∃ c : _ → ℂ_[p], ∑ m, c m • b m = f μ :=
+    (mem_span_range_iff_exists_fun _).1 (span_b.ge (subset_span ⟨μ, rfl⟩))
+  -- `f μ` and the `b m` transform in the same way, so `toGp g • c` are coordinates of `f μ` too.
+  have c_fixed (g : k.subgroup) (m : Fin _) : toGp g • c m = c m := by
+    refine (b_indep.eq_coords_of_eq (g := toGp g • c) (LinearMap.ext ?_) m).symm
+    refine (L.ρ.apply_bijective g).2.forall.2 ?_
+    simpa [← hc, ← hν, f_gal, smul_sum, -toRingHom_ofId] using (f_gal μ · g)
+  choose c' hc' c_eq using fun m ↦ (forall_smul_eq_iff_mem_localFieldOf k.subgroup).1 fun g ↦
+    c_fixed g m
+  refine ⟨c', fun t g ↦ ?_, fun t ↦ ?_⟩
+  · -- The difference is invariant, since `Γ'` fixes the coefficients.
+    simp_all [μ.property.1 t, (ν _).property.1 t, smul_sub, smul_sum, smul_def', -toRingHom_ofId]
+  · -- The leading coefficient of the difference vanishes, so its pole has order at most `u - 1`.
+    have lead : thetaBdR (a μ t - ∑ m, c' m • a (ν m) t) = 0 := by
+      simpa [← hν, c_eq, smul_def', sub_eq_zero, -toRingHom_ofId] using!
+        LinearMap.congr_fun hc.symm t
+    simpa [← ha, ↓← smul_def', sub_smul, sum_smul] using!
+      mul_mem_hodgeFil (n := -u) (algebraMap_mem_hodgeFil_one_iff.2 lead) (subset_span rfl)
+
+/-- If n is not in `L.jumpSet i`, every functional of type n at the letter i is of type n - 1. -/
+lemma formsOfType_subset_pred_of_notMem (h : n ∉ L.jumpSet i) :
+    L.formsOfType i n ⊆ L.formsOfType i (n - 1) := by
+  obtain ⟨r, hr, ν, span_ν⟩ := L.exists_span_formsOfType_mod_pred i n
+  -- `n` is no jump at any embedding over the letter `i`, so the family `ν` is empty.
+  have no_jump : L.jumpMultiplicity i n = 0 := by
+    refine sum_eq_zero fun γ hγ ↦ ?_
+    by_contra h_jump
+    have h_over : γ O.ζ = (theta (letterTeich i) : ℂ_[p]) := by simpa using hγ
+    exact h (L.embJumps_subset h_over (L.inClass.mem_of_jump_ne_zero h_jump))
+  obtain rfl : r = 0 := Nat.le_zero.1 (hr.trans_eq no_jump)
+  intro μ hμ
+  simpa using span_ν μ hμ
+
+end New.Lift.KummerChart.JumpLattice
+
+end
+end GRHReadable
+end
+
+section
+-- module Solutions.GRHReadable.New.Congruences.Lifting.ExponentLattices
+attribute [-instance] _root_.GRHReadable.New.CoeffRing.instPadicIntegerRingSubtypePadicAlgClMemSubalgebraPadicIntValSetRangeFiniteGaloisIntermediateFieldPadicMinMkIntegerNNRealValuationRestrictScalars _root_.GRHReadable.New.Exchange.instDecidableEqLineIndex _root_.GRHReadable.New.Exchange.instNontrivialLocProdRamifiedPlaces _root_.GRHReadable.New.Floors.instLocallyCompactSpaceSubtypeMemAddSubgroupSkewAdjoint_solutions _root_.GRHReadable.New.Floors.instPolishSpaceSubtypeMemAddSubgroupSkewAdjoint_solutions _root_.GRHReadable.New.Floors.isClosed_skewAdjoint _root_.GRHReadable.New.Modulus.instDecidableEqResidueRing _root_.GRHReadable.New.Modulus.instFintypeResidueRing _root_.GRHReadable.New.Parameters.instSMulΦFinPlaceE _root_.GRHReadable.New.Period.instMulSemiringActionFrobGalTensorProductPadicIntAinf _root_.GRHReadable.New.Space.Splitting.instMulActionMatrixOfForall _root_.GRHReadable.New.Space.instNeZeroNatCoeMonoidWithZeroHomIdealRingOfIntegersAbsNormDifferentIdealInt _root_.GRHReadable.New.ThetaTori.IsHermitianAction.instFintypeMulKernel _root_.GRHReadable.New.ThetaTori.instNeZeroStar_solutions _root_.GRHReadable.New.Variety.MaxIdealTensor.isTorsionFree_of_isReduced _root_.GRHReadable.New.Variety.PadicTest.algebraGenericRing _root_.GRHReadable.New.Variety.PadicTest.instIsAbsIntegrallyClosedProdRing _root_.GRHReadable.New.Variety.PadicTest.instIsScalarTowerOCPadicComplexGenericRing _root_.GRHReadable.New.Variety.PadicTest.isLocalization_genericRing _root_.GRHReadable.New.Variety.PerfectLine.instMonoFunctorPadicTestAbGluingIdCommAlgOFlat _root_.GRHReadable.New.Variety.TangentBound.instCommRingTrivSqZeroExtLinearMapId_solutions _root_.GRHReadable.New.Variety.TangentBound.instIsLocalRingTrivSqZeroExtLinearMapId_solutions _root_.GRHReadable.New.Variety.ThetaNull.instFiniteSubtypeMvPolynomialMemSubmoduleHomogeneousSubmodule_solutions _root_.GRHReadable.New.Variety.ThetaNull.instFintypeElemFinsuppNatPreimageCoeAddMonoidHomDegreeSingletonSet_solutions _root_.GRHReadable.New.Variety.addCommGroupH _root_.GRHReadable.New.Variety.hasCoveringPoints_padic _root_.GRHReadable.New.Variety.instAlgebraAinfCarrierOFlat _root_.GRHReadable.New.Variety.instAlgebraCarrierObjCommAlgPerfectRing _root_.GRHReadable.New.Variety.instAlgebraPadicComplex_solutions _root_.GRHReadable.New.Variety.instAlgebraSubtypeMemSubring_solutions _root_.GRHReadable.New.Variety.instAlgebraThickening _root_.GRHReadable.New.Variety.instCoeSortCrysTestType _root_.GRHReadable.New.Variety.instCompatibleSMulPadicIntPadicCarrier_solutions _root_.GRHReadable.New.Variety.instFaithfulPadicTestCommAlgOCAlgFunctor _root_.GRHReadable.New.Variety.instFaithfulPadicTestCommAlgOFlatTilt _root_.GRHReadable.New.Variety.instFiniteDualNumber_solutions _root_.GRHReadable.New.Variety.instFlatAmaxBmax _root_.GRHReadable.New.Variety.instFullPadicTestCommAlgOCAlgFunctor _root_.GRHReadable.New.Variety.instFullPadicTestCommAlgOFlatTilt _root_.GRHReadable.New.Variety.instGeometricallyReducedOfSmooth_solutions _root_.GRHReadable.New.Variety.instHasUniqueDivCarrierObjCommAlgIsCompleteTorsionFree _root_.GRHReadable.New.Variety.instIsProperHomSchemeTensorObjOver_solutions _root_.GRHReadable.New.Variety.instIsScalarTowerAinfOFlatCarrier _root_.GRHReadable.New.Variety.instIsScalarTowerCarrierObjCommAlgPerfectRing _root_.GRHReadable.New.Variety.instIsScalarTowerSubtypeMemSubring_solutions _root_.GRHReadable.New.Variety.instNeZeroNatFactorial_solutions _root_.GRHReadable.New.Variety.instPerfectRingCarrierObjCommAlg _root_.GRHReadable.New.fintypeLinearHom _root_.GRHReadable.New.fintypeStableSubspace _root_.GRHReadable.New.instAlgebraPointFn _root_.GRHReadable.New.instDistribMulActionGForall𝔸 _root_.GRHReadable.New.instFactPrimeRingChar_solutions _root_.GRHReadable.New.instFiniteSemidirectProduct_solutions _root_.GRHReadable.New.instHasLimitDiscreteOverScheme_solutions _root_.GRHReadable.New.instIsAddHaarMeasureProdVolume_solutions _root_.GRHReadable.New.instIsIsoSchemeLeftOfOver_solutions _root_.GRHReadable.New.instIsProperLeftSchemeDiscretePUnitOfIsSeparatedHom_solutions _root_.GRHReadable.New.instIsSchemeTheoreticallyDominantOfEffectiveEpiSchemeOfQuasiCompact_solutions _root_.GRHReadable.New.instMulActionQuotientSubgroupQuotientSubtypeMem_solutions _root_.GRHReadable.New.instNumberFieldAdjoinRoot_solutions _root_.GRHReadable.New.instSmoothOfRelativeDimensionSndScheme_solutions _root_.GRHReadable.New.isProper_pi _root_.GRHReadable.instFlatFromSpecStalk_solutions _root_.GRHReadable.New.instIsScalarTowerIntGradeZero
+attribute [-simp] _root_.GRHReadable.New.CMLattice.monomialDeg _root_.GRHReadable.New.CoeffRing.coe_toIntQpBar _root_.GRHReadable.New.CoeffRing.normLength_natCast_mul _root_.GRHReadable.New.DiscreteSeries.intDiagonal _root_.GRHReadable.New.Floors.FloorGroups.inverse_star_unit _root_.GRHReadable.New.FrobeniusCycle.one_add_val_sub_one_sub _root_.GRHReadable.New.IsClassFunction _root_.GRHReadable.New.Lift.KummerChart.JumpLattice.shiftedOrders _root_.GRHReadable.New.Selmer.toGalPlus_mem_cyclotomicKerPlus_iff _root_.GRHReadable.New.SiegelWeil.qPochhammer _root_.GRHReadable.New.Variety.PadicTest.ker_theta _root_.GRHReadable.New.Variety.PerfectLine.charTwist_comp_evalZero _root_.GRHReadable.New.Variety.PerfectLine.evalZero_comp _root_.GRHReadable.New.adicFiltration _root_.GRHReadable.New.algebraMap_pow_card_pred_eq_one _root_.GRHReadable.New.constantCoeff_rescale _root_.GRHReadable.New.constantCoeff_subst_eq _root_.GRHReadable.New.constantCoeff_subst_of_constantCoeff_eq_zero _root_.GRHReadable.New.cyclotomicChar_conjGal _root_.GRHReadable.New.ellVal_ell _root_.GRHReadable.New.ellVal_pow _root_.GRHReadable.New.entryMask _root_.GRHReadable.New.lowerMask _root_.GRHReadable.New.mvPowerSeries_constantCoeff_eq _root_.GRHReadable.New.norm_fromBlocks_zero_zero _root_.GRHReadable.New.pderiv_subst _root_.GRHReadable.New.piUnits_val_apply_ne_zero _root_.GRHReadable.New.pow_pred_eq_one_iff _root_.GRHReadable.New.rescale_smul _root_.GRHReadable.New.sphereDensity _root_.GRHReadable.New.subst_rescale_eq_subst_smul _root_.GRHReadable.New.twoPowDiagConj
+namespace GRHReadable.Finset end GRHReadable.Finset
+namespace GRHReadable.New.Lift.FrobGroup end GRHReadable.New.Lift.FrobGroup
+namespace GRHReadable.New.Period end GRHReadable.New.Period
+namespace GRHReadable.Polynomial end GRHReadable.Polynomial
+namespace GRHReadable.Set end GRHReadable.Set
+set_option maxSynthPendingDepth 3
+set_option maxHeartbeats 4000000
+set_option synthInstance.maxHeartbeats 200000
+
+namespace GRHReadable
+open GRHReadable
+
+
+/-!
+# Lattices with prescribed orders, depth steps and the depth lemma
+
+This file studies lattices with prescribed orders in W(C^♭) ⊗ L, for a lattice datum L over a
+Kummer chart k with ring S = Λ⟦z⟧ ⊆ A_inf, coordinate z, p_a = φ^a(E), δ = zτ and Galois group Γ'.
+Here τ = `tau` is the element [ε^{1/p}] − 1 of A_inf, `valueAt a μ` is μ ∘ φ^{−a} with values in
+B_dR, and `hodgeFil n` is tⁿB_dR^+. `L.withOrders i c` consists of the x in the A_inf-span
+`L.kisinLocAinf` at the letter i with `valueAt a μ x ∈ hodgeFil (c a u)` for all a, all u in
+`L.jumpSet (i.stepBack a)` and all forms μ of type u at the letter `i.stepBack a`; such x are said
+to have orders c at i. An element x of the Kisin module `L.kisinLoc` (all φ^a E inverted) has
+depth n at p_a for a form μ if `valueAt a μ x` is a constant modulo `hodgeFil n`. Such an x at the
+letter i has depth o a u at p_a for all a, all u in `L.jumpSet (i.stepBack a)` and all forms of
+type u at `i.stepBack a` if and only if gx − x has orders o at i for every g in Γ'
+(`New.Lift.KummerChart.JumpLattice.mem_invariantsMod_withOrders_iff`). The depth lemma gives an
+operator p^c + υ ∑ (t_l − 1)/δ, with t_l in Γ', that sends elements of depth n to elements whose
+value is a constant modulo `hodgeFil (n + 1)`.
+
+## Main definitions and results
+
+* `New.Lift.KummerChart.JumpLattice.withOrders`: the elements with orders at least c(a, u) at p_a
+  on the jumps u.
+* `New.Lift.KummerChart.JumpLattice.valueAt_mem_of_hodgeFil_le`: the gap rule, bounds for forms
+  whose type need not be a jump.
+* `New.Lift.KummerChart.JumpLattice.invariantsMod`: the x with gx − x in Q for all g in Γ'.
+* `New.Lift.KummerChart.JumpLattice.mem_withOrders_improvedOrders`: an element with orders lo
+  that is invariant modulo the elements with orders hi has the orders
+  `New.Lift.KummerChart.JumpLattice.improvedOrders lo hi`.
+* `New.Lift.KummerChart.JumpLattice.exists_valueAt_sub_mem_hodgeFil_succ`: the depth lemma, with c =
+  `k.cost a n`.
+
+Notions from other files:
+* `New.Lift.KummerChart.galMonoid`: the group Γ' as a submonoid of `FrobGroup Γ` = ℤ × Γ, whose
+  first factor is generated by the Frobenius `φ`.
+* `New.Lift.thetaPhiInv`: the ring map θ ∘ φ^{−a} from A_inf to O_C, with kernel generated by p_a.
+* `New.Lift.KummerChart.JumpLattice.kisinLocAinf`, `New.Lift.KummerChart.JumpLattice.kisinLoc`: the
+  A_inf-module A_inf·𝒩 and the S-module 𝒩 in `L.Ambient` = W(C^♭) ⊗ L, where 𝒩 is the Kisin module
+  with all p_a inverted (`New.Lift.KummerChart.JumpLattice.span_kisinLoc` shows that the first,
+  defined as a saturation, is the span of the second).
+* `New.Lift.KummerChart.JumpLattice.formsOfType`: the A_inf-linear maps `L.Ambient → B_dR` that are
+  Γ'-equivariant on 1 ⊗ L and send its projection to the letter i into t^{−u}B_dR^+.
+* `New.Lift.KummerChart.valueField`: the subfield `𝒦_a` of `B_dR` generated over
+  `localFieldOf k.subgroup` by the images of `S_B = k.bicommutant ⊆ B⁺` and of `φ^{-a} S`.
+* `New.Lift.KummerChart.Letter`: the units of the field with p^f elements. The letter `i.stepBack a`
+  is the one whose p^a-th power is i, `L.letterPart i` is the part of `L.Ambient` on which the root
+  of unity ζ of the coefficient ring acts as the Teichmüller lift of i, and `L.jumpSet i` is a
+  finite set of integers, called the jumps at i, that contains the Hodge–Tate jumps of L above i.
+
+## Relation to the literature
+
+See `New.Congruences.Lifting.SafeMoves` for related work. See
+`Lib.PadicHodge.Kisin.PeriodMatrixFrame` for sources.
+-/
+
+noncomputable section
+
+section ExponentLattices
+
+namespace New.Lift.KummerChart
+
+open _root_.GRHReadable.New.Period _root_.MulAction _root_.Pointwise _root_.Submodule _root_.GRHReadable.Set _root_.Set _root_.GRHReadable.New.Lift.FrobGroup _root_.NeZero _root_.MulSemiringAction _root_.GRHReadable.Polynomial _root_.Polynomial _root_.GRHReadable.Finset _root_.Finset _root_.Set.Finset _root_.Algebra _root_.LinearMap
+
+variable {p : ℕ} [P : ThePrime p] [Γ : GroupOverGp p] [k : KummerChart Γ]
+  {O : Coeffs} {L : JumpLattice O} (a : ℕ) (i : Letter) (c : ℕ → ℤ → ℤ) {l : ℕ} {n u : ℤ}
+
+/-! ### Steps in the Galois group of the chart and their costs -/
+
+namespace JumpLattice
+
+/-! ### Lattices with given orders -/
+
+variable {a i c} {L' : JumpLattice O} {c' : ℕ → ℤ → ℤ} {μ : L.Functional} {x : L.Ambient}
+  {g : k.galMonoid}
+
+lemma valueAt_def : L.valueAt a μ x = μ ((φ ^ a)⁻¹ • x) := rfl
+
+/-- The scalar extension `F.wittMap` to W(C^♭) of a map F: L → L′ of lattice data sends
+`L.kisinLoc`, the Kisin module with all φ^a E inverted, into `L'.kisinLoc`. -/
+lemma Hom.wittMap_mem_kisinLoc {L' : JumpLattice O} {x : L.Ambient} (F : L.Hom L')
+    (hx : x ∈ L.kisinLoc) : F.wittMap x ∈ L'.kisinLoc := by
+  -- `F.wittMap` respects the Kisin modules, and `φ^a E` can be cancelled in `L'.kisinLoc`.
+  refine kisinLoc_induction (C := fun y : L.Ambient ↦ F.wittMap y ∈ L'.kisinLoc) hx
+    (fun y hy ↦ kisinModule_le_kisinLoc (F.wittMap_mem_kisinModule hy)) fun a y _ h_smul ↦ ?_
+  have h_unit : k.frobEUnit a ^ (1 : ℤ) • F.wittMap y ∈ L'.kisinLoc := by
+    simpa [smul_def'] using h_smul
+  exact frobEUnit_zpow_smul_mem_kisinLoc_iff.mp h_unit
+
+/-- `x` has orders `c` at the letter `i` if and only if it lies in `L.kisinLocAinf` and in the
+part at `i`, and `L.valueAt a μ x` lies in `hodgeFil (c a u)` for all `a`, all jumps `u` at the
+letter `i.stepBack a` and all forms `μ` of type `u` at that letter. -/
+lemma mem_withOrders_iff :
+    x ∈ L.withOrders i c ↔
+      x ∈ L.kisinLocAinf ∧ x ∈ L.letterPart i ∧ ∀ a : ℕ, ∀ u ∈ L.jumpSet (i.stepBack a),
+        ∀ μ ∈ L.formsOfType (i.stepBack a) u, L.valueAt a μ x ∈ hodgeFil (c a u) :=
+  and_assoc
+
+lemma withOrders_le_kisinLocAinf : L.withOrders i c ≤ L.kisinLocAinf :=
+  inf_le_left.trans inf_le_left
+
+lemma withOrders_le_letterPart : L.withOrders i c ≤ L.letterPart i :=
+  inf_le_left.trans inf_le_right
+
+/-- If `x` has orders `c` at the letter `i`, `u` is a jump at the letter `i.stepBack a` and `μ`
+is a form of type `u` at that letter, then `L.valueAt a μ x` lies in `hodgeFil (c a u)`. -/
+lemma valueAt_mem_hodgeFil_of_mem_withOrders (hx : x ∈ L.withOrders i c)
+    (hu : u ∈ L.jumpSet (i.stepBack a)) (hμ : μ ∈ L.formsOfType (i.stepBack a) u) :
+    L.valueAt a μ x ∈ hodgeFil (c a u) :=
+  (mem_withOrders_iff.1 hx).right.right a u hu μ hμ
+
+/-- To raise orders it is enough to check the values where they go up. Let L be a lattice with
+Galois action over the Kummer chart, and let i be a letter. Let x in `L.Ambient` = W(C^♭) ⊗ L have
+orders c at i. This means three things. First, x lies in `L.kisinLocAinf`, the A_inf-span of the
+Kisin module with all φ^a E inverted. Second, x lies in the part at i. Third,
+`valueAt a μ x` = μ(φ^{−a}x) lies in t^{c(a,u)}B_dR^+ for all a, all jumps u at the letter
+j = `i.stepBack a` and all forms μ of type u at j. Suppose μ(φ^{−a}x) lies in t^{c'(a,u)}B_dR^+ for
+all such a, u and μ with c(a, u) < c'(a, u). Then x has orders c' at i. -/
+lemma mem_withOrders_of_mem_hodgeFil {i : Letter} {c c' : ℕ → ℤ → ℤ} {x : L.Ambient}
+    (hx : x ∈ L.withOrders i c)
+    (h_raise : ∀ a : ℕ, ∀ u ∈ L.jumpSet (i.stepBack a), c a u < c' a u →
+      ∀ μ ∈ L.formsOfType (i.stepBack a) u, L.valueAt a μ x ∈ hodgeFil (c' a u)) :
+    x ∈ L.withOrders i c' := by
+  obtain ⟨h_span, h_letter, h_exp⟩ := mem_withOrders_iff.1 hx
+  refine mem_withOrders_iff.2 ⟨h_span, h_letter, fun a u hu μ hμ ↦ ?_⟩
+  obtain h_lt | h_ge := lt_or_ge (c a u) (c' a u)
+  exacts [h_raise a u hu h_lt μ hμ, hodgeFil_anti h_ge (h_exp a u hu μ hμ)]
+
+/-- An element with orders `c` also has all smaller orders `c'`; only the values at the
+jumps are compared. -/
+lemma mem_withOrders_of_le {i : Letter} {c c' : ℕ → ℤ → ℤ} {x : L.Ambient}
+    (hx : x ∈ L.withOrders i c)
+    (h_le : ∀ a : ℕ, ∀ u ∈ L.jumpSet (i.stepBack a), c' a u ≤ c a u) : x ∈ L.withOrders i c' :=
+  mem_withOrders_of_mem_hodgeFil hx fun a u hu h_lt ↦ absurd h_lt (h_le a u hu).not_gt
+
+/-- Let x lie in the A_inf-span `L.ainfLattice` of 1 ⊗ L, at the letter i, and let μ be a form of
+type u at the letter `i.stepBack a`, a steps before i. Then μ(φ^{−a}x) lies in t^{−u}B_dR^+. -/
+lemma valueAt_mem_hodgeFil_of_mem_ainfLattice (hμ : μ ∈ L.formsOfType (i.stepBack a) u)
+    (hx : x ∈ L.ainfLattice) (hi : x ∈ L.letterPart i) : L.valueAt a μ x ∈ hodgeFil (-u) := by
+  -- The bound on `μ ∘ letterProj` extends from the generators of `L.ainfLattice` to all of it, and
+  -- `(φ ^ a)⁻¹ • x` is its own projection.
+  have h_span : L.ainfLattice ≤
+      ((hodgeFil (-u)).restrictScalars Ainf).comap (μ ∘ₗ L.letterProj (i.stepBack a)) :=
+    span_le.2 (range_subset_iff.2 hμ.2)
+  have h_letter : L.letterProj (i.stepBack a) ((φ ^ a)⁻¹ • x) = (φ ^ a)⁻¹ • x :=
+    mem_letterPart_iff_letterProj.1 (phi_pow_smul_mem_letterPart_iff.1 (by simpa))
+  rw [valueAt_def, ← h_letter]
+  exact h_span (smul_mem_ainfLattice (φ ^ a)⁻¹ hx)
+
+/-- Let i be a letter and let x in `L.Ambient` = W(C^♭) ⊗ L have orders c at i: x lies in the
+A_inf-span `L.kisinLocAinf` of the Kisin module `L.kisinLoc` with all φ^a E inverted, and in the
+part at i, and its values μ(φ^{−a}x) lie in t^{c(a,u)}B_dR^+ for all a, all jumps u at the letter
+`i.stepBack a` and all forms μ of type u there. Let p_b = φ^b E, as the unit `k.frobEUnit b` of
+W(C^♭). Then p_b^m x has at i the orders c raised by m at p_b, that is, for a = b, and unchanged for
+a ≠ b. -/
+lemma frobEUnit_zpow_smul_mem_withOrders_add {i : Letter} {c : ℕ → ℤ → ℤ} {x : L.Ambient}
+    (b : ℕ) (m : ℤ) (hx : x ∈ L.withOrders i c) :
+    k.frobEUnit b ^ m • x ∈
+      L.withOrders i fun (a : ℕ) (u : ℤ) ↦ c a u + if b = a then m else 0 := by
+  obtain ⟨h_span, h_letter, h_exp⟩ := mem_withOrders_iff.1 hx
+  refine mem_withOrders_iff.2 ⟨?_, ?_, fun a u hu μ hμ ↦ ?_⟩
+  · have h_stab : ∀ y : L.Ambient, k.frobEUnit b • y ∈ L.kisinLocAinf ↔ y ∈ L.kisinLocAinf :=
+      fun _ ↦ frobE_smul_mem_kisinLocAinf_iff (a := b)
+    exact (mem_stabilizer_set.1 (zpow_mem (mem_stabilizer_set.2 h_stab) m) x).2 h_span
+  · rw [mem_letterPart_iff_letterProj] at h_letter ⊢
+    simp [h_letter]
+  · rw [valueAt_frobEUnit_zpow_smul]
+    obtain rfl | hba := eq_or_ne b a
+    · simpa [add_comm] using mul_mem_hodgeFil (phiInvToBdR_frobE_zpow_mem_hodgeFil b m)
+        (h_exp b u hu μ hμ)
+    · -- Otherwise `p_b` is prime to `p_a`, so its powers do not change the order.
+      simpa [hba, mul_mem_hodgeFil_iff_of_not_frobE_dvd (not_frobE_dvd_frobE_of_ne hba.symm)]
+        using h_exp a u hu μ hμ
+
+/-- Let `x` have orders `c` at the letter `i`, and let `p_b = φ^b E` be the unit `k.frobEUnit b`.
+Then `p_b ^ m • x` has orders `c'` if, at the jumps `u`, `c' b u ≤ c b u + m` and
+`c' a u ≤ c a u` for `a ≠ b`. -/
+lemma frobEUnit_zpow_smul_mem_withOrders (b : ℕ) (m : ℤ) (hx : x ∈ L.withOrders i c)
+    (h_le : ∀ a : ℕ, ∀ u ∈ L.jumpSet (i.stepBack a), c' a u ≤ c a u + if b = a then m else 0) :
+    k.frobEUnit b ^ m • x ∈ L.withOrders i c' :=
+  mem_withOrders_of_le (frobEUnit_zpow_smul_mem_withOrders_add b m hx) h_le
+
+/-! ### Divisibility of `g x - x` by `zTau` -/
+
+
+/-! ### Frobenius, values and retractions -/
+
+/-- The map `E ^ h • φ` preserves the Kisin module `L.kisinModule`. Here `h = L.jumpBound` is the
+least natural number with all Hodge–Tate jumps of `L` over `Γ'` in `[-h, h]`, and `k.frobEUnit 0` is
+`E` as a unit of `W(C^♭)`. This is a part of `frame_theorem`. -/
+lemma frobEUnit_pow_smul_phi_smul_mem_kisinModule {x : L.Ambient} (hx : x ∈ L.kisinModule) :
+    k.frobEUnit 0 ^ L.jumpBound • φ • x ∈ L.kisinModule :=
+  L.frame_theorem.frobEUnit_pow_smul_phi_smul_mem_kisinModule x hx
+
+/-- Frobenius φ maps `L.kisinLoc`, the Kisin module of L with all φ^a E inverted, into itself. -/
+lemma phi_smul_mem_kisinLoc {x : L.Ambient} (hx : x ∈ L.kisinLoc) : φ • x ∈ L.kisinLoc := by
+  refine kisinLoc_induction (C := fun y ↦ φ • y ∈ L.kisinLoc) hx (fun y hy ↦ ?_) fun a y _ ih ↦ ?_
+  · rw [← frobEUnit_zpow_smul_mem_kisinLoc_iff (a := 0) (n := L.jumpBound), zpow_natCast]
+    exact kisinModule_le_kisinLoc (frobEUnit_pow_smul_phi_smul_mem_kisinModule hy)
+  · -- `φ (p_a • y) = p_(a+1) • φ y`, and `p_(a+1)` can be cancelled
+    rw [← frobEUnit_zpow_smul_mem_kisinLoc_iff (a := a + 1) (n := 1)]
+    simpa [val_frobE, pow_succ', mul_smul, frobGroup_smul_smul] using ih
+
+/-- Every power φ^l of Frobenius maps `L.kisinLoc`, the Kisin module of L with all φ^a E inverted,
+into itself. -/
+lemma phi_pow_smul_mem_kisinLoc {x : L.Ambient} (hx : x ∈ L.kisinLoc) : φ ^ l • x ∈ L.kisinLoc := by
+  induction l with
+  | zero => simpa using hx
+  | succ l ih => simpa only [pow_succ', mul_smul] using phi_smul_mem_kisinLoc ih
+
+/-- The element τ^h multiplies the A_inf-span `L.ainfLattice` of 1 ⊗ L into `L.kisinAinf`, the
+A_inf-span of the Kisin module. Here τ = `tau` is [ε^{1/p}] − 1, and h = `L.jumpBound` is the least
+natural number with all Hodge–Tate jumps of L over Γ' in [−h, h]. This is a part of
+`frame_theorem`. -/
+lemma tau_pow_smul_mem_kisinAinf {x : L.Ambient} (hx : x ∈ L.ainfLattice) :
+    tau ^ L.jumpBound • x ∈ L.kisinAinf :=
+  L.frame_theorem.tau_pow_smul_mem_kisinAinf x hx
+
+/-- Let L be a Galois lattice over the Kummer chart and a ≥ 0. Let μ be a form, that is, an
+A_inf-linear map `L.Ambient` = W(C^♭) ⊗ L → B_dR that is Γ'-equivariant on 1 ⊗ L, and let x lie in
+the Kisin module `L.kisinLoc` with all φ^b E inverted. Then the value `valueAt a μ x` = μ(φ^{−a}x)
+lies in `valueField a`, the subfield of B_dR generated over the fixed field of Γ' by the images of
+the ring `k.bicommutant` and of φ^{−a}S. -/
+lemma valueAt_mem_valueField {a : ℕ} {μ : L.Functional} {x : L.Ambient} (hμ : μ ∈ L.forms)
+    (hx : x ∈ L.kisinLoc) : valueAt a μ x ∈ valueField a := by
+  -- Some `ρ = φ ^ a (τ ^ jumpBound r) ≠ 0` has `ρ x = ∑ (φ ^ a t l) (φ ^ a v l)` with
+  -- `v l ∈ L.kisinLoc`. A coordinate `f` with `f ρ ≠ 0` turns this into a relation over `k.S`, to
+  -- be solved for `valueAt a μ x` in the field `valueField a`.
+  obtain ⟨r, hr, hrx⟩ : ∃ r ∈ nonZeroDivisors Ainf, r • (φ ^ a)⁻¹ • x ∈ L.ainfLattice :=
+    smul_mem_fracSpan (φ ^ a)⁻¹ (kisinLocAinf_le_fracSpan (mem_kisinLocAinf_of_mem_kisinLoc hx))
+  obtain ⟨n, t, v, hv⟩ : ∃ (n : ℕ) (t : Fin n → Ainf) (v : Fin n → L.kisinLoc),
+      ∑ l : Fin n, t l • (v l).val = tau ^ L.jumpBound • r • (φ ^ a)⁻¹ • x :=
+    mem_span_set'.1 (span_kisinLoc.ge (mem_saturateBy_of_mem (tau_pow_smul_mem_kisinAinf hrx)))
+  let ρ : Ainf := φ ^ a • (tau ^ L.jumpBound * r)
+  have hρx : ρ • x = ∑ l : Fin n, (φ ^ a • t l) • φ ^ a • (v l).val := by
+    simpa [ρ, smul_sum, frobGroup_smul_smul, smul_smul] using
+      congrArg (fun y : L.Ambient ↦ φ ^ a • y) hv.symm
+  obtain ⟨f, hf⟩ : ∃ f : Ainf →ₗ[k.S] k.S, f ρ ≠ 0 := by
+    have hρ_ne : ρ ≠ 0 := by simp [ρ, smul_eq_zero_iff_eq, nonZeroDivisors.ne_zero hr]
+    exact (not_forall.1 (mt k.adicBasis.eq_zero_of_coord hρ_ne)).elim fun j hj ↦ ⟨_, hj⟩
+  have h_rel : f ρ • x = ∑ l : Fin n, f (φ ^ a • t l) • φ ^ a • (v l).val := by
+    -- the relation `-ρ x + ∑ (φ ^ a t l) (φ ^ a v l) = 0`, indexed by `Option (Fin n)`
+    let w : Option (Fin n) → L.Ambient := fun l ↦ l.elim x fun l ↦ φ ^ a • (v l).val
+    let b : Option (Fin n) → Ainf := fun l ↦ l.elim (-ρ) fun l ↦ φ ^ a • t l
+    have hw : ∀ l : Option (Fin n), w l ∈ L.kisinLoc :=
+      Option.forall.2 ⟨hx, fun l ↦ phi_pow_smul_mem_kisinLoc (v l).prop⟩
+    have h_zero : ∑ l, b l • w l = 0 := by simpa [b, w, neg_add_eq_zero] using hρx
+    simpa [b, w, neg_add_eq_zero] using sum_map_smul_eq_zero_of_mem_kisinLoc f hw h_zero
+  have h_val : valueAt a μ x =
+      (phiInvToBdR a (f ρ))⁻¹ * ∑ l : Fin n, phiInvToBdR a (f (φ ^ a • t l)) * μ (v l) := by
+    have h_phi (y : L.Ambient) : valueAt a μ (φ ^ a • y) = μ y := by simp [valueAt]
+    rw [eq_inv_mul_iff_mul_eq₀ (by simpa using hf)]
+    simpa [smul_eq_val_smul, h_phi] using congrArg (valueAt a μ) h_rel
+  have h_field (l : Fin n) : μ (v l) ∈ valueField a := by
+    obtain ⟨-, h_values⟩ := (v l).prop
+    exact valueField_zero_le (h_values μ hμ)
+  rw [h_val]
+  exact mul_mem (inv_mem (phiInvToBdR_mem_valueField _))
+    (sum_mem fun l _ ↦ mul_mem (phiInvToBdR_mem_valueField _) (h_field l))
+
+/-- The retraction `coordRetract` sends a·x to λ₀(a)·x for a in A_inf and x in `L.kisinLoc`, where
+λ₀ = `k.coord₀`: A_inf → S is the coordinate that is the identity on S. -/
+lemma coordRetract_smul (a : Ainf) {x : L.Ambient} (hx : x ∈ L.kisinLoc)
+    (hax : a • x ∈ L.kisinLocAinf) : (coordRetract ⟨a • x, hax⟩).val = k.coord₀ a • x :=
+  L.exists_coordRetract.choose_spec a x hx hax
+
+/-- Let v_i be finitely many elements of `L.kisinLoc` and a_i elements of A_inf, and let
+y = ∑ a_i v_i in the A_inf-span `L.kisinLocAinf`. Then the retraction `coordRetract` sends y to
+∑ λ₀(a_i) v_i, where λ₀ = `k.coord₀`: A_inf → S is the coordinate that is the identity on S. -/
+lemma coordRetract_sum {ι : Type*} [Fintype ι] {a : ι → Ainf} {v : ι → L.Ambient}
+    (hv : ∀ i : ι, v i ∈ L.kisinLoc) {y : L.kisinLocAinf} (hy : ∑ i : ι, a i • v i = y.val) :
+    (coordRetract y).val = ∑ i : ι, k.coord₀ (a i) • v i := by
+  have h_mem (i : ι) : a i • v i ∈ L.kisinLocAinf :=
+    smul_mem _ (a i) (mem_kisinLocAinf_of_mem_kisinLoc (hv i))
+  obtain rfl : y = ∑ i : ι, ⟨a i • v i, h_mem i⟩ := Subtype.ext (by simp [← hy])
+  simp [coordRetract_smul _ (hv _)]
+
+/-- The retraction `coordRetract` from the A_inf-span `L.kisinLocAinf` to `L.kisinLoc` is the
+identity on `L.kisinLoc`. -/
+lemma coordRetract_of_mem_kisinLoc {x : L.Ambient} (hx : x ∈ L.kisinLoc)
+    (hx_span : x ∈ L.kisinLocAinf) : (coordRetract ⟨x, hx_span⟩).val = x := by
+  simpa using coordRetract_smul 1 hx (smul_mem _ 1 hx_span)
+
+/-- The retractions `coordRetract` commute with a map F: L → L′ of lattice data: if the scalar
+extension `F.wittMap` of F to W(C^♭) sends y to y′, then it sends the retraction of y to the
+retraction of y′. -/
+lemma Hom.wittMap_coordRetract {L' : JumpLattice O} (F : L.Hom L') (y : L.kisinLocAinf)
+    (y' : L'.kisinLocAinf) (hyy' : F.wittMap y = y') :
+    F.wittMap (coordRetract y) = coordRetract y' := by
+  -- Both sides are computed on an expansion of `y` in elements of `L.kisinLoc` and on its image.
+  obtain ⟨n, a, v, hy⟩ : ∃ (n : ℕ) (a : Fin n → Ainf) (v : Fin n → L.kisinLoc),
+      ∑ i : Fin n, a i • (v i).val = y.val := mem_span_set'.1 (span_kisinLoc.ge y.prop)
+  have hy' : ∑ i : Fin n, a i • F.wittMap (v i) = y' := by simp [← hyy', ← hy]
+  simp [coordRetract_sum (fun i ↦ (v i).prop) hy,
+    coordRetract_sum (fun i ↦ F.wittMap_mem_kisinLoc (v i).prop) hy']
+
+/-! ### The gap rule and depth -/
+
+/-- The gap rule. Let `i` be a letter, let `j = i.stepBack a` be the letter with `j ^ p ^ a = i`,
+and let `c : ℕ → ℤ → ℤ`. Let `x` have orders `c` at `i`: it lies in `L.kisinLocAinf` and in the part
+at `i`, and for every `b` and every jump `v` at `i.stepBack b` the forms of type `v` there send
+`φ^{-b} x` into `hodgeFil (c b v) = t^(c b v)B_dR⁺`. A form of type `u` at `j` is an `A_inf`-linear
+map `μ` to `B_dR` that is `Γ'`-equivariant on `1 ⊗ L` and maps the projection of `1 ⊗ L` to `j` into
+`hodgeFil (-u)`. If `W` contains `hodgeFil (c a v)` for every jump `v ≤ u` at `j`, then
+`valueAt a μ x = μ (φ^{-a} x)` lies in `W` for each such form `μ`. -/
+lemma valueAt_mem_of_hodgeFil_le {a : ℕ} {i : Letter} {c : ℕ → ℤ → ℤ} {u : ℤ}
+    {μ : L.Functional} {x : L.Ambient} (W : Submodule BdRPlus BdR)
+    (hx : x ∈ L.withOrders i c) (hμ : μ ∈ L.formsOfType (i.stepBack a) u)
+    (h_le : ∀ v ∈ L.jumpSet (i.stepBack a), v ≤ u → hodgeFil (c a v) ≤ W) :
+    L.valueAt a μ x ∈ W := by
+  by_contra h_not
+  -- Then `μ` has every type `v ≤ u`: a jump on the way down would put the value in `W`.
+  have h_type : ∀ v ≤ u, μ ∈ L.formsOfType (i.stepBack a) v :=
+    Int.leInductionDown hμ fun v hv hμv ↦ formsOfType_subset_pred_of_notMem (fun h_jump ↦
+      h_not (h_le v h_jump hv (valueAt_mem_hodgeFil_of_mem_withOrders hx h_jump hμv))) hμv
+  -- So the value on a multiple `r • x ∈ L.ainfLattice` lies in every step of the filtration,
+  -- hence is 0.
+  obtain ⟨r, hr, hrx⟩ : ∃ r ∈ nonZeroDivisors Ainf, r • x ∈ L.ainfLattice :=
+    kisinLocAinf_le_fracSpan (withOrders_le_kisinLocAinf hx)
+  have h_all (m : ℤ) : valueAt a μ (r • x) ∈ hodgeFil m :=
+    hodgeFil_anti (by lia : m ≤ -(u ⊓ -m)) (valueAt_mem_hodgeFil_of_mem_ainfLattice
+      (h_type _ inf_le_left) hrx (smul_mem _ r (withOrders_le_letterPart hx)))
+  obtain ⟨y, hy⟩ : ∃ y : BdRPlus, algebraMap BdRPlus BdR y = valueAt a μ (r • x) := by
+    simpa using mem_hodgeFil.1 (h_all 0)
+  obtain rfl : y = 0 := Adic.eq_zero_of_forall_pow_dvd fun n ↦
+    algebraMap_mem_hodgeFil_iff_xi_pow_dvd.1 (by simpa only [← hy] using h_all n)
+  -- Since `r ≠ 0`, the value on `x` is 0 as well, and `0 ∈ W`.
+  have h_zero : L.valueAt a μ x = 0 := by simpa [nonZeroDivisors.ne_zero hr] using hy.symm
+  simp [h_zero] at h_not
+
+end JumpLattice
+
+end New.Lift.KummerChart
+
+end ExponentLattices
+
+/-! ## Invariants modulo a submodule and the depth lemma -/
+
+end
+end GRHReadable
+end
+
+section
+-- module Solutions.GRHReadable.New.Congruences.Lifting.HodgeExpansion
+attribute [-instance] _root_.GRHReadable.New.CoeffRing.instPadicIntegerRingSubtypePadicAlgClMemSubalgebraPadicIntValSetRangeFiniteGaloisIntermediateFieldPadicMinMkIntegerNNRealValuationRestrictScalars _root_.GRHReadable.New.Exchange.instDecidableEqLineIndex _root_.GRHReadable.New.Exchange.instNontrivialLocProdRamifiedPlaces _root_.GRHReadable.New.Floors.instLocallyCompactSpaceSubtypeMemAddSubgroupSkewAdjoint_solutions _root_.GRHReadable.New.Floors.instPolishSpaceSubtypeMemAddSubgroupSkewAdjoint_solutions _root_.GRHReadable.New.Floors.isClosed_skewAdjoint _root_.GRHReadable.New.Modulus.instDecidableEqResidueRing _root_.GRHReadable.New.Modulus.instFintypeResidueRing _root_.GRHReadable.New.Parameters.instCommGroupΦ _root_.GRHReadable.New.Parameters.instSMulΦFinPlaceE _root_.GRHReadable.New.Period.instMulSemiringActionFrobGalTensorProductPadicIntAinf _root_.GRHReadable.New.Space.Splitting.instMulActionMatrixOfForall _root_.GRHReadable.New.Space.instNeZeroNatCoeMonoidWithZeroHomIdealRingOfIntegersAbsNormDifferentIdealInt _root_.GRHReadable.New.ThetaTori.IsHermitianAction.instFintypeMulKernel _root_.GRHReadable.New.ThetaTori.instNeZeroStar_solutions _root_.GRHReadable.New.Variety.MaxIdealTensor.isTorsionFree_of_isReduced _root_.GRHReadable.New.Variety.PadicTest.algebraGenericRing _root_.GRHReadable.New.Variety.PadicTest.instIsAbsIntegrallyClosedProdRing _root_.GRHReadable.New.Variety.PadicTest.instIsScalarTowerOCPadicComplexGenericRing _root_.GRHReadable.New.Variety.PadicTest.isLocalization_genericRing _root_.GRHReadable.New.Variety.PerfectLine.instMonoFunctorPadicTestAbGluingIdCommAlgOFlat _root_.GRHReadable.New.Variety.TangentBound.instCommRingTrivSqZeroExtLinearMapId_solutions _root_.GRHReadable.New.Variety.TangentBound.instIsLocalRingTrivSqZeroExtLinearMapId_solutions _root_.GRHReadable.New.Variety.ThetaNull.instFiniteSubtypeMvPolynomialMemSubmoduleHomogeneousSubmodule_solutions _root_.GRHReadable.New.Variety.ThetaNull.instFintypeElemFinsuppNatPreimageCoeAddMonoidHomDegreeSingletonSet_solutions _root_.GRHReadable.New.Variety.addCommGroupH _root_.GRHReadable.New.Variety.hasCoveringPoints_padic _root_.GRHReadable.New.Variety.instAlgebraAinfCarrierOFlat _root_.GRHReadable.New.Variety.instAlgebraCarrierObjCommAlgPerfectRing _root_.GRHReadable.New.Variety.instAlgebraPadicComplex_solutions _root_.GRHReadable.New.Variety.instAlgebraSubtypeMemSubring_solutions _root_.GRHReadable.New.Variety.instAlgebraThickening _root_.GRHReadable.New.Variety.instCoeSortCrysTestType _root_.GRHReadable.New.Variety.instCompatibleSMulPadicIntPadicCarrier_solutions _root_.GRHReadable.New.Variety.instFaithfulPadicTestCommAlgOCAlgFunctor _root_.GRHReadable.New.Variety.instFaithfulPadicTestCommAlgOFlatTilt _root_.GRHReadable.New.Variety.instFiniteDualNumber_solutions _root_.GRHReadable.New.Variety.instFlatAmaxBmax _root_.GRHReadable.New.Variety.instFullPadicTestCommAlgOCAlgFunctor _root_.GRHReadable.New.Variety.instFullPadicTestCommAlgOFlatTilt _root_.GRHReadable.New.Variety.instGeometricallyReducedOfSmooth_solutions _root_.GRHReadable.New.Variety.instHasUniqueDivCarrierObjCommAlgIsCompleteTorsionFree _root_.GRHReadable.New.Variety.instIsProperHomSchemeTensorObjOver_solutions _root_.GRHReadable.New.Variety.instIsScalarTowerAinfOFlatCarrier _root_.GRHReadable.New.Variety.instIsScalarTowerCarrierObjCommAlgPerfectRing _root_.GRHReadable.New.Variety.instIsScalarTowerSubtypeMemSubring_solutions _root_.GRHReadable.New.Variety.instNeZeroNatFactorial_solutions _root_.GRHReadable.New.Variety.instPerfectRingCarrierObjCommAlg _root_.GRHReadable.New.fintypeLinearHom _root_.GRHReadable.New.fintypeStableSubspace _root_.GRHReadable.New.instAlgebraPointFn _root_.GRHReadable.New.instCharPResidueFieldSubtypePadicComplexMemSubringValRingCp _root_.GRHReadable.New.instDistribMulActionGForall𝔸 _root_.GRHReadable.New.instFactPrimeRingChar_solutions _root_.GRHReadable.New.instFiniteSemidirectProduct_solutions _root_.GRHReadable.New.instHasLimitDiscreteOverScheme_solutions _root_.GRHReadable.New.instIsIsoSchemeLeftOfOver_solutions _root_.GRHReadable.New.instIsProperLeftSchemeDiscretePUnitOfIsSeparatedHom_solutions _root_.GRHReadable.New.instIsSchemeTheoreticallyDominantOfEffectiveEpiSchemeOfQuasiCompact_solutions _root_.GRHReadable.New.instMulActionQuotientSubgroupQuotientSubtypeMem_solutions _root_.GRHReadable.New.instNonemptyWeylIndex _root_.GRHReadable.New.instNumberFieldAdjoinRoot_solutions _root_.GRHReadable.New.instSmoothOfRelativeDimensionSndScheme_solutions _root_.GRHReadable.New.instStarRingLocProd _root_.GRHReadable.New.instTopologicalSpaceComplexPoint _root_.GRHReadable.New.isProper_pi _root_.GRHReadable.instFlatFromSpecStalk_solutions _root_.GRHReadable.New.instIsScalarTowerIntGradeZero
+attribute [-simp] _root_.GRHReadable.New.CMLattice.monomialDeg _root_.GRHReadable.New.CoeffRing.coe_toIntQpBar _root_.GRHReadable.New.CoeffRing.normLength_natCast_mul _root_.GRHReadable.New.DiscreteSeries.intDiagonal _root_.GRHReadable.New.Floors.FloorGroups.inverse_star_unit _root_.GRHReadable.New.FrobeniusCycle.one_add_val_sub_one_sub _root_.GRHReadable.New.IsClassFunction _root_.GRHReadable.New.Selmer.toGalPlus_mem_cyclotomicKerPlus_iff _root_.GRHReadable.New.SiegelWeil.qPochhammer _root_.GRHReadable.New.Variety.PadicTest.ker_theta _root_.GRHReadable.New.Variety.PerfectLine.charTwist_comp_evalZero _root_.GRHReadable.New.Variety.PerfectLine.evalZero_comp _root_.GRHReadable.New.adicFiltration _root_.GRHReadable.New.algebraMap_pow_card_pred_eq_one _root_.GRHReadable.New.constantCoeff_rescale _root_.GRHReadable.New.constantCoeff_subst_eq _root_.GRHReadable.New.constantCoeff_subst_of_constantCoeff_eq_zero _root_.GRHReadable.New.cyclotomicChar_conjGal _root_.GRHReadable.New.ellVal_ell _root_.GRHReadable.New.ellVal_pow _root_.GRHReadable.New.isUnit_integer_iff_norm_eq_one _root_.GRHReadable.New.lowerMask _root_.GRHReadable.New.mvPowerSeries_constantCoeff_eq _root_.GRHReadable.New.norm_fromBlocks_zero_zero _root_.GRHReadable.New.pderiv_subst _root_.GRHReadable.New.piUnits_val_apply_ne_zero _root_.GRHReadable.New.pow_pred_eq_one_iff _root_.GRHReadable.New.rescale_smul _root_.GRHReadable.New.seriesToCp_smul _root_.GRHReadable.New.subst_rescale_eq_subst_smul _root_.GRHReadable.New.twoPowDiagConj
+namespace GRHReadable.Finset end GRHReadable.Finset
+namespace GRHReadable.Matrix end GRHReadable.Matrix
+namespace GRHReadable.New.Lift.FrobGroup end GRHReadable.New.Lift.FrobGroup
+namespace GRHReadable.New.Period end GRHReadable.New.Period
+namespace GRHReadable.Set end GRHReadable.Set
+set_option maxSynthPendingDepth 3
+set_option maxHeartbeats 4000000
+set_option synthInstance.maxHeartbeats 200000
+
+namespace GRHReadable
+open GRHReadable
+
+
+/-!
+# Exponents of lattice elements in a Hodge basis and the length of one step on a line
+
+Let `L` be a crystalline lattice over a Kummer chart `k` with prime `p` and residue degree
+`f = k.f`. A letter is a unit of the field with `p ^ f` elements; it singles out some of the
+embeddings of the coefficients into `ℂ_p`, and `i.stepBack a` is the letter `j` with `j^(p^a) = i`.
+Take an element `x` of `L.kisinLocAinf` lying in the letter `i`. Then `x ∈ L.withOrders i c` says
+the following: for every level `a : ℕ` and every form `μ` of a type `u ∈ L.jumpSet j` at the letter
+`j = i.stepBack a`, the value `valueAt a μ x = μ (φ^(-a) x)` lies in `t^(c a u) B_dR⁺`. The file
+shows how exponents behave under coordinates and Frobenius. It then shows that among sufficiently
+many elements with given exponents some primitive `ℤ_[p]`-combination gains a step: it splits into
+parts with raised exponents. The line `u` of a system `c` of exponents is the family `a ↦ c a u`.
+
+## Main definitions and results
+
+* `New.Lift.KummerChart.JumpLattice.mem_withOrders_stdOrders_iff`: the standard exponents
+  `New.Lift.KummerChart.stdOrders l` cut out, at the letter, the span
+  `New.Lift.KummerChart.JumpLattice.frobKisinAinf l`, the image of `L.kisinAinf` under `φ^l`.
+  On the line `u` these exponents are `0` below level `l` and `-u` from level `l` on.
+* `New.Lift.KummerChart.JumpLattice.prod_frobEUnit_zpow_smul_mem_kisinLoc_and_withOrders_iff`:
+  for a product `F` of integer powers of the `φ^a(E)`, the module `F` times the `S`-span of the
+  image under `φ^l` of the Kisin module `L.kisinModule` is cut out in `L.kisinLoc`, at the letter,
+  by the standard exponents raised by those of `F`.
+* `New.Lift.KummerChart.JumpLattice.wittPairing_mem_withOrders`: exponents add under an
+  equivariant bilinear map of lattices.
+* `New.Lift.KummerChart.JumpLattice.raiseOrder`, `New.Lift.KummerChart.JumpLattice.raiseOrdersAt`:
+  the system of exponents `o` with the single value `o a u`, or all values at the level `a`, raised
+  by one.
+* `New.Lift.KummerChart.JumpLattice.exists_sum_smul_mem_locKisinPart_sup`: let the chart be
+  unramified and the jump `u` of multiplicity at most `n` at the letter `b` steps before `l`. Let
+  `o b u < o b v` on the lines `v < u` in `L.jumpSet (l.stepBack b)`. Then any `k.f * n + 1`
+  elements of `L.kisinLoc` with exponents `o` at the letter `l` have a `ℤ_[p]`-combination with one
+  coefficient `1` that is the sum of two elements of `L.kisinLoc`: one with all exponents at level
+  `0` raised by one, and one with the exponent at level `b` on the line `u` raised by one.
+
+Notions from other files:
+* `JumpLattice O`: a finite free `O`-module `L` with a crystalline action and, for each letter `i`,
+  a finite set `L.jumpSet i` that holds its jumps. `L.Ambient` is `W(C^♭) ⊗ L`, and `L.Functional`
+  is the type of `A_inf`-linear maps `L.Ambient → B_dR`.
+* `L.forms`, `L.formsOfType i u`: the functionals that are `Γ'`-equivariant on `1 ⊗ L`, and those
+  among them that send the letter-`i` projection of `1 ⊗ L` into `t^(-u) B_dR⁺`.
+* `L.ainfLattice` is the `A_inf`-span of `1 ⊗ L`. `L.kisinAinf` consists of the `x` in
+  `A_inf[1/τ] ⊗ L` with `μ (φ^n x) ∈ B_dR⁺` for all forms `μ` and all `n ≥ 1`, and
+  `L.kisinLocAinf` is its saturation by the elements `k.frobE a = φ^a(E)`.
+* `saturateBy M P`: the elements that some member of the submonoid `M` multiplies into `P`.
+
+## Relation to the literature
+
+See `New.Congruences.Lifting.SafeMoves` and `New.Congruences.Lifting.CupOrthogonalityBounds` for
+related work. For sources see `Lib.PadicHodge.Kisin.PeriodMatrixFrame`.
+-/
+
+noncomputable section
+
+namespace New.Lift.KummerChart.JumpLattice
+
+/-! ## Standard exponents, Frobenius on exponents, and additivity of exponents -/
+
+section HodgeExpansion
+
+open _root_.GRHReadable.New.Period _root_.Submodule _root_.GRHReadable.Set _root_.Set _root_.GRHReadable.New.Lift.FrobGroup _root_.Module _root_.GRHReadable.Matrix _root_.Matrix
+
+variable {p : ℕ} [ThePrime p] [Γ : GroupOverGp p] {k : KummerChart Γ} {O : Coeffs}
+  {L A C : JumpLattice O}
+
+section StandardExponents
+
+variable {l a : ℕ} {i : k.Letter} {n : ℤ} {μ : L.Functional} {c : ℕ → ℤ → ℤ}
+  {x : L.Ambient} {b : A.Carrier →ₗ[O] L.Carrier →ₗ[O] C.Carrier}
+
+/-- Let `μ` be a form, that is, a functional equivariant on `1 ⊗ L` for the subgroup
+`Γ' = k.subgroup`. Let `y` lie in `L.kisinLocAinf`: some product of the `φ^j(E)` multiplies it into
+`L.kisinAinf`. Let `v` lie in `valueField a`, the subfield of `B_dR` generated over the fixed field
+of `Γ'` by the products of constants in `k.bicommutant` and images of `φ^(-a) S`, for `S = k.S`. If
+the value `valueAt a μ y = μ (φ^(-a) y)` is congruent to `v` modulo `hodgeFil n = tⁿ B_dR⁺`, then so
+is the value at `coordRetract y`. -/
+lemma valueAt_coordRetract_sub_mem_hodgeFil (hμ : μ ∈ L.forms) (y : L.kisinLocAinf) {v : BdR}
+    (hv : v ∈ valueField a) (hy : valueAt a μ y - v ∈ hodgeFil n) :
+    valueAt a μ (coordRetract y) - v ∈ hodgeFil n := by
+  -- Write `y = ∑ rᵢ wᵢ` with `wᵢ` in `L.kisinLoc`; then `coordRetract y = ∑ k.coord₀ rᵢ • wᵢ`. Both
+  -- differences are sums over `Option` with the values `-v`, `valueAt a μ wᵢ` in `valueField a`:
+  -- the first has the coefficients `1`, `rᵢ`, the second their images under `k.coord₀`. So
+  -- `sum_phiInvToBdR_map_mul_mem_of_mem_valueField` applies.
+  obtain ⟨m, r, w, hw⟩ : ∃ (m : ℕ) (r : Fin m → Ainf) (w : Fin m → L.kisinLoc),
+      ∑ s, r s • (w s : L.Ambient) = y := mem_span_set'.1 (span_kisinLoc.ge y.property)
+  let coeff : Option (Fin m) → Ainf := fun s ↦ s.elim 1 r
+  let value : Option (Fin m) → BdR := fun s ↦ s.elim (-v) fun s ↦ valueAt a μ (w s)
+  have h_value : ∀ s, value s ∈ valueField a :=
+    Option.forall.2 ⟨neg_mem hv, fun s ↦ valueAt_mem_valueField hμ (w s).property⟩
+  have h_sum : ∑ s, phiInvToBdR a (coeff s) * value s ∈ hodgeFil n := by
+    simpa [coeff, value, ← hw, sub_eq_neg_add] using hy
+  have h_sum_coord : ∑ s, phiInvToBdR a (k.coord₀ (coeff s)) * value s ∈ hodgeFil n :=
+    sum_phiInvToBdR_map_mul_mem_of_mem_valueField k.coord₀ value coeff h_value h_sum
+  rw [coordRetract_sum (fun s ↦ (w s).property) hw]
+  simpa [coeff, value, smul_eq_val_smul, sub_eq_neg_add] using h_sum_coord
+
+/-- If `μ` is a form and the value `valueAt a μ y = μ (φ^(-a) y)` at an element `y` of
+`L.kisinLocAinf` lies in `hodgeFil n = tⁿ B_dR⁺`, so does the value at `coordRetract y`. -/
+lemma valueAt_coordRetract_mem_hodgeFil (hμ : μ ∈ L.forms) (y : L.kisinLocAinf)
+    (hy : valueAt a μ y ∈ hodgeFil n) : valueAt a μ (coordRetract y) ∈ hodgeFil n := by
+  simpa using valueAt_coordRetract_sub_mem_hodgeFil (v := 0) hμ y (zero_mem _) (by simpa using hy)
+
+/-- If `y` in `L.kisinLocAinf` has exponents `c` at the letter `i`, so does its image under the
+coordinate retraction `coordRetract`, which sends `r • w` to `k.coord₀ r • w` for `r` in `A_inf` and
+`w` in `L.kisinLoc`. -/
+lemma coordRetract_mem_withOrders (y : L.kisinLocAinf) (hy : y.val ∈ L.withOrders i c) :
+    (coordRetract y).val ∈ L.withOrders i c := by
+  obtain ⟨⟨-, hy_letter⟩, hy_value⟩ := hy
+  refine ⟨⟨(coordRetract y).property.1, mem_letterPart_iff_mulZeta.2 ?_⟩, fun a u hu μ hμ ↦ ?_⟩
+  · -- `coordRetract` commutes with ζ, which acts on `y` as the scalar `k.letterTeich i`.
+    simpa using mulZeta.wittMap_coordRetract y (k.letterTeich i • y)
+      (mem_letterPart_iff_mulZeta.1 hy_letter)
+  · exact valueAt_coordRetract_mem_hodgeFil hμ.1 y (hy_value a u hu μ hμ)
+
+/-! ### The standard exponents -/
+
+end StandardExponents
+
+/-! ### Exponents add -/
+
+end HodgeExpansion
+
+/-!
+## The length of one step on one line of exponents
+
+`New.Lift.KummerChart.JumpLattice.withOrders l o` is the module of elements at the letter `l`
+with exponent at least `o a v` at every level `a` on every line `v`.
+-/
+
+section OneStepGain
+
+open _root_.GRHReadable.New.Period _root_.Submodule _root_.GRHReadable.New.Lift.FrobGroup _root_.Module _root_.GRHReadable.Finset _root_.Finset _root_.IsDiscreteValuationRing _root_.Algebra
+
+variable {p : ℕ} [ThePrime p] [Γ : GroupOverGp p]
+  {k : KummerChart Γ} {O : Coeffs} {L : JumpLattice O}
+
+omit [GroupOverGp p] in
+/-- Let `t` be an `N × r` matrix over `B_dR⁺`. There are `d ≤ r` rows `s i` such that, modulo the
+kernel of `θ : B_dR⁺ → ℂ_p`, every row of `t` is an `A_inf`-combination of the rows `s i`. -/
+lemma exists_thetaBdR_sub_sum_smul_eq_zero {N r : ℕ} (t : Fin N → Fin r → BdRPlus) :
+    ∃ d ≤ r, ∃ (s : Fin d → Fin N) (A : Fin N → Fin d → Ainf),
+      ∀ (j : Fin N) (m : Fin r), thetaBdR (t j m - ∑ i : Fin d, A j i • t (s i) m) = 0 := by
+  -- Auerbach's lemma for the column space `U` of the matrix `θ(t)`: a basis `z` with integral
+  -- entries, whose coordinates are the entries at the rows `s i`
+  let U : Submodule ℂ_[p] (Fin N → ℂ_[p]) := (Matrix.of fun j m ↦ thetaBdR (t j m)).toLin'.range
+  let d : ℕ := finrank ℂ_[p] U
+  let entry (j : Fin N) : Dual ℂ_[p] U := .proj j ∘ₗ U.subtype
+  obtain ⟨s, z, h_coord, h_int⟩ : ∃ (s : Fin d → Fin N) (z : Basis (Fin d) ℂ_[p] U),
+      (∀ i, z.coord i = entry (s i)) ∧ ∀ (j : Fin N) (i : Fin d), ‖(z i).val j‖ ≤ 1 :=
+    exists_auerbach (finBasis ℂ_[p] U) entry (fun _ hv ↦ Subtype.ext (funext hv)) (RingHom.id ℂ_[p])
+      fun _ ↦ continuous_of_discreteTopology
+  have h_lift (j : Fin N) (i : Fin d) : ∃ a : Ainf, (theta a : ℂ_[p]) = (z i).val j :=
+    (theta_surjective ⟨(z i).val j, by simpa using h_int j i⟩).imp fun a ha ↦ by rw [ha]
+  choose A hA using h_lift
+  have h_rank : finrank ℂ_[p] U ≤ r := by grw [LinearMap.finrank_range_le, finrank_fin_fun]
+  refine ⟨d, h_rank, s, A, fun j m ↦ ?_⟩
+  -- expand column `m` in the basis `z` and read the entry in row `j`
+  let col : U := ⟨fun i ↦ thetaBdR (t i m), Pi.single m 1, by ext; simp⟩
+  have h_expand : col.val j = (∑ i, z.repr col i • z i : U).val j := by rw [z.sum_repr]
+  simpa [smul_def', ← z.coord_apply, mul_comm, h_coord, entry, hA, sub_eq_zero, col] using h_expand
+
+/-- Let `o` be a system of exponents. Let `i = l.stepBack b` and assume `o b u < o b v` for all
+`v < u` in `L.jumpSet i`. Among points `x j` with exponents `o` at `l` there are `d` points
+`x (s m)`, with `d` at most the multiplicity `L.jumpMultiplicity i u` of the jump `u` at `i`. Every
+`x j` is an `A_inf`-combination of them modulo an element with exponents `raiseOrder o b u`. -/
+lemma exists_sub_sum_smul_mem_withOrders_raiseOrder (o : ℕ → ℤ → ℤ) {u : ℤ} {b N : ℕ} {l : k.Letter}
+    (h_lt_lower : ∀ v ∈ L.jumpSet (l.stepBack b), v < u → o b u < o b v) (x : Fin N → L.Ambient)
+    (hx : ∀ j : Fin N, x j ∈ L.withOrders l o) :
+    ∃ d ≤ L.jumpMultiplicity (l.stepBack b) u, ∃ (s : Fin d → Fin N) (A : Fin N → Fin d → Ainf),
+      ∀ j : Fin N, x j - ∑ m : Fin d, A j m • x (s m) ∈
+        L.withOrders l (raiseOrder o b u) := by
+  -- Modulo type `u - 1` the forms of type `u` are spanned by forms `ν m`. The leading terms of
+  -- their values at all `x j` are integral combinations of those at a few points `x (s m)`.
+  obtain ⟨r, hr, ν, h_red⟩ := exists_span_formsOfType_mod_pred (L := L) (l.stepBack b) u
+  have h_jump_le : ∀ v ∈ L.jumpSet (l.stepBack b), v ≤ u → hodgeFil (o b v) ≤ hodgeFil (o b u) := by
+    grind [hodgeFil_anti.imp]
+  have h_lead (j : Fin N) (m : Fin r) :
+      ∃ t : BdRPlus, algebraMap BdRPlus BdR t * (tUnit ^ o b u).val = valueAt b (ν m).val (x j) :=
+    mem_hodgeFil.1 (valueAt_mem_of_hodgeFil_le _ (hx j) (ν m).property h_jump_le)
+  choose t ht using h_lead
+  obtain ⟨d, hd, s, A, (h_theta : ∀ j m, thetaBdR (t j m - ∑ i, A j i • t (s i) m) = 0)⟩ :=
+    exists_thetaBdR_sub_sum_smul_eq_zero t
+  refine ⟨d, hd.trans hr, s, fun j m ↦ φ ^ b • A j m, fun j ↦ ?_⟩
+  let x' : L.Ambient := x j - ∑ m : Fin d, (φ ^ b • A j m) • x (s m)
+  have hx' : x' ∈ L.withOrders l o := sub_mem (hx j) (sum_smul_mem _ _ fun m _ ↦ hx (s m))
+  refine mem_withOrders_of_mem_hodgeFil hx' fun a v _ h_lt μ hμ ↦ ?_
+  obtain ⟨rfl, rfl⟩ : b = a ∧ u = v := by simpa [raiseOrder, eq_comm] using h_lt.ne
+  rw [show raiseOrder o b u b u = 1 + o b u by simp [raiseOrder, add_comm]]
+  -- the leading terms of the `ν m` cancel on `x'`
+  have h_coeff (a : Ainf) (y : BdR) : phiInvToBdR b (φ ^ b • a) * y = a • y := by
+    simp [phiInvToBdR, Algebra.smul_def]
+  have h_gen (m : Fin r) : valueAt b (ν m).val x' ∈ hodgeFil (1 + o b u) := by
+    have h_eq : valueAt b (ν m).val x' = algebraMap BdRPlus BdR
+        (t j m - ∑ i : Fin d, A j i • t (s i) m) * (tUnit ^ o b u).val := by
+      simp [x', ← ht, algebraMap.smul, sub_mul, sum_mul, h_coeff, -Units.val_zpow_eq_zpow_val]
+    rw [h_eq]
+    exact mul_mem_hodgeFil (algebraMap_mem_hodgeFil_one_iff.2 (h_theta j m)) (subset_span rfl)
+  -- forms of type `u - 1` have larger exponents, so the `ν m` suffice
+  obtain ⟨κ, hκ⟩ : ∃ κ : Fin r → PadicAlgCl p,
+      μ - ∑ m : Fin r, κ m • (ν m).val ∈ L.formsOfType (l.stepBack b) (u - 1) := h_red μ hμ
+  have h_lower : ∀ v ∈ L.jumpSet (l.stepBack b), v ≤ u - 1 →
+      hodgeFil (o b v) ≤ hodgeFil (1 + o b u) := by
+    grind [hodgeFil_anti.imp]
+  have h_rest : valueAt b μ x' - ∑ m : Fin r, κ m • valueAt b (ν m).val x' ∈
+      hodgeFil (1 + o b u) := by
+    simpa [valueAt] using valueAt_mem_of_hodgeFil_le _ hx' hκ h_lower
+  have h_sum : ∑ m : Fin r, κ m • valueAt b (ν m).val x' ∈ hodgeFil (1 + o b u) :=
+    sum_mem fun m _ ↦ smul_of_tower_mem _ (κ m) (h_gen m)
+  exact (sub_mem_iff_left _ h_sum).1 h_rest
+
+/-- Let `WittFq k.f = W(𝔽_q)`, `q = p ^ k.f`, be the ring of constants of the chart `k`; it has rank
+`k.f` over `ℤ_p`. For `d ≤ n`, any `k.f * n + 1` vectors in `W(𝔽_q)^d` satisfy a `ℤ_p`-linear
+relation in which one coefficient is `1`. -/
+lemma exists_eq_one_and_sum_smul_eq_zero {d n : ℕ} (hd : d ≤ n)
+    (w : Fin (k.f * n + 1) → Fin d → WittFq k.f) :
+    ∃ (c : Fin (k.f * n + 1) → ℤ_[p]) (j₀ : Fin (k.f * n + 1)),
+      c j₀ = 1 ∧ ∀ m : Fin d, ∑ j : Fin (k.f * n + 1), c j • w j m = 0 := by
+  have h_dep : ¬LinearIndependent ℤ_[p] w := fun h_indep ↦ by
+    have h_card : k.f * n + 1 ≤ d * k.f := by
+      simpa [finrank_wittFq, finrank_pi_fintype] using h_indep.fintype_card_le_finrank
+    nlinarith
+  obtain ⟨a, h_rel, j₁, hj₁⟩ := Fintype.not_linearIndependent_iff.1 h_dep
+  -- divide the relation by its coefficient `a j₀` of least valuation
+  obtain ⟨j₀, h_dvd⟩ : ∃ j₀, ∀ j, ∃ c : ℤ_[p], a j = a j₀ * c := by
+    simpa [addVal_le_iff_dvd, dvd_def] using Finite.exists_min (addVal ℤ_[p] ∘ a)
+  choose c hc using h_dvd
+  have ha₀ : a j₀ ≠ 0 := fun h_zero ↦ hj₁ (by rw [hc j₁, h_zero, zero_mul])
+  refine ⟨c, j₀, by simpa [ha₀] using hc j₀, fun m ↦ ?_⟩
+  have h_smul : a j₀ • ∑ j, c j • w j m = 0 := by
+    simpa [smul_sum, ← mul_smul, ← hc] using congrFun h_rel m
+  simpa [ha₀] using h_smul
+
+/-- If the Kummer chart `k` is unramified (`h_unram`), every `r` in `k.S` is congruent modulo `k.E`
+to a constant: there are `w` in `WittFq k.f` and `y` in `k.S` with `r - w • 1 = k.E * y`. -/
+lemma exists_sub_smul_one_eq_E_mul (h_unram : k.IsUnramified) (r : k.S) :
+    ∃ (w : WittFq k.f) (y : k.S), r - w • 1 = k.E * y := by
+  obtain ⟨-, h_e, -⟩ := h_unram
+  obtain ⟨w, y, hy⟩ : ∃ w : Fin 1 → WittFq k.f, k.frobE 0 ∣ r - ∑ i, w i • k.z ^ i.val :=
+    k.exists_dvd_sub_sum_z_pow 0 (by simp [h_e]) r
+  exact ⟨w 0, y, by simpa [Chart.frobE] using hy⟩
+
+/-- Let `L` be a lattice over an unramified Kummer chart `k` with constants `W(𝔽_q)`, `q = p ^ k.f`.
+Let `i = l.stepBack b` have at most `n` Hodge–Tate jumps equal to `u`, counted with multiplicity,
+and let `o b u < o b v` for all `v < u` in `L.jumpSet i`, the finite set that contains the jumps at
+`i`. Among `k.f * n + 1` points of `L.kisinLoc` (the Kisin module with all `φ^a E` inverted) with
+exponents `o` at `l`, some combination over `ℤ_p` with one coefficient equal to `1` is the sum of
+two points of `L.kisinLoc`: one with all exponents `o 0 v` at level `0` raised by one
+(`raiseOrdersAt o 0`), and one with `o b u` raised by one (`raiseOrder o b u`). -/
+lemma exists_sum_smul_mem_locKisinPart_sup_oai (o : ℕ → ℤ → ℤ) (h_unram : k.IsUnramified) {u : ℤ}
+    {n : ℕ} (b : ℕ) (l : k.Letter) (hn : L.jumpMultiplicity (l.stepBack b) u ≤ n)
+    (h_lt_lower : ∀ v ∈ L.jumpSet (l.stepBack b), v < u → o b u < o b v)
+    (x : Fin (k.f * n + 1) → L.kisinLoc)
+    (hx : ∀ j : Fin (k.f * n + 1), (x j : L.Ambient) ∈ L.withOrders l o) :
+    ∃ (c : Fin (k.f * n + 1) → ℤ_[p]) (j₀ : Fin (k.f * n + 1)),
+      -- (a) the combination is primitive: one coefficient is `1`
+      c j₀ = 1 ∧
+      -- (b) it gains a step, partly on all lines at level `0`, partly on line `u` at level `b`
+      ∑ j : Fin (k.f * n + 1), c j • x j ∈
+        locKisinPart (L.withOrders l (raiseOrdersAt o 0)) ⊔
+          locKisinPart (L.withOrders l (raiseOrder o b u)) := by
+  -- Up to a raised exponent, each `x j` is a combination of `d ≤ n` points `x (s m)`. Modulo `E`
+  -- the coefficients lie in `WittFq k.f`, of rank `f` over `ℤ_p`, so the `f n + 1` coefficient
+  -- vectors satisfy a relation, which gives `c`.
+  obtain ⟨d, hd, s, A, (h_up : ∀ j : Fin (k.f * n + 1),
+      (x j : L.Ambient) - ∑ m : Fin d, A j m • (x (s m) : L.Ambient) ∈
+        L.withOrders l (raiseOrder o b u))⟩ :=
+    exists_sub_sum_smul_mem_withOrders_raiseOrder o h_lt_lower (fun j ↦ x j) hx
+  -- division of the coefficients by `E`, with remainders `w j m`
+  have h_rem (j : Fin (k.f * n + 1)) (m : Fin d) :
+      ∃ (w : WittFq k.f) (y : k.S), k.coord₀ (A j m) - w • 1 = k.E * y :=
+    exists_sub_smul_one_eq_E_mul h_unram (k.coord₀ (A j m))
+  choose w y hw using h_rem
+  obtain ⟨c, j₀, hc_one, (hc_rel : ∀ m : Fin d, ∑ j, c j • w j m = 0)⟩ :=
+    exists_eq_one_and_sum_smul_eq_zero (hd.trans hn) w
+  refine ⟨c, j₀, hc_one, ?_⟩
+  have h_comb (a : Fin d → Ainf) : ∑ m, a m • (x (s m) : L.Ambient) ∈ L.withOrders l o :=
+    sum_smul_mem _ a fun m _ ↦ hx (s m)
+  let point (j : Fin (k.f * n + 1)) : L.kisinLocAinf :=
+    ⟨x j, withOrders_le_kisinLocAinf (hx j)⟩
+  let comb (a : Fin d → Ainf) : L.kisinLocAinf :=
+    ⟨∑ m, a m • x (s m), withOrders_le_kisinLocAinf (h_comb a)⟩
+  have h_point (j : Fin (k.f * n + 1)) : coordRetract (point j) = x j := by
+    ext; simp [point, coordRetract_of_mem_kisinLoc]
+  have h_ret (a : Fin d → Ainf) : coordRetract (comb a) = ∑ m, k.coord₀ (a m) • x (s m) :=
+    Subtype.ext (by simpa using coordRetract_sum (fun m ↦ (x (s m)).property) rfl)
+  -- `x j` is `E • ∑ m, y j m • x (s m)`, plus the image under `coordRetract` of the element of
+  -- `h_up`, plus `∑ m, w j m • x (s m)`; the last terms cancel in the combination by `hc_rel`
+  have h_term (j : Fin (k.f * n + 1)) :
+      k.E • ∑ m, y j m • x (s m) + coordRetract (point j - comb (A j)) =
+        x j - ∑ m, (w j m • (1 : k.S)) • x (s m) := by
+    simp only [map_sub, h_point, h_ret, smul_sum, smul_smul, ← hw, sub_smul, sum_sub_distrib]
+    abel
+  have h_cancel : ∑ j, c j • ∑ m, (w j m • (1 : k.S)) • x (s m) = 0 := by
+    calc
+      _ = ∑ m, ((∑ j, c j • w j m) • (1 : k.S)) • x (s m) := by
+        simp only [smul_sum, sum_smul, ← smul_assoc]
+        exact sum_comm
+      _ = 0 := by simp [hc_rel]
+  have h_sum : ∑ j, c j • x j =
+      ∑ j, c j • (k.E • ∑ m, y j m • x (s m) + coordRetract (point j - comb (A j))) := by
+    simp only [h_term, smul_sub, sum_sub_distrib, h_cancel, sub_zero]
+  rw [h_sum]
+  refine sum_smul_mem _ c fun j _ ↦
+    add_mem_sup ?_ (coordRetract_mem_withOrders (point j - comb (A j)) (h_up j))
+  -- multiplication by `E` raises all exponents at level `0`
+  have h_E : k.frobEUnit 0 ^ (1 : ℤ) • ∑ m, (y j m : Ainf) • (x (s m) : L.Ambient) ∈
+      L.withOrders l (raiseOrdersAt o 0) :=
+    frobEUnit_zpow_smul_mem_withOrders 0 1 (h_comb _) fun a v _ ↦ by simp [raiseOrdersAt, eq_comm]
+  simpa [smul_eq_val_smul, Chart.frobE] using h_E
+
+end OneStepGain
+
+end New.Lift.KummerChart.JumpLattice
+
+end
+end GRHReadable
+end
+
+theorem solution : type_of% @GRHReadable.New.Lift.KummerChart.JumpLattice.exists_sum_smul_mem_locKisinPart_sup_oai := @GRHReadable.New.Lift.KummerChart.JumpLattice.exists_sum_smul_mem_locKisinPart_sup_oai

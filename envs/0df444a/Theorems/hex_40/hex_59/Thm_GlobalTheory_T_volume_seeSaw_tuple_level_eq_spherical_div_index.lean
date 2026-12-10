@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_59.Thm_GlobalTheory_T_volume_seeSaw_tuple_level_eq_spherical_div_index
 -- name    : GlobalTheory.T.volume_seeSaw_tuple_level_eq_spherical_div_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:16:25.225175+00:00
 -- url     : https://prove2.me/theorems/4059de56-1d79-5573-8428-8ed178962740

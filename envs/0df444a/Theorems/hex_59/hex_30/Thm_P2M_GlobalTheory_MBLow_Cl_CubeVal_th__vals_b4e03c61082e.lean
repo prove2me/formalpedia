@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_30.Thm_P2M_GlobalTheory_MBLow_Cl_CubeVal_th__vals_b4e03c61082e
 -- name    : P2M_GlobalTheory_MBLow_Cl_CubeVal_th__vals_b4e03c61082e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:48:58.48747+00:00
 -- url     : https://prove2.me/theorems/5930ab4d-d8fb-5e7b-82d5-3bba049109a5

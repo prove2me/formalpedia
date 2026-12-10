@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c2.Thm_GlobalTheory_IntFam_CoordPow_main
 -- name    : GlobalTheory.IntFam.CoordPow.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:11:08.914487+00:00
 -- url     : https://prove2.me/theorems/cec248aa-2bd1-501f-976f-fff13742caa1

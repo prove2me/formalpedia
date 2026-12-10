@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ef.Thm_Formalism_L2_Ker_det_first_parabolic_eq_det_block
 -- name    : Formalism.L2.Ker.det_first_parabolic_eq_det_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:46:19.791982+00:00
 -- url     : https://prove2.me/theorems/9fef9136-fa53-577a-b692-b25eba550711

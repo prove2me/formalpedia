@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_91.Thm_GlobalTheory_MBLow_Cl_Ev_int_dot
 -- name    : GlobalTheory.MBLow.Cl.Ev.int_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:10:30.684556+00:00
 -- url     : https://prove2.me/theorems/c4915876-6dc1-5b2e-9cd7-d2c13093c7f4

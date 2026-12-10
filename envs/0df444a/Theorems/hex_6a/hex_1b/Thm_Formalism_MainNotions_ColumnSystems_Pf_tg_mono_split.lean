@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_1b.Thm_Formalism_MainNotions_ColumnSystems_Pf_tg_mono_split
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.tg_mono_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:14:31.495194+00:00
 -- url     : https://prove2.me/theorems/6a1b5074-b6de-5eac-842e-436c3160625d

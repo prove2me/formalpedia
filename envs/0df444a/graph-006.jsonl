@@ -53962,18 +53962,18 @@
 {"parent": "DoubleComplex.subsingleton_HTot_of_rowContraction", "child": "AlgebraicGeometry_BoundedCochainTensor", "via": ["solution", "statement"]}
 {"parent": "DoubleComplex.subsingleton_HTot_of_rowContraction", "child": "AlgebraicGeometry_DoubleComplex", "via": ["solution", "statement"]}
 {"parent": "DoubleComplex.subsingleton_HTot_of_rowContraction", "child": "P2M_Util", "via": ["solution"]}
-{"parent": "DoubleCorrRME.claim_4_6", "child": "DoubleCorrRME_Perm", "via": ["statement"]}
-{"parent": "DoubleCorrRME.claim_4_7", "child": "DoubleCorrRME_Perm", "via": ["statement"]}
+{"parent": "DoubleCorrRME.claim_4_6", "child": "DoubleCorrRME_Perm", "via": ["solution", "statement"]}
+{"parent": "DoubleCorrRME.claim_4_7", "child": "DoubleCorrRME_Perm", "via": ["solution", "statement"]}
 {"parent": "DoubleCorrRME.lemma_3_13", "child": "DoubleCorrRME_Model", "via": ["statement"]}
 {"parent": "DoubleCorrRME.lemma_3_13", "child": "DoubleCorrRME_Weights", "via": ["statement"]}
 {"parent": "DoubleCorrRME.lemma_3_13", "child": "HighDimProb_QuadraticForms_OperatorNorm", "via": ["statement"]}
-{"parent": "DoubleCorrRME.lemma_4_1", "child": "DoubleCorrRME_Model", "via": ["statement"]}
-{"parent": "DoubleCorrRME.lemma_4_1", "child": "DoubleCorrRME_Params", "via": ["statement"]}
-{"parent": "DoubleCorrRME.lemma_4_1", "child": "DoubleCorrRME_Stability", "via": ["statement"]}
-{"parent": "DoubleCorrRME.lemma_4_3", "child": "DoubleCorrRME_Model", "via": ["statement"]}
-{"parent": "DoubleCorrRME.lemma_4_3", "child": "DoubleCorrRME_Stability", "via": ["statement"]}
+{"parent": "DoubleCorrRME.lemma_4_1", "child": "DoubleCorrRME_Model", "via": ["solution", "statement"]}
+{"parent": "DoubleCorrRME.lemma_4_1", "child": "DoubleCorrRME_Params", "via": ["solution", "statement"]}
+{"parent": "DoubleCorrRME.lemma_4_1", "child": "DoubleCorrRME_Stability", "via": ["solution", "statement"]}
+{"parent": "DoubleCorrRME.lemma_4_3", "child": "DoubleCorrRME_Model", "via": ["solution", "statement"]}
+{"parent": "DoubleCorrRME.lemma_4_3", "child": "DoubleCorrRME_Stability", "via": ["solution", "statement"]}
 {"parent": "DoubleCorrRME.lemma_4_4", "child": "DoubleCorrRME_Perm", "via": ["statement"]}
-{"parent": "DoubleCorrRME.lemma_4_5", "child": "DoubleCorrRME_Perm", "via": ["statement"]}
+{"parent": "DoubleCorrRME.lemma_4_5", "child": "DoubleCorrRME_Perm", "via": ["solution", "statement"]}
 {"parent": "DoubleCorrRME.lemma_4_9", "child": "DoubleCorrRME_Model", "via": ["solution", "statement"]}
 {"parent": "DoubleCorrRME.lemma_5_13", "child": "DoubleCorrRME_Filter", "via": ["statement"]}
 {"parent": "DoubleCorrRME.lemma_5_13", "child": "DoubleCorrRME_Model", "via": ["statement"]}
@@ -53993,16 +53993,16 @@
 {"parent": "DoubleCorrRME.lemma_5_15", "child": "DoubleCorrRME_Stability", "via": ["statement"]}
 {"parent": "DoubleCorrRME.lemma_5_15", "child": "DoubleCorrRME_Weights", "via": ["statement"]}
 {"parent": "DoubleCorrRME.lemma_5_15", "child": "HighDimProb_QuadraticForms_OperatorNorm", "via": ["statement"]}
-{"parent": "DoubleCorrRME.lemma_5_16", "child": "DoubleCorrRME_Filter", "via": ["statement"]}
+{"parent": "DoubleCorrRME.lemma_5_16", "child": "DoubleCorrRME_Filter", "via": ["solution", "statement"]}
 {"parent": "DoubleCorrRME.lemma_5_16", "child": "DoubleCorrRME_Model", "via": ["statement"]}
 {"parent": "DoubleCorrRME.lemma_5_16", "child": "DoubleCorrRME_Params", "via": ["statement"]}
-{"parent": "DoubleCorrRME.lemma_5_16", "child": "DoubleCorrRME_Stability", "via": ["statement"]}
+{"parent": "DoubleCorrRME.lemma_5_16", "child": "DoubleCorrRME_Stability", "via": ["solution", "statement"]}
 {"parent": "DoubleCorrRME.lemma_5_16", "child": "DoubleCorrRME_Weights", "via": ["statement"]}
 {"parent": "DoubleCorrRME.lemma_5_16", "child": "HighDimProb_QuadraticForms_OperatorNorm", "via": ["statement"]}
-{"parent": "DoubleCorrRME.lemma_5_17", "child": "DoubleCorrRME_Filter", "via": ["statement"]}
+{"parent": "DoubleCorrRME.lemma_5_17", "child": "DoubleCorrRME_Filter", "via": ["solution", "statement"]}
 {"parent": "DoubleCorrRME.lemma_5_17", "child": "DoubleCorrRME_Model", "via": ["statement"]}
 {"parent": "DoubleCorrRME.lemma_5_17", "child": "DoubleCorrRME_Params", "via": ["statement"]}
-{"parent": "DoubleCorrRME.lemma_5_17", "child": "DoubleCorrRME_Stability", "via": ["statement"]}
+{"parent": "DoubleCorrRME.lemma_5_17", "child": "DoubleCorrRME_Stability", "via": ["solution", "statement"]}
 {"parent": "DoubleCorrRME.lemma_5_17", "child": "DoubleCorrRME_Weights", "via": ["statement"]}
 {"parent": "DoubleCorrRME.lemma_5_17", "child": "HighDimProb_QuadraticForms_OperatorNorm", "via": ["statement"]}
 {"parent": "DoubleCorrRME.lemma_5_6", "child": "DoubleCorrRME_Filter", "via": ["statement"]}

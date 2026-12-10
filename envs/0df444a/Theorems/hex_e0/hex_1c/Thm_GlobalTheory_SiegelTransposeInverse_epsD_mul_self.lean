@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1c.Thm_GlobalTheory_SiegelTransposeInverse_epsD_mul_self
 -- name    : GlobalTheory.SiegelTransposeInverse.epsD_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:17:13.080994+00:00
 -- url     : https://prove2.me/theorems/e01cfd11-52d8-584e-9fa0-1c5980ceef97

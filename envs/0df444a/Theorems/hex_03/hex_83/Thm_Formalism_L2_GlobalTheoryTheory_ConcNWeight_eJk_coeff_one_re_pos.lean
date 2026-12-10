@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_83.Thm_Formalism_L2_GlobalTheoryTheory_ConcNWeight_eJk_coeff_one_re_pos
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcNWeight.eJk_coeff_one_re_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:42:34.337586+00:00
 -- url     : https://prove2.me/theorems/03835d4b-be72-5670-b836-c062b134e86e

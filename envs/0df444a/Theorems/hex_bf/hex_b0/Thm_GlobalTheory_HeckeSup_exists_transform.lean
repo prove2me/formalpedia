@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b0.Thm_GlobalTheory_HeckeSup_exists_transform
 -- name    : GlobalTheory.HeckeSup.exists_transform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:49:02.248478+00:00
 -- url     : https://prove2.me/theorems/bfb08dc0-353f-583c-98e6-274118b6e311

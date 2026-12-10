@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_02.Thm_GlobalTheory_AbDual_CupSquare_of_bijective
 -- name    : GlobalTheory.AbDual.CupSquare.of_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:49:20.745808+00:00
 -- url     : https://prove2.me/theorems/9102042e-d348-5c4d-9427-8297ebf8b5d2

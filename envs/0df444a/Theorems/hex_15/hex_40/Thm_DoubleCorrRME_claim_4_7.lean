@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_40.Thm_DoubleCorrRME_claim_4_7
 -- name    : DoubleCorrRME.claim_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T09:56:27.387672+00:00
 -- url     : https://prove2.me/theorems/1540504a-f070-45f4-9e90-daec78c51d1c

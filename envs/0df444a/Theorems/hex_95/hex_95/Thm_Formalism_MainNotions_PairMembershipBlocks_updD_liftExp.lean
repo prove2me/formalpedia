@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_95.Thm_Formalism_MainNotions_PairMembershipBlocks_updD_liftExp
 -- name    : Formalism.MainNotions.PairMembershipBlocks.updD_liftExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:07:09.055037+00:00
 -- url     : https://prove2.me/theorems/95955d96-5b8c-5019-96ed-216f0aeb19a0

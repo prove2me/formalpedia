@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_dd.Thm_Formalism_MainNotions_Proposition5Numerics_multideg_zero
 -- name    : Formalism.MainNotions.Proposition5Numerics.multideg_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:42:35.43367+00:00
 -- url     : https://prove2.me/theorems/a9dd9505-13a7-5386-8dc1-90eb211a2f27

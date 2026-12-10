@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_28.Thm_Formalism_MainNotions_PairMembershipBlocks_withTh_liftVar
 -- name    : Formalism.MainNotions.PairMembershipBlocks.withTh_liftVar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:04:58.68494+00:00
 -- url     : https://prove2.me/theorems/83287674-5e0d-52e9-82a4-d1f1af51b795

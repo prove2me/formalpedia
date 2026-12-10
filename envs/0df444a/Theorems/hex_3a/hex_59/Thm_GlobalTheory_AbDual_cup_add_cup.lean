@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_59.Thm_GlobalTheory_AbDual_cup_add_cup
 -- name    : GlobalTheory.AbDual.cup_add_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:50:46.355462+00:00
 -- url     : https://prove2.me/theorems/3a59f1d6-fb5e-52b7-bcce-bb8386df6676

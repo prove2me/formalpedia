@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_53.Thm_GlobalTheory_CompanionTheory_Clozel_exists_twist_isNormalised
 -- name    : GlobalTheory.CompanionTheory.Clozel.exists_twist_isNormalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:42:13.105718+00:00
 -- url     : https://prove2.me/theorems/d15309bb-2b8c-5426-90d5-1c19f725a882

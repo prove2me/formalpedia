@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_84.Thm_Formalism_L2_SG_ThmSOwn_theoremS_link_of_evaluation
 -- name    : Formalism.L2.SG.ThmSOwn.theoremS_link_of_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:46:48.512906+00:00
 -- url     : https://prove2.me/theorems/ed8472ba-3a07-5a3f-990f-081f948d8162

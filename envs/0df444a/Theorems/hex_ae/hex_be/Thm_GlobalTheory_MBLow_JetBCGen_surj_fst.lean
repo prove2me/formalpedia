@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_be.Thm_GlobalTheory_MBLow_JetBCGen_surj_fst
 -- name    : GlobalTheory.MBLow.JetBCGen.surj_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:11:27.452337+00:00
 -- url     : https://prove2.me/theorems/aebe9856-a34d-5490-827b-dab7fe183c9a

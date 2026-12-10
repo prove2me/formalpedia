@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_70.Thm_GlobalTheory_ConjPeriodChart_isPeriodChart_conj
 -- name    : GlobalTheory.ConjPeriodChart.isPeriodChart_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:35:50.744535+00:00
 -- url     : https://prove2.me/theorems/267048eb-623b-5eca-b507-407a9e0e31c9

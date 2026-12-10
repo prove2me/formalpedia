@@ -99422,7 +99422,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LNotMemGset", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RestrictionAtGoodPointsStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LNotMemGset", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SumRepresentations", "via": ["statement"]}
 {"parent": "GlobalTheory.T.exists_degenerationData_uniformisation_of_torsionCount", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_degenerationData_uniformisation_of_torsionCount", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.gen", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_degenerationData_uniformisation_of_torsionCount", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.gen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degenerationData_uniformisation_of_torsionCount", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degenerationData_uniformisation_of_torsionCount", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_WCompat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degenerationData_uniformisation_of_torsionCount", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["solution", "statement"]}
@@ -99430,7 +99430,7 @@
 {"parent": "GlobalTheory.T.exists_degenerationData_uniformisation_of_torsionCount", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsDegenerationDataUniformisationOfTorsionCou", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degenerationData_uniformisation_of_torsionCount", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsDegenerationDataUniformisationOfTorsionCouStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degenerationData_uniformisation_of_torsionCount", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsUniqueSamePt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_degenerationData_uniformisation_of_torsionCount", "child": "GlobalTheory.SmallExtLift.Rel.gen", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_degenerationData_uniformisation_of_torsionCount", "child": "GlobalTheory.SmallExtLift.Rel.gen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degenerationData_uniformisation_of_torsionCount", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_degenerationData_uniformisation_of_torsionCount", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_T_moduliScheme_levelMaps_heckePoints__666545b31d36", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}

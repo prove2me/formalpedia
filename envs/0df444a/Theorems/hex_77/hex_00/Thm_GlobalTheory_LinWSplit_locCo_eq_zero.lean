@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_00.Thm_GlobalTheory_LinWSplit_locCo_eq_zero
 -- name    : GlobalTheory.LinWSplit.locCo_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:07:31.320008+00:00
 -- url     : https://prove2.me/theorems/77003ac4-7212-5d06-b6bf-a592cbf28899

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_80.Thm_GlobalTheory_TanLinComb_val_one
 -- name    : GlobalTheory.TanLinComb.val_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:04:50.554361+00:00
 -- url     : https://prove2.me/theorems/8f80074d-f9b5-5206-8305-dc729c863b53

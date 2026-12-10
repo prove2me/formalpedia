@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_5f.Thm_P2M_GlobalTheory_T_exists_eigFrame_baseChange__6e6c5d64dd61
 -- name    : P2M_GlobalTheory_T_exists_eigFrame_baseChange__6e6c5d64dd61
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:13:12.529418+00:00
 -- url     : https://prove2.me/theorems/f95f5335-d6f2-50fa-9f63-50d6b419684b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_45.Thm_Formalism_L2_Col_localizationAt_congr
 -- name    : Formalism.L2.Col.localizationAt_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:40:47.941032+00:00
 -- url     : https://prove2.me/theorems/fb45fb77-c6a9-51c1-affb-60e3af972b99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_cb.Thm_GlobalTheory_FinPl_BoxDatum_half_symm
 -- name    : GlobalTheory.FinPl.BoxDatum.half_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:49:20.54231+00:00
 -- url     : https://prove2.me/theorems/43cbfea2-3385-5149-af1b-4cac9dacb66b

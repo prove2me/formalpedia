@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a9.Thm_GlobalTheory_WeilTransNbhd_adeleJoin_zero_zero
 -- name    : GlobalTheory.WeilTransNbhd.adeleJoin_zero_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:46:13.734979+00:00
 -- url     : https://prove2.me/theorems/e3a9e056-b3f0-5950-a7bd-4762eee48916

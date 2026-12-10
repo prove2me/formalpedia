@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_bb.Thm_GongMSD_construction_4_7
 -- name    : GongMSD.construction_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:22:05.44021+00:00
 -- url     : https://prove2.me/theorems/ffbbfa11-1173-5c75-8ca3-b425b67c9f4b

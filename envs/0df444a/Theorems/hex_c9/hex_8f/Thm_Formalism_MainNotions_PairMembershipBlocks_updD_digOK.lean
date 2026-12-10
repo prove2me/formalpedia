@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8f.Thm_Formalism_MainNotions_PairMembershipBlocks_updD_digOK
 -- name    : Formalism.MainNotions.PairMembershipBlocks.updD_digOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:03:48.549351+00:00
 -- url     : https://prove2.me/theorems/c98f8a41-496b-506d-bc30-9ab8051f630e

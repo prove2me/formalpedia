@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_29.Thm_Kyprianou_Ch02_compensatedSmallJumpUniformLimitIsLevyV1
 -- name    : Kyprianou.Ch02.compensatedSmallJumpUniformLimitIsLevyV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T19:42:20.602455+00:00
 -- url     : https://prove2.me/theorems/6d29c2cb-35a6-4827-a55e-ada500739646

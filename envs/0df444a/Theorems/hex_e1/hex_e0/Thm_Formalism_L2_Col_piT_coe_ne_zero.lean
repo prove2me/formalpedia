@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e0.Thm_Formalism_L2_Col_piT_coe_ne_zero
 -- name    : Formalism.L2.Col.piT_coe_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:41:26.978832+00:00
 -- url     : https://prove2.me/theorems/e1e0bd5a-054c-5b8c-b197-47429c94faa7

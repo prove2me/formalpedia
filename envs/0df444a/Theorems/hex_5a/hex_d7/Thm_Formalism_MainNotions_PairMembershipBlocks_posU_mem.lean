@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d7.Thm_Formalism_MainNotions_PairMembershipBlocks_posU_mem
 -- name    : Formalism.MainNotions.PairMembershipBlocks.posU_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:41:46.679578+00:00
 -- url     : https://prove2.me/theorems/5ad7e5ec-83bf-5a82-9e14-c83d762f1e60

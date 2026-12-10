@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_5c.Thm_Formalism_L2_Col_clXQ_kj_le
 -- name    : Formalism.L2.Col.clXQ_kj_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:42:33.430485+00:00
 -- url     : https://prove2.me/theorems/b55caac5-6b9a-5016-b1e4-2ae968966842

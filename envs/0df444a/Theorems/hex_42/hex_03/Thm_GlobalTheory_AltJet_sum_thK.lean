@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_03.Thm_GlobalTheory_AltJet_sum_thK
 -- name    : GlobalTheory.AltJet.sum_thK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:12:34.908608+00:00
 -- url     : https://prove2.me/theorems/42033c09-5bc6-53bd-bbf4-1b08d58e7075

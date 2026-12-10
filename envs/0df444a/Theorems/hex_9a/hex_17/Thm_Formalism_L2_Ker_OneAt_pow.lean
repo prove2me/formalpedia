@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_17.Thm_Formalism_L2_Ker_OneAt_pow
 -- name    : Formalism.L2.Ker.OneAt.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:03:17.759875+00:00
 -- url     : https://prove2.me/theorems/9a17f7cf-ae76-5b32-84c4-f3e3c0c5c3b5

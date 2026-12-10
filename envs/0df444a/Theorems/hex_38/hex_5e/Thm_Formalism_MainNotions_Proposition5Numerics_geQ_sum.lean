@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_5e.Thm_Formalism_MainNotions_Proposition5Numerics_geQ_sum
 -- name    : Formalism.MainNotions.Proposition5Numerics.geQ_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:42:02.146826+00:00
 -- url     : https://prove2.me/theorems/385ecc8a-0ff5-520c-aa65-07d164ca2c8c

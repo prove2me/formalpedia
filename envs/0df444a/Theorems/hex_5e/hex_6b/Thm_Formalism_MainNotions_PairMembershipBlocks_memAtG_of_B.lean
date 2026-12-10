@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_6b.Thm_Formalism_MainNotions_PairMembershipBlocks_memAtG_of_B
 -- name    : Formalism.MainNotions.PairMembershipBlocks.memAtG_of_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:42:33.383683+00:00
 -- url     : https://prove2.me/theorems/5e6b5edd-fa2c-5f23-9a09-ff4492bdb14a

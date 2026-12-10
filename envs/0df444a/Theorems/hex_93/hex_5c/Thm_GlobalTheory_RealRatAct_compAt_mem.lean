@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_5c.Thm_GlobalTheory_RealRatAct_compAt_mem
 -- name    : GlobalTheory.RealRatAct.compAt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:44:33.215481+00:00
 -- url     : https://prove2.me/theorems/935c4c76-b58f-543d-9d40-9a82952d47aa

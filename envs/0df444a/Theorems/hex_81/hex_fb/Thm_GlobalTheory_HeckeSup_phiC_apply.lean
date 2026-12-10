@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_fb.Thm_GlobalTheory_HeckeSup_phiC_apply
 -- name    : GlobalTheory.HeckeSup.phiC_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:47:22.787454+00:00
 -- url     : https://prove2.me/theorems/81fb4eb9-756f-586b-bf5a-fc2e7348d2e1

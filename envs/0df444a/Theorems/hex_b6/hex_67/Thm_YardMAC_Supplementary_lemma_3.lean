@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_67.Thm_YardMAC_Supplementary_lemma_3
 -- name    : YardMAC.Supplementary.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:26:38.094715+00:00
 -- url     : https://prove2.me/theorems/b6670077-3b91-5602-bf2a-e41b3e7d02a2

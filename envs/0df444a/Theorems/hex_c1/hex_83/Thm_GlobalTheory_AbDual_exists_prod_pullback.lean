@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_83.Thm_GlobalTheory_AbDual_exists_prod_pullback
 -- name    : GlobalTheory.AbDual.exists_prod_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:49:00.332772+00:00
 -- url     : https://prove2.me/theorems/c1839800-b87c-52e5-affc-cddb47ac2923

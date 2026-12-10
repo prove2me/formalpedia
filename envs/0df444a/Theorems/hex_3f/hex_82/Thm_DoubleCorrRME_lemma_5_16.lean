@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_82.Thm_DoubleCorrRME_lemma_5_16
 -- name    : DoubleCorrRME.lemma_5_16
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T09:57:27.536772+00:00
 -- url     : https://prove2.me/theorems/3f822ca9-8575-4de2-a7fb-3d54c5079c3a

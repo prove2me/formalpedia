@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_7c.Thm_Formalism_MainNotions_PairMembershipBlocks_LL_sub_letters
 -- name    : Formalism.MainNotions.PairMembershipBlocks.LL_sub_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:45:52.07001+00:00
 -- url     : https://prove2.me/theorems/147cac54-bce3-59e9-a387-a4c03ae576de

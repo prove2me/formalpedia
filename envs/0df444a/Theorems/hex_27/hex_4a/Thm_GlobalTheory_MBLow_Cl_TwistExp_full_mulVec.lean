@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_4a.Thm_GlobalTheory_MBLow_Cl_TwistExp_full_mulVec
 -- name    : GlobalTheory.MBLow.Cl.TwistExp.full_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:49:17.016687+00:00
 -- url     : https://prove2.me/theorems/274ac96b-69cb-50d6-a872-070475d852f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_5a.Thm_Formalism_MainNotions_PairMembershipBlocks_opCost_eq
 -- name    : Formalism.MainNotions.PairMembershipBlocks.opCost_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:45:28.755346+00:00
 -- url     : https://prove2.me/theorems/0a5af702-454e-5a1e-8ccb-2607acb9f74c

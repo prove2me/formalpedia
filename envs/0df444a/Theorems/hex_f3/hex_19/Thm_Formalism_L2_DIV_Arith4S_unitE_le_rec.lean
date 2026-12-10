@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_19.Thm_Formalism_L2_DIV_Arith4S_unitE_le_rec
 -- name    : Formalism.L2.DIV.Arith4S.unitE_le_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:50:23.90166+00:00
 -- url     : https://prove2.me/theorems/f3195cea-e8ce-573f-b7d7-0fd1afe047d7

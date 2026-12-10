@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_24.Thm_Formalism_L2_Ker_redP_detEquiv
 -- name    : Formalism.L2.Ker.redP_detEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:43:04.555602+00:00
 -- url     : https://prove2.me/theorems/3f249ca0-db21-534d-83cc-639e3844fb9b

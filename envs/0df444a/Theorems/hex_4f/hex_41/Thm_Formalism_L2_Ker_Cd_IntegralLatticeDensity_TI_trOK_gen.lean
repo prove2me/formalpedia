@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_41.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_TI_trOK_gen
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.TI.trOK_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:03:57.434086+00:00
 -- url     : https://prove2.me/theorems/4f419dbf-7713-59ac-902d-5981337040a6

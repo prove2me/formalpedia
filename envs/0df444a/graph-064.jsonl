@@ -70557,7 +70557,7 @@
 {"parent": "GlobalTheory.NL.LevPt.Q_eq", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NotFullBot", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NL.LevPt.Q_eq", "child": "Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NL.LevPt.Q_eq", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLevelExpansionAtRootOfUnity", "via": ["solution", "statement"]}
-{"parent": "Antihydra.tail_dyadic_avoidance", "child": "AntihydraTwoOrder", "via": ["statement"]}
+{"parent": "Antihydra.tail_dyadic_avoidance", "child": "AntihydraTwoOrder", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MaxCusp.fz_of_not", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsIsLZBasis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MaxCusp.fz_of_not", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsIsMaximalMemSpan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MaxCusp.fz_of_not", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_IntegerRingSmulMemSubmodule", "via": ["solution", "statement"]}

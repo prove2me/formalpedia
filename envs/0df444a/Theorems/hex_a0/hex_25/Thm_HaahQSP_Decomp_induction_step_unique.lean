@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_25.Thm_HaahQSP_Decomp_induction_step_unique
 -- name    : HaahQSP.Decomp.induction_step_unique
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T17:28:51.4802+00:00
 -- url     : https://prove2.me/theorems/a0254b30-b697-47c0-bb7a-d22de37979d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e1.Thm_GlobalTheory_Mem_Col2_HAt_Dil_dual_mem_loc
 -- name    : GlobalTheory.Mem.Col2.HAt.Dil.dual_mem_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:41:14.904713+00:00
 -- url     : https://prove2.me/theorems/ece128a4-d55a-5274-89e7-f2ff782b218f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_0e.Thm_GlobalTheory_LocM_BaseMdl_tan_push
 -- name    : GlobalTheory.LocM.BaseMdl.tan_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:47:48.306203+00:00
 -- url     : https://prove2.me/theorems/5b0ebd02-1bc2-538f-9ba0-70b73e2b5b09

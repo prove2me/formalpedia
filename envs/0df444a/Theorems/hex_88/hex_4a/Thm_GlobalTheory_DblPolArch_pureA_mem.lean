@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_4a.Thm_GlobalTheory_DblPolArch_pureA_mem
 -- name    : GlobalTheory.DblPolArch.pureA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:42:22.007834+00:00
 -- url     : https://prove2.me/theorems/884a1fbb-a35a-5c9f-b2a5-63d2a4bc5001

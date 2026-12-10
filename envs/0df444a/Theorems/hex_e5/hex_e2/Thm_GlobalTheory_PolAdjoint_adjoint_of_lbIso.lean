@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e2.Thm_GlobalTheory_PolAdjoint_adjoint_of_lbIso
 -- name    : GlobalTheory.PolAdjoint.adjoint_of_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:12:11.671302+00:00
 -- url     : https://prove2.me/theorems/e5e29107-fa4a-5bb6-93a5-ff71ea1892e4

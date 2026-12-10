@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b9.Thm_GlobalTheory_LinCoords_eq_lift2
 -- name    : GlobalTheory.LinCoords.eq_lift2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:53:30.285121+00:00
 -- url     : https://prove2.me/theorems/b3b9f0b7-ac9d-5fb7-ab84-e488ccd12f9f

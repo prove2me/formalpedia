@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8f.Thm_GlobalTheory_MBLow_TanVal_fst_dualMap
 -- name    : GlobalTheory.MBLow.TanVal.fst_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:12:05.84973+00:00
 -- url     : https://prove2.me/theorems/a18f6140-b926-5e7f-811e-319734917279

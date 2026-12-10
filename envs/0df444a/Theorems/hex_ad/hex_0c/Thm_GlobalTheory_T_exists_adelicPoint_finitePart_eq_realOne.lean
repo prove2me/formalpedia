@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_0c.Thm_GlobalTheory_T_exists_adelicPoint_finitePart_eq_realOne
 -- name    : GlobalTheory.T.exists_adelicPoint_finitePart_eq_realOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:45:18.416518+00:00
 -- url     : https://prove2.me/theorems/ad0c0d09-84f8-5f1a-b02a-866114eb35ff

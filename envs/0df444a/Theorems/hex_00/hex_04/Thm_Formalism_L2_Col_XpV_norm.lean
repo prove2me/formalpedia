@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_04.Thm_Formalism_L2_Col_XpV_norm
 -- name    : Formalism.L2.Col.XpV.norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:41:44.202595+00:00
 -- url     : https://prove2.me/theorems/000432fb-6a57-5e3d-b4eb-df0e75e6785c

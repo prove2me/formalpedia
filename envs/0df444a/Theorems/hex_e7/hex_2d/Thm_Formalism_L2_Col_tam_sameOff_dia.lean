@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2d.Thm_Formalism_L2_Col_tam_sameOff_dia
 -- name    : Formalism.L2.Col.tam_sameOff_dia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:40:47.817552+00:00
 -- url     : https://prove2.me/theorems/e72d3151-dfed-5375-9146-74b3bd2c07f5

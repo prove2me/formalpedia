@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_54.Thm_GlobalTheory_SplitTransport_transport
 -- name    : GlobalTheory.SplitTransport.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:19:50.130487+00:00
 -- url     : https://prove2.me/theorems/5a54943f-ab6e-50f4-ac00-1cc5b25de323

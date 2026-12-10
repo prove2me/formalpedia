@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_45.Thm_GlobalTheory_T_complexUniformisation_components_covolume_eq
 -- name    : GlobalTheory.T.complexUniformisation_components_covolume_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:49:07.537255+00:00
 -- url     : https://prove2.me/theorems/25454156-d8db-5466-8948-f955cf2af24d

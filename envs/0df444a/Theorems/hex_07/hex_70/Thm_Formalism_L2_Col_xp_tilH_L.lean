@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_70.Thm_Formalism_L2_Col_xp_tilH_L
 -- name    : Formalism.L2.Col.xp_tilH_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:41:18.892976+00:00
 -- url     : https://prove2.me/theorems/07707a10-891d-5016-bccc-fe0678e3bf0c

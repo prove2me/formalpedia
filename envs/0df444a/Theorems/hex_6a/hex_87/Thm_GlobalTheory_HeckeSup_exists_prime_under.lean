@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_87.Thm_GlobalTheory_HeckeSup_exists_prime_under
 -- name    : GlobalTheory.HeckeSup.exists_prime_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:51:07.835515+00:00
 -- url     : https://prove2.me/theorems/6a873a29-9f7f-54e1-8658-d72fe810a283

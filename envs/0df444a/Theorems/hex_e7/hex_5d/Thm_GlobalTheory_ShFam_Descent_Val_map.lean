@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_5d.Thm_GlobalTheory_ShFam_Descent_Val_map
 -- name    : GlobalTheory.ShFam.Descent.Val.map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:49:33.369372+00:00
 -- url     : https://prove2.me/theorems/e75d4d7a-4a08-5ef9-acec-6abd7dabdf03

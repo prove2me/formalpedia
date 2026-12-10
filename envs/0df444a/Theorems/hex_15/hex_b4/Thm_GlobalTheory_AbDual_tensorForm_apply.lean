@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b4.Thm_GlobalTheory_AbDual_tensorForm_apply
 -- name    : GlobalTheory.AbDual.tensorForm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:49:36.472459+00:00
 -- url     : https://prove2.me/theorems/15b44522-6fed-5ed4-b736-52be765b0cc6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_86.Thm_GlobalTheory_DblPolArch_topC_glue
 -- name    : GlobalTheory.DblPolArch.topC_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:08:16.532179+00:00
 -- url     : https://prove2.me/theorems/1986595c-7311-5e72-b750-8800e16e12b2

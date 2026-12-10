@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e8.Thm_GlobalTheory_MBLow_ScaleJet_valR_cMul
 -- name    : GlobalTheory.MBLow.ScaleJet.valR_cMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:49:57.482778+00:00
 -- url     : https://prove2.me/theorems/f4e802b5-aae7-58b8-afab-357163f2f64b

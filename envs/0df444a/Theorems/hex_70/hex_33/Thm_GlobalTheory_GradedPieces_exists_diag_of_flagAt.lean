@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_33.Thm_GlobalTheory_GradedPieces_exists_diag_of_flagAt
 -- name    : GlobalTheory.GradedPieces.exists_diag_of_flagAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:44:02.402218+00:00
 -- url     : https://prove2.me/theorems/70331d06-5dc6-5af1-8c79-339c7a5f9558

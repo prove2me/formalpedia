@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_da.Thm_Formalism_L2_Col_coordinates_frame_eq_single
 -- name    : Formalism.L2.Col.coordinates_frame_eq_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:41:21.437555+00:00
 -- url     : https://prove2.me/theorems/c0da6a49-fe05-518c-95a1-5316974740f9

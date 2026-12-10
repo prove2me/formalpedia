@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_6a.Thm_Chemla2026_cont_upper_bound
 -- name    : Chemla2026.cont_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:57:19.807966+00:00
 -- url     : https://prove2.me/theorems/6f6a0435-fdb9-5f5d-b037-a684795b5ac6

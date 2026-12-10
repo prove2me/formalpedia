@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_6d.Thm_GlobalTheory_Mem_Col2_HAt_Dil_exists_of_cls_eq
 -- name    : GlobalTheory.Mem.Col2.HAt.Dil.exists_of_cls_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:41:00.004161+00:00
 -- url     : https://prove2.me/theorems/ed6d8d9c-30e3-5815-aeb0-78f3ce68597c

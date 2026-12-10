@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ec.Thm_Formalism_MainNotions_ColumnSystems_Pf_nb_digits
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.nb_digits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:01:07.971659+00:00
 -- url     : https://prove2.me/theorems/65ecd8ef-486b-5cb6-b32f-9239a24368eb

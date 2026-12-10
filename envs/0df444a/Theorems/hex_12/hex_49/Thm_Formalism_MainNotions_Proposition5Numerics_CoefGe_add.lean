@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_49.Thm_Formalism_MainNotions_Proposition5Numerics_CoefGe_add
 -- name    : Formalism.MainNotions.Proposition5Numerics.CoefGe.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:42:34.136563+00:00
 -- url     : https://prove2.me/theorems/12494217-bdb6-5dbf-8308-f8350c2da6a4

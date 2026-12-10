@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_e7.Thm_Formalism_L2_Ker_ftY_moveQ
 -- name    : Formalism.L2.Ker.ftY_moveQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:42:34.655895+00:00
 -- url     : https://prove2.me/theorems/25e77502-0451-52c3-8333-40e001c4b9eb

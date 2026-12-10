@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f8.Thm_Formalism_MainNotions_PairMembershipBlocks_size_arith
 -- name    : Formalism.MainNotions.PairMembershipBlocks.size_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:41:47.985584+00:00
 -- url     : https://prove2.me/theorems/aff88f26-16a5-5c39-bace-d3dcbbe09197

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_cc.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_torusExp_period
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.torusExp_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:07:39.923054+00:00
 -- url     : https://prove2.me/theorems/becca9d8-7255-563e-b69f-28ca974f198b

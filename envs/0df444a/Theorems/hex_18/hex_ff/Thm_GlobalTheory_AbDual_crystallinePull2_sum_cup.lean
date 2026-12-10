@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ff.Thm_GlobalTheory_AbDual_crystallinePull2_sum_cup
 -- name    : GlobalTheory.AbDual.crystallinePull2_sum_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:48:45.501199+00:00
 -- url     : https://prove2.me/theorems/18ffcc71-38cd-5361-bd49-e6a56194361c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_63.Thm_YardMAC_Degradable_property_3_4_maxent
 -- name    : YardMAC.Degradable.property_3_4_maxent
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:27:50.037145+00:00
 -- url     : https://prove2.me/theorems/2063ef18-67c1-5743-8b1c-2d3a8c09ee26

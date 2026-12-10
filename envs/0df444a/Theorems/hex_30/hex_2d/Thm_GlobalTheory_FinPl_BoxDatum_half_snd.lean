@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_2d.Thm_GlobalTheory_FinPl_BoxDatum_half_snd
 -- name    : GlobalTheory.FinPl.BoxDatum.half_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:53:19.821643+00:00
 -- url     : https://prove2.me/theorems/302dc493-5330-56cc-b869-17fe644d9806

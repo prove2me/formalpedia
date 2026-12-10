@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_36.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_pol_mem
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.pol_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:42:15.391423+00:00
 -- url     : https://prove2.me/theorems/2736d0b7-26d8-5e91-8141-19088e415d44

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3d.Thm_Formalism_MainNotions_PairMembershipBlocks_updD_normE
 -- name    : Formalism.MainNotions.PairMembershipBlocks.updD_normE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:06:06.965845+00:00
 -- url     : https://prove2.me/theorems/e53db83b-c24d-5e8f-bb26-da82f6b8eaeb

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch02.compensatedSmallJumpUniformLimitHasIndependentIncrementsV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-23T20:59:36.770808+00:00
 -- url     : https://prove2.me/submissions/3a52c505-65ee-44e3-8bdb-55160e866cff
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_e7.hex_80.Thm_Kyprianou_Ch02_compensatedBandIndependentIncrementsV1
 import Theorems.hex_cf.hex_af.Thm_Kyprianou_Ch02_compensatedUniformLimitIndependenceFromBandsV1

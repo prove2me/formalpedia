@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_9b.Thm_GlobalTheory_CompanionTheory_Ar_KapEquiv_spMap_comp_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.KapEquiv.spMap_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:46:12.363422+00:00
 -- url     : https://prove2.me/theorems/d59bc4a7-9e95-576e-8afa-88df97e8f267

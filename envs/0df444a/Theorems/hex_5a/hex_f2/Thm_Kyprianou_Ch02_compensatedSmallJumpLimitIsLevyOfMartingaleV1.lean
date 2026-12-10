@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f2.Thm_Kyprianou_Ch02_compensatedSmallJumpLimitIsLevyOfMartingaleV1
 -- name    : Kyprianou.Ch02.compensatedSmallJumpLimitIsLevyOfMartingaleV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T20:36:30.311584+00:00
 -- url     : https://prove2.me/theorems/5af2918b-08c7-443e-af0e-a46b925db6b4
