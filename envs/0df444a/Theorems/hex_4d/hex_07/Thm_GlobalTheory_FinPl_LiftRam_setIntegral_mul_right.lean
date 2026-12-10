@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_07.Thm_GlobalTheory_FinPl_LiftRam_setIntegral_mul_right
 -- name    : GlobalTheory.FinPl.LiftRam.setIntegral_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:11:24.173338+00:00
 -- url     : https://prove2.me/theorems/4d07e9de-9312-58d1-ab51-e46828ed70db

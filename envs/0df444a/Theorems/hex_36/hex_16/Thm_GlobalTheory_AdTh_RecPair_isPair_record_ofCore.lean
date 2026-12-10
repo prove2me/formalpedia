@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_16.Thm_GlobalTheory_AdTh_RecPair_isPair_record_ofCore
 -- name    : GlobalTheory.AdTh.RecPair.isPair_record_ofCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:03:59.883478+00:00
 -- url     : https://prove2.me/theorems/3616d62e-d66e-5099-bd2c-1f3140258436

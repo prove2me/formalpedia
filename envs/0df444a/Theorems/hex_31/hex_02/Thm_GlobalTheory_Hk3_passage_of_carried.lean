@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_02.Thm_GlobalTheory_Hk3_passage_of_carried
 -- name    : GlobalTheory.Hk3.passage_of_carried
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T16:00:08.02719+00:00
 -- url     : https://prove2.me/theorems/31022a1a-b99c-53cc-8523-af5821b24706

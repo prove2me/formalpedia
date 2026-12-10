@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_a2.Thm_Formalism_L2_Col_tam_locP_L_same
 -- name    : Formalism.L2.Col.tam_locP_L_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:41:03.072376+00:00
 -- url     : https://prove2.me/theorems/e2a28e99-4ff0-5bc6-a604-a675e4029dc7

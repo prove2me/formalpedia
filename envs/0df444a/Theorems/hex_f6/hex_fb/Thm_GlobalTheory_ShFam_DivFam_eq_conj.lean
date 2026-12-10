@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_fb.Thm_GlobalTheory_ShFam_DivFam_eq_conj
 -- name    : GlobalTheory.ShFam.DivFam.eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:29:38.616375+00:00
 -- url     : https://prove2.me/theorems/f6fbc99b-3919-5abb-95ed-9fcee3493518

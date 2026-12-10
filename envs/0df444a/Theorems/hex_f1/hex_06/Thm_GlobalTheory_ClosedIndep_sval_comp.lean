@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_06.Thm_GlobalTheory_ClosedIndep_sval_comp
 -- name    : GlobalTheory.ClosedIndep.sval_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:07:08.397834+00:00
 -- url     : https://prove2.me/theorems/f106894e-1dac-5cda-928f-04d66c239d25

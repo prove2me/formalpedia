@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_64.Thm_Formalism_L2_Ker_md_split
 -- name    : Formalism.L2.Ker.md_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:05:46.581764+00:00
 -- url     : https://prove2.me/theorems/3c6417df-9ef6-5b4e-bee2-cd0f9c4dcded

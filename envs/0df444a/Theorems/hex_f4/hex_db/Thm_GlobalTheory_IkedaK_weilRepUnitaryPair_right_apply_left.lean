@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_db.Thm_GlobalTheory_IkedaK_weilRepUnitaryPair_right_apply_left
 -- name    : GlobalTheory.IkedaK.weilRepUnitaryPair_right_apply_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:43:22.170273+00:00
 -- url     : https://prove2.me/theorems/f4db52ac-e359-5e02-8e34-81a45418cef3

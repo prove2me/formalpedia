@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b6.Thm_GlobalTheory_KeepOrth_iteratedDeriv_along
 -- name    : GlobalTheory.KeepOrth.iteratedDeriv_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:05:28.73604+00:00
 -- url     : https://prove2.me/theorems/8fb6960d-4af8-5545-811e-f044f5e883a2

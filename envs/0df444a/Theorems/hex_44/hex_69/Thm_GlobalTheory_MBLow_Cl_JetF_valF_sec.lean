@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_69.Thm_GlobalTheory_MBLow_Cl_JetF_valF_sec
 -- name    : GlobalTheory.MBLow.Cl.JetF.valF_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:17:08.812089+00:00
 -- url     : https://prove2.me/theorems/44694e71-1516-5e05-9476-6a76212ceb98

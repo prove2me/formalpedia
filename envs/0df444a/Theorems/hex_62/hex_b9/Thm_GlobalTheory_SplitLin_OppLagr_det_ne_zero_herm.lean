@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b9.Thm_GlobalTheory_SplitLin_OppLagr_det_ne_zero_herm
 -- name    : GlobalTheory.SplitLin.OppLagr.det_ne_zero_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:12:09.526072+00:00
 -- url     : https://prove2.me/theorems/62b97206-2d93-54d6-9887-651176035d88

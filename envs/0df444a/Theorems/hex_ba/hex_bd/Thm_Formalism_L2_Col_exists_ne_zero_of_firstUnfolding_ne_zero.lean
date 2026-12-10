@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_bd.Thm_Formalism_L2_Col_exists_ne_zero_of_firstUnfolding_ne_zero
 -- name    : Formalism.L2.Col.exists_ne_zero_of_firstUnfolding_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:41:19.706908+00:00
 -- url     : https://prove2.me/theorems/babd8835-7787-598e-8f87-ee4bb7b52ed2

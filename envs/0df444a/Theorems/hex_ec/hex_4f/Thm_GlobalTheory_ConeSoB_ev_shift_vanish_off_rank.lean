@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_4f.Thm_GlobalTheory_ConeSoB_ev_shift_vanish_off_rank
 -- name    : GlobalTheory.ConeSoB.ev_shift_vanish_off_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:35:19.763973+00:00
 -- url     : https://prove2.me/theorems/ec4fa125-48c1-5e4e-9fad-a4910f6f5655

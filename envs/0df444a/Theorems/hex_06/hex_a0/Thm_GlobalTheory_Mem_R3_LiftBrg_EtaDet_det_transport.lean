@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a0.Thm_GlobalTheory_Mem_R3_LiftBrg_EtaDet_det_transport
 -- name    : GlobalTheory.Mem.R3.LiftBrg.EtaDet.det_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:30:13.234053+00:00
 -- url     : https://prove2.me/theorems/06a0dc55-2116-52e2-a15c-33ec3aa53463

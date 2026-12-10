@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_98.Thm_GlobalTheory_MBLow_JetBCGen_spMap_comp_gen
 -- name    : GlobalTheory.MBLow.JetBCGen.spMap_comp_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:05:06.825023+00:00
 -- url     : https://prove2.me/theorems/99982024-93c9-5321-9551-dc85af2fc932

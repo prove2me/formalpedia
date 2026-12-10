@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_64.Thm_GlobalTheory_Mem_R3_rowLat_ties
 -- name    : GlobalTheory.Mem.R3.rowLat_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:12:10.074839+00:00
 -- url     : https://prove2.me/theorems/bc64989c-bc14-5ee3-b832-16a0edd90dde

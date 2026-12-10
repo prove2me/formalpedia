@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f6.Thm_Formalism_L2_SG_SpectralTiesReal_carrierP_of_compact_model
 -- name    : Formalism.L2.SG.SpectralTiesReal.carrierP_of_compact_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:08:17.379732+00:00
 -- url     : https://prove2.me/theorems/3cf60147-8fe9-5443-a369-5569eed73e67

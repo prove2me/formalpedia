@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e1.Thm_Formalism_MainNotions_Ext_Lw_fiC_eq_pi
 -- name    : Formalism.MainNotions.Ext.Lw.fiC_eq_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:47:18.508719+00:00
 -- url     : https://prove2.me/theorems/0de1bdb2-aef4-5c7c-b1f4-f0d8f86a9f58

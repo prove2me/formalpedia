@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5d.Thm_GlobalTheory_LocM_SharedLaws_nrm_nonneg
 -- name    : GlobalTheory.LocM.SharedLaws.nrm_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:46:44.416684+00:00
 -- url     : https://prove2.me/theorems/725daaa4-b510-5fa7-9c22-0ff33cabc5b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_be.Thm_GlobalTheory_Cusp_ConjLevi_ratAct_inv_apply
 -- name    : GlobalTheory.Cusp.ConjLevi.ratAct_inv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:03:35.894869+00:00
 -- url     : https://prove2.me/theorems/58be5f5b-69d4-51c4-9c18-ef1dc2008ea5

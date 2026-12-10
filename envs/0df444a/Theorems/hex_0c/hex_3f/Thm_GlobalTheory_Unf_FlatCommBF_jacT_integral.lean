@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_3f.Thm_GlobalTheory_Unf_FlatCommBF_jacT_integral
 -- name    : GlobalTheory.Unf.FlatCommBF.jacT_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:06:02.458434+00:00
 -- url     : https://prove2.me/theorems/0c3f422b-0923-5be6-b4ca-a0643c150002

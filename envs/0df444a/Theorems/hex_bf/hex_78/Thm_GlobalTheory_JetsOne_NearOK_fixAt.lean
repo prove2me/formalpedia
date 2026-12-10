@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_78.Thm_GlobalTheory_JetsOne_NearOK_fixAt
 -- name    : GlobalTheory.JetsOne.NearOK.fixAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:06:00.01552+00:00
 -- url     : https://prove2.me/theorems/bf789b91-02f6-5b30-979f-9f715f696863

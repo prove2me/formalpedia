@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0b.Thm_UpperTheory_Lit_Rallis_SobBaire_le_mul_sobO
 -- name    : UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:49:53.864024+00:00
 -- url     : https://prove2.me/theorems/170b7f7b-fa6c-5760-854d-942e7938d547

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_62.Thm_GlobalTheory_MBLow_Cl_Exp_secondBlock_periodVector
 -- name    : GlobalTheory.MBLow.Cl.Exp.secondBlock_periodVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:52:14.330101+00:00
 -- url     : https://prove2.me/theorems/6b62c9cb-45e8-5672-810c-439c0dace5d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_3d.Thm_GlobalTheory_CompanionTheory_PairMult_CenScal_xl_apply
 -- name    : GlobalTheory.CompanionTheory.PairMult.CenScal.xl_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:43:56.23284+00:00
 -- url     : https://prove2.me/theorems/043d3786-07a4-5993-a568-983ff166810c

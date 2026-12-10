@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b2.Thm_GlobalTheory_StdUnn_Inhab_fock_gauss
 -- name    : GlobalTheory.StdUnn.Inhab.fock_gauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:10:24.493542+00:00
 -- url     : https://prove2.me/theorems/eeb2a859-afcf-516d-88f5-9640c311f46d

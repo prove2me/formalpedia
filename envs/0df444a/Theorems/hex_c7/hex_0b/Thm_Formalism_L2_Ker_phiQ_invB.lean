@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_0b.Thm_Formalism_L2_Ker_phiQ_invB
 -- name    : Formalism.L2.Ker.phiQ_invB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:07:43.125481+00:00
 -- url     : https://prove2.me/theorems/c70b13a1-0866-5881-bb2f-bcf9f8342ca1

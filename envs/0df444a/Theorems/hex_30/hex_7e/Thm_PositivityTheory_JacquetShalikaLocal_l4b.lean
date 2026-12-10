@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7e.Thm_PositivityTheory_JacquetShalikaLocal_l4b
 -- name    : PositivityTheory.JacquetShalikaLocal.l4b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:25:52.975434+00:00
 -- url     : https://prove2.me/theorems/307ef37b-0de7-52ea-bd61-2cf26916a450

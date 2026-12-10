@@ -86481,7 +86481,6 @@
 {"parent": "PM_core_valuation_literals", "child": "PM_core_hypothetical_derivations", "via": ["statement"]}
 {"parent": "PM_core_valuation_literals", "child": "PM_core_star1_system", "via": ["statement"]}
 {"parent": "PM_core_valuation_literals", "child": "PM_core_statement_formulas", "via": ["statement"]}
-{"parent": "PNPArchive.squareLogTime_subset_NP", "child": "PNPArchiveSquareLogTime", "via": ["statement"]}
 {"parent": "PNPArchiveSquareLogTime", "child": "PvsNP_complexity_classes", "via": ["statement"]}
 {"parent": "PNTA.BorelCaratheodoryDeriv", "child": "PNTA.DerivativeBound", "via": ["solution"]}
 {"parent": "PNTA.CfAnalytic", "child": "PNTA.ZeroFactorization_local", "via": ["solution"]}

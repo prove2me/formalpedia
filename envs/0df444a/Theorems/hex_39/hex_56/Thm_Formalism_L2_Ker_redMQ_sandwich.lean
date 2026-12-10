@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_56.Thm_Formalism_L2_Ker_redMQ_sandwich
 -- name    : Formalism.L2.Ker.redMQ_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:43:25.73511+00:00
 -- url     : https://prove2.me/theorems/3956b034-0efb-5055-a1dd-c025b508af05

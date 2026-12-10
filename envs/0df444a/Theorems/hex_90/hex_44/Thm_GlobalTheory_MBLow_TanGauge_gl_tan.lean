@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_44.Thm_GlobalTheory_MBLow_TanGauge_gl_tan
 -- name    : GlobalTheory.MBLow.TanGauge.gl_tan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:06:28.347834+00:00
 -- url     : https://prove2.me/theorems/90448662-0bac-571e-9192-74ee35d6c213

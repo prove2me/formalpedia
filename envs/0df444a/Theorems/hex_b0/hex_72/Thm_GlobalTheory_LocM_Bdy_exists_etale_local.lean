@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_72.Thm_GlobalTheory_LocM_Bdy_exists_etale_local
 -- name    : GlobalTheory.LocM.Bdy.exists_etale_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:08:08.461905+00:00
 -- url     : https://prove2.me/theorems/b072f62f-5cc3-5fcf-a470-dd04acba58bb

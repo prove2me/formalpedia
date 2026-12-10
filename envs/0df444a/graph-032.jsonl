@@ -77583,21 +77583,21 @@
 {"parent": "OnlineUBSR_iterate", "child": "OnlineUBSR_proj", "via": ["statement"]}
 {"parent": "OnlineUBSR_noise", "child": "OnlineUBSR_gFun", "via": ["statement"]}
 {"parent": "OnlineUBSR_ubsr", "child": "OnlineUBSR_acceptanceSet", "via": ["statement"]}
-{"parent": "OnlineWass.display_32", "child": "OnlineWass_IsFluidPlan", "via": ["statement"]}
-{"parent": "OnlineWass.display_32", "child": "OnlineWass_Model", "via": ["statement"]}
-{"parent": "OnlineWass.display_32", "child": "OnlineWass_dual", "via": ["statement"]}
-{"parent": "OnlineWass.display_32", "child": "OnlineWass_igd", "via": ["statement"]}
-{"parent": "OnlineWass.display_32", "child": "OnlineWass_wasserstein", "via": ["statement"]}
+{"parent": "OnlineWass.display_32", "child": "OnlineWass_IsFluidPlan", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.display_32", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.display_32", "child": "OnlineWass_dual", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.display_32", "child": "OnlineWass_igd", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.display_32", "child": "OnlineWass_wasserstein", "via": ["solution", "statement"]}
 {"parent": "OnlineWass.display_33", "child": "OnlineWass_IsFluidPlan", "via": ["solution", "statement"]}
 {"parent": "OnlineWass.display_33", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
 {"parent": "OnlineWass.display_33", "child": "OnlineWass_igd", "via": ["solution", "statement"]}
-{"parent": "OnlineWass.exists_fluid_plan", "child": "OnlineWass_IsFluidPlan", "via": ["statement"]}
-{"parent": "OnlineWass.exists_fluid_plan", "child": "OnlineWass_Model", "via": ["statement"]}
-{"parent": "OnlineWass.exists_fluid_plan", "child": "OnlineWass_dual", "via": ["statement"]}
-{"parent": "OnlineWass.exists_tieBreak", "child": "OnlineWass_Model", "via": ["statement"]}
-{"parent": "OnlineWass.exists_tieBreak", "child": "OnlineWass_igd", "via": ["statement"]}
-{"parent": "OnlineWass.lemma_1", "child": "OnlineWass_Model", "via": ["statement"]}
-{"parent": "OnlineWass.lemma_1", "child": "OnlineWass_benchmarks", "via": ["statement"]}
+{"parent": "OnlineWass.exists_fluid_plan", "child": "OnlineWass_IsFluidPlan", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.exists_fluid_plan", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.exists_fluid_plan", "child": "OnlineWass_dual", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.exists_tieBreak", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.exists_tieBreak", "child": "OnlineWass_igd", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.lemma_1", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.lemma_1", "child": "OnlineWass_benchmarks", "via": ["solution", "statement"]}
 {"parent": "OnlineWass.lemma_3", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
 {"parent": "OnlineWass.lemma_3", "child": "OnlineWass_dual", "via": ["solution", "statement"]}
 {"parent": "OnlineWass.lemma_3", "child": "OnlineWass_wasserstein", "via": ["solution", "statement"]}
@@ -77606,8 +77606,8 @@
 {"parent": "OnlineWass.lemma_5", "child": "OnlineWass_IsFluidPlan", "via": ["solution", "statement"]}
 {"parent": "OnlineWass.lemma_5", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
 {"parent": "OnlineWass.lemma_5", "child": "OnlineWass_dual", "via": ["solution", "statement"]}
-{"parent": "OnlineWass.one_step_dual", "child": "OnlineWass_Model", "via": ["statement"]}
-{"parent": "OnlineWass.one_step_dual", "child": "OnlineWass_igd", "via": ["statement"]}
+{"parent": "OnlineWass.one_step_dual", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.one_step_dual", "child": "OnlineWass_igd", "via": ["solution", "statement"]}
 {"parent": "OnlineWass.plan_price_bound", "child": "OnlineWass_IsFluidPlan", "via": ["solution", "statement"]}
 {"parent": "OnlineWass.plan_price_bound", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
 {"parent": "OnlineWass.proposition_1_bound", "child": "OnlineWass_IsFluidPlan", "via": ["solution", "statement"]}

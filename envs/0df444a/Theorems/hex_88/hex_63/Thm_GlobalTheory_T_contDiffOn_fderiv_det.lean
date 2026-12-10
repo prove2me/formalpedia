@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_63.Thm_GlobalTheory_T_contDiffOn_fderiv_det
 -- name    : GlobalTheory.T.contDiffOn_fderiv_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:15:00.06963+00:00
 -- url     : https://prove2.me/theorems/88636fe9-a1f7-5ed2-9726-8787e2de9f94

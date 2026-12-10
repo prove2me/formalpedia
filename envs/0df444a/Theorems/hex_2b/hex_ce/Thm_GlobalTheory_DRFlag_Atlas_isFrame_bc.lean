@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ce.Thm_GlobalTheory_DRFlag_Atlas_isFrame_bc
 -- name    : GlobalTheory.DRFlag.Atlas.isFrame_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:03:25.71651+00:00
 -- url     : https://prove2.me/theorems/2bceb54f-e958-5c63-9b9b-ef1b2365815e

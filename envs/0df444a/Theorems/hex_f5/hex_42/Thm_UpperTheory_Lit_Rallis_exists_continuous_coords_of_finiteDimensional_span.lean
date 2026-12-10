@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_42.Thm_UpperTheory_Lit_Rallis_exists_continuous_coords_of_finiteDimensional_span
 -- name    : UpperTheory.Lit.Rallis.exists_continuous_coords_of_finiteDimensional_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:39:25.441115+00:00
 -- url     : https://prove2.me/theorems/f542877d-31a3-5887-86aa-71d2c94734f3

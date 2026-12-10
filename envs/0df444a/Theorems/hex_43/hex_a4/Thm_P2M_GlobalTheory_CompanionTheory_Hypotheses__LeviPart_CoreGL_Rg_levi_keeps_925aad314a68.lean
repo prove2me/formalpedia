@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a4.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_levi_keeps_925aad314a68
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_levi_keeps_925aad314a68
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:36:10.79947+00:00
 -- url     : https://prove2.me/theorems/43a44c62-4683-5538-9542-46ba6e6f3bb2

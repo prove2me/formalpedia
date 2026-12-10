@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_22.Thm_GlobalTheory_MBLow_Cl_DZero_isD_zero
 -- name    : GlobalTheory.MBLow.Cl.DZero.isD_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:17:37.489459+00:00
 -- url     : https://prove2.me/theorems/6c220d97-2f90-5e9b-88bd-5a5dded24b19

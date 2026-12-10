@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c6.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_isContRep_repOf_146c04d3589c
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_isContRep_repOf_146c04d3589c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:35:36.614682+00:00
 -- url     : https://prove2.me/theorems/3dc65da4-94dc-5440-9190-469d121decc0

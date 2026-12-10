@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.ColumnSystems.Pf.stmtEExt_of_15c
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-10T04:46:13.116355+00:00
+-- url     : https://prove2.me/submissions/aef6fc6a-2d1f-49d1-917d-fd73b2ccaa5e
+
+import Definitions.hex_51.hex_ee.Def_Formalism_SharpRestriction_GrowthBounds_BinomialRatio
+import Definitions.hex_ad.hex_28.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_SegFormZeroRight
+import Definitions.hex_d0.hex_b9.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_TestFlat
+import Definitions.hex_5d.hex_19.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_Beyond44OfRestRawTail
+import Definitions.hex_e7.hex_13.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_PairedLiftAtOfIdentity
+import Definitions.hex_fe.hex_81.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_GTheta
+import Definitions.hex_15.hex_3e.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_OPlusAtOf
+import Definitions.hex_fe.hex_c3.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_KeyOne
+import Definitions.hex_40.hex_ba.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_KeyMinorDvd
+import Definitions.hex_18.hex_52.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_PsiRes0Ne
+import Definitions.hex_41.hex_9a.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_BFFinal
+import Definitions.hex_9c.hex_98.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity
+import Theorems.hex_f1.hex_8c.Thm_Formalism_MainNotions_ColumnSystems_Pf_stmtEExt_of_rawTail1
+import Theorems.hex_b6.hex_ea.Thm_Formalism_MainNotions_ColumnSystems_Pf_key3Ord
+import Theorems.hex_28.hex_11.Thm_Formalism_MainNotions_ColumnSystems_Pf_loc4Div_of
+import Theorems.hex_62.hex_b7.Thm_Formalism_MainNotions_ColumnSystems_Pf_loc4Ord_of
+import Theorems.hex_78.hex_b6.Thm_Formalism_MainNotions_ColumnSystems_Pf_loc4Res
+import Theorems.hex_9b.hex_e8.Thm_Formalism_MainNotions_ColumnSystems_Pf_local_fourth_of_order
+import Theorems.hex_1b.hex_53.Thm_Formalism_MainNotions_ColumnSystems_Pf_restRawTail1_of
+import Theorems.hex_8a.hex_f5.Thm_Formalism_MainNotions_ColumnSystems_Pf_third_key_of_order
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.ColumnSystems Formalism.MainNotions.ColumnSystems.Pf
+open Formalism.MainNotions.G
+namespace Formalism.MainNotions.ColumnSystems.Pf
+theorem _root_.solution {D : Formalism.BasicNotions.D7} (h : admitted D → RawTailReduction) : ExtendedClosedForm D :=
+  stmtEExt_of_rawTail1 fun hA => restRawTail1_of (third_key_of_order key3Ord) (local_fourth_of_order (loc4Ord_of (loc4Div_of loc4Res))) (h hA)
+end Formalism.MainNotions.ColumnSystems.Pf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_7e.Thm_Formalism_MainNotions_Proposition5Numerics_CoefGe_one
 -- name    : Formalism.MainNotions.Proposition5Numerics.CoefGe.one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:41:25.355843+00:00
 -- url     : https://prove2.me/theorems/ac7e80f4-eb72-5de0-9f06-995a791afa35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_89.Thm_P2M_GlobalTheory_LinCoords_coBar_eq__aa73e60c6887
 -- name    : P2M_GlobalTheory_LinCoords_coBar_eq__aa73e60c6887
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:35:40.655621+00:00
 -- url     : https://prove2.me/theorems/e689d401-a134-582e-be81-ac6fd5d28e98

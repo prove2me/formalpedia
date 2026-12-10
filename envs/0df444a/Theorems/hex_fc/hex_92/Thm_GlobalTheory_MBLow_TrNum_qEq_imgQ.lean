@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_92.Thm_GlobalTheory_MBLow_TrNum_qEq_imgQ
 -- name    : GlobalTheory.MBLow.TrNum.qEq_imgQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:27:53.261198+00:00
 -- url     : https://prove2.me/theorems/fc92737e-c9ab-5664-99f8-b080a375dea7

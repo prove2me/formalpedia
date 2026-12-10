@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_cb.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Link_exists_int_of_exp_eq_one
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Link.exists_int_of_exp_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:08:34.085905+00:00
 -- url     : https://prove2.me/theorems/1bcb33cd-fbff-5685-96bc-f3c6f9b7fca8

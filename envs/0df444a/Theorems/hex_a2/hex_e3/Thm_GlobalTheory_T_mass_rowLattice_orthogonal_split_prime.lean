@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e3.Thm_GlobalTheory_T_mass_rowLattice_orthogonal_split_prime
 -- name    : GlobalTheory.T.mass_rowLattice_orthogonal_split_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:09:53.354787+00:00
 -- url     : https://prove2.me/theorems/a2e3a51a-abfc-5608-9af1-0d8f80aaaf09

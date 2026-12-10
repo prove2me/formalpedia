@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_6a.Thm_GlobalTheory_RealRatAct_fockSub_mem
 -- name    : GlobalTheory.RealRatAct.fockSub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:08:16.723428+00:00
 -- url     : https://prove2.me/theorems/166aa346-9573-5814-947b-42cb8296cc54

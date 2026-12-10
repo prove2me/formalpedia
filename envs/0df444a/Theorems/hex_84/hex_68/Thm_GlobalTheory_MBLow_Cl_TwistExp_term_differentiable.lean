@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_68.Thm_GlobalTheory_MBLow_Cl_TwistExp_term_differentiable
 -- name    : GlobalTheory.MBLow.Cl.TwistExp.term_differentiable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:06:24.167971+00:00
 -- url     : https://prove2.me/theorems/846819bb-48ed-5112-9c4c-bf1e747af478

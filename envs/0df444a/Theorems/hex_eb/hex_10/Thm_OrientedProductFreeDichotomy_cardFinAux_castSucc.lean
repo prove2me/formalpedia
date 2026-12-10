@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_10.Thm_OrientedProductFreeDichotomy_cardFinAux_castSucc
 -- name    : OrientedProductFreeDichotomy.cardFinAux_castSucc
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:44:33.591482+00:00
 -- url     : https://prove2.me/theorems/eb1074d3-8d49-54e6-a4d9-2c71679a5478

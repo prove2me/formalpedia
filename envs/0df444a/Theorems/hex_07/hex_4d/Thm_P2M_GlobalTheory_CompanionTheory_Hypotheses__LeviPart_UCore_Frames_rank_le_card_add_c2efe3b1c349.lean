@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4d.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_rank_le_card_add_c2efe3b1c349
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_rank_le_card_add_c2efe3b1c349
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:35:44.417573+00:00
 -- url     : https://prove2.me/theorems/074d2220-5892-5ac9-a34d-85510f1b8c4f

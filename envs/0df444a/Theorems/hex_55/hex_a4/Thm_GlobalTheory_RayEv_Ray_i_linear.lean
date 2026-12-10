@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a4.Thm_GlobalTheory_RayEv_Ray_i_linear
 -- name    : GlobalTheory.RayEv.Ray.i_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:43:41.270479+00:00
 -- url     : https://prove2.me/theorems/55a4ed27-fd5a-5520-bddf-a575218d79d5

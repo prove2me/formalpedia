@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_8b.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_LinkThIndep_of_parts
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.LinkThIndep_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:01:24.124591+00:00
 -- url     : https://prove2.me/theorems/be8b4d5a-8011-5dfa-a438-71cb4e33602a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c7.Thm_GlobalTheory_TanLinComb_isT_scale
 -- name    : GlobalTheory.TanLinComb.isT_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:41:05.439145+00:00
 -- url     : https://prove2.me/theorems/17c7c939-c0fd-51b4-aa85-85f10db21cec

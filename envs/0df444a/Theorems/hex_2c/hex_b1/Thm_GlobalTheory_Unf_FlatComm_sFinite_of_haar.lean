@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b1.Thm_GlobalTheory_Unf_FlatComm_sFinite_of_haar
 -- name    : GlobalTheory.Unf.FlatComm.sFinite_of_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:06:58.623136+00:00
 -- url     : https://prove2.me/theorems/2cb1c23f-eb08-5afe-b9fc-58deea90a621

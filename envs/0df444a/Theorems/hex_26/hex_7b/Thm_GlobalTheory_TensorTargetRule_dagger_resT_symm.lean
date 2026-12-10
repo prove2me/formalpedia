@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_7b.Thm_GlobalTheory_TensorTargetRule_dagger_resT_symm
 -- name    : GlobalTheory.TensorTargetRule.dagger_resT_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:08:12.991453+00:00
 -- url     : https://prove2.me/theorems/267bbd3a-efe1-5aa6-b6bf-ded6b9462303

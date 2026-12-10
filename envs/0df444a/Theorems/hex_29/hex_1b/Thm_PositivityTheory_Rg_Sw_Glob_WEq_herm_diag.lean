@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1b.Thm_PositivityTheory_Rg_Sw_Glob_WEq_herm_diag
 -- name    : PositivityTheory.Rg.Sw.Glob.WEq.herm_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:48:15.036506+00:00
 -- url     : https://prove2.me/theorems/291badf8-14eb-5a97-b3d8-94dad4713637

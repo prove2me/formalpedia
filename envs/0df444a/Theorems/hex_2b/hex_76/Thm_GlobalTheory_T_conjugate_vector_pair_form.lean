@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_76.Thm_GlobalTheory_T_conjugate_vector_pair_form
 -- name    : GlobalTheory.T.conjugate_vector_pair_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:46:48.07282+00:00
 -- url     : https://prove2.me/theorems/2b769fa8-1adc-54a8-80ad-53d7d9175545

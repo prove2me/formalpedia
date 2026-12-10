@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_48.Thm_GlobalTheory_JetsOne_exists_fine
 -- name    : GlobalTheory.JetsOne.exists_fine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:48:30.429977+00:00
 -- url     : https://prove2.me/theorems/25480435-5a51-5fd8-b05d-6e13ef55d33e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_be.Thm_PositivityTheory_Rg_BcB_F_F0_chainEx_holds
 -- name    : PositivityTheory.Rg.BcB.F.F0.chainEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:41:55.71391+00:00
 -- url     : https://prove2.me/theorems/d7beb521-3e4c-5350-9a7c-ca545825c870

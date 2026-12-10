@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_dd.Thm_Formalism_MainNotions_Proposition5Numerics_IsMH_sum
 -- name    : Formalism.MainNotions.Proposition5Numerics.IsMH.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:41:37.165485+00:00
 -- url     : https://prove2.me/theorems/09dd2989-f111-5e34-9c29-a59c33ff0ad8

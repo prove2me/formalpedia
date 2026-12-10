@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_16.Thm_GlobalTheory_T_leviThetaValue_le_det_mul_rational_sum
 -- name    : GlobalTheory.T.leviThetaValue_le_det_mul_rational_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:59:03.211135+00:00
 -- url     : https://prove2.me/theorems/0516cc11-6d4a-5e05-8f2b-4c803ca5cecf

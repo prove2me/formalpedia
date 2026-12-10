@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a5.Thm_Formalism_L2_Ker_xiZ_mul_one
 -- name    : Formalism.L2.Ker.xiZ_mul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:07:17.185164+00:00
 -- url     : https://prove2.me/theorems/b8a5501e-a6c8-5148-b800-6e1e6ecb2036

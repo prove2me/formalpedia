@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_5f.Thm_Formalism_L2_DIV_Arith4S_errB_rec
 -- name    : Formalism.L2.DIV.Arith4S.errB_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:05:35.486474+00:00
 -- url     : https://prove2.me/theorems/395fde20-c544-5b3f-82a2-7551a9deb651

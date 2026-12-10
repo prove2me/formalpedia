@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ba.Thm_GlobalTheory_LabPin_frameRed_exists
 -- name    : GlobalTheory.LabPin.frameRed_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:23:35.898127+00:00
 -- url     : https://prove2.me/theorems/04ba2d9b-3207-5758-a5cf-75fd8781a377

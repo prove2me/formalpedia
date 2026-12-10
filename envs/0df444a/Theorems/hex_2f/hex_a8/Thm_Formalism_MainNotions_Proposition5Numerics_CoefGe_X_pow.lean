@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a8.Thm_Formalism_MainNotions_Proposition5Numerics_CoefGe_X_pow
 -- name    : Formalism.MainNotions.Proposition5Numerics.CoefGe.X_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:42:03.20384+00:00
 -- url     : https://prove2.me/theorems/2fa89c7c-92e4-5318-a498-0f0e561a06c2

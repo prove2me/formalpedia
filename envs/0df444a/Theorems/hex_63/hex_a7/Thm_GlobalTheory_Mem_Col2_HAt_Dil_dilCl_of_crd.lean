@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a7.Thm_GlobalTheory_Mem_Col2_HAt_Dil_dilCl_of_crd
 -- name    : GlobalTheory.Mem.Col2.HAt.Dil.dilCl_of_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:10:20.962738+00:00
 -- url     : https://prove2.me/theorems/63a77058-640f-56ce-94c4-d77b32f64497

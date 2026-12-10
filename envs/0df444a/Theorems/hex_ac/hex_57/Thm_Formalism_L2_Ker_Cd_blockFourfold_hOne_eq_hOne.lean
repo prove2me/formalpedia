@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_57.Thm_Formalism_L2_Ker_Cd_blockFourfold_hOne_eq_hOne
 -- name    : Formalism.L2.Ker.Cd.blockFourfold_hOne_eq_hOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:03:03.362749+00:00
 -- url     : https://prove2.me/theorems/ac5783df-a3ee-55f9-b576-c35c4b138275

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f5.Thm_Formalism_L2_DIV_arithAt_scale3
 -- name    : Formalism.L2.DIV.arithAt_scale3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:06:36.454565+00:00
 -- url     : https://prove2.me/theorems/09f5cbed-da2b-5bfe-bdd7-1db81a7e32b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_5b.Thm_GlobalTheory_T_special_unitary_lift_in_theta_group
 -- name    : GlobalTheory.T.special_unitary_lift_in_theta_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:49:07.1494+00:00
 -- url     : https://prove2.me/theorems/d75b790f-af7b-561e-be3c-92fa661316e9

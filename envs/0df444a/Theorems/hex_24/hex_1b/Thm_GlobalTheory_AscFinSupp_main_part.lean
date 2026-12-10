@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1b.Thm_GlobalTheory_AscFinSupp_main_part
 -- name    : GlobalTheory.AscFinSupp.main_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:03:41.119479+00:00
 -- url     : https://prove2.me/theorems/241b89a3-3816-5553-94c9-34e9d89199a2

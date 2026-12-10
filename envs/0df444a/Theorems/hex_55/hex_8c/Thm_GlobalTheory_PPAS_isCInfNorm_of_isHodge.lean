@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_8c.Thm_GlobalTheory_PPAS_isCInfNorm_of_isHodge
 -- name    : GlobalTheory.PPAS.isCInfNorm_of_isHodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:44:37.95642+00:00
 -- url     : https://prove2.me/theorems/558c73bb-a926-55b7-b678-a4d79e1040de

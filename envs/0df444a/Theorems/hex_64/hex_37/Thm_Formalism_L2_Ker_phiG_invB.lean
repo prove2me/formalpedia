@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_37.Thm_Formalism_L2_Ker_phiG_invB
 -- name    : Formalism.L2.Ker.phiG_invB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:08:02.945264+00:00
 -- url     : https://prove2.me/theorems/6437e058-e0dc-50c2-922c-0998f07f912e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ad.Thm_GlobalTheory_DblPolArch_mul_blk_inr
 -- name    : GlobalTheory.DblPolArch.mul_blk_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:05:29.011464+00:00
 -- url     : https://prove2.me/theorems/30ad737b-42c6-5c1f-a7ca-4121ced2c7f4

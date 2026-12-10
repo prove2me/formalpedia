@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b1.Thm_GlobalTheory_MBLow_TanLift_main
 -- name    : GlobalTheory.MBLow.TanLift.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:55:22.728307+00:00
 -- url     : https://prove2.me/theorems/56b1dfd1-e39a-527e-820d-333bca9e7c8c

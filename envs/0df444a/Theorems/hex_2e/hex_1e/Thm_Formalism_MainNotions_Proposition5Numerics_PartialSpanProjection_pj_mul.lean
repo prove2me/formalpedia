@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_1e.Thm_Formalism_MainNotions_Proposition5Numerics_PartialSpanProjection_pj_mul
 -- name    : Formalism.MainNotions.Proposition5Numerics.PartialSpanProjection.pj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:46:48.813327+00:00
 -- url     : https://prove2.me/theorems/2e1eddf0-8631-5b8b-9ab4-806d80948144

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f2.Thm_GlobalTheory_MBLow_JetEx_red_closedPoint
 -- name    : GlobalTheory.MBLow.JetEx.red_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:08:50.066773+00:00
 -- url     : https://prove2.me/theorems/2ef208e6-eaf2-585c-9d3a-ec8f389e0761

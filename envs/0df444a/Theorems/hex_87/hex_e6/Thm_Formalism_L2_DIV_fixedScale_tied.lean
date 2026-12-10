@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e6.Thm_Formalism_L2_DIV_fixedScale_tied
 -- name    : Formalism.L2.DIV.fixedScale_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:50:23.263798+00:00
 -- url     : https://prove2.me/theorems/87e6f9ac-313f-5241-93f2-7fbaa20f8499

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f8.Thm_GlobalTheory_MBLow_Cl_HolB_valF_comp_app
 -- name    : GlobalTheory.MBLow.Cl.HolB.valF_comp_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:11:59.775255+00:00
 -- url     : https://prove2.me/theorems/76f835fe-b0a0-519f-85dd-616f01771f76

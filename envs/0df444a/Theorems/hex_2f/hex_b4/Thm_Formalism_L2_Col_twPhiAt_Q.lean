@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b4.Thm_Formalism_L2_Col_twPhiAt_Q
 -- name    : Formalism.L2.Col.twPhiAt_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:43:06.278562+00:00
 -- url     : https://prove2.me/theorems/2fb47397-2949-50f6-ac44-71d4f9c0fd32

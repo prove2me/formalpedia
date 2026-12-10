@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_75.Thm_TargetedClosure_Stability_loewner_form
 -- name    : TargetedClosure.Stability.loewner_form
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:17:08.130172+00:00
 -- url     : https://prove2.me/theorems/c475fc7d-8e11-4e4a-b4fa-655a7dcc30b7

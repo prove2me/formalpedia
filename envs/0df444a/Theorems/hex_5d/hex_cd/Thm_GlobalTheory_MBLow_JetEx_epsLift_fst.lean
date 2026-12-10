@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_cd.Thm_GlobalTheory_MBLow_JetEx_epsLift_fst
 -- name    : GlobalTheory.MBLow.JetEx.epsLift_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:13:30.836876+00:00
 -- url     : https://prove2.me/theorems/5dcd7d9d-0989-5a2a-bd87-f9efa20e43e1

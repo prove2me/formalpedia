@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_5c.Thm_Formalism_L2_GlobalTheoryTheory_ConcNWeight_locShare_le_Wg
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcNWeight.locShare_le_Wg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:01:44.471114+00:00
 -- url     : https://prove2.me/theorems/2a5c3892-a7c6-5f69-a226-e6c44eec9457

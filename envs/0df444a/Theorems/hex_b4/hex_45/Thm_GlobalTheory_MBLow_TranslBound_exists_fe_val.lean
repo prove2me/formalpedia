@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_45.Thm_GlobalTheory_MBLow_TranslBound_exists_fe_val
 -- name    : GlobalTheory.MBLow.TranslBound.exists_fe_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:27:44.900427+00:00
 -- url     : https://prove2.me/theorems/b445a505-08cc-557d-82e6-cc763fe25ee2

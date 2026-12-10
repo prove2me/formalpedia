@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ee.Thm_GlobalTheory_T_continuous_partial_fourier_mean
 -- name    : GlobalTheory.T.continuous_partial_fourier_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:37:12.708468+00:00
 -- url     : https://prove2.me/theorems/f8ee235d-530b-5192-8393-25aac5f488ca

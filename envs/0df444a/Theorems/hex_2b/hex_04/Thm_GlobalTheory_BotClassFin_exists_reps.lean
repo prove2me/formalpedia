@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_04.Thm_GlobalTheory_BotClassFin_exists_reps
 -- name    : GlobalTheory.BotClassFin.exists_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:44:47.666466+00:00
 -- url     : https://prove2.me/theorems/2b040192-5e7f-5145-88b2-75dcf9e53038

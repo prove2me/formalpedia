@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_11.Thm_GlobalTheory_Mem_Col2_HAt_FvOff_fv_off_cls
 -- name    : GlobalTheory.Mem.Col2.HAt.FvOff.fv_off_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:08:10.953938+00:00
 -- url     : https://prove2.me/theorems/5a115d57-dce6-5e1c-b3b1-8741c3130307

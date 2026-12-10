@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_a3.Thm_GlobalTheory_CompanionTheory_CTFin_MonicCofin_cofin_of_monic
 -- name    : GlobalTheory.CompanionTheory.CTFin.MonicCofin.cofin_of_monic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:05:56.309044+00:00
 -- url     : https://prove2.me/theorems/d2a3a585-33e4-5f73-aa8b-93df35f72684

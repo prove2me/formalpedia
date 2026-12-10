@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_20.Thm_Formalism_L2_Col_qth_princ_inv
 -- name    : Formalism.L2.Col.qth_princ_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:42:43.985503+00:00
 -- url     : https://prove2.me/theorems/b5200105-32bb-568b-9ac1-923cd291605f

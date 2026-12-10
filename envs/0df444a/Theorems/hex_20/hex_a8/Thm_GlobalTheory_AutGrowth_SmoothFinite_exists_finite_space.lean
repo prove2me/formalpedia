@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a8.Thm_GlobalTheory_AutGrowth_SmoothFinite_exists_finite_space
 -- name    : GlobalTheory.AutGrowth.SmoothFinite.exists_finite_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:03:31.579612+00:00
 -- url     : https://prove2.me/theorems/20a89731-ad0f-5893-b7b2-92168570760f

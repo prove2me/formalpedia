@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_06.Thm_UpperTheory_V_Z_Tf_GOne_extId
 -- name    : UpperTheory.V.Z.Tf.GOne.extId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:35:45.058273+00:00
 -- url     : https://prove2.me/theorems/7406adb6-d407-515e-ab36-b5815880268c

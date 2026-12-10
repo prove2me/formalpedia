@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ca.Thm_GlobalTheory_T_aux_statement_20
 -- name    : GlobalTheory.T.aux_statement_20
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:02:28.249776+00:00
 -- url     : https://prove2.me/theorems/48caecd5-44f8-532e-86aa-8d5270c95b60

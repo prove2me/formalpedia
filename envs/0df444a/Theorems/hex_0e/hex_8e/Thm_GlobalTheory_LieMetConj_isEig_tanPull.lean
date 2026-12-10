@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_8e.Thm_GlobalTheory_LieMetConj_isEig_tanPull
 -- name    : GlobalTheory.LieMetConj.isEig_tanPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:13:27.81615+00:00
 -- url     : https://prove2.me/theorems/0e8ee22f-76c1-579b-913e-fa007af354b7

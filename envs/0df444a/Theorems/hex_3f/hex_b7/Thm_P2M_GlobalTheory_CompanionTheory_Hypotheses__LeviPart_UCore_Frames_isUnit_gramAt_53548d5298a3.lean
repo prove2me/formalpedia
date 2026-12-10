@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b7.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_isUnit_gramAt_53548d5298a3
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_isUnit_gramAt_53548d5298a3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:38:00.251533+00:00
 -- url     : https://prove2.me/theorems/3fb73363-4a9d-53e0-8878-cc1064833ff3

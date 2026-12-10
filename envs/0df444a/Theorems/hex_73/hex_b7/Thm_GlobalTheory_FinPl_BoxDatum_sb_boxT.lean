@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b7.Thm_GlobalTheory_FinPl_BoxDatum_sb_boxT
 -- name    : GlobalTheory.FinPl.BoxDatum.sb_boxT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:10:28.240585+00:00
 -- url     : https://prove2.me/theorems/73b7fa39-2543-529e-9098-40a593a77953

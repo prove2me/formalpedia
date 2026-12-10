@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_89.Thm_GlobalTheory_LineLatModel_isModel_ext
 -- name    : GlobalTheory.LineLatModel.isModel_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:00:48.080666+00:00
 -- url     : https://prove2.me/theorems/6489e01c-191c-5661-bbae-4aa10017c65d

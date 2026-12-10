@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_8a.Thm_GlobalTheory_StdUnn_Unip_neg_trHalf_eq
 -- name    : GlobalTheory.StdUnn.Unip.neg_trHalf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:08:01.061615+00:00
 -- url     : https://prove2.me/theorems/d98a2931-a676-546d-8d3e-6cdaea00797a

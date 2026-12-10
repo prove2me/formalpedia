@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_9b.Thm_Formalism_L2_DIV_fTie_rec
 -- name    : Formalism.L2.DIV.fTie_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:04:45.557294+00:00
 -- url     : https://prove2.me/theorems/8b9bdd26-404a-528e-995a-b207b1a742e5

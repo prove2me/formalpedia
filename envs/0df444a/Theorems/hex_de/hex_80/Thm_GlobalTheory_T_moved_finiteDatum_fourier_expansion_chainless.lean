@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_80.Thm_GlobalTheory_T_moved_finiteDatum_fourier_expansion_chainless
 -- name    : GlobalTheory.T.moved_finiteDatum_fourier_expansion_chainless
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:35:40.419953+00:00
 -- url     : https://prove2.me/theorems/de80c497-f408-5c8a-be21-478c6a99e50c

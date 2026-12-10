@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_03.Thm_GlobalTheory_TwSumAgree_sumAgree
 -- name    : GlobalTheory.TwSumAgree.sumAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:37:59.393762+00:00
 -- url     : https://prove2.me/theorems/cd032b8b-385d-5ab0-8bcb-1bde3c2d68ca

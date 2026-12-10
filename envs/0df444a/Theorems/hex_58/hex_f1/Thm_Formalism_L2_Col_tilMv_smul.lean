@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f1.Thm_Formalism_L2_Col_tilMv_smul
 -- name    : Formalism.L2.Col.tilMv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:41:49.935013+00:00
 -- url     : https://prove2.me/theorems/58f1157c-4cb4-5eff-96c1-cc0e48f48aca

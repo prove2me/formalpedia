@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1b.Thm_GlobalTheory_MBLow_lattice_series_regroup
 -- name    : GlobalTheory.MBLow.lattice_series_regroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:26:41.501639+00:00
 -- url     : https://prove2.me/theorems/791b00f8-4727-58cb-84b0-733bb389cbc2

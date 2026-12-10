@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b3.Thm_GlobalTheory_WeilTransferAt_transfer_at
 -- name    : GlobalTheory.WeilTransferAt.transfer_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:51:14.016041+00:00
 -- url     : https://prove2.me/theorems/e0b3ce52-2d98-5523-b8ab-22745fcf5e85

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_9c.Thm_GlobalTheory_SecJet_scaleA_eps
 -- name    : GlobalTheory.SecJet.scaleA_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:53:47.795403+00:00
 -- url     : https://prove2.me/theorems/2a9ccffd-86c2-5035-8f30-d64d69d188f5

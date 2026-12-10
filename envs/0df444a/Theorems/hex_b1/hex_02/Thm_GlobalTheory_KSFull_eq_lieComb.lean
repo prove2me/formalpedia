@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_02.Thm_GlobalTheory_KSFull_eq_lieComb
 -- name    : GlobalTheory.KSFull.eq_lieComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:11:07.455889+00:00
 -- url     : https://prove2.me/theorems/b1025ac6-1824-5c27-92f9-a7806e37c66e

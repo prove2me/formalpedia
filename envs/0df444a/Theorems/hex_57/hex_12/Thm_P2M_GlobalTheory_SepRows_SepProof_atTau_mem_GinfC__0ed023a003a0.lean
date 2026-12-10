@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_12.Thm_P2M_GlobalTheory_SepRows_SepProof_atTau_mem_GinfC__0ed023a003a0
 -- name    : P2M_GlobalTheory_SepRows_SepProof_atTau_mem_GinfC__0ed023a003a0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:46:24.166408+00:00
 -- url     : https://prove2.me/theorems/57124afb-1228-5686-8d0c-1910efe05909

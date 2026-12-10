@@ -52298,7 +52298,7 @@
 {"parent": "GlobalTheory.ShortLaws.lawsSh_of_pinned", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsLeSpanShortThetaSeriesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShortLaws.lawsSh_of_pinned", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ShortThetaSeriesDominantWeightIsCuspFormStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShortLaws.lawsSh_of_pinned", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModuliSchemeLevelMapsHeckePoints", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ShortLaws.lawsSh_of_pinned", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.ShortLaws.lawsSh_of_pinned", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShortLaws.lawsSh_of_pinned", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HasDataCondition", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShortLaws.lawsSh_of_pinned", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ParCanon", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShortLaws.lawsSh_of_pinned", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsCharacter", "via": ["solution", "statement"]}

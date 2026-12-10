@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8e.Thm_P2M_GlobalTheory_AltJet_th__thI_1_60ca32b5a85d
 -- name    : P2M_GlobalTheory_AltJet_th__thI_1_60ca32b5a85d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:35:55.069181+00:00
 -- url     : https://prove2.me/theorems/e38eb479-2ee1-5d4d-ad7a-94184d709d6f

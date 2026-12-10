@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_fd.Thm_Formalism_L2_Ker_OneAt_zpow
 -- name    : Formalism.L2.Ker.OneAt.zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:46:38.428991+00:00
 -- url     : https://prove2.me/theorems/70fd22a2-d0b2-55ff-8547-dbf6ddd6da16

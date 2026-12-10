@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_37.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Link_mem_closure_per
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Link.mem_closure_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:08:35.067663+00:00
 -- url     : https://prove2.me/theorems/5437ce2f-9c4c-5766-a22a-61027b4b7e12

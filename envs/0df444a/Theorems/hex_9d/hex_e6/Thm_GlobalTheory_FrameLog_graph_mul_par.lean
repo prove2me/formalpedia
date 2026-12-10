@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_e6.Thm_GlobalTheory_FrameLog_graph_mul_par
 -- name    : GlobalTheory.FrameLog.graph_mul_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:39:23.967208+00:00
 -- url     : https://prove2.me/theorems/9de6a3f5-d3e3-5fe7-a40e-209803a309f7

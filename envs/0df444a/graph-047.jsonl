@@ -85602,9 +85602,9 @@
 {"parent": "TargetSupplyChain_Model", "child": "TargetSupplyChain_CVaRSatisficing", "via": ["statement"]}
 {"parent": "TargetedClosure.Stability.Vinv_eq", "child": "TargetedClosure_Stability_Model", "via": ["solution", "statement"]}
 {"parent": "TargetedClosure.Stability.lemma_2_1", "child": "TargetedClosure_Stability_Model", "via": ["solution", "statement"]}
-{"parent": "TargetedClosure.Stability.loewner_form", "child": "TargetedClosure_Stability_Model", "via": ["statement"]}
-{"parent": "TargetedClosure.Stability.matrix_seven", "child": "TargetedClosure_Stability_Model", "via": ["statement"]}
-{"parent": "TargetedClosure.Stability.reduced_threshold", "child": "TargetedClosure_Stability_Model", "via": ["statement"]}
+{"parent": "TargetedClosure.Stability.loewner_form", "child": "TargetedClosure_Stability_Model", "via": ["solution", "statement"]}
+{"parent": "TargetedClosure.Stability.matrix_seven", "child": "TargetedClosure_Stability_Model", "via": ["solution", "statement"]}
+{"parent": "TargetedClosure.Stability.reduced_threshold", "child": "TargetedClosure_Stability_Model", "via": ["solution", "statement"]}
 {"parent": "TargetedClosure.Stability.symmetric_similarity", "child": "TargetedClosure_Stability_Model", "via": ["solution", "statement"]}
 {"parent": "TargetedSamplers.Structured.Interp.call_exec", "child": "LogCostRAM_Interpreter", "via": ["solution", "statement"]}
 {"parent": "TargetedSamplers.Structured.StackMachine.fields_call", "child": "LogCostRAM_StructuredExecution", "via": ["solution", "statement"]}

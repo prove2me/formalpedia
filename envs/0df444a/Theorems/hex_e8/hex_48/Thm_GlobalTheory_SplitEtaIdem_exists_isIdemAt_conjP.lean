@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_48.Thm_GlobalTheory_SplitEtaIdem_exists_isIdemAt_conjP
 -- name    : GlobalTheory.SplitEtaIdem.exists_isIdemAt_conjP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:30:44.752958+00:00
 -- url     : https://prove2.me/theorems/e84883c1-f247-521d-980c-f887807311a7

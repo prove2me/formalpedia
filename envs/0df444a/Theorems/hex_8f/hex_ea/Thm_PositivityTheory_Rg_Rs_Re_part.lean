@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ea.Thm_PositivityTheory_Rg_Rs_Re_part
 -- name    : PositivityTheory.Rg.Rs.Re.part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:44:32.675164+00:00
 -- url     : https://prove2.me/theorems/8fea9f44-3ea2-5a13-85b6-63b81f362c2c

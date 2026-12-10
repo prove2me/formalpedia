@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_fe.Thm_GlobalTheory_T_thetaChar_differentiable_ne_zero_automorphy
 -- name    : GlobalTheory.T.thetaChar_differentiable_ne_zero_automorphy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:44:22.069073+00:00
 -- url     : https://prove2.me/theorems/e0fe2100-c6a9-5f20-8fd0-8db26e4a35d3

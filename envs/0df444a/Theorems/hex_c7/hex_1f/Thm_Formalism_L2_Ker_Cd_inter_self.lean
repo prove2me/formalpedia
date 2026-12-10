@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_1f.Thm_Formalism_L2_Ker_Cd_inter_self
 -- name    : Formalism.L2.Ker.Cd.inter_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:03:38.123686+00:00
 -- url     : https://prove2.me/theorems/c71f3189-97e7-5ab8-a72f-7c230b0e2147

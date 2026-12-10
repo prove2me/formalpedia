@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_7a.Thm_UpperTheory_V_Z_Tf_GOne_crossUp
 -- name    : UpperTheory.V.Z.Tf.GOne.crossUp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:35:43.481358+00:00
 -- url     : https://prove2.me/theorems/6d7af475-26bc-59c4-879c-6a39efb817cc

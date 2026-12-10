@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a7.Thm_PositivityTheory_UnitarySelfGeneration_RA_lieFacZ_eq
 -- name    : PositivityTheory.UnitarySelfGeneration.RA.lieFacZ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:23:13.920175+00:00
 -- url     : https://prove2.me/theorems/1da7d84e-c8d0-51cb-b235-49d8fbcca890

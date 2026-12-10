@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_0b.Thm_OrientedProductFreeDichotomy_cardFinAux_disjoint_add
 -- name    : OrientedProductFreeDichotomy.cardFinAux_disjoint_add
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:44:39.587087+00:00
 -- url     : https://prove2.me/theorems/c70b64dd-3ce7-52da-bc02-982982787f92

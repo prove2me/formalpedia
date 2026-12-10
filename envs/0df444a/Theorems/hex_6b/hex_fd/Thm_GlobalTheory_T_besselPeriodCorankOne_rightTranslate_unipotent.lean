@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_fd.Thm_GlobalTheory_T_besselPeriodCorankOne_rightTranslate_unipotent
 -- name    : GlobalTheory.T.besselPeriodCorankOne_rightTranslate_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:04:04.178873+00:00
 -- url     : https://prove2.me/theorems/6bfd8942-b58b-5d1f-84c2-44dce732bf3f

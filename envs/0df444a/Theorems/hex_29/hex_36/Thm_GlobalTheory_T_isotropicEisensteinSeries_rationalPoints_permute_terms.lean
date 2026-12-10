@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_36.Thm_GlobalTheory_T_isotropicEisensteinSeries_rationalPoints_permute_terms
 -- name    : GlobalTheory.T.isotropicEisensteinSeries_rationalPoints_permute_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:02:40.597227+00:00
 -- url     : https://prove2.me/theorems/2936c1a2-aa77-5f2c-b630-b147deee0a1e

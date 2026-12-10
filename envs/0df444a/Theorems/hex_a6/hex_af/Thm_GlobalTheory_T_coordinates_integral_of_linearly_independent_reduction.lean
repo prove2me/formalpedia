@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_af.Thm_GlobalTheory_T_coordinates_integral_of_linearly_independent_reduction
 -- name    : GlobalTheory.T.coordinates_integral_of_linearly_independent_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:15:23.961007+00:00
 -- url     : https://prove2.me/theorems/a6af8167-96dd-586e-aec6-449da4bfa2be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_29.Thm_GlobalTheory_LeviThetaSum_levi_sum
 -- name    : GlobalTheory.LeviThetaSum.levi_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:33:02.765645+00:00
 -- url     : https://prove2.me/theorems/4229454b-6315-54b3-a1b2-9d6aab965949

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4f.Thm_GlobalTheory_LocM_SharedLaws_nonempty_special
 -- name    : GlobalTheory.LocM.SharedLaws.nonempty_special
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:02:08.071477+00:00
 -- url     : https://prove2.me/theorems/304fb385-0761-5523-b662-0d2d3ca53c6b

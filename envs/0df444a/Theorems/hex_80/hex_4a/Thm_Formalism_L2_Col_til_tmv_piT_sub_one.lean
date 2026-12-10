@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4a.Thm_Formalism_L2_Col_til_tmv_piT_sub_one
 -- name    : Formalism.L2.Col.til_tmv_piT_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:06:44.530357+00:00
 -- url     : https://prove2.me/theorems/804a652b-d457-5afc-9e9b-0b545fe45f93

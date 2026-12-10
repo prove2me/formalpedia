@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_cd.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_s_oneP_958a369c56b3
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_s_oneP_958a369c56b3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:35:14.818488+00:00
 -- url     : https://prove2.me/theorems/42cd087e-6bdd-57c4-84a3-0bf902c74adf

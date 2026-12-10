@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_96.Thm_GlobalTheory_MBLow_vecAt_genFibre
 -- name    : GlobalTheory.MBLow.vecAt_genFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:21:00.082809+00:00
 -- url     : https://prove2.me/theorems/7e961c83-d54a-5f41-8ec7-e55fb71e0d8d

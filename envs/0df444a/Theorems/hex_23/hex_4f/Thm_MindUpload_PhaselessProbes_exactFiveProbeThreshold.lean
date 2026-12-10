@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_4f.Thm_MindUpload_PhaselessProbes_exactFiveProbeThreshold
 -- name    : MindUpload.PhaselessProbes.exactFiveProbeThreshold
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-10T04:38:06.036403+00:00
 -- url     : https://prove2.me/theorems/234f8cd6-34f9-59f5-8af6-70e5e84c693d

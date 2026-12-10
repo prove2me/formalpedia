@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2f.Thm_GlobalTheory_CompanionTheory_ThTw_Pp_comm
 -- name    : GlobalTheory.CompanionTheory.ThTw.Pp_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:09:33.610476+00:00
 -- url     : https://prove2.me/theorems/9b2f97ea-270b-56ca-9287-65c4e2b0f3a5

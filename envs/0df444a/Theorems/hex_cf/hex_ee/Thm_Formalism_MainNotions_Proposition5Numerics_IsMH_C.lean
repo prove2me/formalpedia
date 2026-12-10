@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ee.Thm_Formalism_MainNotions_Proposition5Numerics_IsMH_C
 -- name    : Formalism.MainNotions.Proposition5Numerics.IsMH.C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:42:48.900878+00:00
 -- url     : https://prove2.me/theorems/cfee756c-bdee-5835-abe2-a87195b23221

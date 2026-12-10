@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_cf.Thm_GlobalTheory_HCF_Tail_absDetA_mul
 -- name    : GlobalTheory.HCF.Tail.absDetA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:05:58.962983+00:00
 -- url     : https://prove2.me/theorems/88cf2c5b-2a87-5109-a428-a82defc459d6

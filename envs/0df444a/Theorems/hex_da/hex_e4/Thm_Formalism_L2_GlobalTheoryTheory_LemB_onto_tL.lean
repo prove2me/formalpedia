@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e4.Thm_Formalism_L2_GlobalTheoryTheory_LemB_onto_tL
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.onto_tL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:12:28.773318+00:00
 -- url     : https://prove2.me/theorems/dae4d0c2-199f-5a25-89b4-e13d1327fbbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_3d.Thm_GlobalTheory_MajHarnack_maj_split
 -- name    : GlobalTheory.MajHarnack.maj_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:40:14.238478+00:00
 -- url     : https://prove2.me/theorems/af3da79a-8127-58ba-b5c3-b7ccd86de21f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b2.Thm_GlobalTheory_MBLow_GtTanClass_gs_spMap
 -- name    : GlobalTheory.MBLow.GtTanClass.gs_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:05:52.041155+00:00
 -- url     : https://prove2.me/theorems/c4b214c6-f370-5036-807b-cbfb8d190f3b

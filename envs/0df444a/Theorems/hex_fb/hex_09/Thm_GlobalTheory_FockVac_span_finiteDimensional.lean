@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_09.Thm_GlobalTheory_FockVac_span_finiteDimensional
 -- name    : GlobalTheory.FockVac.span_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:04:29.910178+00:00
 -- url     : https://prove2.me/theorems/fb09b183-7b4b-5178-9697-61c2b2dba9c4

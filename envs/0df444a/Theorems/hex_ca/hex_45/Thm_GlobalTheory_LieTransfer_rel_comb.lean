@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_45.Thm_GlobalTheory_LieTransfer_rel_comb
 -- name    : GlobalTheory.LieTransfer.rel_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:03:24.891673+00:00
 -- url     : https://prove2.me/theorems/ca45aa37-5bd9-59ee-82dd-71b34ca84d57

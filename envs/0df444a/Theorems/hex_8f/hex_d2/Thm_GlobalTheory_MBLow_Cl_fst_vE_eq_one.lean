@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d2.Thm_GlobalTheory_MBLow_Cl_fst_vE_eq_one
 -- name    : GlobalTheory.MBLow.Cl.fst_vE_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:19:51.006523+00:00
 -- url     : https://prove2.me/theorems/8fd24c52-ba15-5e59-8fac-97be7d156c83

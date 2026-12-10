@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_01.Thm_Formalism_L2_Ker_Cd_Base_omega_mem
 -- name    : Formalism.L2.Ker.Cd.Base.omega_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:02:49.656097+00:00
 -- url     : https://prove2.me/theorems/56018893-ad10-5011-80a3-57e535f4aebc

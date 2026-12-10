@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ab.Thm_GlobalTheory_CompanionTheory_PairMult_CenScal_qdet_map
 -- name    : GlobalTheory.CompanionTheory.PairMult.CenScal.qdet_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:47:24.710245+00:00
 -- url     : https://prove2.me/theorems/45ab681e-d4c7-5ede-9a76-be1b3e57c4bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_95.Thm_GlobalTheory_CompanionTheory_Jp_jPos_of_idemEx
 -- name    : GlobalTheory.CompanionTheory.Jp.jPos_of_idemEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:32:06.323722+00:00
 -- url     : https://prove2.me/theorems/c4954620-015c-50a9-b051-f0741e8c4eaf

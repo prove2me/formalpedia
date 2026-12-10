@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_99.Thm_Formalism_L2_Col_twOmPhi_eq
 -- name    : Formalism.L2.Col.twOmPhi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:42:37.076378+00:00
 -- url     : https://prove2.me/theorems/2e998d04-6ccc-54e3-b3da-f7be6dc20f74

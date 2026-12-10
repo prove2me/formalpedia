@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_b5.Thm_GlobalTheory_CompanionTheory_SigL_ip_smul
 -- name    : GlobalTheory.CompanionTheory.SigL.ip_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:14:08.220376+00:00
 -- url     : https://prove2.me/theorems/98b5a747-5f2d-5548-8f91-e26cfe80b8cd

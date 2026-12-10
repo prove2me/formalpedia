@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_54.Thm_GlobalTheory_FinPl_BoxDatum_exists_nsmul_rat_mul
 -- name    : GlobalTheory.FinPl.BoxDatum.exists_nsmul_rat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:17:04.664546+00:00
 -- url     : https://prove2.me/theorems/63548ac8-9ee7-5028-8204-d196de7ae9b4

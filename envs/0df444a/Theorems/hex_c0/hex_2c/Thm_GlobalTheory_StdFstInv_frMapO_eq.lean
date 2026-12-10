@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_2c.Thm_GlobalTheory_StdFstInv_frMapO_eq
 -- name    : GlobalTheory.StdFstInv.frMapO_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:31:41.705484+00:00
 -- url     : https://prove2.me/theorems/c02c110e-7292-5c4d-bec7-1c97e5451ff5

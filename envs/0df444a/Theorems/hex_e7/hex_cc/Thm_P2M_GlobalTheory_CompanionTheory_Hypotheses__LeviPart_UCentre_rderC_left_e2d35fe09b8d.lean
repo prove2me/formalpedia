@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_cc.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_rderC_left_e2d35fe09b8d
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_rderC_left_e2d35fe09b8d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:40:04.625762+00:00
 -- url     : https://prove2.me/theorems/e7cc13fa-b47a-5ae3-a683-0114eaffd49c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f3.Thm_GlobalTheory_PolExistsRing_mem_of_annihilates_dual
 -- name    : GlobalTheory.PolExistsRing.mem_of_annihilates_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:48:29.358873+00:00
 -- url     : https://prove2.me/theorems/c0f3e6b2-636f-51b1-85bc-7912fdfb4301

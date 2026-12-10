@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ad.Thm_GlobalTheory_GoodMetric_PolyRep_conn_ev
 -- name    : GlobalTheory.GoodMetric.PolyRep.conn_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:33:36.568688+00:00
 -- url     : https://prove2.me/theorems/dbad0a05-1b39-563a-9ade-1cec3ef7893a

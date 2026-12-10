@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_19.Thm_GlobalTheory_GramAt_extPt_injective
 -- name    : GlobalTheory.GramAt.extPt_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:11:12.504662+00:00
 -- url     : https://prove2.me/theorems/3c19fc8e-0bee-5643-a66e-c35d16d6c279

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_25.Thm_GlobalTheory_T_bottom_triangle_finite_double_cosets
 -- name    : GlobalTheory.T.bottom_triangle_finite_double_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:35:15.289486+00:00
 -- url     : https://prove2.me/theorems/d4256467-31de-597b-9cd5-6f3992dd82be

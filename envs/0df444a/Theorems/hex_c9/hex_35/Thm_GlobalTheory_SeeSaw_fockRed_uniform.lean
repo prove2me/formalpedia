@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_35.Thm_GlobalTheory_SeeSaw_fockRed_uniform
 -- name    : GlobalTheory.SeeSaw.fockRed_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:47:35.979931+00:00
 -- url     : https://prove2.me/theorems/c935bba9-aec6-5239-bc14-fd8f426cb2d2

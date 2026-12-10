@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b9.Thm_GlobalTheory_NormDictClassSum_negDef_of_signature
 -- name    : GlobalTheory.NormDictClassSum.negDef_of_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:06:41.830796+00:00
 -- url     : https://prove2.me/theorems/0ab95357-3b68-5b67-aa8d-e5e97221d939

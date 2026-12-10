@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_79.Thm_Formalism_MainNotions_Proposition5Numerics_posU_mem
 -- name    : Formalism.MainNotions.Proposition5Numerics.posU_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:13:22.03654+00:00
 -- url     : https://prove2.me/theorems/1e79d038-c112-5180-9f11-5ece287a5b8f

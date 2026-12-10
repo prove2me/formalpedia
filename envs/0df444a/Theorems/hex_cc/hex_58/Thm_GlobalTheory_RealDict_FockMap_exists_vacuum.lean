@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_58.Thm_GlobalTheory_RealDict_FockMap_exists_vacuum
 -- name    : GlobalTheory.RealDict.FockMap.exists_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:34:28.967229+00:00
 -- url     : https://prove2.me/theorems/cc583209-74f3-5a25-84da-31c93334354e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_8b.Thm_GlobalTheory_T_exists_scalar_levelCover_analyticFibre
 -- name    : GlobalTheory.T.exists_scalar_levelCover_analyticFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:35:45.232236+00:00
 -- url     : https://prove2.me/theorems/538b4ce7-4f15-5a17-a213-9fab5bc89099

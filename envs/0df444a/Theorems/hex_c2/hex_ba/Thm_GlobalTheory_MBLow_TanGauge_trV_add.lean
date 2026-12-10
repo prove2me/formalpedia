@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ba.Thm_GlobalTheory_MBLow_TanGauge_trV_add
 -- name    : GlobalTheory.MBLow.TanGauge.trV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:03:29.98422+00:00
 -- url     : https://prove2.me/theorems/c2ba60c5-d979-5702-a683-685176d1a946

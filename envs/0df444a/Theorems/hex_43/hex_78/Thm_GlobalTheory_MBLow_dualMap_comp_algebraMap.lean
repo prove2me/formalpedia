@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_78.Thm_GlobalTheory_MBLow_dualMap_comp_algebraMap
 -- name    : GlobalTheory.MBLow.dualMap_comp_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:27:35.61209+00:00
 -- url     : https://prove2.me/theorems/437835bf-963f-558a-998c-46e2951e59ca

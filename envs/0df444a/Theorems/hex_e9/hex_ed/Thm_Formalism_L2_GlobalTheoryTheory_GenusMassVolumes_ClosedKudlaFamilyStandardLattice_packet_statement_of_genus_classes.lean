@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ed.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_ClosedKudlaFamilyStandardLattice_packet_statement_of_genus_classes
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.ClosedKudlaFamilyStandardLattice.packet_statement_of_genus_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:52:17.068275+00:00
 -- url     : https://prove2.me/theorems/e9eda0f7-e039-5470-807b-0f44cf7a01c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ec.Thm_GlobalTheory_T_exists_thetaLift_realCentre_average_eigenvector
 -- name    : GlobalTheory.T.exists_thetaLift_realCentre_average_eigenvector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:45:34.201511+00:00
 -- url     : https://prove2.me/theorems/3aeca1b6-0b9e-5be1-b660-4af8e49397f0

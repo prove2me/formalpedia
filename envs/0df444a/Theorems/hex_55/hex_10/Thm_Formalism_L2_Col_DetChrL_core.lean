@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_10.Thm_Formalism_L2_Col_DetChrL_core
 -- name    : Formalism.L2.Col.DetChrL.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:00:53.579929+00:00
 -- url     : https://prove2.me/theorems/5510bfee-e838-53e0-b019-a1197fb7734d

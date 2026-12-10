@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_31.Thm_GlobalTheory_T_frame_gram_det_eq_uniformization_hermForm
 -- name    : GlobalTheory.T.frame_gram_det_eq_uniformization_hermForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:39:54.354791+00:00
 -- url     : https://prove2.me/theorems/72316d9b-6dc7-557d-9215-3fa2f31fbab4

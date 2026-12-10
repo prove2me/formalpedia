@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e9.Thm_GlobalTheory_MBLow_Cl_Qk_perV_eq_zero
 -- name    : GlobalTheory.MBLow.Cl.Qk.perV_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:04:21.831429+00:00
 -- url     : https://prove2.me/theorems/b9e9fc99-3c49-5a8f-a6ad-fb939d147abc

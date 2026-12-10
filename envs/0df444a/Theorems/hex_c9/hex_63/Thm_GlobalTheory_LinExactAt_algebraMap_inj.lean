@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_63.Thm_GlobalTheory_LinExactAt_algebraMap_inj
 -- name    : GlobalTheory.LinExactAt.algebraMap_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:05:22.932629+00:00
 -- url     : https://prove2.me/theorems/c963a248-387e-57ed-ac61-4e70fe4c5f02

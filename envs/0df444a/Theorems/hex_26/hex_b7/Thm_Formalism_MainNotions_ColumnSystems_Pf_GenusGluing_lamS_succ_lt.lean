@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b7.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_lamS_succ_lt
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.lamS_succ_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:42:34.429876+00:00
 -- url     : https://prove2.me/theorems/26b7b2ce-02e0-5bd8-9af8-54af3c9a57e3

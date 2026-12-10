@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e6.Thm_GlobalTheory_ConstDefCub_isPullCubical_constPt
 -- name    : GlobalTheory.ConstDefCub.isPullCubical_constPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:06:30.670676+00:00
 -- url     : https://prove2.me/theorems/56e6b8ae-bfad-5a8a-94c1-dc691a55bd51

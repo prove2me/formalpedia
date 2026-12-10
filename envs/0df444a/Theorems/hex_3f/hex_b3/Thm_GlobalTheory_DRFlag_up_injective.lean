@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b3.Thm_GlobalTheory_DRFlag_up_injective
 -- name    : GlobalTheory.DRFlag.up_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:07:19.939667+00:00
 -- url     : https://prove2.me/theorems/3fb3ed85-4799-58cc-9589-5676f75283e4

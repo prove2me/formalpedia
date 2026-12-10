@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a0.Thm_GlobalTheory_CompHS_evalPt_spMap_fromSpec
 -- name    : GlobalTheory.CompHS.evalPt_spMap_fromSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:06:54.94869+00:00
 -- url     : https://prove2.me/theorems/52a07b9f-5b4f-50de-b3c6-baa869aa6f81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_dc.Thm_GlobalTheory_IdemIsotropic_hform_zero
 -- name    : GlobalTheory.IdemIsotropic.hform_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:00:14.016817+00:00
 -- url     : https://prove2.me/theorems/2bdc99a6-f460-5e0b-8b06-adf7e07cd895

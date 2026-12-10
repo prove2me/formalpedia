@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0d.Thm_Formalism_MainNotions_TestSideWords_symG_add
 -- name    : Formalism.MainNotions.TestSideWords.symG_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:06:18.753669+00:00
 -- url     : https://prove2.me/theorems/e40deef8-41ac-5413-a2bc-5cd5ef958fa9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_35.Thm_UpperTheory_Lit_Rallis_RallisIPProof_volQuot_pos
 -- name    : UpperTheory.Lit.Rallis.RallisIPProof.volQuot_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:09:23.213252+00:00
 -- url     : https://prove2.me/theorems/4835b31d-29a6-5f62-9883-acdd24c83c7d

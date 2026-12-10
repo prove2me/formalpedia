@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_88.Thm_Formalism_L2_Ker_Cd_area_eq
 -- name    : Formalism.L2.Ker.Cd.area_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:06:36.301543+00:00
 -- url     : https://prove2.me/theorems/3e88ebd5-bcaf-526f-8849-5db76e9d7ce2

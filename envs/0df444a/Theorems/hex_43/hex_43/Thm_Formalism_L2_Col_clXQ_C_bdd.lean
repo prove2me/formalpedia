@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_43.Thm_Formalism_L2_Col_clXQ_C_bdd
 -- name    : Formalism.L2.Col.clXQ_C_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:42:06.032649+00:00
 -- url     : https://prove2.me/theorems/4343a8e1-4615-52e9-b5a4-22abc2ebfc74

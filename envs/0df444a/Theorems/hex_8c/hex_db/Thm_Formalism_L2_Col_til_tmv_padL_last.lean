@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_db.Thm_Formalism_L2_Col_til_tmv_padL_last
 -- name    : Formalism.L2.Col.til_tmv_padL_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:06:27.524137+00:00
 -- url     : https://prove2.me/theorems/8cdb3597-182a-5f9e-ae8e-9c6737761b38

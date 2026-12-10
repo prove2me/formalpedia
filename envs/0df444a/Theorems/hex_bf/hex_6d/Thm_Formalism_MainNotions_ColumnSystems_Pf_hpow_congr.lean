@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6d.Thm_Formalism_MainNotions_ColumnSystems_Pf_hpow_congr
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.hpow_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:41:03.436306+00:00
 -- url     : https://prove2.me/theorems/bf6d352a-e7a1-5cd7-8bef-cbe649559880

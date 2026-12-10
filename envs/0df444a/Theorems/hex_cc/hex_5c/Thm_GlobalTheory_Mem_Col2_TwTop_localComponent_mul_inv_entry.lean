@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_5c.Thm_GlobalTheory_Mem_Col2_TwTop_localComponent_mul_inv_entry
 -- name    : GlobalTheory.Mem.Col2.TwTop.localComponent_mul_inv_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:09:38.878724+00:00
 -- url     : https://prove2.me/theorems/cc5c8ea5-eb89-58e2-8e7a-9d449945150c

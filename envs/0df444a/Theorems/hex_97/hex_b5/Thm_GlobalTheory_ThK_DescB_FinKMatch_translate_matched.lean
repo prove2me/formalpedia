@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b5.Thm_GlobalTheory_ThK_DescB_FinKMatch_translate_matched
 -- name    : GlobalTheory.ThK.DescB.FinKMatch.translate_matched
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:31:26.176363+00:00
 -- url     : https://prove2.me/theorems/97b5e846-e3b6-5949-8d90-62e1a5a3b393

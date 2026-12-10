@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_af.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_self_dual_lattice
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.self_dual_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:14:27.991438+00:00
 -- url     : https://prove2.me/theorems/81af2835-6c01-5bce-a02f-fe13bee6473c

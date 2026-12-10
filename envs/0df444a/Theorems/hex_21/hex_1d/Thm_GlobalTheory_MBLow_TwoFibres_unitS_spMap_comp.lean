@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_1d.Thm_GlobalTheory_MBLow_TwoFibres_unitS_spMap_comp
 -- name    : GlobalTheory.MBLow.TwoFibres.unitS_spMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:24:33.329133+00:00
 -- url     : https://prove2.me/theorems/211d2aae-3819-5860-a593-ce4e09c63d8c

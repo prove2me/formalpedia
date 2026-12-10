@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_33.Thm_Formalism_MainNotions_Proposition5Numerics_twistSub_monomial_off
 -- name    : Formalism.MainNotions.Proposition5Numerics.twistSub_monomial_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:04:27.310692+00:00
 -- url     : https://prove2.me/theorems/2f338733-48fa-51cd-b886-52a46a87e21d

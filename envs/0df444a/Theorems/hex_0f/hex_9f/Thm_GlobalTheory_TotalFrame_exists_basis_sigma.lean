@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_9f.Thm_GlobalTheory_TotalFrame_exists_basis_sigma
 -- name    : GlobalTheory.TotalFrame.exists_basis_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:36:17.83254+00:00
 -- url     : https://prove2.me/theorems/0f9f30a3-5d4e-5750-bd54-1a02f41becbb

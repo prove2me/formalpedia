@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_95.Thm_GlobalTheory_Mem_R3_LiftBrg_SplitLoc_bc_prV_swap_eq_one_iff
 -- name    : GlobalTheory.Mem.R3.LiftBrg.SplitLoc.bc_prV_swap_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:53:44.346561+00:00
 -- url     : https://prove2.me/theorems/f395674f-028b-54d8-b782-234cc806e533

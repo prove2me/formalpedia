@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_05.Thm_GlobalTheory_MBLow_Cl_Ev_ex_smul
 -- name    : GlobalTheory.MBLow.Cl.Ev.ex_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:10:18.067035+00:00
 -- url     : https://prove2.me/theorems/ac05e68b-cff0-5da4-8712-6d9ae6019984

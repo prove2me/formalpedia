@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_44.Thm_Formalism_L2_Ker_Cd_formV_apply
 -- name    : Formalism.L2.Ker.Cd.formV_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:05:18.509183+00:00
 -- url     : https://prove2.me/theorems/1e441409-4dcc-5871-a136-b081837b6e1c

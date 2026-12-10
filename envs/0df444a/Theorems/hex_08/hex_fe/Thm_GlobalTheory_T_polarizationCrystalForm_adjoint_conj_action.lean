@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_fe.Thm_GlobalTheory_T_polarizationCrystalForm_adjoint_conj_action
 -- name    : GlobalTheory.T.polarizationCrystalForm_adjoint_conj_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:45:41.068357+00:00
 -- url     : https://prove2.me/theorems/08feaf94-a75f-56a4-974b-8ad6e70a4eeb

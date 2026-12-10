@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_28.Thm_GlobalTheory_TransportHeisF_memT_of_UG
 -- name    : GlobalTheory.TransportHeisF.memT_of_UG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:23:46.081014+00:00
 -- url     : https://prove2.me/theorems/2928c00f-5041-5372-8805-5f941f697d1d

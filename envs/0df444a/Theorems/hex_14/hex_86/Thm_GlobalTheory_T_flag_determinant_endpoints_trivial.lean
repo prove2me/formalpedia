@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_86.Thm_GlobalTheory_T_flag_determinant_endpoints_trivial
 -- name    : GlobalTheory.T.flag_determinant_endpoints_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:10:08.88521+00:00
 -- url     : https://prove2.me/theorems/148686f0-73f9-505a-8732-307b23edfd18

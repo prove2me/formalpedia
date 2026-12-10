@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f8.Thm_GlobalTheory_T_downMove_localDualLattice_eq_levelPrime
 -- name    : GlobalTheory.T.downMove_localDualLattice_eq_levelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:13:22.015705+00:00
 -- url     : https://prove2.me/theorems/77f88899-f1d8-5217-bb4d-bfb1b0c62f9e

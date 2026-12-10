@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_29.Thm_GlobalTheory_ShFam_Descent_Chart_exists_coeff
 -- name    : GlobalTheory.ShFam.Descent.Chart.exists_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:54:25.40132+00:00
 -- url     : https://prove2.me/theorems/742908e1-c5f9-569b-97bc-303c33ab6edc

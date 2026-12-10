@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ab.Thm_GlobalTheory_CompanionTheory_PairMult_CenScal_xs_same
 -- name    : GlobalTheory.CompanionTheory.PairMult.CenScal.xs_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:49:22.031836+00:00
 -- url     : https://prove2.me/theorems/2aaba8cb-628b-5721-959b-94dcb8cf588a

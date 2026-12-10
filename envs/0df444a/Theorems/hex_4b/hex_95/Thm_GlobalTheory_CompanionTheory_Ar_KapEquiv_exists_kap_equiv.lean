@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_95.Thm_GlobalTheory_CompanionTheory_Ar_KapEquiv_exists_kap_equiv
 -- name    : GlobalTheory.CompanionTheory.Ar.KapEquiv.exists_kap_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:47:09.424894+00:00
 -- url     : https://prove2.me/theorems/4b957033-580c-54df-bbe9-3bc7c2f5d1d8

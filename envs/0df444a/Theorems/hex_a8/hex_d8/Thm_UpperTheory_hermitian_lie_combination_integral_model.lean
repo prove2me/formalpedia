@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d8.Thm_UpperTheory_hermitian_lie_combination_integral_model
 -- name    : UpperTheory.hermitian_lie_combination_integral_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:36:19.139921+00:00
 -- url     : https://prove2.me/theorems/a8d82b68-df8e-55b5-9b4e-da85f1512246

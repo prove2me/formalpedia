@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b5.Thm_Formalism_L2_Col_updn_move
 -- name    : Formalism.L2.Col.updn_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:44:48.452585+00:00
 -- url     : https://prove2.me/theorems/bab59336-d2cd-565d-a584-c1de0d39d874

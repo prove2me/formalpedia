@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_38.Thm_GlobalTheory_AdTh_VecNe_thetaVector_ne_zero_of_core_five
 -- name    : GlobalTheory.AdTh.VecNe.thetaVector_ne_zero_of_core_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:08:46.296279+00:00
 -- url     : https://prove2.me/theorems/eb38274d-0d41-54da-a217-f1505bd8e3ca

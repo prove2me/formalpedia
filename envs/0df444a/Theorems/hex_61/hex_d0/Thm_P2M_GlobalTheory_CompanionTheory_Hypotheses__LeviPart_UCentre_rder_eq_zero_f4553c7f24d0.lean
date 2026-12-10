@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d0.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_rder_eq_zero_f4553c7f24d0
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_rder_eq_zero_f4553c7f24d0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:33:48.059139+00:00
 -- url     : https://prove2.me/theorems/61d0950b-c374-5419-8083-7236cedaed02

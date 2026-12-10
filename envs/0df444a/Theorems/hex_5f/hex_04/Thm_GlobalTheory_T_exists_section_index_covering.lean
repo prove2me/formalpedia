@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_04.Thm_GlobalTheory_T_exists_section_index_covering
 -- name    : GlobalTheory.T.exists_section_index_covering
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:09:38.363271+00:00
 -- url     : https://prove2.me/theorems/5f04dfb7-a50d-51de-ad12-a6979d186d38

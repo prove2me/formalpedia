@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_30.Thm_GlobalTheory_FinPl_LiftRam_toAut_FFStar
 -- name    : GlobalTheory.FinPl.LiftRam.toAut_FFStar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:08:31.906132+00:00
 -- url     : https://prove2.me/theorems/1c30076c-a612-5ff3-b721-964d97282280

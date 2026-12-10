@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_19.Thm_GlobalTheory_T_parameters_ok_of_laws
 -- name    : GlobalTheory.T.parameters_ok_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:05:30.617138+00:00
 -- url     : https://prove2.me/theorems/4a1960a1-abb7-5ae1-9fa2-53832008da62

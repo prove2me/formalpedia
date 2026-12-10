@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_b9.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_kfin_of_space_ac0770c091e2
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_kfin_of_space_ac0770c091e2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:36:01.26113+00:00
 -- url     : https://prove2.me/theorems/12b9ce8d-2a2e-53c9-baf9-607620225463

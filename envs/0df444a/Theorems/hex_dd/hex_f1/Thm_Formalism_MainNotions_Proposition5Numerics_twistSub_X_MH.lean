@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f1.Thm_Formalism_MainNotions_Proposition5Numerics_twistSub_X_MH
 -- name    : Formalism.MainNotions.Proposition5Numerics.twistSub_X_MH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:01:08.270045+00:00
 -- url     : https://prove2.me/theorems/ddf1cfd0-e25d-5047-81b3-6176be1ad5c8

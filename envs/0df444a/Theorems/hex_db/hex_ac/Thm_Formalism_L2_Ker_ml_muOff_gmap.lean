@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ac.Thm_Formalism_L2_Ker_ml_muOff_gmap
 -- name    : Formalism.L2.Ker.ml_muOff_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:01:28.252989+00:00
 -- url     : https://prove2.me/theorems/dbac0a73-8e4a-5ef5-af18-b75123035114

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_af.Thm_GlobalTheory_Core_Rk_SchLaws_sch_laws
 -- name    : GlobalTheory.Core.Rk.SchLaws.sch_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:09:09.91496+00:00
 -- url     : https://prove2.me/theorems/a0afe0d3-6a25-55a8-8d66-3a2b42d14a24

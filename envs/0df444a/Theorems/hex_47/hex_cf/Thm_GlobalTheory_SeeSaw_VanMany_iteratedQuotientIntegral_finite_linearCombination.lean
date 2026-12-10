@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_cf.Thm_GlobalTheory_SeeSaw_VanMany_iteratedQuotientIntegral_finite_linearCombination
 -- name    : GlobalTheory.SeeSaw.VanMany.iteratedQuotientIntegral_finite_linearCombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:46:34.464842+00:00
 -- url     : https://prove2.me/theorems/47cf6c56-6ce6-5812-b7ab-9c87a8824646

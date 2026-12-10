@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_23.Thm_GlobalTheory_FinPl_VLast_Transport_rzInv_continuous
 -- name    : GlobalTheory.FinPl.VLast.Transport.rzInv_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:01:07.223041+00:00
 -- url     : https://prove2.me/theorems/4b239033-efc5-59af-a297-f089b5ab77ea

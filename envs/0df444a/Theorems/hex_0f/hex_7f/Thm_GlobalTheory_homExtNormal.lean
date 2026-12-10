@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_7f.Thm_GlobalTheory_homExtNormal
 -- name    : GlobalTheory.homExtNormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:49:09.667138+00:00
 -- url     : https://prove2.me/theorems/0f7f84df-846f-5c34-bffa-9115b0558c3b

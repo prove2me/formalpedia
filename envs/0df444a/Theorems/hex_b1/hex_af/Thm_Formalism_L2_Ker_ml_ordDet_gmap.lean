@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_af.Thm_Formalism_L2_Ker_ml_ordDet_gmap
 -- name    : Formalism.L2.Ker.ml_ordDet_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:59:46.533037+00:00
 -- url     : https://prove2.me/theorems/b1afa308-157e-5f4a-9611-1ab6a313544d

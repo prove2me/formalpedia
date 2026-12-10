@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ca.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_hform_mulVec
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.hform_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:07:32.066456+00:00
 -- url     : https://prove2.me/theorems/9aca9678-9c9b-56f8-9e85-7fae69c1e645

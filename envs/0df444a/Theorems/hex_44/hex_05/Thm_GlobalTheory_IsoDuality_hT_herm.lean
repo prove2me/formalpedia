@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_05.Thm_GlobalTheory_IsoDuality_hT_herm
 -- name    : GlobalTheory.IsoDuality.hT_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:08:53.681023+00:00
 -- url     : https://prove2.me/theorems/44050ccc-34a8-5549-9979-70c167c6e700

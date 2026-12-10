@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_95.Thm_GlobalTheory_LocM_isFlagCl_empty
 -- name    : GlobalTheory.LocM.isFlagCl_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:07:58.956129+00:00
 -- url     : https://prove2.me/theorems/a395c5d6-f5e3-56f2-8153-feba70a22a17

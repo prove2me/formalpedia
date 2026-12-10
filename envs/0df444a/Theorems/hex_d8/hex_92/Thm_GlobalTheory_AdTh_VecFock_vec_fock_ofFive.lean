@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_92.Thm_GlobalTheory_AdTh_VecFock_vec_fock_ofFive
 -- name    : GlobalTheory.AdTh.VecFock.vec_fock_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:08:57.398574+00:00
 -- url     : https://prove2.me/theorems/d892ff0d-c952-57b1-b51d-ffb1ec261e6c

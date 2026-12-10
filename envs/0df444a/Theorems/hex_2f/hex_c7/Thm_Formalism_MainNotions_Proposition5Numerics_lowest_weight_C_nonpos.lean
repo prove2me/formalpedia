@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c7.Thm_Formalism_MainNotions_Proposition5Numerics_lowest_weight_C_nonpos
 -- name    : Formalism.MainNotions.Proposition5Numerics.lowest_weight_C_nonpos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:33:56.297677+00:00
 -- url     : https://prove2.me/theorems/2fc7c4cc-0232-5089-bb4e-14c1f558a1bc

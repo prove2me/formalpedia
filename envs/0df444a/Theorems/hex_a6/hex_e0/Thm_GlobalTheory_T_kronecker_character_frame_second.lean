@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e0.Thm_GlobalTheory_T_kronecker_character_frame_second
 -- name    : GlobalTheory.T.kronecker_character_frame_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:20:35.086039+00:00
 -- url     : https://prove2.me/theorems/a6e0c541-a799-5879-8d35-e6f00b0dfb78

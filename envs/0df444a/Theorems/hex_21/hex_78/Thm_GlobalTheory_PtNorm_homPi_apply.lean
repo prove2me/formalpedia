@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_78.Thm_GlobalTheory_PtNorm_homPi_apply
 -- name    : GlobalTheory.PtNorm.homPi_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:04:35.607302+00:00
 -- url     : https://prove2.me/theorems/2178a65b-1a07-5c28-937f-60ac257d7a2d

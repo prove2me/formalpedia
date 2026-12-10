@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_fe.Thm_GlobalTheory_HCF_Tail_span_cont
 -- name    : GlobalTheory.HCF.Tail.span_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:04:35.666094+00:00
 -- url     : https://prove2.me/theorems/befe7fdb-21ea-5ab8-b892-fcea9eb34883

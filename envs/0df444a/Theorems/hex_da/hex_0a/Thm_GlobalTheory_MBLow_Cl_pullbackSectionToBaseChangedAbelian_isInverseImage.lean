@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_0a.Thm_GlobalTheory_MBLow_Cl_pullbackSectionToBaseChangedAbelian_isInverseImage
 -- name    : GlobalTheory.MBLow.Cl.pullbackSectionToBaseChangedAbelian_isInverseImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:10:21.982417+00:00
 -- url     : https://prove2.me/theorems/da0a869f-d41e-5777-a79d-3823afd769b1

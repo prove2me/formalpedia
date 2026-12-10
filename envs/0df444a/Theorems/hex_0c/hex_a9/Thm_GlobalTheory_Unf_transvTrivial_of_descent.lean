@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a9.Thm_GlobalTheory_Unf_transvTrivial_of_descent
 -- name    : GlobalTheory.Unf.transvTrivial_of_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:26:52.581748+00:00
 -- url     : https://prove2.me/theorems/0ca9bad0-2cef-5eb4-b603-098f37787ba0

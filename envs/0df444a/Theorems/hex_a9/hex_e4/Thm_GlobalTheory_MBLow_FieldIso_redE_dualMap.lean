@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e4.Thm_GlobalTheory_MBLow_FieldIso_redE_dualMap
 -- name    : GlobalTheory.MBLow.FieldIso.redE_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:14:45.042895+00:00
 -- url     : https://prove2.me/theorems/a9e4ba75-5707-58bf-9202-2fd3a84ec467

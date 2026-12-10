@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_fd.Thm_GlobalTheory_TopIntegral_continuous_integrand
 -- name    : GlobalTheory.TopIntegral.continuous_integrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:45:36.229938+00:00
 -- url     : https://prove2.me/theorems/6afd0917-539c-5f0d-ba5c-154f52fa28c8

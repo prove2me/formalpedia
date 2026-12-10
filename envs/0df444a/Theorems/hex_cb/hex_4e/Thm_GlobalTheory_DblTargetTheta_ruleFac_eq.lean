@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4e.Thm_GlobalTheory_DblTargetTheta_ruleFac_eq
 -- name    : GlobalTheory.DblTargetTheta.ruleFac_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:16:18.284055+00:00
 -- url     : https://prove2.me/theorems/cb4e4674-745b-5e11-9bc0-a17c6e2d8f74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ad.Thm_GlobalTheory_RepBound_mdel_lie
 -- name    : GlobalTheory.RepBound.mdel_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:29:45.057117+00:00
 -- url     : https://prove2.me/theorems/fcad15cc-369c-59c9-8cc5-d2b0a6f3d50e

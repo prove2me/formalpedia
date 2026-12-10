@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a0.Thm_GlobalTheory_Mem_Col2_HAt_FvOff_fv_eq_of_adC
 -- name    : GlobalTheory.Mem.Col2.HAt.FvOff.fv_eq_of_adC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:10:41.836247+00:00
 -- url     : https://prove2.me/theorems/52a04cf6-cfbc-58fb-a49f-4b723ba19e4e

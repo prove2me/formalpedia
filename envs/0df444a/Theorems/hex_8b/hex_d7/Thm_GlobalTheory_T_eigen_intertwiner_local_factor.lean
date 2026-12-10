@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d7.Thm_GlobalTheory_T_eigen_intertwiner_local_factor
 -- name    : GlobalTheory.T.eigen_intertwiner_local_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:36:01.127543+00:00
 -- url     : https://prove2.me/theorems/8bd7d492-301f-50e0-a57b-0c81707b89b1

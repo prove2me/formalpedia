@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_cd.Thm_BeyondKappaQLS_lemma_5
 -- name    : BeyondKappaQLS.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:54.434424+00:00
 -- url     : https://prove2.me/theorems/23cdff24-3970-58e5-95f0-bdd17e2024f5

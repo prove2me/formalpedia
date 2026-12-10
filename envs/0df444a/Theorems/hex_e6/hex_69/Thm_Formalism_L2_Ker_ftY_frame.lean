@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_69.Thm_Formalism_L2_Ker_ftY_frame
 -- name    : Formalism.L2.Ker.ftY_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:01:00.889548+00:00
 -- url     : https://prove2.me/theorems/e66962a5-12f6-55a7-bf93-d8fe3bb5e72c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_48.Thm_GlobalTheory_LocM_Unim_hInt_std
 -- name    : GlobalTheory.LocM.Unim.hInt_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:05:58.369153+00:00
 -- url     : https://prove2.me/theorems/d248852d-e778-596f-8586-1008500e2bd8

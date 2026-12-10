@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e8.Thm_GlobalTheory_JetIntegral_prod_pullback
 -- name    : GlobalTheory.JetIntegral.prod_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:10:33.378824+00:00
 -- url     : https://prove2.me/theorems/e7e8294f-fb53-55f2-85ad-5390169a0949

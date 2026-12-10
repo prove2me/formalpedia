@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_1a.Thm_GlobalTheory_RealGeoConst_eqAt_base
 -- name    : GlobalTheory.RealGeoConst.eqAt_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:46:46.872465+00:00
 -- url     : https://prove2.me/theorems/b71a3a75-9916-5dba-8289-707db688affc

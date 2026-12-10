@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_06.Thm_GlobalTheory_RowClaim_kerA_col_aut_cont
 -- name    : GlobalTheory.RowClaim.kerA_col_aut_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:30:29.306176+00:00
 -- url     : https://prove2.me/theorems/ea06485a-abd2-5c03-87b3-a8cd34e33b23

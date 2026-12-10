@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_45.Thm_GlobalTheory_AbDual_IsCorrForm_pull
 -- name    : GlobalTheory.AbDual.IsCorrForm.pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:50:01.360949+00:00
 -- url     : https://prove2.me/theorems/10457e3e-b093-53c2-8a89-540a4b0d67ae

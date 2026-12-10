@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_64.Thm_GlobalTheory_DualMult_vE_eq_val
 -- name    : GlobalTheory.DualMult.vE_eq_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:15:54.944657+00:00
 -- url     : https://prove2.me/theorems/d464e5b0-a2f8-5727-97a0-2f75830cd00e

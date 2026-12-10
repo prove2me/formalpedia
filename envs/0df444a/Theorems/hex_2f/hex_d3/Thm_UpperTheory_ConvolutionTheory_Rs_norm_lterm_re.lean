@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d3.Thm_UpperTheory_ConvolutionTheory_Rs_norm_lterm_re
 -- name    : UpperTheory.ConvolutionTheory.Rs.norm_lterm_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:35:36.393594+00:00
 -- url     : https://prove2.me/theorems/2fd34648-7281-5477-a656-a6e885e89304

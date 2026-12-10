@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a3.Thm_GlobalTheory_T_exists_isotropic_dual_lattice_vector
 -- name    : GlobalTheory.T.exists_isotropic_dual_lattice_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:09:59.597397+00:00
 -- url     : https://prove2.me/theorems/35a3ffc4-df5a-5816-9765-fb665367cdd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_88.Thm_Formalism_MainNotions_ColumnSystems_Pf_hTop_nd
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.hTop_nd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:41:40.485501+00:00
 -- url     : https://prove2.me/theorems/ad880b2f-3a9a-5bf2-80a6-27743e48688b

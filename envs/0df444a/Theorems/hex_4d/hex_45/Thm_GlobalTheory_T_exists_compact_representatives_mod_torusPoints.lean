@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_45.Thm_GlobalTheory_T_exists_compact_representatives_mod_torusPoints
 -- name    : GlobalTheory.T.exists_compact_representatives_mod_torusPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:20:57.618082+00:00
 -- url     : https://prove2.me/theorems/4d457cba-a99b-5b9d-8db1-b7caf0cd8992

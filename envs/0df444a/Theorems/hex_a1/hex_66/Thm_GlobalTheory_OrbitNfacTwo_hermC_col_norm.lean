@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_66.Thm_GlobalTheory_OrbitNfacTwo_hermC_col_norm
 -- name    : GlobalTheory.OrbitNfacTwo.hermC_col_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:31:53.387484+00:00
 -- url     : https://prove2.me/theorems/a16650a3-d031-58bc-98ef-69c32264b24f

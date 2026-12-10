@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e7.Thm_GlobalTheory_GradedPieces_basis_iff
 -- name    : GlobalTheory.GradedPieces.basis_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:44:23.107496+00:00
 -- url     : https://prove2.me/theorems/efe7f07d-ec6d-5f27-a645-38ba2f31c1d5

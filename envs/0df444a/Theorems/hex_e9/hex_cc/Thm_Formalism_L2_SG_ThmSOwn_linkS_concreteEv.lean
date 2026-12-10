@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_cc.Thm_Formalism_L2_SG_ThmSOwn_linkS_concreteEv
 -- name    : Formalism.L2.SG.ThmSOwn.linkS_concreteEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:09:51.158101+00:00
 -- url     : https://prove2.me/theorems/e9cce07d-3acb-5465-a6cd-d1dede4a0f67

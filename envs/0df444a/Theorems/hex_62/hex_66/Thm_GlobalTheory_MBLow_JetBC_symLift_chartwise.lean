@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_66.Thm_GlobalTheory_MBLow_JetBC_symLift_chartwise
 -- name    : GlobalTheory.MBLow.JetBC.symLift_chartwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:21:04.520533+00:00
 -- url     : https://prove2.me/theorems/6266c153-aa60-5981-9d9f-c689438a0ab5

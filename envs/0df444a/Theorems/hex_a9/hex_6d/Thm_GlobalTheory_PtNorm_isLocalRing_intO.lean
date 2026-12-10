@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6d.Thm_GlobalTheory_PtNorm_isLocalRing_intO
 -- name    : GlobalTheory.PtNorm.isLocalRing_intO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:02:50.351325+00:00
 -- url     : https://prove2.me/theorems/a96d1f7b-57ff-540a-9be5-878b17f377e1

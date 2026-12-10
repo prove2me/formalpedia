@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_be.Thm_P2M_GlobalTheory_AltJet_th__thI_02_7d4a4769258c
 -- name    : P2M_GlobalTheory_AltJet_th__thI_02_7d4a4769258c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:35:46.063207+00:00
 -- url     : https://prove2.me/theorems/7abe6943-2896-53e6-9682-8459581971dc

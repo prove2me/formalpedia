@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_31.Thm_GlobalTheory_T_unipotent_radical_haar_integral_constant
 -- name    : GlobalTheory.T.unipotent_radical_haar_integral_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:27:07.32082+00:00
 -- url     : https://prove2.me/theorems/9f318e55-b7a6-5bc2-b327-1bc60772f1aa

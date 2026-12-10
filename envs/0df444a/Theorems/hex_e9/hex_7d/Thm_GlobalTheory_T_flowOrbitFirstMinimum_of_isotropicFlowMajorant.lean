@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_7d.Thm_GlobalTheory_T_flowOrbitFirstMinimum_of_isotropicFlowMajorant
 -- name    : GlobalTheory.T.flowOrbitFirstMinimum_of_isotropicFlowMajorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:41:43.06704+00:00
 -- url     : https://prove2.me/theorems/e97da06d-28e7-5af5-930e-cb82ea035ad1

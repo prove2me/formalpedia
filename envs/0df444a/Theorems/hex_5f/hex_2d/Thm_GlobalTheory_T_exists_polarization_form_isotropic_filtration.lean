@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2d.Thm_GlobalTheory_T_exists_polarization_form_isotropic_filtration
 -- name    : GlobalTheory.T.exists_polarization_form_isotropic_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:39:40.998812+00:00
 -- url     : https://prove2.me/theorems/5f2d517e-d98b-5170-8a48-8a8b468f344d

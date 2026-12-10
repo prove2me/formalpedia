@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_38.Thm_GlobalTheory_T_exists_unitary_invTranspose_of_scaledInverseGram
 -- name    : GlobalTheory.T.exists_unitary_invTranspose_of_scaledInverseGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:15:50.829832+00:00
 -- url     : https://prove2.me/theorems/11381f6c-03c2-5e3e-b263-87fcbfc574a2

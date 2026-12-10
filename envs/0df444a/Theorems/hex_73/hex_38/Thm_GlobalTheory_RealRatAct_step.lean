@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_38.Thm_GlobalTheory_RealRatAct_step
 -- name    : GlobalTheory.RealRatAct.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:15:58.503129+00:00
 -- url     : https://prove2.me/theorems/73383db5-155e-5b0f-b47c-5c3acb398675

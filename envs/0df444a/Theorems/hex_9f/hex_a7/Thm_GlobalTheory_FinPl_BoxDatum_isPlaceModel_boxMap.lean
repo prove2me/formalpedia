@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a7.Thm_GlobalTheory_FinPl_BoxDatum_isPlaceModel_boxMap
 -- name    : GlobalTheory.FinPl.BoxDatum.isPlaceModel_boxMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:11:26.639426+00:00
 -- url     : https://prove2.me/theorems/9fa7cdd9-f361-5d14-91e8-5825e184f7fc

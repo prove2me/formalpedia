@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b5.Thm_GlobalTheory_T_besselPeriodCorankOne_simultaneous_rightTranslate
 -- name    : GlobalTheory.T.besselPeriodCorankOne_simultaneous_rightTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:05:25.281267+00:00
 -- url     : https://prove2.me/theorems/f3b57870-d103-5f85-92eb-41c6382f953f

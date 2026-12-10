@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_15.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Link_smul_mem_ball
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Link.smul_mem_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:08:37.612478+00:00
 -- url     : https://prove2.me/theorems/d115989c-25c9-58cd-9234-aa940d33cf29

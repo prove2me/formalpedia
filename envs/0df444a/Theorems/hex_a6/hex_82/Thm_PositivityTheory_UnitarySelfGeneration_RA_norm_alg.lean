@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_82.Thm_PositivityTheory_UnitarySelfGeneration_RA_norm_alg
 -- name    : PositivityTheory.UnitarySelfGeneration.RA.norm_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:35:57.708015+00:00
 -- url     : https://prove2.me/theorems/a682bc2c-ce54-52fc-bc99-bf52208fee0f

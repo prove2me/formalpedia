@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_84.Thm_Formalism_L2_Col_twZeroQ_of
 -- name    : Formalism.L2.Col.twZeroQ_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:04:57.06204+00:00
 -- url     : https://prove2.me/theorems/f184363e-8adb-57ce-a7a4-fb81b18bafec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_77.Thm_GlobalTheory_LocM_InvFun_LinearOn_eval_eq_sum
 -- name    : GlobalTheory.LocM.InvFun.LinearOn.eval_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:07:04.346871+00:00
 -- url     : https://prove2.me/theorems/1a7781e6-19da-5d28-b662-d90d2b39b4fa

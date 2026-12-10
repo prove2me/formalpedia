@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_2b.Thm_GlobalTheory_PointMap_homT_actT
 -- name    : GlobalTheory.PointMap.homT_actT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:30:19.84612+00:00
 -- url     : https://prove2.me/theorems/9a2b436d-4bbb-5d48-8411-04315e8b7db5

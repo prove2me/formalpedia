@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_04.Thm_GlobalTheory_DblSiegelScal_det_of_diag
 -- name    : GlobalTheory.DblSiegelScal.det_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:09:22.828102+00:00
 -- url     : https://prove2.me/theorems/16049b86-d4cf-5ce7-b6ac-a437e9781fe1

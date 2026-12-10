@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_38.Thm_GlobalTheory_MBLow_Cl_JetF_valF_unit_ne
 -- name    : GlobalTheory.MBLow.Cl.JetF.valF_unit_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:18:23.215657+00:00
 -- url     : https://prove2.me/theorems/6d38c591-3183-5df7-87b0-39d490c04f8b

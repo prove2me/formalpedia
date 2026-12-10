@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_71.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_coefficient_map_surjective
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.coefficient_map_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:42:18.704162+00:00
 -- url     : https://prove2.me/theorems/f47170d7-a6bd-5d01-a14e-594848e4abe8

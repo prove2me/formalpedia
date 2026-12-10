@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d6.Thm_GlobalTheory_LiftGroupLaw_exists_grpObj_isAbelianScheme
 -- name    : GlobalTheory.LiftGroupLaw.exists_grpObj_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:11:26.405566+00:00
 -- url     : https://prove2.me/theorems/dad66e68-ba5d-53e5-8c97-b1db752cb803

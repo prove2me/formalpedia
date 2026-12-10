@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9d.Thm_GlobalTheory_T_integralEigenBasis_transport_pullback_dvr
 -- name    : GlobalTheory.T.integralEigenBasis_transport_pullback_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:34:56.544958+00:00
 -- url     : https://prove2.me/theorems/389d2602-d81c-58da-bcbb-4c23a51f5871

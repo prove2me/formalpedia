@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_08.Thm_GlobalTheory_JetIntegral_spOver_comp
 -- name    : GlobalTheory.JetIntegral.spOver_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:08:14.661113+00:00
 -- url     : https://prove2.me/theorems/4708ca64-568a-575b-b43f-88daa57763ee

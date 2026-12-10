@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ad.Thm_GlobalTheory_LocM_BaseMdl_eig_push
 -- name    : GlobalTheory.LocM.BaseMdl.eig_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:15:21.022979+00:00
 -- url     : https://prove2.me/theorems/1dadfe91-c575-51e7-8a77-a578ddca4149

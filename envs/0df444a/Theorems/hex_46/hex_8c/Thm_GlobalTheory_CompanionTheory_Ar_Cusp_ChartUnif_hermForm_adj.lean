@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_8c.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_ChartUnif_hermForm_adj
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.ChartUnif.hermForm_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:03:39.107243+00:00
 -- url     : https://prove2.me/theorems/468c2a1e-5b68-5f41-91f1-be5d5f175215

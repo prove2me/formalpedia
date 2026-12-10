@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_bd.Thm_PositivityTheory_Rg_Rs_Re_isCsd_of_isSpehOf
 -- name    : PositivityTheory.Rg.Rs.Re.isCsd_of_isSpehOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:23:23.080865+00:00
 -- url     : https://prove2.me/theorems/0bbd4634-1259-5ce1-87b1-4cb0a3e08e73

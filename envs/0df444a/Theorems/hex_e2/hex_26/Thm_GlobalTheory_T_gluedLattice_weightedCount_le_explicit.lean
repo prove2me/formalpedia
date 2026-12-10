@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_26.Thm_GlobalTheory_T_gluedLattice_weightedCount_le_explicit
 -- name    : GlobalTheory.T.gluedLattice_weightedCount_le_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:11:07.546293+00:00
 -- url     : https://prove2.me/theorems/e22670b1-23d1-514c-aede-62c015ddc68f

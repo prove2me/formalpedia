@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_61.Thm_GlobalTheory_MBLow_JetGeo_valR_pullGen
 -- name    : GlobalTheory.MBLow.JetGeo.valR_pullGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:28:45.607817+00:00
 -- url     : https://prove2.me/theorems/ac61a016-52dd-57af-b536-ed71091bdf09

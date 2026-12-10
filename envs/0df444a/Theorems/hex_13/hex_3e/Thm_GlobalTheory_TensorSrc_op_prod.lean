@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_3e.Thm_GlobalTheory_TensorSrc_op_prod
 -- name    : GlobalTheory.TensorSrc.op_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:31:34.752385+00:00
 -- url     : https://prove2.me/theorems/133e305c-4a46-5a8b-bd90-dd66b8891585

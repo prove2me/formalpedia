@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ef.Thm_GlobalTheory_T_exists_lieEigenspaceFrame_localRing_baseChange
 -- name    : GlobalTheory.T.exists_lieEigenspaceFrame_localRing_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:04:24.94531+00:00
 -- url     : https://prove2.me/theorems/bdefd5eb-0680-5577-990a-c960406c0294

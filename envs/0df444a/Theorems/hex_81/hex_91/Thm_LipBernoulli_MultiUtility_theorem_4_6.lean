@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_91.Thm_LipBernoulli_MultiUtility_theorem_4_6
 -- name    : LipBernoulli.MultiUtility.theorem_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:13:25.090057+00:00
 -- url     : https://prove2.me/theorems/81914888-a737-4651-8b6b-685deb3b8450

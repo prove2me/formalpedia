@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d4.Thm_GlobalTheory_SURepsExist_main
 -- name    : GlobalTheory.SURepsExist.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:54:57.197892+00:00
 -- url     : https://prove2.me/theorems/40d4fd15-58d5-58c3-b3e9-93ec9bc02a97

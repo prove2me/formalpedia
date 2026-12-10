@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_0f.Thm_Formalism_MainNotions_Proposition5Numerics_geQ_fock
 -- name    : Formalism.MainNotions.Proposition5Numerics.geQ_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:41:59.987963+00:00
 -- url     : https://prove2.me/theorems/da0f7fb3-2474-5fb4-a874-1237804008cd

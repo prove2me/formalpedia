@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_42.Thm_GlobalTheory_SphEis_SphericalEisensteinCover_cT_pair
 -- name    : GlobalTheory.SphEis.SphericalEisensteinCover.cT_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:43:56.503164+00:00
 -- url     : https://prove2.me/theorems/b542dfde-8c8d-54e4-b22c-518f717506b4

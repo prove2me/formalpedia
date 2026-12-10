@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_39.Thm_GlobalTheory_T_theta_key_rule_value_at_theta_point
 -- name    : GlobalTheory.T.theta_key_rule_value_at_theta_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:41:52.912279+00:00
 -- url     : https://prove2.me/theorems/813934b0-ba1c-5a0f-b819-f465ac742ffe

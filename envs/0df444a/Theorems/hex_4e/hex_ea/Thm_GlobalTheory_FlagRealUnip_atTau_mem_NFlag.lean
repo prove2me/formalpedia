@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ea.Thm_GlobalTheory_FlagRealUnip_atTau_mem_NFlag
 -- name    : GlobalTheory.FlagRealUnip.atTau_mem_NFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:05:14.58935+00:00
 -- url     : https://prove2.me/theorems/4eeafa79-2616-55e0-8432-9c2f7a510721

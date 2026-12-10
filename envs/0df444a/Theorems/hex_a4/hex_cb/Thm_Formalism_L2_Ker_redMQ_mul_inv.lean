@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_cb.Thm_Formalism_L2_Ker_redMQ_mul_inv
 -- name    : Formalism.L2.Ker.redMQ_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:43:13.95075+00:00
 -- url     : https://prove2.me/theorems/a4cbd641-4736-5e6e-a09f-476fd8212781

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_5d.Thm_GlobalTheory_T_wittMixedCoordinate_weilTranslate_compact_majorant
 -- name    : GlobalTheory.T.wittMixedCoordinate_weilTranslate_compact_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:50:41.145063+00:00
 -- url     : https://prove2.me/theorems/0e5d2a8b-d264-5b85-b02f-785d478821bf

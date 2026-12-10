@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_05.Thm_Formalism_MainNotions_Wire_family_theorems_two_and_five
 -- name    : Formalism.MainNotions.Wire.family_theorems_two_and_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:05:35.213345+00:00
 -- url     : https://prove2.me/theorems/ac057529-ec64-5c44-84fc-116b9f81298b

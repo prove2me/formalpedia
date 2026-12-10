@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_c5.Thm_GlobalTheory_T_symmetricThetaTranslates_expand_seriesFamilies
 -- name    : GlobalTheory.T.symmetricThetaTranslates_expand_seriesFamilies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:49:00.06552+00:00
 -- url     : https://prove2.me/theorems/d7c516a9-130c-56e3-8773-a3d7d0d9cb59

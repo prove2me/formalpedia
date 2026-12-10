@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_68.Thm_GlobalTheory_TwistNZ_mem_nz_iff
 -- name    : GlobalTheory.TwistNZ.mem_nz_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:34:12.583305+00:00
 -- url     : https://prove2.me/theorems/16682a1e-00a7-5843-b952-d968faaa3deb

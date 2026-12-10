@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_9c.Thm_GlobalTheory_T_truncation_family_place_additive
 -- name    : GlobalTheory.T.truncation_family_place_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:18:01.780205+00:00
 -- url     : https://prove2.me/theorems/3d9cf137-9bf0-510b-87c9-7d87c9eb27b0

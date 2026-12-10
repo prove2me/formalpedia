@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_25.Thm_DaiYuanCG_Conv_eq_3_6
 -- name    : DaiYuanCG.Conv.eq_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:01:22.648579+00:00
 -- url     : https://prove2.me/theorems/49253fb5-d32f-4fcb-ac00-526b24d0d121

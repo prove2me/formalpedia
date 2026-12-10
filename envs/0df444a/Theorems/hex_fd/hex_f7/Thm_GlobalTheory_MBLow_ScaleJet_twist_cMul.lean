@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f7.Thm_GlobalTheory_MBLow_ScaleJet_twist_cMul
 -- name    : GlobalTheory.MBLow.ScaleJet.twist_cMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:56:43.505577+00:00
 -- url     : https://prove2.me/theorems/fdf75834-dd48-582a-8367-2217d13ed5d7

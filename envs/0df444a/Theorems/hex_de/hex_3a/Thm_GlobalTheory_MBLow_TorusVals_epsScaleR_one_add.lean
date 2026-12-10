@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3a.Thm_GlobalTheory_MBLow_TorusVals_epsScaleR_one_add
 -- name    : GlobalTheory.MBLow.TorusVals.epsScaleR_one_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:04:25.621032+00:00
 -- url     : https://prove2.me/theorems/de3a4742-4e69-5d99-9c57-b75f21d9415c

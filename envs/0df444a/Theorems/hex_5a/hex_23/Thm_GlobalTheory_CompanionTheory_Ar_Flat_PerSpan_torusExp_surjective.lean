@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_23.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_torusExp_surjective
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.torusExp_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:48:45.594722+00:00
 -- url     : https://prove2.me/theorems/5a23fc4e-0331-544c-a30d-29b80443fa9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b2.Thm_GlobalTheory_HoweSplitPlace_main
 -- name    : GlobalTheory.HoweSplitPlace.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:51:09.376384+00:00
 -- url     : https://prove2.me/theorems/91b25066-88d4-52fd-b344-722662d5d6fa

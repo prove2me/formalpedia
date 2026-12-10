@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_27.Thm_GlobalTheory_PtNorm_exists_extend
 -- name    : GlobalTheory.PtNorm.exists_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:05:21.724804+00:00
 -- url     : https://prove2.me/theorems/6727272e-2cbe-5b2c-95a7-16cd2907cbcf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ef.Thm_GlobalTheory_JetIntegral_kill_eps_self
 -- name    : GlobalTheory.JetIntegral.kill_eps_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:12:40.637176+00:00
 -- url     : https://prove2.me/theorems/27ef83e7-5c3c-508d-8235-21a86d08d12a

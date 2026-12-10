@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e0.Thm_GlobalTheory_FlagTan_kodaira_spencer_map_unique
 -- name    : GlobalTheory.FlagTan.kodaira_spencer_map_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:17:50.064796+00:00
 -- url     : https://prove2.me/theorems/73e0f5ed-4b76-5656-b72b-2b919ab35ffb

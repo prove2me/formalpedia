@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_75.Thm_GlobalTheory_MBLow_OrdRing_isUnit_of_isUnit_res
 -- name    : GlobalTheory.MBLow.OrdRing.isUnit_of_isUnit_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:53:20.858928+00:00
 -- url     : https://prove2.me/theorems/4575bb8c-5947-5236-907e-f5d0a08b052b

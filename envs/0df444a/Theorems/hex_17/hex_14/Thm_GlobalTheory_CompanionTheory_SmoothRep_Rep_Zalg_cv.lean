@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_14.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_Zalg_cv
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.Zalg_cv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:26:47.473118+00:00
 -- url     : https://prove2.me/theorems/17145eb9-908c-5c2a-a590-86099e52a8f1

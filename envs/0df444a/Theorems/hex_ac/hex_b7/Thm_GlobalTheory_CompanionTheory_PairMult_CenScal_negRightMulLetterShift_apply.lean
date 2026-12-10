@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b7.Thm_GlobalTheory_CompanionTheory_PairMult_CenScal_negRightMulLetterShift_apply
 -- name    : GlobalTheory.CompanionTheory.PairMult.CenScal.negRightMulLetterShift_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:48:42.928085+00:00
 -- url     : https://prove2.me/theorems/acb76bd0-863d-5637-b44b-48e92d7d5959

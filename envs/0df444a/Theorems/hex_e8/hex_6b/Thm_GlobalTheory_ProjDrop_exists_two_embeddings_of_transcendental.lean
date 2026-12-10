@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6b.Thm_GlobalTheory_ProjDrop_exists_two_embeddings_of_transcendental
 -- name    : GlobalTheory.ProjDrop.exists_two_embeddings_of_transcendental
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:15:40.904073+00:00
 -- url     : https://prove2.me/theorems/e86ba033-3c33-52d6-834e-6b131ef422ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_34.Thm_Formalism_L2_Col_twAnQ_twCst
 -- name    : Formalism.L2.Col.twAnQ_twCst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:22:18.104611+00:00
 -- url     : https://prove2.me/theorems/20348ce6-b7a4-5638-a2fa-20137c42d01c

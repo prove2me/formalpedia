@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1e.Thm_GlobalTheory_SepRows_SepProof_Bplus_smul_left
 -- name    : GlobalTheory.SepRows.SepProof.Bplus_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:43:45.064698+00:00
 -- url     : https://prove2.me/theorems/a61ee7c8-5743-5f4b-9b10-77927ea908c2

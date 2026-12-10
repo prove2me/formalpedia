@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_8d.Thm_GlobalTheory_DblPolArch_Dop_zero
 -- name    : GlobalTheory.DblPolArch.Dop_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:02:57.04814+00:00
 -- url     : https://prove2.me/theorems/938dc9ee-07d8-52ea-951a-d20acb890bb3

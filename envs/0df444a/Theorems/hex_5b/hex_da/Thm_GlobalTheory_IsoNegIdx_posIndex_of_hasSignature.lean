@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_da.Thm_GlobalTheory_IsoNegIdx_posIndex_of_hasSignature
 -- name    : GlobalTheory.IsoNegIdx.posIndex_of_hasSignature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:11:23.894267+00:00
 -- url     : https://prove2.me/theorems/5bda80d5-8288-5e56-87e2-c8b0e58a8ece

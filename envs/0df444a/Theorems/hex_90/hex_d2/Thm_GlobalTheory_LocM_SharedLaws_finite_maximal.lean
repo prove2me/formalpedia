@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d2.Thm_GlobalTheory_LocM_SharedLaws_finite_maximal
 -- name    : GlobalTheory.LocM.SharedLaws.finite_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:06:51.336728+00:00
 -- url     : https://prove2.me/theorems/90d26625-a27c-5dfe-8f0e-739f6e51fb36

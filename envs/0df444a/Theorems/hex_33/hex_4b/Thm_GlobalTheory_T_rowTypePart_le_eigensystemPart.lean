@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4b.Thm_GlobalTheory_T_rowTypePart_le_eigensystemPart
 -- name    : GlobalTheory.T.rowTypePart_le_eigensystemPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:56:11.276157+00:00
 -- url     : https://prove2.me/theorems/334b8fe9-b44c-517a-a717-f469df48a750

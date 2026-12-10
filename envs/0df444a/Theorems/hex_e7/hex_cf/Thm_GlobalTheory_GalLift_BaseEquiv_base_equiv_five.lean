@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_cf.Thm_GlobalTheory_GalLift_BaseEquiv_base_equiv_five
 -- name    : GlobalTheory.GalLift.BaseEquiv.base_equiv_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:13:34.469489+00:00
 -- url     : https://prove2.me/theorems/e7cfa8e0-ee9b-5945-8a0d-3e7eeba4431c

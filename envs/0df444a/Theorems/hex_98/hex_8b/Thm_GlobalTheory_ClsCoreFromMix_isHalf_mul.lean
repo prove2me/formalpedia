@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8b.Thm_GlobalTheory_ClsCoreFromMix_isHalf_mul
 -- name    : GlobalTheory.ClsCoreFromMix.isHalf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:08:37.780251+00:00
 -- url     : https://prove2.me/theorems/988b48fa-0827-5cb0-a835-833b874fcc6f

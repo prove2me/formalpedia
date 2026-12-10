@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_21.Thm_GlobalTheory_SplitFactorIdem_fixed_mem
 -- name    : GlobalTheory.SplitFactorIdem.fixed_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:08:22.782703+00:00
 -- url     : https://prove2.me/theorems/af21a414-27e8-5fbf-a815-d27c462b957d

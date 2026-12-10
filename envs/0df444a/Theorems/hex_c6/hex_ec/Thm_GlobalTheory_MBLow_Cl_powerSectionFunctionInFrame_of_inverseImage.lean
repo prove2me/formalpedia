@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ec.Thm_GlobalTheory_MBLow_Cl_powerSectionFunctionInFrame_of_inverseImage
 -- name    : GlobalTheory.MBLow.Cl.powerSectionFunctionInFrame_of_inverseImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:09:43.095042+00:00
 -- url     : https://prove2.me/theorems/c6ec4e2d-a104-58e9-8fb1-c43fe221aba0

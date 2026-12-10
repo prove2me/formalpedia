@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_74.Thm_GlobalTheory_T_expansion_scaled_section_coordinates
 -- name    : GlobalTheory.T.expansion_scaled_section_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:41:29.597633+00:00
 -- url     : https://prove2.me/theorems/9e74babd-7f87-572b-a3bf-3ee07be5d88a

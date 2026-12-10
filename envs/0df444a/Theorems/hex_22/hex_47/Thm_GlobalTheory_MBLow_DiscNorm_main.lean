@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_47.Thm_GlobalTheory_MBLow_DiscNorm_main
 -- name    : GlobalTheory.MBLow.DiscNorm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:12:44.163788+00:00
 -- url     : https://prove2.me/theorems/2247f6de-03b0-5f8f-a3a2-6df936cde969

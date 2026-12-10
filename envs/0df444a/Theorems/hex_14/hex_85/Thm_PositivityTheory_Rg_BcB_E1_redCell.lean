@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_85.Thm_PositivityTheory_Rg_BcB_E1_redCell
 -- name    : PositivityTheory.Rg.BcB.E1.redCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:59:52.947896+00:00
 -- url     : https://prove2.me/theorems/14851d0a-b8d8-5d2b-a83e-4ee06258232c

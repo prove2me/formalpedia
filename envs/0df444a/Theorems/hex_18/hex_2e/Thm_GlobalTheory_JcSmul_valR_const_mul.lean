@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2e.Thm_GlobalTheory_JcSmul_valR_const_mul
 -- name    : GlobalTheory.JcSmul.valR_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:08:24.974653+00:00
 -- url     : https://prove2.me/theorems/182e02c3-f5a0-57d0-a664-cda958220b39

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fc.Thm_Formalism_L2_Col_firstUnfolding_const_mul
 -- name    : Formalism.L2.Col.firstUnfolding_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:42:59.066667+00:00
 -- url     : https://prove2.me/theorems/60fc21ab-4de0-5943-95d1-b03395cf68a5

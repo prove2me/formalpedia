@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_45.Thm_GlobalTheory_FlatCore_differentiableOn_of_mem_holSub
 -- name    : GlobalTheory.FlatCore.differentiableOn_of_mem_holSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:44:04.384159+00:00
 -- url     : https://prove2.me/theorems/ec45716b-bfdf-5ddb-a238-960bae02ead2

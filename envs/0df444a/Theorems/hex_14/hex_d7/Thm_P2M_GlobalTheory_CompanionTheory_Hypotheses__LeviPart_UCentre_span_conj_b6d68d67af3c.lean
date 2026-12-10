@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d7.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_span_conj_b6d68d67af3c
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_span_conj_b6d68d67af3c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:39:58.174844+00:00
 -- url     : https://prove2.me/theorems/14d747d6-7c4c-5665-81a1-a15096dbf62b

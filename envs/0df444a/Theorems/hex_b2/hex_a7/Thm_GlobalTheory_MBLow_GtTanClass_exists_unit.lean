@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_a7.Thm_GlobalTheory_MBLow_GtTanClass_exists_unit
 -- name    : GlobalTheory.MBLow.GtTanClass.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:08:10.055831+00:00
 -- url     : https://prove2.me/theorems/b2a78cc4-abf8-57ad-bc9e-785c01116f55

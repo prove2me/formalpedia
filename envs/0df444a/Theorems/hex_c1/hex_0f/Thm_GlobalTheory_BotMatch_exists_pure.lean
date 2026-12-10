@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_0f.Thm_GlobalTheory_BotMatch_exists_pure
 -- name    : GlobalTheory.BotMatch.exists_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:02:09.844059+00:00
 -- url     : https://prove2.me/theorems/c10f7eff-3763-5b77-ba36-5490284fa864

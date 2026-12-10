@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e4.Thm_GlobalTheory_MBLow_Cl_FJD_fj_eq_tsum
 -- name    : GlobalTheory.MBLow.Cl.FJD.fj_eq_tsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:02:05.91457+00:00
 -- url     : https://prove2.me/theorems/70e4baf8-8fec-500b-a546-445e83b5a693

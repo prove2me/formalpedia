@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_8c.Thm_CondBasedProd_lemma_1
 -- name    : CondBasedProd.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T05:31:47.845194+00:00
 -- url     : https://prove2.me/theorems/bf8c90f8-4c51-40fe-8797-6859eddb1c2e

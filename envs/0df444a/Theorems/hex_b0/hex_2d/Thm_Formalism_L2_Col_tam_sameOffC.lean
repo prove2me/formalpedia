@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_2d.Thm_Formalism_L2_Col_tam_sameOffC
 -- name    : Formalism.L2.Col.tam_sameOffC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:41:03.49368+00:00
 -- url     : https://prove2.me/theorems/b02dee7d-814c-5d4b-86a1-5cd5bcebec1a

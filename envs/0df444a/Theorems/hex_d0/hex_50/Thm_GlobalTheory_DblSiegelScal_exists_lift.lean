@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_50.Thm_GlobalTheory_DblSiegelScal_exists_lift
 -- name    : GlobalTheory.DblSiegelScal.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:09:55.800948+00:00
 -- url     : https://prove2.me/theorems/d050ccbc-77e5-50fb-9f43-2109da74054e

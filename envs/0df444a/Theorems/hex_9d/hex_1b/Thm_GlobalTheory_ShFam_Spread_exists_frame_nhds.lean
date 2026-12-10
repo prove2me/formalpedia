@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_1b.Thm_GlobalTheory_ShFam_Spread_exists_frame_nhds
 -- name    : GlobalTheory.ShFam.Spread.exists_frame_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:10:45.883703+00:00
 -- url     : https://prove2.me/theorems/9d1bb396-038f-50fb-b109-9173847b78b2

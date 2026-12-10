@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_31.Thm_GlobalTheory_MBLow_TorusVals_gs_one_add_zero
 -- name    : GlobalTheory.MBLow.TorusVals.gs_one_add_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:15:12.457932+00:00
 -- url     : https://prove2.me/theorems/ff313f10-cd6e-5268-b1d0-e214c45debd6

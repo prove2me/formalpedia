@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5d.Thm_GlobalTheory_DblPolArch_topC_smul
 -- name    : GlobalTheory.DblPolArch.topC_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:45:36.424657+00:00
 -- url     : https://prove2.me/theorems/aa5d1fc5-2eab-5b1a-8166-c6c013ca2d9a

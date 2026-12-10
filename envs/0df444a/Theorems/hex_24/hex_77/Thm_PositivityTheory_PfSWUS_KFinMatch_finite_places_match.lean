@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_77.Thm_PositivityTheory_PfSWUS_KFinMatch_finite_places_match
 -- name    : PositivityTheory.PfSWUS.KFinMatch.finite_places_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:24:48.830355+00:00
 -- url     : https://prove2.me/theorems/24777303-e1d2-5ff3-802d-3ffd248298a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_9b.Thm_GlobalTheory_LocM_tanEv_add
 -- name    : GlobalTheory.LocM.tanEv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:07:45.677036+00:00
 -- url     : https://prove2.me/theorems/aa9b0ebf-512f-5e26-8687-4f9939d26496

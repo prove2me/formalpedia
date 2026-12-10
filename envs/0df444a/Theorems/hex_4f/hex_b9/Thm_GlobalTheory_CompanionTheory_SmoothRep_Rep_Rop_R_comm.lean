@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b9.Thm_GlobalTheory_CompanionTheory_SmoothRep_Rep_Rop_R_comm
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Rep.Rop_R_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:26:42.786606+00:00
 -- url     : https://prove2.me/theorems/4fb90210-85ce-5d9a-ba1c-00d8601f120e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f0.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_column_numerics_holds
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.column_numerics_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:10:42.881084+00:00
 -- url     : https://prove2.me/theorems/88f03093-602a-5892-9f4d-23d3d8bdaaa5

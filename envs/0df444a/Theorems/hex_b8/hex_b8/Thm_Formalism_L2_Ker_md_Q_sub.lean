@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b8.Thm_Formalism_L2_Ker_md_Q_sub
 -- name    : Formalism.L2.Ker.md_Q_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:46:49.709449+00:00
 -- url     : https://prove2.me/theorems/b8b8bdf1-fece-5117-8526-e7ae310a4da8

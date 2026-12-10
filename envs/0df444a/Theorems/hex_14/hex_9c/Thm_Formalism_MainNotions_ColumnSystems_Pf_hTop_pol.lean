@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_9c.Thm_Formalism_MainNotions_ColumnSystems_Pf_hTop_pol
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.hTop_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:41:44.514831+00:00
 -- url     : https://prove2.me/theorems/149c0574-bef0-5153-a23f-7b84de67c293

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_78.Thm_GlobalTheory_IdemIsotropic_hT_toLin
 -- name    : GlobalTheory.IdemIsotropic.hT_toLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:10:01.903391+00:00
 -- url     : https://prove2.me/theorems/e8781247-5410-52d1-8446-aee01d3be60e

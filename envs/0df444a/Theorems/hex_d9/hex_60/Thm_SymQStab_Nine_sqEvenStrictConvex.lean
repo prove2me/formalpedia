@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_60.Thm_SymQStab_Nine_sqEvenStrictConvex
 -- name    : SymQStab.Nine.sqEvenStrictConvex
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:24:48.482486+00:00
 -- url     : https://prove2.me/theorems/d960df18-ff03-5e44-94c9-3b6a1e2b9292

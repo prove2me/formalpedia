@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a2.Thm_GlobalTheory_T_rows_raw_mass_and_genus_mass
 -- name    : GlobalTheory.T.rows_raw_mass_and_genus_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:44:22.577703+00:00
 -- url     : https://prove2.me/theorems/6ba2a638-8822-597b-abb0-f1d4a6578ab8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_cd.Thm_GlobalTheory_LocM_Check_mult_tau
 -- name    : GlobalTheory.LocM.Check.mult_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:05:19.502634+00:00
 -- url     : https://prove2.me/theorems/81cde030-a4d9-56b9-bde8-c1fa95b098d8

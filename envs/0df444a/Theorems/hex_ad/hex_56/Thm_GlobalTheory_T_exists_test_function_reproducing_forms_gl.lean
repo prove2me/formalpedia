@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_56.Thm_GlobalTheory_T_exists_test_function_reproducing_forms_gl
 -- name    : GlobalTheory.T.exists_test_function_reproducing_forms_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:18:41.45971+00:00
 -- url     : https://prove2.me/theorems/ad56f470-8e24-50c5-b4d0-6cf55e0b8826

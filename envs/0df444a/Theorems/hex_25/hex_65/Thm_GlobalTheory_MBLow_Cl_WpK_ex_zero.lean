@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_65.Thm_GlobalTheory_MBLow_Cl_WpK_ex_zero
 -- name    : GlobalTheory.MBLow.Cl.WpK.ex_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:06:41.133319+00:00
 -- url     : https://prove2.me/theorems/25651bcd-8c06-58d8-8ed2-a5798acbb3d7

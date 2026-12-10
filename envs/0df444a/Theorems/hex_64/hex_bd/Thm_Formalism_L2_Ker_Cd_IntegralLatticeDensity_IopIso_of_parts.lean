@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bd.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IopIso_of_parts
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IopIso_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:02:26.755783+00:00
 -- url     : https://prove2.me/theorems/64bdfe25-fd7c-5924-a787-10408c11c9bd

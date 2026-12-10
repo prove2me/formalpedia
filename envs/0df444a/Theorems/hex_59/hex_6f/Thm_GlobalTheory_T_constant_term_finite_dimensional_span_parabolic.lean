@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_6f.Thm_GlobalTheory_T_constant_term_finite_dimensional_span_parabolic
 -- name    : GlobalTheory.T.constant_term_finite_dimensional_span_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:08:04.516963+00:00
 -- url     : https://prove2.me/theorems/596f0c21-6500-5aea-873e-5e9f4454b7a0

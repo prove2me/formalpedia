@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ea.Thm_GlobalTheory_T_besselPeriod_rightTranslate_sobolevSepContinuous
 -- name    : GlobalTheory.T.besselPeriod_rightTranslate_sobolevSepContinuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:10:17.528704+00:00
 -- url     : https://prove2.me/theorems/2fea9068-3bcf-56fa-8eee-823abed3495b

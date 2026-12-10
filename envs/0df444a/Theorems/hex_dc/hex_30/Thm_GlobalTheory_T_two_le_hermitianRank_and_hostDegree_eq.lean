@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_30.Thm_GlobalTheory_T_two_le_hermitianRank_and_hostDegree_eq
 -- name    : GlobalTheory.T.two_le_hermitianRank_and_hostDegree_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:49:40.473417+00:00
 -- url     : https://prove2.me/theorems/dc308266-c566-5439-9ffe-6adc315819c2

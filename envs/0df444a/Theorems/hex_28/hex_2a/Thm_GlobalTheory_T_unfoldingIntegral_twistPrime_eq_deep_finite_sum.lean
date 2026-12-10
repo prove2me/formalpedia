@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2a.Thm_GlobalTheory_T_unfoldingIntegral_twistPrime_eq_deep_finite_sum
 -- name    : GlobalTheory.T.unfoldingIntegral_twistPrime_eq_deep_finite_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:41:38.319339+00:00
 -- url     : https://prove2.me/theorems/282ace28-1f9c-5866-b324-218b0049c15c

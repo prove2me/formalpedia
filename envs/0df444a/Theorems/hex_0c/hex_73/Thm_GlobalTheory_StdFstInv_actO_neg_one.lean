@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_73.Thm_GlobalTheory_StdFstInv_actO_neg_one
 -- name    : GlobalTheory.StdFstInv.actO_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:29:49.563053+00:00
 -- url     : https://prove2.me/theorems/0c73e0c0-49b3-59e2-bbe2-aa410c60c4c5

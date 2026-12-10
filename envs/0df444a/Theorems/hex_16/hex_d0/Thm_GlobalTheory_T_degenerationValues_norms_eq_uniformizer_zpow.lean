@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_d0.Thm_GlobalTheory_T_degenerationValues_norms_eq_uniformizer_zpow
 -- name    : GlobalTheory.T.degenerationValues_norms_eq_uniformizer_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:44:11.795503+00:00
 -- url     : https://prove2.me/theorems/16d0106e-b541-5ab4-a1a2-26ca1443d9fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_38.Thm_GlobalTheory_T_thetaUnitFunction_shortModel_integral
 -- name    : GlobalTheory.T.thetaUnitFunction_shortModel_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:37:06.431763+00:00
 -- url     : https://prove2.me/theorems/4238efdf-8873-51ee-a3b5-a8462f2ff3c1

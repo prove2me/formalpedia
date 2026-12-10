@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b7.Thm_GlobalTheory_KeyLieChg_constFn_one
 -- name    : GlobalTheory.KeyLieChg.constFn_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:16:42.396585+00:00
 -- url     : https://prove2.me/theorems/6eb78f87-3805-59ef-b190-8d0f375086e7

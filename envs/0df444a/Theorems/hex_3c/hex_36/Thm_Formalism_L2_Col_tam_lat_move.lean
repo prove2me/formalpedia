@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_36.Thm_Formalism_L2_Col_tam_lat_move
 -- name    : Formalism.L2.Col.tam_lat_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:41:30.490535+00:00
 -- url     : https://prove2.me/theorems/3c3681fa-cbfc-5133-9d7e-a802bb7672ed

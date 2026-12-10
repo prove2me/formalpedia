@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a0.Thm_Formalism_L2_Col_tam_so_dn
 -- name    : Formalism.L2.Col.tam_so_dn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:41:09.584163+00:00
 -- url     : https://prove2.me/theorems/2ca02196-1e1c-5e26-8153-68c543afc755

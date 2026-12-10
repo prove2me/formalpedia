@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_80.Thm_GlobalTheory_DblPolArch_bx_smul_left
 -- name    : GlobalTheory.DblPolArch.bx_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:42:55.746685+00:00
 -- url     : https://prove2.me/theorems/3b800bed-e1b2-54a7-bce2-663059940065

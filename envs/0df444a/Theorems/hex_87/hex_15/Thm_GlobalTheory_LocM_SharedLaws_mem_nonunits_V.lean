@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_15.Thm_GlobalTheory_LocM_SharedLaws_mem_nonunits_V
 -- name    : GlobalTheory.LocM.SharedLaws.mem_nonunits_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:48:17.527465+00:00
 -- url     : https://prove2.me/theorems/87158d98-5a77-5f1c-bd00-7b94b5a6b90a

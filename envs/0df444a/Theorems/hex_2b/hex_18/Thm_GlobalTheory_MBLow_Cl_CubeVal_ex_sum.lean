@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_18.Thm_GlobalTheory_MBLow_Cl_CubeVal_ex_sum
 -- name    : GlobalTheory.MBLow.Cl.CubeVal.ex_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:08:54.905558+00:00
 -- url     : https://prove2.me/theorems/2b182a87-dd86-574c-b32c-50f0ff97f1d4

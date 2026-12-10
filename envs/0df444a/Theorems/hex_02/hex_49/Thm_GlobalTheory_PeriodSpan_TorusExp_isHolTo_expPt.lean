@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_49.Thm_GlobalTheory_PeriodSpan_TorusExp_isHolTo_expPt
 -- name    : GlobalTheory.PeriodSpan.TorusExp.isHolTo_expPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:35:29.927858+00:00
 -- url     : https://prove2.me/theorems/0249f63c-7e6f-5c3f-88d9-7ea8fac92e2c

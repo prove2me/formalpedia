@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_cb.Thm_GlobalTheory_CompanionTheory_SigL_isOpen_offS
 -- name    : GlobalTheory.CompanionTheory.SigL.isOpen_offS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:05:30.858219+00:00
 -- url     : https://prove2.me/theorems/98cb65f4-431e-511d-bc29-a4e88ceff04c

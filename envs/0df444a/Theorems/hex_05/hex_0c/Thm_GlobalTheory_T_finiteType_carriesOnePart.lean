@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_0c.Thm_GlobalTheory_T_finiteType_carriesOnePart
 -- name    : GlobalTheory.T.finiteType_carriesOnePart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:09:26.616305+00:00
 -- url     : https://prove2.me/theorems/050c2035-b4c5-5a39-817b-5889b7d6aafc

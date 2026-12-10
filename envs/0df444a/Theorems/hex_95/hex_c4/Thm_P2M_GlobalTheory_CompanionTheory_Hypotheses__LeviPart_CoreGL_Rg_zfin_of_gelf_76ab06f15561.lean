@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c4.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_zfin_of_gelf_76ab06f15561
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_zfin_of_gelf_76ab06f15561
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:35:54.8955+00:00
 -- url     : https://prove2.me/theorems/95c4bfa6-d392-5ee0-8602-2bff786f3dee

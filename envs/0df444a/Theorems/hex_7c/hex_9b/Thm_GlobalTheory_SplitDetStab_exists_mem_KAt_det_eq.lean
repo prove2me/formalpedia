@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_9b.Thm_GlobalTheory_SplitDetStab_exists_mem_KAt_det_eq
 -- name    : GlobalTheory.SplitDetStab.exists_mem_KAt_det_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:36:41.472376+00:00
 -- url     : https://prove2.me/theorems/7c9b3863-47cb-5e96-b9e1-d50020b8dc2e

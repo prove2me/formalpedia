@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b0.Thm_GlobalTheory_LocM_Inhab_nonempty_bases
 -- name    : GlobalTheory.LocM.Inhab.nonempty_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:12:23.747489+00:00
 -- url     : https://prove2.me/theorems/74b0e964-6d95-555a-b86c-a897dd37477a

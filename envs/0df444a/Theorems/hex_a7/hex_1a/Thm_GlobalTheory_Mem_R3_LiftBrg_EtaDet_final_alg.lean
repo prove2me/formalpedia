@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_1a.Thm_GlobalTheory_Mem_R3_LiftBrg_EtaDet_final_alg
 -- name    : GlobalTheory.Mem.R3.LiftBrg.EtaDet.final_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:25:18.458388+00:00
 -- url     : https://prove2.me/theorems/a71ad854-8154-564f-80a5-eac7ead65023

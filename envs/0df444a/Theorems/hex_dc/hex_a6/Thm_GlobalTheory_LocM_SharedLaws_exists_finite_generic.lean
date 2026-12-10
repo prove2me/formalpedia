@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a6.Thm_GlobalTheory_LocM_SharedLaws_exists_finite_generic
 -- name    : GlobalTheory.LocM.SharedLaws.exists_finite_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:48:50.788155+00:00
 -- url     : https://prove2.me/theorems/dca65221-413e-501e-bac4-0c33be589f70

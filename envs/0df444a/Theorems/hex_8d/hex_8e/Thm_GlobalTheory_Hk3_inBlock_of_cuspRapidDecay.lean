@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_8e.Thm_GlobalTheory_Hk3_inBlock_of_cuspRapidDecay
 -- name    : GlobalTheory.Hk3.inBlock_of_cuspRapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:01:23.813218+00:00
 -- url     : https://prove2.me/theorems/8d8e2215-879d-540c-94db-aea91ef9e400

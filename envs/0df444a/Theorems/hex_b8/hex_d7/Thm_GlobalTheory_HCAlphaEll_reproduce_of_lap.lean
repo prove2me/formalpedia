@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d7.Thm_GlobalTheory_HCAlphaEll_reproduce_of_lap
 -- name    : GlobalTheory.HCAlphaEll.reproduce_of_lap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:29:02.54405+00:00
 -- url     : https://prove2.me/theorems/b8d7d133-bf38-514f-975f-a75cf126b906

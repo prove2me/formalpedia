@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d9.Thm_GlobalTheory_PeriodSpan_TorusExp_mem_closure_oneParam
 -- name    : GlobalTheory.PeriodSpan.TorusExp.mem_closure_oneParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:38:09.557275+00:00
 -- url     : https://prove2.me/theorems/7fd96e48-0f73-5ca5-b6d1-6218d26e3eff

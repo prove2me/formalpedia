@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f1.Thm_GlobalTheory_FinPl_Inhab_inhabitants
 -- name    : GlobalTheory.FinPl.Inhab.inhabitants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:24:08.054092+00:00
 -- url     : https://prove2.me/theorems/5cf18a7e-3d4d-55ed-9663-63bef54d6a5f

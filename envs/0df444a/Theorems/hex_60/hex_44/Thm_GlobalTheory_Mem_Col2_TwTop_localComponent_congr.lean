@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_44.Thm_GlobalTheory_Mem_Col2_TwTop_localComponent_congr
 -- name    : GlobalTheory.Mem.Col2.TwTop.localComponent_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:09:27.169127+00:00
 -- url     : https://prove2.me/theorems/6044bcca-f119-5e70-a1af-49ae92cb0513

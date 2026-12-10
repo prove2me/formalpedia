@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d5.Thm_GlobalTheory_HCF_Tail_absDetA_unip
 -- name    : GlobalTheory.HCF.Tail.absDetA_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:07:06.975226+00:00
 -- url     : https://prove2.me/theorems/12d5bea2-4f0e-593d-b2bc-e044391ec45d

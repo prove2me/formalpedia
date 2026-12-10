@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_17.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_ChartUnif_ptMap_one
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.ChartUnif.ptMap_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:08:51.278059+00:00
 -- url     : https://prove2.me/theorems/4717aba8-74d1-5b9a-b0a1-c1f7693d5992

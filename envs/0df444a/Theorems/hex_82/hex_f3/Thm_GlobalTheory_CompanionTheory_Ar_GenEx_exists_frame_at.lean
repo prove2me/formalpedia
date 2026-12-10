@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_f3.Thm_GlobalTheory_CompanionTheory_Ar_GenEx_exists_frame_at
 -- name    : GlobalTheory.CompanionTheory.Ar.GenEx.exists_frame_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:04:40.380463+00:00
 -- url     : https://prove2.me/theorems/82f35e18-d512-5958-8b37-87efc7c8aa9f

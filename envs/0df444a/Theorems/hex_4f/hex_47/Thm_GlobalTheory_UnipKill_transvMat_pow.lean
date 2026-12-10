@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_47.Thm_GlobalTheory_UnipKill_transvMat_pow
 -- name    : GlobalTheory.UnipKill.transvMat_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:44:48.684744+00:00
 -- url     : https://prove2.me/theorems/4f47b7fe-9890-5bae-9def-4c28e4d2eb64

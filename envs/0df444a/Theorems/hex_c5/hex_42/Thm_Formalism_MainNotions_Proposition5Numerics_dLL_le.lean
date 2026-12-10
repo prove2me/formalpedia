@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_42.Thm_Formalism_MainNotions_Proposition5Numerics_dLL_le
 -- name    : Formalism.MainNotions.Proposition5Numerics.dLL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:10:06.128694+00:00
 -- url     : https://prove2.me/theorems/c542594e-d195-5086-9e94-5211c1a75a7a

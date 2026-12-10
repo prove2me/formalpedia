@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_52.Thm_GlobalTheory_RegSchProj_exists_summable_bound
 -- name    : GlobalTheory.RegSchProj.exists_summable_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:31:29.38131+00:00
 -- url     : https://prove2.me/theorems/da521d25-cbc9-51ef-b390-27b848b01789

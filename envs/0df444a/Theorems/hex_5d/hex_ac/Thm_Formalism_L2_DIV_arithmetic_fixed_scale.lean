@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ac.Thm_Formalism_L2_DIV_arithmetic_fixed_scale
 -- name    : Formalism.L2.DIV.arithmetic_fixed_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:06:22.413842+00:00
 -- url     : https://prove2.me/theorems/5dacd016-ff74-5fa7-a0b9-c98ad89455bb

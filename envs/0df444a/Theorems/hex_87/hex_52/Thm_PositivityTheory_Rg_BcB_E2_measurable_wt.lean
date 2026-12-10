@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_52.Thm_PositivityTheory_Rg_BcB_E2_measurable_wt
 -- name    : PositivityTheory.Rg.BcB.E2.measurable_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:40:19.200136+00:00
 -- url     : https://prove2.me/theorems/8752ab21-1873-5f42-bb10-63b930a4ed0d

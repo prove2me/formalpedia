@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_0f.Thm_GlobalTheory_T_spherical_vacuum_fixed_by_maximal_compact
 -- name    : GlobalTheory.T.spherical_vacuum_fixed_by_maximal_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:27:13.518156+00:00
 -- url     : https://prove2.me/theorems/8e0f2f35-e18b-55b9-95d8-b90c174b1840

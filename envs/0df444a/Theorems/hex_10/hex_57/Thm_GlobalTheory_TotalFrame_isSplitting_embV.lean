@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_57.Thm_GlobalTheory_TotalFrame_isSplitting_embV
 -- name    : GlobalTheory.TotalFrame.isSplitting_embV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:39:40.485534+00:00
 -- url     : https://prove2.me/theorems/1057efe1-45f8-557a-b94a-59658c09d6e8

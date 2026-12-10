@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_74.Thm_GlobalTheory_HCF_Tail_compactPart
 -- name    : GlobalTheory.HCF.Tail.compactPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:09:39.294705+00:00
 -- url     : https://prove2.me/theorems/717452c2-9d21-506c-98a3-c13cf0187d99

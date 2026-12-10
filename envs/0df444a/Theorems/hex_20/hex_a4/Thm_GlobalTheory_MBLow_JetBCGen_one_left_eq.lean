@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a4.Thm_GlobalTheory_MBLow_JetBCGen_one_left_eq
 -- name    : GlobalTheory.MBLow.JetBCGen.one_left_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:14:59.938485+00:00
 -- url     : https://prove2.me/theorems/20a4c38f-ed10-5ab6-866c-fc8d3e8ab32c

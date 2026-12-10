@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_38.Thm_GlobalTheory_HaarR_quot_int_haar
 -- name    : GlobalTheory.HaarR.quot_int_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:37:47.630366+00:00
 -- url     : https://prove2.me/theorems/76381588-a703-57f0-bfec-5a0d6d3ee345

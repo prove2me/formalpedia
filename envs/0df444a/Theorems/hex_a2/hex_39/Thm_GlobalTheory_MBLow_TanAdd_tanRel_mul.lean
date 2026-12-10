@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_39.Thm_GlobalTheory_MBLow_TanAdd_tanRel_mul
 -- name    : GlobalTheory.MBLow.TanAdd.tanRel_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:56:24.964485+00:00
 -- url     : https://prove2.me/theorems/a2394249-aa3c-58e5-bb7c-a82a6e2f3930

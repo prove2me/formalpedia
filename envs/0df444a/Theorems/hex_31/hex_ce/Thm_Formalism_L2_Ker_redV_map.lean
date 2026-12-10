@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ce.Thm_Formalism_L2_Ker_redV_map
 -- name    : Formalism.L2.Ker.redV_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:42:50.910411+00:00
 -- url     : https://prove2.me/theorems/31ce0575-4b0f-5058-bad1-6cf452432070

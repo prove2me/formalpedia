@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_eb.Thm_P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_fmAlg__696b18293115
 -- name    : P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_fmAlg__696b18293115
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:11:51.736865+00:00
 -- url     : https://prove2.me/theorems/58ebc064-2269-5226-923f-0db664cca915

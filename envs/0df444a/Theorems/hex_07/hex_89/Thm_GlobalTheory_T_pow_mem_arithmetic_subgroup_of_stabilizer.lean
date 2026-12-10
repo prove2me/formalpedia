@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_89.Thm_GlobalTheory_T_pow_mem_arithmetic_subgroup_of_stabilizer
 -- name    : GlobalTheory.T.pow_mem_arithmetic_subgroup_of_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:22:37.196222+00:00
 -- url     : https://prove2.me/theorems/0789404a-a139-5aa0-8109-670686d62492

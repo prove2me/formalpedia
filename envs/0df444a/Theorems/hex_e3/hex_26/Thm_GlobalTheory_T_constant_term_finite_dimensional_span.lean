@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_26.Thm_GlobalTheory_T_constant_term_finite_dimensional_span
 -- name    : GlobalTheory.T.constant_term_finite_dimensional_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:48:04.749047+00:00
 -- url     : https://prove2.me/theorems/e3263288-3930-5367-b7df-619376986d8c

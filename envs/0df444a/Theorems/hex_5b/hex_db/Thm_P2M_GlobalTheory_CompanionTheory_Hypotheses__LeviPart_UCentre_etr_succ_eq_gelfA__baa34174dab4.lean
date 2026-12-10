@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_db.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_etr_succ_eq_gelfA__baa34174dab4
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_etr_succ_eq_gelfA__baa34174dab4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:05:19.377358+00:00
 -- url     : https://prove2.me/theorems/5bdbb11c-8f3c-5cd3-b260-d611ebef7c99

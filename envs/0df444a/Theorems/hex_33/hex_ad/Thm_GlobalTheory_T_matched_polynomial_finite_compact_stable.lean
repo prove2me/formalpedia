@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ad.Thm_GlobalTheory_T_matched_polynomial_finite_compact_stable
 -- name    : GlobalTheory.T.matched_polynomial_finite_compact_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:12:09.816987+00:00
 -- url     : https://prove2.me/theorems/33ad1797-003a-55f3-82ff-35deef9d87db

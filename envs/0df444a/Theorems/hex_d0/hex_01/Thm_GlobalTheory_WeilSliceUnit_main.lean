@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_01.Thm_GlobalTheory_WeilSliceUnit_main
 -- name    : GlobalTheory.WeilSliceUnit.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:05:43.840493+00:00
 -- url     : https://prove2.me/theorems/d001bd61-4e93-5a89-878b-36cf0b4296f8

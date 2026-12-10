@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_0d.Thm_GlobalTheory_SplitLin_OppLagr_det_ne_zero_skew
 -- name    : GlobalTheory.SplitLin.OppLagr.det_ne_zero_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:11:11.992176+00:00
 -- url     : https://prove2.me/theorems/320d5d6a-1e24-5b02-b0ef-bc2d65604c15

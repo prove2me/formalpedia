@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8f.Thm_PositivityTheory_Rg_Sw_Glob_WEq_cc_isIntegral
 -- name    : PositivityTheory.Rg.Sw.Glob.WEq.cc_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:45:00.25641+00:00
 -- url     : https://prove2.me/theorems/5b8f7d2c-f240-5cb8-b531-2ee9933b8fd3

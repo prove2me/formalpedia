@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_3e.Thm_GlobalTheory_Mem_Col2_HAt_Dil_dia_mul_stab
 -- name    : GlobalTheory.Mem.Col2.HAt.Dil.dia_mul_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:06:27.843369+00:00
 -- url     : https://prove2.me/theorems/0b3ec1ae-93ea-5a0e-83b9-cf721e68a312

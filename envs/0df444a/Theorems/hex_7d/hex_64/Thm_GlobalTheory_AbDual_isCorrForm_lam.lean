@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_64.Thm_GlobalTheory_AbDual_isCorrForm_lam
 -- name    : GlobalTheory.AbDual.isCorrForm_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:49:05.850175+00:00
 -- url     : https://prove2.me/theorems/7d64eae2-ea8c-5b70-89ea-aef0a96be98d

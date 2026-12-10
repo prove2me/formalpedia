@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ce.Thm_GlobalTheory_LieMetConj_isLieMetric_add
 -- name    : GlobalTheory.LieMetConj.isLieMetric_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:09:38.38735+00:00
 -- url     : https://prove2.me/theorems/d2ce59ba-01f6-5667-8d39-991110859c12

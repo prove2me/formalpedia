@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_15.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_qdet_commute_4b979b669222
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_qdet_commute_4b979b669222
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:32:43.079181+00:00
 -- url     : https://prove2.me/theorems/a815b363-49db-58ff-8b1d-a2c7c885360c

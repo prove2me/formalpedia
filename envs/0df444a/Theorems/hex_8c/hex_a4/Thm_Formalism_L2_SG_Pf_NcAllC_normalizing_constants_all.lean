@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a4.Thm_Formalism_L2_SG_Pf_NcAllC_normalizing_constants_all
 -- name    : Formalism.L2.SG.Pf.NcAllC.normalizing_constants_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:06:07.320762+00:00
 -- url     : https://prove2.me/theorems/8ca439f0-0b96-5e5f-a2fb-6b8c1c4b0f12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_68.Thm_GlobalTheory_PlaceShiftGlue_placeShift
 -- name    : GlobalTheory.PlaceShiftGlue.placeShift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:18:02.331051+00:00
 -- url     : https://prove2.me/theorems/9c68bbff-f848-5b78-8832-fe740a0f6375

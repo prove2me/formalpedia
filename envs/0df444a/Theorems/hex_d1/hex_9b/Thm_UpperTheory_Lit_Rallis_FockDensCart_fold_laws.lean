@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_9b.Thm_UpperTheory_Lit_Rallis_FockDensCart_fold_laws
 -- name    : UpperTheory.Lit.Rallis.FockDensCart.fold_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:34:33.469972+00:00
 -- url     : https://prove2.me/theorems/d19b67d6-d144-576e-82d0-8b369a1139dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_69.Thm_GlobalTheory_OrthoFlatFac_homFac_flatWt_ortho
 -- name    : GlobalTheory.OrthoFlatFac.homFac_flatWt_ortho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:33:02.539885+00:00
 -- url     : https://prove2.me/theorems/42693737-6f84-5b04-a938-4f48bf997e97

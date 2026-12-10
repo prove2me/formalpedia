@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b7.Thm_GlobalTheory_WeilTransNbhd_finIdem_smul_eq
 -- name    : GlobalTheory.WeilTransNbhd.finIdem_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:45:33.762144+00:00
 -- url     : https://prove2.me/theorems/6eb78e5e-961e-512c-a965-9c751b84d1da

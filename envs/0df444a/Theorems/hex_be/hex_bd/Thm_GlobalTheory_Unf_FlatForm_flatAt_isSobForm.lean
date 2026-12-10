@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_bd.Thm_GlobalTheory_Unf_FlatForm_flatAt_isSobForm
 -- name    : GlobalTheory.Unf.FlatForm.flatAt_isSobForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:12:14.233002+00:00
 -- url     : https://prove2.me/theorems/bebdb381-a46c-5cb3-89bc-6e2818cf89d3

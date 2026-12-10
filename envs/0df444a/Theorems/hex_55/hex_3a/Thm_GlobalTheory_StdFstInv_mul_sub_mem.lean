@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_3a.Thm_GlobalTheory_StdFstInv_mul_sub_mem
 -- name    : GlobalTheory.StdFstInv.mul_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:30:26.701334+00:00
 -- url     : https://prove2.me/theorems/553a0a81-8e06-5b76-b07f-1a9e8ba812ad

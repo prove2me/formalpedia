@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_44.Thm_GlobalTheory_Unf_FlatCommBF_jacT_smul
 -- name    : GlobalTheory.Unf.FlatCommBF.jacT_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:10:15.272635+00:00
 -- url     : https://prove2.me/theorems/d544aec2-4128-50ef-9bd4-a2646cbe72af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2e.Thm_GlobalTheory_FinPl_SetCut_grpAt_le_grpOff
 -- name    : GlobalTheory.FinPl.SetCut.grpAt_le_grpOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:51:52.279753+00:00
 -- url     : https://prove2.me/theorems/4a2ebb5a-e30e-597f-ac7d-0a4f5ea10d3b

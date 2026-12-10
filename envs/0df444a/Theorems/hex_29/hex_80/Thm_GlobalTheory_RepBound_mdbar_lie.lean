@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_80.Thm_GlobalTheory_RepBound_mdbar_lie
 -- name    : GlobalTheory.RepBound.mdbar_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:30:09.228873+00:00
 -- url     : https://prove2.me/theorems/2980a25b-22a5-5833-b1e4-6ad236f50fe5

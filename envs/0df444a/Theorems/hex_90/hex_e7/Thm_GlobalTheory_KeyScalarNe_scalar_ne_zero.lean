@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e7.Thm_GlobalTheory_KeyScalarNe_scalar_ne_zero
 -- name    : GlobalTheory.KeyScalarNe.scalar_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:12:28.30102+00:00
 -- url     : https://prove2.me/theorems/90e7e81d-4635-5059-a876-32ecab03a2dd

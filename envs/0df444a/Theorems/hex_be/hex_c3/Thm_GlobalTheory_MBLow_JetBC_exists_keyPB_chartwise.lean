@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c3.Thm_GlobalTheory_MBLow_JetBC_exists_keyPB_chartwise
 -- name    : GlobalTheory.MBLow.JetBC.exists_keyPB_chartwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:25:58.357954+00:00
 -- url     : https://prove2.me/theorems/bec3e38b-0190-5a1d-a94f-358dca58e8be

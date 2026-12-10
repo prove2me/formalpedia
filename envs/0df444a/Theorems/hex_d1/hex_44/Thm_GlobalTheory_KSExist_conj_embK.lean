@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_44.Thm_GlobalTheory_KSExist_conj_embK
 -- name    : GlobalTheory.KSExist.conj_embK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:10:42.351532+00:00
 -- url     : https://prove2.me/theorems/d144501f-6763-580c-a3bd-e7857a5eb61e

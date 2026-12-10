@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_76.Thm_GlobalTheory_T_mixedModelFormulasWittSource_proof
 -- name    : GlobalTheory.T.mixedModelFormulasWittSource_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:08:44.796576+00:00
 -- url     : https://prove2.me/theorems/4a766428-baa0-503f-ba3e-1a323fbe82c4

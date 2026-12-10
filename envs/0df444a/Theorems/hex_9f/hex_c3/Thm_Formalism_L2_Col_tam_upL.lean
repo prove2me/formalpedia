@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c3.Thm_Formalism_L2_Col_tam_upL
 -- name    : Formalism.L2.Col.tam_upL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:41:12.517137+00:00
 -- url     : https://prove2.me/theorems/9fc33dc7-28cd-5d08-badd-7143d290de40

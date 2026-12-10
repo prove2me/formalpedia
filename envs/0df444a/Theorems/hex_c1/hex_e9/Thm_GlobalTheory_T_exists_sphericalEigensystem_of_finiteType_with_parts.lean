@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e9.Thm_GlobalTheory_T_exists_sphericalEigensystem_of_finiteType_with_parts
 -- name    : GlobalTheory.T.exists_sphericalEigensystem_of_finiteType_with_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:00:36.091004+00:00
 -- url     : https://prove2.me/theorems/c1e97fa7-186f-5603-aba6-ab4494a8fe7f

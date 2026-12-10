@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_da.Thm_GlobalTheory_TanLinComb_isT_of_tangent
 -- name    : GlobalTheory.TanLinComb.isT_of_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:39:44.34003+00:00
 -- url     : https://prove2.me/theorems/23da7675-c584-5019-91be-d9c3556725fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_23.Thm_GlobalTheory_JetIntegral_kill_eps_of_notMem
 -- name    : GlobalTheory.JetIntegral.kill_eps_of_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:07:06.692538+00:00
 -- url     : https://prove2.me/theorems/a52339cc-6be6-51cc-8e3f-efb0827b7cbd

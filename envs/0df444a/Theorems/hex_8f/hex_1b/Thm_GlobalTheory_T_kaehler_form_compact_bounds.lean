@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1b.Thm_GlobalTheory_T_kaehler_form_compact_bounds
 -- name    : GlobalTheory.T.kaehler_form_compact_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:22:53.319669+00:00
 -- url     : https://prove2.me/theorems/8f1b1dee-88df-5931-970e-f4a850dc0e96

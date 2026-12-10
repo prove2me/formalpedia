@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_aa.Thm_GlobalTheory_KeyFourth_rule_eq_of_rootVal
 -- name    : GlobalTheory.KeyFourth.rule_eq_of_rootVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:52:41.948929+00:00
 -- url     : https://prove2.me/theorems/2eaa3d55-51ff-5eed-ae1a-061d6b154c45

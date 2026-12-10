@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_2d.Thm_GlobalTheory_MBLow_JetEx_fstHom_isLocalHom
 -- name    : GlobalTheory.MBLow.JetEx.fstHom_isLocalHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:08:02.572222+00:00
 -- url     : https://prove2.me/theorems/b12da109-4b63-5396-b7e0-ad44e5e8aca6

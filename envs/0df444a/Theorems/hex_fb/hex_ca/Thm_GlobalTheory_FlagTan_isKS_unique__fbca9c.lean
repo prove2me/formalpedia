@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ca.Thm_GlobalTheory_FlagTan_isKS_unique__fbca9c
 -- name    : GlobalTheory.FlagTan.isKS_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:29:56.934968+00:00
 -- url     : https://prove2.me/theorems/fbca9cf4-5514-5825-a409-ad8283abffb3

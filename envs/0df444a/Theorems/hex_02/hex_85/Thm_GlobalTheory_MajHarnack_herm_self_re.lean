@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_85.Thm_GlobalTheory_MajHarnack_herm_self_re
 -- name    : GlobalTheory.MajHarnack.herm_self_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:20:23.27866+00:00
 -- url     : https://prove2.me/theorems/028569ca-c31f-5b7f-8b86-10459056f394

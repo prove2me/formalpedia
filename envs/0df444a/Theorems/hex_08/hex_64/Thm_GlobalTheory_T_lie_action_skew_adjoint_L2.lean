@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_64.Thm_GlobalTheory_T_lie_action_skew_adjoint_L2
 -- name    : GlobalTheory.T.lie_action_skew_adjoint_L2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:30:14.906921+00:00
 -- url     : https://prove2.me/theorems/086415a9-6c18-59fc-a7dc-21b3d86f1200

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_3f.Thm_GlobalTheory_LieIndex_fg_eigLat
 -- name    : GlobalTheory.LieIndex.fg_eigLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:47:36.454138+00:00
 -- url     : https://prove2.me/theorems/b43f25b0-3e92-5fb2-8fc5-e0316595cdb6

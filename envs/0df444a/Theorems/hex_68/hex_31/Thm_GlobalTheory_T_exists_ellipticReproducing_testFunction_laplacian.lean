@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_31.Thm_GlobalTheory_T_exists_ellipticReproducing_testFunction_laplacian
 -- name    : GlobalTheory.T.exists_ellipticReproducing_testFunction_laplacian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:49:45.791195+00:00
 -- url     : https://prove2.me/theorems/68317f9f-8620-5e59-9746-cfcd033ae784

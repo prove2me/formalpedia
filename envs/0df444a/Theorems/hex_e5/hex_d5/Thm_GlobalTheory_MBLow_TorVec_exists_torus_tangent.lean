@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d5.Thm_GlobalTheory_MBLow_TorVec_exists_torus_tangent
 -- name    : GlobalTheory.MBLow.TorVec.exists_torus_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:02:31.916485+00:00
 -- url     : https://prove2.me/theorems/e5d53e4f-5264-545f-89c0-73fb5e1cedde

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_cb.Thm_LiqProvision_Oligopoly_theorem_3_8_claim_b
 -- name    : LiqProvision.Oligopoly.theorem_3_8_claim_b
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:41:44.488675+00:00
 -- url     : https://prove2.me/theorems/70cbc80a-2563-4853-8c97-04234d40a870

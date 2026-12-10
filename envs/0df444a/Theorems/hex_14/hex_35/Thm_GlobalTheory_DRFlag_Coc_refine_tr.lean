@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_35.Thm_GlobalTheory_DRFlag_Coc_refine_tr
 -- name    : GlobalTheory.DRFlag.Coc.refine_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:12:48.640143+00:00
 -- url     : https://prove2.me/theorems/1435d7fb-d1a1-5cec-ab6b-aa449205e15d

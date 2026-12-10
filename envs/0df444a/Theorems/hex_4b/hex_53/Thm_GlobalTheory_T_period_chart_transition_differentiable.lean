@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_53.Thm_GlobalTheory_T_period_chart_transition_differentiable
 -- name    : GlobalTheory.T.period_chart_transition_differentiable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:22:22.312608+00:00
 -- url     : https://prove2.me/theorems/4b5300fa-2044-5a84-b27f-92179258068e

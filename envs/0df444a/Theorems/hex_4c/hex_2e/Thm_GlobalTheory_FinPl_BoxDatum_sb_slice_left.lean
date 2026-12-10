@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_2e.Thm_GlobalTheory_FinPl_BoxDatum_sb_slice_left
 -- name    : GlobalTheory.FinPl.BoxDatum.sb_slice_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:07:40.457553+00:00
 -- url     : https://prove2.me/theorems/4c2e45ad-198f-588b-b408-fc243f71b70a

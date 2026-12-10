@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8e.Thm_GlobalTheory_RawLift_LocalFactor_finMult
 -- name    : GlobalTheory.RawLift.LocalFactor.finMult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:16:16.649231+00:00
 -- url     : https://prove2.me/theorems/f58e5248-4098-500c-8825-59af822b548c

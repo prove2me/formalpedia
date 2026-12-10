@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f1.Thm_GlobalTheory_GKPair_paired_invTOp
 -- name    : GlobalTheory.GKPair.paired_invTOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:13:30.868682+00:00
 -- url     : https://prove2.me/theorems/5df1e00d-58f7-5ecd-8611-95dabb716476

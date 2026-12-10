@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_bb.Thm_GlobalTheory_TopFlip_ChartB_adj_coord
 -- name    : GlobalTheory.TopFlip.ChartB.adj_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:36:09.92279+00:00
 -- url     : https://prove2.me/theorems/f0bbda67-a564-52a1-8a66-ce4e9b593aad

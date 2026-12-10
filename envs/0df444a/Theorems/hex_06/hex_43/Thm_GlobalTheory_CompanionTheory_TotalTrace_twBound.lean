@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_43.Thm_GlobalTheory_CompanionTheory_TotalTrace_twBound
 -- name    : GlobalTheory.CompanionTheory.TotalTrace.twBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:00:54.762257+00:00
 -- url     : https://prove2.me/theorems/0643fba3-ca4c-5cdc-bf7c-b18b323f19d5

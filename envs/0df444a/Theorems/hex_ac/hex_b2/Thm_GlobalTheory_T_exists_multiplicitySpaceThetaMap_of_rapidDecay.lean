@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b2.Thm_GlobalTheory_T_exists_multiplicitySpaceThetaMap_of_rapidDecay
 -- name    : GlobalTheory.T.exists_multiplicitySpaceThetaMap_of_rapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:05:53.847474+00:00
 -- url     : https://prove2.me/theorems/acb29de0-1fae-5f3b-92e8-0f159cb6fcc4

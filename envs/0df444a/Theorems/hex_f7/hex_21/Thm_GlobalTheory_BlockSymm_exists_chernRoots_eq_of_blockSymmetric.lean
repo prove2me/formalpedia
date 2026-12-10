@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_21.Thm_GlobalTheory_BlockSymm_exists_chernRoots_eq_of_blockSymmetric
 -- name    : GlobalTheory.BlockSymm.exists_chernRoots_eq_of_blockSymmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:34:20.457193+00:00
 -- url     : https://prove2.me/theorems/f72126b5-90bc-5970-9d85-cd0f0e8b708d

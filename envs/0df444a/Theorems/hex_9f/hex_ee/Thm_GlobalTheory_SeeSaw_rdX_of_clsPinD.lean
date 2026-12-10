@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ee.Thm_GlobalTheory_SeeSaw_rdX_of_clsPinD
 -- name    : GlobalTheory.SeeSaw.rdX_of_clsPinD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:13:09.473546+00:00
 -- url     : https://prove2.me/theorems/9feeba95-233c-5e8d-9a18-e62ce32a5e5a

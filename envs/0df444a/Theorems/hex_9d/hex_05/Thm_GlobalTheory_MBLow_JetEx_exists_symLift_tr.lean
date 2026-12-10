@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_05.Thm_GlobalTheory_MBLow_JetEx_exists_symLift_tr
 -- name    : GlobalTheory.MBLow.JetEx.exists_symLift_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:05:40.682956+00:00
 -- url     : https://prove2.me/theorems/9d05e7ef-1d4a-52b3-8873-f371ad638906

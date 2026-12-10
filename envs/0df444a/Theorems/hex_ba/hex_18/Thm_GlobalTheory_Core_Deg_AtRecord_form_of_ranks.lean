@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_18.Thm_GlobalTheory_Core_Deg_AtRecord_form_of_ranks
 -- name    : GlobalTheory.Core.Deg.AtRecord.form_of_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:35:19.742943+00:00
 -- url     : https://prove2.me/theorems/ba1828c9-f2af-5dd9-b347-dbbf4fefe8dc

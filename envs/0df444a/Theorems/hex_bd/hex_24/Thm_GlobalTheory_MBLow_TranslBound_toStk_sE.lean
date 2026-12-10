@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_24.Thm_GlobalTheory_MBLow_TranslBound_toStk_sE
 -- name    : GlobalTheory.MBLow.TranslBound.toStk_sE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:17:23.49499+00:00
 -- url     : https://prove2.me/theorems/bd240654-98c4-5c85-91c9-48f2d9bfc68d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_6c.Thm_GlobalTheory_MixTargetProof_read_source
 -- name    : GlobalTheory.MixTargetProof.read_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:12:19.621765+00:00
 -- url     : https://prove2.me/theorems/fe6c1dfc-41a2-587e-a35b-d881f85728fc

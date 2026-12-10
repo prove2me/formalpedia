@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a5.Thm_GlobalTheory_DualMult_redE_closedPoint
 -- name    : GlobalTheory.DualMult.redE_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:09:08.875482+00:00
 -- url     : https://prove2.me/theorems/92a50fdd-f06c-545f-822c-963c23ad4958

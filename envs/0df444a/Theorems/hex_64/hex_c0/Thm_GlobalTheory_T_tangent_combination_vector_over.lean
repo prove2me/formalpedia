@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c0.Thm_GlobalTheory_T_tangent_combination_vector_over
 -- name    : GlobalTheory.T.tangent_combination_vector_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:09:52.06177+00:00
 -- url     : https://prove2.me/theorems/64c0b112-2427-52df-b7a6-0726103a62c0

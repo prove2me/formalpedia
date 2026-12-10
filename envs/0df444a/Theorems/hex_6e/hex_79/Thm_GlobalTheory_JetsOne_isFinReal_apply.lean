@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_79.Thm_GlobalTheory_JetsOne_isFinReal_apply
 -- name    : GlobalTheory.JetsOne.isFinReal_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:50:19.557412+00:00
 -- url     : https://prove2.me/theorems/6e798ec2-b3d4-524b-b3dd-455ad6793a5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_46.Thm_GlobalTheory_CompanionTheory_Ar_CombMap_isCombAt_spMap
 -- name    : GlobalTheory.CompanionTheory.Ar.CombMap.isCombAt_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:01:15.260473+00:00
 -- url     : https://prove2.me/theorems/8f463ab7-1f3f-533e-b1f5-734bf452b5fd

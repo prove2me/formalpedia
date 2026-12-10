@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_78.Thm_GlobalTheory_AbDual_smooth_prod
 -- name    : GlobalTheory.AbDual.smooth_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:46:30.345751+00:00
 -- url     : https://prove2.me/theorems/4a788740-8bfa-5d89-a4c6-e53d7655b48d

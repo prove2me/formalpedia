@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f7.Thm_GlobalTheory_GalOne_framed_point_at_ofFive
 -- name    : GlobalTheory.GalOne.framed_point_at_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:08:37.884478+00:00
 -- url     : https://prove2.me/theorems/9df7cae1-c248-5346-8842-ba801bf2d9fe

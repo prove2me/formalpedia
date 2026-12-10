@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_da.Thm_Formalism_L2_DIV_foTie_pkgR
 -- name    : Formalism.L2.DIV.foTie_pkgR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:24:01.385257+00:00
 -- url     : https://prove2.me/theorems/22da1543-94d7-5b88-8c30-0f85949a2a83

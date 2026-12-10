@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_40.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_topOdd_ne_start
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.topOdd_ne_start
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:44:45.796153+00:00
 -- url     : https://prove2.me/theorems/6040fe93-3b62-5803-843c-48d23fcf62ca

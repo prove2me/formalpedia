@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_03.Thm_GlobalTheory_JSW_KirSemi_supS_mul
 -- name    : GlobalTheory.JSW.KirSemi.supS_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:05:04.274097+00:00
 -- url     : https://prove2.me/theorems/b9031fca-1f65-5137-9006-d0dbfbd3df2a

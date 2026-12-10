@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_9a.Thm_GlobalTheory_MBModel_rig_val_linComb
 -- name    : GlobalTheory.MBModel.rig_val_linComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:29:49.829878+00:00
 -- url     : https://prove2.me/theorems/cc9a5ba0-09d3-5dc5-bc4f-bda7c9cbdcac

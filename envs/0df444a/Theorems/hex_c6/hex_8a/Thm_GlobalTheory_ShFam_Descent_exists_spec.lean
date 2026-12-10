@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8a.Thm_GlobalTheory_ShFam_Descent_exists_spec
 -- name    : GlobalTheory.ShFam.Descent.exists_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:52:25.212073+00:00
 -- url     : https://prove2.me/theorems/c68a061e-3600-5cde-829a-891749301583

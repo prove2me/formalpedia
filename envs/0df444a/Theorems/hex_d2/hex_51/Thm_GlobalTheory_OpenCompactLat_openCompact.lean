@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_51.Thm_GlobalTheory_OpenCompactLat_openCompact
 -- name    : GlobalTheory.OpenCompactLat.openCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:10:19.75321+00:00
 -- url     : https://prove2.me/theorems/d2516f31-b4b1-56f2-baed-f16b317b45d8

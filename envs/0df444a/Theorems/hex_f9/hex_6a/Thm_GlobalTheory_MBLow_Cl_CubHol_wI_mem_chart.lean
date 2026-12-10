@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_6a.Thm_GlobalTheory_MBLow_Cl_CubHol_wI_mem_chart
 -- name    : GlobalTheory.MBLow.Cl.CubHol.wI_mem_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:09:30.058935+00:00
 -- url     : https://prove2.me/theorems/f96a4621-c1d4-57bf-ac84-039cd28f1035

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_88.Thm_GlobalTheory_FinPl_SrcTheta_contAut_ker
 -- name    : GlobalTheory.FinPl.SrcTheta.contAut_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:10:09.378289+00:00
 -- url     : https://prove2.me/theorems/ec88e25c-f816-59bb-b749-f20baf984800

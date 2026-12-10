@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f2.Thm_GlobalTheory_T_multiplicity_at_fitted_points
 -- name    : GlobalTheory.T.multiplicity_at_fitted_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:38:23.337866+00:00
 -- url     : https://prove2.me/theorems/45f298ca-0adf-5232-be5c-9eeced56a03c

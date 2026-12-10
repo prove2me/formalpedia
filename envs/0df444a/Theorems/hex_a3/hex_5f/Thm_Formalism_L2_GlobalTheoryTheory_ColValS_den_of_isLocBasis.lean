@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_5f.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_den_of_isLocBasis
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.den_of_isLocBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:07:54.785648+00:00
 -- url     : https://prove2.me/theorems/a35f3217-80fa-59f6-b554-f92b27787f3a

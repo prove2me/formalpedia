@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_da.Thm_GlobalTheory_MBLow_Cl_CubHol_ptB_phiXY
 -- name    : GlobalTheory.MBLow.Cl.CubHol.ptB_phiXY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:02:47.418481+00:00
 -- url     : https://prove2.me/theorems/22da732b-aa5b-5771-8750-0857c5cbabdb

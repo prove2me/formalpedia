@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9c.Thm_UpperTheory_Lit_Rallis_graph_finDim_mem_of_pointwise_tendsto
 -- name    : UpperTheory.Lit.Rallis.graph_finDim_mem_of_pointwise_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:35:24.24727+00:00
 -- url     : https://prove2.me/theorems/789cf276-e0d5-5595-9a66-f911df5defb7

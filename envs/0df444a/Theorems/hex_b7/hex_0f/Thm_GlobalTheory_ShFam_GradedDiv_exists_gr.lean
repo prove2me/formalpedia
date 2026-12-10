@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_0f.Thm_GlobalTheory_ShFam_GradedDiv_exists_gr
 -- name    : GlobalTheory.ShFam.GradedDiv.exists_gr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:41:55.356405+00:00
 -- url     : https://prove2.me/theorems/b70fc83c-1ad3-5bb6-9681-183d54a8b5b6

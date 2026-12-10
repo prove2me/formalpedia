@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_6e.Thm_Formalism_L2_GlobalTheoryTheory_ConcN_linkIRR_of_allRows
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcN.linkIRR_of_allRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:41:44.966407+00:00
 -- url     : https://prove2.me/theorems/0e6ebcd2-a22e-5a29-8017-b88634e8be93

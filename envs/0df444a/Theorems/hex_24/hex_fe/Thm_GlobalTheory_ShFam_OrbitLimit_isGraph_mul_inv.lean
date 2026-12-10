@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_fe.Thm_GlobalTheory_ShFam_OrbitLimit_isGraph_mul_inv
 -- name    : GlobalTheory.ShFam.OrbitLimit.isGraph_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:46:47.0071+00:00
 -- url     : https://prove2.me/theorems/24fe2fb3-ebb1-5cbe-b478-05ecb77476e3

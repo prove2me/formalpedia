@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_82.Thm_GlobalTheory_T_embRel_atRealPlace_of_unitaryEmbedding
 -- name    : GlobalTheory.T.embRel_atRealPlace_of_unitaryEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:03:50.333938+00:00
 -- url     : https://prove2.me/theorems/5a825355-8a19-5b59-b7b5-0c3c80bb1126

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a5.Thm_Formalism_L2_Col_tam_move
 -- name    : Formalism.L2.Col.tam_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:41:30.499485+00:00
 -- url     : https://prove2.me/theorems/8ba586a1-e6e1-58ba-bcd9-949d13b9b825

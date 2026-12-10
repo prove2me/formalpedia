@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_9a.Thm_GlobalTheory_HCF_Tail_mem_band_ratGL_mul
 -- name    : GlobalTheory.HCF.Tail.mem_band_ratGL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:59:45.396396+00:00
 -- url     : https://prove2.me/theorems/749a08e1-1ddc-50c4-ac8c-fa796f4c27fc

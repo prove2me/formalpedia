@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_08.Thm_GlobalTheory_T_exists_smul_of_twistedPullbacks_sameBundle
 -- name    : GlobalTheory.T.exists_smul_of_twistedPullbacks_sameBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:10:18.486285+00:00
 -- url     : https://prove2.me/theorems/cd086d55-eda3-5008-9a0d-b4ded314a64c

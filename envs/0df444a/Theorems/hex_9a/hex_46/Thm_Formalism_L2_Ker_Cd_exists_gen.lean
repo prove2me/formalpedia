@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_46.Thm_Formalism_L2_Ker_Cd_exists_gen
 -- name    : Formalism.L2.Ker.Cd.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:06:43.677175+00:00
 -- url     : https://prove2.me/theorems/9a46b78f-8bbc-5f6d-b524-8afe562d6414

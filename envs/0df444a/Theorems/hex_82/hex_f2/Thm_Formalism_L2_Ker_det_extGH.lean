@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_f2.Thm_Formalism_L2_Ker_det_extGH
 -- name    : Formalism.L2.Ker.det_extGH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:03:28.568417+00:00
 -- url     : https://prove2.me/theorems/82f28138-ca44-5c14-b7dd-7cb5c6e3723e

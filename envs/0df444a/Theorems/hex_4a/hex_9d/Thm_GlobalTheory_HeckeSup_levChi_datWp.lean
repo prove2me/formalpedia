@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_9d.Thm_GlobalTheory_HeckeSup_levChi_datWp
 -- name    : GlobalTheory.HeckeSup.levChi_datWp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:09:52.658478+00:00
 -- url     : https://prove2.me/theorems/4a9dcfdd-f91d-5cdd-8e23-1ee1732d5958

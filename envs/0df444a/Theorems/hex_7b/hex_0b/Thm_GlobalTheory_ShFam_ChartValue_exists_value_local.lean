@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_0b.Thm_GlobalTheory_ShFam_ChartValue_exists_value_local
 -- name    : GlobalTheory.ShFam.ChartValue.exists_value_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:32:56.929787+00:00
 -- url     : https://prove2.me/theorems/7b0b7ad8-73f1-591c-9f02-db459cdb8984

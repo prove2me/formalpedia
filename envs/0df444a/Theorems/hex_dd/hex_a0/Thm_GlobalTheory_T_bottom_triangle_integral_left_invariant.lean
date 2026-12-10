@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a0.Thm_GlobalTheory_T_bottom_triangle_integral_left_invariant
 -- name    : GlobalTheory.T.bottom_triangle_integral_left_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:37:20.09542+00:00
 -- url     : https://prove2.me/theorems/dda0421d-6e5d-5ae1-8819-764555ac33a4

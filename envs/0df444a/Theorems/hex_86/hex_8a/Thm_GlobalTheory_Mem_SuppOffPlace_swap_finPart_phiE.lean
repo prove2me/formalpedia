@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_8a.Thm_GlobalTheory_Mem_SuppOffPlace_swap_finPart_phiE
 -- name    : GlobalTheory.Mem.SuppOffPlace.swap_finPart_phiE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:31:17.329143+00:00
 -- url     : https://prove2.me/theorems/868aed19-ea83-5815-bb0e-b5ac114ff891

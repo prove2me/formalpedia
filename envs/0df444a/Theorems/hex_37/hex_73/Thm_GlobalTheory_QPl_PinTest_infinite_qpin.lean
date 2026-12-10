@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_73.Thm_GlobalTheory_QPl_PinTest_infinite_qpin
 -- name    : GlobalTheory.QPl.PinTest.infinite_qpin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:38:13.186531+00:00
 -- url     : https://prove2.me/theorems/377394a6-4e55-5344-8021-3871401f8eb5

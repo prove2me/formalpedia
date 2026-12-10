@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_28.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_hform_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.hform_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:07:47.329138+00:00
 -- url     : https://prove2.me/theorems/53289d57-76a7-52f7-8d65-875490c75bec

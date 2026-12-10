@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_7f.Thm_Formalism_L2_Ker_Cd_span_range_emb4_eq_top
 -- name    : Formalism.L2.Ker.Cd.span_range_emb4_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:03:31.548386+00:00
 -- url     : https://prove2.me/theorems/bc7f09ae-14e6-514f-9673-eed4f3785f06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_4e.Thm_GlobalTheory_MBLow_Cl_FJD_norm_thT_le_corners
 -- name    : GlobalTheory.MBLow.Cl.FJD.norm_thT_le_corners
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:09:39.268333+00:00
 -- url     : https://prove2.me/theorems/954e3487-2fb2-5ae4-bae1-9a9f67114c9d

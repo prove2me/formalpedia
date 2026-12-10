@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_13.Thm_GlobalTheory_Mem_HFld_Transp_chiC_apply
 -- name    : GlobalTheory.Mem.HFld.Transp.chiC_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:31:07.915163+00:00
 -- url     : https://prove2.me/theorems/6c13201c-3201-5094-94c9-eb2418ad6e54

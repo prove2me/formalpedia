@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_94.Thm_GlobalTheory_TotalFrame_frame_at
 -- name    : GlobalTheory.TotalFrame.frame_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:39:36.989846+00:00
 -- url     : https://prove2.me/theorems/3a940f50-464e-5cfc-9fa3-8de6bc054548

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_30.Thm_GlobalTheory_TopIntegral_isDefinite_last
 -- name    : GlobalTheory.TopIntegral.isDefinite_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:46:14.004387+00:00
 -- url     : https://prove2.me/theorems/cc30f307-92ec-5083-b31d-e3dd5ecaa9ee

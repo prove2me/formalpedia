@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_10.Thm_GlobalTheory_TotalFrame_fn_ext_affine
 -- name    : GlobalTheory.TotalFrame.fn_ext_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:35:45.706163+00:00
 -- url     : https://prove2.me/theorems/ff10a78f-7ecf-5ec9-8215-bf55e5ecf021

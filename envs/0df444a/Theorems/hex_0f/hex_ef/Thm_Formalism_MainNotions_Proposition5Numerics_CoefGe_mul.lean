@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ef.Thm_Formalism_MainNotions_Proposition5Numerics_CoefGe_mul
 -- name    : Formalism.MainNotions.Proposition5Numerics.CoefGe.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:42:05.358874+00:00
 -- url     : https://prove2.me/theorems/0fef571a-11f9-58db-8ec6-8ed675c2309d

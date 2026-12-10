@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ab.Thm_GlobalTheory_T_rowLattices_metrics_agree_of_realGroupTheorems
 -- name    : GlobalTheory.T.rowLattices_metrics_agree_of_realGroupTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:49:35.205617+00:00
 -- url     : https://prove2.me/theorems/1cabca98-4c05-52bb-a54e-94bd42baf027

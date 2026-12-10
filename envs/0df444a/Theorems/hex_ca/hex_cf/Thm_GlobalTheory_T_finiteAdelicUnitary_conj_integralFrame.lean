@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cf.Thm_GlobalTheory_T_finiteAdelicUnitary_conj_integralFrame
 -- name    : GlobalTheory.T.finiteAdelicUnitary_conj_integralFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:06:26.901483+00:00
 -- url     : https://prove2.me/theorems/cacf8078-0233-5583-bfff-37d5add96576

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_18.Thm_GlobalTheory_DblPolArch_bx_zero_right
 -- name    : GlobalTheory.DblPolArch.bx_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:03:49.583483+00:00
 -- url     : https://prove2.me/theorems/3718f5b0-1fdb-535a-8a99-11c4f643b404

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_47.Thm_GlobalTheory_CompanionTheory_Ar_Rec_BergDual_goodOf_goodOf
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.BergDual.goodOf_goodOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:07:51.23125+00:00
 -- url     : https://prove2.me/theorems/9a478d23-3705-5793-b9c8-6ea364d29579

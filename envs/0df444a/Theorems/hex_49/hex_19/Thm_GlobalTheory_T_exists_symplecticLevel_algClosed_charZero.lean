@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_19.Thm_GlobalTheory_T_exists_symplecticLevel_algClosed_charZero
 -- name    : GlobalTheory.T.exists_symplecticLevel_algClosed_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:44:09.327705+00:00
 -- url     : https://prove2.me/theorems/491987f0-736e-530a-98ba-038089b8f063

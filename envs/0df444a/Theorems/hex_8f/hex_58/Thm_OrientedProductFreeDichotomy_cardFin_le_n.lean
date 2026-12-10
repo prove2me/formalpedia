@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_58.Thm_OrientedProductFreeDichotomy_cardFin_le_n
 -- name    : OrientedProductFreeDichotomy.cardFin_le_n
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:44:50.740131+00:00
 -- url     : https://prove2.me/theorems/8f587645-7930-5aea-8add-c48389c6476f

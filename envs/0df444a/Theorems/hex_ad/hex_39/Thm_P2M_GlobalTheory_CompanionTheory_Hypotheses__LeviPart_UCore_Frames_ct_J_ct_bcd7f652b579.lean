@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_39.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_ct_J_ct_bcd7f652b579
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_ct_J_ct_bcd7f652b579
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:38:18.619312+00:00
 -- url     : https://prove2.me/theorems/ad3940ac-fdac-5597-a294-5be4f7b73bbd

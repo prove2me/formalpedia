@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_20.Thm_GlobalTheory_Mem_R3_MetBase_metric_base_fixed
 -- name    : GlobalTheory.Mem.R3.MetBase.metric_base_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:38:32.479158+00:00
 -- url     : https://prove2.me/theorems/99209ae1-0fc5-5fd6-9898-6f3b55c55d63

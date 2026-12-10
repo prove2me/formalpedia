@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_02.Thm_GlobalTheory_CompanionTheory_Ar_Rec_BergDual_goodTwist_cases
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.BergDual.goodTwist_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:03:32.204745+00:00
 -- url     : https://prove2.me/theorems/ca02592c-f299-5516-9395-7a4ed6b4988c

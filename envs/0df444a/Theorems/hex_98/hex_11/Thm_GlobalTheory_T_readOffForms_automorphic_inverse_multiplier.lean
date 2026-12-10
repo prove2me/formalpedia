@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_11.Thm_GlobalTheory_T_readOffForms_automorphic_inverse_multiplier
 -- name    : GlobalTheory.T.readOffForms_automorphic_inverse_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:05.811724+00:00
 -- url     : https://prove2.me/theorems/98111a57-ed05-5398-9fb6-8d9b82ceb7b8

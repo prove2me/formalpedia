@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_36.Thm_GlobalTheory_IndepFibre_lin_mul
 -- name    : GlobalTheory.IndepFibre.lin_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:15:24.700165+00:00
 -- url     : https://prove2.me/theorems/7f3629a9-80ba-5c9c-a37a-b4149f146e40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_02.Thm_P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_fmTr__7905962217d6
 -- name    : P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_fmTr__7905962217d6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:12:44.450845+00:00
 -- url     : https://prove2.me/theorems/64025cb3-54ce-5378-b508-e344359fe038

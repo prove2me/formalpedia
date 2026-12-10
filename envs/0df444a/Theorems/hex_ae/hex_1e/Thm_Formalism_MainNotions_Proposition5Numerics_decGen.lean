@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_1e.Thm_Formalism_MainNotions_Proposition5Numerics_decGen
 -- name    : Formalism.MainNotions.Proposition5Numerics.decGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:47:16.266993+00:00
 -- url     : https://prove2.me/theorems/ae1e27dd-25a8-5e74-9fa9-94ee59e6e7f8

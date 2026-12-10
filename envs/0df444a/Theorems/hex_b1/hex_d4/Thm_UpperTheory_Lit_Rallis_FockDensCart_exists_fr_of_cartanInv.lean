@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d4.Thm_UpperTheory_Lit_Rallis_FockDensCart_exists_fr_of_cartanInv
 -- name    : UpperTheory.Lit.Rallis.FockDensCart.exists_fr_of_cartanInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:32:28.732865+00:00
 -- url     : https://prove2.me/theorems/b1d49837-f2bd-5a05-bb53-a1d2f63e395b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_88.Thm_GlobalTheory_IkedaK_om_mul_apply
 -- name    : GlobalTheory.IkedaK.om_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:46:10.952912+00:00
 -- url     : https://prove2.me/theorems/fa8824a3-7840-51eb-9943-24304fd93150

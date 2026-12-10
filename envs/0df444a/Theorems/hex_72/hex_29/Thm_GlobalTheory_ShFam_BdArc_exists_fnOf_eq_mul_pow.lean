@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_29.Thm_GlobalTheory_ShFam_BdArc_exists_fnOf_eq_mul_pow
 -- name    : GlobalTheory.ShFam.BdArc.exists_fnOf_eq_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:13:54.957169+00:00
 -- url     : https://prove2.me/theorems/722981e5-3be0-50b9-9ee8-b1864818c9d6

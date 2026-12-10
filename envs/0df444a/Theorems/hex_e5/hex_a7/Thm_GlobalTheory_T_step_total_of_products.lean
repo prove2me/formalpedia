@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a7.Thm_GlobalTheory_T_step_total_of_products
 -- name    : GlobalTheory.T.step_total_of_products
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:44:44.271752+00:00
 -- url     : https://prove2.me/theorems/e5a7b294-6fb5-59d3-9b54-9fde88bdb488

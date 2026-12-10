@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_57.Thm_GlobalTheory_MBLow_Cl_eq_of_fnT
 -- name    : GlobalTheory.MBLow.Cl.eq_of_fnT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:10:32.243252+00:00
 -- url     : https://prove2.me/theorems/3a570a02-73f3-5544-a106-d6091096d04f

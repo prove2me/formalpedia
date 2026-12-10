@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_53.Thm_GlobalTheory_SpanBall_span_gen
 -- name    : GlobalTheory.SpanBall.span_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:33:12.350258+00:00
 -- url     : https://prove2.me/theorems/3a537c3e-d7d7-5c81-8610-9373d1834fcb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_6e.Thm_GlobalTheory_UnitCharCong_nu_eq
 -- name    : GlobalTheory.UnitCharCong.nu_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:22:49.02936+00:00
 -- url     : https://prove2.me/theorems/646e936b-3f9c-5487-978b-227e4f285110

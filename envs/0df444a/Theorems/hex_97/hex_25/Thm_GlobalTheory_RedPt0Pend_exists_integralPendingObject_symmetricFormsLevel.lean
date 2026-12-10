@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_25.Thm_GlobalTheory_RedPt0Pend_exists_integralPendingObject_symmetricFormsLevel
 -- name    : GlobalTheory.RedPt0Pend.exists_integralPendingObject_symmetricFormsLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:43:08.545241+00:00
 -- url     : https://prove2.me/theorems/972523d2-4d56-5b51-a9d7-9ce8c7622f77

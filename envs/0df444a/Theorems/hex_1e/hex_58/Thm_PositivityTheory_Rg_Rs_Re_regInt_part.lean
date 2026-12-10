@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_58.Thm_PositivityTheory_Rg_Rs_Re_regInt_part
 -- name    : PositivityTheory.Rg.Rs.Re.regInt_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:32:31.96326+00:00
 -- url     : https://prove2.me/theorems/1e58a18c-13b7-5e2b-856a-3cb4863cf5d5

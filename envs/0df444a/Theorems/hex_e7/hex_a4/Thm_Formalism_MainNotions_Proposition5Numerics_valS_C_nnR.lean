@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a4.Thm_Formalism_MainNotions_Proposition5Numerics_valS_C_nnR
 -- name    : Formalism.MainNotions.Proposition5Numerics.valS_C_nnR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:06:34.399574+00:00
 -- url     : https://prove2.me/theorems/e7a4124c-daec-51db-b1d2-50c0d3642f2b

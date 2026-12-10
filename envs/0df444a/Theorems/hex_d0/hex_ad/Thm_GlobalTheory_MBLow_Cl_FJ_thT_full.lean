@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ad.Thm_GlobalTheory_MBLow_Cl_FJ_thT_full
 -- name    : GlobalTheory.MBLow.Cl.FJ.thT_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:54:55.742597+00:00
 -- url     : https://prove2.me/theorems/d0ad1c9a-abe6-5f28-a36c-a27c35f675e2

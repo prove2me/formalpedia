@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c0.Thm_Prove2MeUpperLowerLurothInterval_Ioc_subset_setSum_of_closure
 -- name    : Prove2MeUpperLowerLurothInterval.Ioc_subset_setSum_of_closure
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-09T10:16:31.356462+00:00
 -- url     : https://prove2.me/theorems/33c03b43-e315-52ab-9a3b-e6af33e9511b

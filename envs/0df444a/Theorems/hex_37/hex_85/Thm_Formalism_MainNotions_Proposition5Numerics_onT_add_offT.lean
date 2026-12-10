@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_85.Thm_Formalism_MainNotions_Proposition5Numerics_onT_add_offT
 -- name    : Formalism.MainNotions.Proposition5Numerics.onT_add_offT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:05:26.977973+00:00
 -- url     : https://prove2.me/theorems/3785fc78-68f6-5df3-a315-ac01c286c0df

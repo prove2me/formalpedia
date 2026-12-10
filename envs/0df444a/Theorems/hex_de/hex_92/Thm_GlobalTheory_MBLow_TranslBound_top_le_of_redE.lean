@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_92.Thm_GlobalTheory_MBLow_TranslBound_top_le_of_redE
 -- name    : GlobalTheory.MBLow.TranslBound.top_le_of_redE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:49:51.478892+00:00
 -- url     : https://prove2.me/theorems/de92de83-f1df-5676-86d2-04664af09130

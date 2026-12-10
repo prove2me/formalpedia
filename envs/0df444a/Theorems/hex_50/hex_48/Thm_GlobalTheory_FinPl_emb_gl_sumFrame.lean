@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_48.Thm_GlobalTheory_FinPl_emb_gl_sumFrame
 -- name    : GlobalTheory.FinPl.emb_gl_sumFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:10:22.927637+00:00
 -- url     : https://prove2.me/theorems/50488f0b-ea66-5dd1-839d-333b5f05d986

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e2.Thm_Formalism_L2_Ker_Cd_formV_herm
 -- name    : Formalism.L2.Ker.Cd.formV_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:02:47.243935+00:00
 -- url     : https://prove2.me/theorems/a6e2d696-d386-5d45-b9ef-637bde397223

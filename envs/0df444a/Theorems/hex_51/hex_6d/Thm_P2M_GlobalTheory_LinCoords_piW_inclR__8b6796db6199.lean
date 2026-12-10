@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_6d.Thm_P2M_GlobalTheory_LinCoords_piW_inclR__8b6796db6199
 -- name    : P2M_GlobalTheory_LinCoords_piW_inclR__8b6796db6199
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:39:03.286312+00:00
 -- url     : https://prove2.me/theorems/516d37d2-b082-5071-b650-1b21a5fc988f

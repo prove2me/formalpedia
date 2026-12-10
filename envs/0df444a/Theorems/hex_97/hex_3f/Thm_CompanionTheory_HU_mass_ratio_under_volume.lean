@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_3f.Thm_CompanionTheory_HU_mass_ratio_under_volume
 -- name    : CompanionTheory.HU.mass_ratio_under_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:04:51.338581+00:00
 -- url     : https://prove2.me/theorems/973f7091-d490-56a6-b25f-5a2f97684a7e

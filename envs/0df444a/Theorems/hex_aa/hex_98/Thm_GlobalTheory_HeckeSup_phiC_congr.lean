@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_98.Thm_GlobalTheory_HeckeSup_phiC_congr
 -- name    : GlobalTheory.HeckeSup.phiC_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:50:28.314754+00:00
 -- url     : https://prove2.me/theorems/aa98e6c6-4f4d-5adf-822a-c3afc0cc849c

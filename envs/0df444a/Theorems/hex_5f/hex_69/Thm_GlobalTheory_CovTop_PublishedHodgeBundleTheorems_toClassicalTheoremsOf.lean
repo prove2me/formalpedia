@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_69.Thm_GlobalTheory_CovTop_PublishedHodgeBundleTheorems_toClassicalTheoremsOf
 -- name    : GlobalTheory.CovTop.PublishedHodgeBundleTheorems.toClassicalTheoremsOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:05:35.275522+00:00
 -- url     : https://prove2.me/theorems/5f698d78-6b5b-5eca-9b1c-00b04cc499b1

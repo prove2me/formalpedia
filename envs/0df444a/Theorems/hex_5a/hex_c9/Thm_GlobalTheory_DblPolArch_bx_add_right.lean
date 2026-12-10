@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c9.Thm_GlobalTheory_DblPolArch_bx_add_right
 -- name    : GlobalTheory.DblPolArch.bx_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:03:53.735338+00:00
 -- url     : https://prove2.me/theorems/5ac9533d-943c-5194-b62c-8dfaf55c09c8

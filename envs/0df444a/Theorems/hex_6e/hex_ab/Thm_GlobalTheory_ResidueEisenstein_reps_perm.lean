@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ab.Thm_GlobalTheory_ResidueEisenstein_reps_perm
 -- name    : GlobalTheory.ResidueEisenstein.reps_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:12:03.686258+00:00
 -- url     : https://prove2.me/theorems/6eabb934-2b99-56bd-b166-6a61a3dda64b

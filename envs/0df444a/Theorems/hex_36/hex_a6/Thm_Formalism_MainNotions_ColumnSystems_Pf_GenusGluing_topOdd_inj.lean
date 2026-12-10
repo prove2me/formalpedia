@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a6.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_topOdd_inj
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.topOdd_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:42:18.579968+00:00
 -- url     : https://prove2.me/theorems/36a68ccd-36a6-5f44-8243-eb2e99ba124d

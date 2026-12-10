@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ab.Thm_GlobalTheory_DownInert_hecke_down
 -- name    : GlobalTheory.DownInert.hecke_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:06:16.980241+00:00
 -- url     : https://prove2.me/theorems/66ab1572-5704-561b-af22-673b16e1785e

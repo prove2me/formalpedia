@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_82.Thm_PositivityTheory_jumpWindows_smo_of
 -- name    : PositivityTheory.jumpWindows.smo_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:44:43.07175+00:00
 -- url     : https://prove2.me/theorems/9d82f4b4-e279-5980-90eb-34c3bdb91e5e

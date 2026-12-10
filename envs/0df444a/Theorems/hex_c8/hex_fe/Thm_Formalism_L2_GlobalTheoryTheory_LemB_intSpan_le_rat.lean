@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_fe.Thm_Formalism_L2_GlobalTheoryTheory_LemB_intSpan_le_rat
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.intSpan_le_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:04:53.950309+00:00
 -- url     : https://prove2.me/theorems/c8fee8f2-d9a0-5b41-bfaa-5dac340b892f

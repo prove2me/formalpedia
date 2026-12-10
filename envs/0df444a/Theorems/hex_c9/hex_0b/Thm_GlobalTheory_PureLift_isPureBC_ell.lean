@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_0b.Thm_GlobalTheory_PureLift_isPureBC_ell
 -- name    : GlobalTheory.PureLift.isPureBC_ell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:18:11.893051+00:00
 -- url     : https://prove2.me/theorems/c90b2e2f-c3bc-58f8-b7b1-01f1081f0ab7

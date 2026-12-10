@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8f.Thm_GlobalTheory_Member_ParExist_exists_par_pins_canon
 -- name    : GlobalTheory.Member.ParExist.exists_par_pins_canon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:59:33.629521+00:00
 -- url     : https://prove2.me/theorems/d28f5079-fff1-5db1-bfd2-ac0bbc97e125

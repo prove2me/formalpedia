@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d2.Thm_GlobalTheory_DblPolArch_bx_add_left
 -- name    : GlobalTheory.DblPolArch.bx_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:00:03.476488+00:00
 -- url     : https://prove2.me/theorems/96d291b8-9d6f-5961-ac6a-330d57acf914

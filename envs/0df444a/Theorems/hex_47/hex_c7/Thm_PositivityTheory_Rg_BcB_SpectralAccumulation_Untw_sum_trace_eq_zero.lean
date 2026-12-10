@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c7.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Untw_sum_trace_eq_zero
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Untw.sum_trace_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:44:33.653352+00:00
 -- url     : https://prove2.me/theorems/47c7f198-d817-5637-8509-5aeef48f5063

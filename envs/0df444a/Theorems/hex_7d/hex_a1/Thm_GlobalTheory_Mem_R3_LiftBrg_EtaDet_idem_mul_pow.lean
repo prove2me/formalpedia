@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_a1.Thm_GlobalTheory_Mem_R3_LiftBrg_EtaDet_idem_mul_pow
 -- name    : GlobalTheory.Mem.R3.LiftBrg.EtaDet.idem_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:24:54.761894+00:00
 -- url     : https://prove2.me/theorems/7da1f7c5-61ea-570a-9869-c41ef59b5126

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a2.Thm_GlobalTheory_MBLow_TanVal_sp_comp
 -- name    : GlobalTheory.MBLow.TanVal.sp_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:07:10.154732+00:00
 -- url     : https://prove2.me/theorems/aea250d8-34dd-533a-82fb-de65df80ff07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_45.Thm_GlobalTheory_TransportHeisF_match_pairF
 -- name    : GlobalTheory.TransportHeisF.match_pairF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:02:56.777106+00:00
 -- url     : https://prove2.me/theorems/3445ee6d-fdc0-5fac-b4a1-5fd78966c06c

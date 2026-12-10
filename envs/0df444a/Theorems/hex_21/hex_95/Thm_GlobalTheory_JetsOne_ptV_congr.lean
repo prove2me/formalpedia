@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_95.Thm_GlobalTheory_JetsOne_ptV_congr
 -- name    : GlobalTheory.JetsOne.ptV_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:45:08.392303+00:00
 -- url     : https://prove2.me/theorems/2195c66b-0f1a-53a5-9c64-781f3f8710c2

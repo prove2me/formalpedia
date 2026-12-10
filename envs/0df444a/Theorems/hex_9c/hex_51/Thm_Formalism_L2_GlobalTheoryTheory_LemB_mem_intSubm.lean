@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_51.Thm_Formalism_L2_GlobalTheoryTheory_LemB_mem_intSubm
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.mem_intSubm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:07:39.657298+00:00
 -- url     : https://prove2.me/theorems/9c51e292-b064-5c1a-ac7a-3e64a13324f4

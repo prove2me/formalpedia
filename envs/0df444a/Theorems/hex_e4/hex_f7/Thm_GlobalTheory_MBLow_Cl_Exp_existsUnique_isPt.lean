@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f7.Thm_GlobalTheory_MBLow_Cl_Exp_existsUnique_isPt
 -- name    : GlobalTheory.MBLow.Cl.Exp.existsUnique_isPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:14:01.095414+00:00
 -- url     : https://prove2.me/theorems/e4f7f8fc-ff9a-5f44-9833-8bca0db3d78f

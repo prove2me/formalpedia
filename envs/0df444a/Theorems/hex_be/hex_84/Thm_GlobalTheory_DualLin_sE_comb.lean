@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_84.Thm_GlobalTheory_DualLin_sE_comb
 -- name    : GlobalTheory.DualLin.sE_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:15:30.164684+00:00
 -- url     : https://prove2.me/theorems/be845801-a37a-54f7-a536-5dc471496cb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f6.Thm_GlobalTheory_IndepFibre_indepAlong_iff
 -- name    : GlobalTheory.IndepFibre.indepAlong_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:19:16.490938+00:00
 -- url     : https://prove2.me/theorems/ecf63fba-95b5-5177-acf1-48e738749150

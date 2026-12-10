@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_98.Thm_GlobalTheory_SchrFixFin_isOpen_transFix
 -- name    : GlobalTheory.SchrFixFin.isOpen_transFix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:09:02.551189+00:00
 -- url     : https://prove2.me/theorems/00983ab4-df0a-5bf7-833c-3e20d301a818

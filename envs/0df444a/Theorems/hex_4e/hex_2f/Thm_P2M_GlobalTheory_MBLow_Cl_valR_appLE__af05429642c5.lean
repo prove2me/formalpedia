@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_2f.Thm_P2M_GlobalTheory_MBLow_Cl_valR_appLE__af05429642c5
 -- name    : P2M_GlobalTheory_MBLow_Cl_valR_appLE__af05429642c5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:35:43.892456+00:00
 -- url     : https://prove2.me/theorems/4e2f9cf9-138f-5695-a4dc-1e2c14360003

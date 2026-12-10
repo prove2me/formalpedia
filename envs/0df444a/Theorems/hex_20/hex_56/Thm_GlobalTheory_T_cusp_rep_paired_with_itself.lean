@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_56.Thm_GlobalTheory_T_cusp_rep_paired_with_itself
 -- name    : GlobalTheory.T.cusp_rep_paired_with_itself
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:35:08.941769+00:00
 -- url     : https://prove2.me/theorems/2056b965-4f89-5624-a774-e266415d5428

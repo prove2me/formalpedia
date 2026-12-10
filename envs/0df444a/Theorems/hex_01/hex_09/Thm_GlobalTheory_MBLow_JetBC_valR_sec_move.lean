@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_09.Thm_GlobalTheory_MBLow_JetBC_valR_sec_move
 -- name    : GlobalTheory.MBLow.JetBC.valR_sec_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:21:41.512596+00:00
 -- url     : https://prove2.me/theorems/0109a729-3319-5846-b15c-2ccbdb68f62b

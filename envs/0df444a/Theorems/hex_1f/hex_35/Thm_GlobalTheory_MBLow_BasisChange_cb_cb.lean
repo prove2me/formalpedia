@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_35.Thm_GlobalTheory_MBLow_BasisChange_cb_cb
 -- name    : GlobalTheory.MBLow.BasisChange.cb_cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:56:26.98282+00:00
 -- url     : https://prove2.me/theorems/1f35668f-7f9f-52db-875a-5d55fe9cd1ce

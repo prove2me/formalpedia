@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_79.Thm_Formalism_L2_Ker_scal_law
 -- name    : Formalism.L2.Ker.scal_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:42:12.312791+00:00
 -- url     : https://prove2.me/theorems/e4791089-9311-5989-a28c-5f573fc2dc12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_91.Thm_GlobalTheory_IdeleAA_B_mul_ex
 -- name    : GlobalTheory.IdeleAA.B_mul_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:01:35.562251+00:00
 -- url     : https://prove2.me/theorems/94916e98-2188-5ac6-9509-cee696fd66d7

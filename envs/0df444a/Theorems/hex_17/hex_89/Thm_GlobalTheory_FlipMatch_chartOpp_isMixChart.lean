@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_89.Thm_GlobalTheory_FlipMatch_chartOpp_isMixChart
 -- name    : GlobalTheory.FlipMatch.chartOpp_isMixChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:09:55.114781+00:00
 -- url     : https://prove2.me/theorems/178935be-796c-5b4a-8f5d-527844031f19

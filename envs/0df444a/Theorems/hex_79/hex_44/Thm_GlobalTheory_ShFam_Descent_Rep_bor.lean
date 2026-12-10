@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_44.Thm_GlobalTheory_ShFam_Descent_Rep_bor
 -- name    : GlobalTheory.ShFam.Descent.Rep.bor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:36:44.7308+00:00
 -- url     : https://prove2.me/theorems/7944aad2-768d-518a-bb29-9db0f1850eb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_52.Thm_GlobalTheory_DRFlag_Atlas_affineOpenChart_comp_structure_eq_spMap
 -- name    : GlobalTheory.DRFlag.Atlas.affineOpenChart_comp_structure_eq_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:12:05.516922+00:00
 -- url     : https://prove2.me/theorems/3f52c756-c8c7-537c-99cc-ce16012c338a

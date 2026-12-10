@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_24.Thm_GlobalTheory_MBLow_DimZero_keyOK_zero
 -- name    : GlobalTheory.MBLow.DimZero.keyOK_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:10:32.153688+00:00
 -- url     : https://prove2.me/theorems/88241f9d-bdfd-55da-a8a6-c09ed010ab38

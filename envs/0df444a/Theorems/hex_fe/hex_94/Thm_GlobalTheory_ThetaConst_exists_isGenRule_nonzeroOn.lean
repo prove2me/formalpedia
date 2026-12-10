@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_94.Thm_GlobalTheory_ThetaConst_exists_isGenRule_nonzeroOn
 -- name    : GlobalTheory.ThetaConst.exists_isGenRule_nonzeroOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:50:21.704724+00:00
 -- url     : https://prove2.me/theorems/fe94af26-6a1e-5775-a5a0-1c711f3cf32a

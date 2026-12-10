@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ed.Thm_GlobalTheory_ThetaConst_existsUnique_isTauRule
 -- name    : GlobalTheory.ThetaConst.existsUnique_isTauRule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:14:36.508257+00:00
 -- url     : https://prove2.me/theorems/8eed669d-2305-575a-a8db-f935187d01e4

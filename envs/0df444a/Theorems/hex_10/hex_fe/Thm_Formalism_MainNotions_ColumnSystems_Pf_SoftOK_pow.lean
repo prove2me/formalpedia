@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_fe.Thm_Formalism_MainNotions_ColumnSystems_Pf_SoftOK_pow
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.SoftOK.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T00:59:50.068146+00:00
 -- url     : https://prove2.me/theorems/10fedd84-2504-53db-9ab2-1cab4c1a4ddf

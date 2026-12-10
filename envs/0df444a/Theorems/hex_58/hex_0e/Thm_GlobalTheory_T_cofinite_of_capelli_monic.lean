@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_0e.Thm_GlobalTheory_T_cofinite_of_capelli_monic
 -- name    : GlobalTheory.T.cofinite_of_capelli_monic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:57:14.756036+00:00
 -- url     : https://prove2.me/theorems/580e9148-73f4-5c23-9299-8c9e1033f94e

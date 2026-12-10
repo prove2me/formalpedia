@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_9f.Thm_GlobalTheory_T_isotropicFlow_majorant_cauchySchwarz
 -- name    : GlobalTheory.T.isotropicFlow_majorant_cauchySchwarz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:09:22.586218+00:00
 -- url     : https://prove2.me/theorems/379fd670-0af7-5a1f-9691-fbf71e828b60

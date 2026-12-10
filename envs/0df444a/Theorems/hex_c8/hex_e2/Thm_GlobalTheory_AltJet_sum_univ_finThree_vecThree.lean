@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e2.Thm_GlobalTheory_AltJet_sum_univ_finThree_vecThree
 -- name    : GlobalTheory.AltJet.sum_univ_finThree_vecThree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:49:36.131392+00:00
 -- url     : https://prove2.me/theorems/c8e24fcf-2090-5d3f-a3e7-39834ea9bb5d

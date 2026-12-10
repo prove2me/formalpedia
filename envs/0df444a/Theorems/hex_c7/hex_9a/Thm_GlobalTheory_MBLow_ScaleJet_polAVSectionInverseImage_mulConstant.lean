@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_9a.Thm_GlobalTheory_MBLow_ScaleJet_polAVSectionInverseImage_mulConstant
 -- name    : GlobalTheory.MBLow.ScaleJet.polAVSectionInverseImage_mulConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:56:54.929665+00:00
 -- url     : https://prove2.me/theorems/c79a6395-76ef-5711-be27-5623c330f866

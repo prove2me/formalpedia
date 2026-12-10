@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_cd.Thm_GlobalTheory_StripBorel_eInf_mul_eq
 -- name    : GlobalTheory.StripBorel.eInf_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:07:45.107821+00:00
 -- url     : https://prove2.me/theorems/d7cd3c3b-4f81-5635-b2e5-9d2d7e4d50be

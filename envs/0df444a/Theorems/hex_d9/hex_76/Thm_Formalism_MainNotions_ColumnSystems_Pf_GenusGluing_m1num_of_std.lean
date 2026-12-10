@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_76.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_m1num_of_std
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.m1num_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:13:00.771265+00:00
 -- url     : https://prove2.me/theorems/d97659a7-54c3-5c96-aff2-fa553ac9f647

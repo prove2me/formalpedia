@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a9.Thm_GlobalTheory_KTClass_tsum_conj_eq_classKernel
 -- name    : GlobalTheory.KTClass.tsum_conj_eq_classKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:09:39.267065+00:00
 -- url     : https://prove2.me/theorems/62a95ea8-33c3-513c-a8e9-431297d71fe4

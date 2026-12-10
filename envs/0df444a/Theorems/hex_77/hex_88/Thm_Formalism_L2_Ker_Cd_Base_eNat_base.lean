@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_88.Thm_Formalism_L2_Ker_Cd_Base_eNat_base
 -- name    : Formalism.L2.Ker.Cd.Base.eNat_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:10:33.48101+00:00
 -- url     : https://prove2.me/theorems/77881408-7383-50c9-ba43-7285306da1f9

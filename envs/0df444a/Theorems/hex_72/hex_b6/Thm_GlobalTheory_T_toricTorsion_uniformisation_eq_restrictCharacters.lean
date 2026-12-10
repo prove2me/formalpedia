@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b6.Thm_GlobalTheory_T_toricTorsion_uniformisation_eq_restrictCharacters
 -- name    : GlobalTheory.T.toricTorsion_uniformisation_eq_restrictCharacters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:19:09.871537+00:00
 -- url     : https://prove2.me/theorems/72b681b2-f07f-5307-85f7-1484f96a121e

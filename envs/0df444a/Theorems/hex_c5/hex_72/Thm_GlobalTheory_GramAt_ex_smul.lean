@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_72.Thm_GlobalTheory_GramAt_ex_smul
 -- name    : GlobalTheory.GramAt.ex_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:06:57.353947+00:00
 -- url     : https://prove2.me/theorems/c572a962-edf4-5371-9033-84cd7077164e

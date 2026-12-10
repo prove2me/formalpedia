@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_45.Thm_Formalism_L2_Ker_Cd_Base_chiFac_norm
 -- name    : Formalism.L2.Ker.Cd.Base.chiFac_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:10:38.542659+00:00
 -- url     : https://prove2.me/theorems/8b453aa3-c6f4-53ec-9f5a-0d8d4749ac73

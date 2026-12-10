@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_85.Thm_GlobalTheory_PtNorm_inf_gen_eq
 -- name    : GlobalTheory.PtNorm.inf_gen_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:11:26.204204+00:00
 -- url     : https://prove2.me/theorems/728515d3-adf8-56c1-8c47-5d84dc0a990f

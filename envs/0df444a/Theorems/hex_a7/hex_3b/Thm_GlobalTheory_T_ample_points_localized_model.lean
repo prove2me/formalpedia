@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3b.Thm_GlobalTheory_T_ample_points_localized_model
 -- name    : GlobalTheory.T.ample_points_localized_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:55:31.774622+00:00
 -- url     : https://prove2.me/theorems/a73bb0ea-f329-50df-a1c5-d9aa33cf8a57

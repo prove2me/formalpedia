@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_74.Thm_GlobalTheory_LinkProd_lnk_point
 -- name    : GlobalTheory.LinkProd.lnk_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:05:07.093047+00:00
 -- url     : https://prove2.me/theorems/01748d07-3a83-5db0-abf3-cf6efb980548

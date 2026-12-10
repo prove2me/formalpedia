@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_58.Thm_Formalism_L2_SG_Pf_rowMainEqC_of_shared2
 -- name    : Formalism.L2.SG.Pf.rowMainEqC_of_shared2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:43:05.66376+00:00
 -- url     : https://prove2.me/theorems/da58548f-3573-5135-8fde-3101badd0af1

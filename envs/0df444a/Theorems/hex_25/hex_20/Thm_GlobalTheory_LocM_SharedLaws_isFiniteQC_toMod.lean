@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_20.Thm_GlobalTheory_LocM_SharedLaws_isFiniteQC_toMod
 -- name    : GlobalTheory.LocM.SharedLaws.isFiniteQC_toMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:06:35.684664+00:00
 -- url     : https://prove2.me/theorems/25202239-82b7-5b53-805f-ea7e40732a24

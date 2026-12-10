@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_76.Thm_GlobalTheory_ChernReg_rho_zero
 -- name    : GlobalTheory.ChernReg.rho_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:18:44.509249+00:00
 -- url     : https://prove2.me/theorems/be76a8d3-ccf2-5569-b73f-ed0ba3951d3f

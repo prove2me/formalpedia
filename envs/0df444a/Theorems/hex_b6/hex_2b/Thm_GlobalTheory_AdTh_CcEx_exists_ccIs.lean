@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_2b.Thm_GlobalTheory_AdTh_CcEx_exists_ccIs
 -- name    : GlobalTheory.AdTh.CcEx.exists_ccIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:19:27.283916+00:00
 -- url     : https://prove2.me/theorems/b62bddba-5dfe-5c30-afa6-5b825341ff30

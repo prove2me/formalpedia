@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_3e.Thm_Formalism_L2_Col_qdf_toGLm_ratHom
 -- name    : Formalism.L2.Col.qdf_toGLm_ratHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:08:15.392168+00:00
 -- url     : https://prove2.me/theorems/ff3e1d48-2a8a-567c-b158-623ce71b754a

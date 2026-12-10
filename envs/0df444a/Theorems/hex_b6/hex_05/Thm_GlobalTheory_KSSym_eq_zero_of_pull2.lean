@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_05.Thm_GlobalTheory_KSSym_eq_zero_of_pull2
 -- name    : GlobalTheory.KSSym.eq_zero_of_pull2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:09:40.682789+00:00
 -- url     : https://prove2.me/theorems/b6055ebe-9384-5964-9b27-405b9637a6fc

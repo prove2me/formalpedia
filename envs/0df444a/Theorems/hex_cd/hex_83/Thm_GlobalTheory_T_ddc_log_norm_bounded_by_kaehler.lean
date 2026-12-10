@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_83.Thm_GlobalTheory_T_ddc_log_norm_bounded_by_kaehler
 -- name    : GlobalTheory.T.ddc_log_norm_bounded_by_kaehler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:40:00.608897+00:00
 -- url     : https://prove2.me/theorems/cd83d332-e5df-5768-a1d6-a4c55c0829be

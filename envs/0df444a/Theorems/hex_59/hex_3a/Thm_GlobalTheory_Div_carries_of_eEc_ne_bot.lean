@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3a.Thm_GlobalTheory_Div_carries_of_eEc_ne_bot
 -- name    : GlobalTheory.Div.carries_of_eEc_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:00:20.240104+00:00
 -- url     : https://prove2.me/theorems/593aa129-6a9f-59ae-aeb4-8b6e58434a2a

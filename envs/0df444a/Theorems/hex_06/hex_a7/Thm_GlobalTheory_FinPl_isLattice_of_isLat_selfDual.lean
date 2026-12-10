@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a7.Thm_GlobalTheory_FinPl_isLattice_of_isLat_selfDual
 -- name    : GlobalTheory.FinPl.isLattice_of_isLat_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:11:31.379168+00:00
 -- url     : https://prove2.me/theorems/06a78dcc-e7f9-5c98-874c-497f3aba1590

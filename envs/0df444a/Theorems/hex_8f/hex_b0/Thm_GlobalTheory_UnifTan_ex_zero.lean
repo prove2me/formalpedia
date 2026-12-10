@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b0.Thm_GlobalTheory_UnifTan_ex_zero
 -- name    : GlobalTheory.UnifTan.ex_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:57.363561+00:00
 -- url     : https://prove2.me/theorems/8fb09a3c-4eca-5d63-8ce6-c4eb36c276a2

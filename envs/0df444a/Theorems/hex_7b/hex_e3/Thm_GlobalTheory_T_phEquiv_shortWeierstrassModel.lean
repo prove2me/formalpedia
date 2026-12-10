@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e3.Thm_GlobalTheory_T_phEquiv_shortWeierstrassModel
 -- name    : GlobalTheory.T.phEquiv_shortWeierstrassModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:31:27.72564+00:00
 -- url     : https://prove2.me/theorems/7be366de-301b-5df9-997b-404df09d5fea

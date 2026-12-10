@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e6.Thm_GlobalTheory_IntFam_TermLift_formEq
 -- name    : GlobalTheory.IntFam.TermLift.formEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:11:12.157595+00:00
 -- url     : https://prove2.me/theorems/dce69a64-79fa-50ea-812c-4f0ddc6aff19

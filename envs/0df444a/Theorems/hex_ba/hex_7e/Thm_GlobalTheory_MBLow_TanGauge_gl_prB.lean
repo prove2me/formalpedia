@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_7e.Thm_GlobalTheory_MBLow_TanGauge_gl_prB
 -- name    : GlobalTheory.MBLow.TanGauge.gl_prB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:13:00.846107+00:00
 -- url     : https://prove2.me/theorems/ba7eda9a-4363-5a10-a14c-2c33eac7c745

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_8c.Thm_GlobalTheory_MBLow_Cl_FJD_half_bF
 -- name    : GlobalTheory.MBLow.Cl.FJD.half_bF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:09:24.917964+00:00
 -- url     : https://prove2.me/theorems/958c6259-bf1c-5a2b-87e9-7eefa6ef0642

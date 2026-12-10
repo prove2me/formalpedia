@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_13.Thm_GlobalTheory_AnnIso_pairing_vanishes_of_annihilator_isotropic
 -- name    : GlobalTheory.AnnIso.pairing_vanishes_of_annihilator_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:49:51.317999+00:00
 -- url     : https://prove2.me/theorems/a1138b3a-6117-570c-8713-f764e308f1cc

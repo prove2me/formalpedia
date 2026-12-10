@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_1b.Thm_Formalism_MainNotions_ColumnSystems_Pf_EhatT_eq_sum
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.EhatT_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:42:05.912296+00:00
 -- url     : https://prove2.me/theorems/b51b7500-3b6b-5e13-b294-6d2057cff1bb

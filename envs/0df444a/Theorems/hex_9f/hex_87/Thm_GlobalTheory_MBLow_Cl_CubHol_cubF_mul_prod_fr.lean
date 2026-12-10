@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_87.Thm_GlobalTheory_MBLow_Cl_CubHol_cubF_mul_prod_fr
 -- name    : GlobalTheory.MBLow.Cl.CubHol.cubF_mul_prod_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:06:34.579687+00:00
 -- url     : https://prove2.me/theorems/9f8787d5-a15c-508e-a425-118c3689b529

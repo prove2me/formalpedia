@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c6.Thm_GlobalTheory_SplitLat_isLattice_std
 -- name    : GlobalTheory.SplitLat.isLattice_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:16:15.817197+00:00
 -- url     : https://prove2.me/theorems/61c67801-a8a9-5024-ad89-2da037c891c7

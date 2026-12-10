@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_f7.Thm_GlobalTheory_JSW_KirSemi_gl_af_ext
 -- name    : GlobalTheory.JSW.KirSemi.gl_af_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:07:26.183652+00:00
 -- url     : https://prove2.me/theorems/bff77009-814d-5297-9035-446786e4adcb

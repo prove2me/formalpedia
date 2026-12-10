@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f0.Thm_GlobalTheory_LinExactAt_norm_idele_chart
 -- name    : GlobalTheory.LinExactAt.norm_idele_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:06:43.032616+00:00
 -- url     : https://prove2.me/theorems/15f0f04a-0700-51e5-96f0-7911187b5213

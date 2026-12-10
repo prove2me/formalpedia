@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_26.Thm_GlobalTheory_ShFam_DivFam_spMap_conj_conj
 -- name    : GlobalTheory.ShFam.DivFam.spMap_conj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:31:04.799908+00:00
 -- url     : https://prove2.me/theorems/4726824f-bb4a-5d3c-b322-562b5f3d1cce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_10.Thm_GlobalTheory_T_liftLevelType_trivial_splitPlaceSupport
 -- name    : GlobalTheory.T.liftLevelType_trivial_splitPlaceSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:09:16.544639+00:00
 -- url     : https://prove2.me/theorems/33106cd9-4602-5987-9945-150f9094e998

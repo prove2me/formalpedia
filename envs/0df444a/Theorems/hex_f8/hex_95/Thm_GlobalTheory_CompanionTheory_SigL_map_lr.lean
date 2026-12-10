@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_95.Thm_GlobalTheory_CompanionTheory_SigL_map_lr
 -- name    : GlobalTheory.CompanionTheory.SigL.map_lr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:52:49.572073+00:00
 -- url     : https://prove2.me/theorems/f89563df-2158-520a-964e-0b05a9f7fbbd

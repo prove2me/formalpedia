@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_7c.Thm_GlobalTheory_CenAvg_exists_central_average_uniform
 -- name    : GlobalTheory.CenAvg.exists_central_average_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:47:24.203755+00:00
 -- url     : https://prove2.me/theorems/d77c2706-022c-54ca-b88f-495542117c1a

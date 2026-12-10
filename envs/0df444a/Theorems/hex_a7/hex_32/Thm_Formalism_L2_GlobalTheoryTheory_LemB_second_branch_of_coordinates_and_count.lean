@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_32.Thm_Formalism_L2_GlobalTheoryTheory_LemB_second_branch_of_coordinates_and_count
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.second_branch_of_coordinates_and_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:04:48.2727+00:00
 -- url     : https://prove2.me/theorems/a7328956-b8a3-53b9-aa52-b99748ad5974

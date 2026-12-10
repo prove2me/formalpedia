@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f3.Thm_P2M_GlobalTheory_MBLow_AbKey_res_res__e9e74578923b
 -- name    : P2M_GlobalTheory_MBLow_AbKey_res_res__e9e74578923b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:36:13.803523+00:00
 -- url     : https://prove2.me/theorems/bcf3f250-9c5c-55be-b5f9-b87494282f89

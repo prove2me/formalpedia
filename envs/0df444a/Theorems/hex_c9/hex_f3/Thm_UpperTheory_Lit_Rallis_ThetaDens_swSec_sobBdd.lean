@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f3.Thm_UpperTheory_Lit_Rallis_ThetaDens_swSec_sobBdd
 -- name    : UpperTheory.Lit.Rallis.ThetaDens.swSec_sobBdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:36:09.656053+00:00
 -- url     : https://prove2.me/theorems/c9f3dbd6-814e-5342-a7ed-340446550594

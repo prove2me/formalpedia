@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ca.Thm_GlobalTheory_ConjScalarOff_galD_base
 -- name    : GlobalTheory.ConjScalarOff.galD_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:23:13.435939+00:00
 -- url     : https://prove2.me/theorems/16caf0fc-46bf-5db0-ad8f-5e6833049df2

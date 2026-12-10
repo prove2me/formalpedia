@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_95.Thm_GlobalTheory_MomFin_wop_transport
 -- name    : GlobalTheory.MomFin.wop_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:30:34.786619+00:00
 -- url     : https://prove2.me/theorems/4d954ac2-5e4f-5916-8bf1-ecc4622b9bb7

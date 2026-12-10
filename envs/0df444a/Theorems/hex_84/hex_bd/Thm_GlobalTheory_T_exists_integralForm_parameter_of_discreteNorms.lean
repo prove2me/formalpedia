@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_bd.Thm_GlobalTheory_T_exists_integralForm_parameter_of_discreteNorms
 -- name    : GlobalTheory.T.exists_integralForm_parameter_of_discreteNorms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:46:26.815982+00:00
 -- url     : https://prove2.me/theorems/84bd7dfb-da9e-5cb1-afdc-7e50f9ebdb59

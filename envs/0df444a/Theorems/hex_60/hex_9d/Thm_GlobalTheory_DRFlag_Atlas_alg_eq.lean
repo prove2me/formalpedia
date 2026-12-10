@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_9d.Thm_GlobalTheory_DRFlag_Atlas_alg_eq
 -- name    : GlobalTheory.DRFlag.Atlas.alg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:10:46.713436+00:00
 -- url     : https://prove2.me/theorems/609dd4cb-5b38-5376-a809-b5771884b924

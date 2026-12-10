@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_31.Thm_GlobalTheory_T_finite_types_separated_by_inert_places
 -- name    : GlobalTheory.T.finite_types_separated_by_inert_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:47:56.224743+00:00
 -- url     : https://prove2.me/theorems/47319db2-afb9-5dec-879d-2d178e53914e

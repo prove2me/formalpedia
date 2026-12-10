@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_14.Thm_GlobalTheory_LocM_tens_smoothOfRelativeDimension
 -- name    : GlobalTheory.LocM.tens.smoothOfRelativeDimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:07:53.174972+00:00
 -- url     : https://prove2.me/theorems/aa14c50f-441d-563a-a322-2148f7d1b8c4

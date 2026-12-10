@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_61.Thm_Formalism_L2_Col_clXQ_chrOk
 -- name    : Formalism.L2.Col.clXQ_chrOk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:02:38.406068+00:00
 -- url     : https://prove2.me/theorems/5e61b1f6-61be-51f8-bc39-bfb309591c89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_62.Thm_GlobalTheory_OneMapPhaseOne_phRat_of_serOf
 -- name    : GlobalTheory.OneMapPhaseOne.phRat_of_serOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:15:16.610628+00:00
 -- url     : https://prove2.me/theorems/aa624be8-dc04-59f2-94ad-f335a634dfbd

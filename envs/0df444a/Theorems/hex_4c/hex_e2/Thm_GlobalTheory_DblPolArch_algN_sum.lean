@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e2.Thm_GlobalTheory_DblPolArch_algN_sum
 -- name    : GlobalTheory.DblPolArch.algN_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:04:13.469658+00:00
 -- url     : https://prove2.me/theorems/4ce21c39-d74c-5d09-a39c-c7eddcb3740c

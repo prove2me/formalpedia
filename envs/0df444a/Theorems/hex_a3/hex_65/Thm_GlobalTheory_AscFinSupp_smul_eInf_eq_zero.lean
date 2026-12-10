@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_65.Thm_GlobalTheory_AscFinSupp_smul_eInf_eq_zero
 -- name    : GlobalTheory.AscFinSupp.smul_eInf_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:03:38.525016+00:00
 -- url     : https://prove2.me/theorems/a365a517-fd6f-5862-b21e-dff4b941c319

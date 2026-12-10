@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e5.Thm_PositivityTheory_UnitarySelfGeneration_RA_root_val
 -- name    : PositivityTheory.UnitarySelfGeneration.RA.root_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:39:06.280208+00:00
 -- url     : https://prove2.me/theorems/f9e59b1a-18d5-55f0-b5c1-9cb0b70cae2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_9b.Thm_GlobalTheory_ChainOnto_transferOn_inert
 -- name    : GlobalTheory.ChainOnto.transferOn_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:05:26.305194+00:00
 -- url     : https://prove2.me/theorems/769bb876-ec61-50e9-9034-b8273692738f

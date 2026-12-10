@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d2.Thm_GlobalTheory_T_levelFrameCharacter_mul_movedPoint
 -- name    : GlobalTheory.T.levelFrameCharacter_mul_movedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:48:06.285195+00:00
 -- url     : https://prove2.me/theorems/21d259f4-cb92-5ebf-a5ce-f77f421c20fe

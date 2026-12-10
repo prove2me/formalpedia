@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_84.Thm_GlobalTheory_PolAdjoint_polForm_adjoint
 -- name    : GlobalTheory.PolAdjoint.polForm_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:07:03.260055+00:00
 -- url     : https://prove2.me/theorems/be8470b7-fa70-506a-b771-1813b75f2a27

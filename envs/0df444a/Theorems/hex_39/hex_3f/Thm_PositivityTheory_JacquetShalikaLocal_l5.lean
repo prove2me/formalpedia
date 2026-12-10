@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_3f.Thm_PositivityTheory_JacquetShalikaLocal_l5
 -- name    : PositivityTheory.JacquetShalikaLocal.l5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:23:54.549281+00:00
 -- url     : https://prove2.me/theorems/393fed3a-705f-5170-98af-4a9e6306a382

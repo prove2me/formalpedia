@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a5.Thm_GlobalTheory_DblPolArch_dblE_smul
 -- name    : GlobalTheory.DblPolArch.dblE_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:01:43.919681+00:00
 -- url     : https://prove2.me/theorems/8ba5dbbd-d826-573e-9340-e1e318ede331

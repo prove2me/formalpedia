@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_15.Thm_Formalism_L2_Col_extYg_fst
 -- name    : Formalism.L2.Col.extYg_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:07:34.015223+00:00
 -- url     : https://prove2.me/theorems/e715ada1-5723-59f3-b012-837b16cbd5df

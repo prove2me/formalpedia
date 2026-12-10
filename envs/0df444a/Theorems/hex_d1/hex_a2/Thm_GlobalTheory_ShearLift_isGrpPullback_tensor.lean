@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a2.Thm_GlobalTheory_ShearLift_isGrpPullback_tensor
 -- name    : GlobalTheory.ShearLift.isGrpPullback_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:10:23.872557+00:00
 -- url     : https://prove2.me/theorems/d1a2cbff-66d7-54b3-ab80-47f6dd7669af

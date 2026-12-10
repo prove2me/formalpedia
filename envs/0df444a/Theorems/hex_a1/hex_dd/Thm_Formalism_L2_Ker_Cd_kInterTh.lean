@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_dd.Thm_Formalism_L2_Ker_Cd_kInterTh
 -- name    : Formalism.L2.Ker.Cd.kInterTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:03:35.246032+00:00
 -- url     : https://prove2.me/theorems/a1dd8574-2ab0-528b-bfe8-82e6fbd9941e

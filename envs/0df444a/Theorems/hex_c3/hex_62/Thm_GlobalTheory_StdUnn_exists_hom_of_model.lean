@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_62.Thm_GlobalTheory_StdUnn_exists_hom_of_model
 -- name    : GlobalTheory.StdUnn.exists_hom_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:13:15.289847+00:00
 -- url     : https://prove2.me/theorems/c3623208-5044-5d35-9ae5-1af3aa2acaac

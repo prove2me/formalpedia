@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_43.Thm_P2M_GlobalTheory_AltJet_th__thI_01_534abbc9727a
 -- name    : P2M_GlobalTheory_AltJet_th__thI_01_534abbc9727a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:40:55.723724+00:00
 -- url     : https://prove2.me/theorems/30434399-607f-5a05-925f-307dc71f3457

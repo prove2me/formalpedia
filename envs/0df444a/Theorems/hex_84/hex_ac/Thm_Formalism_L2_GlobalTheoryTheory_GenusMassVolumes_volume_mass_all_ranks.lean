@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ac.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_volume_mass_all_ranks
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.volume_mass_all_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:30:21.78001+00:00
 -- url     : https://prove2.me/theorems/84ac0b4e-4a03-5d7b-80c0-c34aa1bad891

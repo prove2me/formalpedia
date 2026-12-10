@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_44.Thm_P2M_GlobalTheory_CompanionTheory_GroupLaw_ax__mul_216a69154382
 -- name    : P2M_GlobalTheory_CompanionTheory_GroupLaw_ax__mul_216a69154382
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:12:51.668373+00:00
 -- url     : https://prove2.me/theorems/c4446fbe-80f4-5518-998b-318fa0d1ad09

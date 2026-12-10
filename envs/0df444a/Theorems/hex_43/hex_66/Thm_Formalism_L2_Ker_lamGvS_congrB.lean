@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_66.Thm_Formalism_L2_Ker_lamGvS_congrB
 -- name    : Formalism.L2.Ker.lamGvS_congrB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:06:54.986963+00:00
 -- url     : https://prove2.me/theorems/4366fcd5-2363-50f1-98c7-64ffe11f5264

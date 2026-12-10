@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_97.Thm_GlobalTheory_RowLevel_Std_tgt_law
 -- name    : GlobalTheory.RowLevel.Std.tgt_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:07:50.844476+00:00
 -- url     : https://prove2.me/theorems/55974224-f72b-5d1c-b433-b51672cb506e

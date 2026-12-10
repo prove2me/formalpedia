@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_89.Thm_GlobalTheory_LieIndex_eq_zero_of_latRank
 -- name    : GlobalTheory.LieIndex.eq_zero_of_latRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:05:20.017407+00:00
 -- url     : https://prove2.me/theorems/4189774a-4312-5251-b70d-fe15c5ea86e7

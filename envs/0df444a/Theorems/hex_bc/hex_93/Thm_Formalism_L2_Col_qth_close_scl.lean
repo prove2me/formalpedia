@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_93.Thm_Formalism_L2_Col_qth_close_scl
 -- name    : Formalism.L2.Col.qth_close_scl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:07:46.266193+00:00
 -- url     : https://prove2.me/theorems/bc935ccb-72c0-5510-a30f-237b2abefadb

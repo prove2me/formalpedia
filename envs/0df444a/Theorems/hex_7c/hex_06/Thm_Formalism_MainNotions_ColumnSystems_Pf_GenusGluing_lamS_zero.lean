@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_06.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_lamS_zero
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.lamS_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:41:29.581223+00:00
 -- url     : https://prove2.me/theorems/7c06ce28-0e0c-5ef5-b7b3-ccbafa0426a0

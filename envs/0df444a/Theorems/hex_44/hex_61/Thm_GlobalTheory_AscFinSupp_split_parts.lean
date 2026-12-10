@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_61.Thm_GlobalTheory_AscFinSupp_split_parts
 -- name    : GlobalTheory.AscFinSupp.split_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:05:15.050004+00:00
 -- url     : https://prove2.me/theorems/44617a88-00be-5735-a10f-5af182a3ec85

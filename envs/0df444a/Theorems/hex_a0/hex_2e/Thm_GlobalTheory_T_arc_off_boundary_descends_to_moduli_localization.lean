@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_2e.Thm_GlobalTheory_T_arc_off_boundary_descends_to_moduli_localization
 -- name    : GlobalTheory.T.arc_off_boundary_descends_to_moduli_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:32:36.248161+00:00
 -- url     : https://prove2.me/theorems/a02e8d6e-4c93-5c07-a80a-b861f15d206c

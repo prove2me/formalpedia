@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8e.Thm_Formalism_MainNotions_ColumnSystems_Pf_locPow_ord
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.locPow_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:05:10.470741+00:00
 -- url     : https://prove2.me/theorems/fd8ec177-9a17-54a1-83c1-8913d640918e

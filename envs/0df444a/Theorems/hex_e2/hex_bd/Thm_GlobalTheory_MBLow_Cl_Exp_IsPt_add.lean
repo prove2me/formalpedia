@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_bd.Thm_GlobalTheory_MBLow_Cl_Exp_IsPt_add
 -- name    : GlobalTheory.MBLow.Cl.Exp.IsPt.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:57:05.337243+00:00
 -- url     : https://prove2.me/theorems/e2bd8e09-71d4-5088-81c3-4bc6a646fc56

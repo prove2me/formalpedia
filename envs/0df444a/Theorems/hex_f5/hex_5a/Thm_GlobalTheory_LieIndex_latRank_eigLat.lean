@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_5a.Thm_GlobalTheory_LieIndex_latRank_eigLat
 -- name    : GlobalTheory.LieIndex.latRank_eigLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:05:45.358343+00:00
 -- url     : https://prove2.me/theorems/f55abf79-e58f-5d4e-9e05-bdb044f35453

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_cf.Thm_GlobalTheory_T_adelicUnitaryHaar_eq_map_prod_real_finite
 -- name    : GlobalTheory.T.adelicUnitaryHaar_eq_map_prod_real_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:31:20.803695+00:00
 -- url     : https://prove2.me/theorems/e6cf7777-2143-5c0e-912a-e7f853cea53e

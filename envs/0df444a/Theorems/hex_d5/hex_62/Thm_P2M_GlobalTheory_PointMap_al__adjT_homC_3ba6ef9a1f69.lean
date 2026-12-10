@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_62.Thm_P2M_GlobalTheory_PointMap_al__adjT_homC_3ba6ef9a1f69
 -- name    : P2M_GlobalTheory_PointMap_al__adjT_homC_3ba6ef9a1f69
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:35:51.506479+00:00
 -- url     : https://prove2.me/theorems/d56263a1-0155-572e-9b71-48616eaaf61b

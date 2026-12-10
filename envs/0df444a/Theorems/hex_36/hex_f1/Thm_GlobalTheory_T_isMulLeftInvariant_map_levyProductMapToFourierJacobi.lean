@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f1.Thm_GlobalTheory_T_isMulLeftInvariant_map_levyProductMapToFourierJacobi
 -- name    : GlobalTheory.T.isMulLeftInvariant_map_levyProductMapToFourierJacobi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:09:30.848351+00:00
 -- url     : https://prove2.me/theorems/36f1bb4d-7766-5e69-b19a-a6cb7479f5ad

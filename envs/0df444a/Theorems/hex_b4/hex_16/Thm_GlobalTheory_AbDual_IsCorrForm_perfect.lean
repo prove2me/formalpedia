@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_16.Thm_GlobalTheory_AbDual_IsCorrForm_perfect
 -- name    : GlobalTheory.AbDual.IsCorrForm.perfect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:46:32.648594+00:00
 -- url     : https://prove2.me/theorems/b41648b2-e62d-56d6-9975-73cc9b7bfb70

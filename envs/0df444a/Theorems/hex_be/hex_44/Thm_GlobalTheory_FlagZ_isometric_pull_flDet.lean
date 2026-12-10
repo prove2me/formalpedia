@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_44.Thm_GlobalTheory_FlagZ_isometric_pull_flDet
 -- name    : GlobalTheory.FlagZ.isometric_pull_flDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:14:00.704229+00:00
 -- url     : https://prove2.me/theorems/be442b72-10e7-5679-b356-121cfb1cbc4c

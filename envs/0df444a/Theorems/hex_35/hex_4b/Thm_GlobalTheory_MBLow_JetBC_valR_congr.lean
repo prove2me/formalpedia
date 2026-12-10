@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_4b.Thm_GlobalTheory_MBLow_JetBC_valR_congr
 -- name    : GlobalTheory.MBLow.JetBC.valR_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:53:21.527945+00:00
 -- url     : https://prove2.me/theorems/354b1705-cd67-555b-80c9-b0a675f15818

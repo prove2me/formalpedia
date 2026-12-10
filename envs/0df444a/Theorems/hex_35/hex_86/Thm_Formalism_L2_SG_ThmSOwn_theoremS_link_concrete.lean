@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_86.Thm_Formalism_L2_SG_ThmSOwn_theoremS_link_concrete
 -- name    : Formalism.L2.SG.ThmSOwn.theoremS_link_concrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:46:18.723235+00:00
 -- url     : https://prove2.me/theorems/35861922-9b03-54f2-8cd4-574c9bdce81b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_44.Thm_GlobalTheory_CurveDictionary_curveDict_of_cm
 -- name    : GlobalTheory.CurveDictionary.curveDict_of_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:06:56.02882+00:00
 -- url     : https://prove2.me/theorems/cd447626-5da6-5e79-955c-de9202fdf885

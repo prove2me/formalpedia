@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_7c.Thm_Formalism_L2_Ker_up_unique
 -- name    : Formalism.L2.Ker.up_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:06:13.148806+00:00
 -- url     : https://prove2.me/theorems/637c1811-6492-5d7d-b8d4-6c3a79eafd2a

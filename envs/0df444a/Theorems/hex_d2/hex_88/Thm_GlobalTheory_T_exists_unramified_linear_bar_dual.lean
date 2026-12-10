@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_88.Thm_GlobalTheory_T_exists_unramified_linear_bar_dual
 -- name    : GlobalTheory.T.exists_unramified_linear_bar_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:34:30.503105+00:00
 -- url     : https://prove2.me/theorems/d28814b0-0492-53ee-9918-6b11761878d4

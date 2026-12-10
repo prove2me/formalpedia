@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d6.Thm_GlobalTheory_SeeSaw_LiftSum_lift_eq
 -- name    : GlobalTheory.SeeSaw.LiftSum.lift_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:09:06.643802+00:00
 -- url     : https://prove2.me/theorems/1bd6ce98-9704-5146-b6e5-313ce686d692

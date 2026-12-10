@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_85.Thm_GlobalTheory_T_exists_local_unitary_exchange_unimodular_lattices_inert
 -- name    : GlobalTheory.T.exists_local_unitary_exchange_unimodular_lattices_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:30:40.997897+00:00
 -- url     : https://prove2.me/theorems/0a8598e0-01ac-51a6-bf7a-a18dca586aaf

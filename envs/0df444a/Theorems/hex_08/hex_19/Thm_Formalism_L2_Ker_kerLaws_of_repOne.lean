@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_19.Thm_Formalism_L2_Ker_kerLaws_of_repOne
 -- name    : Formalism.L2.Ker.kerLaws_of_repOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:07:30.299292+00:00
 -- url     : https://prove2.me/theorems/08199fbb-549e-56df-bd5c-91c070a1f901

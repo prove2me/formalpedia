@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_fe.Thm_GlobalTheory_FieldAscent_indepAlong_ascent
 -- name    : GlobalTheory.FieldAscent.indepAlong_ascent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:02:45.201791+00:00
 -- url     : https://prove2.me/theorems/7bfeb774-e1ac-5bb4-91e7-335877bcabd9

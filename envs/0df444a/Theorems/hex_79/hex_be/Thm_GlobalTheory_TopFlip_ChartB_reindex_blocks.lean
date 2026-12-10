@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_be.Thm_GlobalTheory_TopFlip_ChartB_reindex_blocks
 -- name    : GlobalTheory.TopFlip.ChartB.reindex_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:35:56.828757+00:00
 -- url     : https://prove2.me/theorems/79be97a8-5a70-57d0-bd9c-e9908ef1a7dc

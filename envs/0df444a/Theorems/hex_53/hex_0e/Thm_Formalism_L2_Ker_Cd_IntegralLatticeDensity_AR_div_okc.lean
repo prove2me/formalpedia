@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0e.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_AR_div_okc
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.AR.div_okc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:58:28.002579+00:00
 -- url     : https://prove2.me/theorems/530eada5-6aa5-5a4c-8bbe-8a8391b3b231

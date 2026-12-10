@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_59.Thm_GlobalTheory_MBLow_Cl_TwistExp_co_sum
 -- name    : GlobalTheory.MBLow.Cl.TwistExp.co_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:08:54.209833+00:00
 -- url     : https://prove2.me/theorems/e159e89c-a45a-5c85-a508-d2b45e3749ca

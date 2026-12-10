@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e2.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Link_exists_seq_punct
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Link.exists_seq_punct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:06:12.089161+00:00
 -- url     : https://prove2.me/theorems/c4e22bbc-2bcd-5b57-bc4e-a001783758f3

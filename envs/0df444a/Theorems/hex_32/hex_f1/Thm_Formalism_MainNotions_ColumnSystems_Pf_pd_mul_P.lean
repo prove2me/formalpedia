@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f1.Thm_Formalism_MainNotions_ColumnSystems_Pf_pd_mul_P
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.pd_mul_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:06:11.21894+00:00
 -- url     : https://prove2.me/theorems/32f14e4b-b964-58f9-9f45-54c6fde92d51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b8.Thm_Formalism_MainNotions_TestSideWords_symG_smul
 -- name    : Formalism.MainNotions.TestSideWords.symG_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:07:15.861312+00:00
 -- url     : https://prove2.me/theorems/1fb8c362-db56-5340-b656-360515569b63

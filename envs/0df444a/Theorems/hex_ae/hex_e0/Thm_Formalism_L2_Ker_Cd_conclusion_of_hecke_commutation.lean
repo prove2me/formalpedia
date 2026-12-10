@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_e0.Thm_Formalism_L2_Ker_Cd_conclusion_of_hecke_commutation
 -- name    : Formalism.L2.Ker.Cd.conclusion_of_hecke_commutation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:06:24.985671+00:00
 -- url     : https://prove2.me/theorems/aee0718b-bca9-5bc3-9e73-3bbbe0b6c641

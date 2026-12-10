@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_68.Thm_GlobalTheory_NeronCurve_exists_torus_hom_extension
 -- name    : GlobalTheory.NeronCurve.exists_torus_hom_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:45:01.165237+00:00
 -- url     : https://prove2.me/theorems/56680152-64b0-5052-9e57-986b2adfafce

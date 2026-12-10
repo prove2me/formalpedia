@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f7.Thm_GlobalTheory_GalOne_PhaseAt_io_eq_phase_smul_at_ofFive
 -- name    : GlobalTheory.GalOne.PhaseAt.io_eq_phase_smul_at_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:31:15.066049+00:00
 -- url     : https://prove2.me/theorems/d5f7d2fd-2386-5202-8111-e0f18b723e3c

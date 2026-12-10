@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_5f.Thm_GlobalTheory_SchwartzSch_sch_schwartz
 -- name    : GlobalTheory.SchwartzSch.sch_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:46:08.681671+00:00
 -- url     : https://prove2.me/theorems/305f1e99-0ff7-5ce1-9210-82df75e87175

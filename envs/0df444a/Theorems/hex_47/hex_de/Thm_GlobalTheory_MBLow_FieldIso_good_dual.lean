@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_de.Thm_GlobalTheory_MBLow_FieldIso_good_dual
 -- name    : GlobalTheory.MBLow.FieldIso.good_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:51:48.637859+00:00
 -- url     : https://prove2.me/theorems/47de134d-b485-5933-9865-27d33528fbc4

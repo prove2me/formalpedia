@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_fc.Thm_GlobalTheory_TensorTargetRule_conjAdjoint_cj
 -- name    : GlobalTheory.TensorTargetRule.conjAdjoint_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:04:03.616393+00:00
 -- url     : https://prove2.me/theorems/eefce623-5f28-5c0a-b710-decff6032966

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9e.Thm_Formalism_MainNotions_Proposition5Numerics_offT_support
 -- name    : Formalism.MainNotions.Proposition5Numerics.offT_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:07:08.895145+00:00
 -- url     : https://prove2.me/theorems/529eaab0-720d-59a0-abcd-0b9b018c42fc

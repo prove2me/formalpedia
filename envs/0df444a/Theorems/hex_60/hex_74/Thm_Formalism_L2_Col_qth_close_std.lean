@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_74.Thm_Formalism_L2_Col_qth_close_std
 -- name    : Formalism.L2.Col.qth_close_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:05:53.705658+00:00
 -- url     : https://prove2.me/theorems/6074aad6-0b0a-5ddc-aa88-02c31bcaeef6

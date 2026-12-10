@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f9.Thm_GlobalTheory_MBLow_Cl_Qk_yv_nsmul
 -- name    : GlobalTheory.MBLow.Cl.Qk.yv_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:01:13.024284+00:00
 -- url     : https://prove2.me/theorems/68f99625-3770-59ab-9f1c-b73d42a15197

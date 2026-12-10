@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_b0.Thm_GlobalTheory_T_kirillov_semiLocal_mirabolic_abstract
 -- name    : GlobalTheory.T.kirillov_semiLocal_mirabolic_abstract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:42:23.053557+00:00
 -- url     : https://prove2.me/theorems/98b003ed-e9de-56d3-a3da-1cc7a43d2659

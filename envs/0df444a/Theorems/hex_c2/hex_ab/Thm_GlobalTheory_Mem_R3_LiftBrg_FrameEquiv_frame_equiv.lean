@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ab.Thm_GlobalTheory_Mem_R3_LiftBrg_FrameEquiv_frame_equiv
 -- name    : GlobalTheory.Mem.R3.LiftBrg.FrameEquiv.frame_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:49:33.432768+00:00
 -- url     : https://prove2.me/theorems/c2ab4370-cf8c-53cc-833a-21712a191c3b

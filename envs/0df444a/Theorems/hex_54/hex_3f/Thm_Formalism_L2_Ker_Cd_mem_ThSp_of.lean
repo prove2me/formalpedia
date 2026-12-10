@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_3f.Thm_Formalism_L2_Ker_Cd_mem_ThSp_of
 -- name    : Formalism.L2.Ker.Cd.mem_ThSp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:03:06.561959+00:00
 -- url     : https://prove2.me/theorems/543f9539-b696-5465-b694-56961d914b4e

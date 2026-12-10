@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_4f.Thm_GlobalTheory_LinExactAt_norm_idele_mul
 -- name    : GlobalTheory.LinExactAt.norm_idele_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:11:54.026542+00:00
 -- url     : https://prove2.me/theorems/d54f8633-f07c-504c-b7c6-5dbba1d73216

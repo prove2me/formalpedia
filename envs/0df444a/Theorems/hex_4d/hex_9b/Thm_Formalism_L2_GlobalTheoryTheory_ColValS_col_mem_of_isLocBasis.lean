@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_9b.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_col_mem_of_isLocBasis
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.col_mem_of_isLocBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:06:07.167568+00:00
 -- url     : https://prove2.me/theorems/4d9b1322-0786-5488-9e41-44fd11e2daff

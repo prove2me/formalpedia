@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_75.Thm_GlobalTheory_MBLow_Cl_sym_of_geo
 -- name    : GlobalTheory.MBLow.Cl.sym_of_geo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:11:34.940981+00:00
 -- url     : https://prove2.me/theorems/7b75f4b2-46a4-59d0-96ee-6295c166cee3

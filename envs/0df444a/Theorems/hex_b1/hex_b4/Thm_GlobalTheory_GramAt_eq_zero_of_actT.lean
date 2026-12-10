@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b4.Thm_GlobalTheory_GramAt_eq_zero_of_actT
 -- name    : GlobalTheory.GramAt.eq_zero_of_actT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:10:09.752032+00:00
 -- url     : https://prove2.me/theorems/b1b4aec9-b7c3-5fd0-8a2f-e4e2e47678c4

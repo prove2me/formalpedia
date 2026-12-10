@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f6.Thm_GlobalTheory_RealRatAct_act_fin
 -- name    : GlobalTheory.RealRatAct.act_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:45:54.93906+00:00
 -- url     : https://prove2.me/theorems/06f69cb0-879c-5713-9c72-2354636d1c32

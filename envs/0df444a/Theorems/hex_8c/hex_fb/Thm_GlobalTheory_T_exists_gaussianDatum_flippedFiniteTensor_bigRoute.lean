@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_fb.Thm_GlobalTheory_T_exists_gaussianDatum_flippedFiniteTensor_bigRoute
 -- name    : GlobalTheory.T.exists_gaussianDatum_flippedFiniteTensor_bigRoute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:45:47.543287+00:00
 -- url     : https://prove2.me/theorems/8cfb350c-f519-5ce7-b1fa-4f026da4224a

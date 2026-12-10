@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_23.Thm_GlobalTheory_MBLow_TanVal_gs_to_valR
 -- name    : GlobalTheory.MBLow.TanVal.gs_to_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:00:56.273647+00:00
 -- url     : https://prove2.me/theorems/602357a1-0f10-5ffb-9ea7-47d682879168

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_6e.Thm_GlobalTheory_JetIntegral_spOver_tangent
 -- name    : GlobalTheory.JetIntegral.spOver_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:53:32.002141+00:00
 -- url     : https://prove2.me/theorems/786ec5bf-9967-5dc1-bc36-62e0ec952e33

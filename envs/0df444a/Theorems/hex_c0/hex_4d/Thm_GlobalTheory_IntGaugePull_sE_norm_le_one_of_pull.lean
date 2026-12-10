@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_4d.Thm_GlobalTheory_IntGaugePull_sE_norm_le_one_of_pull
 -- name    : GlobalTheory.IntGaugePull.sE_norm_le_one_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:13:59.318806+00:00
 -- url     : https://prove2.me/theorems/c04d6220-a0f3-5765-9d1a-3b3a868b59aa

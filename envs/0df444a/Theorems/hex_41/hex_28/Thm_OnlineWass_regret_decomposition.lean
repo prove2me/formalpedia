@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_28.Thm_OnlineWass_regret_decomposition
 -- name    : OnlineWass.regret_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T09:17:35.785199+00:00
 -- url     : https://prove2.me/theorems/41283cac-b3d3-4dde-91c3-1afd70ec9a30

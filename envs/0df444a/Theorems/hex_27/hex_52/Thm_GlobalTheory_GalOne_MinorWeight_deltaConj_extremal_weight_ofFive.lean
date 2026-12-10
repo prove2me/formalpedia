@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_52.Thm_GlobalTheory_GalOne_MinorWeight_deltaConj_extremal_weight_ofFive
 -- name    : GlobalTheory.GalOne.MinorWeight.deltaConj_extremal_weight_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:31:29.782753+00:00
 -- url     : https://prove2.me/theorems/2752d818-212e-5062-b5fc-5257ddc9eff0

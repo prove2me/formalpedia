@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_76.Thm_GlobalTheory_FinPl_AllBij_place
 -- name    : GlobalTheory.FinPl.AllBij.place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:10:33.357927+00:00
 -- url     : https://prove2.me/theorems/81764ceb-0cf8-5319-97b9-259cca157ba9

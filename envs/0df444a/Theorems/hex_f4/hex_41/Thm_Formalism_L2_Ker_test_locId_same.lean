@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_41.Thm_Formalism_L2_Ker_test_locId_same
 -- name    : Formalism.L2.Ker.test_locId_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:34:08.766905+00:00
 -- url     : https://prove2.me/theorems/f4412358-b834-5660-b872-70be0b4b0a59

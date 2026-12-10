@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_01.Thm_Formalism_MainNotions_Proposition5Numerics_LL_gap
 -- name    : Formalism.MainNotions.Proposition5Numerics.LL_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:12:12.564751+00:00
 -- url     : https://prove2.me/theorems/fb011211-a3a1-541c-bf75-b6bd11c27437

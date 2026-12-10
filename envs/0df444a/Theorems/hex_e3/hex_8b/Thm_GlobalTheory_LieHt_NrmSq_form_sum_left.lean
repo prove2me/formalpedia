@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8b.Thm_GlobalTheory_LieHt_NrmSq_form_sum_left
 -- name    : GlobalTheory.LieHt.NrmSq.form_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:12:06.991203+00:00
 -- url     : https://prove2.me/theorems/e38bd677-1699-5fd6-90a7-0406d6a64617

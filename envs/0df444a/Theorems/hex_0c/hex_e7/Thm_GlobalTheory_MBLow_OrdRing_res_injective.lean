@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e7.Thm_GlobalTheory_MBLow_OrdRing_res_injective
 -- name    : GlobalTheory.MBLow.OrdRing.res_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:20:13.092862+00:00
 -- url     : https://prove2.me/theorems/0ce717c2-7278-590a-896f-0b753e64bf0e

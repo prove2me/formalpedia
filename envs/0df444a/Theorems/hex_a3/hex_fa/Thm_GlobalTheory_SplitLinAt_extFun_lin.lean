@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_fa.Thm_GlobalTheory_SplitLinAt_extFun_lin
 -- name    : GlobalTheory.SplitLinAt.extFun_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:29:02.971286+00:00
 -- url     : https://prove2.me/theorems/a3fa6322-cb8d-5e0a-863b-1e5af6bac993

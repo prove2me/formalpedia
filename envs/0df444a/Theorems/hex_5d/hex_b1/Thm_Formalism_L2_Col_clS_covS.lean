@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b1.Thm_Formalism_L2_Col_clS_covS
 -- name    : Formalism.L2.Col.clS_covS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:05:37.697359+00:00
 -- url     : https://prove2.me/theorems/5db1fa72-0e7b-53b2-8875-2dfbdade4950

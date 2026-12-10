@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ec.Thm_GlobalTheory_Core_Mi_BesHaar_lintegral_besGrp_eq
 -- name    : GlobalTheory.Core.Mi.BesHaar.lintegral_besGrp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:36:39.582727+00:00
 -- url     : https://prove2.me/theorems/9fecb267-2312-5840-b6c8-85153dbe524c

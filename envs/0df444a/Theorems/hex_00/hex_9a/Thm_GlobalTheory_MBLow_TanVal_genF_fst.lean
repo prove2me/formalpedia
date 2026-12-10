@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_9a.Thm_GlobalTheory_MBLow_TanVal_genF_fst
 -- name    : GlobalTheory.MBLow.TanVal.genF_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:12:38.229164+00:00
 -- url     : https://prove2.me/theorems/009a0020-634f-5cc6-867c-1f49ed49457b

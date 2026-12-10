@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_2a.Thm_GlobalTheory_Core_Rk_WeylValue_swSec_weyl
 -- name    : GlobalTheory.Core.Rk.WeylValue.swSec_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:37:22.717565+00:00
 -- url     : https://prove2.me/theorems/b22a3b19-4578-593b-8783-7b96041749c9

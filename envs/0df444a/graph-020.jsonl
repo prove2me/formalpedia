@@ -17122,17 +17122,17 @@
 {"parent": "LiouvilleFieldTheory.marginality_iff", "child": "LiouvilleFieldTheory_kinematics", "via": ["solution", "statement"]}
 {"parent": "LiouvilleFieldTheory.reflectionCoefficient_mul_neg", "child": "LiouvilleFieldTheory_kinematics", "via": ["solution", "statement"]}
 {"parent": "LiouvilleFieldTheory.spectrum_momentum_bijOn", "child": "LiouvilleFieldTheory_kinematics", "via": ["solution", "statement"]}
-{"parent": "LipBernoulli.MultiUtility.eq_4_kantorovich_rubinstein", "child": "LipBernoulli_MultiUtility_Setting", "via": ["statement"]}
+{"parent": "LipBernoulli.MultiUtility.eq_4_kantorovich_rubinstein", "child": "LipBernoulli_MultiUtility_Setting", "via": ["solution", "statement"]}
 {"parent": "LipBernoulli.MultiUtility.lemma_3_1", "child": "LipBernoulli_MultiUtility_Setting", "via": ["solution", "statement"]}
-{"parent": "LipBernoulli.MultiUtility.lemma_4_5", "child": "LipBernoulli_MultiUtility_KR", "via": ["statement"]}
-{"parent": "LipBernoulli.MultiUtility.lemma_4_5", "child": "LipBernoulli_MultiUtility_Setting", "via": ["statement"]}
-{"parent": "LipBernoulli.MultiUtility.proposition_2_1", "child": "LipBernoulli_MultiUtility_Setting", "via": ["statement"]}
-{"parent": "LipBernoulli.MultiUtility.proposition_2_2", "child": "LipBernoulli_MultiUtility_KR", "via": ["statement"]}
-{"parent": "LipBernoulli.MultiUtility.proposition_2_2", "child": "LipBernoulli_MultiUtility_Setting", "via": ["statement"]}
-{"parent": "LipBernoulli.MultiUtility.proposition_4_2", "child": "LipBernoulli_MultiUtility_Setting", "via": ["statement"]}
+{"parent": "LipBernoulli.MultiUtility.lemma_4_5", "child": "LipBernoulli_MultiUtility_KR", "via": ["solution", "statement"]}
+{"parent": "LipBernoulli.MultiUtility.lemma_4_5", "child": "LipBernoulli_MultiUtility_Setting", "via": ["solution", "statement"]}
+{"parent": "LipBernoulli.MultiUtility.proposition_2_1", "child": "LipBernoulli_MultiUtility_Setting", "via": ["solution", "statement"]}
+{"parent": "LipBernoulli.MultiUtility.proposition_2_2", "child": "LipBernoulli_MultiUtility_KR", "via": ["solution", "statement"]}
+{"parent": "LipBernoulli.MultiUtility.proposition_2_2", "child": "LipBernoulli_MultiUtility_Setting", "via": ["solution", "statement"]}
+{"parent": "LipBernoulli.MultiUtility.proposition_4_2", "child": "LipBernoulli_MultiUtility_Setting", "via": ["solution", "statement"]}
 {"parent": "LipBernoulli.MultiUtility.theorem_2_3", "child": "LipBernoulli_MultiUtility_KR", "via": ["solution", "statement"]}
 {"parent": "LipBernoulli.MultiUtility.theorem_2_3", "child": "LipBernoulli_MultiUtility_Setting", "via": ["solution", "statement"]}
-{"parent": "LipBernoulli.MultiUtility.theorem_4_6", "child": "LipBernoulli_MultiUtility_Setting", "via": ["statement"]}
+{"parent": "LipBernoulli.MultiUtility.theorem_4_6", "child": "LipBernoulli_MultiUtility_Setting", "via": ["solution", "statement"]}
 {"parent": "LipBernoulli_MultiUtility_KR", "child": "LipBernoulli_MultiUtility_Setting", "via": ["statement"]}
 {"parent": "LipBernoulli_MultiUtility_Setting", "child": "RWPI_SqrtLasso_transportCost", "via": ["statement"]}
 {"parent": "LipStableCA.claim_3_4_part_1", "child": "LipStableCA_weightedVCG", "via": ["statement"]}
@@ -17306,8 +17306,8 @@
 {"parent": "LiqProvision.Oligopoly.theorem_3_11", "child": "LiqProvision_Oligopoly_Model", "via": ["solution", "statement"]}
 {"parent": "LiqProvision.Oligopoly.theorem_3_11_existence", "child": "LiqProvision_Oligopoly_Model", "via": ["statement"]}
 {"parent": "LiqProvision.Oligopoly.theorem_3_11_pointwise", "child": "LiqProvision_Oligopoly_Model", "via": ["statement"]}
-{"parent": "LiqProvision.Oligopoly.theorem_3_8", "child": "LiqProvision_Oligopoly_Model", "via": ["statement"]}
-{"parent": "LiqProvision.Oligopoly.theorem_3_8_claim_b", "child": "LiqProvision_Oligopoly_Model", "via": ["statement"]}
+{"parent": "LiqProvision.Oligopoly.theorem_3_8", "child": "LiqProvision_Oligopoly_Model", "via": ["solution", "statement"]}
+{"parent": "LiqProvision.Oligopoly.theorem_3_8_claim_b", "child": "LiqProvision_Oligopoly_Model", "via": ["solution", "statement"]}
 {"parent": "LiquidDemocracy.Upward.bin_domination", "child": "LiquidDemocracy_Upward_Urn", "via": ["solution", "statement"]}
 {"parent": "LiquidDemocracy.Upward.early_bins", "child": "LiquidDemocracy_Upward_Urn", "via": ["solution", "statement"]}
 {"parent": "LiquidDemocracy.Upward.eq_14", "child": "LiquidDemocracy_Upward_Setting", "via": ["solution", "statement"]}

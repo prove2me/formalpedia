@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_70.Thm_P2M_GlobalTheory_TensorTargetRule_heisO_zero__e25a381c25e1
 -- name    : P2M_GlobalTheory_TensorTargetRule_heisO_zero__e25a381c25e1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:11:05.229255+00:00
 -- url     : https://prove2.me/theorems/a4705a71-b129-5667-b159-8f83e3904499

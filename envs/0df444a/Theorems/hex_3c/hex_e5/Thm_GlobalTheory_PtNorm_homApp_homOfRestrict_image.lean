@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e5.Thm_GlobalTheory_PtNorm_homApp_homOfRestrict_image
 -- name    : GlobalTheory.PtNorm.homApp_homOfRestrict_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:09:27.600798+00:00
 -- url     : https://prove2.me/theorems/3ce5e9a8-d166-54c6-bfad-a05d274230fa

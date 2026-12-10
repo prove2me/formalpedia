@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c6.Thm_Formalism_L2_Col_clXQ_det_conj
 -- name    : Formalism.L2.Col.clXQ_det_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:42:19.580363+00:00
 -- url     : https://prove2.me/theorems/34c6a768-ac1c-59b3-8252-d6e6332de087

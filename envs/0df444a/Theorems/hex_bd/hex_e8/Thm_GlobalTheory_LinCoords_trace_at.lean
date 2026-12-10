@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e8.Thm_GlobalTheory_LinCoords_trace_at
 -- name    : GlobalTheory.LinCoords.trace_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:08:41.620653+00:00
 -- url     : https://prove2.me/theorems/bde824fb-137a-50fc-a21e-bf172811cae5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e0.Thm_GlobalTheory_CompanionTheory_Conc_sm_sq_mass_le
 -- name    : GlobalTheory.CompanionTheory.Conc.sm_sq_mass_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:05:59.623522+00:00
 -- url     : https://prove2.me/theorems/ebe07340-75c3-5991-859a-851c88495ec5

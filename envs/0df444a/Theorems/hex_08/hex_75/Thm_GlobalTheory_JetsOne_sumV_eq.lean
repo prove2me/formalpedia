@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_75.Thm_GlobalTheory_JetsOne_sumV_eq
 -- name    : GlobalTheory.JetsOne.sumV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:43:43.908414+00:00
 -- url     : https://prove2.me/theorems/087551e3-c495-567b-8434-d4063fff1a0b

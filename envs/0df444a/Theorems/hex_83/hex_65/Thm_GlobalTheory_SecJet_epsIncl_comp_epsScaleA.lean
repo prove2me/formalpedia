@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_65.Thm_GlobalTheory_SecJet_epsIncl_comp_epsScaleA
 -- name    : GlobalTheory.SecJet.epsIncl_comp_epsScaleA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:33:39.404829+00:00
 -- url     : https://prove2.me/theorems/8365134d-2d5e-5654-b988-d8c6e4d8f3db

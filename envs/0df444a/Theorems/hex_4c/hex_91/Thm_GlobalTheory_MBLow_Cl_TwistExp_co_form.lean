@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_91.Thm_GlobalTheory_MBLow_Cl_TwistExp_co_form
 -- name    : GlobalTheory.MBLow.Cl.TwistExp.co_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:07:53.026056+00:00
 -- url     : https://prove2.me/theorems/4c91eb6a-7e85-5e4d-b9ba-fade119b9e69

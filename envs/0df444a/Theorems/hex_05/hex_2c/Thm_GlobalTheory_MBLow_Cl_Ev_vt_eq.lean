@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_2c.Thm_GlobalTheory_MBLow_Cl_Ev_vt_eq
 -- name    : GlobalTheory.MBLow.Cl.Ev.vt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:13:08.213584+00:00
 -- url     : https://prove2.me/theorems/052c3da1-550e-5bde-a9c9-2ceb1a2def1d

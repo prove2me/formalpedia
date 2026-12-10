@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_05.Thm_P2M_Formalism_MainNotions_Ext_Lw_rankTiesF_of_col__24eb4ceb0271
 -- name    : P2M_Formalism_MainNotions_Ext_Lw_rankTiesF_of_col__24eb4ceb0271
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:34:37.414258+00:00
 -- url     : https://prove2.me/theorems/1b05b6fd-bbd3-53d0-ba47-e44a3dea0434

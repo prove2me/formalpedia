@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ed.Thm_GlobalTheory_T_besselGroup_haar_isMulRightInvariant
 -- name    : GlobalTheory.T.besselGroup_haar_isMulRightInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:48:17.867727+00:00
 -- url     : https://prove2.me/theorems/d5ed58c7-7fc2-571c-8683-d23db9a41dad

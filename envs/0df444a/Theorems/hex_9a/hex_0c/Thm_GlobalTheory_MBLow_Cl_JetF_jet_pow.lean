@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_0c.Thm_GlobalTheory_MBLow_Cl_JetF_jet_pow
 -- name    : GlobalTheory.MBLow.Cl.JetF.jet_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:20:06.676589+00:00
 -- url     : https://prove2.me/theorems/9a0c622b-5893-547d-9d91-4335b85e6a39

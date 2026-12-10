@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_67.Thm_GlobalTheory_T_exists_invariant_form_doubled_space_split_place
 -- name    : GlobalTheory.T.exists_invariant_form_doubled_space_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:20:04.837772+00:00
 -- url     : https://prove2.me/theorems/ea675580-8303-5ec1-9c16-9b07bb65ddb3

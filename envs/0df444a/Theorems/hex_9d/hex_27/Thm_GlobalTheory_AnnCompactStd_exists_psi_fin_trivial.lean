@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_27.Thm_GlobalTheory_AnnCompactStd_exists_psi_fin_trivial
 -- name    : GlobalTheory.AnnCompactStd.exists_psi_fin_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:45:35.45401+00:00
 -- url     : https://prove2.me/theorems/9d279733-d468-5dfb-b8df-194f3496def5

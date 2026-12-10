@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_57.Thm_GlobalTheory_MBLow_TorusVals_gs_dual_mul
 -- name    : GlobalTheory.MBLow.TorusVals.gs_dual_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:10:00.605605+00:00
 -- url     : https://prove2.me/theorems/1457b423-f2c1-5ab9-b2cf-75636e7d21c9

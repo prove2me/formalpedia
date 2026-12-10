@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_09.Thm_GlobalTheory_T_exists_algebraicDatum_thetaTransform_eq
 -- name    : GlobalTheory.T.exists_algebraicDatum_thetaTransform_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:23:21.199807+00:00
 -- url     : https://prove2.me/theorems/0809bbba-5347-5dca-864d-705b54753e88

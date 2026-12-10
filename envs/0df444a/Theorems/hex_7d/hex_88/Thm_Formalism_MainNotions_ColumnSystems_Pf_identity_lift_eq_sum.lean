@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_88.Thm_Formalism_MainNotions_ColumnSystems_Pf_identity_lift_eq_sum
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.identity_lift_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:41:39.171023+00:00
 -- url     : https://prove2.me/theorems/7d88aa88-5968-5297-a0a7-9bad768bc410

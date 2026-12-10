@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a3.Thm_GlobalTheory_CompanionTheory_GroupLaw_stein_const
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.stein_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:07:37.729898+00:00
 -- url     : https://prove2.me/theorems/b7a37e52-eefb-56b6-a9fd-f166f5e9b98f

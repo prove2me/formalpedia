@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a6.Thm_GlobalTheory_StdFstInv_mem_iff
 -- name    : GlobalTheory.StdFstInv.mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:30:24.826416+00:00
 -- url     : https://prove2.me/theorems/69a62008-d363-5e1d-b6ae-0e0bdd577480

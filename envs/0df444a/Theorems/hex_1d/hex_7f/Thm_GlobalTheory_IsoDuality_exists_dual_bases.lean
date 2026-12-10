@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_7f.Thm_GlobalTheory_IsoDuality_exists_dual_bases
 -- name    : GlobalTheory.IsoDuality.exists_dual_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:03:15.581309+00:00
 -- url     : https://prove2.me/theorems/1d7f5a83-570a-5b8f-a731-c2d2c71bedda

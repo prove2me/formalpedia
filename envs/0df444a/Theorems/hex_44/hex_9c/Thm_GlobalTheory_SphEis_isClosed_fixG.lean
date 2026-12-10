@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9c.Thm_GlobalTheory_SphEis_isClosed_fixG
 -- name    : GlobalTheory.SphEis.isClosed_fixG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:07:20.073626+00:00
 -- url     : https://prove2.me/theorems/449c573c-68ac-5fa7-b4ee-1f054df5170d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_2a.Thm_Formalism_L2_SG_ThmSOwn_instTie_of_record
 -- name    : Formalism.L2.SG.ThmSOwn.instTie_of_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:48:03.484684+00:00
 -- url     : https://prove2.me/theorems/e62a1a8f-05f0-5fee-88cb-931140a2b0a8

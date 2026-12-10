@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_5f.Thm_GlobalTheory_GalOne_Rebase_rebase_ofFive
 -- name    : GlobalTheory.GalOne.Rebase.rebase_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:29:36.718561+00:00
 -- url     : https://prove2.me/theorems/325facab-f97e-55f4-8feb-299c42725a23

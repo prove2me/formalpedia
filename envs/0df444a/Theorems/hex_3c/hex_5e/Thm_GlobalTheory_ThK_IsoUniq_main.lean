@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_5e.Thm_GlobalTheory_ThK_IsoUniq_main
 -- name    : GlobalTheory.ThK.IsoUniq.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:21:14.072218+00:00
 -- url     : https://prove2.me/theorems/3c5ec8e4-986b-5cc6-87d4-5c173aa8fe78

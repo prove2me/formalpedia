@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_fc.Thm_GlobalTheory_Unf_TermLaw_halfMod_uni
 -- name    : GlobalTheory.Unf.TermLaw.halfMod_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:27:38.005065+00:00
 -- url     : https://prove2.me/theorems/b2fc08a0-ef22-51c4-a517-80e8b7fc360a

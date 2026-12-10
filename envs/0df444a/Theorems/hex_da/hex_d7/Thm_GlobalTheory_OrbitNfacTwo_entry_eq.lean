@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d7.Thm_GlobalTheory_OrbitNfacTwo_entry_eq
 -- name    : GlobalTheory.OrbitNfacTwo.entry_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:31:42.811896+00:00
 -- url     : https://prove2.me/theorems/dad7ce92-2258-5d5f-9882-9be6f84b4517

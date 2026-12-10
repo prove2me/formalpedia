@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_2d.Thm_GlobalTheory_GramAt_exists_inverse
 -- name    : GlobalTheory.GramAt.exists_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:12:13.562917+00:00
 -- url     : https://prove2.me/theorems/e62d20ed-165c-5593-9548-1c44e5a099c6

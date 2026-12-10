@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a1.Thm_GlobalTheory_WeilSuperpos_comm_sfinite
 -- name    : GlobalTheory.WeilSuperpos.comm_sfinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:29:51.546477+00:00
 -- url     : https://prove2.me/theorems/54a101b7-aecd-5646-a1fd-afe3809b55f0

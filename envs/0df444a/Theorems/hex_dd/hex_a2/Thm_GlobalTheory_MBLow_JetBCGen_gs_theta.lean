@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a2.Thm_GlobalTheory_MBLow_JetBCGen_gs_theta
 -- name    : GlobalTheory.MBLow.JetBCGen.gs_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:12:23.893931+00:00
 -- url     : https://prove2.me/theorems/dda27c8b-5c25-5c3d-9e7a-b98a5728bf92

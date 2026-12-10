@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_8f.Thm_Formalism_MainNotions_Wire_hLit
 -- name    : Formalism.MainNotions.Wire.hLit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:06:26.527937+00:00
 -- url     : https://prove2.me/theorems/308f826d-4b02-5109-b354-fb3cb9fa2ec0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_4f.Thm_GlobalTheory_RowLevel_Std_seeSaw_local_sourceLevel_character
 -- name    : GlobalTheory.RowLevel.Std.seeSaw_local_sourceLevel_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:09:58.788174+00:00
 -- url     : https://prove2.me/theorems/174fdc9a-ad33-585b-9c48-789efca0ad7b

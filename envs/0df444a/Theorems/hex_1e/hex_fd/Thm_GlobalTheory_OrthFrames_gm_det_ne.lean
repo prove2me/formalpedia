@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_fd.Thm_GlobalTheory_OrthFrames_gm_det_ne
 -- name    : GlobalTheory.OrthFrames.gm_det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:28:57.738808+00:00
 -- url     : https://prove2.me/theorems/1efd239e-c54c-58a4-a2fd-7a39158da984

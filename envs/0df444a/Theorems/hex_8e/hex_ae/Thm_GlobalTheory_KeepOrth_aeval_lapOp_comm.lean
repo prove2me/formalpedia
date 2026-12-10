@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ae.Thm_GlobalTheory_KeepOrth_aeval_lapOp_comm
 -- name    : GlobalTheory.KeepOrth.aeval_lapOp_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:04:45.650729+00:00
 -- url     : https://prove2.me/theorems/8eaef864-4b0e-56cf-9f0e-6d4c72eb0957

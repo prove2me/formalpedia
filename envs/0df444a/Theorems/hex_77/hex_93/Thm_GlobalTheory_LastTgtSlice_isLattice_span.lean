@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_93.Thm_GlobalTheory_LastTgtSlice_isLattice_span
 -- name    : GlobalTheory.LastTgtSlice.isLattice_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:15:33.313624+00:00
 -- url     : https://prove2.me/theorems/77931f46-7409-5539-8e87-b3225a2a7fda

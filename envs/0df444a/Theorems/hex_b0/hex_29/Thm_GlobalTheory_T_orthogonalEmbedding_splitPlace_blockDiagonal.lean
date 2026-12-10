@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_29.Thm_GlobalTheory_T_orthogonalEmbedding_splitPlace_blockDiagonal
 -- name    : GlobalTheory.T.orthogonalEmbedding_splitPlace_blockDiagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:53:16.393408+00:00
 -- url     : https://prove2.me/theorems/b029271c-1d92-5c68-bba0-71f72574e250

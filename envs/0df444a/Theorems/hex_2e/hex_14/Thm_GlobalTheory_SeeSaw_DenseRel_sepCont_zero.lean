@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_14.Thm_GlobalTheory_SeeSaw_DenseRel_sepCont_zero
 -- name    : GlobalTheory.SeeSaw.DenseRel.sepCont_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:27:57.851411+00:00
 -- url     : https://prove2.me/theorems/2e144567-7a00-58f8-93e7-ab3c4dac69fb

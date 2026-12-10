@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_47.Thm_GlobalTheory_T_leviConj_scalarIdele_unipotentCoordinates
 -- name    : GlobalTheory.T.leviConj_scalarIdele_unipotentCoordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:22:16.060176+00:00
 -- url     : https://prove2.me/theorems/2547982f-d65c-5476-a79c-a5d0143de083

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f8.Thm_GlobalTheory_T_selfDualLattice_prescribed_finitelyManySplitPlaces
 -- name    : GlobalTheory.T.selfDualLattice_prescribed_finitelyManySplitPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:48:47.360063+00:00
 -- url     : https://prove2.me/theorems/61f82f70-b2ae-576e-aac5-95b844d62036

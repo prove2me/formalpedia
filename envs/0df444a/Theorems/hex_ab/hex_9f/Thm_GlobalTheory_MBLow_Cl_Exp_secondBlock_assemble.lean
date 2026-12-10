@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_9f.Thm_GlobalTheory_MBLow_Cl_Exp_secondBlock_assemble
 -- name    : GlobalTheory.MBLow.Cl.Exp.secondBlock_assemble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:53:24.426636+00:00
 -- url     : https://prove2.me/theorems/ab9fda37-49e4-5059-8ee4-936ebed330ec

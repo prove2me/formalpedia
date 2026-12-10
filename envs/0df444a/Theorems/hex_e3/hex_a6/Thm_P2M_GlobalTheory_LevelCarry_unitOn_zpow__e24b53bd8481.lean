@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a6.Thm_P2M_GlobalTheory_LevelCarry_unitOn_zpow__e24b53bd8481
 -- name    : P2M_GlobalTheory_LevelCarry_unitOn_zpow__e24b53bd8481
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:41:54.542579+00:00
 -- url     : https://prove2.me/theorems/e3a6f1d0-623d-5550-8749-7bcc1c6d57b6

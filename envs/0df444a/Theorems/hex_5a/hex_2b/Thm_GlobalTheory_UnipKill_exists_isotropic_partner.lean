@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2b.Thm_GlobalTheory_UnipKill_exists_isotropic_partner
 -- name    : GlobalTheory.UnipKill.exists_isotropic_partner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:36:15.702619+00:00
 -- url     : https://prove2.me/theorems/5a2b446b-6839-57cd-8201-65bf5b86284b

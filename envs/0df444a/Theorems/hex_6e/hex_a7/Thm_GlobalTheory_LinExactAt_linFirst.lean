@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a7.Thm_GlobalTheory_LinExactAt_linFirst
 -- name    : GlobalTheory.LinExactAt.linFirst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:10:12.288893+00:00
 -- url     : https://prove2.me/theorems/6ea76c9b-9649-5b62-a1e0-1bbc74988662

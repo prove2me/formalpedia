@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_51.Thm_GlobalTheory_DblPolArch_at_glue
 -- name    : GlobalTheory.DblPolArch.at_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:59:17.437876+00:00
 -- url     : https://prove2.me/theorems/a951f519-dfc1-5066-bab7-cae01e48ed46

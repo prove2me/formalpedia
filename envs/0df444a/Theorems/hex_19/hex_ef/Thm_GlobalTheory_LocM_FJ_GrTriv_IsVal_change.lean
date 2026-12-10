@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ef.Thm_GlobalTheory_LocM_FJ_GrTriv_IsVal_change
 -- name    : GlobalTheory.LocM.FJ.GrTriv.IsVal.change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:02:15.429103+00:00
 -- url     : https://prove2.me/theorems/19efec28-e37b-5b46-808b-ab5c3e543980

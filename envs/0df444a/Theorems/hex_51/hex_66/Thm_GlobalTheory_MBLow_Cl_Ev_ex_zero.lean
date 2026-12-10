@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_66.Thm_GlobalTheory_MBLow_Cl_Ev_ex_zero
 -- name    : GlobalTheory.MBLow.Cl.Ev.ex_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:44:15.091053+00:00
 -- url     : https://prove2.me/theorems/51667e78-44a6-5661-ba91-ea6593916a9a

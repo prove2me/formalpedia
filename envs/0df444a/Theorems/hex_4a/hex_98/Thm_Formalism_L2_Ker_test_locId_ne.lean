@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_98.Thm_Formalism_L2_Ker_test_locId_ne
 -- name    : Formalism.L2.Ker.test_locId_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:31:06.743287+00:00
 -- url     : https://prove2.me/theorems/4a98b991-2469-5f54-934e-7ae9bb101fc5

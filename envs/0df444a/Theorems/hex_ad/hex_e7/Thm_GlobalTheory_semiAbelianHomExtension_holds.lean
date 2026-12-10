@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e7.Thm_GlobalTheory_semiAbelianHomExtension_holds
 -- name    : GlobalTheory.semiAbelianHomExtension_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:49:38.952595+00:00
 -- url     : https://prove2.me/theorems/ade7dac3-6088-5f0b-ae25-bbc74b2e64ad

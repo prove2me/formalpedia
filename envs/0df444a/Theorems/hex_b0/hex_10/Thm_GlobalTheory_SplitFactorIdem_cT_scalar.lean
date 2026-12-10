@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_10.Thm_GlobalTheory_SplitFactorIdem_cT_scalar
 -- name    : GlobalTheory.SplitFactorIdem.cT_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:09:52.13339+00:00
 -- url     : https://prove2.me/theorems/b010eead-c369-52ec-838a-2ff2057b4726

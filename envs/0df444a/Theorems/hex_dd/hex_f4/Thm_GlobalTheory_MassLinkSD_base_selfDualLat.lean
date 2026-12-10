@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f4.Thm_GlobalTheory_MassLinkSD_base_selfDualLat
 -- name    : GlobalTheory.MassLinkSD.base_selfDualLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:34:25.133074+00:00
 -- url     : https://prove2.me/theorems/ddf4919c-98fd-506b-b6ea-78c16f85a7f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_58.Thm_GlobalTheory_SplitLin_DblSiegelScal_mul_diagCols
 -- name    : GlobalTheory.SplitLin.DblSiegelScal.mul_diagCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:10:01.968277+00:00
 -- url     : https://prove2.me/theorems/e95845b5-483b-57e5-873e-cc2a684072ef

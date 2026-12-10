@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_72.Thm_GlobalTheory_FlagZ_isSelfInter_comb_grLine_shift
 -- name    : GlobalTheory.FlagZ.isSelfInter_comb_grLine_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:08:47.417125+00:00
 -- url     : https://prove2.me/theorems/db728217-20a2-57a1-b1c6-aec724b866bd

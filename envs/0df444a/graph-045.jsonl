@@ -9781,9 +9781,9 @@
 {"parent": "RamanujanLostNotebook.PartI.entry_8_2_2", "child": "RamanujanLostNotebook_PartI_ch08_ch08PQ0", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_8_2_2", "child": "RamanujanLostNotebook_PartI_ch08_ch08Q", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_8_2_2", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_9_4_1", "child": "RamanujanLostNotebook_PartI_ch09_ch09G", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_9_4_1", "child": "RamanujanLostNotebook_PartI_ch09_ch09GTerm", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_9_4_1", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_9_4_1", "child": "RamanujanLostNotebook_PartI_ch09_ch09G", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_9_4_1", "child": "RamanujanLostNotebook_PartI_ch09_ch09GTerm", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_9_4_1", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.equation_10_1_1", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.equation_10_1_1", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_10_1_1", "child": "RamanujanLostNotebook_PartII_ch10_ch10Alpha", "via": ["statement"]}
@@ -9930,7 +9930,7 @@
 {"parent": "RamanujanLostNotebook.PartIV.entry_5_1_5", "child": "RamanujanLostNotebook_PartIV_ch05_ramanujanPhi", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIV.eq_11_3_3", "child": "RamanujanLostNotebook_PartIV_ch11_logIntegral", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIV.eq_11_3_3", "child": "RamanujanLostNotebook_PartIV_ch11_primeTheta", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIV.eq_17_2_3", "child": "RamanujanLostNotebook_PartIV_ch17_arctanIntegral", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartIV.eq_17_2_3", "child": "RamanujanLostNotebook_PartIV_ch17_arctanIntegral", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartIV.theorem_4_5_1", "child": "RamanujanLostNotebook_PartIV_ch04_ramanujanGammaH", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartV.ch17_H_inversion", "child": "RamanujanLostNotebook_PartV_ch17_ch17F", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.ch17_H_inversion", "child": "RamanujanLostNotebook_PartV_ch17_ch17G", "via": ["statement"]}

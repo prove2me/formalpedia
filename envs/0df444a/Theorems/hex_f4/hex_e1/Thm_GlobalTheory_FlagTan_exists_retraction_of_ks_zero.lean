@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e1.Thm_GlobalTheory_FlagTan_exists_retraction_of_ks_zero
 -- name    : GlobalTheory.FlagTan.exists_retraction_of_ks_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:07:21.416998+00:00
 -- url     : https://prove2.me/theorems/f4e1a12b-7116-5bdf-822f-08a4e746fa77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f5.Thm_GlobalTheory_exists_isFnPow_isThetaFn_of_isAH
 -- name    : GlobalTheory.exists_isFnPow_isThetaFn_of_isAH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:34:54.272779+00:00
 -- url     : https://prove2.me/theorems/97f54415-7612-5a3a-b451-bf73a32d3aeb

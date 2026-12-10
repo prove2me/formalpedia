@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_78.Thm_GlobalTheory_LocM_InvFun_eval_pi
 -- name    : GlobalTheory.LocM.InvFun.eval_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:05:02.154353+00:00
 -- url     : https://prove2.me/theorems/6f78810a-95ef-59b3-bc79-cfe5ba419919

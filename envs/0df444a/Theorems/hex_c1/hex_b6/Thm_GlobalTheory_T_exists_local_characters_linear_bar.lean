@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b6.Thm_GlobalTheory_T_exists_local_characters_linear_bar
 -- name    : GlobalTheory.T.exists_local_characters_linear_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:39:19.57843+00:00
 -- url     : https://prove2.me/theorems/c1b6c439-c2f9-5764-a704-0027917f869a

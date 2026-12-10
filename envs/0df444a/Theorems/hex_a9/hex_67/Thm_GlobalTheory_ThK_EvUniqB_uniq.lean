@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_67.Thm_GlobalTheory_ThK_EvUniqB_uniq
 -- name    : GlobalTheory.ThK.EvUniqB.uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:21:01.687321+00:00
 -- url     : https://prove2.me/theorems/a967ddbb-48b2-5448-8377-4cd389a1c97a

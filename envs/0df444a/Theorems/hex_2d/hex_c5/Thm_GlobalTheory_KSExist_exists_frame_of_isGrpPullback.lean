@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c5.Thm_GlobalTheory_KSExist_exists_frame_of_isGrpPullback
 -- name    : GlobalTheory.KSExist.exists_frame_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:39:47.503642+00:00
 -- url     : https://prove2.me/theorems/2dc5c31d-2a88-57f3-b05f-9f4916be7102

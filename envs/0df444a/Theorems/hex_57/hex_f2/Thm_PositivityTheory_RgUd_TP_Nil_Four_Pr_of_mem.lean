@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f2.Thm_PositivityTheory_RgUd_TP_Nil_Four_Pr_of_mem
 -- name    : PositivityTheory.RgUd.TP.Nil.Four.Pr_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:36:36.83479+00:00
 -- url     : https://prove2.me/theorems/57f2711c-1b00-577c-ad0a-681af4c6f859

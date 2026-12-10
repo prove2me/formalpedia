@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_44.Thm_UpperTheory_tangent_families_distinct_embeddings_independent
 -- name    : UpperTheory.tangent_families_distinct_embeddings_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:36:24.758336+00:00
 -- url     : https://prove2.me/theorems/9a44007e-69cb-550b-9ee1-94f2f8213baf

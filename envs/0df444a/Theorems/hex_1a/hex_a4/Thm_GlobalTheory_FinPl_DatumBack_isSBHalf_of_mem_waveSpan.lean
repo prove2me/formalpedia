@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a4.Thm_GlobalTheory_FinPl_DatumBack_isSBHalf_of_mem_waveSpan
 -- name    : GlobalTheory.FinPl.DatumBack.isSBHalf_of_mem_waveSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:10:45.019523+00:00
 -- url     : https://prove2.me/theorems/1aa49e08-233f-56a4-801a-0dcebf17ce7b

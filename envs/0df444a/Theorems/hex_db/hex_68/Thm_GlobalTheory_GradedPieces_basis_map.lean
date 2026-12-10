@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_68.Thm_GlobalTheory_GradedPieces_basis_map
 -- name    : GlobalTheory.GradedPieces.basis_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:46:44.389475+00:00
 -- url     : https://prove2.me/theorems/db681bbf-0b00-5f3e-8f8d-f496ff1e1cc0

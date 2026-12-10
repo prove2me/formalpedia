@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b5.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_SliceReg_exists_lie_oneP_33db4ca3d5ec
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_SliceReg_exists_lie_oneP_33db4ca3d5ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:06:15.817923+00:00
 -- url     : https://prove2.me/theorems/2fb5132d-12fd-5e97-b42a-4ab21ea3670e

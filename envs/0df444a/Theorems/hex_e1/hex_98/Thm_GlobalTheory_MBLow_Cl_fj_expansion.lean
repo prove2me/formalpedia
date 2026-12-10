@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_98.Thm_GlobalTheory_MBLow_Cl_fj_expansion
 -- name    : GlobalTheory.MBLow.Cl.fj_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:49:57.719668+00:00
 -- url     : https://prove2.me/theorems/e198b39e-3c5b-5b0a-8096-1d03a2b92b62

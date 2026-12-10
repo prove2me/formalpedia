@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_7c.Thm_GlobalTheory_MixTargetProof_read_levi
 -- name    : GlobalTheory.MixTargetProof.read_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:19:55.809932+00:00
 -- url     : https://prove2.me/theorems/187ca88f-8db8-5ebd-a52e-d34d5b059fdf

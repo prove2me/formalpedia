@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_99.Thm_Formalism_L2_Ker_valuation_eq_of_isUnit_div_pow
 -- name    : Formalism.L2.Ker.valuation_eq_of_isUnit_div_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:01:13.414272+00:00
 -- url     : https://prove2.me/theorems/f0997ff3-a491-54f9-9342-8ac25bce0a88

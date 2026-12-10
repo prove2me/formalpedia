@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_0e.Thm_GlobalTheory_IdemIsotropic_hform_mulVec
 -- name    : GlobalTheory.IdemIsotropic.hform_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:09:14.626963+00:00
 -- url     : https://prove2.me/theorems/4b0e40b4-67c6-5f3c-98ad-bc8151a7ca4c

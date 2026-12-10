@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_8d.Thm_P2M_GlobalTheory_MassLink_conj_tauE_ne__d81561dafc67
 -- name    : P2M_GlobalTheory_MassLink_conj_tauE_ne__d81561dafc67
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:40:49.8215+00:00
 -- url     : https://prove2.me/theorems/488d53f4-1817-5535-b347-e01901cccd13

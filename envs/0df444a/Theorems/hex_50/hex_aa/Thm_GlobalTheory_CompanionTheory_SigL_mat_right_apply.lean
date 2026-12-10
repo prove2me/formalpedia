@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_aa.Thm_GlobalTheory_CompanionTheory_SigL_mat_right_apply
 -- name    : GlobalTheory.CompanionTheory.SigL.mat_right_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:13:45.042125+00:00
 -- url     : https://prove2.me/theorems/50aa41b7-39d8-517c-aa88-aa12352863ac

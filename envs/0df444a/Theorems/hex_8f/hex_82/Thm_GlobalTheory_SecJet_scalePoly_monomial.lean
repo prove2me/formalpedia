@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_82.Thm_GlobalTheory_SecJet_scalePoly_monomial
 -- name    : GlobalTheory.SecJet.scalePoly_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:36:36.226609+00:00
 -- url     : https://prove2.me/theorems/8f828d5b-ee9c-5963-b507-471170edd103

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9a.Thm_GlobalTheory_Mem_Col2_TopCh_rhoP_mem_qbK
 -- name    : GlobalTheory.Mem.Col2.TopCh.rhoP_mem_qbK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:11:35.618571+00:00
 -- url     : https://prove2.me/theorems/969a99a5-c11b-5415-bf6a-868508ebb0cf

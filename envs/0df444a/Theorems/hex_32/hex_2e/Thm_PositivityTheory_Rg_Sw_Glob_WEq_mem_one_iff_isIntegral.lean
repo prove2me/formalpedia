@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2e.Thm_PositivityTheory_Rg_Sw_Glob_WEq_mem_one_iff_isIntegral
 -- name    : PositivityTheory.Rg.Sw.Glob.WEq.mem_one_iff_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:44:22.836435+00:00
 -- url     : https://prove2.me/theorems/322e8dd2-eca2-5b8d-a9b1-24bb686f53ad

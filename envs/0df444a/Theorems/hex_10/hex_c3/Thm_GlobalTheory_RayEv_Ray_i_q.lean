@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c3.Thm_GlobalTheory_RayEv_Ray_i_q
 -- name    : GlobalTheory.RayEv.Ray.i_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:48:09.207916+00:00
 -- url     : https://prove2.me/theorems/10c3fc88-ed63-54bd-afcf-a16ef3ebcd86

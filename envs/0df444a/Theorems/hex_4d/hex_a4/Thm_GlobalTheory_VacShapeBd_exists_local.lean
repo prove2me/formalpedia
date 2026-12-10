@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a4.Thm_GlobalTheory_VacShapeBd_exists_local
 -- name    : GlobalTheory.VacShapeBd.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:24:21.707684+00:00
 -- url     : https://prove2.me/theorems/4da4c597-384d-5fba-85d7-6a141c824f56

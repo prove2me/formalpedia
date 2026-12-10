@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_dd.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_embT_mem_Ow
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.embT_mem_Ow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:12:23.446528+00:00
 -- url     : https://prove2.me/theorems/f5ddd343-9c53-53e2-a3f8-5bd146278e15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_5c.Thm_GlobalTheory_SplitLinAt_sbHalf_congr
 -- name    : GlobalTheory.SplitLinAt.sbHalf_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:51:57.474864+00:00
 -- url     : https://prove2.me/theorems/9d5ce495-7505-5a42-a001-313e9fef5e92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_49.Thm_GlobalTheory_TanLinComb_dg_one
 -- name    : GlobalTheory.TanLinComb.dg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:33:17.919226+00:00
 -- url     : https://prove2.me/theorems/1749d7e1-8867-58f7-a379-401384902570

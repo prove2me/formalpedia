@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ce.Thm_GlobalTheory_MBLow_BasisChange_exists_unit
 -- name    : GlobalTheory.MBLow.BasisChange.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:19:26.056367+00:00
 -- url     : https://prove2.me/theorems/5cce212e-06e9-5128-954e-210d44ec415b

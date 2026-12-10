@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d7.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_le_card_compl_b5819b81014f
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_le_card_compl_b5819b81014f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:33:08.223877+00:00
 -- url     : https://prove2.me/theorems/6cd75efc-9448-57d2-bba2-1be1450ce2e2

@@ -50340,14 +50340,14 @@
 {"parent": "GlobalTheory.T.torusElement_dualFrameRows_eigen_inverse", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsSmoothModerateOfIsAutFunSm_10e9c0855567bdca", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.torusElement_dualFrameRows_eigen_inverse", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorusElementDualFrameRowsEigenInverse", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.torusElement_dualFrameRows_eigen_inverse", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_RealSizeNonneg", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SobContId", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_RallisInnerProduct_ExistsCommonLevelSobolevBoundWeilCompact", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DRhoSumAndSobOLe", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_CovolOneIntegralAdd", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_EqZeroOfLintegralEqZero", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralNormSqEqToL2", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaFunctionHeisenbergWordSupLeLevelPow", "via": ["statement"]}
+{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SobContId", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_RallisInnerProduct_ExistsCommonLevelSobolevBoundWeilCompact", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DRhoSumAndSobOLe", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_CovolOneIntegralAdd", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_EqZeroOfLintegralEqZero", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralNormSqEqToL2", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.SobBaire.le_mul_sobO", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaFunctionHeisenbergWordSupLeLevelPow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SuperposT.psi_neg_mul", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsInfFamFamily", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SuperposT.psi_neg_mul", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SuperposT.psi_neg_mul", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam", "via": ["solution", "statement"]}

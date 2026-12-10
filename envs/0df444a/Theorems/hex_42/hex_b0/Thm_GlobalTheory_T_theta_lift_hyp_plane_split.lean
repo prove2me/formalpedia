@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b0.Thm_GlobalTheory_T_theta_lift_hyp_plane_split
 -- name    : GlobalTheory.T.theta_lift_hyp_plane_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:04:59.792547+00:00
 -- url     : https://prove2.me/theorems/42b0a98a-dd17-5dc8-b7fb-cf9d38ba760c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_63.Thm_GlobalTheory_TopIntegral_isV_last
 -- name    : GlobalTheory.TopIntegral.isV_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:49:36.733578+00:00
 -- url     : https://prove2.me/theorems/3563dd11-a1e2-5415-9be3-36ff61634621

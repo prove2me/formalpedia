@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_2d.Thm_GlobalTheory_TopStepPrimes_reduction_eq_zero_of_valuation_le
 -- name    : GlobalTheory.TopStepPrimes.reduction_eq_zero_of_valuation_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:36:44.030138+00:00
 -- url     : https://prove2.me/theorems/ec2d6202-f2e8-5d01-9db4-0200dd274e0a

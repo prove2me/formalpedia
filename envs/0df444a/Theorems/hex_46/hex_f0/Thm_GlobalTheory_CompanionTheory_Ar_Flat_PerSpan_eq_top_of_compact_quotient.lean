@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f0.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_eq_top_of_compact_quotient
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.eq_top_of_compact_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:14:54.467801+00:00
 -- url     : https://prove2.me/theorems/46f00c78-d9a1-5fa0-beac-83b7f2ee9921

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_72.Thm_Formalism_L2_Ker_xiEntry_invA
 -- name    : Formalism.L2.Ker.xiEntry_invA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:46:12.011917+00:00
 -- url     : https://prove2.me/theorems/7f72162b-a563-5462-834f-e21032512e50

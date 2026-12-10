@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_14.Thm_GlobalTheory_Mem_Col2_TC_cosetIn_top
 -- name    : GlobalTheory.Mem.Col2.TC.cosetIn_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:11:13.098021+00:00
 -- url     : https://prove2.me/theorems/8714e9e1-4174-5baa-8e0e-2f32e93b1df5

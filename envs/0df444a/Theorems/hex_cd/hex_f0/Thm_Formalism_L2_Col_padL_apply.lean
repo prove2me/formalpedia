@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f0.Thm_Formalism_L2_Col_padL_apply
 -- name    : Formalism.L2.Col.padL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:41:26.978484+00:00
 -- url     : https://prove2.me/theorems/cdf09578-0e2e-5820-9d55-18b7d4892b2d

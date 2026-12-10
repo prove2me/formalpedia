@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e5.Thm_GlobalTheory_IndepFibre_lin_descend
 -- name    : GlobalTheory.IndepFibre.lin_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:14:41.829344+00:00
 -- url     : https://prove2.me/theorems/1fe589f3-392f-5563-be0e-c0a9819d9add

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_82.Thm_GlobalTheory_TypePart_isotE_sub_eigenpart
 -- name    : GlobalTheory.TypePart.isotE_sub_eigenpart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:26.559985+00:00
 -- url     : https://prove2.me/theorems/638240a7-20e0-5892-8bb0-c1df1071f77e

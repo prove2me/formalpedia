@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f3.Thm_GlobalTheory_SplitLin_DblSiegelScal_exists_lift
 -- name    : GlobalTheory.SplitLin.DblSiegelScal.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:09:09.888899+00:00
 -- url     : https://prove2.me/theorems/54f3a7cf-c2d4-5799-936a-4ce323ef016f

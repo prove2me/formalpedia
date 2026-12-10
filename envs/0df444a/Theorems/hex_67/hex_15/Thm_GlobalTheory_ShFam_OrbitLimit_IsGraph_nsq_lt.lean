@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_15.Thm_GlobalTheory_ShFam_OrbitLimit_IsGraph_nsq_lt
 -- name    : GlobalTheory.ShFam.OrbitLimit.IsGraph.nsq_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:40:36.635098+00:00
 -- url     : https://prove2.me/theorems/6715c1c0-1d3f-5318-87d9-08e5c015a1e1

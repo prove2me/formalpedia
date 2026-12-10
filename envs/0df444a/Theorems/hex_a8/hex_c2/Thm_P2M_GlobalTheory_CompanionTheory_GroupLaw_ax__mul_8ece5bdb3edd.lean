@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_c2.Thm_P2M_GlobalTheory_CompanionTheory_GroupLaw_ax__mul_8ece5bdb3edd
 -- name    : P2M_GlobalTheory_CompanionTheory_GroupLaw_ax__mul_8ece5bdb3edd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:11:57.509901+00:00
 -- url     : https://prove2.me/theorems/a8c21200-ba44-5b06-bba3-7f1b993f3aa6

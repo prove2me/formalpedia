@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_8a.Thm_Formalism_L2_SG_ThmSOwn_theoremS_link_zero
 -- name    : Formalism.L2.SG.ThmSOwn.theoremS_link_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:07:41.201354+00:00
 -- url     : https://prove2.me/theorems/b48ac587-c7d4-5cd1-b497-9fde8e563017

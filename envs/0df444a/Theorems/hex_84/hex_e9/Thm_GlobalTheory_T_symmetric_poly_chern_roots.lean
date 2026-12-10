@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e9.Thm_GlobalTheory_T_symmetric_poly_chern_roots
 -- name    : GlobalTheory.T.symmetric_poly_chern_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:38:56.136581+00:00
 -- url     : https://prove2.me/theorems/84e97447-492a-5931-9ecf-f4638fa1aab9

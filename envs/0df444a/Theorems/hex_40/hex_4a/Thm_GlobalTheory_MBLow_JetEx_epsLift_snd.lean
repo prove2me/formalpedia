@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_4a.Thm_GlobalTheory_MBLow_JetEx_epsLift_snd
 -- name    : GlobalTheory.MBLow.JetEx.epsLift_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:49:24.049381+00:00
 -- url     : https://prove2.me/theorems/404ab98b-30c9-56bd-90f7-9413490febf4

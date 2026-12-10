@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b6.Thm_GlobalTheory_DRFlag_Charts_range_subset
 -- name    : GlobalTheory.DRFlag.Charts.range_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:05:04.613596+00:00
 -- url     : https://prove2.me/theorems/96b60d21-387d-53f0-a4d0-4e0bffed7bfa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0d.Thm_GlobalTheory_CuspDescent_moderate_of_stepBound
 -- name    : GlobalTheory.CuspDescent.moderate_of_stepBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:39:08.037162+00:00
 -- url     : https://prove2.me/theorems/3b0dd540-f094-5a33-b2fc-474d319ffe0d

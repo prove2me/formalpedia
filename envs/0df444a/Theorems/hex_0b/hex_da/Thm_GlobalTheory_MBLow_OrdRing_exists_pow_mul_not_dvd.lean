@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_da.Thm_GlobalTheory_MBLow_OrdRing_exists_pow_mul_not_dvd
 -- name    : GlobalTheory.MBLow.OrdRing.exists_pow_mul_not_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:19:19.962203+00:00
 -- url     : https://prove2.me/theorems/0bdae89f-aadb-551e-93c2-7d1bbb4f2fc4

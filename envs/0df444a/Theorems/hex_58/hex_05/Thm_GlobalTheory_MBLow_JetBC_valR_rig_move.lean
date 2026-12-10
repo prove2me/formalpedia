@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_05.Thm_GlobalTheory_MBLow_JetBC_valR_rig_move
 -- name    : GlobalTheory.MBLow.JetBC.valR_rig_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:21:34.851714+00:00
 -- url     : https://prove2.me/theorems/5805724c-9cfe-559c-beaa-810628e0b6bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a4.Thm_GlobalTheory_InertSame_paths_equiv
 -- name    : GlobalTheory.InertSame.paths_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:17:19.94814+00:00
 -- url     : https://prove2.me/theorems/9ea47cd8-3c67-53c5-8b31-af6ecdea8a6c

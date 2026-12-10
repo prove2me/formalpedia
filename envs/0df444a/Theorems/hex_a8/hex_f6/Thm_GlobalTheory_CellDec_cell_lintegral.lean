@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f6.Thm_GlobalTheory_CellDec_cell_lintegral
 -- name    : GlobalTheory.CellDec.cell_lintegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:50:12.58516+00:00
 -- url     : https://prove2.me/theorems/a8f641a6-07d2-5900-91ce-a5490b406edf

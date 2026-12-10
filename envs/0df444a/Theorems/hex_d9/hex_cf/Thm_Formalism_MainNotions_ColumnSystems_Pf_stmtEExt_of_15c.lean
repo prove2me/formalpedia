@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_cf.Thm_Formalism_MainNotions_ColumnSystems_Pf_stmtEExt_of_15c
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.stmtEExt_of_15c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:50:22.359873+00:00
 -- url     : https://prove2.me/theorems/d9cfcf83-a003-5bd7-874e-e8201fd9436c

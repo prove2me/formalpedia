@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_c6.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_actAll_one
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.actAll_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:05:30.348558+00:00
 -- url     : https://prove2.me/theorems/e9c69d33-1fd3-51c5-bfed-231c9ae971c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_aa.Thm_GlobalTheory_Mem_R3_LiftBrg_EtaDet_det_swap
 -- name    : GlobalTheory.Mem.R3.LiftBrg.EtaDet.det_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:27:53.936754+00:00
 -- url     : https://prove2.me/theorems/46aa5019-bae8-5d74-9765-6ec982fb7d79

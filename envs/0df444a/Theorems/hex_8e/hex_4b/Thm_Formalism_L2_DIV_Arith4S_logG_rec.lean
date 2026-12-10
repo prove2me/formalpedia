@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4b.Thm_Formalism_L2_DIV_Arith4S_logG_rec
 -- name    : Formalism.L2.DIV.Arith4S.logG_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:05:45.867592+00:00
 -- url     : https://prove2.me/theorems/8e4b9dfb-5874-58a8-a1bf-582da2ea5930

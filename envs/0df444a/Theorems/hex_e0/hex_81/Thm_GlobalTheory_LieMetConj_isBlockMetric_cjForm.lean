@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_81.Thm_GlobalTheory_LieMetConj_isBlockMetric_cjForm
 -- name    : GlobalTheory.LieMetConj.isBlockMetric_cjForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:10:52.944679+00:00
 -- url     : https://prove2.me/theorems/e08143f4-7a69-5366-b462-5fa599967ae1

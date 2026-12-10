@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_78.Thm_GlobalTheory_SplitScalRight_linModel
 -- name    : GlobalTheory.SplitScalRight.linModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:20:31.429037+00:00
 -- url     : https://prove2.me/theorems/8078fa78-799a-5121-918d-eb2629863a27

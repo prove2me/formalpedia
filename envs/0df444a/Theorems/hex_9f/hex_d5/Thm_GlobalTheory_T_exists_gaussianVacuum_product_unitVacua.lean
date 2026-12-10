@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d5.Thm_GlobalTheory_T_exists_gaussianVacuum_product_unitVacua
 -- name    : GlobalTheory.T.exists_gaussianVacuum_product_unitVacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:19:57.656932+00:00
 -- url     : https://prove2.me/theorems/9fd5e7eb-fccb-5051-a10e-b0c9c7f79af0

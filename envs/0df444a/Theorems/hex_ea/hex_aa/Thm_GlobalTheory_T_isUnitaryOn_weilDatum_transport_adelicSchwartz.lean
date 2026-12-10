@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_aa.Thm_GlobalTheory_T_isUnitaryOn_weilDatum_transport_adelicSchwartz
 -- name    : GlobalTheory.T.isUnitaryOn_weilDatum_transport_adelicSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:47:59.642457+00:00
 -- url     : https://prove2.me/theorems/eaaa95e3-ab35-5697-9c4b-56bf6a5bb1d3

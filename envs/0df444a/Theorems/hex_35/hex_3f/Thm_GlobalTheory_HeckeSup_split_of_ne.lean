@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_3f.Thm_GlobalTheory_HeckeSup_split_of_ne
 -- name    : GlobalTheory.HeckeSup.split_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:50:26.814058+00:00
 -- url     : https://prove2.me/theorems/353f9bd2-3fb1-5d76-9ff7-6f83e194ef91

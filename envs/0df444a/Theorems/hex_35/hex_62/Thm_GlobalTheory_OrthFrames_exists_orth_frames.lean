@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_62.Thm_GlobalTheory_OrthFrames_exists_orth_frames
 -- name    : GlobalTheory.OrthFrames.exists_orth_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:28:14.935639+00:00
 -- url     : https://prove2.me/theorems/356278b2-2669-5eca-a19e-a0df84c6c45c

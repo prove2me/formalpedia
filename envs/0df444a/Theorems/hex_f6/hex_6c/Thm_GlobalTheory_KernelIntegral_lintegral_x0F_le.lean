@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6c.Thm_GlobalTheory_KernelIntegral_lintegral_x0F_le
 -- name    : GlobalTheory.KernelIntegral.lintegral_x0F_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:22:43.442453+00:00
 -- url     : https://prove2.me/theorems/f66ce401-002a-5ec7-a40d-c4ceb08e8b76

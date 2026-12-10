@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_03.Thm_SymQStab_Nine_absRhoSymmetry
 -- name    : SymQStab.Nine.absRhoSymmetry
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T04:33:40.16588+00:00
 -- url     : https://prove2.me/theorems/d1034ae8-e056-5a3c-9492-0f4b15b4a843

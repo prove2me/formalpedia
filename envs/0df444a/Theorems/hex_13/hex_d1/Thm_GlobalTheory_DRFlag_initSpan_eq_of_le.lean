@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d1.Thm_GlobalTheory_DRFlag_initSpan_eq_of_le
 -- name    : GlobalTheory.DRFlag.initSpan_eq_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:05:29.699156+00:00
 -- url     : https://prove2.me/theorems/13d16057-948e-5de2-a751-a96c7be2fd51

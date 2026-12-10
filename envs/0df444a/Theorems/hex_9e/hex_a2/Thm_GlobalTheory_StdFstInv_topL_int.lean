@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a2.Thm_GlobalTheory_StdFstInv_topL_int
 -- name    : GlobalTheory.StdFstInv.topL_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:30:44.429328+00:00
 -- url     : https://prove2.me/theorems/9ea2a17e-ce07-5c08-a331-f6d003952925

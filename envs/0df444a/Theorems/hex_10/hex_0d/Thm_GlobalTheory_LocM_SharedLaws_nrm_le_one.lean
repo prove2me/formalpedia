@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_0d.Thm_GlobalTheory_LocM_SharedLaws_nrm_le_one
 -- name    : GlobalTheory.LocM.SharedLaws.nrm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:07:02.024705+00:00
 -- url     : https://prove2.me/theorems/100db53c-b12b-5a1b-8b87-bfc315b2b738

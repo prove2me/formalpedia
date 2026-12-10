@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_8b.Thm_Formalism_L2_SG_SpectralTiesReal_carrierP_of_repaired_model
 -- name    : Formalism.L2.SG.SpectralTiesReal.carrierP_of_repaired_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:45:38.862649+00:00
 -- url     : https://prove2.me/theorems/0f8bbf3d-dcee-5aaa-93ab-57fe0088399c

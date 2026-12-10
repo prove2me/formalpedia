@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3b.Thm_GlobalTheory_MBLow_TrNum_img_bijective
 -- name    : GlobalTheory.MBLow.TrNum.img_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:25:06.820645+00:00
 -- url     : https://prove2.me/theorems/153b0662-35a1-592f-afbc-bd9a88aa09c9

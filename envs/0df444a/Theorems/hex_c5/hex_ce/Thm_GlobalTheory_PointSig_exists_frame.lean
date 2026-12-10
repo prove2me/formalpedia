@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ce.Thm_GlobalTheory_PointSig_exists_frame
 -- name    : GlobalTheory.PointSig.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:39:21.371764+00:00
 -- url     : https://prove2.me/theorems/c5ce3d62-7ad8-58ae-85e6-614c7f6231a9

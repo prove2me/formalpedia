@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_63.Thm_GlobalTheory_T_period_chart_conjugate
 -- name    : GlobalTheory.T.period_chart_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:20:34.827493+00:00
 -- url     : https://prove2.me/theorems/3263d115-8156-5fe7-b1cd-dfbfb89492d9

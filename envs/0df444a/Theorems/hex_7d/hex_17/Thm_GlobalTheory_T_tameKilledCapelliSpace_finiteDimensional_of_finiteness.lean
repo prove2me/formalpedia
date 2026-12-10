@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_17.Thm_GlobalTheory_T_tameKilledCapelliSpace_finiteDimensional_of_finiteness
 -- name    : GlobalTheory.T.tameKilledCapelliSpace_finiteDimensional_of_finiteness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:49:36.396516+00:00
 -- url     : https://prove2.me/theorems/7d17703e-00b4-5123-949e-e25787a6fce5

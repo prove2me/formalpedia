@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_3a.Thm_Formalism_L2_Col_mhl_ker_phi
 -- name    : Formalism.L2.Col.mhl_ker_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:04:14.389046+00:00
 -- url     : https://prove2.me/theorems/853a56bc-aa9f-53a8-838b-cdbca83b21cc

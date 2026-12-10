@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c7.Thm_Prove2MeUpperLowerLurothInterval_Ioc_subset_setSum_of_isolated_endpoints
 -- name    : Prove2MeUpperLowerLurothInterval.Ioc_subset_setSum_of_isolated_endpoints
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-09T10:56:17.270392+00:00
 -- url     : https://prove2.me/theorems/7fc73662-316c-5588-92ec-9e2712e5080f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_66.Thm_GlobalTheory_SliceTarget_main
 -- name    : GlobalTheory.SliceTarget.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:05:38.424419+00:00
 -- url     : https://prove2.me/theorems/46666229-98cd-5e54-b7a6-e18246f93cb9

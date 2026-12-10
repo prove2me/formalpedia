@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fd.Thm_GlobalTheory_FlagZ_sum_icls_grLine
 -- name    : GlobalTheory.FlagZ.sum_icls_grLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:16:20.63074+00:00
 -- url     : https://prove2.me/theorems/0efd1d93-d2f5-56cf-b5eb-c346e7a8a704

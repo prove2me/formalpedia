@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_79.Thm_GlobalTheory_T_exists_family_uniformisation
 -- name    : GlobalTheory.T.exists_family_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:39:07.624854+00:00
 -- url     : https://prove2.me/theorems/ba79be4f-3b82-5ef6-8508-4b3e10dc5875

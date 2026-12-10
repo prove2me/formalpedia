@@ -97451,13 +97451,13 @@
 {"parent": "GlobalTheory.T.base_level_adelic_type_implies_lift_law", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BaseLevelAdelicTypeImpliesLiftLawStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.base_level_adelic_type_implies_lift_law", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_MemRangeSrcForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.base_level_adelic_type_implies_lift_law", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ClassPresExtMemExtBijIsom", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.thetaKernel_translateSum_eq_classicalShortSeries", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
+{"parent": "GlobalTheory.T.thetaKernel_translateSum_eq_classicalShortSeries", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaKernel_translateSum_eq_classicalShortSeries", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaKernelTranslateSumEqClassicalShortSeries", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaKernel_translateSum_eq_classicalShortSeries", "child": "GlobalTheory.PlaceModelSum.IsOrthSum.idem", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.thetaKernel_translateSum_eq_classicalShortSeries", "child": "GlobalTheory.IsGradedMap.pi", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaKernel_translateSum_eq_classicalShortSeries", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
+{"parent": "GlobalTheory.T.thetaKernel_translateSum_eq_classicalShortSeries", "child": "GlobalTheory.IsGradedMap.pi", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaKernel_translateSum_eq_classicalShortSeries", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaKernel_translateSum_eq_classicalShortSeries", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsInertTop", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.thetaKernel_translateSum_eq_classicalShortSeries", "child": "Formalism.L2.Host.Frame.sqrtMinusD", "via": ["statement"]}
+{"parent": "GlobalTheory.T.thetaKernel_translateSum_eq_classicalShortSeries", "child": "Formalism.L2.Host.Frame.sqrtMinusD", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaKernel_translateSum_eq_classicalShortSeries", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaKernelTranslateSumEqClassicalShortSeriesStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatCorrSmul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousComplEquivSymm", "via": ["statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.Br.hform_zc_iXc", "child": "Formalism_LocalToGlobal_GlobalTheory_BlockActions_HformSmulRightB", "via": ["solution", "statement"]}

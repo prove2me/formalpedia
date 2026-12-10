@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_da.Thm_GlobalTheory_AdelicSplit_adelic_split
 -- name    : GlobalTheory.AdelicSplit.adelic_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:08:04.602289+00:00
 -- url     : https://prove2.me/theorems/82daae5c-22a2-5bbc-8ba8-aca30992d6f2

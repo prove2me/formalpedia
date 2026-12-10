@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_67.Thm_Formalism_MainNotions_ColumnSystems_Pf_tgStdX_at
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.tgStdX_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:03:34.016002+00:00
 -- url     : https://prove2.me/theorems/4a67a38a-d64c-5e6a-bcfa-36c0eb1cf7f1

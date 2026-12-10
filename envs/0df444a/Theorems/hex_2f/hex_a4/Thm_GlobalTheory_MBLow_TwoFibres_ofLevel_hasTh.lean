@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a4.Thm_GlobalTheory_MBLow_TwoFibres_ofLevel_hasTh
 -- name    : GlobalTheory.MBLow.TwoFibres.ofLevel_hasTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:24:40.627624+00:00
 -- url     : https://prove2.me/theorems/2fa4f85e-b8b9-5de7-a4b0-af6f623d55be

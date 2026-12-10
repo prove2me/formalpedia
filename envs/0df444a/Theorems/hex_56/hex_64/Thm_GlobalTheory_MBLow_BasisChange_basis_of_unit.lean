@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_64.Thm_GlobalTheory_MBLow_BasisChange_basis_of_unit
 -- name    : GlobalTheory.MBLow.BasisChange.basis_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:10:35.022639+00:00
 -- url     : https://prove2.me/theorems/56648102-99b9-5ee2-b936-a2984e1fb918

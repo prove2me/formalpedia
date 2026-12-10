@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_25.Thm_GlobalTheory_FlagTan_IsKS_unique
 -- name    : GlobalTheory.FlagTan.IsKS.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:12:10.29541+00:00
 -- url     : https://prove2.me/theorems/f925d268-a0b9-5bbc-bc2c-e7d6be0f6d49

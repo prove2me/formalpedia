@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_0f.Thm_GlobalTheory_T_exists_frame_tangentVectors_of_isGrpPullback
 -- name    : GlobalTheory.T.exists_frame_tangentVectors_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:50:11.935247+00:00
 -- url     : https://prove2.me/theorems/b20f7233-6897-5754-bd3a-21a2f1efad61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a1.Thm_GlobalTheory_DblPolArch_at_topC
 -- name    : GlobalTheory.DblPolArch.at_topC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:03:50.682954+00:00
 -- url     : https://prove2.me/theorems/3ca1063b-e548-5217-98cd-ea087f0f181e

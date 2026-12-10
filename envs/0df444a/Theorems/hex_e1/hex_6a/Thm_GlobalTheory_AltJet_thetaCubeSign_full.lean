@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_6a.Thm_GlobalTheory_AltJet_thetaCubeSign_full
 -- name    : GlobalTheory.AltJet.thetaCubeSign_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:13:09.029351+00:00
 -- url     : https://prove2.me/theorems/e16a0cea-ce37-54b2-aa40-fe22f6f3c05b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_4a.Thm_GlobalTheory_SeeSaw_GSuppAsm_gsupp_of_local
 -- name    : GlobalTheory.SeeSaw.GSuppAsm.gsupp_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:43:05.732958+00:00
 -- url     : https://prove2.me/theorems/fa4a8936-a5ee-52d6-ba94-a06b5c6bcdf8

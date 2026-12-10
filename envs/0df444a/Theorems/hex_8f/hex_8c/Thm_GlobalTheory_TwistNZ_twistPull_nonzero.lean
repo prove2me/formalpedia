@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_8c.Thm_GlobalTheory_TwistNZ_twistPull_nonzero
 -- name    : GlobalTheory.TwistNZ.twistPull_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:46.514399+00:00
 -- url     : https://prove2.me/theorems/8f8cbfa6-d730-514e-b057-f847440bf78d

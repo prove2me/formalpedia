@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_35.Thm_GlobalTheory_FieldAscent_local_ascent
 -- name    : GlobalTheory.FieldAscent.local_ascent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:04:34.870084+00:00
 -- url     : https://prove2.me/theorems/5e358ccf-c491-5834-9427-0ca9c4759473

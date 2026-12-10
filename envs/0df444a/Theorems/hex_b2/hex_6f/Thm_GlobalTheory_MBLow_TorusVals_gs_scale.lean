@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6f.Thm_GlobalTheory_MBLow_TorusVals_gs_scale
 -- name    : GlobalTheory.MBLow.TorusVals.gs_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:09:38.748011+00:00
 -- url     : https://prove2.me/theorems/b26f6cbb-c998-58db-82bf-3f4a4914daca

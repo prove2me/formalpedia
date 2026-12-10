@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b4.Thm_GlobalTheory_Hk3_HeckeRowsClose_exists_core
 -- name    : GlobalTheory.Hk3.HeckeRowsClose.exists_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T14:01:57.802813+00:00
 -- url     : https://prove2.me/theorems/75b4c0d1-62ae-56cc-b3a0-1c4d8789a067

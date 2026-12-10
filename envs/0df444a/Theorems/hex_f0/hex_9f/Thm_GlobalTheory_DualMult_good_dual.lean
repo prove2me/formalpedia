@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_9f.Thm_GlobalTheory_DualMult_good_dual
 -- name    : GlobalTheory.DualMult.good_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:49:57.527963+00:00
 -- url     : https://prove2.me/theorems/f09f1e6b-803d-536e-bcfc-2cbd0afcc6eb

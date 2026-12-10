@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_73.Thm_GlobalTheory_FinPl_AllCombProof_vac_mono
 -- name    : GlobalTheory.FinPl.AllCombProof.vac_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:10:39.847716+00:00
 -- url     : https://prove2.me/theorems/fb73ba15-9e83-518b-95b7-5c6fb16e427b

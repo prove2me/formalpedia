@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_55.Thm_GlobalTheory_TopStepPrimes_redGL_eq_one_of_lqPrinc
 -- name    : GlobalTheory.TopStepPrimes.redGL_eq_one_of_lqPrinc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:34:18.320024+00:00
 -- url     : https://prove2.me/theorems/06559e22-dad6-5ab7-b21e-4e4462a9355d

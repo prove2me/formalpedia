@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_81.Thm_GlobalTheory_CellLevels_grpAt_le_of_imp
 -- name    : GlobalTheory.CellLevels.grpAt_le_of_imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:07:46.078015+00:00
 -- url     : https://prove2.me/theorems/e281a21f-57f0-584c-b6da-eaf0b27ff7ee

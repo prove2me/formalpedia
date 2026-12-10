@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_9e.Thm_GlobalTheory_T_quantum_det_capelli_operator
 -- name    : GlobalTheory.T.quantum_det_capelli_operator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:31:59.014815+00:00
 -- url     : https://prove2.me/theorems/fe9eb493-8bd6-5fbc-8db9-3b7f04f1070c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_33.Thm_GlobalTheory_PointMap_homC_act
 -- name    : GlobalTheory.PointMap.homC_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:52:58.855901+00:00
 -- url     : https://prove2.me/theorems/bb33245e-b653-582e-b973-43cfbf3a6125

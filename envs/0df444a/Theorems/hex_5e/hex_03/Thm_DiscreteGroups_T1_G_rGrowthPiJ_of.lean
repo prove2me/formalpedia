@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_03.Thm_DiscreteGroups_T1_G_rGrowthPiJ_of
 -- name    : DiscreteGroups.T1.G.rGrowthPiJ_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:08:46.104228+00:00
 -- url     : https://prove2.me/theorems/5e03c583-6687-50c5-b0a5-801e842f50b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_58.Thm_GlobalTheory_GramAt_weilEq_one_complex
 -- name    : GlobalTheory.GramAt.weilEq_one_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:05:09.567202+00:00
 -- url     : https://prove2.me/theorems/a25801dc-3035-5be3-8b74-5e2c7538827a

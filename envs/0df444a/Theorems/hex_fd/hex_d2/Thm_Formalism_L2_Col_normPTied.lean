@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d2.Thm_Formalism_L2_Col_normPTied
 -- name    : Formalism.L2.Col.normPTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:05:14.682398+00:00
 -- url     : https://prove2.me/theorems/fdd2c233-0f91-5058-a8a4-8f87eef09e4c

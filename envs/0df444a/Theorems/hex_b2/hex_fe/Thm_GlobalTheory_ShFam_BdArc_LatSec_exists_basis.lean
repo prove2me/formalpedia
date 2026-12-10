@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_fe.Thm_GlobalTheory_ShFam_BdArc_LatSec_exists_basis
 -- name    : GlobalTheory.ShFam.BdArc.LatSec.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:07:23.735101+00:00
 -- url     : https://prove2.me/theorems/b2fe761c-cec8-550d-a0c4-4e56a08ca0d0

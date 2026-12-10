@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_7f.Thm_GlobalTheory_Unf_TermLaw_rat_coords
 -- name    : GlobalTheory.Unf.TermLaw.rat_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:25:43.806846+00:00
 -- url     : https://prove2.me/theorems/127fa848-7f6c-50ca-9d83-178abc9a2e59

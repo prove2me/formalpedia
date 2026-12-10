@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_fa.Thm_GlobalTheory_ShFam_BdArc_spMap_fromSpec_mem_basicOpen
 -- name    : GlobalTheory.ShFam.BdArc.spMap_fromSpec_mem_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:43:32.357464+00:00
 -- url     : https://prove2.me/theorems/e7fafd0b-a022-56db-8b0b-bc218f22c97f

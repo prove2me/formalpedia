@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_31.Thm_PositivityTheory_RgJS_cauchyAll
 -- name    : PositivityTheory.RgJS.cauchyAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:39:09.264946+00:00
 -- url     : https://prove2.me/theorems/21317150-8a47-5b9e-9c81-cfa598df5660

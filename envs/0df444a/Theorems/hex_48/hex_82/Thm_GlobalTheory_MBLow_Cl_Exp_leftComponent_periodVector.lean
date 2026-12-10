@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_82.Thm_GlobalTheory_MBLow_Cl_Exp_leftComponent_periodVector
 -- name    : GlobalTheory.MBLow.Cl.Exp.leftComponent_periodVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:49:50.775518+00:00
 -- url     : https://prove2.me/theorems/4882a593-3b43-537b-98d2-6319b02f3ed8

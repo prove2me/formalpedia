@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_37.Thm_GlobalTheory_RawLift_rawLift_main
 -- name    : GlobalTheory.RawLift.rawLift_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:03:07.259819+00:00
 -- url     : https://prove2.me/theorems/9f376032-46a2-50a3-8cb3-7319213917e3

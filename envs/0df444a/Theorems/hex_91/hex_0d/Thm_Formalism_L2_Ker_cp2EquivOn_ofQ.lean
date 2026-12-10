@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_0d.Thm_Formalism_L2_Ker_cp2EquivOn_ofQ
 -- name    : Formalism.L2.Ker.cp2EquivOn_ofQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:59:35.909487+00:00
 -- url     : https://prove2.me/theorems/910d5f91-0b96-5ba0-be12-021e733344fa

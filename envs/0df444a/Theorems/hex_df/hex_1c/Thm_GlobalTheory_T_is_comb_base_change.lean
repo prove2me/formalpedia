@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_1c.Thm_GlobalTheory_T_is_comb_base_change
 -- name    : GlobalTheory.T.is_comb_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:10:18.722528+00:00
 -- url     : https://prove2.me/theorems/df1c06a9-5dcb-58c2-905b-caf7895d59c9

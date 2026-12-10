@@ -25600,7 +25600,7 @@
 {"parent": "HeilmanPropeller.lemma_6_1", "child": "HeilmanPropeller_AchievesCk", "via": ["statement"]}
 {"parent": "HeilmanPropeller.lemma_7_1", "child": "GaussianPropeller", "via": ["statement"]}
 {"parent": "HeilmanPropeller.lemma_7_1", "child": "HeilmanPropeller_AchievesCk", "via": ["statement"]}
-{"parent": "HeilmanPropeller.remark_1_2", "child": "GaussianPropeller", "via": ["statement"]}
+{"parent": "HeilmanPropeller.remark_1_2", "child": "GaussianPropeller", "via": ["solution", "statement"]}
 {"parent": "HeilmanPropeller.remark_2_2", "child": "GaussianPropeller", "via": ["statement"]}
 {"parent": "HeilmanPropeller.remark_2_2", "child": "HeilmanPropeller_MaximizesAmong", "via": ["statement"]}
 {"parent": "HeilmanPropeller_AchievesCk", "child": "GaussianPropeller", "via": ["statement"]}

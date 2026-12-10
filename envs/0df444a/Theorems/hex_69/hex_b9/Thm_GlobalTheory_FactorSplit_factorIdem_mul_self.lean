@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_b9.Thm_GlobalTheory_FactorSplit_factorIdem_mul_self
 -- name    : GlobalTheory.FactorSplit.factorIdem_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:08:59.67334+00:00
 -- url     : https://prove2.me/theorems/69b94af3-5daf-5c3c-b8ea-fbb221ee7aa1

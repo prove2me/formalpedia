@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_4d.Thm_GlobalTheory_CompanionTheory_SAH_semiAbelianHomExtension
 -- name    : GlobalTheory.CompanionTheory.SAH.semiAbelianHomExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:35:49.483946+00:00
 -- url     : https://prove2.me/theorems/e64d12d3-c623-550d-91a5-dc52ea29da44

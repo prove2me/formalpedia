@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_fc.Thm_UpperTheory_Lit_Rallis_FockDensCart_ptF_fock
 -- name    : UpperTheory.Lit.Rallis.FockDensCart.ptF_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:33:24.463233+00:00
 -- url     : https://prove2.me/theorems/4dfc2607-3cc4-5310-8819-fe4e4dbfd7c3

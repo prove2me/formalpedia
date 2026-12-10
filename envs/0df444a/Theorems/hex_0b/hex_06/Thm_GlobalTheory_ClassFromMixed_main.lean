@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_06.Thm_GlobalTheory_ClassFromMixed_main
 -- name    : GlobalTheory.ClassFromMixed.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:07:03.775841+00:00
 -- url     : https://prove2.me/theorems/0b064eb5-c882-554f-91e9-9ec0bee6f395

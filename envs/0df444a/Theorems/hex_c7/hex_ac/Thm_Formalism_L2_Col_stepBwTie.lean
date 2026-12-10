@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ac.Thm_Formalism_L2_Col_stepBwTie
 -- name    : Formalism.L2.Col.stepBwTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:03:25.504311+00:00
 -- url     : https://prove2.me/theorems/c7ac51d9-58d4-5009-ac91-83f394e8db95

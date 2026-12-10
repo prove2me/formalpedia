@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_71.Thm_GlobalTheory_T_thetaSeries_schwartzBruhat_continuous_schrodinger
 -- name    : GlobalTheory.T.thetaSeries_schwartzBruhat_continuous_schrodinger
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:23:01.281742+00:00
 -- url     : https://prove2.me/theorems/29714f4a-0a7b-59e9-8aa8-c1f7746dad20

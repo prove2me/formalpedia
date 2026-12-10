@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_7b.Thm_GlobalTheory_HypPair_exists_linPair
 -- name    : GlobalTheory.HypPair.exists_linPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:40:48.547471+00:00
 -- url     : https://prove2.me/theorems/b57bd939-0d86-5e0c-9fab-75d5f6c2cf3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_44.Thm_GlobalTheory_LocM_Check_conj_not_cm
 -- name    : GlobalTheory.LocM.Check.conj_not_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:05:58.396542+00:00
 -- url     : https://prove2.me/theorems/3f44f33f-2019-59f4-a808-6f561dd5951c

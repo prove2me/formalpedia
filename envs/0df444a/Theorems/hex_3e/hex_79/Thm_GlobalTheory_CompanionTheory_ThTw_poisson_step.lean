@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_79.Thm_GlobalTheory_CompanionTheory_ThTw_poisson_step
 -- name    : GlobalTheory.CompanionTheory.ThTw.poisson_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:08:41.017949+00:00
 -- url     : https://prove2.me/theorems/3e795c76-f00f-583a-8d48-2b598c13fa76

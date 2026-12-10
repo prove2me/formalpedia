@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_da.Thm_Formalism_L2_Col_mhl_isHeckeNbr
 -- name    : Formalism.L2.Col.mhl_isHeckeNbr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:04:46.945642+00:00
 -- url     : https://prove2.me/theorems/58da513e-a2c3-5dcc-94dc-7bd7c5ab340a

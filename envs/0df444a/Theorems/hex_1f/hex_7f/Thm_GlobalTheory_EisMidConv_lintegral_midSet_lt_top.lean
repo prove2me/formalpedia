@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_7f.Thm_GlobalTheory_EisMidConv_lintegral_midSet_lt_top
 -- name    : GlobalTheory.EisMidConv.lintegral_midSet_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:36:39.946391+00:00
 -- url     : https://prove2.me/theorems/1f7f2d83-83aa-566e-afef-da46e3d6f840

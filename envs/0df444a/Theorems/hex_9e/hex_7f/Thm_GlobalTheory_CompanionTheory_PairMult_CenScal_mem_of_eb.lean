@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_7f.Thm_GlobalTheory_CompanionTheory_PairMult_CenScal_mem_of_eb
 -- name    : GlobalTheory.CompanionTheory.PairMult.CenScal.mem_of_eb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:43:33.544584+00:00
 -- url     : https://prove2.me/theorems/9e7f61e8-8c88-5f23-9186-fdf521c096dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_60.Thm_GlobalTheory_PeriodSpan_TorusExp_isHolTo_oneParam
 -- name    : GlobalTheory.PeriodSpan.TorusExp.isHolTo_oneParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:36:32.698769+00:00
 -- url     : https://prove2.me/theorems/dd609297-19c6-565e-b6c2-b62930fe7ab4

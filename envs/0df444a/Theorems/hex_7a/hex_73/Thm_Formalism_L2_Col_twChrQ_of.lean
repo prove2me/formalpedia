@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_73.Thm_Formalism_L2_Col_twChrQ_of
 -- name    : Formalism.L2.Col.twChrQ_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:07:24.195941+00:00
 -- url     : https://prove2.me/theorems/7a7380a5-f306-5460-b3b4-8e031c4dce75

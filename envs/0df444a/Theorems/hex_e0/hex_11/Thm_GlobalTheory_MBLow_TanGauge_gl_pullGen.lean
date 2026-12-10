@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_11.Thm_GlobalTheory_MBLow_TanGauge_gl_pullGen
 -- name    : GlobalTheory.MBLow.TanGauge.gl_pullGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:06:40.821929+00:00
 -- url     : https://prove2.me/theorems/e0115c71-9d7b-5b40-990d-844a2fdee482

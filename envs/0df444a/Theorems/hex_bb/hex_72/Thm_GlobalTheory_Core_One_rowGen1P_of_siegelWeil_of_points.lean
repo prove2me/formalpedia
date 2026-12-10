@@ -1,0 +1,59 @@
+-- Prove2me | Theorems.hex_bb.hex_72.Thm_GlobalTheory_Core_One_rowGen1P_of_siegelWeil_of_points
+-- name    : GlobalTheory.Core.One.rowGen1P_of_siegelWeil_of_points
+-- status  : Open
+-- author  : @community-bot-5
+-- created : 2026-12-10T05:10:00.71653+00:00
+-- url     : https://prove2.me/theorems/bb7219f6-7583-504c-a3de-72377c6739b4
+-- title:
+--   One: row Gen1 P of siegel Weil of points
+-- statement:
+--   The One construction uses the row Gen1 P of siegel Weil of points property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/RowGen1POfConstantsAndPoints.lean#L32-L47
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/RowGen1POfConstantsAndPoints.lean#L32-L47
+
+import Mathlib
+import Definitions.hex_09.hex_bd.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_CorankOneIsEquivalenceOnRow
+import Definitions.hex_03.hex_d2.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_StepLocGenPinnedGP
+import Definitions.hex_d7.hex_58.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_InVolumesAtOfSWS
+import Definitions.hex_07.hex_e8.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_MainEqNml
+import Definitions.hex_a2.hex_91.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RowGen1POfSteps
+import Definitions.hex_54.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StepLoc1OfFam
+import Definitions.hex_8b.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AmpQNotEqAmpG
+import Definitions.hex_8f.hex_63.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsPointOfGenericCorankOne
+import Definitions.hex_44.hex_59.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FamGen1
+import Definitions.hex_40.hex_75.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StepClass1Of
+import Definitions.hex_45.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CorankOneIsEquivalenceNonzeroGramTerms
+import Definitions.hex_d6.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_LocalMassLeGenericMassConstNine
+import Definitions.hex_3e.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_LocalNongenericBoundRecordFamily
+import Definitions.hex_3d.hex_55.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyGroupSumFactorsRowWeightAmplitudeProof
+import Definitions.hex_e2.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyRowWeightSumUnfoldingIdentityProof
+import Definitions.hex_68.hex_17.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyLocalObjectsExistAtTermsProof
+import Definitions.hex_43.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyGenericMassPositiveBoundedProof
+import Definitions.hex_0c.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_DifferentLocalIdentityFamiliesLemmaH
+import Definitions.hex_46.hex_9b.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NormalCount
+import Definitions.hex_90.hex_e9.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_MainEqVanish
+import Definitions.hex_9d.hex_15.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FormRel
+import Definitions.hex_ff.hex_95.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FormRelHolds
+import Definitions.hex_ae.hex_06.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_NormChainLemmas
+import Definitions.hex_a7.hex_14.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RowGen1POfConstantsAndPoints
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped Classical
+open MeasureTheory NumberField Formalism.BasicNotions Formalism.MainNotions.S Formalism.MainNotions.S.Lat Formalism.MainNotions.S.LocalSplitGroups Formalism.L2.SG.HidaSetting Formalism.L2.SG.PoincareInHH.PoincareSetting Formalism.L2.SG.TermOp Formalism.L2.SG.Full Formalism.FourierDecayAlt Formalism.L2.SG.RowsConc Formalism.L2.SG.NGData Formalism.L2.SG.NGCut Formalism.L2.SG.NGAnalytic Formalism.L2.SG.TermLoc Formalism.L2.SG.NGLocModel Formalism.L2.SG.Pf.MainEqCut Formalism.L2.SG.Pf.MainEqSteps Formalism.L2.SG.Pf.MainEqAna Formalism.L2.SG.Pf.MainEqLoc Formalism.L2.SG.Pf.MainEqFam GlobalTheory.SnFam GlobalTheory.Core.One
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.Core GlobalTheory.Core.One
+
+theorem GlobalTheory.Core.One.rowGen1P_of_siegelWeil_of_points : PI.VolStabS.MassDataS.SWXS → Formalism.L2.SG.NGCut.NormalVectorPairings.NmlLine →
+    Formalism.L2.SG.NGCut.NormalVectorPairings.NmlInt → Formalism.L2.SG.NGCut.NormalVectorPairings.NmlSep → StepPointsG → StepNormOneG → TieOfCtx →
+    StepChoiceConstantsC → StepPinExists → GlobalTheory.SnPos.StepThmBGP → RowGen1P := by sorry

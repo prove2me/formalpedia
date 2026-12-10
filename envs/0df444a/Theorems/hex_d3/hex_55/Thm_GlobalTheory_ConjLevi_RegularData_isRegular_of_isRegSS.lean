@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_55.Thm_GlobalTheory_ConjLevi_RegularData_isRegular_of_isRegSS
 -- name    : GlobalTheory.ConjLevi.RegularData.isRegular_of_isRegSS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:46:08.95938+00:00
 -- url     : https://prove2.me/theorems/d35511da-88d3-5039-85dc-af89337dd86a

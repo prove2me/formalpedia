@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_0a.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_actAll_cancel_inv
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.actAll_cancel_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:11:40.864812+00:00
 -- url     : https://prove2.me/theorems/290a4ef8-91a0-5b2e-bd2f-19f1592be1e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9e.Thm_GlobalTheory_T_exists_unitary_stabilizer_scaling_isotropic
 -- name    : GlobalTheory.T.exists_unitary_stabilizer_scaling_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:22:41.658158+00:00
 -- url     : https://prove2.me/theorems/639e48f5-50b2-599f-850d-d3f689ae4498

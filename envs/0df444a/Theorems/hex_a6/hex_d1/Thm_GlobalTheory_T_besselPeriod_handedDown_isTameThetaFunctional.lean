@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d1.Thm_GlobalTheory_T_besselPeriod_handedDown_isTameThetaFunctional
 -- name    : GlobalTheory.T.besselPeriod_handedDown_isTameThetaFunctional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:41:24.998485+00:00
 -- url     : https://prove2.me/theorems/a6d15add-a995-522c-b78d-364b8e2d9e0b

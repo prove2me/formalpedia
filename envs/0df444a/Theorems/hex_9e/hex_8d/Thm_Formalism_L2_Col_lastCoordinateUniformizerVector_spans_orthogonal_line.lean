@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8d.Thm_Formalism_L2_Col_lastCoordinateUniformizerVector_spans_orthogonal_line
 -- name    : Formalism.L2.Col.lastCoordinateUniformizerVector_spans_orthogonal_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:40:57.712563+00:00
 -- url     : https://prove2.me/theorems/9e8d1bdb-adb5-5a74-99a0-e99eac59806b

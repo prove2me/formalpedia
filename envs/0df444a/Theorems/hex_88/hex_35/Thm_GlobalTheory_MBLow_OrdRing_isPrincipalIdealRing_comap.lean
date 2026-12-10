@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_35.Thm_GlobalTheory_MBLow_OrdRing_isPrincipalIdealRing_comap
 -- name    : GlobalTheory.MBLow.OrdRing.isPrincipalIdealRing_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:25:39.014369+00:00
 -- url     : https://prove2.me/theorems/88350856-248d-52bd-9d96-bff60ca2cee8

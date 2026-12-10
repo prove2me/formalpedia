@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_37.Thm_Formalism_L2_Ker_test_not_oneAt_unif
 -- name    : Formalism.L2.Ker.test_not_oneAt_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:31:55.99661+00:00
 -- url     : https://prove2.me/theorems/60373af3-cd1d-5418-99ce-8ff005a84c72

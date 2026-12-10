@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ea.Thm_GlobalTheory_AdicDual_hasSum_of_sumI
 -- name    : GlobalTheory.AdicDual.hasSum_of_sumI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:12:06.21399+00:00
 -- url     : https://prove2.me/theorems/b5eac138-e1ed-5860-ac68-57100001200c

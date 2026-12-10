@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f2.Thm_GlobalTheory_T_torsionSymplecticLabels_of_levelStructure
 -- name    : GlobalTheory.T.torsionSymplecticLabels_of_levelStructure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:44:31.80859+00:00
 -- url     : https://prove2.me/theorems/6bf24b2f-7374-5415-9e7e-5d3da4d00c02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_5a.Thm_Formalism_L2_Ker_cp1EquivOn_ofQ
 -- name    : Formalism.L2.Ker.cp1EquivOn_ofQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:03:34.542754+00:00
 -- url     : https://prove2.me/theorems/1a5aa51c-602e-5903-96c1-d0d641a8e58c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ee.Thm_GlobalTheory_OrbitNfacTwo_diag_bounds
 -- name    : GlobalTheory.OrbitNfacTwo.diag_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:31:24.69134+00:00
 -- url     : https://prove2.me/theorems/a4ee075c-b25f-5ab5-b2a6-f9f354061a38

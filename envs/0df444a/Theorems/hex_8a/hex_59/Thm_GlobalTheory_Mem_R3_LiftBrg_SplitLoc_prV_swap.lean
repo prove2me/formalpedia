@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_59.Thm_GlobalTheory_Mem_R3_LiftBrg_SplitLoc_prV_swap
 -- name    : GlobalTheory.Mem.R3.LiftBrg.SplitLoc.prV_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:29:17.237529+00:00
 -- url     : https://prove2.me/theorems/8a590d87-9700-53f6-99a0-43d911258c15

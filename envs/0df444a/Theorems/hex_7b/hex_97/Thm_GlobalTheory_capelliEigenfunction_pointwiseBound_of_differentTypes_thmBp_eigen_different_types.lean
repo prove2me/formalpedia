@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_97.Thm_GlobalTheory_capelliEigenfunction_pointwiseBound_of_differentTypes_thmBp_eigen_different_types
 -- name    : GlobalTheory.capelliEigenfunction_pointwiseBound_of_differentTypes.thmBp_eigen_different_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:36:17.327254+00:00
 -- url     : https://prove2.me/theorems/7b972de4-6d95-529e-950e-c69f7322dd99

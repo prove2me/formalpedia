@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f1.Thm_Formalism_L2_Col_tam_lat
 -- name    : Formalism.L2.Col.tam_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:41:32.8206+00:00
 -- url     : https://prove2.me/theorems/89f13245-8723-5e24-b36c-16682e56f840

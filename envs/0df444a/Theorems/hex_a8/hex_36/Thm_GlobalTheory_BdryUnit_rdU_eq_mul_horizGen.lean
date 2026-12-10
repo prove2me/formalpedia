@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_36.Thm_GlobalTheory_BdryUnit_rdU_eq_mul_horizGen
 -- name    : GlobalTheory.BdryUnit.rdU_eq_mul_horizGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:48:40.081508+00:00
 -- url     : https://prove2.me/theorems/a83692c5-d2c6-5858-a2c2-ca093743b375

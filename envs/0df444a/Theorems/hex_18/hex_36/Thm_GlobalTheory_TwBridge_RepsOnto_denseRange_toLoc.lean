@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_36.Thm_GlobalTheory_TwBridge_RepsOnto_denseRange_toLoc
 -- name    : GlobalTheory.TwBridge.RepsOnto.denseRange_toLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:06:33.600845+00:00
 -- url     : https://prove2.me/theorems/18364e5b-1453-57bd-a6e8-799956beecc1

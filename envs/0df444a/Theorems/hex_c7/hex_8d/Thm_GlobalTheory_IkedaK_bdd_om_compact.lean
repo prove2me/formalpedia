@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_8d.Thm_GlobalTheory_IkedaK_bdd_om_compact
 -- name    : GlobalTheory.IkedaK.bdd_om_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:48:04.663097+00:00
 -- url     : https://prove2.me/theorems/c78d0d85-1b52-5e50-aaa9-67595f454491

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_6c.Thm_PositivityTheory_ThKW_PhaseFourierInjectivity_coef
 -- name    : PositivityTheory.ThKW.PhaseFourierInjectivity.coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:53:57.280483+00:00
 -- url     : https://prove2.me/theorems/036c8cdc-b65b-59c1-b71e-e80c4c200af9

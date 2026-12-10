@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_23.Thm_GlobalTheory_T_mem_radical_of_holomorphic_ratio_tendsto
 -- name    : GlobalTheory.T.mem_radical_of_holomorphic_ratio_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:33:00.989089+00:00
 -- url     : https://prove2.me/theorems/91230ce9-1404-56ea-8446-ea76d6bd30dd

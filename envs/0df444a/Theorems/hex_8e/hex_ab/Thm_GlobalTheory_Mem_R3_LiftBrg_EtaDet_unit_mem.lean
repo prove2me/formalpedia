@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ab.Thm_GlobalTheory_Mem_R3_LiftBrg_EtaDet_unit_mem
 -- name    : GlobalTheory.Mem.R3.LiftBrg.EtaDet.unit_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:31:16.353032+00:00
 -- url     : https://prove2.me/theorems/8eabe873-4050-5914-9f82-33c181b8320e

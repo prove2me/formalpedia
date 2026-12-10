@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ce.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_derEnd_coe__ccfe9cd451f7
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_derEnd_coe__ccfe9cd451f7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:34:31.484184+00:00
 -- url     : https://prove2.me/theorems/c3ce1396-1d82-5c88-918f-5fa0ef95b72e

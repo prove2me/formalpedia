@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_cf.Thm_Formalism_L2_Ker_md_inj
 -- name    : Formalism.L2.Ker.md_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:05:33.589945+00:00
 -- url     : https://prove2.me/theorems/11cf70dd-7123-5c0a-bfaa-11fcd4183067

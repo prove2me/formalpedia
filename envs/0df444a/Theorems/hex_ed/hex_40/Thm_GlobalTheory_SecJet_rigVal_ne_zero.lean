@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_40.Thm_GlobalTheory_SecJet_rigVal_ne_zero
 -- name    : GlobalTheory.SecJet.rigVal_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:31:47.614438+00:00
 -- url     : https://prove2.me/theorems/ed40d07c-c562-5fbd-b2c5-73788d58887f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ca.Thm_PositivityTheory_Rg_Rs_Re_baseChange_speh_of_discreteSeries
 -- name    : PositivityTheory.Rg.Rs.Re.baseChange_speh_of_discreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:03:21.14182+00:00
 -- url     : https://prove2.me/theorems/e2cab26f-8123-56ab-b5af-a94bb70b7388

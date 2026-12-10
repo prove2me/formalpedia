@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c6.Thm_PositivityTheory_Rg_Rsw_L_LThBdd_theta_weyl
 -- name    : PositivityTheory.Rg.Rsw.L.LThBdd.theta_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:35:12.453473+00:00
 -- url     : https://prove2.me/theorems/aac6c39e-7c21-506b-94b7-c325e97d03c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_52.Thm_GlobalTheory_ShFam_Spread_exists_bc
 -- name    : GlobalTheory.ShFam.Spread.exists_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:10:55.994242+00:00
 -- url     : https://prove2.me/theorems/655274b7-1f65-5169-bcba-6aa02e2a3790

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e3.Thm_GlobalTheory_FinPl_SrcTheta_liftA_smul_left
 -- name    : GlobalTheory.FinPl.SrcTheta.liftA_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:10:37.509467+00:00
 -- url     : https://prove2.me/theorems/c0e35613-802a-5acf-9e62-1e83c52629ab

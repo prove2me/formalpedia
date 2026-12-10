@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c8.Thm_GlobalTheory_StripBorel_eInf_mul_self
 -- name    : GlobalTheory.StripBorel.eInf_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:10:23.311492+00:00
 -- url     : https://prove2.me/theorems/51c8bcb7-e5cc-5a47-bcee-ceb71582ee4a

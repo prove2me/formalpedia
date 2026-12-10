@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_2c.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_prod_roots_toList_c945ce506c84
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_prod_roots_toList_c945ce506c84
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:33:13.343203+00:00
 -- url     : https://prove2.me/theorems/892c209b-62bd-5f5f-98f0-00be192a1ec0

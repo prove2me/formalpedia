@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_6e.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SelfDualRec_of_curve
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SelfDualRec_of_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:21:45.942822+00:00
 -- url     : https://prove2.me/theorems/7e6eb1a7-6728-5a1f-b9d4-c02edd85276a

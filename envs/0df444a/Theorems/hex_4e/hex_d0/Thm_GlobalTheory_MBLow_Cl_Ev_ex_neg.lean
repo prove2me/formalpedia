@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d0.Thm_GlobalTheory_MBLow_Cl_Ev_ex_neg
 -- name    : GlobalTheory.MBLow.Cl.Ev.ex_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:04:54.237505+00:00
 -- url     : https://prove2.me/theorems/4ed03101-67b8-563e-be0e-b399eafb7058

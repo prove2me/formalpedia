@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_39.Thm_GlobalTheory_DblPolArch_pureA_smul
 -- name    : GlobalTheory.DblPolArch.pureA_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:44:28.722599+00:00
 -- url     : https://prove2.me/theorems/dd396bb6-5f74-5ab4-bdf4-d48059132af7

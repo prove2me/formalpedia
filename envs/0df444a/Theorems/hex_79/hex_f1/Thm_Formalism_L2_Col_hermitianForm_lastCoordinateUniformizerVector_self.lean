@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f1.Thm_Formalism_L2_Col_hermitianForm_lastCoordinateUniformizerVector_self
 -- name    : Formalism.L2.Col.hermitianForm_lastCoordinateUniformizerVector_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:41:50.707874+00:00
 -- url     : https://prove2.me/theorems/79f15f29-d970-53ae-bfc9-8db9e090afe3

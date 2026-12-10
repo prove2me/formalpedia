@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d3.Thm_GlobalTheory_T_doubledPairSchrodingerFunction_continuous_integrable
 -- name    : GlobalTheory.T.doubledPairSchrodingerFunction_continuous_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:44:53.989984+00:00
 -- url     : https://prove2.me/theorems/f2d379d2-4ec7-5d04-9cc3-c88d4cf500a2

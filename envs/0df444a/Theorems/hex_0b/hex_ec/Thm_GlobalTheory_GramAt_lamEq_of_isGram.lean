@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ec.Thm_GlobalTheory_GramAt_lamEq_of_isGram
 -- name    : GlobalTheory.GramAt.lamEq_of_isGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:13:16.651204+00:00
 -- url     : https://prove2.me/theorems/0becee0a-6cd7-581a-8e74-86bc335325aa

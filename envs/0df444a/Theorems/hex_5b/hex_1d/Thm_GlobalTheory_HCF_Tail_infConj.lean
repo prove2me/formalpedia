@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_1d.Thm_GlobalTheory_HCF_Tail_infConj
 -- name    : GlobalTheory.HCF.Tail.infConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:10:04.461555+00:00
 -- url     : https://prove2.me/theorems/5b1de33b-da35-5b37-83d7-6bc18a73beff

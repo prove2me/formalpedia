@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_0b.Thm_GlobalTheory_JetIntegral_topCoeff_mul
 -- name    : GlobalTheory.JetIntegral.topCoeff_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:12:40.449173+00:00
 -- url     : https://prove2.me/theorems/260b4c6e-0042-51ea-9c0d-8f92e4a4c06e

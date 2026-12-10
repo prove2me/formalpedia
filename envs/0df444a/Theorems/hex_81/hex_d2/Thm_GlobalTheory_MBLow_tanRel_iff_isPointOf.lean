@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d2.Thm_GlobalTheory_MBLow_tanRel_iff_isPointOf
 -- name    : GlobalTheory.MBLow.tanRel_iff_isPointOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:49:57.369667+00:00
 -- url     : https://prove2.me/theorems/81d2bea2-b734-5a6c-a85f-5accc7651fa8

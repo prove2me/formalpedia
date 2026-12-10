@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c9.Thm_PositivityTheory_Rg_BcB_E1_nonempty_dom
 -- name    : PositivityTheory.Rg.BcB.E1.nonempty_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:23:46.896389+00:00
 -- url     : https://prove2.me/theorems/26c92a47-28e7-5f19-a1eb-50455e2da4b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_69.Thm_GlobalTheory_IdeleAA_cond_iff
 -- name    : GlobalTheory.IdeleAA.cond_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T05:46:54.602284+00:00
 -- url     : https://prove2.me/theorems/9c692db6-5467-5b6e-b0f2-93b2da116307

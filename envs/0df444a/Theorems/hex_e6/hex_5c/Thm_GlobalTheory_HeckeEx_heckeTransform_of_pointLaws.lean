@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_5c.Thm_GlobalTheory_HeckeEx_heckeTransform_of_pointLaws
 -- name    : GlobalTheory.HeckeEx.heckeTransform_of_pointLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:08:19.013248+00:00
 -- url     : https://prove2.me/theorems/e65c95cc-12fc-5826-a7a5-aa8235fe4b90

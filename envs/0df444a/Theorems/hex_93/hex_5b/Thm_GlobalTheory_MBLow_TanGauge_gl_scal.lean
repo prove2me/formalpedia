@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_5b.Thm_GlobalTheory_MBLow_TanGauge_gl_scal
 -- name    : GlobalTheory.MBLow.TanGauge.gl_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:05:29.290802+00:00
 -- url     : https://prove2.me/theorems/935bc52d-fa58-540c-aa80-280ecb908218

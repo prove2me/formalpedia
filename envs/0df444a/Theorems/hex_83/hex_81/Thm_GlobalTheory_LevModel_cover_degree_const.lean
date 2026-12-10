@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_81.Thm_GlobalTheory_LevModel_cover_degree_const
 -- name    : GlobalTheory.LevModel.cover_degree_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:14:15.940342+00:00
 -- url     : https://prove2.me/theorems/8381f846-99e8-5acd-9b6f-cf9b9019c0c5

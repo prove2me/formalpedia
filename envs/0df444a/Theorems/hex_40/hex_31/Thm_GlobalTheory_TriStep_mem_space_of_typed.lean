@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_31.Thm_GlobalTheory_TriStep_mem_space_of_typed
 -- name    : GlobalTheory.TriStep.mem_space_of_typed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:09:52.054371+00:00
 -- url     : https://prove2.me/theorems/4031afeb-5d0f-5a49-93ee-88b2177e9d85

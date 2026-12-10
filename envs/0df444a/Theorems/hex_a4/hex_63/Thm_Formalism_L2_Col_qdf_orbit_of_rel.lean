@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_63.Thm_Formalism_L2_Col_qdf_orbit_of_rel
 -- name    : Formalism.L2.Col.qdf_orbit_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:41:25.861319+00:00
 -- url     : https://prove2.me/theorems/a463ae64-1fb4-5ffc-8659-237b2d728eab

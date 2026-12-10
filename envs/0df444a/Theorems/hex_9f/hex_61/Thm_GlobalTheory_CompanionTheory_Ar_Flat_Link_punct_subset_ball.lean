@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_61.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Link_punct_subset_ball
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Link.punct_subset_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:06:51.978674+00:00
 -- url     : https://prove2.me/theorems/9f61c2c4-638c-5912-941b-47f01acee40f

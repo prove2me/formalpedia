@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_58.Thm_GlobalTheory_DeRham_ksRegular_of_isAbelianScheme
 -- name    : GlobalTheory.DeRham.ksRegular_of_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:48:43.075366+00:00
 -- url     : https://prove2.me/theorems/fb58d14b-a660-50d0-bb62-8061a6d11163

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_5a.Thm_GlobalTheory_CompanionTheory_SigL_cv_left
 -- name    : GlobalTheory.CompanionTheory.SigL.cv_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:12:04.386423+00:00
 -- url     : https://prove2.me/theorems/bd5a282e-287a-50a1-8d0f-1a11c05382b9

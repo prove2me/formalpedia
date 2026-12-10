@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e6.Thm_GlobalTheory_AdTh_RecPair_isPair_record_ofFive
 -- name    : GlobalTheory.AdTh.RecPair.isPair_record_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:11:48.979576+00:00
 -- url     : https://prove2.me/theorems/31e60a5a-fd42-5022-91b7-73637ca29cc2

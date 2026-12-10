@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_eb.Thm_GlobalTheory_FlagZ_isIso_permute
 -- name    : GlobalTheory.FlagZ.isIso_permute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:13:26.678773+00:00
 -- url     : https://prove2.me/theorems/efebd361-c1dc-57b2-b195-f6ebf281c005

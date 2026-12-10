@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_bc.Thm_P2M_GlobalTheory_MBLow_Cl_HolB_valF_eq_valAt__f6d3e7056d09
 -- name    : P2M_GlobalTheory_MBLow_Cl_HolB_valF_eq_valAt__f6d3e7056d09
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:39:48.839188+00:00
 -- url     : https://prove2.me/theorems/a8bc1569-3e32-5ada-9028-27798173347b

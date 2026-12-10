@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b0.Thm_GlobalTheory_SecJet_isTangent_tanComb
 -- name    : GlobalTheory.SecJet.isTangent_tanComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:54:43.705071+00:00
 -- url     : https://prove2.me/theorems/1bb0f000-c092-5236-b14a-7d4ba35c9263

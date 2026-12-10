@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_cf.Thm_GlobalTheory_SiegelTransposeInverse_exists_siegel_conj
 -- name    : GlobalTheory.SiegelTransposeInverse.exists_siegel_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:10:16.375945+00:00
 -- url     : https://prove2.me/theorems/7ccf3841-ec26-531d-9c2a-20bef5ea6b8a

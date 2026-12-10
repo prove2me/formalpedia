@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_15.Thm_GlobalTheory_PtNorm_form_ext
 -- name    : GlobalTheory.PtNorm.form_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:12:09.033871+00:00
 -- url     : https://prove2.me/theorems/77156105-a71c-552a-86e5-d622ac26705d

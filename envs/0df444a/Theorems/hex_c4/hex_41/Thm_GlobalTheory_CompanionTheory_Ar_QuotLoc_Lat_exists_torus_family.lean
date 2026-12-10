@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_41.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_Lat_exists_torus_family
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.Lat.exists_torus_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:08:47.077823+00:00
 -- url     : https://prove2.me/theorems/c44131e3-7b91-5e00-8fd3-e6e0ba8f2ebb

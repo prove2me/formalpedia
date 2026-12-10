@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f2.Thm_GlobalTheory_MixTargetProof_giA_adj_central
 -- name    : GlobalTheory.MixTargetProof.giA_adj_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:20:40.634383+00:00
 -- url     : https://prove2.me/theorems/eaf24a81-ee95-5875-8898-89b9ffcc99ed

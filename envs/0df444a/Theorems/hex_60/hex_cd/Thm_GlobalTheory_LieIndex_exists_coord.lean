@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cd.Thm_GlobalTheory_LieIndex_exists_coord
 -- name    : GlobalTheory.LieIndex.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:11:17.950836+00:00
 -- url     : https://prove2.me/theorems/60cdae6d-24d1-5c8e-81ed-8c45ff969551

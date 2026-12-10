@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_17.Thm_GlobalTheory_T_exists_scalar_matrix_between_keyData
 -- name    : GlobalTheory.T.exists_scalar_matrix_between_keyData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:10:56.870487+00:00
 -- url     : https://prove2.me/theorems/5d178d1d-a1f4-59be-8b31-efcae6b63687

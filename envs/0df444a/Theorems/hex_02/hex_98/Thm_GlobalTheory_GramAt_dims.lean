@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_98.Thm_GlobalTheory_GramAt_dims
 -- name    : GlobalTheory.GramAt.dims
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:46:37.088203+00:00
 -- url     : https://prove2.me/theorems/0298780c-1be8-5972-bd41-c73436ce5160

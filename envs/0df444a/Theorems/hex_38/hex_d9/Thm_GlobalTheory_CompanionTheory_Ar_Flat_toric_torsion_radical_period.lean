@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d9.Thm_GlobalTheory_CompanionTheory_Ar_Flat_toric_torsion_radical_period
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.toric_torsion_radical_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:08:31.763642+00:00
 -- url     : https://prove2.me/theorems/38d99a17-9af5-56c8-b648-7b4cc4d232a3

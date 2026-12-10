@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_69.Thm_GlobalTheory_SplitLat_std_eq_span
 -- name    : GlobalTheory.SplitLat.std_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:12:00.713461+00:00
 -- url     : https://prove2.me/theorems/56692df1-2d7f-5d71-af80-65d039e0bd36

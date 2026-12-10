@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_6d.Thm_GlobalTheory_Mem_Col2_HAt_Dil_lat_eq_of_move
 -- name    : GlobalTheory.Mem.Col2.HAt.Dil.lat_eq_of_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:44:24.481385+00:00
 -- url     : https://prove2.me/theorems/906d1b2e-7054-51a4-83e7-efa3e6318cc4

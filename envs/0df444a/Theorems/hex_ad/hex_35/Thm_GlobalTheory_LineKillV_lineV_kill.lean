@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_35.Thm_GlobalTheory_LineKillV_lineV_kill
 -- name    : GlobalTheory.LineKillV.lineV_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:15:22.924462+00:00
 -- url     : https://prove2.me/theorems/ad35fe43-c823-5fe9-8fec-0126d87ca7dc

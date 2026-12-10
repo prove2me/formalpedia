@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_2c.Thm_GlobalTheory_PolExistsRing_polForm_exists
 -- name    : GlobalTheory.PolExistsRing.polForm_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:50:25.134324+00:00
 -- url     : https://prove2.me/theorems/702cee41-bfaa-5213-b0da-42684a33f553

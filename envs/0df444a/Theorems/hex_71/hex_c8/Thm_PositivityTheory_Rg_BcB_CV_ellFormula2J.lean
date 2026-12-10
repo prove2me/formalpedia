@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c8.Thm_PositivityTheory_Rg_BcB_CV_ellFormula2J
 -- name    : PositivityTheory.Rg.BcB.CV.ellFormula2J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:48:33.133946+00:00
 -- url     : https://prove2.me/theorems/71c89c7d-e8df-5e2a-b429-925a605b21f8

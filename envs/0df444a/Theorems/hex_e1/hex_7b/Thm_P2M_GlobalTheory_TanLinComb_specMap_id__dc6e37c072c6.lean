@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7b.Thm_P2M_GlobalTheory_TanLinComb_specMap_id__dc6e37c072c6
 -- name    : P2M_GlobalTheory_TanLinComb_specMap_id__dc6e37c072c6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:28.902878+00:00
 -- url     : https://prove2.me/theorems/e17be0cb-f951-5a22-961a-1dee7d819b80

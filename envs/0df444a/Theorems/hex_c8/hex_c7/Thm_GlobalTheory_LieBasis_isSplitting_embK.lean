@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c7.Thm_GlobalTheory_LieBasis_isSplitting_embK
 -- name    : GlobalTheory.LieBasis.isSplitting_embK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:18:31.033261+00:00
 -- url     : https://prove2.me/theorems/c8c77213-4897-502c-b152-b385830ebc61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_fc.Thm_GlobalTheory_T_leafMinimalMass_of_setAt
 -- name    : GlobalTheory.T.leafMinimalMass_of_setAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:23:41.463743+00:00
 -- url     : https://prove2.me/theorems/28fc387f-2a2c-5843-9f22-955501b6f39d

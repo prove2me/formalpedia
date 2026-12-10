@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_86.Thm_GlobalTheory_DblPolArch_Dop_bx
 -- name    : GlobalTheory.DblPolArch.Dop_bx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:04:18.314291+00:00
 -- url     : https://prove2.me/theorems/12866f95-3663-57e0-8e2f-bbcb4827336e

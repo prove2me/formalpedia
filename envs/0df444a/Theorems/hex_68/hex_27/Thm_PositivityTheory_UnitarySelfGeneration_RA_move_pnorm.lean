@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_27.Thm_PositivityTheory_UnitarySelfGeneration_RA_move_pnorm
 -- name    : PositivityTheory.UnitarySelfGeneration.RA.move_pnorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:29:56.040057+00:00
 -- url     : https://prove2.me/theorems/68273507-8da8-5e0f-8c97-7a628643017b

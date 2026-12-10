@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4a.Thm_GlobalTheory_MBLow_OrdRing_map_ker_eq_span
 -- name    : GlobalTheory.MBLow.OrdRing.map_ker_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:52:36.287529+00:00
 -- url     : https://prove2.me/theorems/4b4a7d59-4915-5f76-9f98-7f26b06da704

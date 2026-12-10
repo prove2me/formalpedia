@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ae.Thm_GlobalTheory_T_isCompactOpen_product_levels_family
 -- name    : GlobalTheory.T.isCompactOpen_product_levels_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:10:06.906182+00:00
 -- url     : https://prove2.me/theorems/13ae71f6-a86a-5980-8ebe-e8a21d614aa6

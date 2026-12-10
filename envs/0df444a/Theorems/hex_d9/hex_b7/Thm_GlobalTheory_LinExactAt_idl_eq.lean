@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b7.Thm_GlobalTheory_LinExactAt_idl_eq
 -- name    : GlobalTheory.LinExactAt.idl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:49:23.937348+00:00
 -- url     : https://prove2.me/theorems/d9b74ddc-7584-51b5-8d69-fe73f2715ea9

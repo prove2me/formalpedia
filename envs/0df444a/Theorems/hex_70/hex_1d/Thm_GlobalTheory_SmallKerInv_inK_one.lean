@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_1d.Thm_GlobalTheory_SmallKerInv_inK_one
 -- name    : GlobalTheory.SmallKerInv.inK_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:46:44.301394+00:00
 -- url     : https://prove2.me/theorems/701d8ccf-7c6e-5ff3-872d-99ed2204f867

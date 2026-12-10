@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_4f.Thm_GlobalTheory_MBLow_Cl_Exp_exists_log_char
 -- name    : GlobalTheory.MBLow.Cl.Exp.exists_log_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:18:09.355512+00:00
 -- url     : https://prove2.me/theorems/2e4f31f3-ae0f-5e20-820e-e067d7e854f3

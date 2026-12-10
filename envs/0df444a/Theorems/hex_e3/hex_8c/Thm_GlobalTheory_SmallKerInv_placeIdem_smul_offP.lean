@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8c.Thm_GlobalTheory_SmallKerInv_placeIdem_smul_offP
 -- name    : GlobalTheory.SmallKerInv.placeIdem_smul_offP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:14:42.850783+00:00
 -- url     : https://prove2.me/theorems/e38cc3ff-4197-5b99-9f0a-a04434b8ce22

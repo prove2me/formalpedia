@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9d.Thm_GlobalTheory_ConjRatLiftFive_hypConj5
 -- name    : GlobalTheory.ConjRatLiftFive.hypConj5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:45:48.595477+00:00
 -- url     : https://prove2.me/theorems/449da5e3-6b48-52d1-bca1-f4061bad7725

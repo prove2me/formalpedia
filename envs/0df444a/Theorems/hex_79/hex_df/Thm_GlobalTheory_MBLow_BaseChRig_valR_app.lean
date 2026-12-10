@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_df.Thm_GlobalTheory_MBLow_BaseChRig_valR_app
 -- name    : GlobalTheory.MBLow.BaseChRig.valR_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:47:01.176704+00:00
 -- url     : https://prove2.me/theorems/79dfecc9-f7e9-5f5d-ba4d-b9fef9a282c5

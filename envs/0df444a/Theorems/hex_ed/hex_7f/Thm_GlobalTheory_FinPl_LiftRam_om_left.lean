@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7f.Thm_GlobalTheory_FinPl_LiftRam_om_left
 -- name    : GlobalTheory.FinPl.LiftRam.om_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:09:58.93118+00:00
 -- url     : https://prove2.me/theorems/ed7fa092-c672-5115-8ce1-5e1372c17631

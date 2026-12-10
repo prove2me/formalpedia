@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e6.Thm_GlobalTheory_MomN_latInt_U_thZero
 -- name    : GlobalTheory.MomN.latInt_U_thZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:07:05.205399+00:00
 -- url     : https://prove2.me/theorems/33e664c9-58a1-594e-9c2e-003cff49474b

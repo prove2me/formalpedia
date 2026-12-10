@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_32.Thm_P2M_GlobalTheory_MassLink_tauE_or__113163206beb
 -- name    : P2M_GlobalTheory_MassLink_tauE_or__113163206beb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:12:38.815119+00:00
 -- url     : https://prove2.me/theorems/3c32f720-01e5-5471-910d-1e75c3dd6002

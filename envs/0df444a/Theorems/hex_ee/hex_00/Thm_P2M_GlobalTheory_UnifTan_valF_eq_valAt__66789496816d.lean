@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_00.Thm_P2M_GlobalTheory_UnifTan_valF_eq_valAt__66789496816d
 -- name    : P2M_GlobalTheory_UnifTan_valF_eq_valAt__66789496816d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:53.760907+00:00
 -- url     : https://prove2.me/theorems/ee009493-ed91-514a-8682-fa479d32825d

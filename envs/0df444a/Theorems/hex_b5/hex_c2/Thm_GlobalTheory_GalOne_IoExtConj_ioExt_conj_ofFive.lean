@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c2.Thm_GlobalTheory_GalOne_IoExtConj_ioExt_conj_ofFive
 -- name    : GlobalTheory.GalOne.IoExtConj.ioExt_conj_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:31:06.82877+00:00
 -- url     : https://prove2.me/theorems/b5c22a54-bb33-5243-85c4-06c4dfe8ebab

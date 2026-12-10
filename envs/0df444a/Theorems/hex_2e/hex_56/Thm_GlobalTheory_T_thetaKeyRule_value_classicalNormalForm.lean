@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_56.Thm_GlobalTheory_T_thetaKeyRule_value_classicalNormalForm
 -- name    : GlobalTheory.T.thetaKeyRule_value_classicalNormalForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:10:43.647117+00:00
 -- url     : https://prove2.me/theorems/2e563b58-c998-53b5-a3ae-ede6ad7646b2

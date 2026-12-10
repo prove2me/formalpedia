@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_82.Thm_Formalism_L2_Col_til_tmv_colDia
 -- name    : Formalism.L2.Col.til_tmv_colDia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:04:10.331377+00:00
 -- url     : https://prove2.me/theorems/f882288c-b977-53cd-9ee2-8fa1457e0538

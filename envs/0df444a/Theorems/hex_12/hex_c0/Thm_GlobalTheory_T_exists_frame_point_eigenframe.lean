@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c0.Thm_GlobalTheory_T_exists_frame_point_eigenframe
 -- name    : GlobalTheory.T.exists_frame_point_eigenframe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:35:34.740007+00:00
 -- url     : https://prove2.me/theorems/12c0e64e-c2da-5369-91c1-7b280d9852bc

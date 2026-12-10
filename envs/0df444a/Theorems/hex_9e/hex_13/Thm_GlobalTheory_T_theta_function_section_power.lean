@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_13.Thm_GlobalTheory_T_theta_function_section_power
 -- name    : GlobalTheory.T.theta_function_section_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:16:30.616396+00:00
 -- url     : https://prove2.me/theorems/9e13929b-5d15-564e-b4ca-ff0b0598ef15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f2.Thm_GlobalTheory_IkedaK_isCompact_Kmax
 -- name    : GlobalTheory.IkedaK.isCompact_Kmax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:46:31.033036+00:00
 -- url     : https://prove2.me/theorems/2df25550-2ff7-5179-9014-9483bc5385c4

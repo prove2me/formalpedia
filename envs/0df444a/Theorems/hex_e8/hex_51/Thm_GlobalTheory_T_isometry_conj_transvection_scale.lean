@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_51.Thm_GlobalTheory_T_isometry_conj_transvection_scale
 -- name    : GlobalTheory.T.isometry_conj_transvection_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:22:44.494157+00:00
 -- url     : https://prove2.me/theorems/e8517b64-1084-529a-99fb-98aae2d008db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a4.Thm_GlobalTheory_IntegralLift_main
 -- name    : GlobalTheory.IntegralLift.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:06:52.675095+00:00
 -- url     : https://prove2.me/theorems/bda46ef0-f5de-5825-8eda-5cd38803a1bd

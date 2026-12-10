@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7e.Thm_GlobalTheory_T_measure_translate_shell_le_div_modulus
 -- name    : GlobalTheory.T.measure_translate_shell_le_div_modulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:50:03.878848+00:00
 -- url     : https://prove2.me/theorems/be7e7c2b-685f-51fe-949d-555544a1f3ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f2.Thm_GlobalTheory_IntGaugePull_dualMap_comp
 -- name    : GlobalTheory.IntGaugePull.dualMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:13:01.246992+00:00
 -- url     : https://prove2.me/theorems/01f2824c-7e5c-5759-a78f-2bd2417c99ac

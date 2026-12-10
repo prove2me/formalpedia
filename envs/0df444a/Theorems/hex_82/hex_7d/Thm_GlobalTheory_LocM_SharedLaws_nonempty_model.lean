@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_7d.Thm_GlobalTheory_LocM_SharedLaws_nonempty_model
 -- name    : GlobalTheory.LocM.SharedLaws.nonempty_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:46:37.966304+00:00
 -- url     : https://prove2.me/theorems/827d1965-24ff-5850-8e01-7c896b31e99a

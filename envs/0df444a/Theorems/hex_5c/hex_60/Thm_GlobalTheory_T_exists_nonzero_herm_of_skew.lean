@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_60.Thm_GlobalTheory_T_exists_nonzero_herm_of_skew
 -- name    : GlobalTheory.T.exists_nonzero_herm_of_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:26:02.763804+00:00
 -- url     : https://prove2.me/theorems/5c60fbaf-ab95-584f-b0f1-0200f95a414c

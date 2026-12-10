@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_0b.Thm_GlobalTheory_AscFin_mem_UX_iff_entries
 -- name    : GlobalTheory.AscFin.mem_UX_iff_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:00:14.145909+00:00
 -- url     : https://prove2.me/theorems/000b64ad-0176-57c6-a028-60133f06894e

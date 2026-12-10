@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f9.Thm_PositivityTheory_JMult1_gelfandKazhdanDual_of_rigidity
 -- name    : PositivityTheory.JMult1.gelfandKazhdanDual_of_rigidity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:46:24.343265+00:00
 -- url     : https://prove2.me/theorems/bbf944e2-294c-5db3-ade8-3777ffaccb6e

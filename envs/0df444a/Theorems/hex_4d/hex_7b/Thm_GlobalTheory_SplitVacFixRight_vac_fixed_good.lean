@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_7b.Thm_GlobalTheory_SplitVacFixRight_vac_fixed_good
 -- name    : GlobalTheory.SplitVacFixRight.vac_fixed_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:34:39.098908+00:00
 -- url     : https://prove2.me/theorems/4d7bfea9-476e-5d40-9ea7-6dc8da2851ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d6.Thm_GlobalTheory_FlagRealUnip_subOne_mulVec
 -- name    : GlobalTheory.FlagRealUnip.subOne_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:14:06.585132+00:00
 -- url     : https://prove2.me/theorems/7ed6d027-c567-5547-bf8e-46d6dc11f888

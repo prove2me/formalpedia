@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_40.Thm_GlobalTheory_LocM_Bdy_generic_image
 -- name    : GlobalTheory.LocM.Bdy.generic_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:09:31.033255+00:00
 -- url     : https://prove2.me/theorems/8a40274c-7881-5940-b892-c7ba4020cd93

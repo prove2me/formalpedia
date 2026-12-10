@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_16.Thm_GlobalTheory_T_exists_embedding_at_every_place
 -- name    : GlobalTheory.T.exists_embedding_at_every_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:40:16.667462+00:00
 -- url     : https://prove2.me/theorems/56163dfc-ed78-57ee-be1c-279357612829

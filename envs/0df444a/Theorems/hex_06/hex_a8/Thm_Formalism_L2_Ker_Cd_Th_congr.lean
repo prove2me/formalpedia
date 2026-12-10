@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a8.Thm_Formalism_L2_Ker_Cd_Th_congr
 -- name    : Formalism.L2.Ker.Cd.Th_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:02:59.247897+00:00
 -- url     : https://prove2.me/theorems/06a8e5fc-a5a9-5a44-b97d-a4f2624a0fa4

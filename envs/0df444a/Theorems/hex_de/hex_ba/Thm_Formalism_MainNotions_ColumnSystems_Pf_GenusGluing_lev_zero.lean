@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ba.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_lev_zero
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.lev_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:42:30.254912+00:00
 -- url     : https://prove2.me/theorems/debab60c-0e75-5f9a-abf6-0b6bc19cefc4

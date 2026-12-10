@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_42.Thm_Formalism_L2_Col_tud_up_core
 -- name    : Formalism.L2.Col.tud_up_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:04:30.616046+00:00
 -- url     : https://prove2.me/theorems/b4424c4a-a39a-5134-bf91-616f2c266371

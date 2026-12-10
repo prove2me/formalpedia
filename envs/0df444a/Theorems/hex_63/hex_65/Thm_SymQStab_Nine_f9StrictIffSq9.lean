@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_65.Thm_SymQStab_Nine_f9StrictIffSq9
 -- name    : SymQStab.Nine.f9StrictIffSq9
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T04:33:40.133806+00:00
 -- url     : https://prove2.me/theorems/6365b600-9e67-5826-a8ec-c5d2ea90c8f0

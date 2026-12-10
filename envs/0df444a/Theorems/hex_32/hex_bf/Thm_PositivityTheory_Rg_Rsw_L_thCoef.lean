@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_bf.Thm_PositivityTheory_Rg_Rsw_L_thCoef
 -- name    : PositivityTheory.Rg.Rsw.L.thCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:26:09.129837+00:00
 -- url     : https://prove2.me/theorems/32bfea8f-d865-5771-9675-1951e084ef0c

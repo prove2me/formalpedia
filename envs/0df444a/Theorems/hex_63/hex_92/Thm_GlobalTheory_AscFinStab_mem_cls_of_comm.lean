@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_92.Thm_GlobalTheory_AscFinStab_mem_cls_of_comm
 -- name    : GlobalTheory.AscFinStab.mem_cls_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:04:44.483742+00:00
 -- url     : https://prove2.me/theorems/639242eb-0c4e-5747-a5c4-30ddbdb0e7b0

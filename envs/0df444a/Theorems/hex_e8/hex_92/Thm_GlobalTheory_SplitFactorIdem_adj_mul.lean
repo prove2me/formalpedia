@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_92.Thm_GlobalTheory_SplitFactorIdem_adj_mul
 -- name    : GlobalTheory.SplitFactorIdem.adj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:09:54.728307+00:00
 -- url     : https://prove2.me/theorems/e892b9dc-39d4-56a5-b9e7-b009f867f046

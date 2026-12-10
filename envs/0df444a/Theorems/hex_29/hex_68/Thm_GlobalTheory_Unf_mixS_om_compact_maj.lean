@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_68.Thm_GlobalTheory_Unf_mixS_om_compact_maj
 -- name    : GlobalTheory.Unf.mixS_om_compact_maj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:13:31.721976+00:00
 -- url     : https://prove2.me/theorems/2968361e-4f00-52bc-a7a6-632b5a54d391

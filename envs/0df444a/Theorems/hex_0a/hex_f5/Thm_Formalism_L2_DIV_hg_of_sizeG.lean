@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f5.Thm_Formalism_L2_DIV_hg_of_sizeG
 -- name    : Formalism.L2.DIV.hg_of_sizeG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:07:53.110686+00:00
 -- url     : https://prove2.me/theorems/0af533f2-d817-5f31-80c4-da8bd756b815

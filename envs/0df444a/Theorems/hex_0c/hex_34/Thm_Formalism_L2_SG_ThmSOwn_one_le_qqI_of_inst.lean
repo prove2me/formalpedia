@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_34.Thm_Formalism_L2_SG_ThmSOwn_one_le_qqI_of_inst
 -- name    : Formalism.L2.SG.ThmSOwn.one_le_qqI_of_inst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:47:20.141187+00:00
 -- url     : https://prove2.me/theorems/0c34854b-418b-5e3d-9f55-8e695fa91372

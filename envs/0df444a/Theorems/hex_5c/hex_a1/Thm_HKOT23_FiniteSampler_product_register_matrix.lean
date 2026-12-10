@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a1.Thm_HKOT23_FiniteSampler_product_register_matrix
 -- name    : HKOT23.FiniteSampler.product_register_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-09T18:21:37.78696+00:00
 -- url     : https://prove2.me/theorems/5ca16654-52fe-5841-8d19-0750418d58d4

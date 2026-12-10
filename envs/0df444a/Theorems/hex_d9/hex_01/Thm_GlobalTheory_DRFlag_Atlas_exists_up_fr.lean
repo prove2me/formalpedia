@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_01.Thm_GlobalTheory_DRFlag_Atlas_exists_up_fr
 -- name    : GlobalTheory.DRFlag.Atlas.exists_up_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:04:39.263258+00:00
 -- url     : https://prove2.me/theorems/d901e241-be85-5f86-938c-eb430440397a

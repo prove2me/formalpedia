@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4e.Thm_GlobalTheory_T_card_framed_lifts_levelCover_const
 -- name    : GlobalTheory.T.card_framed_lifts_levelCover_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:14:58.844826+00:00
 -- url     : https://prove2.me/theorems/564e749c-eef3-539c-b97a-f5a71df28981

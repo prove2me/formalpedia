@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a5.Thm_GlobalTheory_T_heisenberg_character_integral_vanishes
 -- name    : GlobalTheory.T.heisenberg_character_integral_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:52:48.160822+00:00
 -- url     : https://prove2.me/theorems/f7a5d70e-7776-553d-89e1-b2cf54afad64

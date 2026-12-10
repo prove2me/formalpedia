@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_71.Thm_GlobalTheory_CompanionTheory_SigL_mat_left_apply
 -- name    : GlobalTheory.CompanionTheory.SigL.mat_left_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:13:23.332854+00:00
 -- url     : https://prove2.me/theorems/0571fcd5-d6d9-5bf9-96e1-17fdc743ab46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_5e.Thm_GlobalTheory_MBLow_JetBCGen_pow_eq_one_of_gen
 -- name    : GlobalTheory.MBLow.JetBCGen.pow_eq_one_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:11:21.386568+00:00
 -- url     : https://prove2.me/theorems/205e6a12-047f-5bc4-a287-fe859a900cfd

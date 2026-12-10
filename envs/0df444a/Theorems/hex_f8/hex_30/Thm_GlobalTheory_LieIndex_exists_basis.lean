@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_30.Thm_GlobalTheory_LieIndex_exists_basis
 -- name    : GlobalTheory.LieIndex.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:05:53.025961+00:00
 -- url     : https://prove2.me/theorems/f830a16d-d949-530f-b196-61608866c12b

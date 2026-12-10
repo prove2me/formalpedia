@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_2f.Thm_GlobalTheory_SepRows_SepProof_mult_equiv
 -- name    : GlobalTheory.SepRows.SepProof.mult_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:49:55.932615+00:00
 -- url     : https://prove2.me/theorems/072fdb50-2df3-58e0-a6c8-2e8b3aa4a8d3

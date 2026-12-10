@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_35.Thm_GlobalTheory_ShFam_ArcLift_exists_orbit_lift
 -- name    : GlobalTheory.ShFam.ArcLift.exists_orbit_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:16:57.320102+00:00
 -- url     : https://prove2.me/theorems/5c35f3be-9ecd-5e81-ab2a-4181f62082c2

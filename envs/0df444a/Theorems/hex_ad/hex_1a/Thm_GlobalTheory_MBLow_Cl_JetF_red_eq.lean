@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1a.Thm_GlobalTheory_MBLow_Cl_JetF_red_eq
 -- name    : GlobalTheory.MBLow.Cl.JetF.red_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:13:12.796127+00:00
 -- url     : https://prove2.me/theorems/ad1a20e2-7dc1-5c0a-89b4-75f99f74672e

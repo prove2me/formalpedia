@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e8.Thm_Formalism_L2_Col_qdf_ratio_val
 -- name    : Formalism.L2.Col.qdf_ratio_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:42:29.984058+00:00
 -- url     : https://prove2.me/theorems/d8e8a5b2-8f6d-556f-9e4f-8eb7f7914c37

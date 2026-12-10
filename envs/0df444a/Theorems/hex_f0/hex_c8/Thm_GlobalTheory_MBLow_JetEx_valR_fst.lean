@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c8.Thm_GlobalTheory_MBLow_JetEx_valR_fst
 -- name    : GlobalTheory.MBLow.JetEx.valR_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:09:23.878013+00:00
 -- url     : https://prove2.me/theorems/f0c83198-f26a-5aa8-8925-30b4c7360788

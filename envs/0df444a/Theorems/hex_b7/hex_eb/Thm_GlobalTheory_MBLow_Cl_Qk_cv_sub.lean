@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_eb.Thm_GlobalTheory_MBLow_Cl_Qk_cv_sub
 -- name    : GlobalTheory.MBLow.Cl.Qk.cv_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:03:08.876754+00:00
 -- url     : https://prove2.me/theorems/b7eb3308-7f27-5656-94e8-ab62301cd1b5

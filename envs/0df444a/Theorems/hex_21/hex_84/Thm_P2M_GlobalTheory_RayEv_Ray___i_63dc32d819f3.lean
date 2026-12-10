@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_84.Thm_P2M_GlobalTheory_RayEv_Ray___i_63dc32d819f3
 -- name    : P2M_GlobalTheory_RayEv_Ray___i_63dc32d819f3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:43:59.675991+00:00
 -- url     : https://prove2.me/theorems/2184c52a-a181-5b0d-b77e-e72f8982ec62

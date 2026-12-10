@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e2.Thm_GlobalTheory_FinalJoin_FieldAlg_fnAlgClosed_of_weberIn
 -- name    : GlobalTheory.FinalJoin.FieldAlg.fnAlgClosed_of_weberIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:46:34.246028+00:00
 -- url     : https://prove2.me/theorems/f5e270a6-0c95-54f9-ae56-89374418d127

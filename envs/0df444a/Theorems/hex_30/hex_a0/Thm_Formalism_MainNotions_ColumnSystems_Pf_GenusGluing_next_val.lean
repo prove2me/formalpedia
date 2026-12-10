@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a0.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_next_val
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.next_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:48:22.572336+00:00
 -- url     : https://prove2.me/theorems/30a0a175-4218-564b-82f6-2057c8d263cc

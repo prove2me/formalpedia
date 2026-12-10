@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_fe.Thm_GlobalTheory_CompanionTheory_GroupLaw_Bas_par
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.Bas.par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:11:29.96998+00:00
 -- url     : https://prove2.me/theorems/0ffe6660-93f9-5baa-a492-4e0933adc2df

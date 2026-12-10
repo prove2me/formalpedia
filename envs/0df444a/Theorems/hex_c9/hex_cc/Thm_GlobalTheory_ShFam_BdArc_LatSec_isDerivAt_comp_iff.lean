@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_cc.Thm_GlobalTheory_ShFam_BdArc_LatSec_isDerivAt_comp_iff
 -- name    : GlobalTheory.ShFam.BdArc.LatSec.isDerivAt_comp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:05:45.461894+00:00
 -- url     : https://prove2.me/theorems/c9cced40-54db-550a-9897-d422b79ee9fc

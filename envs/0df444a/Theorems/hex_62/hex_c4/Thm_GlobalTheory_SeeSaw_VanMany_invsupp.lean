@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c4.Thm_GlobalTheory_SeeSaw_VanMany_invsupp
 -- name    : GlobalTheory.SeeSaw.VanMany.invsupp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:33:02.373117+00:00
 -- url     : https://prove2.me/theorems/62c4d637-669c-5fbf-a338-b1f93f613ba5

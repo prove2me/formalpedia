@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ac.Thm_GlobalTheory_MBLow_JetBCGen_dual_solve
 -- name    : GlobalTheory.MBLow.JetBCGen.dual_solve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:06:03.393134+00:00
 -- url     : https://prove2.me/theorems/2face5df-95f3-56d3-8d29-4129ad7c42f2

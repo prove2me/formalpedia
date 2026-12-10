@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_3c.Thm_GlobalTheory_T_pairForm_of_conjVec_of_botHyp
 -- name    : GlobalTheory.T.pairForm_of_conjVec_of_botHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:39:09.636356+00:00
 -- url     : https://prove2.me/theorems/463c3bea-3188-5335-978a-57647ac5a7e9

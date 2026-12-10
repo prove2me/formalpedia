@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ed.Thm_Formalism_MainNotions_ColumnSystems_Pf_kW_pol
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.kW_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:45:51.058907+00:00
 -- url     : https://prove2.me/theorems/75edfb80-9114-5daf-8a6b-97b8f7ac5584

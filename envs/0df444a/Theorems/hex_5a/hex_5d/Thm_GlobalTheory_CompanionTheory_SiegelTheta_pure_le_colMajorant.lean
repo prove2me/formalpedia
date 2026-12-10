@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5d.Thm_GlobalTheory_CompanionTheory_SiegelTheta_pure_le_colMajorant
 -- name    : GlobalTheory.CompanionTheory.SiegelTheta.pure_le_colMajorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:05:55.727688+00:00
 -- url     : https://prove2.me/theorems/5a5d0e64-c448-512d-877d-2fae8ebd153b

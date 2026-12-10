@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a4.Thm_GlobalTheory_StdUnn_WeylStd_trA_incA_mul
 -- name    : GlobalTheory.StdUnn.WeylStd.trA_incA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:07:06.734242+00:00
 -- url     : https://prove2.me/theorems/78a49b27-ccd4-5724-b99f-e1b0ef250c1c

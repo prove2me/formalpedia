@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_53.Thm_GlobalTheory_RepBound_norm_lie_mul_le
 -- name    : GlobalTheory.RepBound.norm_lie_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:31:07.688061+00:00
 -- url     : https://prove2.me/theorems/7153c2a7-3927-5265-8dcb-92b44349fe1a

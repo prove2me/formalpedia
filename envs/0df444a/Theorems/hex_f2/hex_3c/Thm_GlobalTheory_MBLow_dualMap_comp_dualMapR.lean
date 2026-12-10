@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_3c.Thm_GlobalTheory_MBLow_dualMap_comp_dualMapR
 -- name    : GlobalTheory.MBLow.dualMap_comp_dualMapR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:26:20.800039+00:00
 -- url     : https://prove2.me/theorems/f23c2fcf-86e6-57a8-a489-d5202dfd6a11

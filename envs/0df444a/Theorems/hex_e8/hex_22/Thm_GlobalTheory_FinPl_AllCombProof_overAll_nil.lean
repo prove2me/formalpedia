@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_22.Thm_GlobalTheory_FinPl_AllCombProof_overAll_nil
 -- name    : GlobalTheory.FinPl.AllCombProof.overAll_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:09:47.426953+00:00
 -- url     : https://prove2.me/theorems/e8225624-39eb-5a26-9508-c667f9796778

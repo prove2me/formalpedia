@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d0.Thm_GlobalTheory_Core_Deg_AtRecord_ratio_ranks
 -- name    : GlobalTheory.Core.Deg.AtRecord.ratio_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:37:57.033668+00:00
 -- url     : https://prove2.me/theorems/26d0fd96-0220-52cd-abbd-eda7de960d98

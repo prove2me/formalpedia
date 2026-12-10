@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_fc.Thm_GlobalTheory_DblPolArch_at_botC
 -- name    : GlobalTheory.DblPolArch.at_botC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:09:06.130994+00:00
 -- url     : https://prove2.me/theorems/49fcd82c-c75b-574e-94ff-4905bd3ccf9c

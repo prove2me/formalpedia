@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ab.Thm_Formalism_L2_KerInert_unit_substitution_local
 -- name    : Formalism.L2.KerInert.unit_substitution_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:43:21.908958+00:00
 -- url     : https://prove2.me/theorems/62abc031-192b-57b5-a4f0-013d59442976

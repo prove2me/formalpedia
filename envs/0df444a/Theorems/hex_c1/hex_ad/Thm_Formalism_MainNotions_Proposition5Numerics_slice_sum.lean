@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ad.Thm_Formalism_MainNotions_Proposition5Numerics_slice_sum
 -- name    : Formalism.MainNotions.Proposition5Numerics.slice_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:04:14.947011+00:00
 -- url     : https://prove2.me/theorems/c1ad061e-ee67-55c4-94c6-2dfcc788ff1a

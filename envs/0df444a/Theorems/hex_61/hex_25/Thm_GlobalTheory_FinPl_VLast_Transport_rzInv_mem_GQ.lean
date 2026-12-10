@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_25.Thm_GlobalTheory_FinPl_VLast_Transport_rzInv_mem_GQ
 -- name    : GlobalTheory.FinPl.VLast.Transport.rzInv_mem_GQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:03:22.105069+00:00
 -- url     : https://prove2.me/theorems/6125ee60-82bf-5a63-a93a-c8290872c8c9

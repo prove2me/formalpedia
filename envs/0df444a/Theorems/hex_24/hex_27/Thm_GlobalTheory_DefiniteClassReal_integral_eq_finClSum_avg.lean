@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_27.Thm_GlobalTheory_DefiniteClassReal_integral_eq_finClSum_avg
 -- name    : GlobalTheory.DefiniteClassReal.integral_eq_finClSum_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:48:43.318511+00:00
 -- url     : https://prove2.me/theorems/2427cc38-a3d9-5955-947e-84b13a3382d6

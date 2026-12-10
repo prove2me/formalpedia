@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_0c.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_TI_sE_hom_gen
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.TI.sE_hom_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:03:25.514139+00:00
 -- url     : https://prove2.me/theorems/510c9907-d744-5950-ab01-4cdda18cbebe

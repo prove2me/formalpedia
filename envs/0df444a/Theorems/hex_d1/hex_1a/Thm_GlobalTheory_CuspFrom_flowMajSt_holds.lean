@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_1a.Thm_GlobalTheory_CuspFrom_flowMajSt_holds
 -- name    : GlobalTheory.CuspFrom.flowMajSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:39:41.681488+00:00
 -- url     : https://prove2.me/theorems/d11a1180-025f-5bdb-a716-a5ecb1d1e085

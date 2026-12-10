@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_84.Thm_Formalism_L2_Col_twAnQ_of
 -- name    : Formalism.L2.Col.twAnQ_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:18:02.517604+00:00
 -- url     : https://prove2.me/theorems/a884a134-20ef-5559-b4e3-c839dfdc477b

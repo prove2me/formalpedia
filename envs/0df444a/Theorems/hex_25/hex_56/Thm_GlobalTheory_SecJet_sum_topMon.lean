@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_56.Thm_GlobalTheory_SecJet_sum_topMon
 -- name    : GlobalTheory.SecJet.sum_topMon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:36:49.778973+00:00
 -- url     : https://prove2.me/theorems/2556a42d-afd0-5134-b1fd-61d9bbd598e1

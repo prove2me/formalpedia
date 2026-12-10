@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_9a.Thm_GlobalTheory_IntFrameLift_exists_eigenBasis_sameVec
 -- name    : GlobalTheory.IntFrameLift.exists_eigenBasis_sameVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:05:38.737484+00:00
 -- url     : https://prove2.me/theorems/b49a9a72-3f59-51b1-be7d-a8003ea296d1

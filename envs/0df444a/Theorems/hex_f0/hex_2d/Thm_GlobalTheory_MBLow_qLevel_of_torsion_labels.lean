@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2d.Thm_GlobalTheory_MBLow_qLevel_of_torsion_labels
 -- name    : GlobalTheory.MBLow.qLevel_of_torsion_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:29:29.408582+00:00
 -- url     : https://prove2.me/theorems/f02d9801-de55-5b5c-8ba4-4edf48bcbc60

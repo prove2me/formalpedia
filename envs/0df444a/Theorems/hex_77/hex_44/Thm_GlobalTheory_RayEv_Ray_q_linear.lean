@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_44.Thm_GlobalTheory_RayEv_Ray_q_linear
 -- name    : GlobalTheory.RayEv.Ray.q_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:44:05.784651+00:00
 -- url     : https://prove2.me/theorems/77442ef6-398b-5c50-8fed-2782d0964557

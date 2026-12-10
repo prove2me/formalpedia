@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_3f.Thm_UpperTheory_Lit_Rallis_FinVecKernel_exists_reproducing_kernel
 -- name    : UpperTheory.Lit.Rallis.FinVecKernel.exists_reproducing_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:41:34.760746+00:00
 -- url     : https://prove2.me/theorems/7e3f5f09-e447-5501-a7fd-c3f7eec5a599

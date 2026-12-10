@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_15.Thm_LipBernoulli_MultiUtility_proposition_2_1
 -- name    : LipBernoulli.MultiUtility.proposition_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:13:13.754316+00:00
 -- url     : https://prove2.me/theorems/2a15a8d6-33c2-4ea7-94d7-a3eb98061b19

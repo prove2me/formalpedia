@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_9a.Thm_GlobalTheory_Published_AbelianDualCrystal_cupSquare_crys_prod
 -- name    : GlobalTheory.Published.AbelianDualCrystal.cupSquare_crys_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:11:59.099653+00:00
 -- url     : https://prove2.me/theorems/d99acf26-e5e7-5394-8233-4466cfa8a77c

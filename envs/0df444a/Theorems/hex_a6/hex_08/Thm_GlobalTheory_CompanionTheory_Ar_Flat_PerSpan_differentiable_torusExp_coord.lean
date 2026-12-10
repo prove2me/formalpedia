@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_08.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_differentiable_torusExp_coord
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.differentiable_torusExp_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:19:11.458921+00:00
 -- url     : https://prove2.me/theorems/a6084578-7d5a-5799-bf33-b9f6044a6a21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_2e.Thm_GlobalTheory_MBLow_Cl_Exp_cv_zero
 -- name    : GlobalTheory.MBLow.Cl.Exp.cv_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:49:45.250834+00:00
 -- url     : https://prove2.me/theorems/9c2e4be9-3ac7-5f35-bf5d-28b27cfb9865

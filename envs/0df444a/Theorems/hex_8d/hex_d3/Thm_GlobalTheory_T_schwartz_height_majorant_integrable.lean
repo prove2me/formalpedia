@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d3.Thm_GlobalTheory_T_schwartz_height_majorant_integrable
 -- name    : GlobalTheory.T.schwartz_height_majorant_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:34:23.358366+00:00
 -- url     : https://prove2.me/theorems/8dd30bca-83ee-528f-ac8b-bf25f755c020

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_63.Thm_GlobalTheory_T_cm_base_theta_tensor_power_translates_integral
 -- name    : GlobalTheory.T.cm_base_theta_tensor_power_translates_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:49:19.142583+00:00
 -- url     : https://prove2.me/theorems/51636a2f-808d-58ed-a5e5-8152530c60e1

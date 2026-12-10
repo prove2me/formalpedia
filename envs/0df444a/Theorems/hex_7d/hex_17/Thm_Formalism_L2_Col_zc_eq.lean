@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_17.Thm_Formalism_L2_Col_zc_eq
 -- name    : Formalism.L2.Col.zc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:41:18.381589+00:00
 -- url     : https://prove2.me/theorems/7d17c3c2-ffd1-571a-a246-589876f993bd

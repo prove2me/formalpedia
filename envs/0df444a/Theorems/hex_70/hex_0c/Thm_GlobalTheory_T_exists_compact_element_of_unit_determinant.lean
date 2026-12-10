@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0c.Thm_GlobalTheory_T_exists_compact_element_of_unit_determinant
 -- name    : GlobalTheory.T.exists_compact_element_of_unit_determinant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:20:20.006756+00:00
 -- url     : https://prove2.me/theorems/700c482c-5f47-5a31-9385-3add27f23f68

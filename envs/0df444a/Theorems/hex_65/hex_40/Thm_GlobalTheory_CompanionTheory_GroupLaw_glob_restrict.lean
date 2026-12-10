@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_40.Thm_GlobalTheory_CompanionTheory_GroupLaw_glob_restrict
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.glob_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:08:23.985407+00:00
 -- url     : https://prove2.me/theorems/654098a0-02dd-5719-ad75-e853370fb47a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_15.Thm_GlobalTheory_T_group_lift_tangent_Phi_additive
 -- name    : GlobalTheory.T.group_lift_tangent_Phi_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:08:11.273767+00:00
 -- url     : https://prove2.me/theorems/4215385c-8552-58de-a3b2-16ea99b1a5f8

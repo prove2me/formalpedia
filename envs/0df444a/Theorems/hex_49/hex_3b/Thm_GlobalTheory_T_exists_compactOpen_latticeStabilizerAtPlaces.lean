@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_3b.Thm_GlobalTheory_T_exists_compactOpen_latticeStabilizerAtPlaces
 -- name    : GlobalTheory.T.exists_compactOpen_latticeStabilizerAtPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:33:02.696588+00:00
 -- url     : https://prove2.me/theorems/493bea63-1c9b-55d1-9a8d-4708153b7bd7

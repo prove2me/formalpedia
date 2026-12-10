@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_35.Thm_GlobalTheory_LieIndex_comp_bar_rt
 -- name    : GlobalTheory.LieIndex.comp_bar_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:49:57.855696+00:00
 -- url     : https://prove2.me/theorems/e13571c9-e990-549c-9e63-38a5ceccec4b

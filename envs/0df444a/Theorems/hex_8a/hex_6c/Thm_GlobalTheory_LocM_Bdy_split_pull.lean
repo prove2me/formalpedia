@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_6c.Thm_GlobalTheory_LocM_Bdy_split_pull
 -- name    : GlobalTheory.LocM.Bdy.split_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:09:18.59612+00:00
 -- url     : https://prove2.me/theorems/8a6c017f-1bdd-5fbd-872e-1fde0565552b

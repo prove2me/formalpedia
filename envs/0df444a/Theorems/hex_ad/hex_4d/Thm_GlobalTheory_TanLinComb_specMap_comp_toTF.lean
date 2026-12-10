@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_4d.Thm_GlobalTheory_TanLinComb_specMap_comp_toTF
 -- name    : GlobalTheory.TanLinComb.specMap_comp_toTF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:40:18.49356+00:00
 -- url     : https://prove2.me/theorems/ad4d518b-9b0a-51ae-8b64-d56075c352d7

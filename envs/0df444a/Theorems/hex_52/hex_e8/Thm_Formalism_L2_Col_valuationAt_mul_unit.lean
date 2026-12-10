@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e8.Thm_Formalism_L2_Col_valuationAt_mul_unit
 -- name    : Formalism.L2.Col.valuationAt_mul_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:43:11.904297+00:00
 -- url     : https://prove2.me/theorems/52e85a19-e960-5e95-b1c1-0b3f63b6173a

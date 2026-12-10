@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_95.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_phiS_zero
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.phiS_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:42:10.616916+00:00
 -- url     : https://prove2.me/theorems/aa950582-fd23-5fa0-a155-3da9372d5be0

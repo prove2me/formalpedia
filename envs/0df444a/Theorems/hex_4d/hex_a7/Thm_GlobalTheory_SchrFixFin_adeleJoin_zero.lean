@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a7.Thm_GlobalTheory_SchrFixFin_adeleJoin_zero
 -- name    : GlobalTheory.SchrFixFin.adeleJoin_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:47:23.581388+00:00
 -- url     : https://prove2.me/theorems/4da7ff44-950b-577e-8075-f1dc8beab1ee

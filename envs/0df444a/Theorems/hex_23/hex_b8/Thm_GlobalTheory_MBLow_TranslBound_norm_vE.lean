@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b8.Thm_GlobalTheory_MBLow_TranslBound_norm_vE
 -- name    : GlobalTheory.MBLow.TranslBound.norm_vE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:21:31.688486+00:00
 -- url     : https://prove2.me/theorems/23b85f7a-edb4-568a-bf2e-8775ecb8beee

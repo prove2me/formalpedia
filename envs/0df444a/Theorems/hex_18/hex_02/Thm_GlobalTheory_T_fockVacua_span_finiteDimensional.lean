@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_02.Thm_GlobalTheory_T_fockVacua_span_finiteDimensional
 -- name    : GlobalTheory.T.fockVacua_span_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:05:15.172148+00:00
 -- url     : https://prove2.me/theorems/1802e20a-940d-50b1-8b52-68eb3000992f

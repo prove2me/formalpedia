@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_73.Thm_GlobalTheory_T_mem_completedSelfDualLattice_iff_integral_stdFrame
 -- name    : GlobalTheory.T.mem_completedSelfDualLattice_iff_integral_stdFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:42:24.612058+00:00
 -- url     : https://prove2.me/theorems/41730a67-e689-522e-a1ec-f9ab01bf49c4

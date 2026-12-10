@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0b.Thm_P2M_Formalism_L2_Col_fv_tie__f4f4cdfcf91c
 -- name    : P2M_Formalism_L2_Col_fv_tie__f4f4cdfcf91c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:47:53.865474+00:00
 -- url     : https://prove2.me/theorems/f40b0bfd-af97-5a85-b9b8-4ae31d2e4f4b

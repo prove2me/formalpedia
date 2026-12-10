@@ -32665,7 +32665,7 @@
 {"parent": "GlobalTheory.RegType.actK_map", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ValuationUnitsMapEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RegType.actK_map", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DepthZeroSupercuspidalCuspidalModule", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RegType.actK_map", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SeriesIdempotentMulOfMapsToParabolicInduction", "via": ["solution", "statement"]}
-{"parent": "WeakCosmicCensorship.gauss_codazzi_constraints_smooth", "child": "WCC_SmoothDevelopment", "via": ["statement"]}
+{"parent": "WeakCosmicCensorship.gauss_codazzi_constraints_smooth", "child": "WCC_SmoothDevelopment", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_5_4_1_a", "child": "RamanujanLostNotebook_PartI_ch05_ch05K", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_5_4_1_a", "child": "RamanujanLostNotebook_PartI_ch05_ch05T", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_Convolution_RealGroupAnalysis_GaussianForms_LamReal", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_RealGroupAnalysis_GaussianForms_NApply", "via": ["statement"]}

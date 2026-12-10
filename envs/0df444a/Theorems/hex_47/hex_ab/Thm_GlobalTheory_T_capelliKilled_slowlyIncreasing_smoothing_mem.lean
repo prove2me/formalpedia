@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ab.Thm_GlobalTheory_T_capelliKilled_slowlyIncreasing_smoothing_mem
 -- name    : GlobalTheory.T.capelliKilled_slowlyIncreasing_smoothing_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:05:12.304592+00:00
 -- url     : https://prove2.me/theorems/47ab5158-393a-53fb-9233-5e169419864b

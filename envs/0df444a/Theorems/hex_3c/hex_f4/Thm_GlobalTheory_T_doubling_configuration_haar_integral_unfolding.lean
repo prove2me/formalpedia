@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f4.Thm_GlobalTheory_T_doubling_configuration_haar_integral_unfolding
 -- name    : GlobalTheory.T.doubling_configuration_haar_integral_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:49:47.287409+00:00
 -- url     : https://prove2.me/theorems/3cf41022-7877-53a7-84de-16533c225a7f

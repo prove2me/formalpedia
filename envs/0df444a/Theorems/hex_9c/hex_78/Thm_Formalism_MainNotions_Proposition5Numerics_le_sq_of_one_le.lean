@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_78.Thm_Formalism_MainNotions_Proposition5Numerics_le_sq_of_one_le
 -- name    : Formalism.MainNotions.Proposition5Numerics.le_sq_of_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:43:20.835753+00:00
 -- url     : https://prove2.me/theorems/9c784205-60b0-516b-872c-6e1e6f6bbc9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_4e.Thm_GlobalTheory_FinPl_LineAct_over_modul
 -- name    : GlobalTheory.FinPl.LineAct.over_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:14:10.819756+00:00
 -- url     : https://prove2.me/theorems/8d4e094b-baeb-52d6-8afb-d2968db04710

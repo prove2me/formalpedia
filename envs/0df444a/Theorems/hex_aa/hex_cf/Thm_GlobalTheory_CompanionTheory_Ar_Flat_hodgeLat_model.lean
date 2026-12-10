@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_cf.Thm_GlobalTheory_CompanionTheory_Ar_Flat_hodgeLat_model
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.hodgeLat_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:34:42.862798+00:00
 -- url     : https://prove2.me/theorems/aacfa0b5-ec02-5549-b4f9-3df3f9727fed

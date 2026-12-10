@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_3e.Thm_GlobalTheory_LinkProd_heisO_at_zero
 -- name    : GlobalTheory.LinkProd.heisO_at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:00:21.870568+00:00
 -- url     : https://prove2.me/theorems/373e56dd-d357-54db-8f26-4c5cb1d757b6

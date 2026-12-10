@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a0.Thm_Formalism_L2_Ker_Cd_Iop_eq
 -- name    : Formalism.L2.Ker.Cd.Iop_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:02:19.948082+00:00
 -- url     : https://prove2.me/theorems/a4a0004f-3a75-57aa-b3a6-86754156bb85

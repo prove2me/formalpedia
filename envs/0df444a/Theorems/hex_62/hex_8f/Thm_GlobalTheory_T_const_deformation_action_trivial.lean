@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_8f.Thm_GlobalTheory_T_const_deformation_action_trivial
 -- name    : GlobalTheory.T.const_deformation_action_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:40:54.09588+00:00
 -- url     : https://prove2.me/theorems/628f6919-9925-56c1-9753-600a7a4b60d4

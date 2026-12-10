@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_c4.Thm_GlobalTheory_CompanionTheory_TwUnfold_unfold2
 -- name    : GlobalTheory.CompanionTheory.TwUnfold.unfold2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:24:22.706419+00:00
 -- url     : https://prove2.me/theorems/0dc4c99e-fd6a-59cc-9113-0f2d559e3ebc

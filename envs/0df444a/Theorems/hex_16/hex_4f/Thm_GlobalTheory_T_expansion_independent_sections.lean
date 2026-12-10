@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_4f.Thm_GlobalTheory_T_expansion_independent_sections
 -- name    : GlobalTheory.T.expansion_independent_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:40:53.447353+00:00
 -- url     : https://prove2.me/theorems/164fec48-48f3-5108-9e15-7f6433fa04ce

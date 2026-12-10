@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_cd.Thm_GlobalTheory_LocM_BaseMdl_comb_push
 -- name    : GlobalTheory.LocM.BaseMdl.comb_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:47:14.155313+00:00
 -- url     : https://prove2.me/theorems/99cd1b1a-21e4-52e8-a195-9fbc0816a96c

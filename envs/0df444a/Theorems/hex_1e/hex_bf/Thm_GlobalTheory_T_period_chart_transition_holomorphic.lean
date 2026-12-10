@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_bf.Thm_GlobalTheory_T_period_chart_transition_holomorphic
 -- name    : GlobalTheory.T.period_chart_transition_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:22:21.564658+00:00
 -- url     : https://prove2.me/theorems/1ebfc098-5653-5768-b406-0e235f08f1e5

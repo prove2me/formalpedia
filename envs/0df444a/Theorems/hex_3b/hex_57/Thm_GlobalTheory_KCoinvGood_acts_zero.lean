@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_57.Thm_GlobalTheory_KCoinvGood_acts_zero
 -- name    : GlobalTheory.KCoinvGood.acts_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:44:44.493681+00:00
 -- url     : https://prove2.me/theorems/3b578438-87bf-568e-9171-177c033705c1

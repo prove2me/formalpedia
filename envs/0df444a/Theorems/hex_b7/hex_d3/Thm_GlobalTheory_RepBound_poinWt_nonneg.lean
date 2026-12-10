@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d3.Thm_GlobalTheory_RepBound_poinWt_nonneg
 -- name    : GlobalTheory.RepBound.poinWt_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:36:49.377579+00:00
 -- url     : https://prove2.me/theorems/b7d3cfac-842d-5a0e-b2ce-4ec92bd0a2b6

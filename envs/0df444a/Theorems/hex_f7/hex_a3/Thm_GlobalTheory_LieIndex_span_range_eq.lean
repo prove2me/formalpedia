@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a3.Thm_GlobalTheory_LieIndex_span_range_eq
 -- name    : GlobalTheory.LieIndex.span_range_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:03:26.682783+00:00
 -- url     : https://prove2.me/theorems/f7a3c82e-3e86-532b-9387-b1311f4639d1

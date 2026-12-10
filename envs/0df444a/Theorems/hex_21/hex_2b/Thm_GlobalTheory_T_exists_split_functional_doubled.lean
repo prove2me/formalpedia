@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_2b.Thm_GlobalTheory_T_exists_split_functional_doubled
 -- name    : GlobalTheory.T.exists_split_functional_doubled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:39:45.905945+00:00
 -- url     : https://prove2.me/theorems/212b6790-872d-5b30-84f7-542897dc191c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b0.Thm_GlobalTheory_SpanBall_isLocalHom_ball
 -- name    : GlobalTheory.SpanBall.isLocalHom_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:32:42.263807+00:00
 -- url     : https://prove2.me/theorems/e6b0a0c6-4354-5d89-bedb-a7a5c969b673

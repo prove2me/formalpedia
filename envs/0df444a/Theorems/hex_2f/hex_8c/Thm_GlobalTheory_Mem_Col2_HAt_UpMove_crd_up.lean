@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8c.Thm_GlobalTheory_Mem_Col2_HAt_UpMove_crd_up
 -- name    : GlobalTheory.Mem.Col2.HAt.UpMove.crd_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:11:09.973227+00:00
 -- url     : https://prove2.me/theorems/2f8ccde8-8c4b-5d0d-85f2-ca54eb8bcc85

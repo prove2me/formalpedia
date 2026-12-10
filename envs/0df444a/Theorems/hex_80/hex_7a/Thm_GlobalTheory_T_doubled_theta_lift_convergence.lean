@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7a.Thm_GlobalTheory_T_doubled_theta_lift_convergence
 -- name    : GlobalTheory.T.doubled_theta_lift_convergence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:21:43.671359+00:00
 -- url     : https://prove2.me/theorems/807a5ae6-19c8-59dc-a97f-8b3eba92f32c

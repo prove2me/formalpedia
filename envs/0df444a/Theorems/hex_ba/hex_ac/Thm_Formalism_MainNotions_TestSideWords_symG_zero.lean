@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ac.Thm_Formalism_MainNotions_TestSideWords_symG_zero
 -- name    : Formalism.MainNotions.TestSideWords.symG_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:07:03.840352+00:00
 -- url     : https://prove2.me/theorems/baac1175-e0bd-58b9-9ba9-dad0b5f1d85e

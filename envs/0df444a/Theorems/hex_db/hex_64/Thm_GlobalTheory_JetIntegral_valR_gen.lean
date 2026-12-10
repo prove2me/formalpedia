@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_64.Thm_GlobalTheory_JetIntegral_valR_gen
 -- name    : GlobalTheory.JetIntegral.valR_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:52:39.465719+00:00
 -- url     : https://prove2.me/theorems/db6412ca-30e2-5e9b-806c-a890374e03e6

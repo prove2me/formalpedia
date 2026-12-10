@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_5f.Thm_Formalism_L2_GlobalTheoryTheory_ConcN_irreducible_of_tied_sizes
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcN.irreducible_of_tied_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:02:28.470741+00:00
 -- url     : https://prove2.me/theorems/fe5fabc0-13bb-5351-ba40-7355fae9e056

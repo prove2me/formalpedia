@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e1.Thm_GlobalTheory_PointMap_homV_mem_wRec
 -- name    : GlobalTheory.PointMap.homV_mem_wRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:31:58.408253+00:00
 -- url     : https://prove2.me/theorems/84e119b5-45c5-5380-8e89-d879da7ddc4a

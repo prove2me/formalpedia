@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e5.Thm_GlobalTheory_JetIntegral_valR_spMap
 -- name    : GlobalTheory.JetIntegral.valR_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:49:52.663486+00:00
 -- url     : https://prove2.me/theorems/2ee56870-e01b-5208-90ab-d6101dcece11

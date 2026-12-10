@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_29.Thm_Formalism_MainNotions_TestSideWords_greedy_list
 -- name    : Formalism.MainNotions.TestSideWords.greedy_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:31:08.491488+00:00
 -- url     : https://prove2.me/theorems/be29380e-59b8-55ca-812b-e8799cb9d51a

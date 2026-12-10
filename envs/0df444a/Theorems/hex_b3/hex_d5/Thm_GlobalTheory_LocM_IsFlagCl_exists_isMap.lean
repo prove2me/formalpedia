@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d5.Thm_GlobalTheory_LocM_IsFlagCl_exists_isMap
 -- name    : GlobalTheory.LocM.IsFlagCl.exists_isMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:07:17.174476+00:00
 -- url     : https://prove2.me/theorems/b3d59e9d-3cd5-56a2-8c84-20256cddafff

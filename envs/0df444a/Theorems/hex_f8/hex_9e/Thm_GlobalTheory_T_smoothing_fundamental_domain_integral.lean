@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_9e.Thm_GlobalTheory_T_smoothing_fundamental_domain_integral
 -- name    : GlobalTheory.T.smoothing_fundamental_domain_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:11:50.83054+00:00
 -- url     : https://prove2.me/theorems/f89ed607-02f6-5077-8397-89753ed32fd8

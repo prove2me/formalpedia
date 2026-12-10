@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_db.Thm_GlobalTheory_MBLow_TanAdd_dual_over
 -- name    : GlobalTheory.MBLow.TanAdd.dual_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:15:49.086327+00:00
 -- url     : https://prove2.me/theorems/27dbd744-49e4-5cb9-8ea8-8deba960ccf2

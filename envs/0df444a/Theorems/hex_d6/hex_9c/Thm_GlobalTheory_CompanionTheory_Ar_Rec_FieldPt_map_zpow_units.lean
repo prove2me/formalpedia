@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_9c.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FieldPt_map_zpow_units
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FieldPt.map_zpow_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:09:05.646961+00:00
 -- url     : https://prove2.me/theorems/d69c95e4-5242-5865-a223-402af3553377

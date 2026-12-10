@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ec.Thm_P2M_Formalism_MainNotions_ColumnSystems_Pf_PreSys_ord__7cfe9d2ec720
 -- name    : P2M_Formalism_MainNotions_ColumnSystems_Pf_PreSys_ord__7cfe9d2ec720
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:18:57.058998+00:00
 -- url     : https://prove2.me/theorems/99ec60c6-3364-52d5-98b1-eb46488708ab

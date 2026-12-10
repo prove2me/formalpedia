@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d3.Thm_GlobalTheory_T_metric_smooth_biholomorphic_transfer
 -- name    : GlobalTheory.T.metric_smooth_biholomorphic_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:32:34.605298+00:00
 -- url     : https://prove2.me/theorems/2dd35416-77a8-5dae-a95a-d2624e6da7de

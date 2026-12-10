@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b2.Thm_GlobalTheory_AdTh_CcExCore_exists_ccIs_core_nc
 -- name    : GlobalTheory.AdTh.CcExCore.exists_ccIs_core_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:27:23.465254+00:00
 -- url     : https://prove2.me/theorems/2fb27032-d5db-5069-8d41-b317750c1c62

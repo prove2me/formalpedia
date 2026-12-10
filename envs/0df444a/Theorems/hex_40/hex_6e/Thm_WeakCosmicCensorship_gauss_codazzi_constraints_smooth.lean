@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_6e.Thm_WeakCosmicCensorship_gauss_codazzi_constraints_smooth
 -- name    : WeakCosmicCensorship.gauss_codazzi_constraints_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-05T23:13:57.646288+00:00
 -- url     : https://prove2.me/theorems/406e1c4e-3384-5a2a-9d06-1abdc970f243

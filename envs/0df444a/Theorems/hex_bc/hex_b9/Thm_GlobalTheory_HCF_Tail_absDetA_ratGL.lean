@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b9.Thm_GlobalTheory_HCF_Tail_absDetA_ratGL
 -- name    : GlobalTheory.HCF.Tail.absDetA_ratGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:04:04.8408+00:00
 -- url     : https://prove2.me/theorems/bcb9ab6a-5f62-5831-be4a-d0f141f978bd

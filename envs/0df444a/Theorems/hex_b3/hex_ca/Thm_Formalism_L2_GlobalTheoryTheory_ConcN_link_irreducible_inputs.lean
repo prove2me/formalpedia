@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ca.Thm_Formalism_L2_GlobalTheoryTheory_ConcN_link_irreducible_inputs
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcN.link_irreducible_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:00:29.087553+00:00
 -- url     : https://prove2.me/theorems/b3ca2f2a-ab98-5b2e-b99c-01584f633f9f

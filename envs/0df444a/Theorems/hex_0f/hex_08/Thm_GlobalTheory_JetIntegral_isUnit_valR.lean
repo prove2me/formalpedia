@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_08.Thm_GlobalTheory_JetIntegral_isUnit_valR
 -- name    : GlobalTheory.JetIntegral.isUnit_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:14:47.920263+00:00
 -- url     : https://prove2.me/theorems/0f08b2d3-db9f-5ab3-8c12-8942f1db9eab

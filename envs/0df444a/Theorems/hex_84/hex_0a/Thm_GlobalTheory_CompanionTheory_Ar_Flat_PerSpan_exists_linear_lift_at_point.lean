@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_0a.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_exists_linear_lift_at_point
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.exists_linear_lift_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:12:12.469346+00:00
 -- url     : https://prove2.me/theorems/840acd3b-9b04-5090-9e6b-7894a87ea5b0

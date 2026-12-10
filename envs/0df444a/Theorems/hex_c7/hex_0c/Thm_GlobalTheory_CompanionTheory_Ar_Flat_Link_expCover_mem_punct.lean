@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_0c.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Link_expCover_mem_punct
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Link.expCover_mem_punct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:04:30.834722+00:00
 -- url     : https://prove2.me/theorems/c70cf9e4-b13a-5e94-856f-834350b46ac2

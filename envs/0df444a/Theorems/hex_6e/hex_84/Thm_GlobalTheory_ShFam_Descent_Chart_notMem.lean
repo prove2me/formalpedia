@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_84.Thm_GlobalTheory_ShFam_Descent_Chart_notMem
 -- name    : GlobalTheory.ShFam.Descent.Chart.notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:54:45.407158+00:00
 -- url     : https://prove2.me/theorems/6e841e27-d4bb-5a40-8727-f3410b1015b3

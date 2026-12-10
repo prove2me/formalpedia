@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f2.Thm_GlobalTheory_DblPolArch_botC_glue
 -- name    : GlobalTheory.DblPolArch.botC_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:03:00.406729+00:00
 -- url     : https://prove2.me/theorems/02f22103-1d20-5f2b-b123-88cd5d14eb95

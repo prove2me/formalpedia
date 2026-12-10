@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_20.Thm_Formalism_L2_SG_ThmSOwn_hypOwnL_diagP
 -- name    : Formalism.L2.SG.ThmSOwn.hypOwnL_diagP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:45:15.046259+00:00
 -- url     : https://prove2.me/theorems/30208938-a193-5ad1-93e0-c010f7016ee5

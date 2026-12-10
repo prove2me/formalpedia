@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_dd.Thm_GlobalTheory_LinWSplit_exists_isLinW_at
 -- name    : GlobalTheory.LinWSplit.exists_isLinW_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:12:57.303397+00:00
 -- url     : https://prove2.me/theorems/dfddfe88-666a-556e-9caf-36c9f4326926

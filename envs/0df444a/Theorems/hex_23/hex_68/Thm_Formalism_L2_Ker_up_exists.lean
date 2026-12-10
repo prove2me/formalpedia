@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_68.Thm_Formalism_L2_Ker_up_exists
 -- name    : Formalism.L2.Ker.up_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:04:59.075637+00:00
 -- url     : https://prove2.me/theorems/236817a4-4fcb-557e-aaf4-ab10340852ed

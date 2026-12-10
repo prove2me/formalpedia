@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_be.Thm_Formalism_L2_Col_clS_card
 -- name    : Formalism.L2.Col.clS_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:04:04.041606+00:00
 -- url     : https://prove2.me/theorems/67be4448-2dc1-502a-8037-b5b53a4acb7c

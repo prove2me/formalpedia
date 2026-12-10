@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_78.Thm_GlobalTheory_LocM_Inhab_isMap_id
 -- name    : GlobalTheory.LocM.Inhab.isMap_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:45:25.222714+00:00
 -- url     : https://prove2.me/theorems/9178df0c-6ab2-57db-9c41-1cd642cbd2fd

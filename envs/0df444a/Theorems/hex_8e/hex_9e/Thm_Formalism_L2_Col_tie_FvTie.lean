@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_9e.Thm_Formalism_L2_Col_tie_FvTie
 -- name    : Formalism.L2.Col.tie_FvTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:20:16.193096+00:00
 -- url     : https://prove2.me/theorems/8e9e4699-1293-584d-a23b-18ab667a85eb

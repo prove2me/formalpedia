@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_34.Thm_OnlineWass_exists_fluid_plan
 -- name    : OnlineWass.exists_fluid_plan
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T09:17:35.606554+00:00
 -- url     : https://prove2.me/theorems/59346bd0-f0bb-400b-94e4-590f7dda2d4a

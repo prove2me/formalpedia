@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_75.Thm_GlobalTheory_DblPolArch_sd_schr
 -- name    : GlobalTheory.DblPolArch.sd_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:43:13.160583+00:00
 -- url     : https://prove2.me/theorems/3975a02e-5752-5e29-a8f6-81f42d0fe626

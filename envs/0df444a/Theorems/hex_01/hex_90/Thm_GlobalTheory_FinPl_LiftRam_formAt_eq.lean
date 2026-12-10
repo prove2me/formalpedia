@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_90.Thm_GlobalTheory_FinPl_LiftRam_formAt_eq
 -- name    : GlobalTheory.FinPl.LiftRam.formAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:07:28.844524+00:00
 -- url     : https://prove2.me/theorems/019067ff-0972-52eb-a0c5-f7b68dc3db7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c4.Thm_GlobalTheory_IdeleAA_Binv_mul_ex
 -- name    : GlobalTheory.IdeleAA.Binv_mul_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:00:42.713025+00:00
 -- url     : https://prove2.me/theorems/2ac4819a-9595-520a-88e2-3cc50a6badf5

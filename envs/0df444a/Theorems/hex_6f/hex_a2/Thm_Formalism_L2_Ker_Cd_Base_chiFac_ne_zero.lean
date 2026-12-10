@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a2.Thm_Formalism_L2_Ker_Cd_Base_chiFac_ne_zero
 -- name    : Formalism.L2.Ker.Cd.Base.chiFac_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:03:16.553759+00:00
 -- url     : https://prove2.me/theorems/6fa2eff9-0642-525a-9ecb-423fa9371bfd

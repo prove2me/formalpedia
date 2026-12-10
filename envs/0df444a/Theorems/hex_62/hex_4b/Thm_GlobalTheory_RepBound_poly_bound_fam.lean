@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4b.Thm_GlobalTheory_RepBound_poly_bound_fam
 -- name    : GlobalTheory.RepBound.poly_bound_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:31:42.245219+00:00
 -- url     : https://prove2.me/theorems/624b8555-219f-5b8d-8e1e-b7157804d014

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_00.Thm_GlobalTheory_Mem_R3_LiftBrg_EtaDet_idem_eq_of_swap
 -- name    : GlobalTheory.Mem.R3.LiftBrg.EtaDet.idem_eq_of_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:30:14.636997+00:00
 -- url     : https://prove2.me/theorems/8c004e27-ada0-5f3f-a76c-e8bb45b55e18

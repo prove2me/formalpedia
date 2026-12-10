@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_3b.Thm_PositivityTheory_PRW_GKD_gelfandKazhdanDual_of_multiplicityOne
 -- name    : PositivityTheory.PRW.GKD.gelfandKazhdanDual_of_multiplicityOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:26:31.298851+00:00
 -- url     : https://prove2.me/theorems/0b3b3cd9-a85e-5486-919d-94198fe8c697

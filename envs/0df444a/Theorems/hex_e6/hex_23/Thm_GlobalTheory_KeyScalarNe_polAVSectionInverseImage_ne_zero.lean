@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_23.Thm_GlobalTheory_KeyScalarNe_polAVSectionInverseImage_ne_zero
 -- name    : GlobalTheory.KeyScalarNe.polAVSectionInverseImage_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:11:56.876922+00:00
 -- url     : https://prove2.me/theorems/e623aed7-3cb0-5847-bbe6-018cc61cc3b9

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OnlineWass.theorem_3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @OvermanOu
 -- created : 2026-12-10T04:42:24.282014+00:00
 -- url     : https://prove2.me/submissions/eb7508e7-2794-424d-a2eb-dbcbcd6acf85
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_33.hex_98.Def_OnlineWass_Model

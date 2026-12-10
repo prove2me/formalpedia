@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ce.Thm_GlobalTheory_SecJet_epsScale_mul
 -- name    : GlobalTheory.SecJet.epsScale_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:31:24.191486+00:00
 -- url     : https://prove2.me/theorems/aecebff0-f0cc-5502-b9ae-2795f640b58a

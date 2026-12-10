@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_70.Thm_GlobalTheory_AscFin_isCompact_setOf_rat_mul_mem
 -- name    : GlobalTheory.AscFin.isCompact_setOf_rat_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:02:51.385421+00:00
 -- url     : https://prove2.me/theorems/c470f481-eec8-5a7a-99b8-a24c2ff8e72c

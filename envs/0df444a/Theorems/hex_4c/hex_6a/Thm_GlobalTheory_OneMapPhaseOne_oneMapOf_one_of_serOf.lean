@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_6a.Thm_GlobalTheory_OneMapPhaseOne_oneMapOf_one_of_serOf
 -- name    : GlobalTheory.OneMapPhaseOne.oneMapOf_one_of_serOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:44:38.696998+00:00
 -- url     : https://prove2.me/theorems/4c6a4cfe-db0a-5f53-a8e3-fdd4e1819ae7

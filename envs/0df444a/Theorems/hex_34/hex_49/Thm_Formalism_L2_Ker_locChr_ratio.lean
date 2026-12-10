@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_49.Thm_Formalism_L2_Ker_locChr_ratio
 -- name    : Formalism.L2.Ker.locChr_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:47:14.368793+00:00
 -- url     : https://prove2.me/theorems/3449131d-8a4e-57bb-94df-fc7302fd9889

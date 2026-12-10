@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_57.Thm_GlobalTheory_MBLow_TanVal_resTop_top
 -- name    : GlobalTheory.MBLow.TanVal.resTop_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:01:15.002288+00:00
 -- url     : https://prove2.me/theorems/5557ca36-d598-5a36-a166-16bd97664360

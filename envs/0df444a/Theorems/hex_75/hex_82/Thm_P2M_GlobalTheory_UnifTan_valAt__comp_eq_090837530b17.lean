@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_82.Thm_P2M_GlobalTheory_UnifTan_valAt__comp_eq_090837530b17
 -- name    : P2M_GlobalTheory_UnifTan_valAt__comp_eq_090837530b17
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:39:02.866519+00:00
 -- url     : https://prove2.me/theorems/7582b762-b020-536a-8652-0b9399fdc35d

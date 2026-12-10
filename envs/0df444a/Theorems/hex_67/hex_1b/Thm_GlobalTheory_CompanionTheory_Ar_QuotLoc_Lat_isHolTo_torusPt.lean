@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_1b.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_Lat_isHolTo_torusPt
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.Lat.isHolTo_torusPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:09:04.331138+00:00
 -- url     : https://prove2.me/theorems/671b1b44-3968-57e9-88b4-621fe7b66d25

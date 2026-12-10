@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8e.Thm_GlobalTheory_GalOne_Term_zak_class_term_conj_ofFive
 -- name    : GlobalTheory.GalOne.Term.zak_class_term_conj_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:32:10.474481+00:00
 -- url     : https://prove2.me/theorems/078ef73e-011f-5ad7-8347-e33df0bcb7ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_29.Thm_GlobalTheory_LocSW_Lin_eq_zero_of_trace
 -- name    : GlobalTheory.LocSW.Lin.eq_zero_of_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:08:27.125632+00:00
 -- url     : https://prove2.me/theorems/cc29588d-12b5-5d2d-805a-2c2ceb003cfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_42.Thm_Formalism_L2_Ker_Cd_Base_isAdmissible_flagPair_of_unitriangular_left_automorphism
 -- name    : Formalism.L2.Ker.Cd.Base.isAdmissible_flagPair_of_unitriangular_left_automorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:02:04.705577+00:00
 -- url     : https://prove2.me/theorems/c042f8ff-e804-55a9-b475-639baba889f1

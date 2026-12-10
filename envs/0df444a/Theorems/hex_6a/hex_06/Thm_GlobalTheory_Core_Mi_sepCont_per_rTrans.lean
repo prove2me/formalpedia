@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_06.Thm_GlobalTheory_Core_Mi_sepCont_per_rTrans
 -- name    : GlobalTheory.Core.Mi.sepCont_per_rTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:38:24.20698+00:00
 -- url     : https://prove2.me/theorems/6a067b58-6c4a-55b5-a606-e4941039a926

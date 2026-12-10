@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b9.Thm_GlobalTheory_T_mean_count_primitive_sublattices_over_genus
 -- name    : GlobalTheory.T.mean_count_primitive_sublattices_over_genus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:12:31.335171+00:00
 -- url     : https://prove2.me/theorems/91b9766e-cbeb-5025-a0da-56793d1dc2e8

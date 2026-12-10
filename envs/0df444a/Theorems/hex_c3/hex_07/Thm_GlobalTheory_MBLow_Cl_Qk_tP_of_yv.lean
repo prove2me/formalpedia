@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_07.Thm_GlobalTheory_MBLow_Cl_Qk_tP_of_yv
 -- name    : GlobalTheory.MBLow.Cl.Qk.tP_of_yv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:11:55.103021+00:00
 -- url     : https://prove2.me/theorems/c3073493-3b0c-5dfd-86ce-868e384c881d

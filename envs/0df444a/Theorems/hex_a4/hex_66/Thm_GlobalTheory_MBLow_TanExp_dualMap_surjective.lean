@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_66.Thm_GlobalTheory_MBLow_TanExp_dualMap_surjective
 -- name    : GlobalTheory.MBLow.TanExp.dualMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:09:36.144361+00:00
 -- url     : https://prove2.me/theorems/a466c994-6cf6-5fb4-9cb1-ca3421c3beaf

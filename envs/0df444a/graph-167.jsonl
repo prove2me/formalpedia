@@ -98724,17 +98724,17 @@
 {"parent": "GlobalTheory.FockLieQuad.cplx_single", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RestrictedTensorBasePointNormSq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockLieQuad.cplx_single", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockOperatorActsByNoncompactQuadraticOps", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockLieQuad.cplx_single", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqZeroOfPderivStable", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinRepApply", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Formalism_LocalToGlobal_IndefiniteReal_BaseLiftsPackageOfPrimitiveLinks", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowTypePartLeEigensystemPartStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowTypePartLeEigensystemPart", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Formalism_LocalToGlobal_Divisibility_TrivialExtensionSideWellFormed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Formalism_LocalToGlobal_IndefiniteReal_PartsRow", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_InstCMHostS", "via": ["statement"]}
+{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinRepApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Formalism_LocalToGlobal_IndefiniteReal_BaseLiftsPackageOfPrimitiveLinks", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowTypePartLeEigensystemPartStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowTypePartLeEigensystemPart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Formalism_LocalToGlobal_Divisibility_TrivialExtensionSideWellFormed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Formalism_LocalToGlobal_IndefiniteReal_PartsRow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rowTypePart_le_eigensystemPart", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_InstCMHostS", "via": ["solution", "statement"]}
 {"parent": "RNotes_PartII_Chapter04_Entry_4_3_1_Bailey", "child": "RNotes_PartII_Chapter04_Entry_4_3_1", "via": ["statement"]}
 {"parent": "RNotes_PartII_Chapter04_Entry_4_3_1_Bailey", "child": "RNotes_PartII_Chapter04_Entry_4_3_1_Finite", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LkShuffle2.deltaHalf_drop", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsSubquotientOfEquiv", "via": ["solution", "statement"]}

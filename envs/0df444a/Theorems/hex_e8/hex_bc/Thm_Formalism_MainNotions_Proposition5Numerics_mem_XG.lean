@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_bc.Thm_Formalism_MainNotions_Proposition5Numerics_mem_XG
 -- name    : Formalism.MainNotions.Proposition5Numerics.mem_XG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:34:10.905152+00:00
 -- url     : https://prove2.me/theorems/e8bc2544-261a-5a27-a754-ead270d67e8d

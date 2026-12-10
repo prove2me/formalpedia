@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_32.Thm_Formalism_L2_Ker_Cd_U_eq
 -- name    : Formalism.L2.Ker.Cd.U_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:03:17.122577+00:00
 -- url     : https://prove2.me/theorems/58324467-1872-5cc3-b9fc-ae7632e7e883

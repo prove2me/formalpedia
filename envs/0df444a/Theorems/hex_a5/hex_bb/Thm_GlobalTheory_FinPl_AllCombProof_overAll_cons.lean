@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_bb.Thm_GlobalTheory_FinPl_AllCombProof_overAll_cons
 -- name    : GlobalTheory.FinPl.AllCombProof.overAll_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:08:38.11084+00:00
 -- url     : https://prove2.me/theorems/a5bba408-8b03-5c60-a761-ac03d4656e01

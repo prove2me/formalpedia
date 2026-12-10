@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d7.Thm_GlobalTheory_MBLow_Cl_HolB_hol_ptB
 -- name    : GlobalTheory.MBLow.Cl.HolB.hol_ptB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:12:01.842572+00:00
 -- url     : https://prove2.me/theorems/add7d2bd-7542-5cdc-814a-5ed4c8036111

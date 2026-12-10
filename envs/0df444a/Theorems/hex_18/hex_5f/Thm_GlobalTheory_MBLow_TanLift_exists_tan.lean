@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_5f.Thm_GlobalTheory_MBLow_TanLift_exists_tan
 -- name    : GlobalTheory.MBLow.TanLift.exists_tan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:52:59.189367+00:00
 -- url     : https://prove2.me/theorems/185faaad-8758-5689-b79c-94ac88fb6274

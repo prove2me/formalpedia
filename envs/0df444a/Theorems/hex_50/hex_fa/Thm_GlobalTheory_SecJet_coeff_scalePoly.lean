@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_fa.Thm_GlobalTheory_SecJet_coeff_scalePoly
 -- name    : GlobalTheory.SecJet.coeff_scalePoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:32:04.127614+00:00
 -- url     : https://prove2.me/theorems/50fadde7-e850-581a-9dd5-67918c311807

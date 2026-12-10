@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_07.Thm_GlobalTheory_UnitCharCong_res_off
 -- name    : GlobalTheory.UnitCharCong.res_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:25:47.243376+00:00
 -- url     : https://prove2.me/theorems/890731f4-7290-5a27-8b3e-8c3e02a47326

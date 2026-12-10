@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4b.Thm_GlobalTheory_ConjDeriv_fderiv_conj_conj_coordVec
 -- name    : GlobalTheory.ConjDeriv.fderiv_conj_conj_coordVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:29:54.888419+00:00
 -- url     : https://prove2.me/theorems/304b7e21-953d-58fb-89ee-4e6e683db3be

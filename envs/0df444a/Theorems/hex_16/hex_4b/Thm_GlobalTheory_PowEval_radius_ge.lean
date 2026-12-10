@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_4b.Thm_GlobalTheory_PowEval_radius_ge
 -- name    : GlobalTheory.PowEval.radius_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:38:53.146926+00:00
 -- url     : https://prove2.me/theorems/164b7ec2-db49-51d8-89ef-4ba7afd47fdd

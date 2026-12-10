@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_61.Thm_GlobalTheory_SepRows_SepProof_Bplus_smul_right
 -- name    : GlobalTheory.SepRows.SepProof.Bplus_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:46:20.267994+00:00
 -- url     : https://prove2.me/theorems/fa614359-fc18-5f05-837d-0f6ff344eef6

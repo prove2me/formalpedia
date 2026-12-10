@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_c9.Thm_Formalism_L2_Col_til_tmv_diaT
 -- name    : Formalism.L2.Col.til_tmv_diaT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:04:43.641577+00:00
 -- url     : https://prove2.me/theorems/e9c92ed6-abde-5c5c-85aa-530d8dbb6970

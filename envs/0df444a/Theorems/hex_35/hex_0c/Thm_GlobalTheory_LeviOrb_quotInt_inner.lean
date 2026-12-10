@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_0c.Thm_GlobalTheory_LeviOrb_quotInt_inner
 -- name    : GlobalTheory.LeviOrb.quotInt_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:08:55.576675+00:00
 -- url     : https://prove2.me/theorems/350cb164-236a-5ac9-82d3-6016b336bbc0

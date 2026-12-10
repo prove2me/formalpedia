@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_2c.Thm_GlobalTheory_Mem_Col2_TC_root_top
 -- name    : GlobalTheory.Mem.Col2.TC.root_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:11:27.578729+00:00
 -- url     : https://prove2.me/theorems/462c51f5-18e6-54d9-91bd-1e760967521d

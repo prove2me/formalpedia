@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_76.Thm_GlobalTheory_CoverConstMove_kappa_eq
 -- name    : GlobalTheory.CoverConstMove.kappa_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:06:41.218947+00:00
 -- url     : https://prove2.me/theorems/8f767729-056d-5d15-8141-5d7956cc7a12

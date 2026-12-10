@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_33.Thm_GlobalTheory_DRFlag_Charts_exists_fac
 -- name    : GlobalTheory.DRFlag.Charts.exists_fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:08:18.901267+00:00
 -- url     : https://prove2.me/theorems/c233925b-d6a7-5ef8-8ae0-e8c296f5f20a

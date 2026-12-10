@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_46.Thm_Formalism_L2_Col_stepNormTie
 -- name    : Formalism.L2.Col.stepNormTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:03:22.323085+00:00
 -- url     : https://prove2.me/theorems/fc463c61-3b53-5d6a-b686-0997836bbaca

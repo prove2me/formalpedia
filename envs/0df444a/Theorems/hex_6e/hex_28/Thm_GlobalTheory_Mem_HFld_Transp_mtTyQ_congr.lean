@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_28.Thm_GlobalTheory_Mem_HFld_Transp_mtTyQ_congr
 -- name    : GlobalTheory.Mem.HFld.Transp.mtTyQ_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:26:25.535684+00:00
 -- url     : https://prove2.me/theorems/6e28cf11-71d5-595b-955e-e24c70c6f4b2

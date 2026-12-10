@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d1.Thm_Formalism_L2_Ker_xiCpl2_invQ
 -- name    : Formalism.L2.Ker.xiCpl2_invQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:04:11.292748+00:00
 -- url     : https://prove2.me/theorems/84d183ec-23bb-5af7-af9d-013b894eb2ba

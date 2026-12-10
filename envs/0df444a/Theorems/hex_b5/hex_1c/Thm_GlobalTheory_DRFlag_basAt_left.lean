@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_1c.Thm_GlobalTheory_DRFlag_basAt_left
 -- name    : GlobalTheory.DRFlag.basAt_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:07:20.827789+00:00
 -- url     : https://prove2.me/theorems/b51c126f-ab26-5560-be18-70e729e1d3de

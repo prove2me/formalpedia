@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_03.Thm_GlobalTheory_IdeleAA_Binv_mul_B
 -- name    : GlobalTheory.IdeleAA.Binv_mul_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:01:50.547163+00:00
 -- url     : https://prove2.me/theorems/fa03ffcc-bd08-52ae-932b-9121759d5187

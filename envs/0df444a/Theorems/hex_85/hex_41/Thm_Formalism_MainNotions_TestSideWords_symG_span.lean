@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_41.Thm_Formalism_MainNotions_TestSideWords_symG_span
 -- name    : Formalism.MainNotions.TestSideWords.symG_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:47:01.119797+00:00
 -- url     : https://prove2.me/theorems/854151f3-36a8-58ec-ba6a-378c3705c05f

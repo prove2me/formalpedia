@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_12.Thm_GlobalTheory_FlagFibre_covol_eq_muD
 -- name    : GlobalTheory.FlagFibre.covol_eq_muD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:39:02.971883+00:00
 -- url     : https://prove2.me/theorems/ac126457-a5f2-5569-a983-32ba164bca2c

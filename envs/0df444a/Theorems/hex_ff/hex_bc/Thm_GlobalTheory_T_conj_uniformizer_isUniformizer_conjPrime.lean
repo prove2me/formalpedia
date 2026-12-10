@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_bc.Thm_GlobalTheory_T_conj_uniformizer_isUniformizer_conjPrime
 -- name    : GlobalTheory.T.conj_uniformizer_isUniformizer_conjPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:42:10.217533+00:00
 -- url     : https://prove2.me/theorems/ffbc1ae4-6e16-5fa3-aa30-77c79001f3b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_fa.Thm_GlobalTheory_LieHt_NrmSq_form_expand
 -- name    : GlobalTheory.LieHt.NrmSq.form_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:19:42.198335+00:00
 -- url     : https://prove2.me/theorems/05fa1288-674c-5789-a339-8e52bf17f6a4

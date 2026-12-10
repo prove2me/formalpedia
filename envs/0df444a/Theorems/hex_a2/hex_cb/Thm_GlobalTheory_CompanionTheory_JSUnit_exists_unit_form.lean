@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_cb.Thm_GlobalTheory_CompanionTheory_JSUnit_exists_unit_form
 -- name    : GlobalTheory.CompanionTheory.JSUnit.exists_unit_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:29:20.568574+00:00
 -- url     : https://prove2.me/theorems/a2cb5d2c-9adb-56a9-b651-873e85a4a390

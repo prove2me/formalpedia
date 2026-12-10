@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_db.Thm_GlobalTheory_CompanionTheory_MixZ_isHermRep_foldr
 -- name    : GlobalTheory.CompanionTheory.MixZ.isHermRep_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:05:42.005598+00:00
 -- url     : https://prove2.me/theorems/3ddbbdb4-cf3f-54d3-aeda-4b4d57e9f741

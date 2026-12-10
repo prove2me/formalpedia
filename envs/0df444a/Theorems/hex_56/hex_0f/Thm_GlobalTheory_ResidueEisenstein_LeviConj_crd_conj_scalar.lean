@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_0f.Thm_GlobalTheory_ResidueEisenstein_LeviConj_crd_conj_scalar
 -- name    : GlobalTheory.ResidueEisenstein.LeviConj.crd_conj_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:39:08.400582+00:00
 -- url     : https://prove2.me/theorems/560fdc70-e82a-5672-a401-08f004039f87

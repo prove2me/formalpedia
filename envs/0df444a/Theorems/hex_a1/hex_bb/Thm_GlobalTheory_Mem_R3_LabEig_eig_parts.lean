@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_bb.Thm_GlobalTheory_Mem_R3_LabEig_eig_parts
 -- name    : GlobalTheory.Mem.R3.LabEig.eig_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:52:05.842552+00:00
 -- url     : https://prove2.me/theorems/a1bb5aa9-47a0-566a-a906-09147ffdd01e

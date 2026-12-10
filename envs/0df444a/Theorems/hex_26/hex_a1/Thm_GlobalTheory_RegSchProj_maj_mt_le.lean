@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a1.Thm_GlobalTheory_RegSchProj_maj_mt_le
 -- name    : GlobalTheory.RegSchProj.maj_mt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:31:35.655469+00:00
 -- url     : https://prove2.me/theorems/26a1f741-a09b-51bb-b110-f0f58af81937

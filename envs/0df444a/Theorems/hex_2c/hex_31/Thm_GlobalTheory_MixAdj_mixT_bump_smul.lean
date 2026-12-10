@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_31.Thm_GlobalTheory_MixAdj_mixT_bump_smul
 -- name    : GlobalTheory.MixAdj.mixT_bump_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:17:12.782378+00:00
 -- url     : https://prove2.me/theorems/2c319034-4b42-5ef9-8c25-12c7dc6bee29

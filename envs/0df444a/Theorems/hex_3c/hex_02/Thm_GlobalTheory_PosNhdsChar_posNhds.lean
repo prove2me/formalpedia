@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_02.Thm_GlobalTheory_PosNhdsChar_posNhds
 -- name    : GlobalTheory.PosNhdsChar.posNhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:07:06.305406+00:00
 -- url     : https://prove2.me/theorems/3c026854-c569-533b-b954-81f71eebed90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1b.Thm_GlobalTheory_JSW_KirSemi_aut_central
 -- name    : GlobalTheory.JSW.KirSemi.aut_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:05:12.680773+00:00
 -- url     : https://prove2.me/theorems/401b9a9a-9924-5dec-a89b-be6a5066c5cb

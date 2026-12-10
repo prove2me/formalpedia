@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_68.Thm_GlobalTheory_T_thetaLift_classSum_kernel_values_chainless
 -- name    : GlobalTheory.T.thetaLift_classSum_kernel_values_chainless
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:40:47.480069+00:00
 -- url     : https://prove2.me/theorems/c968623a-a5c6-526e-b038-2b9b9ab1c724

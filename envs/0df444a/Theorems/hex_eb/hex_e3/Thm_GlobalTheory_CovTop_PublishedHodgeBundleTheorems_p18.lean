@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e3.Thm_GlobalTheory_CovTop_PublishedHodgeBundleTheorems_p18
 -- name    : GlobalTheory.CovTop.PublishedHodgeBundleTheorems.p18
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:14:08.970146+00:00
 -- url     : https://prove2.me/theorems/ebe3bfab-4ee3-5b77-9335-a969ae16ddb5

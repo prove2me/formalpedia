@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b1.Thm_GlobalTheory_MBLow_TanAdd_tanRel_scale
 -- name    : GlobalTheory.MBLow.TanAdd.tanRel_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:50:01.157094+00:00
 -- url     : https://prove2.me/theorems/66b1619c-eb72-57aa-adfe-9523a302f244

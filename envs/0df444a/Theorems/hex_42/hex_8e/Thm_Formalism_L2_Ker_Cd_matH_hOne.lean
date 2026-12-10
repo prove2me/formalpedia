@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8e.Thm_Formalism_L2_Ker_Cd_matH_hOne
 -- name    : Formalism.L2.Ker.Cd.matH_hOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:02:39.840559+00:00
 -- url     : https://prove2.me/theorems/428e4771-c283-5852-afea-47b04da30fb2

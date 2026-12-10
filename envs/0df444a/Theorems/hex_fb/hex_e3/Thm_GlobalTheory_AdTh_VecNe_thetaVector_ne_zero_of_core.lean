@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_e3.Thm_GlobalTheory_AdTh_VecNe_thetaVector_ne_zero_of_core
 -- name    : GlobalTheory.AdTh.VecNe.thetaVector_ne_zero_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:12:25.166851+00:00
 -- url     : https://prove2.me/theorems/fbe3227e-e406-5d87-91f7-fc4b60fd7e16

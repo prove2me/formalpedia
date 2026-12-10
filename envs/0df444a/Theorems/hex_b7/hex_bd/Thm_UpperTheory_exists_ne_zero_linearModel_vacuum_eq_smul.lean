@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bd.Thm_UpperTheory_exists_ne_zero_linearModel_vacuum_eq_smul
 -- name    : UpperTheory.exists_ne_zero_linearModel_vacuum_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:43:19.96667+00:00
 -- url     : https://prove2.me/theorems/b7bdceb6-f5a1-55d0-9de5-c039be85de93

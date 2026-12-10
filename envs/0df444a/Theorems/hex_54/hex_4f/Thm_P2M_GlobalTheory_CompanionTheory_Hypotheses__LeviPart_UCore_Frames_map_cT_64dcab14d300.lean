@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_4f.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_map_cT_64dcab14d300
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_map_cT_64dcab14d300
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:34:59.167382+00:00
 -- url     : https://prove2.me/theorems/544f37b4-b993-522d-9205-5251aeb9d021

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_26.Thm_GlobalTheory_FinPl_AllBij_gl_mem
 -- name    : GlobalTheory.FinPl.AllBij.gl_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:48:16.784044+00:00
 -- url     : https://prove2.me/theorems/6326bf10-7410-56f7-9082-04aec1bc6f9b

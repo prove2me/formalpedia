@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_78.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_lev_le
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.lev_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:42:25.761836+00:00
 -- url     : https://prove2.me/theorems/c378d728-7a91-597c-b0ac-f09d9c7eaeb7

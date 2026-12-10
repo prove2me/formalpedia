@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d5.Thm_RamanujanLostNotebook_PartI_entry_9_4_1
 -- name    : RamanujanLostNotebook.PartI.entry_9_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @FormallyCorrect
 -- created : 2026-10-11T08:15:41.860196+00:00
 -- url     : https://prove2.me/theorems/a0d509ab-cdb9-490e-af14-d76be1a06cf3

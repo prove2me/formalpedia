@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_dc.Thm_GlobalTheory_JetsOne_ptF_real
 -- name    : GlobalTheory.JetsOne.ptF_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:48:49.312556+00:00
 -- url     : https://prove2.me/theorems/badc4c79-87a5-5d81-97d5-bd613ce2f350

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_3c.Thm_GlobalTheory_MBLow_FieldIso_sL_ext
 -- name    : GlobalTheory.MBLow.FieldIso.sL_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:14:49.750638+00:00
 -- url     : https://prove2.me/theorems/d63cbdd0-de20-56d3-9f48-b924e02bdc7d

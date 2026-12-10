@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_52.Thm_GlobalTheory_CompanionTheory_SigL_rh_sum_left
 -- name    : GlobalTheory.CompanionTheory.SigL.rh_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:09:35.270808+00:00
 -- url     : https://prove2.me/theorems/6652f141-ddf0-57f0-9455-608ddbcb0b8a

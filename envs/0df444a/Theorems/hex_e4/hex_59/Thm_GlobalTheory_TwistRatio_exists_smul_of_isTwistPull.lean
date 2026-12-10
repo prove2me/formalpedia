@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_59.Thm_GlobalTheory_TwistRatio_exists_smul_of_isTwistPull
 -- name    : GlobalTheory.TwistRatio.exists_smul_of_isTwistPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:39:41.381396+00:00
 -- url     : https://prove2.me/theorems/e459c950-7001-5062-ac21-19402172632a

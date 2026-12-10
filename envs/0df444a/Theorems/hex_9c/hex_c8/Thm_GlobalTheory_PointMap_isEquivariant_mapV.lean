@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c8.Thm_GlobalTheory_PointMap_isEquivariant_mapV
 -- name    : GlobalTheory.PointMap.isEquivariant_mapV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:31:14.855944+00:00
 -- url     : https://prove2.me/theorems/9cc8f91b-0db4-543a-b604-5d7518cdaf33

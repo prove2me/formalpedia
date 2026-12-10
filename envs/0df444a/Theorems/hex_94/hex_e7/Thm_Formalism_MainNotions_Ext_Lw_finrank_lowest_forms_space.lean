@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e7.Thm_Formalism_MainNotions_Ext_Lw_finrank_lowest_forms_space
 -- name    : Formalism.MainNotions.Ext.Lw.finrank_lowest_forms_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:08:33.772393+00:00
 -- url     : https://prove2.me/theorems/94e75d19-0bb0-5f82-8dc3-f59fa76e8f47

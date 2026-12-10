@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c2.Thm_GlobalTheory_T_basis_level_zero_sections
 -- name    : GlobalTheory.T.basis_level_zero_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:37:50.668206+00:00
 -- url     : https://prove2.me/theorems/36c2dd9b-1259-51dc-bc5b-1b9623a6bde3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_76.Thm_GlobalTheory_MBLow_ScaleJet_nonzeroLocus_cMul
 -- name    : GlobalTheory.MBLow.ScaleJet.nonzeroLocus_cMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:28:19.498811+00:00
 -- url     : https://prove2.me/theorems/7a7641e2-e45f-5f92-886e-ef49fe57582a

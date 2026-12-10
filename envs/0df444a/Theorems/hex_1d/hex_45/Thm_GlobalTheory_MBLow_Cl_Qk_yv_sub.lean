@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_45.Thm_GlobalTheory_MBLow_Cl_Qk_yv_sub
 -- name    : GlobalTheory.MBLow.Cl.Qk.yv_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:07:26.689798+00:00
 -- url     : https://prove2.me/theorems/1d45adca-5a7d-553d-9712-051dbd2d13ab

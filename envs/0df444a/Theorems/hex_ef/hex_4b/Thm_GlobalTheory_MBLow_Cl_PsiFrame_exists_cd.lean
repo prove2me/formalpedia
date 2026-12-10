@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_4b.Thm_GlobalTheory_MBLow_Cl_PsiFrame_exists_cd
 -- name    : GlobalTheory.MBLow.Cl.PsiFrame.exists_cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:53:04.274699+00:00
 -- url     : https://prove2.me/theorems/ef4bbc21-cf46-5e13-936f-53b0cb02777c

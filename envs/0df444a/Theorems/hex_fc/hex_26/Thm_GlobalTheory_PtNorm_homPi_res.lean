@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_26.Thm_GlobalTheory_PtNorm_homPi_res
 -- name    : GlobalTheory.PtNorm.homPi_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:11:15.103301+00:00
 -- url     : https://prove2.me/theorems/fc2665d1-a1e4-573c-9bde-70f37ca4b9eb

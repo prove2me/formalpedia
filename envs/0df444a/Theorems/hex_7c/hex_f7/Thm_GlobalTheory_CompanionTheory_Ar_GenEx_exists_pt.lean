@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f7.Thm_GlobalTheory_CompanionTheory_Ar_GenEx_exists_pt
 -- name    : GlobalTheory.CompanionTheory.Ar.GenEx.exists_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:45:48.779205+00:00
 -- url     : https://prove2.me/theorems/7cf7e10b-2c86-5ee7-80ec-c56f2672fe14

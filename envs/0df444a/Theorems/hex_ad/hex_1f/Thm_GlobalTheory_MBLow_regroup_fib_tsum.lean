@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1f.Thm_GlobalTheory_MBLow_regroup_fib_tsum
 -- name    : GlobalTheory.MBLow.regroup_fib_tsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:26:57.140745+00:00
 -- url     : https://prove2.me/theorems/ad1f110b-6a12-5b6e-9b7d-c04febf8d5c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_18.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_phiS_succ
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.phiS_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:42:30.484323+00:00
 -- url     : https://prove2.me/theorems/091875c3-a926-5660-a8f9-bd76efb99eb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_12.Thm_GlobalTheory_T_kodairaSpencerUniqueValue_abelianScheme_field
 -- name    : GlobalTheory.T.kodairaSpencerUniqueValue_abelianScheme_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:49:34.968157+00:00
 -- url     : https://prove2.me/theorems/e412ac97-65d6-5dd9-9ca4-d9f5d28ecbf2

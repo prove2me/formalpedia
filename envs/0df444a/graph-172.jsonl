@@ -5136,32 +5136,32 @@
 {"parent": "PositivityTheory.ThKG.Loc.Bump.at_Yv", "child": "Development_WeilBound_ThetaLifts_FrameEstimates_GrpTop", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.Loc.Bump.at_Yv", "child": "Development_WeilBound_ThetaLifts_LocalTheory_ArchimedeanBumps_HeisenbergActionAddOfOrthogonal", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k2924", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeckeTransformOfPointLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EtaleLinearHomFramedPointEigenbasesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSimilitudeTriangularPeriodsOfHeckePointStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelActionMemCuspForms", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_PointsDetectFrobeniusSections", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LieDividedHomTangentImageBaseChangeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeckeKernelValueSumWeightTriangularFrameStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsRationalIsometryOfTraceSimilitudeSqStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFunctionOfSmoothLocalDescentReducedStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeckeIsogenyGeneratorRatioLeTraceTermsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsScalarHeckeTraceThetaGeneratorFamilyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFiniteEtaleAlgebraPullbackAffineStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsHkIsogEtaleUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FramesDifferByIsometryOfTriangularPeriodsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsThetaLineGeneratorZariskiLocallyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsTraceEqFinsumGeometricPointsEtaleStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FrameChangeCommBaseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsEquivHeckeKernelSchemePointsHeckeKernelsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIsCan", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FramedPointReducedFromTestRingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_HeckeInFamilies", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsEtaleCoverListingHeckeKernelSchemeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SectionValueAtMultipleOfBaseChangedGeneratorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemCuspSectionsOfDominatedRationalIsometriesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FramedPointBaseChangeUniqueReflIff", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsHeckeIsogenyFamilyPullbackCorrespondenceStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeckeTransformOfPointLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EtaleLinearHomFramedPointEigenbasesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSimilitudeTriangularPeriodsOfHeckePointStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelActionMemCuspForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_PointsDetectFrobeniusSections", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LieDividedHomTangentImageBaseChangeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeckeKernelValueSumWeightTriangularFrameStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsRationalIsometryOfTraceSimilitudeSqStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFunctionOfSmoothLocalDescentReducedStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeckeIsogenyGeneratorRatioLeTraceTermsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsScalarHeckeTraceThetaGeneratorFamilyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFiniteEtaleAlgebraPullbackAffineStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsHkIsogEtaleUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FramesDifferByIsometryOfTriangularPeriodsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsThetaLineGeneratorZariskiLocallyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsTraceEqFinsumGeometricPointsEtaleStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FrameChangeCommBaseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsEquivHeckeKernelSchemePointsHeckeKernelsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIsCan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FramedPointReducedFromTestRingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_HeckeInFamilies", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsEtaleCoverListingHeckeKernelSchemeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SectionValueAtMultipleOfBaseChangedGeneratorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemCuspSectionsOfDominatedRationalIsometriesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FramedPointBaseChangeUniqueReflIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.heckeTransform_of_pointLaws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsHeckeIsogenyFamilyPullbackCorrespondenceStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StabLineLevi.incM_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DiffsZeroOfLev", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StabLineLevi.incM_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLeviTorusElementCm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StabLineLevi.incM_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsLevi", "via": ["solution", "statement"]}
@@ -7025,12 +7025,12 @@
 {"parent": "GlobalTheory.Mem.R3.mjHTie_withMj", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.G3.FactorFieldP.finrank_KL", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaNormCommutation_FactorFields_PFactorField", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.G3.FactorFieldP.finrank_KL", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaNormCommutation_FactorFields_TensorCompl", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.cmArcDatumFamily_functional_bounded_linear_on_cuspForms", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_CmArcDatumFamilyFunctionalBoundedLinearOnCuspFor", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cmArcDatumFamily_functional_bounded_linear_on_cuspForms", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_CarchAt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cmArcDatumFamily_functional_bounded_linear_on_cuspForms", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cmArcDatumFamily_functional_bounded_linear_on_cuspForms", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ArchimedeanQuadraticData_QatOfBridgeAlt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cmArcDatumFamily_functional_bounded_linear_on_cuspForms", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_GamAt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cmArcDatumFamily_functional_bounded_linear_on_cuspForms", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_CmArcDatumFamilyFunctionalBoundedLinearOnCuspForStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.cmArcDatumFamily_functional_bounded_linear_on_cuspForms", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_CmArcDatumFamilyFunctionalBoundedLinearOnCuspFor", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cmArcDatumFamily_functional_bounded_linear_on_cuspForms", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_CarchAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cmArcDatumFamily_functional_bounded_linear_on_cuspForms", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cmArcDatumFamily_functional_bounded_linear_on_cuspForms", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ArchimedeanQuadraticData_QatOfBridgeAlt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cmArcDatumFamily_functional_bounded_linear_on_cuspForms", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_GamAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cmArcDatumFamily_functional_bounded_linear_on_cuspForms", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_CmArcDatumFamilyFunctionalBoundedLinearOnCuspForStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k2911", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorusPart.map_ofTorus", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorusPart.map_ofTorus", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}

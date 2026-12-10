@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_14.Thm_GlobalTheory_MBLow_TanGauge_wchart_top_le
 -- name    : GlobalTheory.MBLow.TanGauge.wchart_top_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:50:38.175256+00:00
 -- url     : https://prove2.me/theorems/7914b4eb-e667-5ae4-b569-c36540df1967

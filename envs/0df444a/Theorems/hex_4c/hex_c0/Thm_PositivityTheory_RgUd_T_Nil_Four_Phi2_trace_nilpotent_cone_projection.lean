@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c0.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_trace_nilpotent_cone_projection
 -- name    : PositivityTheory.RgUd.T.Nil.Four.Phi2.trace_nilpotent_cone_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:12:37.363429+00:00
 -- url     : https://prove2.me/theorems/4cc068a4-8553-5b88-9e1d-ff03ce9a8361

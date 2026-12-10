@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_68.Thm_GlobalTheory_AdTh_SerCore_exists_serOf_core
 -- name    : GlobalTheory.AdTh.SerCore.exists_serOf_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:18:00.336642+00:00
 -- url     : https://prove2.me/theorems/a468d1f2-7593-5a41-8bbc-2aed542c9cf4

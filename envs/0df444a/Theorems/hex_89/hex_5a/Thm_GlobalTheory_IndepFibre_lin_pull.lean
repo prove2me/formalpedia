@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_5a.Thm_GlobalTheory_IndepFibre_lin_pull
 -- name    : GlobalTheory.IndepFibre.lin_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:20:22.383601+00:00
 -- url     : https://prove2.me/theorems/895a5eaf-3216-5255-9b99-237af533f208

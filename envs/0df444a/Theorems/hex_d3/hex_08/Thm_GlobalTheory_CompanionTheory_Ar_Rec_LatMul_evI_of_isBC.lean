@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_08.Thm_GlobalTheory_CompanionTheory_Ar_Rec_LatMul_evI_of_isBC
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.LatMul.evI_of_isBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:06:54.87717+00:00
 -- url     : https://prove2.me/theorems/d308142c-2874-54d2-a2ca-5e0760549db5

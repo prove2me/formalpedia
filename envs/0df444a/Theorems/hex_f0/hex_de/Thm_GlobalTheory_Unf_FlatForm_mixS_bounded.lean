@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_de.Thm_GlobalTheory_Unf_FlatForm_mixS_bounded
 -- name    : GlobalTheory.Unf.FlatForm.mixS_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:16:06.842251+00:00
 -- url     : https://prove2.me/theorems/f0de85bf-bff5-5482-b035-f71c663f26f9

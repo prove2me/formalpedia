@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b3.Thm_GlobalTheory_FinPl_SetCut_grp_split
 -- name    : GlobalTheory.FinPl.SetCut.grp_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:50:39.465365+00:00
 -- url     : https://prove2.me/theorems/4fb3ea7c-54da-52fb-8e55-5a2108fbfcae

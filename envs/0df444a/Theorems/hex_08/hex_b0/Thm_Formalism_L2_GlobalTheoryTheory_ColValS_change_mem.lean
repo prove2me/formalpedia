@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b0.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_change_mem
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.change_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:11:02.899121+00:00
 -- url     : https://prove2.me/theorems/08b0ce57-9ab2-54ce-9b53-08467fe72137

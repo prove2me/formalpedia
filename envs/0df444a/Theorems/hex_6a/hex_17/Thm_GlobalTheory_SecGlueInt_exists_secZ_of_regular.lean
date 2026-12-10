@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_17.Thm_GlobalTheory_SecGlueInt_exists_secZ_of_regular
 -- name    : GlobalTheory.SecGlueInt.exists_secZ_of_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:15:33.246752+00:00
 -- url     : https://prove2.me/theorems/6a170849-c493-511e-b7f2-2e9a8512ff03

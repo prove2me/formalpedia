@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_0c.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_posS_mono
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.posS_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:42:26.145718+00:00
 -- url     : https://prove2.me/theorems/080cb8fe-1d34-5251-9e03-addde3e9f339

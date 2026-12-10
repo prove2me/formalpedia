@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_6c.Thm_GlobalTheory_CompanionTheory_GroupLaw_triRes_apply
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.triRes_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:07:03.44093+00:00
 -- url     : https://prove2.me/theorems/026c830b-bead-5445-a162-732c2e1d53e4

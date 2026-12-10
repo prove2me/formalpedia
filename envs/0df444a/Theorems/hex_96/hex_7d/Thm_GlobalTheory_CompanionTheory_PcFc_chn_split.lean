@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7d.Thm_GlobalTheory_CompanionTheory_PcFc_chn_split
 -- name    : GlobalTheory.CompanionTheory.PcFc.chn_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:06:22.649998+00:00
 -- url     : https://prove2.me/theorems/967d76b9-0fdd-5136-8d2a-ec8fb832b3c1

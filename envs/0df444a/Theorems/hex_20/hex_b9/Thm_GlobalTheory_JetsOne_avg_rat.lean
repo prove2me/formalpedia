@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b9.Thm_GlobalTheory_JetsOne_avg_rat
 -- name    : GlobalTheory.JetsOne.avg_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:45:36.552149+00:00
 -- url     : https://prove2.me/theorems/20b95986-24ee-56a3-92a4-5a5251a58231

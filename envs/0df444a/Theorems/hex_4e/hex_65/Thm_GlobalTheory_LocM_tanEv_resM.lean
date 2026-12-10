@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_65.Thm_GlobalTheory_LocM_tanEv_resM
 -- name    : GlobalTheory.LocM.tanEv_resM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:10:58.311199+00:00
 -- url     : https://prove2.me/theorems/4e653bef-719d-544a-8899-451602611810

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_46.Thm_GlobalTheory_MBLow_Cl_Ev_half_aF
 -- name    : GlobalTheory.MBLow.Cl.Ev.half_aF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:13:05.070291+00:00
 -- url     : https://prove2.me/theorems/944608bd-7a14-5d07-ab32-531c1fef124a

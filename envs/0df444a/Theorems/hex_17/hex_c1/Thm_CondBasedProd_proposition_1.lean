@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c1.Thm_CondBasedProd_proposition_1
 -- name    : CondBasedProd.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T05:32:00.763561+00:00
 -- url     : https://prove2.me/theorems/17c179a8-0531-4b46-a395-55e260b08f3d

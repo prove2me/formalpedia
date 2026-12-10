@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ca.Thm_Formalism_MainNotions_TestSideWords_restWordStep_of
 -- name    : Formalism.MainNotions.TestSideWords.restWordStep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:06:31.489777+00:00
 -- url     : https://prove2.me/theorems/bccaccfa-279d-597d-b1ad-22f7212ead2e

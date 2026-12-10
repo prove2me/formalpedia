@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_33.Thm_GlobalTheory_MBLow_BasisChange_cb_tan
 -- name    : GlobalTheory.MBLow.BasisChange.cb_tan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:11:09.326615+00:00
 -- url     : https://prove2.me/theorems/fa33ebea-b9b1-5475-9554-e5b08c7eebca

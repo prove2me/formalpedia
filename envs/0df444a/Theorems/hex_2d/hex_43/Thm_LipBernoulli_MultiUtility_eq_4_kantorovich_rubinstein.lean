@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_43.Thm_LipBernoulli_MultiUtility_eq_4_kantorovich_rubinstein
 -- name    : LipBernoulli.MultiUtility.eq_4_kantorovich_rubinstein
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:13:14.247339+00:00
 -- url     : https://prove2.me/theorems/2d436449-efd3-400c-8cdb-4285f18e5b91

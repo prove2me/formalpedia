@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_10.Thm_GlobalTheory_GradedPieces_fn_ext
 -- name    : GlobalTheory.GradedPieces.fn_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:45:08.283261+00:00
 -- url     : https://prove2.me/theorems/44108155-f086-5c25-b860-30b918b3ca86

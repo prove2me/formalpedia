@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_85.Thm_GlobalTheory_T_exists_splitPlaceGeometryExtension_cosetOrbitReps
 -- name    : GlobalTheory.T.exists_splitPlaceGeometryExtension_cosetOrbitReps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:25:46.283075+00:00
 -- url     : https://prove2.me/theorems/13854eaa-560e-5255-9a17-6870394e002e

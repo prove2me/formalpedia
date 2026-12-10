@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e1.Thm_GlobalTheory_T_exponential_surjective_semiabelian
 -- name    : GlobalTheory.T.exponential_surjective_semiabelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:46:17.220608+00:00
 -- url     : https://prove2.me/theorems/9ee12bf1-a9ab-5c2c-9bd5-8ff7bb814a56

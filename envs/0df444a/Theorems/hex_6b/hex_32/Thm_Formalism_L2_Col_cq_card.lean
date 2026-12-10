@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_32.Thm_Formalism_L2_Col_cq_card
 -- name    : Formalism.L2.Col.cq_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:05:42.109129+00:00
 -- url     : https://prove2.me/theorems/6b32fdd9-5976-5721-a3bc-e30b38696683

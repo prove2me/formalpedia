@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c2.Thm_GlobalTheory_ClsCoreFromMix_heisO_smul_loc
 -- name    : GlobalTheory.ClsCoreFromMix.heisO_smul_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:42:39.655491+00:00
 -- url     : https://prove2.me/theorems/f8c25f2c-fb08-51a2-bdee-36eb1f9c275b

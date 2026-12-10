@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_7a.Thm_GlobalTheory_AscFinSupp_upper_of_UX
 -- name    : GlobalTheory.AscFinSupp.upper_of_UX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:00:32.368379+00:00
 -- url     : https://prove2.me/theorems/407abdec-ee0b-5ad6-9e43-28f77fb2b86b

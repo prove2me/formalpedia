@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_af.Thm_GlobalTheory_MBLow_GtVec_exists_over
 -- name    : GlobalTheory.MBLow.GtVec.exists_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:19:07.163218+00:00
 -- url     : https://prove2.me/theorems/98af4cb3-99d9-59f6-a37b-e8f77eeb39f8

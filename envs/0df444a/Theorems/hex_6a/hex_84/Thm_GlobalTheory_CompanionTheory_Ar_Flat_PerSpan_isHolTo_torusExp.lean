@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_84.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_isHolTo_torusExp
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.isHolTo_torusExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:49:52.45576+00:00
 -- url     : https://prove2.me/theorems/6a847aaf-b0ea-5e0b-8918-cb927640973e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_6c.Thm_GlobalTheory_ShFam_Descent_Val_rep
 -- name    : GlobalTheory.ShFam.Descent.Val.rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:53:12.608153+00:00
 -- url     : https://prove2.me/theorems/556c83ce-6986-5b02-a8e5-1434110c5908

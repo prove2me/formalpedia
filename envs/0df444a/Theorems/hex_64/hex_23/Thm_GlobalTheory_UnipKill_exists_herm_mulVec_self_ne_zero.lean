@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_23.Thm_GlobalTheory_UnipKill_exists_herm_mulVec_self_ne_zero
 -- name    : GlobalTheory.UnipKill.exists_herm_mulVec_self_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:43:13.687883+00:00
 -- url     : https://prove2.me/theorems/6423459e-2057-5acd-a96b-e6625592b28f

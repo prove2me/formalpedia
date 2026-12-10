@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_62.Thm_GlobalTheory_T_adjointLift_range_le_goodBlock_eigenspaces
 -- name    : GlobalTheory.T.adjointLift_range_le_goodBlock_eigenspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:30:07.663614+00:00
 -- url     : https://prove2.me/theorems/0d628bde-8b02-5c45-80ab-9c4e31ac1d46

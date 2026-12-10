@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a6.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_cut_of_blk_c1bb66c90d4f
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_cut_of_blk_c1bb66c90d4f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:39:40.808498+00:00
 -- url     : https://prove2.me/theorems/a2a6e9f3-e6d9-5e1f-a299-55b8c679806f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_17.Thm_GlobalTheory_ProjDrop_exists_two_embeddings
 -- name    : GlobalTheory.ProjDrop.exists_two_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:20:30.476781+00:00
 -- url     : https://prove2.me/theorems/3d175b80-5fb0-51b9-95d6-051ac19d3c86

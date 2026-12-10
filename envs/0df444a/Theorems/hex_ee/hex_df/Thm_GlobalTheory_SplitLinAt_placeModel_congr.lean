@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_df.Thm_GlobalTheory_SplitLinAt_placeModel_congr
 -- name    : GlobalTheory.SplitLinAt.placeModel_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:49:55.5747+00:00
 -- url     : https://prove2.me/theorems/eedf64ac-865b-5fa6-9ce5-97c0fec7904b

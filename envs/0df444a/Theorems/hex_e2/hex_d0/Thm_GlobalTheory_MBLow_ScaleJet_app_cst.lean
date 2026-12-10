@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d0.Thm_GlobalTheory_MBLow_ScaleJet_app_cst
 -- name    : GlobalTheory.MBLow.ScaleJet.app_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:29:06.626831+00:00
 -- url     : https://prove2.me/theorems/e2d04b2b-988c-5684-9551-eebf6ab64a9a

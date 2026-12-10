@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a2.Thm_GlobalTheory_T_isFrame_baseChange_ringHom
 -- name    : GlobalTheory.T.isFrame_baseChange_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:54:52.791929+00:00
 -- url     : https://prove2.me/theorems/c2a273fa-e97b-533d-b41b-4ca73cacc37e

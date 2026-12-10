@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_0b.Thm_GlobalTheory_CovTop_PublishedHodgeBundleTheorems_q12
 -- name    : GlobalTheory.CovTop.PublishedHodgeBundleTheorems.q12
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:39:41.726549+00:00
 -- url     : https://prove2.me/theorems/a40b86cc-12f0-5be8-a3c8-eb50ad8ba399

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_33.Thm_Formalism_L2_Col_tam_locP_L_off
 -- name    : Formalism.L2.Col.tam_locP_L_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:41:08.767763+00:00
 -- url     : https://prove2.me/theorems/3e33d9c3-24a6-51ac-996f-1e98a4705df5

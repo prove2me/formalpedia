@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b8.Thm_GlobalTheory_FlagRealUnip_map_mulVec_single
 -- name    : GlobalTheory.FlagRealUnip.map_mulVec_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:11:32.910312+00:00
 -- url     : https://prove2.me/theorems/cdb83e37-073a-5ecc-94c2-d726bd5432c4

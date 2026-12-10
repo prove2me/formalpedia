@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f4.Thm_Formalism_L2_Col_clW_topLaw
 -- name    : Formalism.L2.Col.clW_topLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:59:26.641467+00:00
 -- url     : https://prove2.me/theorems/15f467aa-adc0-5440-bca5-e5defc6a6c25

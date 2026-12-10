@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a7.Thm_GlobalTheory_KSSym_snd_polForm
 -- name    : GlobalTheory.KSSym.snd_polForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:52:25.26073+00:00
 -- url     : https://prove2.me/theorems/d7a70faf-61b6-55a7-826d-82cf8265c5ed

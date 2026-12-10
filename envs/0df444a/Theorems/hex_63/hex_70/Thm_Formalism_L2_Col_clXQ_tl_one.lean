@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_70.Thm_Formalism_L2_Col_clXQ_tl_one
 -- name    : Formalism.L2.Col.clXQ_tl_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:42:11.486177+00:00
 -- url     : https://prove2.me/theorems/6370faa5-c34b-54df-82d4-65935ae119ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_2f.Thm_GlobalTheory_FinPl_BoxDatum_exists_near
 -- name    : GlobalTheory.FinPl.BoxDatum.exists_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:09:24.839046+00:00
 -- url     : https://prove2.me/theorems/ce2f1c01-f20c-5452-88ac-8821ab7003d7

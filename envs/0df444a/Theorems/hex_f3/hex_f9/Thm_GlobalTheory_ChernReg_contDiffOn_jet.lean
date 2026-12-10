@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f9.Thm_GlobalTheory_ChernReg_contDiffOn_jet
 -- name    : GlobalTheory.ChernReg.contDiffOn_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:07:57.001734+00:00
 -- url     : https://prove2.me/theorems/f3f9dab1-f41b-5447-8a00-471b826bd2e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_65.Thm_GlobalTheory_MBLow_JetBC_weilIs_move
 -- name    : GlobalTheory.MBLow.JetBC.weilIs_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:15:57.290827+00:00
 -- url     : https://prove2.me/theorems/a16532ad-de5a-5d17-87f1-96ac614fc3c3

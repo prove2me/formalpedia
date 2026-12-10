@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_3e.Thm_GlobalTheory_T_thetaLift_generation_finitePlaces
 -- name    : GlobalTheory.T.thetaLift_generation_finitePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:30:07.092685+00:00
 -- url     : https://prove2.me/theorems/163e1ae7-f601-5927-a98e-344874b6ba7c

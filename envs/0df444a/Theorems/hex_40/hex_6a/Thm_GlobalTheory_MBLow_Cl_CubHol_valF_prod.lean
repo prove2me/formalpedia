@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_6a.Thm_GlobalTheory_MBLow_Cl_CubHol_valF_prod
 -- name    : GlobalTheory.MBLow.Cl.CubHol.valF_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:09:13.776353+00:00
 -- url     : https://prove2.me/theorems/406a23bf-d97a-57c6-9f87-e9aeb6fda3a7

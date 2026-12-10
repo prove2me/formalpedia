@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_be.Thm_GlobalTheory_MBLow_Cl_Qk_yv_of_tP
 -- name    : GlobalTheory.MBLow.Cl.Qk.yv_of_tP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:01:30.745303+00:00
 -- url     : https://prove2.me/theorems/4cbe0ed7-7c0a-5aac-94c9-03d987255c4d

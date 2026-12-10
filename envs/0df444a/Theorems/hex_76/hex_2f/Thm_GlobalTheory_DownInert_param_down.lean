@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_2f.Thm_GlobalTheory_DownInert_param_down
 -- name    : GlobalTheory.DownInert.param_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:06:28.483576+00:00
 -- url     : https://prove2.me/theorems/762f92b3-55f4-5bd0-959b-ba5f09a19762

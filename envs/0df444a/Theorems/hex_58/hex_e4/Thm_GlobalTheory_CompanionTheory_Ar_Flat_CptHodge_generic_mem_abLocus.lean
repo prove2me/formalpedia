@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e4.Thm_GlobalTheory_CompanionTheory_Ar_Flat_CptHodge_generic_mem_abLocus
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.CptHodge.generic_mem_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:19:23.507754+00:00
 -- url     : https://prove2.me/theorems/58e41bf6-126a-5b36-a42e-82032b72e957

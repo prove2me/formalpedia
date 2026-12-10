@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_3d.Thm_GlobalTheory_T_christoffel_transfer_biholomorphic
 -- name    : GlobalTheory.T.christoffel_transfer_biholomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:38:31.414463+00:00
 -- url     : https://prove2.me/theorems/183d5a67-27a6-58df-bd55-db49c1deeab5

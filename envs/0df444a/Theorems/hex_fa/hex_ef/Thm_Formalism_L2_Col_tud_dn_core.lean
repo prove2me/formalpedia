@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ef.Thm_Formalism_L2_Col_tud_dn_core
 -- name    : Formalism.L2.Col.tud_dn_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:07:41.859725+00:00
 -- url     : https://prove2.me/theorems/faef30ae-e28f-508f-8dda-367a38eb4156

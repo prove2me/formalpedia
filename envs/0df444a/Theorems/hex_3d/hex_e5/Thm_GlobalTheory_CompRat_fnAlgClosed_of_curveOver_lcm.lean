@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e5.Thm_GlobalTheory_CompRat_fnAlgClosed_of_curveOver_lcm
 -- name    : GlobalTheory.CompRat.fnAlgClosed_of_curveOver_lcm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:01:04.002922+00:00
 -- url     : https://prove2.me/theorems/3de5e3d4-0024-5024-ba12-f974f978e6d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_07.Thm_GlobalTheory_JetsOne_finG_finOf
 -- name    : GlobalTheory.JetsOne.finG_finOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:43:18.534379+00:00
 -- url     : https://prove2.me/theorems/d807b26a-f368-585e-834a-9b51cd13c954

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_17.Thm_GlobalTheory_CountConst_countConst_eq_unscaledConst
 -- name    : GlobalTheory.CountConst.countConst_eq_unscaledConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:07:10.600893+00:00
 -- url     : https://prove2.me/theorems/6d17e682-f55e-564e-87d5-ddc294c01068

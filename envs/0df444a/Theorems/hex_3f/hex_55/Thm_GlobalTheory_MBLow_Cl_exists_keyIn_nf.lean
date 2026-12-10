@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_55.Thm_GlobalTheory_MBLow_Cl_exists_keyIn_nf
 -- name    : GlobalTheory.MBLow.Cl.exists_keyIn_nf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:11:37.389302+00:00
 -- url     : https://prove2.me/theorems/3f55ce4f-0d9b-574c-a08c-1b9260cb426a

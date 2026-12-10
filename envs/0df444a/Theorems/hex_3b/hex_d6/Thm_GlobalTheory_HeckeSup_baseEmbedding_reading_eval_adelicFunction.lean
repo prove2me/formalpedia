@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_d6.Thm_GlobalTheory_HeckeSup_baseEmbedding_reading_eval_adelicFunction
 -- name    : GlobalTheory.HeckeSup.baseEmbedding_reading_eval_adelicFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:48:37.142476+00:00
 -- url     : https://prove2.me/theorems/3bd6abfc-2986-5904-93d0-29d6c592eab4

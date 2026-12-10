@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6b.Thm_GlobalTheory_StripBorel_eFin_mul_self
 -- name    : GlobalTheory.StripBorel.eFin_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:18:21.079287+00:00
 -- url     : https://prove2.me/theorems/f06b50e4-edcd-5309-a9c7-2f00a6019688

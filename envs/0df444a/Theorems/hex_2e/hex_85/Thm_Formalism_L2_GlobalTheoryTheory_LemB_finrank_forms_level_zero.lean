@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_85.Thm_Formalism_L2_GlobalTheoryTheory_LemB_finrank_forms_level_zero
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.finrank_forms_level_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:45:31.826077+00:00
 -- url     : https://prove2.me/theorems/2e853b11-1dad-52c8-ab0a-d70749ee081a

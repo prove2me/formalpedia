@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_08.Thm_GlobalTheory_T_cmEllipticCurve_isPureHodgeEndomorphismBaseChange
 -- name    : GlobalTheory.T.cmEllipticCurve_isPureHodgeEndomorphismBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:41:51.669427+00:00
 -- url     : https://prove2.me/theorems/8008c955-7e8a-5326-ad57-ebeafe8f9ae2

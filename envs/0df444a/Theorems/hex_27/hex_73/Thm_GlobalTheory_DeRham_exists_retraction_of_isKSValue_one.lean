@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_73.Thm_GlobalTheory_DeRham_exists_retraction_of_isKSValue_one
 -- name    : GlobalTheory.DeRham.exists_retraction_of_isKSValue_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:48:30.514014+00:00
 -- url     : https://prove2.me/theorems/2773e474-5741-509b-8586-8387700bd734

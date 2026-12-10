@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5e.Thm_GlobalTheory_T_meanCountConstant_eq_unscaledMainConstant
 -- name    : GlobalTheory.T.meanCountConstant_eq_unscaledMainConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:10:32.397083+00:00
 -- url     : https://prove2.me/theorems/e55efde5-9129-5725-9ce6-e44f3e016e29

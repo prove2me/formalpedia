@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_17.Thm_GlobalTheory_LocM_Unim_nondegenerate
 -- name    : GlobalTheory.LocM.Unim.nondegenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:07:11.672585+00:00
 -- url     : https://prove2.me/theorems/b5179fcc-4e35-5fbc-ae7f-22eb3bef64af

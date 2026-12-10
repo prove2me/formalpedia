@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_9c.Thm_P2M_GlobalTheory_FinPl_DatumBack_isSBHalf_add__d45a762be697
 -- name    : P2M_GlobalTheory_FinPl_DatumBack_isSBHalf_add__d45a762be697
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:26:01.878629+00:00
 -- url     : https://prove2.me/theorems/599c7964-0f84-58a8-afbe-66a0cb1335f2

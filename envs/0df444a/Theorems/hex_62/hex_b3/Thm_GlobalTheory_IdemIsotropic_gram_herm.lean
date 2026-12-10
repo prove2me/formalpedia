@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b3.Thm_GlobalTheory_IdemIsotropic_gram_herm
 -- name    : GlobalTheory.IdemIsotropic.gram_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:04:34.958304+00:00
 -- url     : https://prove2.me/theorems/62b37f5a-a3fe-537f-a5b1-5d46248d37e9

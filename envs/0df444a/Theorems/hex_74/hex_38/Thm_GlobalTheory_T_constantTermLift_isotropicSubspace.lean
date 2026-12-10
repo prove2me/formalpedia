@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_38.Thm_GlobalTheory_T_constantTermLift_isotropicSubspace
 -- name    : GlobalTheory.T.constantTermLift_isotropicSubspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T16:31:28.36118+00:00
 -- url     : https://prove2.me/theorems/74380108-a6a7-54de-b73c-8f7fc1adbe9f

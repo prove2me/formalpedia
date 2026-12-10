@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2a.Thm_GlobalTheory_ShFam_Descent_exists_chart
 -- name    : GlobalTheory.ShFam.Descent.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:50:24.494287+00:00
 -- url     : https://prove2.me/theorems/6d2a730b-accf-5b0d-94e5-df6dd60fe0e5

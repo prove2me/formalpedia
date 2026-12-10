@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b5.Thm_GlobalTheory_MBLow_Cl_Exp_leftComponent_add
 -- name    : GlobalTheory.MBLow.Cl.Exp.leftComponent_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:10:46.486403+00:00
 -- url     : https://prove2.me/theorems/c0b53f41-d30f-5725-a6ea-662fc41abe47

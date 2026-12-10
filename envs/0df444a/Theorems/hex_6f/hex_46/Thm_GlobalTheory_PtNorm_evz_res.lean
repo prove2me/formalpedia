@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_46.Thm_GlobalTheory_PtNorm_evz_res
 -- name    : GlobalTheory.PtNorm.evz_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:09:44.417047+00:00
 -- url     : https://prove2.me/theorems/6f46bbd0-7b95-5a4a-b001-f69b124b939d

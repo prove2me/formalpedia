@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_64.Thm_GlobalTheory_DRFlag_sameFlag_up_iff
 -- name    : GlobalTheory.DRFlag.sameFlag_up_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:06:48.953438+00:00
 -- url     : https://prove2.me/theorems/6764b0c3-7fa0-5869-a1a7-216d66ef915e

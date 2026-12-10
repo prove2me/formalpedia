@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_99.Thm_GlobalTheory_T_exists_continuous_core_unitaryGroup_embedding
 -- name    : GlobalTheory.T.exists_continuous_core_unitaryGroup_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:12:27.674705+00:00
 -- url     : https://prove2.me/theorems/c499b6c3-4f88-5d72-af5b-e6482ec3c523

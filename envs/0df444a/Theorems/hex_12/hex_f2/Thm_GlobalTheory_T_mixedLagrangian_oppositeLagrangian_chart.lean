@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f2.Thm_GlobalTheory_T_mixedLagrangian_oppositeLagrangian_chart
 -- name    : GlobalTheory.T.mixedLagrangian_oppositeLagrangian_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:31:50.357438+00:00
 -- url     : https://prove2.me/theorems/12f2892b-ce18-5e07-9b09-56b9f32c1fd2

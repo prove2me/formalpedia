@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e4.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_coT_apply
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.coT_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:06:39.722803+00:00
 -- url     : https://prove2.me/theorems/c5e48c7d-07ab-59e0-9edb-dffe14710d0e

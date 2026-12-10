@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_da.Thm_GlobalTheory_Mem_Col2_TC_chr_top
 -- name    : GlobalTheory.Mem.Col2.TC.chr_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:06:18.396036+00:00
 -- url     : https://prove2.me/theorems/5ddaed9c-2b98-5947-9831-b02be0c29b46

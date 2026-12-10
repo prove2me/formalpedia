@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b7.Thm_GlobalTheory_CompanionTheory_ZcShift_zc_shift
 -- name    : GlobalTheory.CompanionTheory.ZcShift.zc_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:34:40.354676+00:00
 -- url     : https://prove2.me/theorems/28b70d40-c455-5a18-a80f-aeaa2a9657bc

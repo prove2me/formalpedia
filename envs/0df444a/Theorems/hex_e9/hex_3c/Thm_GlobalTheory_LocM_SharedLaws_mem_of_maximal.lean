@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_3c.Thm_GlobalTheory_LocM_SharedLaws_mem_of_maximal
 -- name    : GlobalTheory.LocM.SharedLaws.mem_of_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:48:24.606917+00:00
 -- url     : https://prove2.me/theorems/e93c8d9e-fdff-5478-a84c-2d2a1e049f02

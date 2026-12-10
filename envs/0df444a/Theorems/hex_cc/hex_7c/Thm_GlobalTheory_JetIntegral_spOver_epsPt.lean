@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_7c.Thm_GlobalTheory_JetIntegral_spOver_epsPt
 -- name    : GlobalTheory.JetIntegral.spOver_epsPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:51:38.000304+00:00
 -- url     : https://prove2.me/theorems/cc7c43c8-762c-53bd-adf9-c56add8c426a

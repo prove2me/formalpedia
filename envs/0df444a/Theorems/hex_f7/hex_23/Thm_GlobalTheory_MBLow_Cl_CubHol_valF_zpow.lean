@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_23.Thm_GlobalTheory_MBLow_Cl_CubHol_valF_zpow
 -- name    : GlobalTheory.MBLow.Cl.CubHol.valF_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:08:51.629516+00:00
 -- url     : https://prove2.me/theorems/f723fdc9-714f-5259-bd00-ef766a6a69d1

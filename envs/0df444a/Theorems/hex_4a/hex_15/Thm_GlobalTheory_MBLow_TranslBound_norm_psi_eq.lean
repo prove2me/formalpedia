@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_15.Thm_GlobalTheory_MBLow_TranslBound_norm_psi_eq
 -- name    : GlobalTheory.MBLow.TranslBound.norm_psi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:21:50.986481+00:00
 -- url     : https://prove2.me/theorems/4a15a683-bf58-5728-9dc1-735b088b7d02

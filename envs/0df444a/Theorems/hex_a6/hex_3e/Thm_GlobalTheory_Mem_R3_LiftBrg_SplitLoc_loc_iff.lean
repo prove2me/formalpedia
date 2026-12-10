@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_3e.Thm_GlobalTheory_Mem_R3_LiftBrg_SplitLoc_loc_iff
 -- name    : GlobalTheory.Mem.R3.LiftBrg.SplitLoc.loc_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:52:32.838857+00:00
 -- url     : https://prove2.me/theorems/a63e1623-84d4-52d7-a1e7-88e1756bdb8a

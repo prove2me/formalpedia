@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_7a.Thm_GlobalTheory_Mem_Col2_TwTop_topChi_facts
 -- name    : GlobalTheory.Mem.Col2.TwTop.topChi_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:42:39.672662+00:00
 -- url     : https://prove2.me/theorems/b67ae48d-f81a-533b-9241-71da62889dd3

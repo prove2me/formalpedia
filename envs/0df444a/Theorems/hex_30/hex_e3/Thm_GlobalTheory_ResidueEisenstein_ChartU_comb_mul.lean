@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e3.Thm_GlobalTheory_ResidueEisenstein_ChartU_comb_mul
 -- name    : GlobalTheory.ResidueEisenstein.ChartU.comb_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:09:12.82451+00:00
 -- url     : https://prove2.me/theorems/30e30525-30fa-5cc7-bf22-98e2cf4f1521

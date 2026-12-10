@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_7f.Thm_GlobalTheory_Mem_Col2_HAt_Dil_mulsF_dia_mul
 -- name    : GlobalTheory.Mem.Col2.HAt.Dil.mulsF_dia_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:08:17.537242+00:00
 -- url     : https://prove2.me/theorems/297f5116-477e-5fd1-affa-311a1b48ee6a

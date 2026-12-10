@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8e.Thm_GlobalTheory_KernelIntegral_measurable_wt
 -- name    : GlobalTheory.KernelIntegral.measurable_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:15:59.828661+00:00
 -- url     : https://prove2.me/theorems/448e32e7-edf4-5c5d-9e4c-719eb0d68857

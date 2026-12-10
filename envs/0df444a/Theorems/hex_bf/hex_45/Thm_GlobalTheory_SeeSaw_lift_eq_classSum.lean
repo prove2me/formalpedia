@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_45.Thm_GlobalTheory_SeeSaw_lift_eq_classSum
 -- name    : GlobalTheory.SeeSaw.lift_eq_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:08:36.2428+00:00
 -- url     : https://prove2.me/theorems/bf451e1d-f655-51a9-bed5-2e3ed112ddf3

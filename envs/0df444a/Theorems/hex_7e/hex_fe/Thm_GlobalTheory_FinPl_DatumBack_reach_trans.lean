@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_fe.Thm_GlobalTheory_FinPl_DatumBack_reach_trans
 -- name    : GlobalTheory.FinPl.DatumBack.reach_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:06:15.636605+00:00
 -- url     : https://prove2.me/theorems/7efe17c6-6b9e-5089-ae1d-92d7aa651ae7

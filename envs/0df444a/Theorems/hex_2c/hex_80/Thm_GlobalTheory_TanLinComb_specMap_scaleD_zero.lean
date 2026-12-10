@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_80.Thm_GlobalTheory_TanLinComb_specMap_scaleD_zero
 -- name    : GlobalTheory.TanLinComb.specMap_scaleD_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:34:26.139672+00:00
 -- url     : https://prove2.me/theorems/2c80f2b8-8b7e-55e9-b1b0-02c5c7150f10

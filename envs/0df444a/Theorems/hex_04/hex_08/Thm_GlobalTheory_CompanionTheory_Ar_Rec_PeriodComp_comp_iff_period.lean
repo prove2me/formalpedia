@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_08.Thm_GlobalTheory_CompanionTheory_Ar_Rec_PeriodComp_comp_iff_period
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.PeriodComp.comp_iff_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:40:43.75021+00:00
 -- url     : https://prove2.me/theorems/04089e64-3fe0-53d8-930a-7a530c57104c

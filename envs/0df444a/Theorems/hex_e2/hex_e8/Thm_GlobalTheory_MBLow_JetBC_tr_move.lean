@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e8.Thm_GlobalTheory_MBLow_JetBC_tr_move
 -- name    : GlobalTheory.MBLow.JetBC.tr_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:21:23.490146+00:00
 -- url     : https://prove2.me/theorems/e2e81982-c4c0-5410-bab0-816fa88658a1

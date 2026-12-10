@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_16.Thm_GlobalTheory_HCF_Tail_span_right
 -- name    : GlobalTheory.HCF.Tail.span_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:00:44.409179+00:00
 -- url     : https://prove2.me/theorems/d716a28c-9675-58da-890a-c5bdb173ae60

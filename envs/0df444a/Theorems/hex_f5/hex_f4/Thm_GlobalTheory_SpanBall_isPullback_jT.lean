@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_f4.Thm_GlobalTheory_SpanBall_isPullback_jT
 -- name    : GlobalTheory.SpanBall.isPullback_jT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:32:04.820768+00:00
 -- url     : https://prove2.me/theorems/f5f431e2-d2f7-509f-9672-3130b0145ccf

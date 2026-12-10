@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_43.Thm_GlobalTheory_Unf_TermLaw_mixS_levi_uni
 -- name    : GlobalTheory.Unf.TermLaw.mixS_levi_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:58:49.18654+00:00
 -- url     : https://prove2.me/theorems/9b43a084-f6d9-5f88-a4ac-71594432b996

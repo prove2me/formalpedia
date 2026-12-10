@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_93.Thm_OrientedProductFreeDichotomy_swapFin_self
 -- name    : OrientedProductFreeDichotomy.swapFin_self
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:45:15.00427+00:00
 -- url     : https://prove2.me/theorems/5f93c6e6-5abf-5b76-a794-28bbb57e3da5

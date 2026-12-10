@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_cf.Thm_GlobalTheory_Mem_Col2_TopCh_topU_dense
 -- name    : GlobalTheory.Mem.Col2.TopCh.topU_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:15:02.901327+00:00
 -- url     : https://prove2.me/theorems/fbcf4e7f-f51a-5074-92d8-91ac483b76e6

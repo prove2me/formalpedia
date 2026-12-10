@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_9b.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_actAll_mem_TSpan
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.actAll_mem_TSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:06:29.26171+00:00
 -- url     : https://prove2.me/theorems/879b36ad-f571-5249-9b79-b79fdb39771d

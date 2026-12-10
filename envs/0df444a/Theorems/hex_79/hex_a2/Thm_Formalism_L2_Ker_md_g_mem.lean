@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a2.Thm_Formalism_L2_Ker_md_g_mem
 -- name    : Formalism.L2.Ker.md_g_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:49:49.311121+00:00
 -- url     : https://prove2.me/theorems/79a22a95-caf3-51a6-9559-e7aa046b036c

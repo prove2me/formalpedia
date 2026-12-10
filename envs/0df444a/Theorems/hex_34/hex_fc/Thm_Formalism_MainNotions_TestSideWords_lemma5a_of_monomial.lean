@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_fc.Thm_Formalism_MainNotions_TestSideWords_lemma5a_of_monomial
 -- name    : Formalism.MainNotions.TestSideWords.lemma5a_of_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:07:28.520194+00:00
 -- url     : https://prove2.me/theorems/34fc5638-05f4-5568-893e-c5114d69143e

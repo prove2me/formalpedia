@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e9.Thm_GlobalTheory_MBLow_dualMap_mk_struct
 -- name    : GlobalTheory.MBLow.dualMap_mk_struct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:21:16.214834+00:00
 -- url     : https://prove2.me/theorems/c1e9c9f2-6fe3-5212-9572-13442b9dec49

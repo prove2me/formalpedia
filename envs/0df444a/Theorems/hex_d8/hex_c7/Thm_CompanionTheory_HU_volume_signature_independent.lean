@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c7.Thm_CompanionTheory_HU_volume_signature_independent
 -- name    : CompanionTheory.HU.volume_signature_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:35:50.601674+00:00
 -- url     : https://prove2.me/theorems/d8c7c43b-46f0-5803-8e7a-e9f8039c92fb

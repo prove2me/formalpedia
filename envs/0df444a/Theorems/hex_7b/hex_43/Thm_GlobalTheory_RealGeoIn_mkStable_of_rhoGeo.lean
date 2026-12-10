@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_43.Thm_GlobalTheory_RealGeoIn_mkStable_of_rhoGeo
 -- name    : GlobalTheory.RealGeoIn.mkStable_of_rhoGeo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:10:46.778288+00:00
 -- url     : https://prove2.me/theorems/7b4329a4-6baf-5fe6-9235-47b2c1ab23f6

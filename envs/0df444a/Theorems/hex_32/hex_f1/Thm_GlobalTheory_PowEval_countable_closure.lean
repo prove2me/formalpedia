@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f1.Thm_GlobalTheory_PowEval_countable_closure
 -- name    : GlobalTheory.PowEval.countable_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:34:08.43578+00:00
 -- url     : https://prove2.me/theorems/32f1c872-a210-5e5f-9c3a-459a3b346b17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_68.Thm_GlobalTheory_KeyLieChg_lieComb_of_over
 -- name    : GlobalTheory.KeyLieChg.lieComb_of_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:17:28.740965+00:00
 -- url     : https://prove2.me/theorems/36689853-97eb-5a78-bd62-1df8540f953b

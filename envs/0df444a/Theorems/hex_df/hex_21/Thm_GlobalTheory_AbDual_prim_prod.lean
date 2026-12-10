@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_21.Thm_GlobalTheory_AbDual_prim_prod
 -- name    : GlobalTheory.AbDual.prim_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:10:12.882142+00:00
 -- url     : https://prove2.me/theorems/df213ed2-1d19-5621-a0a9-8f884a9058e8

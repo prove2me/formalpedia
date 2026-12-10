@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_89.Thm_Formalism_L2_SG_Pf_ZsVolAsm_orbitAction_holds
 -- name    : Formalism.L2.SG.Pf.ZsVolAsm.orbitAction_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:42:47.987117+00:00
 -- url     : https://prove2.me/theorems/5d89d039-45f7-5db3-86f1-bc0ef0005765

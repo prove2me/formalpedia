@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_53.Thm_GlobalTheory_MBLow_TranslBound_norm_mul_dual
 -- name    : GlobalTheory.MBLow.TranslBound.norm_mul_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:15:57.275569+00:00
 -- url     : https://prove2.me/theorems/fb535d5d-266b-58f5-984d-1ae148447ec6

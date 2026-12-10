@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_31.Thm_GlobalTheory_FinPl_VLast_Transport_weilRep_rankZeroWittEmbedding_valueAtZero
 -- name    : GlobalTheory.FinPl.VLast.Transport.weilRep_rankZeroWittEmbedding_valueAtZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:45:34.837746+00:00
 -- url     : https://prove2.me/theorems/1d31e97f-f90e-54c7-9ada-7c40234d651b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_5a.Thm_GlobalTheory_MBLow_Cl_Exp_exp_int_dot
 -- name    : GlobalTheory.MBLow.Cl.Exp.exp_int_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:50:04.473584+00:00
 -- url     : https://prove2.me/theorems/185ad166-9338-58c3-a3e5-fa5e875af148

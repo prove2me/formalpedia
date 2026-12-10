@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c5.Thm_GlobalTheory_EquivariantLiftInvariance_cover_product_indep_of_lift
 -- name    : GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:09:49.992295+00:00
 -- url     : https://prove2.me/theorems/0cc546dc-ba39-5404-bd48-84fbe14346bf

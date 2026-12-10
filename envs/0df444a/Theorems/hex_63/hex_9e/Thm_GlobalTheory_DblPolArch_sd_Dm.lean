@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9e.Thm_GlobalTheory_DblPolArch_sd_Dm
 -- name    : GlobalTheory.DblPolArch.sd_Dm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:44:44.37649+00:00
 -- url     : https://prove2.me/theorems/639ec547-271e-559d-b162-a00dc47cb55c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_5d.Thm_GlobalTheory_LieBasis_finrank_quot_fil
 -- name    : GlobalTheory.LieBasis.finrank_quot_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:15:44.922677+00:00
 -- url     : https://prove2.me/theorems/315d0f71-0e1d-5780-a488-2f529a5a9da0

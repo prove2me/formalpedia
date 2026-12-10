@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_2b.Thm_Formalism_L2_Col_iXc_eq
 -- name    : Formalism.L2.Col.iXc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:41:27.471096+00:00
 -- url     : https://prove2.me/theorems/dd2b9128-4078-5e54-8ec4-38e96eb75307

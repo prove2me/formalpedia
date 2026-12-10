@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d7.Thm_GlobalTheory_MBLow_Cl_PsiFrame_exists_quad
 -- name    : GlobalTheory.MBLow.Cl.PsiFrame.exists_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:20:04.837457+00:00
 -- url     : https://prove2.me/theorems/66d7d52e-ebdd-5f37-a99e-400ace3410a1

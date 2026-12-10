@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f4.Thm_GlobalTheory_MBLow_JetBCGen_valR_rigRel
 -- name    : GlobalTheory.MBLow.JetBCGen.valR_rigRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:08:52.32458+00:00
 -- url     : https://prove2.me/theorems/05f4ebc1-71e5-5cb1-8f74-c0a23af70487

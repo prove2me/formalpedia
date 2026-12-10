@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_2c.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_phiS_odd
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.phiS_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:42:29.421907+00:00
 -- url     : https://prove2.me/theorems/a02cab52-6b94-58fd-a68b-287095300894

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_fa.Thm_GlobalTheory_CoefSupp_dot_left
 -- name    : GlobalTheory.CoefSupp.dot_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:08:37.288375+00:00
 -- url     : https://prove2.me/theorems/32fa3ceb-79a0-5712-a316-ef868de44e75

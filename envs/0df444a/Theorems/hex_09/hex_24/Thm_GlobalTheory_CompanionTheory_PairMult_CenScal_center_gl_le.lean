@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_24.Thm_GlobalTheory_CompanionTheory_PairMult_CenScal_center_gl_le
 -- name    : GlobalTheory.CompanionTheory.PairMult.CenScal.center_gl_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:08:01.636849+00:00
 -- url     : https://prove2.me/theorems/0924633c-af91-5c5e-924b-110656238123

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_eb.Thm_GlobalTheory_T_lattice_image_lower_blocks
 -- name    : GlobalTheory.T.lattice_image_lower_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:47:09.519639+00:00
 -- url     : https://prove2.me/theorems/b0eb7197-1af1-563b-b2e2-d5d3a27d49fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_89.Thm_GlobalTheory_StdFstInv_topL_sub
 -- name    : GlobalTheory.StdFstInv.topL_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:31:10.920067+00:00
 -- url     : https://prove2.me/theorems/e489a14c-2bf3-5b3c-b078-f8df6922565f

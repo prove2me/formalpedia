@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_fd.Thm_Formalism_MainNotions_ColumnSystems_Pf_ndHom_iff
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ndHom_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:41:28.395606+00:00
 -- url     : https://prove2.me/theorems/bbfdb05b-f8be-5db0-bd36-68b2cced1ac4

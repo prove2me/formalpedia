@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9d.Thm_GlobalTheory_KSFull_eq_one_of_isLieComb_zero
 -- name    : GlobalTheory.KSFull.eq_one_of_isLieComb_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:09:58.856725+00:00
 -- url     : https://prove2.me/theorems/529d1b02-5789-549c-9755-9cabc7314c21

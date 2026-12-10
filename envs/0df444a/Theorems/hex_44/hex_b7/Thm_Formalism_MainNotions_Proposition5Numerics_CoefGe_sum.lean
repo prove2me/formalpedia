@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b7.Thm_Formalism_MainNotions_Proposition5Numerics_CoefGe_sum
 -- name    : Formalism.MainNotions.Proposition5Numerics.CoefGe.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:41:22.632986+00:00
 -- url     : https://prove2.me/theorems/44b7f213-07ea-5622-8f85-367522cac463

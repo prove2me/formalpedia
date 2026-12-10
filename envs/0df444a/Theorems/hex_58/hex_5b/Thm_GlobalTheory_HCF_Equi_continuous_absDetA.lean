@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_5b.Thm_GlobalTheory_HCF_Equi_continuous_absDetA
 -- name    : GlobalTheory.HCF.Equi.continuous_absDetA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:07:50.016021+00:00
 -- url     : https://prove2.me/theorems/585b2f02-805d-52c8-9686-3408fb029397

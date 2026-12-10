@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f9.Thm_GlobalTheory_Unf_FlatCommBF_continuous_psiUni
 -- name    : GlobalTheory.Unf.FlatCommBF.continuous_psiUni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:07:32.867537+00:00
 -- url     : https://prove2.me/theorems/8df9f2e9-99f7-5363-9662-7500f21fb2c3

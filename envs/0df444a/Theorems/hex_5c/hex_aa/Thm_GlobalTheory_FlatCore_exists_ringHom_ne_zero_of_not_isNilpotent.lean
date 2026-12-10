@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_aa.Thm_GlobalTheory_FlatCore_exists_ringHom_ne_zero_of_not_isNilpotent
 -- name    : GlobalTheory.FlatCore.exists_ringHom_ne_zero_of_not_isNilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:46:23.615949+00:00
 -- url     : https://prove2.me/theorems/5caa82b9-2c1f-5403-9350-f995770658ab

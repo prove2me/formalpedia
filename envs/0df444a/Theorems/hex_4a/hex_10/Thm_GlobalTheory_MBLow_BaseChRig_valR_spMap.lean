@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_10.Thm_GlobalTheory_MBLow_BaseChRig_valR_spMap
 -- name    : GlobalTheory.MBLow.BaseChRig.valR_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:49:19.245072+00:00
 -- url     : https://prove2.me/theorems/4a1010e4-58df-5566-8941-64902c569f88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_9d.Thm_GlobalTheory_T_exists_tangent_frame_of_framedPoint_commRing
 -- name    : GlobalTheory.T.exists_tangent_frame_of_framedPoint_commRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:40:18.262075+00:00
 -- url     : https://prove2.me/theorems/d29da25a-4e3f-52ec-bd44-06b97b3aef2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_77.Thm_GlobalTheory_PtNorm_top_le_preimage_iff
 -- name    : GlobalTheory.PtNorm.top_le_preimage_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:03:39.270438+00:00
 -- url     : https://prove2.me/theorems/71773e54-b4cb-5881-8f0d-88f7cac0b8e8

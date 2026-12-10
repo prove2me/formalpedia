@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_50.Thm_GlobalTheory_MBLow_EpsVal_valR_epsLift
 -- name    : GlobalTheory.MBLow.EpsVal.valR_epsLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:17:59.619373+00:00
 -- url     : https://prove2.me/theorems/885098f6-70c5-5c04-9aa4-ee8072935ca8

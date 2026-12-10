@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f3.Thm_GlobalTheory_DegTheta_exists_sec_nonvanishing
 -- name    : GlobalTheory.DegTheta.exists_sec_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:10:12.198439+00:00
 -- url     : https://prove2.me/theorems/79f33405-c622-5b11-92b1-10b842f0862b

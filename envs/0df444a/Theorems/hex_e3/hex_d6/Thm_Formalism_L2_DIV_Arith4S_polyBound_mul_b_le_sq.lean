@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d6.Thm_Formalism_L2_DIV_Arith4S_polyBound_mul_b_le_sq
 -- name    : Formalism.L2.DIV.Arith4S.polyBound_mul_b_le_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:07:04.406104+00:00
 -- url     : https://prove2.me/theorems/e3d6b573-3fca-5f1d-b16c-abbb2b2aacc9

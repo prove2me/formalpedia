@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_4f.Thm_GlobalTheory_T_conjugateCharacters_embeddings_of_characterisation
 -- name    : GlobalTheory.T.conjugateCharacters_embeddings_of_characterisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:04:52.12131+00:00
 -- url     : https://prove2.me/theorems/1d4fa35a-7130-511d-9ac4-774254afd6a3

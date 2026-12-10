@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ed.Thm_Formalism_MainNotions_Proposition5Numerics_slice_support
 -- name    : Formalism.MainNotions.Proposition5Numerics.slice_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:04:00.70802+00:00
 -- url     : https://prove2.me/theorems/dcede3f9-62a3-5077-974a-3a83b0bdbbef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_88.Thm_GlobalTheory_FlatCore_idem_mul_eq_zero_of_mul_eq_zero
 -- name    : GlobalTheory.FlatCore.idem_mul_eq_zero_of_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:50:38.901454+00:00
 -- url     : https://prove2.me/theorems/0f88e75b-571c-583c-bb2c-f3149bd40f1d

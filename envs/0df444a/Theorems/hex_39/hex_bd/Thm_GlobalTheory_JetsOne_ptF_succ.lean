@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_bd.Thm_GlobalTheory_JetsOne_ptF_succ
 -- name    : GlobalTheory.JetsOne.ptF_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:47:23.777893+00:00
 -- url     : https://prove2.me/theorems/39bd5cef-da68-5ac7-abad-9b1bf83df388

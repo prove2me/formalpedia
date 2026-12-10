@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_44.Thm_GlobalTheory_TrueCx_FlatConst_exists_generic_units
 -- name    : GlobalTheory.TrueCx.FlatConst.exists_generic_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:40:13.949489+00:00
 -- url     : https://prove2.me/theorems/8844c05d-605c-555d-a4ef-61bc9054e75c

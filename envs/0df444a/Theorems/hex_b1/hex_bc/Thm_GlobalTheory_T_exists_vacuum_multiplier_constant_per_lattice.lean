@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_bc.Thm_GlobalTheory_T_exists_vacuum_multiplier_constant_per_lattice
 -- name    : GlobalTheory.T.exists_vacuum_multiplier_constant_per_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:17:07.374476+00:00
 -- url     : https://prove2.me/theorems/b1bc0bff-e1ba-55b9-b791-7b9814c2381b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_47.Thm_GlobalTheory_MBLow_Cl_exists_NF
 -- name    : GlobalTheory.MBLow.Cl.exists_NF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:18:18.640645+00:00
 -- url     : https://prove2.me/theorems/38475b29-6049-5c26-b43d-53b80ef35d9d

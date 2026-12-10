@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_42.Thm_Formalism_L2_Col_stabMapY_injective
 -- name    : Formalism.L2.Col.stabMapY_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:09:46.326392+00:00
 -- url     : https://prove2.me/theorems/bd421160-73d3-5477-a452-3d87a7e6ca51

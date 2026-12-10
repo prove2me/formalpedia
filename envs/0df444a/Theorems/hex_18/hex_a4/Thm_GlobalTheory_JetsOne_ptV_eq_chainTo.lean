@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a4.Thm_GlobalTheory_JetsOne_ptV_eq_chainTo
 -- name    : GlobalTheory.JetsOne.ptV_eq_chainTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:48:11.929646+00:00
 -- url     : https://prove2.me/theorems/18a4ddf6-0a5a-5fbd-b377-f0d06b2ae72b

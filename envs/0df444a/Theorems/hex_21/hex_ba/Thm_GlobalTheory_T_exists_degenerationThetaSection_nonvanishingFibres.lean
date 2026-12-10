@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ba.Thm_GlobalTheory_T_exists_degenerationThetaSection_nonvanishingFibres
 -- name    : GlobalTheory.T.exists_degenerationThetaSection_nonvanishingFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:15:18.719067+00:00
 -- url     : https://prove2.me/theorems/21baf959-cd21-566a-bf5a-effb16df315d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_1c.Thm_GlobalTheory_T_lintegral_uniformizerTorus_translate_unipotentQuotient
 -- name    : GlobalTheory.T.lintegral_uniformizerTorus_translate_unipotentQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:19:39.029904+00:00
 -- url     : https://prove2.me/theorems/661cf75c-2ba1-5a5a-a46b-963c64c80bf9

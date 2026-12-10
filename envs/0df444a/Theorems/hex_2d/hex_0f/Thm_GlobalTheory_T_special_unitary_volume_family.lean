@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_0f.Thm_GlobalTheory_T_special_unitary_volume_family
 -- name    : GlobalTheory.T.special_unitary_volume_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:36:12.649187+00:00
 -- url     : https://prove2.me/theorems/2d0f175f-6fe1-5647-af24-5a1dcfda1412

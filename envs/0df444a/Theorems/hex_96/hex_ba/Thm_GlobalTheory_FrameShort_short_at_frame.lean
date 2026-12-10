@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ba.Thm_GlobalTheory_FrameShort_short_at_frame
 -- name    : GlobalTheory.FrameShort.short_at_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:00:25.654625+00:00
 -- url     : https://prove2.me/theorems/96ba7997-4c2c-5e6f-99ad-0e02ff7c2eee

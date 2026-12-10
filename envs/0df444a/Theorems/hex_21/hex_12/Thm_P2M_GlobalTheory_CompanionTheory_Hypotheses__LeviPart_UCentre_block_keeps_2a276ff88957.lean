@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_12.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_block_keeps_2a276ff88957
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_block_keeps_2a276ff88957
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:35:14.647817+00:00
 -- url     : https://prove2.me/theorems/211206e1-19da-5b0d-999c-036be43ec7fb

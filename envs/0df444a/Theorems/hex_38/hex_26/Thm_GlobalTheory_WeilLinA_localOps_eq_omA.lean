@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_26.Thm_GlobalTheory_WeilLinA_localOps_eq_omA
 -- name    : GlobalTheory.WeilLinA.localOps_eq_omA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:51:21.402482+00:00
 -- url     : https://prove2.me/theorems/382619e4-a488-5e66-968f-96de45aefedb

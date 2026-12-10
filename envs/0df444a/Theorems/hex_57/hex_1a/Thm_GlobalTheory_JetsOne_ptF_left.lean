@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_1a.Thm_GlobalTheory_JetsOne_ptF_left
 -- name    : GlobalTheory.JetsOne.ptF_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:50:49.180169+00:00
 -- url     : https://prove2.me/theorems/571a07a1-1b9a-587c-8b77-b1c37d1e3a6c

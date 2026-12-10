@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_8b.Thm_GlobalTheory_SplitScalRight_right_action_eq
 -- name    : GlobalTheory.SplitScalRight.right_action_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:14:34.206078+00:00
 -- url     : https://prove2.me/theorems/048b0dfe-9144-5a74-ba49-e0fc4799fd59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_df.Thm_Formalism_L2_Ker_Cd_al_sign
 -- name    : Formalism.L2.Ker.Cd.al_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:07:54.675917+00:00
 -- url     : https://prove2.me/theorems/64df9053-2a84-5668-a6d7-ba4d049d892c

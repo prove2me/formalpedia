@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_44.Thm_GlobalTheory_T_schwartz_bruhat_local_approximation
 -- name    : GlobalTheory.T.schwartz_bruhat_local_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:14:22.032157+00:00
 -- url     : https://prove2.me/theorems/0b44d4d4-4e73-5b79-9b52-96f2f6448d60

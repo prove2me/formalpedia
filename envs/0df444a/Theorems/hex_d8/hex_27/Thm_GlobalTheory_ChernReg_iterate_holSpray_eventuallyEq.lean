@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_27.Thm_GlobalTheory_ChernReg_iterate_holSpray_eventuallyEq
 -- name    : GlobalTheory.ChernReg.iterate_holSpray_eventuallyEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:09:48.011065+00:00
 -- url     : https://prove2.me/theorems/d8272e84-71c4-5c9a-856f-4a76372658fb

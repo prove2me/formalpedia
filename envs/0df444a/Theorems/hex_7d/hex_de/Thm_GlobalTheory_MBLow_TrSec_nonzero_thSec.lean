@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_de.Thm_GlobalTheory_MBLow_TrSec_nonzero_thSec
 -- name    : GlobalTheory.MBLow.TrSec.nonzero_thSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:55:52.131835+00:00
 -- url     : https://prove2.me/theorems/7ddeb02e-def6-5f22-ac99-8141b28f8a63

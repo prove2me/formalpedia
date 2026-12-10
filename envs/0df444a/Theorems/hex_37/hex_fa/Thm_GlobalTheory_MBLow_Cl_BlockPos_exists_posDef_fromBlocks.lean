@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_fa.Thm_GlobalTheory_MBLow_Cl_BlockPos_exists_posDef_fromBlocks
 -- name    : GlobalTheory.MBLow.Cl.BlockPos.exists_posDef_fromBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:08:49.09469+00:00
 -- url     : https://prove2.me/theorems/37fa5cf3-9867-5a10-8afa-71a2a3da298f

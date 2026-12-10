@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ad.Thm_GlobalTheory_T_partial_constant_term_bound
 -- name    : GlobalTheory.T.partial_constant_term_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:11:26.132409+00:00
 -- url     : https://prove2.me/theorems/4cad503d-e76c-5850-ba4d-d21ec4667395

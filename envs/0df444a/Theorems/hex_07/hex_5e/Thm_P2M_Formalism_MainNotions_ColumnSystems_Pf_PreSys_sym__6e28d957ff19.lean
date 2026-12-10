@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_5e.Thm_P2M_Formalism_MainNotions_ColumnSystems_Pf_PreSys_sym__6e28d957ff19
 -- name    : P2M_Formalism_MainNotions_ColumnSystems_Pf_PreSys_sym__6e28d957ff19
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:20:53.379493+00:00
 -- url     : https://prove2.me/theorems/075e21ac-2ae5-5015-b24a-67f4365d137d

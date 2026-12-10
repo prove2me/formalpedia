@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f9.Thm_Formalism_L2_Ker_Cd_Iop_smul
 -- name    : Formalism.L2.Ker.Cd.Iop_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:03:59.289607+00:00
 -- url     : https://prove2.me/theorems/3af97083-f509-5e18-a962-138023f1eacd

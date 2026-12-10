@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_63.Thm_GlobalTheory_PlaceShiftGlue_shift_at_point
 -- name    : GlobalTheory.PlaceShiftGlue.shift_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:20:37.362419+00:00
 -- url     : https://prove2.me/theorems/3663ab49-cc40-5190-a1a5-3f3534288601

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b0.Thm_GlobalTheory_JetPlaceBound_form_basis
 -- name    : GlobalTheory.JetPlaceBound.form_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:11:51.476489+00:00
 -- url     : https://prove2.me/theorems/53b0be22-bd89-547d-9dac-82d86505c500

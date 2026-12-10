@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_79.Thm_GlobalTheory_Mem_Col2_HAt_Dil_fT_move
 -- name    : GlobalTheory.Mem.Col2.HAt.Dil.fT_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:41:13.371667+00:00
 -- url     : https://prove2.me/theorems/4179ffae-cff5-5c4a-822b-0863af1e1f60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_6b.Thm_TargetedClosure_Stability_reduced_threshold
 -- name    : TargetedClosure.Stability.reduced_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:17:16.042675+00:00
 -- url     : https://prove2.me/theorems/736b3db5-3803-4ca4-8e89-2b550d18e41f

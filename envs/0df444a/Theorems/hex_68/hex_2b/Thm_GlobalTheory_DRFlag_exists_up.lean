@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_2b.Thm_GlobalTheory_DRFlag_exists_up
 -- name    : GlobalTheory.DRFlag.exists_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:03:26.967361+00:00
 -- url     : https://prove2.me/theorems/682bec01-8cc8-5a57-a082-1c44bb14b751

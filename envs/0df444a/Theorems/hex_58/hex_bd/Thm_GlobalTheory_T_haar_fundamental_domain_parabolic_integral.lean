@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_bd.Thm_GlobalTheory_T_haar_fundamental_domain_parabolic_integral
 -- name    : GlobalTheory.T.haar_fundamental_domain_parabolic_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:53:25.921309+00:00
 -- url     : https://prove2.me/theorems/58bdb77d-3c80-5c47-9372-a65472618731

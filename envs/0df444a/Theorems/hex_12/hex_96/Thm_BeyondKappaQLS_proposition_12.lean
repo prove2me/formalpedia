@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_96.Thm_BeyondKappaQLS_proposition_12
 -- name    : BeyondKappaQLS.proposition_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:22.101788+00:00
 -- url     : https://prove2.me/theorems/12968210-f31d-5f2a-9d77-1539420bff96

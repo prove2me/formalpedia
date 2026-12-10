@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f3.Thm_GlobalTheory_StdUnn_thetaKO_eq_tsum_sch
 -- name    : GlobalTheory.StdUnn.thetaKO_eq_tsum_sch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:51:30.388481+00:00
 -- url     : https://prove2.me/theorems/b3f37797-369e-5ac2-9380-3ec97a96d778

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c0.Thm_GlobalTheory_AnisoCovol_countable_GF
 -- name    : GlobalTheory.AnisoCovol.countable_GF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:08:13.756151+00:00
 -- url     : https://prove2.me/theorems/4dc090b0-6552-52f4-ae52-744b2ab1c8a2

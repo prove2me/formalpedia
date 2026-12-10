@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f6.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_PS_even
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.PS_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:06:27.63747+00:00
 -- url     : https://prove2.me/theorems/00f685ee-9c18-5c8d-ae51-3fece000651d

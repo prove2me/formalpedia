@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_23.Thm_GlobalTheory_JetsOne_last_avg
 -- name    : GlobalTheory.JetsOne.last_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:09:44.746696+00:00
 -- url     : https://prove2.me/theorems/8d23f3eb-9287-5cb7-953a-8991618146df

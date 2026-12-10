@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_8d.Thm_GlobalTheory_GalLift_lift_and_base_five
 -- name    : GlobalTheory.GalLift.lift_and_base_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:22:27.674548+00:00
 -- url     : https://prove2.me/theorems/e48d6e97-c272-5645-8ef8-e9b9e8558a75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_fa.Thm_Formalism_L2_Ker_Cd_Base_stdOK_of
 -- name    : Formalism.L2.Ker.Cd.Base.stdOK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:07:17.399573+00:00
 -- url     : https://prove2.me/theorems/e8fa44fa-1a08-595f-9ccc-58fe7b8edd57

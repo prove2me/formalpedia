@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_b2.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_mem_colRange_iff
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.mem_colRange_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:03:32.939135+00:00
 -- url     : https://prove2.me/theorems/e1b2c324-874c-5dba-ad36-08f640a84088

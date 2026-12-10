@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d8.Thm_GlobalTheory_T_unitVacua_product_eq_gaussianDatum_smallModel
 -- name    : GlobalTheory.T.unitVacua_product_eq_gaussianDatum_smallModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:11:31.701095+00:00
 -- url     : https://prove2.me/theorems/30d80771-f635-5dab-983f-2bc7041d29d5

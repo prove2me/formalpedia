@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_22.Thm_GlobalTheory_T_root_origin_component_generic_point
 -- name    : GlobalTheory.T.root_origin_component_generic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:08:47.111959+00:00
 -- url     : https://prove2.me/theorems/de22952a-43f6-50f1-9c7e-98363a410ac4

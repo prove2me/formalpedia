@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_2f.Thm_P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_blkWord__2ec642b08c37
 -- name    : P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_blkWord__2ec642b08c37
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:09:05.721545+00:00
 -- url     : https://prove2.me/theorems/8d2f588c-aa8f-58db-8caa-512c50bcf19c

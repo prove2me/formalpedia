@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c5.Thm_Formalism_L2_Col_mhl_mem_heckeSet
 -- name    : Formalism.L2.Col.mhl_mem_heckeSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:04:45.115839+00:00
 -- url     : https://prove2.me/theorems/cdc54a3a-cac3-52c5-ac74-2b297c7e4280

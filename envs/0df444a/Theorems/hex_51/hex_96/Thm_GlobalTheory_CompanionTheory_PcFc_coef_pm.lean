@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_96.Thm_GlobalTheory_CompanionTheory_PcFc_coef_pm
 -- name    : GlobalTheory.CompanionTheory.PcFc.coef_pm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:02:44.304173+00:00
 -- url     : https://prove2.me/theorems/51966cfb-e050-5575-ba86-85929729d80e

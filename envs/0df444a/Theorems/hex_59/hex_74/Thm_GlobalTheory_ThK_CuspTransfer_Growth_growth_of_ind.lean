@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_74.Thm_GlobalTheory_ThK_CuspTransfer_Growth_growth_of_ind
 -- name    : GlobalTheory.ThK.CuspTransfer.Growth.growth_of_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:50:39.804698+00:00
 -- url     : https://prove2.me/theorems/597419b1-a1dd-533e-862b-8f74b4093f7c

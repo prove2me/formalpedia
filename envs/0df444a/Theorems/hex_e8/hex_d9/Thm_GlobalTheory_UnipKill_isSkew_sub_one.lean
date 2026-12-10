@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d9.Thm_GlobalTheory_UnipKill_isSkew_sub_one
 -- name    : GlobalTheory.UnipKill.isSkew_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:54:00.906474+00:00
 -- url     : https://prove2.me/theorems/e8d9a6b8-69fb-5547-a82d-bcb32938cb7c

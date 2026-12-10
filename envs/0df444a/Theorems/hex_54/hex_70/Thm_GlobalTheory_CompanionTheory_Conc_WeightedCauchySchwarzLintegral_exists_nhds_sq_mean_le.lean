@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_70.Thm_GlobalTheory_CompanionTheory_Conc_WeightedCauchySchwarzLintegral_exists_nhds_sq_mean_le
 -- name    : GlobalTheory.CompanionTheory.Conc.WeightedCauchySchwarzLintegral.exists_nhds_sq_mean_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:07:44.110389+00:00
 -- url     : https://prove2.me/theorems/54708a63-885d-5962-a1e1-387ef974b4a4

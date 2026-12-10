@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_28.Thm_Formalism_L2_DIV_Arith4S_boundBR_le_closed
 -- name    : Formalism.L2.DIV.Arith4S.boundBR_le_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:08:25.097487+00:00
 -- url     : https://prove2.me/theorems/a828d90b-590d-5fa6-a38e-2c54b49a0549

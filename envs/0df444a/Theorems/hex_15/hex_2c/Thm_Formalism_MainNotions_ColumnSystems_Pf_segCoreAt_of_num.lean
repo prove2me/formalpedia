@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_2c.Thm_Formalism_MainNotions_ColumnSystems_Pf_segCoreAt_of_num
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.segCoreAt_of_num
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:09:19.882542+00:00
 -- url     : https://prove2.me/theorems/152caf93-ac86-504e-b5a5-7e1a366f993e

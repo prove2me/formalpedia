@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c7.Thm_GlobalTheory_CompanionTheory_Clozel_qdet_EopV_val
 -- name    : GlobalTheory.CompanionTheory.Clozel.qdet_EopV_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:03:03.260204+00:00
 -- url     : https://prove2.me/theorems/9dc79488-b25b-5570-a175-63acee69b7f0

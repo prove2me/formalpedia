@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_db.Thm_OrientedProductFreeDichotomy_dih_inv_pf_contained_in_base
 -- name    : OrientedProductFreeDichotomy.dih_inv_pf_contained_in_base
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:43:22.961774+00:00
 -- url     : https://prove2.me/theorems/cbdb1879-fd6f-59ba-a5e9-ebc69d29a74c

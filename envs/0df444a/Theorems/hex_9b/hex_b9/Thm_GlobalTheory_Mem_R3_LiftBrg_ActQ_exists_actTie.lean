@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b9.Thm_GlobalTheory_Mem_R3_LiftBrg_ActQ_exists_actTie
 -- name    : GlobalTheory.Mem.R3.LiftBrg.ActQ.exists_actTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:34:37.196185+00:00
 -- url     : https://prove2.me/theorems/9bb99040-ee6a-5cea-98dd-ec23420de5eb

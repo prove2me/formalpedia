@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ee.Thm_GlobalTheory_FinPl_DatumBack_reach_modul
 -- name    : GlobalTheory.FinPl.DatumBack.reach_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:06:10.324368+00:00
 -- url     : https://prove2.me/theorems/c8ee34f8-5b39-5b5d-b106-88325f618a56

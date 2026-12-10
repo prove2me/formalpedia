@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_4e.Thm_P2M_GlobalTheory_RayEv_Ray___b_1d691a980158
 -- name    : P2M_GlobalTheory_RayEv_Ray___b_1d691a980158
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:46:21.365881+00:00
 -- url     : https://prove2.me/theorems/a14e142d-1306-5f99-923e-2cb111a17707

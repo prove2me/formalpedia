@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b6.Thm_GlobalTheory_MBLow_AbKey_exists_unit_sec
 -- name    : GlobalTheory.MBLow.AbKey.exists_unit_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:53:13.590955+00:00
 -- url     : https://prove2.me/theorems/fab63f12-d6b7-56bd-9e89-7b333c54bc8b

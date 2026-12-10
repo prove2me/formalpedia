@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_3c.Thm_GlobalTheory_AdicDual_hasSum_fst_snd
 -- name    : GlobalTheory.AdicDual.hasSum_fst_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:08:24.518641+00:00
 -- url     : https://prove2.me/theorems/ed3c7383-cddd-5d9d-8475-25e7db2bdc7d

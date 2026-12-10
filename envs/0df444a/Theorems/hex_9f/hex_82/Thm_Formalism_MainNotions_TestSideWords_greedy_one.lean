@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_82.Thm_Formalism_MainNotions_TestSideWords_greedy_one
 -- name    : Formalism.MainNotions.TestSideWords.greedy_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:31:24.847487+00:00
 -- url     : https://prove2.me/theorems/9f82971f-c054-5c70-a9ad-3ca97cb45bbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_07.Thm_GlobalTheory_TanLinComb_scale_zero_comp
 -- name    : GlobalTheory.TanLinComb.scale_zero_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:56:19.580864+00:00
 -- url     : https://prove2.me/theorems/3b07a61a-53b2-5518-9ce5-51d7e2fd886d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_df.Thm_GlobalTheory_RealGeoConst_phiAt_eq
 -- name    : GlobalTheory.RealGeoConst.phiAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:15:42.192147+00:00
 -- url     : https://prove2.me/theorems/58df2730-f510-51c0-bcba-ebec64d98e09

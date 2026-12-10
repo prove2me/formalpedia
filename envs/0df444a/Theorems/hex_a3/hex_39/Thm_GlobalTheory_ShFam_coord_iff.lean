@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_39.Thm_GlobalTheory_ShFam_coord_iff
 -- name    : GlobalTheory.ShFam.coord_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:30:13.392657+00:00
 -- url     : https://prove2.me/theorems/a3396957-5d7e-5ca8-9268-d3f78e0eed7f

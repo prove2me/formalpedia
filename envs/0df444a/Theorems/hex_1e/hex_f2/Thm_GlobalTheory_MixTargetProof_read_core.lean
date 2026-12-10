@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f2.Thm_GlobalTheory_MixTargetProof_read_core
 -- name    : GlobalTheory.MixTargetProof.read_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:22:36.435498+00:00
 -- url     : https://prove2.me/theorems/1ef2689f-e77c-575a-a4e4-c4ec8dc16f52

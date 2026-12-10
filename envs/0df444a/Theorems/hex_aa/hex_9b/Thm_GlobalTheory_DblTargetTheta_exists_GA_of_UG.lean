@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_9b.Thm_GlobalTheory_DblTargetTheta_exists_GA_of_UG
 -- name    : GlobalTheory.DblTargetTheta.exists_GA_of_UG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:15:14.059085+00:00
 -- url     : https://prove2.me/theorems/aa9bae4c-8b02-54e0-ad5f-41a204637c68

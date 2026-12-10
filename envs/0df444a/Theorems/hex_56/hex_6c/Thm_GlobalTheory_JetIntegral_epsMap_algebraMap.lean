@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6c.Thm_GlobalTheory_JetIntegral_epsMap_algebraMap
 -- name    : GlobalTheory.JetIntegral.epsMap_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:53:03.80748+00:00
 -- url     : https://prove2.me/theorems/566c77cf-fcfb-5760-ac79-3086f11658dc

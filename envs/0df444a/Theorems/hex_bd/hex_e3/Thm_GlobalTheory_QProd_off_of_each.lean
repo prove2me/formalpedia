@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e3.Thm_GlobalTheory_QProd_off_of_each
 -- name    : GlobalTheory.QProd.off_of_each
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:09:57.522109+00:00
 -- url     : https://prove2.me/theorems/bde3126f-36de-5fcf-8801-6550671d0e98

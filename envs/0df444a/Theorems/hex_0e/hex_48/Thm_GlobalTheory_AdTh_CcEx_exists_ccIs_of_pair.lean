@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_48.Thm_GlobalTheory_AdTh_CcEx_exists_ccIs_of_pair
 -- name    : GlobalTheory.AdTh.CcEx.exists_ccIs_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:19:11.080856+00:00
 -- url     : https://prove2.me/theorems/0e48f513-3088-50b5-9fb6-7d367a93852a

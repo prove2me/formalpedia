@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_19.Thm_GlobalTheory_T_cmArcDatumFamily_functional_bounded_linear_on_cuspForms
 -- name    : GlobalTheory.T.cmArcDatumFamily_functional_bounded_linear_on_cuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:37.776228+00:00
 -- url     : https://prove2.me/theorems/c719d2b2-80c0-5752-b2b3-d3af681e0d5e

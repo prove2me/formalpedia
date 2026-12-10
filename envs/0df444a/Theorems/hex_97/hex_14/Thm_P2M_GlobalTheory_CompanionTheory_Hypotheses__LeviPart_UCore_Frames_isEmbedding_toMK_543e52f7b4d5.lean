@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_14.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_isEmbedding_toMK_543e52f7b4d5
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_isEmbedding_toMK_543e52f7b4d5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:32:34.172345+00:00
 -- url     : https://prove2.me/theorems/97147b05-927e-5460-9aa3-acfe5391bafb

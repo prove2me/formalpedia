@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ab.Thm_GlobalTheory_DRFlag_Coc_tr_self
 -- name    : GlobalTheory.DRFlag.Coc.tr_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:05:16.958206+00:00
 -- url     : https://prove2.me/theorems/40ab0eef-f68c-5c95-bf8f-5b57919210bf

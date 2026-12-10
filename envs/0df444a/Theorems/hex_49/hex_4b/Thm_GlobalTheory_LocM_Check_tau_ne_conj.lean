@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_4b.Thm_GlobalTheory_LocM_Check_tau_ne_conj
 -- name    : GlobalTheory.LocM.Check.tau_ne_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:10:00.76663+00:00
 -- url     : https://prove2.me/theorems/494b1f99-718b-5b87-964e-91b80733880c

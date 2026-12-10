@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_7d.Thm_Formalism_L2_GlobalTheoryTheory_ConcN_link_irreducible_tied
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcN.link_irreducible_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:41:42.0032+00:00
 -- url     : https://prove2.me/theorems/997d04c6-250c-5277-bfbd-f3c64cce19d0

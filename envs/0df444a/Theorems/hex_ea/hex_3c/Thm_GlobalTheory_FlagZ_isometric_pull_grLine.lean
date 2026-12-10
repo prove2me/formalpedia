@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_3c.Thm_GlobalTheory_FlagZ_isometric_pull_grLine
 -- name    : GlobalTheory.FlagZ.isometric_pull_grLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:14:18.801519+00:00
 -- url     : https://prove2.me/theorems/ea3c4f9f-9c93-5d8e-85c7-bdb3f5b2e34d

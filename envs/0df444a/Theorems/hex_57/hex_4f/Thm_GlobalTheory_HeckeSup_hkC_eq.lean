@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_4f.Thm_GlobalTheory_HeckeSup_hkC_eq
 -- name    : GlobalTheory.HeckeSup.hkC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:47:24.641249+00:00
 -- url     : https://prove2.me/theorems/574ff9a4-b37a-5377-b125-28ab1be3f1a7

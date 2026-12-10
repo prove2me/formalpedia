@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_46.Thm_P2M_GlobalTheory_LinCoords_splitTrace__61aa10f38de7
 -- name    : P2M_GlobalTheory_LinCoords_splitTrace__61aa10f38de7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:49:05.60026+00:00
 -- url     : https://prove2.me/theorems/cd468460-f8b3-58dd-8859-d9300903c78c

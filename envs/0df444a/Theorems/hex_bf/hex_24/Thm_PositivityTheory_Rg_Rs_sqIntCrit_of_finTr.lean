@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_24.Thm_PositivityTheory_Rg_Rs_sqIntCrit_of_finTr
 -- name    : PositivityTheory.Rg.Rs.sqIntCrit_of_finTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:31:31.678882+00:00
 -- url     : https://prove2.me/theorems/bf243492-0006-5f28-9027-f0ab226b1391

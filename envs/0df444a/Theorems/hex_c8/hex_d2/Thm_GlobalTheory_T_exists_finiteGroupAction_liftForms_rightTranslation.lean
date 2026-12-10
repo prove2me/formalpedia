@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d2.Thm_GlobalTheory_T_exists_finiteGroupAction_liftForms_rightTranslation
 -- name    : GlobalTheory.T.exists_finiteGroupAction_liftForms_rightTranslation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:58:20.490998+00:00
 -- url     : https://prove2.me/theorems/c8d252c6-f11d-5bf6-885c-1bf73e0073c3

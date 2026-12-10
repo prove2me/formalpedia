@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ab.Thm_Formalism_L2_GlobalTheoryTheory_LemB_crd_surj
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.crd_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:07:32.138994+00:00
 -- url     : https://prove2.me/theorems/71abcbb3-eff4-54ff-b588-71a34c434e6d

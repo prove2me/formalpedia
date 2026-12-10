@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_46.Thm_GlobalTheory_MBLow_TanRed_redE_dualMap
 -- name    : GlobalTheory.MBLow.TanRed.redE_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:46:54.319537+00:00
 -- url     : https://prove2.me/theorems/fa46a640-d93b-5624-96ed-36c560ceb5d3

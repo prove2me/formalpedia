@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_4c.Thm_GlobalTheory_KeepOrth_eq_univ_of_exp
 -- name    : GlobalTheory.KeepOrth.eq_univ_of_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:06:21.610083+00:00
 -- url     : https://prove2.me/theorems/ce4c524f-b535-508d-85e1-450969678c09

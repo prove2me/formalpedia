@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e6.Thm_GlobalTheory_CompanionTheory_GroupLaw_Bas_glob
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.Bas.glob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:08:15.251057+00:00
 -- url     : https://prove2.me/theorems/39e60a93-bb30-5424-a6dc-8c85d850469d

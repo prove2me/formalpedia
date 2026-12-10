@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_2e.Thm_GlobalTheory_T_homogeneousNormFactor_flatLine_orthonormalFrame
 -- name    : GlobalTheory.T.homogeneousNormFactor_flatLine_orthonormalFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:48:38.808512+00:00
 -- url     : https://prove2.me/theorems/fb2e1e26-c63b-5419-bbbc-02fa3d8cf1f1

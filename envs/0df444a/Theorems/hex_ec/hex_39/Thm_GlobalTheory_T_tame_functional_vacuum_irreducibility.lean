@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_39.Thm_GlobalTheory_T_tame_functional_vacuum_irreducibility
 -- name    : GlobalTheory.T.tame_functional_vacuum_irreducibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:14:30.658894+00:00
 -- url     : https://prove2.me/theorems/ec39867f-68fb-51dc-a766-358ccd2720be

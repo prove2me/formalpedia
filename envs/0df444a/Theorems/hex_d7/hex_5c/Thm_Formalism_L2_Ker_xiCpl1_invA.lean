@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_5c.Thm_Formalism_L2_Ker_xiCpl1_invA
 -- name    : Formalism.L2.Ker.xiCpl1_invA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:47:28.392358+00:00
 -- url     : https://prove2.me/theorems/d75c7b0c-2084-556e-b60a-39c45b5140e7

@@ -30685,17 +30685,17 @@
 {"parent": "ConcurrentStochasticApprox_Approx_Supplement_RealTheory", "child": "CookPvsNP_defs", "via": ["statement"]}
 {"parent": "ConcurrentStochasticApprox_Approx_Supplement_RealTheory", "child": "NetworkEquilibriumCLS_LinearNash_Encoding", "via": ["statement"]}
 {"parent": "CondBasedProd.bracket_maximizers_monotone", "child": "CondBasedProd_IsOptRate", "via": ["solution", "statement"]}
-{"parent": "CondBasedProd.hjb_well_posed", "child": "CondBasedProd_IsHJBSolution", "via": ["statement"]}
-{"parent": "CondBasedProd.lambda_delta_increasing", "child": "CondBasedProd_Policy", "via": ["statement"]}
-{"parent": "CondBasedProd.lemma_1", "child": "CondBasedProd_IsHJBSolution", "via": ["statement"]}
-{"parent": "CondBasedProd.lemma_1", "child": "CondBasedProd_Policy", "via": ["statement"]}
-{"parent": "CondBasedProd.lemma_2", "child": "CondBasedProd_Policy", "via": ["statement"]}
-{"parent": "CondBasedProd.optimal_selection_attains", "child": "CondBasedProd_IsOptRate", "via": ["statement"]}
-{"parent": "CondBasedProd.optimal_selection_attains", "child": "CondBasedProd_Selection", "via": ["statement"]}
-{"parent": "CondBasedProd.proposition_1", "child": "CondBasedProd_Policy", "via": ["statement"]}
-{"parent": "CondBasedProd.proposition_2", "child": "CondBasedProd_Policy", "via": ["statement"]}
-{"parent": "CondBasedProd.theorem_1", "child": "CondBasedProd_IsOptRate", "via": ["statement"]}
-{"parent": "CondBasedProd.theorem_1", "child": "CondBasedProd_Selection", "via": ["statement"]}
+{"parent": "CondBasedProd.hjb_well_posed", "child": "CondBasedProd_IsHJBSolution", "via": ["solution", "statement"]}
+{"parent": "CondBasedProd.lambda_delta_increasing", "child": "CondBasedProd_Policy", "via": ["solution", "statement"]}
+{"parent": "CondBasedProd.lemma_1", "child": "CondBasedProd_IsHJBSolution", "via": ["solution", "statement"]}
+{"parent": "CondBasedProd.lemma_1", "child": "CondBasedProd_Policy", "via": ["solution", "statement"]}
+{"parent": "CondBasedProd.lemma_2", "child": "CondBasedProd_Policy", "via": ["solution", "statement"]}
+{"parent": "CondBasedProd.optimal_selection_attains", "child": "CondBasedProd_IsOptRate", "via": ["solution", "statement"]}
+{"parent": "CondBasedProd.optimal_selection_attains", "child": "CondBasedProd_Selection", "via": ["solution", "statement"]}
+{"parent": "CondBasedProd.proposition_1", "child": "CondBasedProd_Policy", "via": ["solution", "statement"]}
+{"parent": "CondBasedProd.proposition_2", "child": "CondBasedProd_Policy", "via": ["solution", "statement"]}
+{"parent": "CondBasedProd.theorem_1", "child": "CondBasedProd_IsOptRate", "via": ["solution", "statement"]}
+{"parent": "CondBasedProd.theorem_1", "child": "CondBasedProd_Selection", "via": ["solution", "statement"]}
 {"parent": "CondBasedProd_CountingProcess", "child": "GVRPricing_FixedPrice_SalesProcess", "via": ["statement"]}
 {"parent": "CondBasedProd_IsHJBSolution", "child": "CondBasedProd_Model", "via": ["statement"]}
 {"parent": "CondBasedProd_IsOptRate", "child": "CondBasedProd_Policy", "via": ["statement"]}

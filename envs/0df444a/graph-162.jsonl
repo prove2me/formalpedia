@@ -52735,21 +52735,21 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k1161", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k0485", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch09.McKean.mckeanActualKilledInfimum", "child": "Kyprianou_Ch09_SourceMcKean", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NumericalConsequencesOfPins", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ModelsAtOfGoodLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_GamAt", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_NormCmArcCoefficientFunctionalLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_LamDegreeParameters", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_TransvInOfHasPrinc", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ArchimedeanQuadraticData_QatOfBridgeAlt", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RecConj", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_NdegLineOptionLe", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_CmValueLineLengthConjEqStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_CarchAt", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_CmArcDatumFamilyFunctionalBoundedLinearOnCuspFor", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ArcDatumCoefficientFunctionalLinearDegree", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_CmArcDatumFunctionalFiniteIntegralityBoundStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NumericalConsequencesOfPins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ModelsAtOfGoodLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_GamAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_NormCmArcCoefficientFunctionalLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_LamDegreeParameters", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_TransvInOfHasPrinc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ArchimedeanQuadraticData_QatOfBridgeAlt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RecConj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_NdegLineOptionLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_CmValueLineLengthConjEqStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_CarchAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_CmArcDatumFamilyFunctionalBoundedLinearOnCuspFor", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ArcDatumCoefficientFunctionalLinearDegree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcCM.numGood_of_famQ", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_CmArcDatumFunctionalFiniteIntegralityBoundStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKLim.HTDiag.theta_zero_of_pow_eq", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemFilPIffEvPt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKLim.HTDiag.theta_zero_of_pow_eq", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DeRhamPotSemistable_a8a97212175ac1d0", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKLim.HTDiag.theta_zero_of_pow_eq", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsPrimitiveTiltedRootOfUnityLocalPeriodRingsData", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d9.Thm_GlobalTheory_RankHostFacts_main
 -- name    : GlobalTheory.RankHostFacts.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:49:44.117277+00:00
 -- url     : https://prove2.me/theorems/ecd9a7d5-69f7-5eca-8b8a-1693610fb7be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_cb.Thm_GlobalTheory_KeepOrth_exists_poly_central
 -- name    : GlobalTheory.KeepOrth.exists_poly_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:07:26.615523+00:00
 -- url     : https://prove2.me/theorems/25cbb6d5-ce9d-5f7e-854b-a9c28ec4eec9

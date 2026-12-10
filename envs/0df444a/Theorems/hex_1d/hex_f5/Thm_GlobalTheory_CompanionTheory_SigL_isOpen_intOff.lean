@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_f5.Thm_GlobalTheory_CompanionTheory_SigL_isOpen_intOff
 -- name    : GlobalTheory.CompanionTheory.SigL.isOpen_intOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:08:12.069368+00:00
 -- url     : https://prove2.me/theorems/1df5660c-08f8-51bb-a2fc-93391204a8e5

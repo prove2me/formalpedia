@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f3.Thm_GlobalTheory_T_exists_framed_point_over_of_lie_eigenspace_frame
 -- name    : GlobalTheory.T.exists_framed_point_over_of_lie_eigenspace_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:33:40.809982+00:00
 -- url     : https://prove2.me/theorems/2ef30996-824f-536d-b58e-a5c28adc6eca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3d.Thm_SymQStab_Half_signReflection
 -- name    : SymQStab.Half.signReflection
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:24:55.509169+00:00
 -- url     : https://prove2.me/theorems/9a3d2ef0-6ef2-5a12-b9da-fcb6c49a1d4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_90.Thm_GlobalTheory_LieTransfer_isLieBasis_of_rel
 -- name    : GlobalTheory.LieTransfer.isLieBasis_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:01:57.571458+00:00
 -- url     : https://prove2.me/theorems/1e906b19-0a5f-5803-aa8f-7ad24a181efd

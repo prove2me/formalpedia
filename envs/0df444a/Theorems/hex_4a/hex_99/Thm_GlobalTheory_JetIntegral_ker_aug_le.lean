@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_99.Thm_GlobalTheory_JetIntegral_ker_aug_le
 -- name    : GlobalTheory.JetIntegral.ker_aug_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:17:12.366887+00:00
 -- url     : https://prove2.me/theorems/4a99846c-c063-5a54-8ead-42459bec86af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fc.Thm_GlobalTheory_SplitLin_OppLagr_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.SplitLin.OppLagr.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:08:46.288993+00:00
 -- url     : https://prove2.me/theorems/41fce22f-6e95-5c86-8be9-0a1928dd5ea1

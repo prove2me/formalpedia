@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_55.Thm_LipBernoulli_MultiUtility_lemma_4_5
 -- name    : LipBernoulli.MultiUtility.lemma_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:14:09.78288+00:00
 -- url     : https://prove2.me/theorems/e95560ef-be1d-42ad-ab71-b692d79d75e1

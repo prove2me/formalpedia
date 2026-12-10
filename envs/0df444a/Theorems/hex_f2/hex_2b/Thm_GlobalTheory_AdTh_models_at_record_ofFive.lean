@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_2b.Thm_GlobalTheory_AdTh_models_at_record_ofFive
 -- name    : GlobalTheory.AdTh.models_at_record_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:07:03.969899+00:00
 -- url     : https://prove2.me/theorems/f22b3881-c52b-5776-8508-fdff5526ec0c

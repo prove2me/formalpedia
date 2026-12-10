@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d3.Thm_GlobalTheory_T_exists_unipotentRadical_point_with_coords
 -- name    : GlobalTheory.T.exists_unipotentRadical_point_with_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:32:43.867496+00:00
 -- url     : https://prove2.me/theorems/81d37ac6-49fd-56b1-936e-a4f86a1d8503

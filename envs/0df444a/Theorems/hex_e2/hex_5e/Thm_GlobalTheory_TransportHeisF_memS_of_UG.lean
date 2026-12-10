@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_5e.Thm_GlobalTheory_TransportHeisF_memS_of_UG
 -- name    : GlobalTheory.TransportHeisF.memS_of_UG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:21:09.869975+00:00
 -- url     : https://prove2.me/theorems/e25e6f4d-1c4b-58f0-968f-98e9a014c4d8

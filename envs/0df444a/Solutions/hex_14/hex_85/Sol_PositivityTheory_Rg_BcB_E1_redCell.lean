@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.BcB.E1.redCell
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-10T04:46:44.663592+00:00
+-- url     : https://prove2.me/submissions/cdb083c9-c326-4e4e-9e8e-e1d440fe0f34
+
+import Definitions.hex_48.hex_ca.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_KernelRowsColumnsSquareIntegrable
+import Definitions.hex_0f.hex_03.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_MahlerFinal
+import Definitions.hex_ca.hex_24.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_CutCountOf
+import Definitions.hex_fd.hex_05.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_KernelDiagonalIntegrableOf
+import Definitions.hex_5f.hex_2b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TsumProdEqPow
+import Definitions.hex_ff.hex_d4.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FrameRight
+import Definitions.hex_f2.hex_02.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousLogSizeM
+import Definitions.hex_44.hex_35.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsFundamentalDomainRangeProdMap
+import Definitions.hex_8a.hex_98.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SumMulSqLe
+import Definitions.hex_ab.hex_20.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MulLeSqAddSq
+import Definitions.hex_b6.hex_ac.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_KernelDiagonalIntegrableHolds
+import Theorems.hex_26.hex_a2.Thm_PositivityTheory_Rg_BcB_E1_degRight
+import Theorems.hex_66.hex_25.Thm_PositivityTheory_Rg_BcB_E1_redBasic
+import Theorems.hex_9a.hex_df.Thm_PositivityTheory_Rg_BcB_E1_cutBox
+import Theorems.hex_19.hex_d0.Thm_GlobalTheory_CompanionTheory_Size_sizeBasic
+import Theorems.hex_da.hex_86.Thm_PositivityTheory_Rg_BcB_D1_degBdd
+import Theorems.hex_2f.hex_d7.Thm_PositivityTheory_Rg_BcB_D1_degRat
+import Theorems.hex_d4.hex_d7.Thm_PositivityTheory_Rg_BcB_D1_sizeBasic
+import Theorems.hex_cf.hex_c2.Thm_PositivityTheory_Rg_BcB_E1_redCell_of
+import Theorems.hex_c9.hex_cf.Thm_PositivityTheory_Rg_BcB_E1_torNorm_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.E1
+open D1
+namespace PositivityTheory.Rg.BcB.E1
+theorem _root_.solution : RedCell := redCell_of sizeBasic degBdd degRat degRight torNorm_holds cutBox redBasic
+end PositivityTheory.Rg.BcB.E1

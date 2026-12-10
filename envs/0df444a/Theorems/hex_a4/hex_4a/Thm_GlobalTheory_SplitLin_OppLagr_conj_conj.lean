@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_4a.Thm_GlobalTheory_SplitLin_OppLagr_conj_conj
 -- name    : GlobalTheory.SplitLin.OppLagr.conj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:08:19.40548+00:00
 -- url     : https://prove2.me/theorems/a44a0a86-3565-5e0a-9fe9-8c1686e32d6a

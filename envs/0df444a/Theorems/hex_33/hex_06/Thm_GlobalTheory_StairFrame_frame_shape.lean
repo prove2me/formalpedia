@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_06.Thm_GlobalTheory_StairFrame_frame_shape
 -- name    : GlobalTheory.StairFrame.frame_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:14:11.641423+00:00
 -- url     : https://prove2.me/theorems/3306d45b-35f4-5a7d-be70-481a3f27b60e

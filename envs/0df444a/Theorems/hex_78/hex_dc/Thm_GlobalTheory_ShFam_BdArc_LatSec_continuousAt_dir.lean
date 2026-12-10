@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_dc.Thm_GlobalTheory_ShFam_BdArc_LatSec_continuousAt_dir
 -- name    : GlobalTheory.ShFam.BdArc.LatSec.continuousAt_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:08:03.899427+00:00
 -- url     : https://prove2.me/theorems/78dcc8b2-58e2-58ba-8ab9-17acccd5c6d8

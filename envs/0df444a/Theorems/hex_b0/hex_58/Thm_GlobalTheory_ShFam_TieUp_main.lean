@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_58.Thm_GlobalTheory_ShFam_TieUp_main
 -- name    : GlobalTheory.ShFam.TieUp.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:45:59.402575+00:00
 -- url     : https://prove2.me/theorems/b0582707-a49e-51cf-9110-7ef2f41d2a5c

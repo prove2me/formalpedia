@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_3b.Thm_GlobalTheory_CompanionTheory_ClozelHerm_exists_isHerm
 -- name    : GlobalTheory.CompanionTheory.ClozelHerm.exists_isHerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:41:44.489808+00:00
 -- url     : https://prove2.me/theorems/c43bc70d-a15a-5441-bb9d-0985ce1838fc

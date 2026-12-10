@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f3.Thm_GlobalTheory_LocM_InvFun_eval_equiv
 -- name    : GlobalTheory.LocM.InvFun.eval_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:10:55.204745+00:00
 -- url     : https://prove2.me/theorems/a9f3c4e6-c5b7-5fd5-8956-9590b9db0da0

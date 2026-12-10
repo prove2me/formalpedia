@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_fa.Thm_GlobalTheory_GalOne_identity_of_frConst_ofFive
 -- name    : GlobalTheory.GalOne.identity_of_frConst_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:34:58.333832+00:00
 -- url     : https://prove2.me/theorems/12faf99e-43be-596d-8047-62a2f4f2d2e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_72.Thm_Formalism_MainNotions_Proposition5Numerics_posTL_surj
 -- name    : Formalism.MainNotions.Proposition5Numerics.posTL_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:46:30.603727+00:00
 -- url     : https://prove2.me/theorems/f3725807-0430-5cf4-9dc4-a17f6e2e770d

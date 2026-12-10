@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c3.Thm_GlobalTheory_MBLow_TranslBound_dualMap_comp
 -- name    : GlobalTheory.MBLow.TranslBound.dualMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:26:24.29001+00:00
 -- url     : https://prove2.me/theorems/dbc3ca40-49bc-5700-ab72-959b96a94383

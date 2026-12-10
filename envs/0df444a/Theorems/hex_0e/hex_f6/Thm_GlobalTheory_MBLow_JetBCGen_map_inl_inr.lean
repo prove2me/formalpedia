@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f6.Thm_GlobalTheory_MBLow_JetBCGen_map_inl_inr
 -- name    : GlobalTheory.MBLow.JetBCGen.map_inl_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:08:10.753943+00:00
 -- url     : https://prove2.me/theorems/0ef69d17-3aeb-5522-b675-30dd4f1db6c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_7b.Thm_GlobalTheory_Mem_Col2_HAt_UpMove_upCl_of_crd
 -- name    : GlobalTheory.Mem.Col2.HAt.UpMove.upCl_of_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:07:24.103586+00:00
 -- url     : https://prove2.me/theorems/d07be637-a9be-5ae4-9da0-95c38106fc0d

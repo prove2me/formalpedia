@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_b0.Thm_GlobalTheory_T_residue_degree_fst_eq_finrank
 -- name    : GlobalTheory.T.residue_degree_fst_eq_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:48:41.097268+00:00
 -- url     : https://prove2.me/theorems/69b00668-227c-5f3a-8c89-ecdf6e1737d7

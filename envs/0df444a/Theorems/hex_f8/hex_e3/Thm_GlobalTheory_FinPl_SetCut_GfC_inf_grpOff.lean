@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e3.Thm_GlobalTheory_FinPl_SetCut_GfC_inf_grpOff
 -- name    : GlobalTheory.FinPl.SetCut.GfC_inf_grpOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:08:56.069521+00:00
 -- url     : https://prove2.me/theorems/f8e39ef6-dce0-5c94-a610-9dde952c5d1d

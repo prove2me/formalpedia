@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_19.Thm_GlobalTheory_DblPolArch_hasFDerivAt_restr
 -- name    : GlobalTheory.DblPolArch.hasFDerivAt_restr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:02:58.950477+00:00
 -- url     : https://prove2.me/theorems/8c19252c-ab68-5721-8ab4-b9472c969de7

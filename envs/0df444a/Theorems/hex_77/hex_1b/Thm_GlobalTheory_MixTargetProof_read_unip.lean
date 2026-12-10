@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_1b.Thm_GlobalTheory_MixTargetProof_read_unip
 -- name    : GlobalTheory.MixTargetProof.read_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:08:34.478157+00:00
 -- url     : https://prove2.me/theorems/771b0b56-abf8-5db7-8f62-dfe540e104d8

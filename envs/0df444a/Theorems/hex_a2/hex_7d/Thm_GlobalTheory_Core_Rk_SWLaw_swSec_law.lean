@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_7d.Thm_GlobalTheory_Core_Rk_SWLaw_swSec_law
 -- name    : GlobalTheory.Core.Rk.SWLaw.swSec_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:45:52.950936+00:00
 -- url     : https://prove2.me/theorems/a27d702a-925d-5c64-89dd-99d58f310b6b

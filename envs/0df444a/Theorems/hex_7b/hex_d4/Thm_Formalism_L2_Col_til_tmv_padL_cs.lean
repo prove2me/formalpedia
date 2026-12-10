@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d4.Thm_Formalism_L2_Col_til_tmv_padL_cs
 -- name    : Formalism.L2.Col.til_tmv_padL_cs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:06:02.454177+00:00
 -- url     : https://prove2.me/theorems/7bd4765d-206f-57ea-91b6-62045fa62957

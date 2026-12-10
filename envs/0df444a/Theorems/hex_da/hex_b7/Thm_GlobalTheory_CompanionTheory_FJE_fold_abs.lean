@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b7.Thm_GlobalTheory_CompanionTheory_FJE_fold_abs
 -- name    : GlobalTheory.CompanionTheory.FJE.fold_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:06:27.576655+00:00
 -- url     : https://prove2.me/theorems/dab79d22-7d93-579c-b55c-ad385777b9e9

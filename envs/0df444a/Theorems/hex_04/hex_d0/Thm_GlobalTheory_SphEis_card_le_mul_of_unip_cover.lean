@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d0.Thm_GlobalTheory_SphEis_card_le_mul_of_unip_cover
 -- name    : GlobalTheory.SphEis.card_le_mul_of_unip_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:26:04.740375+00:00
 -- url     : https://prove2.me/theorems/04d0010f-4725-5fe9-b36a-1fd0170160f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_12.Thm_GlobalTheory_LocM_Check_tau_inj
 -- name    : GlobalTheory.LocM.Check.tau_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:10:02.094876+00:00
 -- url     : https://prove2.me/theorems/50128bb2-d7ac-5c19-852d-f64bcecb4d58

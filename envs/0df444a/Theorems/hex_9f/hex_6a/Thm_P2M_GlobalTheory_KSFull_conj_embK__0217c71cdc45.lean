@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_6a.Thm_P2M_GlobalTheory_KSFull_conj_embK__0217c71cdc45
 -- name    : P2M_GlobalTheory_KSFull_conj_embK__0217c71cdc45
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:11:49.119173+00:00
 -- url     : https://prove2.me/theorems/9f6a3909-ad5c-5123-b53a-afea9bc560be

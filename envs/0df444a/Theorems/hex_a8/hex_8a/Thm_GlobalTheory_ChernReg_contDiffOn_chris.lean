@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8a.Thm_GlobalTheory_ChernReg_contDiffOn_chris
 -- name    : GlobalTheory.ChernReg.contDiffOn_chris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:03:46.737331+00:00
 -- url     : https://prove2.me/theorems/a88a1c24-b003-510c-bdec-c9a80a8636f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b9.Thm_GlobalTheory_DatAtAll_nonempty_datAt_of_isNoetherianRing
 -- name    : GlobalTheory.DatAtAll.nonempty_datAt_of_isNoetherianRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:04:08.17118+00:00
 -- url     : https://prove2.me/theorems/bab93202-c07c-55ff-8b27-7a93e27cfc7c

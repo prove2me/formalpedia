@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b7.Thm_GlobalTheory_DblTargetTheta_diag_eq_mixT
 -- name    : GlobalTheory.DblTargetTheta.diag_eq_mixT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:08:52.204787+00:00
 -- url     : https://prove2.me/theorems/6bb73429-f82b-54a1-bc29-771c613efa81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_5b.Thm_GlobalTheory_GoodMetric_RepBundle_eventually_mem
 -- name    : GlobalTheory.GoodMetric.RepBundle.eventually_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:38:29.291057+00:00
 -- url     : https://prove2.me/theorems/8e5b6c88-6d99-56b7-abc7-c93173d94a17

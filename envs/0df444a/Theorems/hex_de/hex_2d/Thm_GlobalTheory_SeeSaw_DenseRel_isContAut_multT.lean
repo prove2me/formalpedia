@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_2d.Thm_GlobalTheory_SeeSaw_DenseRel_isContAut_multT
 -- name    : GlobalTheory.SeeSaw.DenseRel.isContAut_multT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:31:32.830041+00:00
 -- url     : https://prove2.me/theorems/de2d04b6-7c02-59b9-ba3a-4b00877beba0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_08.Thm_GlobalTheory_MBLow_TranslBound_good_red
 -- name    : GlobalTheory.MBLow.TranslBound.good_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:52:31.514008+00:00
 -- url     : https://prove2.me/theorems/ca086597-a311-58bb-b7f5-654d2e1de123

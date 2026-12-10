@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_53.Thm_GlobalTheory_T_weil_representation_pair_unitary
 -- name    : GlobalTheory.T.weil_representation_pair_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:54:08.212759+00:00
 -- url     : https://prove2.me/theorems/4053dd29-6752-54ed-ab39-522c415d63bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_54.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_SliceReg_normInf_s_le_5236bfdb4964
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_SliceReg_normInf_s_le_5236bfdb4964
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:35:08.572669+00:00
 -- url     : https://prove2.me/theorems/55547b5a-f843-5d86-b653-2098586074ae

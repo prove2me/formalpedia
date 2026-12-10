@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_61.Thm_GlobalTheory_HeckeSup_phiW_eq
 -- name    : GlobalTheory.HeckeSup.phiW_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:02:45.804834+00:00
 -- url     : https://prove2.me/theorems/f4619051-604a-53f9-a293-6514144e9e58

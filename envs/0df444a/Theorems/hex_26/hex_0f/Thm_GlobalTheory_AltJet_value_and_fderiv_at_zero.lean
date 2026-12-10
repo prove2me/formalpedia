@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_0f.Thm_GlobalTheory_AltJet_value_and_fderiv_at_zero
 -- name    : GlobalTheory.AltJet.value_and_fderiv_at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:12:56.008043+00:00
 -- url     : https://prove2.me/theorems/260f7eda-8591-521d-af56-47fe5d4992b1

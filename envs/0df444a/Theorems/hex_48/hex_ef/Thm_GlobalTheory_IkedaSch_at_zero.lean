@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ef.Thm_GlobalTheory_IkedaSch_at_zero
 -- name    : GlobalTheory.IkedaSch.at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:18:37.982349+00:00
 -- url     : https://prove2.me/theorems/48efdec3-e00f-5495-ba23-19e270688b1d

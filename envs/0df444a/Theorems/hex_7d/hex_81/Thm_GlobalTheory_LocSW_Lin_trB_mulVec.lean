@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_81.Thm_GlobalTheory_LocSW_Lin_trB_mulVec
 -- name    : GlobalTheory.LocSW.Lin.trB_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:45:55.330718+00:00
 -- url     : https://prove2.me/theorems/7d81a591-dfa1-5898-a3d5-acb77bd41940

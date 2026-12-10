@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_1c.Thm_Formalism_L2_Ker_md_no_g
 -- name    : Formalism.L2.Ker.md_no_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:47:22.324486+00:00
 -- url     : https://prove2.me/theorems/9e1c4ac5-e89a-52f2-90bc-ce43d71bb7ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ad.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_position_le_segment_end
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.position_le_segment_end
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:44:29.818147+00:00
 -- url     : https://prove2.me/theorems/97ad3c35-5b2f-50d8-98fa-02ad3fef0273

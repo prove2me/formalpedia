@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f4.Thm_GlobalTheory_T_torusEntryRatio_integral_at_unramified_place
 -- name    : GlobalTheory.T.torusEntryRatio_integral_at_unramified_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:15:13.869092+00:00
 -- url     : https://prove2.me/theorems/f7f4920b-3ce9-58f8-b9a7-a8a6d9e1c057

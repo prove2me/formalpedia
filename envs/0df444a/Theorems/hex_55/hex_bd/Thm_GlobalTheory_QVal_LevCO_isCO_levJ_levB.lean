@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_bd.Thm_GlobalTheory_QVal_LevCO_isCO_levJ_levB
 -- name    : GlobalTheory.QVal.LevCO.isCO_levJ_levB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:08:27.131483+00:00
 -- url     : https://prove2.me/theorems/55bd5068-5013-5330-92da-8180c4ca1cc1

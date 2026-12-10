@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_9d.Thm_GlobalTheory_MBLow_JetBCGen_valR_secRel
 -- name    : GlobalTheory.MBLow.JetBCGen.valR_secRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:08:54.222164+00:00
 -- url     : https://prove2.me/theorems/609d23e6-f073-54da-9910-4ad2fb8ef068

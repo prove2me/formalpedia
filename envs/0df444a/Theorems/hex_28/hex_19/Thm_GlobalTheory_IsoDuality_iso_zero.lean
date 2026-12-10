@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_19.Thm_GlobalTheory_IsoDuality_iso_zero
 -- name    : GlobalTheory.IsoDuality.iso_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:05:28.923729+00:00
 -- url     : https://prove2.me/theorems/28197b8d-0598-5209-a8ac-78dbeb92e353

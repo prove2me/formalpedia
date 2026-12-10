@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_82.Thm_GlobalTheory_DblPolArch_mul_blk_inl
 -- name    : GlobalTheory.DblPolArch.mul_blk_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:02:35.142879+00:00
 -- url     : https://prove2.me/theorems/ff82779e-c69b-54cb-aa2b-1178ce071365

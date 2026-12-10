@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ed.Thm_GlobalTheory_AdTh_ShortSeriesCore_thetaKO_eq_short_series_core_nc
 -- name    : GlobalTheory.AdTh.ShortSeriesCore.thetaKO_eq_short_series_core_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:25:08.428995+00:00
 -- url     : https://prove2.me/theorems/a9eda6bf-18d1-591a-bbe1-72cb1f811e7d

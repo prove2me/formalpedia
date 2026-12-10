@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_56.Thm_Formalism_L2_Col_tam_diaL
 -- name    : Formalism.L2.Col.tam_diaL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:41:39.165425+00:00
 -- url     : https://prove2.me/theorems/58561a3c-33aa-5ef3-8126-847bab2d11e8

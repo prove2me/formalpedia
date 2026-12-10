@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_65.Thm_Formalism_L2_Ker_lamQB_eq
 -- name    : Formalism.L2.Ker.lamQB_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:42:41.130018+00:00
 -- url     : https://prove2.me/theorems/d4650ea0-834a-5711-b2c6-e97bbc8da0c1

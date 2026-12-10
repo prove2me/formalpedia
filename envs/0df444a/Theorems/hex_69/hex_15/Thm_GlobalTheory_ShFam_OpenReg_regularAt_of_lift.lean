@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_15.Thm_GlobalTheory_ShFam_OpenReg_regularAt_of_lift
 -- name    : GlobalTheory.ShFam.OpenReg.regularAt_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:08:51.692617+00:00
 -- url     : https://prove2.me/theorems/691543cd-fa88-517a-bbf8-62c8d1b2f12e

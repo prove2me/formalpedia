@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_43.Thm_PositivityTheory_RgUd_TP_Nil_Four_D_sub
 -- name    : PositivityTheory.RgUd.TP.Nil.Four.D_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:33:11.810016+00:00
 -- url     : https://prove2.me/theorems/dd43acef-d532-546a-8124-060ed144f693

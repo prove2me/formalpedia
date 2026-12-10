@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_98.Thm_GlobalTheory_DeRham_ksRegular_of_isAbelianScheme_ring
 -- name    : GlobalTheory.DeRham.ksRegular_of_isAbelianScheme_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:12:08.04261+00:00
 -- url     : https://prove2.me/theorems/cb981874-925d-5661-aa8c-96a429951c4c

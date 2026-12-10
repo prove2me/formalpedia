@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_39.Thm_GlobalTheory_BottomDeg_classSum_vanish_off_finite
 -- name    : GlobalTheory.BottomDeg.classSum_vanish_off_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:02:39.040428+00:00
 -- url     : https://prove2.me/theorems/fc397ee7-bca6-597c-8953-4a4ca9025c3e

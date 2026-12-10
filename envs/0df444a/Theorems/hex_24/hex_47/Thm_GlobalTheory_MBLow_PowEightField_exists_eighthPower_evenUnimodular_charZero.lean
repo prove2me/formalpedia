@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_47.Thm_GlobalTheory_MBLow_PowEightField_exists_eighthPower_evenUnimodular_charZero
 -- name    : GlobalTheory.MBLow.PowEightField.exists_eighthPower_evenUnimodular_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:20:54.279031+00:00
 -- url     : https://prove2.me/theorems/24472ea3-8e13-5b17-9d22-4268cef62850

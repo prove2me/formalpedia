@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ed.Thm_GlobalTheory_AbDual_IsCorrForm_unique
 -- name    : GlobalTheory.AbDual.IsCorrForm.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:49:22.376576+00:00
 -- url     : https://prove2.me/theorems/83edb6d0-da02-5fff-8cd4-528334149263

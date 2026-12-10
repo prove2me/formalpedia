@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_18.Thm_GlobalTheory_LieIndex_isTangent_iff
 -- name    : GlobalTheory.LieIndex.isTangent_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:43:43.153663+00:00
 -- url     : https://prove2.me/theorems/4318ac84-6384-56a4-8eda-c5b9c5a7a651

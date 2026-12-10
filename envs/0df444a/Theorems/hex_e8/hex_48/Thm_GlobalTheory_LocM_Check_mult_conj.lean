@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_48.Thm_GlobalTheory_LocM_Check_mult_conj
 -- name    : GlobalTheory.LocM.Check.mult_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:08:54.423533+00:00
 -- url     : https://prove2.me/theorems/e84888b4-a134-550e-a745-02972e2db032

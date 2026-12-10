@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d1.Thm_GlobalTheory_Hk3_HeckeRowsClose_exists_heckeIntertwiningDefinite_of_liftInteg
 -- name    : GlobalTheory.Hk3.HeckeRowsClose.exists_heckeIntertwiningDefinite_of_liftInteg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T14:01:49.605315+00:00
 -- url     : https://prove2.me/theorems/b9d11d0d-94fc-52be-a34b-bc3f496f1f72

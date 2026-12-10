@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e2.Thm_GlobalTheory_UnitCharCong_exists_unit
 -- name    : GlobalTheory.UnitCharCong.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:22:39.416613+00:00
 -- url     : https://prove2.me/theorems/49e2cb83-5bd8-517c-abc7-f43c650b7995

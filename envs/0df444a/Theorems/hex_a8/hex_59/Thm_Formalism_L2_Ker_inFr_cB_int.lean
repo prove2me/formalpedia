@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_59.Thm_Formalism_L2_Ker_inFr_cB_int
 -- name    : Formalism.L2.Ker.inFr_cB_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:46:19.437543+00:00
 -- url     : https://prove2.me/theorems/a85993bb-a201-5206-8375-1df7ff60ef6b

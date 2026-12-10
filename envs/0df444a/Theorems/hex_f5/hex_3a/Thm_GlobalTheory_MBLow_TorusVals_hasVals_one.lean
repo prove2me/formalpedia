@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_3a.Thm_GlobalTheory_MBLow_TorusVals_hasVals_one
 -- name    : GlobalTheory.MBLow.TorusVals.hasVals_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:15:48.23838+00:00
 -- url     : https://prove2.me/theorems/f53a24ea-360c-5cfe-8769-6a488815c36a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_39.Thm_GlobalTheory_KeepOrth_lieD_coef
 -- name    : GlobalTheory.KeepOrth.lieD_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:04:23.074909+00:00
 -- url     : https://prove2.me/theorems/d039a371-c892-5e09-a887-d027dff247e7

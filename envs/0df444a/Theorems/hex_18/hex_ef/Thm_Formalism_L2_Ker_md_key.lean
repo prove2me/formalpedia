@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ef.Thm_Formalism_L2_Ker_md_key
 -- name    : Formalism.L2.Ker.md_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:49:48.579774+00:00
 -- url     : https://prove2.me/theorems/18effc68-1afa-5840-8da7-076c000d6560

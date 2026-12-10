@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b9.Thm_GlobalTheory_ArcCM_numGood_of_famQ
 -- name    : GlobalTheory.ArcCM.numGood_of_famQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:27.622315+00:00
 -- url     : https://prove2.me/theorems/e7b9dcb8-e222-5815-a795-c07de61fe970

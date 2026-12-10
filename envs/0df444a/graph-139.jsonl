@@ -9193,26 +9193,26 @@
 {"parent": "UpperTheory.exists_numberField_extension_place_frobenius_degree", "child": "Development_AutomorphicArithmetic_WhittakerHecke_ExistsNumberFieldExtensionPlaceFrobeniusDegree", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.exists_numberField_extension_place_frobenius_degree", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_EqOfRootCongrOfDerivUnitStatement", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.exists_numberField_extension_place_frobenius_degree", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NotMemSqOfDerivativeStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FockPolynomialVectorTestThetaZeroEqThetaSeriesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelDatumVectorEqThetaOfTestFunctionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AdelicZakThetaExistsUniqueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FockPolynomialVectorLawsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ReadOffFormsAutomorphicInverseMultiplier", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsVacuaAndMultipliers", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelThetaSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelTestFunctionFiniteSumEquivariantStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ReadOffFormsAutomorphicInverseMultiplierStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsTrivialAtLevelUnitaryTransportSelfDualStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CompAtOfFin", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "GlobalTheory.Up.IsPole.rmul", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_SelfDualLatticesAtLevelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_WeilPairLevelTrivialMapsLevelVectorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsAdelicMatrix", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RevPosRevPos", "via": ["statement"]}
-{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ThetaKernelOrthonormalFrameInDomainPeriodLinearStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FockPolynomialVectorTestThetaZeroEqThetaSeriesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelDatumVectorEqThetaOfTestFunctionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AdelicZakThetaExistsUniqueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FockPolynomialVectorLawsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ReadOffFormsAutomorphicInverseMultiplier", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsVacuaAndMultipliers", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelThetaSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelTestFunctionFiniteSumEquivariantStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ReadOffFormsAutomorphicInverseMultiplierStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsTrivialAtLevelUnitaryTransportSelfDualStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CompAtOfFin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "GlobalTheory.Up.IsPole.rmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_SelfDualLatticesAtLevelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_WeilPairLevelTrivialMapsLevelVectorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsAdelicMatrix", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RevPosRevPos", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.readOffForms_automorphic_inverse_multiplier", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ThetaKernelOrthonormalFrameInDomainPeriodLinearStatement", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.galBAction_smul", "child": "GroundTheory_PAdicHodge_BdRTGalois", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.galBAction_smul", "child": "GroundTheory_PAdicHodge_ACrisBdRGalois", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.galBAction_smul", "child": "GroundTheory_PAdicHodge_BCrisGalois", "via": ["solution", "statement"]}
@@ -11589,7 +11589,7 @@
 {"parent": "Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.BwdCut.mapL_lf", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_PartnerCountP", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.BwdCut.mapL_lf", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_SaturatedPf", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Ar_abelian__LevelModel_exists_levelLaws_at_lift_6c38869d389b", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsLevelSubgroup", "via": ["solution", "statement"]}
-{"parent": "P2M_GlobalTheory_CompanionTheory_Ar_abelian__LevelModel_exists_levelLaws_at_lift_6c38869d389b", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["statement"]}
+{"parent": "P2M_GlobalTheory_CompanionTheory_Ar_abelian__LevelModel_exists_levelLaws_at_lift_6c38869d389b", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Ar_abelian__LevelModel_exists_levelLaws_at_lift_6c38869d389b", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_AbsAZero", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Ar_abelian__LevelModel_exists_levelLaws_at_lift_6c38869d389b", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_VolPairExAndFinVol", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Ar_abelian__LevelModel_exists_levelLaws_at_lift_6c38869d389b", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsUniformisationDictionaryCharacterLaws", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_fa.Thm_GlobalTheory_MBLow_TanGauge_pickJ_congr
 -- name    : GlobalTheory.MBLow.TanGauge.pickJ_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:06:55.519785+00:00
 -- url     : https://prove2.me/theorems/b3fa5ef1-b6b9-5785-a33a-ddaba4bfb8b2

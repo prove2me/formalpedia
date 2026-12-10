@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_89.Thm_GlobalTheory_MBLow_EpsVal_le_sec
 -- name    : GlobalTheory.MBLow.EpsVal.le_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:12:49.006541+00:00
 -- url     : https://prove2.me/theorems/818930fd-dc33-5cf1-98e7-47b275a5fb52

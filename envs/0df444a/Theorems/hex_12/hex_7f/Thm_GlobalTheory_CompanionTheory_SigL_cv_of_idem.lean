@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_7f.Thm_GlobalTheory_CompanionTheory_SigL_cv_of_idem
 -- name    : GlobalTheory.CompanionTheory.SigL.cv_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:53:14.919656+00:00
 -- url     : https://prove2.me/theorems/127fb401-d34e-5fd1-b809-ed72c4c9bef3

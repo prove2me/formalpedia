@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_44.Thm_GlobalTheory_TanLinComb_scale_one_comp
 -- name    : GlobalTheory.TanLinComb.scale_one_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:04:48.998637+00:00
 -- url     : https://prove2.me/theorems/72448268-41fb-5a1d-ad69-a89c53247959

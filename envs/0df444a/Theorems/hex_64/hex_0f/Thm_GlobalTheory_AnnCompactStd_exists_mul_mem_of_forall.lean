@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_0f.Thm_GlobalTheory_AnnCompactStd_exists_mul_mem_of_forall
 -- name    : GlobalTheory.AnnCompactStd.exists_mul_mem_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:42:51.080011+00:00
 -- url     : https://prove2.me/theorems/640ff080-60db-5a1e-979b-f3046e7bcfe7

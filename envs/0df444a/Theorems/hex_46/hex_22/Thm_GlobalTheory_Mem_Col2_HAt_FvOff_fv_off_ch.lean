@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_22.Thm_GlobalTheory_Mem_Col2_HAt_FvOff_fv_off_ch
 -- name    : GlobalTheory.Mem.Col2.HAt.FvOff.fv_off_ch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:07:30.537043+00:00
 -- url     : https://prove2.me/theorems/4622097b-68ae-59b5-b35e-3d7e38dd6f7f

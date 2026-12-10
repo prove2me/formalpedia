@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ec.Thm_GlobalTheory_BigTop_Fun_IPbProof_La_le_three
 -- name    : GlobalTheory.BigTop.Fun.IPbProof.La_le_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:49:18.894852+00:00
 -- url     : https://prove2.me/theorems/23eca555-5c20-54b7-b26c-b6bd86f3938b

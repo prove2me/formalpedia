@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a0.Thm_GlobalTheory_Published_discreteSpectrumGLTwo_of_cuspidalSpectrum
 -- name    : GlobalTheory.Published.discreteSpectrumGLTwo_of_cuspidalSpectrum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:07:36.229647+00:00
 -- url     : https://prove2.me/theorems/08a04b5b-39a9-56ce-bbb0-c3427480cbce

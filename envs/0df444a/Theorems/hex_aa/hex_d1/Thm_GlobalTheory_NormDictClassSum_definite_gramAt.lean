@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d1.Thm_GlobalTheory_NormDictClassSum_definite_gramAt
 -- name    : GlobalTheory.NormDictClassSum.definite_gramAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:10:14.16403+00:00
 -- url     : https://prove2.me/theorems/aad1bbda-049b-5e8d-a07c-e5cc95736ed0

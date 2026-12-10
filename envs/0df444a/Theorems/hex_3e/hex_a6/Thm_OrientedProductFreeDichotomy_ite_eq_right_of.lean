@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a6.Thm_OrientedProductFreeDichotomy_ite_eq_right_of
 -- name    : OrientedProductFreeDichotomy.ite_eq_right_of
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:44:25.808366+00:00
 -- url     : https://prove2.me/theorems/3ea62c9b-d12e-5f3a-b02e-fe0ed22ab348

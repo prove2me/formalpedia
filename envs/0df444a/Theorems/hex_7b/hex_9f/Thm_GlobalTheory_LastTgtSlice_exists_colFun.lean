@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9f.Thm_GlobalTheory_LastTgtSlice_exists_colFun
 -- name    : GlobalTheory.LastTgtSlice.exists_colFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:18:27.926251+00:00
 -- url     : https://prove2.me/theorems/7b9ff870-be05-52d7-8401-9327e3050fac

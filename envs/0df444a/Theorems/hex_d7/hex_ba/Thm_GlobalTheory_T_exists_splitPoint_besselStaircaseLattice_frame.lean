@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ba.Thm_GlobalTheory_T_exists_splitPoint_besselStaircaseLattice_frame
 -- name    : GlobalTheory.T.exists_splitPoint_besselStaircaseLattice_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:06:30.98105+00:00
 -- url     : https://prove2.me/theorems/d7ba12b9-cd51-57a5-b295-634310c3ddef

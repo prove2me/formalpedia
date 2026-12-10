@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_75.Thm_Formalism_MainNotions_Proposition5Numerics_posTL_win
 -- name    : Formalism.MainNotions.Proposition5Numerics.posTL_win
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:02:41.568677+00:00
 -- url     : https://prove2.me/theorems/8f75bd6d-1906-57a4-b21b-13c94fadc2db

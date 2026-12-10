@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1b.Thm_GlobalTheory_IdemSupp_pl_mul_eq
 -- name    : GlobalTheory.IdemSupp.pl_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:10:07.613485+00:00
 -- url     : https://prove2.me/theorems/431b51b6-6b12-5325-8c44-9270081ed492

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_2e.Thm_GlobalTheory_LocSW_Lin_isLocallyConstant_linOm
 -- name    : GlobalTheory.LocSW.Lin.isLocallyConstant_linOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:10:05.933675+00:00
 -- url     : https://prove2.me/theorems/102e84c9-ce5f-5de3-a491-0c0d3ecc52fe

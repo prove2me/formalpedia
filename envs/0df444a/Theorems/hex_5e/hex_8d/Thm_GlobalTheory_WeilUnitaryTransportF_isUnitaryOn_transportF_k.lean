@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8d.Thm_GlobalTheory_WeilUnitaryTransportF_isUnitaryOn_transportF_k
 -- name    : GlobalTheory.WeilUnitaryTransportF.isUnitaryOn_transportF_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:23:40.613028+00:00
 -- url     : https://prove2.me/theorems/5e8d1e69-7a33-58c7-ab8e-f4739a14bdae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f0.Thm_Formalism_L2_Col_tilPtY_deco
 -- name    : Formalism.L2.Col.tilPtY_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:10:46.591612+00:00
 -- url     : https://prove2.me/theorems/2ff0d8e1-a0f7-5087-8abc-9eadc7333f59

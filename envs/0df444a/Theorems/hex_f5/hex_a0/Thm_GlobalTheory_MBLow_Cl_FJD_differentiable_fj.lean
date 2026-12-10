@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_a0.Thm_GlobalTheory_MBLow_Cl_FJD_differentiable_fj
 -- name    : GlobalTheory.MBLow.Cl.FJD.differentiable_fj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:05:48.410332+00:00
 -- url     : https://prove2.me/theorems/f5a0c84f-5d42-5443-8816-03235400288e

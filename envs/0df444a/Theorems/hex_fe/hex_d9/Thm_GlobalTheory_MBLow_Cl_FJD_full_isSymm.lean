@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d9.Thm_GlobalTheory_MBLow_Cl_FJD_full_isSymm
 -- name    : GlobalTheory.MBLow.Cl.FJD.full_isSymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:08:54.395505+00:00
 -- url     : https://prove2.me/theorems/fed9fcf7-e43f-5e5c-ba72-75514ec1037f

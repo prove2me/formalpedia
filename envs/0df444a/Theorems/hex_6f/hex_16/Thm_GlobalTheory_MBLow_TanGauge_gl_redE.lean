@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_16.Thm_GlobalTheory_MBLow_TanGauge_gl_redE
 -- name    : GlobalTheory.MBLow.TanGauge.gl_redE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:12:59.12718+00:00
 -- url     : https://prove2.me/theorems/6f16b007-7d50-5de1-b10b-cdcff8bd7c8a

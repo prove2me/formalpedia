@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_47.Thm_GlobalTheory_CompanionTheory_PairMult_CenScal_leftMulLetter_apply
 -- name    : GlobalTheory.CompanionTheory.PairMult.CenScal.leftMulLetter_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:47:01.587393+00:00
 -- url     : https://prove2.me/theorems/8b47c95d-2dac-57ec-825a-403e39edb254

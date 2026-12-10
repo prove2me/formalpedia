@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2a.Thm_PositivityTheory_RgJS_rigid
 -- name    : PositivityTheory.RgJS.rigid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:23:05.09222+00:00
 -- url     : https://prove2.me/theorems/272a21a8-f0f1-5038-9d62-80243544c36e

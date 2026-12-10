@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_80.Thm_OrientedProductFreeDichotomy_cardFinAux_zero_of_false
 -- name    : OrientedProductFreeDichotomy.cardFinAux_zero_of_false
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:44:05.458252+00:00
 -- url     : https://prove2.me/theorems/4a80a895-5011-5646-bbac-047b1bd138ef

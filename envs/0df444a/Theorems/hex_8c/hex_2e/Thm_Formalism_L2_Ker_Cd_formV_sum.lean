@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_2e.Thm_Formalism_L2_Ker_Cd_formV_sum
 -- name    : Formalism.L2.Ker.Cd.formV_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:03:15.829274+00:00
 -- url     : https://prove2.me/theorems/8c2e52b8-e90f-5f67-bec2-7f102a8735ba

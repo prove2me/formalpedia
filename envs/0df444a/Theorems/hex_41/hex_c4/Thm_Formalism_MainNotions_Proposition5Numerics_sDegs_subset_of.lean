@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c4.Thm_Formalism_MainNotions_Proposition5Numerics_sDegs_subset_of
 -- name    : Formalism.MainNotions.Proposition5Numerics.sDegs_subset_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:46:47.753506+00:00
 -- url     : https://prove2.me/theorems/41c4f39c-b212-5c4d-b272-a5c58533ff22

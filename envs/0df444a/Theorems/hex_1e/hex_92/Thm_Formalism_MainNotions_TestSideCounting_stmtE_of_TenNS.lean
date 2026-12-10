@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_92.Thm_Formalism_MainNotions_TestSideCounting_stmtE_of_TenNS
 -- name    : Formalism.MainNotions.TestSideCounting.stmtE_of_TenNS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T05:44:56.896281+00:00
 -- url     : https://prove2.me/theorems/1e920dd6-3a82-5894-bb12-bd184fa2c443

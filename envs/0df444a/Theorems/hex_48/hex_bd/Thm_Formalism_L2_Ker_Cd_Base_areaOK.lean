@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_bd.Thm_Formalism_L2_Ker_Cd_Base_areaOK
 -- name    : Formalism.L2.Ker.Cd.Base.areaOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:01:45.428928+00:00
 -- url     : https://prove2.me/theorems/48bd9dc2-eb16-5f30-8946-2b09fba704e7

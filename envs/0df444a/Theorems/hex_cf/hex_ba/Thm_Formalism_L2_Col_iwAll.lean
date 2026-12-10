@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ba.Thm_Formalism_L2_Col_iwAll
 -- name    : Formalism.L2.Col.iwAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:59:06.306168+00:00
 -- url     : https://prove2.me/theorems/cfbae6de-85b8-5397-a915-e5838b3c7b60

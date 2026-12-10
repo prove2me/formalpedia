@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_2a.Thm_GlobalTheory_MBLow_FieldIso_redE_cpt
 -- name    : GlobalTheory.MBLow.FieldIso.redE_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:14:42.065396+00:00
 -- url     : https://prove2.me/theorems/f42acc5c-04b5-5898-a327-76b2184a4450

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_81.Thm_GlobalTheory_DRFlag_Atlas_exists_xF
 -- name    : GlobalTheory.DRFlag.Atlas.exists_xF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:07:11.781494+00:00
 -- url     : https://prove2.me/theorems/1c81bbd3-f5d5-542a-b1e1-257bccf8610f

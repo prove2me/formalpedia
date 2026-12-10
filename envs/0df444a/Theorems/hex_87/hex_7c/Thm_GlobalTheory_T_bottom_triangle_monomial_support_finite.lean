@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7c.Thm_GlobalTheory_T_bottom_triangle_monomial_support_finite
 -- name    : GlobalTheory.T.bottom_triangle_monomial_support_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:31:02.568272+00:00
 -- url     : https://prove2.me/theorems/877c1cf6-7173-52cb-8f57-180a22630b26

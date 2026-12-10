@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_27.Thm_GlobalTheory_UnipKill_scaleDecomp
 -- name    : GlobalTheory.UnipKill.scaleDecomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:36:06.681505+00:00
 -- url     : https://prove2.me/theorems/2027355e-e822-5fd9-9786-d4cc62f6662a

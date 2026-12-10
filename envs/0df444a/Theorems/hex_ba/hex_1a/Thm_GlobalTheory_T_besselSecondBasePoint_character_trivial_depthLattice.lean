@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_1a.Thm_GlobalTheory_T_besselSecondBasePoint_character_trivial_depthLattice
 -- name    : GlobalTheory.T.besselSecondBasePoint_character_trivial_depthLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:44:40.460419+00:00
 -- url     : https://prove2.me/theorems/ba1a7d0b-4433-564a-957a-76d85b047584

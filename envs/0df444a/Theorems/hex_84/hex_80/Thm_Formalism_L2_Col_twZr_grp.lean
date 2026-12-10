@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_80.Thm_Formalism_L2_Col_twZr_grp
 -- name    : Formalism.L2.Col.twZr_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:04:56.606527+00:00
 -- url     : https://prove2.me/theorems/8480b377-113e-52aa-9741-ff279a809586

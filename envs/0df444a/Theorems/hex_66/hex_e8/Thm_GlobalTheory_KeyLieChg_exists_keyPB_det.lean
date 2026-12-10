@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e8.Thm_GlobalTheory_KeyLieChg_exists_keyPB_det
 -- name    : GlobalTheory.KeyLieChg.exists_keyPB_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:11:06.98141+00:00
 -- url     : https://prove2.me/theorems/66e8b5f7-19b4-5778-9783-35a8ed9f2735

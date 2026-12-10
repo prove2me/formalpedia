@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6f.Thm_GlobalTheory_LinExactAt_chartAt
 -- name    : GlobalTheory.LinExactAt.chartAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:02:54.071572+00:00
 -- url     : https://prove2.me/theorems/946f668f-f12b-59ef-8897-0e759b392de3

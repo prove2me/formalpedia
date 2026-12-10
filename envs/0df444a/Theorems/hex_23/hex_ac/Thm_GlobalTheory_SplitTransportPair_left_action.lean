@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ac.Thm_GlobalTheory_SplitTransportPair_left_action
 -- name    : GlobalTheory.SplitTransportPair.left_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:35:12.179658+00:00
 -- url     : https://prove2.me/theorems/23ac5ad3-6718-507b-96d4-786275101a16

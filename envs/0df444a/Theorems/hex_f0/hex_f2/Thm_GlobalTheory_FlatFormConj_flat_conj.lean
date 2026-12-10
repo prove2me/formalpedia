@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f2.Thm_GlobalTheory_FlatFormConj_flat_conj
 -- name    : GlobalTheory.FlatFormConj.flat_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:33:19.219567+00:00
 -- url     : https://prove2.me/theorems/f0f2c921-f2a5-5bec-8a23-d5a139abf135

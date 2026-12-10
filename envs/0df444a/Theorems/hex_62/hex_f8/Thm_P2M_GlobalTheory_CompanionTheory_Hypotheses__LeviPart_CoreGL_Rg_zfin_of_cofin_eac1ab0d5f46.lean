@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f8.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_zfin_of_cofin_eac1ab0d5f46
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_zfin_of_cofin_eac1ab0d5f46
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:34:26.36438+00:00
 -- url     : https://prove2.me/theorems/62f87acf-9b5e-564d-aa53-c27a2be1a13b

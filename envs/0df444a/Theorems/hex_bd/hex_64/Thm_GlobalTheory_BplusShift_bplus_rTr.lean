@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_64.Thm_GlobalTheory_BplusShift_bplus_rTr
 -- name    : GlobalTheory.BplusShift.bplus_rTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:07:43.437688+00:00
 -- url     : https://prove2.me/theorems/bd648600-72e9-5ffd-ac6b-58dc434b48eb

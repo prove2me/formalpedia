@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_94.Thm_GlobalTheory_LieIndex_neg_ne
 -- name    : GlobalTheory.LieIndex.neg_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:47:44.203838+00:00
 -- url     : https://prove2.me/theorems/239459dc-7d91-51f2-9064-1de040c1f056

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_3f.Thm_UpperTheory_ConvolutionTheory_Rs_unb
 -- name    : UpperTheory.ConvolutionTheory.Rs.unb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:09:06.34118+00:00
 -- url     : https://prove2.me/theorems/973fe846-742b-5b83-bb44-2f207b5967ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_51.Thm_GlobalTheory_T_rationalLift_readings_scale_classSum_eigenspaces
 -- name    : GlobalTheory.T.rationalLift_readings_scale_classSum_eigenspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:21:11.894298+00:00
 -- url     : https://prove2.me/theorems/b751b7f0-f8dc-513d-b054-7d472017822c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e7.Thm_GlobalTheory_MBLow_BaseChRig_valR_map
 -- name    : GlobalTheory.MBLow.BaseChRig.valR_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:47:30.185214+00:00
 -- url     : https://prove2.me/theorems/61e7a7b4-3878-530d-88d4-a2f58808ff80

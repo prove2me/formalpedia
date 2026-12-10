@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_03.Thm_GlobalTheory_MBLow_DimZero_subsingleton_A
 -- name    : GlobalTheory.MBLow.DimZero.subsingleton_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:04:07.512995+00:00
 -- url     : https://prove2.me/theorems/8f03d2b5-feab-586e-96f5-bd3257dfef27

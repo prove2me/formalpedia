@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_bf.Thm_GlobalTheory_CompanionTheory_FJE_PcShear_zc_sh
 -- name    : GlobalTheory.CompanionTheory.FJE.PcShear.zc_sh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:07:32.096928+00:00
 -- url     : https://prove2.me/theorems/5abfb65b-39ae-5233-9f19-6b2a005da78d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3b.Thm_GlobalTheory_ClsCoreFromMix_mixS_smul_loc
 -- name    : GlobalTheory.ClsCoreFromMix.mixS_smul_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:00:00.305492+00:00
 -- url     : https://prove2.me/theorems/b13bf4ce-a687-5197-b591-9bd754760da0

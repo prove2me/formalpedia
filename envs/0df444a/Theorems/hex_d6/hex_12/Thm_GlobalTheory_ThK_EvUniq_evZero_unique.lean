@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_12.Thm_GlobalTheory_ThK_EvUniq_evZero_unique
 -- name    : GlobalTheory.ThK.EvUniq.evZero_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:21:30.466097+00:00
 -- url     : https://prove2.me/theorems/d6126ab7-f2bb-56e5-b3c2-4a1dcfc1c170

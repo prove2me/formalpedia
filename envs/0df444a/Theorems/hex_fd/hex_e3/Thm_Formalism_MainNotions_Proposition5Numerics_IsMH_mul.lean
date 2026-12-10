@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e3.Thm_Formalism_MainNotions_Proposition5Numerics_IsMH_mul
 -- name    : Formalism.MainNotions.Proposition5Numerics.IsMH.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:42:54.557704+00:00
 -- url     : https://prove2.me/theorems/fde3ffee-6233-54b9-ba84-28d988d16ef1

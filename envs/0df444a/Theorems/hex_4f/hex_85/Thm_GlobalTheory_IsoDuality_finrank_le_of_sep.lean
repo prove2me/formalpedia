@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_85.Thm_GlobalTheory_IsoDuality_finrank_le_of_sep
 -- name    : GlobalTheory.IsoDuality.finrank_le_of_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:02:29.31237+00:00
 -- url     : https://prove2.me/theorems/4f85f530-d909-5a14-bba9-5c71357f1319

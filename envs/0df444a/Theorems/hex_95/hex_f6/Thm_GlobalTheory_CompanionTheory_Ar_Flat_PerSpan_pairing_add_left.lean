@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f6.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_pairing_add_left
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.pairing_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:06:39.786839+00:00
 -- url     : https://prove2.me/theorems/95f64179-b4af-5364-adfc-3d71368fdf5f

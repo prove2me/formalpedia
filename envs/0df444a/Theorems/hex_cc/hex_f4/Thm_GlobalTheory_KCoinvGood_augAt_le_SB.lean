@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f4.Thm_GlobalTheory_KCoinvGood_augAt_le_SB
 -- name    : GlobalTheory.KCoinvGood.augAt_le_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:08:54.877334+00:00
 -- url     : https://prove2.me/theorems/ccf4c3e0-9964-5431-8ccc-af266e920ede

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_39.Thm_GlobalTheory_BotMatch_exists_vac
 -- name    : GlobalTheory.BotMatch.exists_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:03:30.059274+00:00
 -- url     : https://prove2.me/theorems/6a39835c-df20-5fab-b391-a842a5e1ed1a

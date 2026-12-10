@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_1c.Thm_PositivityTheory_Rg_Sw_Glob_curveSt
 -- name    : PositivityTheory.Rg.Sw.Glob.curveSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:41:40.386455+00:00
 -- url     : https://prove2.me/theorems/b91c61b5-ccd1-50fd-b930-57044df9f9e9

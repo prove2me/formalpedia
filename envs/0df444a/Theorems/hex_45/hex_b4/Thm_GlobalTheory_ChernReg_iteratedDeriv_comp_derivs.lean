@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b4.Thm_GlobalTheory_ChernReg_iteratedDeriv_comp_derivs
 -- name    : GlobalTheory.ChernReg.iteratedDeriv_comp_derivs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:05:11.215428+00:00
 -- url     : https://prove2.me/theorems/45b43605-51fa-579e-b5c7-96b78042fdfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ea.Thm_GlobalTheory_T_double_adapted_model_compatible
 -- name    : GlobalTheory.T.double_adapted_model_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:37:48.955192+00:00
 -- url     : https://prove2.me/theorems/72eaceb8-a609-52e6-9953-e795b93dacdc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ae.Thm_GlobalTheory_T_multiplier_power_unit_constant
 -- name    : GlobalTheory.T.multiplier_power_unit_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:20:44.73891+00:00
 -- url     : https://prove2.me/theorems/d9ae06a9-eb35-50d0-9587-56efef922c03

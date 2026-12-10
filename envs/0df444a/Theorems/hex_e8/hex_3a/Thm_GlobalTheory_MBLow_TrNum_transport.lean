@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_3a.Thm_GlobalTheory_MBLow_TrNum_transport
 -- name    : GlobalTheory.MBLow.TrNum.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:21:09.219175+00:00
 -- url     : https://prove2.me/theorems/e83a90e8-2092-58bd-9067-8f040185b676

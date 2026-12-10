@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5d.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_coefficient_map_apply
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.coefficient_map_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:42:07.260101+00:00
 -- url     : https://prove2.me/theorems/6e5d0deb-0bc5-5f0f-b317-648b0fa33c30

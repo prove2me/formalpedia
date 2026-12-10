@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_27.Thm_GlobalTheory_JetPlaceBound_posDef_of_re
 -- name    : GlobalTheory.JetPlaceBound.posDef_of_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:09:43.738825+00:00
 -- url     : https://prove2.me/theorems/3227a166-ce11-5bb4-b779-d096b7dbf151

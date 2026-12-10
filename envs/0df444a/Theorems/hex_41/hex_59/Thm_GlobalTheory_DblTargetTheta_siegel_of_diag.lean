@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_59.Thm_GlobalTheory_DblTargetTheta_siegel_of_diag
 -- name    : GlobalTheory.DblTargetTheta.siegel_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:18:42.525459+00:00
 -- url     : https://prove2.me/theorems/41590bce-4637-5a4a-8492-38b5c380aaee

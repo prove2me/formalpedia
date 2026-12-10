@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ae.Thm_GlobalTheory_DRFlag_Atlas_flagAt_fr
 -- name    : GlobalTheory.DRFlag.Atlas.flagAt_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:06:12.134223+00:00
 -- url     : https://prove2.me/theorems/08aedf42-8cae-5314-bb3c-b560dfdd57c8

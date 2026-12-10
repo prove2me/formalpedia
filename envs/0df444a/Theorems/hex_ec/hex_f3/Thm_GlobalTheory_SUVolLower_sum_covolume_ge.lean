@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f3.Thm_GlobalTheory_SUVolLower_sum_covolume_ge
 -- name    : GlobalTheory.SUVolLower.sum_covolume_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:22:04.483768+00:00
 -- url     : https://prove2.me/theorems/ecf3dc60-1027-5168-936d-dbf9669a2a76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_3f.Thm_GlobalTheory_AbDual_isPullback_prod
 -- name    : GlobalTheory.AbDual.isPullback_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:51:15.150535+00:00
 -- url     : https://prove2.me/theorems/433f0e86-ee5e-5731-92c1-e6bed76071f6

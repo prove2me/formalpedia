@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_60.Thm_PositivityTheory_Rg_Rs_Re_udParts
 -- name    : PositivityTheory.Rg.Rs.Re.udParts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:44:04.427961+00:00
 -- url     : https://prove2.me/theorems/bf60ce8b-b4b1-5d49-a0c9-68edb507ad69

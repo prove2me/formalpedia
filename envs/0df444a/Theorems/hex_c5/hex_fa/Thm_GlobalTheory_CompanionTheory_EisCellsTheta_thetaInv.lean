@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_fa.Thm_GlobalTheory_CompanionTheory_EisCellsTheta_thetaInv
 -- name    : GlobalTheory.CompanionTheory.EisCellsTheta.thetaInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:05:23.392542+00:00
 -- url     : https://prove2.me/theorems/c5fadecc-f516-52b9-916b-971e5eff6416

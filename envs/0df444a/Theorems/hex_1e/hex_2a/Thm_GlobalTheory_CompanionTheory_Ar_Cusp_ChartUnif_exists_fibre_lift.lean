@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_2a.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_ChartUnif_exists_fibre_lift
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.ChartUnif.exists_fibre_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:03:19.571493+00:00
 -- url     : https://prove2.me/theorems/1e2a1cbf-056e-58d8-8be1-7d5de0fe43bc

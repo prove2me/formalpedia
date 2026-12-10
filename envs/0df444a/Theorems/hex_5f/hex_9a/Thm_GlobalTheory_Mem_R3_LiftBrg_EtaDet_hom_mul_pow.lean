@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_9a.Thm_GlobalTheory_Mem_R3_LiftBrg_EtaDet_hom_mul_pow
 -- name    : GlobalTheory.Mem.R3.LiftBrg.EtaDet.hom_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:29:50.496226+00:00
 -- url     : https://prove2.me/theorems/5f9a32dc-6cc1-5e56-b3fc-e8be814d2353

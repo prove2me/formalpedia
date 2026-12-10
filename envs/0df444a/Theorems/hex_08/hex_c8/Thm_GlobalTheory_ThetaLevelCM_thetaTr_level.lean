@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c8.Thm_GlobalTheory_ThetaLevelCM_thetaTr_level
 -- name    : GlobalTheory.ThetaLevelCM.thetaTr_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:53:24.009307+00:00
 -- url     : https://prove2.me/theorems/08c81ce3-02fc-5c14-91d5-7622f9dabd43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_12.Thm_GlobalTheory_LocM_Bdy_isNoetherianRing_stalk
 -- name    : GlobalTheory.LocM.Bdy.isNoetherianRing_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:08:12.274763+00:00
 -- url     : https://prove2.me/theorems/b0129d69-47b1-5641-bbcd-71eccea53594

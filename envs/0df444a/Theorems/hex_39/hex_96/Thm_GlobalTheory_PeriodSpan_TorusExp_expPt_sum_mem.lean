@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_96.Thm_GlobalTheory_PeriodSpan_TorusExp_expPt_sum_mem
 -- name    : GlobalTheory.PeriodSpan.TorusExp.expPt_sum_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:33:37.06005+00:00
 -- url     : https://prove2.me/theorems/3996d588-97c0-58aa-92d8-fecbcd056b53

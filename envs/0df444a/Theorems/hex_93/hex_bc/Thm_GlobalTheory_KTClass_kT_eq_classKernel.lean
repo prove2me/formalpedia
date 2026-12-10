@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_bc.Thm_GlobalTheory_KTClass_kT_eq_classKernel
 -- name    : GlobalTheory.KTClass.kT_eq_classKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:09:13.82555+00:00
 -- url     : https://prove2.me/theorems/93bcd13c-09af-5734-a976-db4bfaa35251

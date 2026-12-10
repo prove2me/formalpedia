@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_47.Thm_GlobalTheory_TowerConstTermObj_towerConstTerm
 -- name    : GlobalTheory.TowerConstTermObj.towerConstTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:12:02.378275+00:00
 -- url     : https://prove2.me/theorems/e247830e-6519-5a44-8083-eb853c14d8cd

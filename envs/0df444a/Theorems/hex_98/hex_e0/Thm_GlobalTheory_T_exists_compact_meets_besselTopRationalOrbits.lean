@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e0.Thm_GlobalTheory_T_exists_compact_meets_besselTopRationalOrbits
 -- name    : GlobalTheory.T.exists_compact_meets_besselTopRationalOrbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:03:51.366579+00:00
 -- url     : https://prove2.me/theorems/98e01ae5-23cb-5bc5-87c0-90c2c671e1ee

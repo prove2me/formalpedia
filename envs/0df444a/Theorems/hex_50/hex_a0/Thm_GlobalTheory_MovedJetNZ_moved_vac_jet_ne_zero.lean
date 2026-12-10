@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a0.Thm_GlobalTheory_MovedJetNZ_moved_vac_jet_ne_zero
 -- name    : GlobalTheory.MovedJetNZ.moved_vac_jet_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:35:05.293426+00:00
 -- url     : https://prove2.me/theorems/50a04d8d-50d5-5f86-8ea7-e86ff692720a

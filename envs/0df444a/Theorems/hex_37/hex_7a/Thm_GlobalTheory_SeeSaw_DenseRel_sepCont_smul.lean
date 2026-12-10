@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_7a.Thm_GlobalTheory_SeeSaw_DenseRel_sepCont_smul
 -- name    : GlobalTheory.SeeSaw.DenseRel.sepCont_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:32:00.97214+00:00
 -- url     : https://prove2.me/theorems/377a984e-0adf-5d78-ae92-db0eaf982542

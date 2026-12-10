@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_0d.Thm_GlobalTheory_T_config_b_local_operator_equivariance
 -- name    : GlobalTheory.T.config_b_local_operator_equivariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:33:40.106532+00:00
 -- url     : https://prove2.me/theorems/130da5da-6361-51f6-ae21-9e7e675d63c6

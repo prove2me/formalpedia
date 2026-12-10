@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_5f.Thm_GlobalTheory_Mem_R3_LiftBrg_EtaDet_det_cast
 -- name    : GlobalTheory.Mem.R3.LiftBrg.EtaDet.det_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:29:39.333657+00:00
 -- url     : https://prove2.me/theorems/b45fe4a3-1ae1-59e3-b9a9-f49a43a6d737

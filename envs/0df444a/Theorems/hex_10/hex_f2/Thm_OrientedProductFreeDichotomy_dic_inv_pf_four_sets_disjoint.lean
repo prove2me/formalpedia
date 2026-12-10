@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f2.Thm_OrientedProductFreeDichotomy_dic_inv_pf_four_sets_disjoint
 -- name    : OrientedProductFreeDichotomy.dic_inv_pf_four_sets_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:43:34.096914+00:00
 -- url     : https://prove2.me/theorems/10f2e7f1-7d46-53a8-8da8-571cd6557ede

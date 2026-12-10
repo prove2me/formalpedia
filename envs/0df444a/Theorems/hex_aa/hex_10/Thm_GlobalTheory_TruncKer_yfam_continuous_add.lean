@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_10.Thm_GlobalTheory_TruncKer_yfam_continuous_add
 -- name    : GlobalTheory.TruncKer.yfam_continuous_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:07:05.504169+00:00
 -- url     : https://prove2.me/theorems/aa10531a-05e1-52eb-b94d-3ad944ea9493

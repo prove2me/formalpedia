@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_31.Thm_GlobalTheory_T_carriesFlags_iff_adaptedFrame_at_image
 -- name    : GlobalTheory.T.carriesFlags_iff_adaptedFrame_at_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:47:10.32619+00:00
 -- url     : https://prove2.me/theorems/06315fc1-58fc-5d9b-a952-ea291639eb27

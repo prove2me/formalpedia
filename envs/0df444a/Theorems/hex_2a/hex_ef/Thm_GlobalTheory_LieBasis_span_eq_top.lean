@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ef.Thm_GlobalTheory_LieBasis_span_eq_top
 -- name    : GlobalTheory.LieBasis.span_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:12:22.630423+00:00
 -- url     : https://prove2.me/theorems/2aef048a-1c07-5e88-a089-beeaf2a6db9f

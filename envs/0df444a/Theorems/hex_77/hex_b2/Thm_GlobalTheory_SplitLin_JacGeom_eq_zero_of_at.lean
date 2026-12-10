@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b2.Thm_GlobalTheory_SplitLin_JacGeom_eq_zero_of_at
 -- name    : GlobalTheory.SplitLin.JacGeom.eq_zero_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:11:37.468952+00:00
 -- url     : https://prove2.me/theorems/77b2549b-eae5-50ff-bf0d-51a63fc3a05d

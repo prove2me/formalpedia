@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5e.Thm_Formalism_L2_SG_ThmSOwn_theoremS_transport_link_zero
 -- name    : Formalism.L2.SG.ThmSOwn.theoremS_transport_link_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:42:47.901835+00:00
 -- url     : https://prove2.me/theorems/ce5e577c-0b6c-52cc-a6cf-45c0db665c69

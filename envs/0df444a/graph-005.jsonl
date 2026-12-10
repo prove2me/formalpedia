@@ -32503,7 +32503,7 @@
 {"parent": "DaiYuanCG.Conv.eq_3_13", "child": "DaiYuanCG_Conv_Setting", "via": ["statement"]}
 {"parent": "DaiYuanCG.Conv.eq_3_14", "child": "DaiYuanCG_Conv_Setting", "via": ["solution", "statement"]}
 {"parent": "DaiYuanCG.Conv.eq_3_17", "child": "DaiYuanCG_Conv_Setting", "via": ["solution", "statement"]}
-{"parent": "DaiYuanCG.Conv.eq_3_6", "child": "DaiYuanCG_Conv_Setting", "via": ["statement"]}
+{"parent": "DaiYuanCG.Conv.eq_3_6", "child": "DaiYuanCG_Conv_Setting", "via": ["solution", "statement"]}
 {"parent": "DaiYuanCG.Conv.lemma_3_2", "child": "DaiYuanCG_Conv_Setting", "via": ["statement"]}
 {"parent": "DaiYuanCG.Conv.theorem_3_3", "child": "DaiYuanCG_Conv_Setting", "via": ["solution", "statement"]}
 {"parent": "DantzigSelector.Oracle.corollary_A_2", "child": "CandesTao_Decoding_Norms", "via": ["solution", "statement"]}

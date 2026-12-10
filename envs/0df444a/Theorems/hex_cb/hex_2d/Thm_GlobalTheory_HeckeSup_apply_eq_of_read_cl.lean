@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_2d.Thm_GlobalTheory_HeckeSup_apply_eq_of_read_cl
 -- name    : GlobalTheory.HeckeSup.apply_eq_of_read_cl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:08:10.770328+00:00
 -- url     : https://prove2.me/theorems/cb2dcc50-dba0-5a6e-b2c8-3b2d394a3392

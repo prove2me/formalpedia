@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0b.Thm_GlobalTheory_T_harishChandra_exists_reproducing_testFunction_GL
 -- name    : GlobalTheory.T.harishChandra_exists_reproducing_testFunction_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:34:58.715824+00:00
 -- url     : https://prove2.me/theorems/750b069f-a9af-580a-9f01-f6e4c91d046f

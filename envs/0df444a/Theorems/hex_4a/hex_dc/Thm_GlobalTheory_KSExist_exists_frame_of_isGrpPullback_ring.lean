@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_dc.Thm_GlobalTheory_KSExist_exists_frame_of_isGrpPullback_ring
 -- name    : GlobalTheory.KSExist.exists_frame_of_isGrpPullback_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:19:31.674355+00:00
 -- url     : https://prove2.me/theorems/4adc89fb-1277-5c7e-acb6-b7dc7a1f6dc2

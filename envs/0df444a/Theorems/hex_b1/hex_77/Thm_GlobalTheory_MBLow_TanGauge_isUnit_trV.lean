@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_77.Thm_GlobalTheory_MBLow_TanGauge_isUnit_trV
 -- name    : GlobalTheory.MBLow.TanGauge.isUnit_trV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:04:37.969765+00:00
 -- url     : https://prove2.me/theorems/b1777fda-82fb-592c-a01b-30ea7952387e

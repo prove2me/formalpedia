@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4e.Thm_GlobalTheory_WeilSuperpos_weil_comm_superpos
 -- name    : GlobalTheory.WeilSuperpos.weil_comm_superpos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:27:57.437429+00:00
 -- url     : https://prove2.me/theorems/af4e1c3f-6fd2-58f1-9f42-ed47ed1ccac2

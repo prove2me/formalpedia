@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0e.Thm_GlobalTheory_T_exists_keyDatum_fibre_of_grpPullback
 -- name    : GlobalTheory.T.exists_keyDatum_fibre_of_grpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:16:05.195356+00:00
 -- url     : https://prove2.me/theorems/e90e9023-b06b-5ad8-aadc-7761949a06e7

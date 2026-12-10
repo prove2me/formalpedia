@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_23.Thm_GlobalTheory_ThK_InducedCons_exists_induced
 -- name    : GlobalTheory.ThK.InducedCons.exists_induced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:47:39.241795+00:00
 -- url     : https://prove2.me/theorems/ad230e3f-ec1d-5415-9d6d-81d186dea8e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_5b.Thm_GlobalTheory_T_conjCharacter_eq_prod_symmetricEdge_characters_alt
 -- name    : GlobalTheory.T.conjCharacter_eq_prod_symmetricEdge_characters_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:31:28.136484+00:00
 -- url     : https://prove2.me/theorems/055b117b-38e9-502c-a5bd-08f7dd68a1f1

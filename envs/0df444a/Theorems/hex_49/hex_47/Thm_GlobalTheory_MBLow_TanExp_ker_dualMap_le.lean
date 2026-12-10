@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_47.Thm_GlobalTheory_MBLow_TanExp_ker_dualMap_le
 -- name    : GlobalTheory.MBLow.TanExp.ker_dualMap_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:05:25.782401+00:00
 -- url     : https://prove2.me/theorems/4947d673-1e98-51e4-9091-950c3edf5d4d

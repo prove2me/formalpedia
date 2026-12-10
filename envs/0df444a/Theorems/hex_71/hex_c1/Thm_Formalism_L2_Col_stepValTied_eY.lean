@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c1.Thm_Formalism_L2_Col_stepValTied_eY
 -- name    : Formalism.L2.Col.stepValTied_eY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:06:21.104297+00:00
 -- url     : https://prove2.me/theorems/71c1141c-0ee2-5568-a6ae-4c2281cdbf17

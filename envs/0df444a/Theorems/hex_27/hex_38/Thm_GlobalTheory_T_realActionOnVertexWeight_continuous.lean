@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_38.Thm_GlobalTheory_T_realActionOnVertexWeight_continuous
 -- name    : GlobalTheory.T.realActionOnVertexWeight_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:45:38.77295+00:00
 -- url     : https://prove2.me/theorems/273800a1-917a-5821-a587-0d5d5c83a92f

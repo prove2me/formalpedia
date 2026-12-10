@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8f.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_pos_congr
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.pos_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:42:24.179159+00:00
 -- url     : https://prove2.me/theorems/ae8fea9f-5113-5729-a0e5-7f05ad57b088

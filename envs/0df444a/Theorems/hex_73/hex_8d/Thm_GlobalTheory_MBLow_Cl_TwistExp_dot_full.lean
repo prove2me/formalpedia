@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_8d.Thm_GlobalTheory_MBLow_Cl_TwistExp_dot_full
 -- name    : GlobalTheory.MBLow.Cl.TwistExp.dot_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:09:45.983716+00:00
 -- url     : https://prove2.me/theorems/738dad7c-aedd-536e-8c82-7bd3e60af935

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f0.Thm_Formalism_L2_Col_valDil_rec
 -- name    : Formalism.L2.Col.valDil_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:10:54.241359+00:00
 -- url     : https://prove2.me/theorems/7af00121-0fa4-54e5-88b1-60a10eed3c82

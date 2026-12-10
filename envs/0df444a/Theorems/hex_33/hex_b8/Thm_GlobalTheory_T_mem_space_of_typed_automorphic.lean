@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b8.Thm_GlobalTheory_T_mem_space_of_typed_automorphic
 -- name    : GlobalTheory.T.mem_space_of_typed_automorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:12:59.198066+00:00
 -- url     : https://prove2.me/theorems/33b87fa8-f716-58d4-831c-44e51b498e87

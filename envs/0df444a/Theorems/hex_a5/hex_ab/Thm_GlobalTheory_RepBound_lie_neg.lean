@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ab.Thm_GlobalTheory_RepBound_lie_neg
 -- name    : GlobalTheory.RepBound.lie_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:32:13.883567+00:00
 -- url     : https://prove2.me/theorems/a5ab98a8-e092-5282-92e8-6e1feddbb011

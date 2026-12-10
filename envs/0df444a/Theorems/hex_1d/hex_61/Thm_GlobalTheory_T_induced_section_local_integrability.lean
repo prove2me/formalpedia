@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_61.Thm_GlobalTheory_T_induced_section_local_integrability
 -- name    : GlobalTheory.T.induced_section_local_integrability
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:09:08.012478+00:00
 -- url     : https://prove2.me/theorems/1d61a74d-485c-558a-ae8a-6dc98bb1e159

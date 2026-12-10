@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b1.Thm_GlobalTheory_MBLow_symTranslate_expandsF
 -- name    : GlobalTheory.MBLow.symTranslate_expandsF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:29:52.539323+00:00
 -- url     : https://prove2.me/theorems/a8b14aef-9bb2-5f09-9fe4-170d818321da

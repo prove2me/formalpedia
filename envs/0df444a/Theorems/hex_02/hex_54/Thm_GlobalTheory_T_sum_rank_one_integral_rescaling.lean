@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_54.Thm_GlobalTheory_T_sum_rank_one_integral_rescaling
 -- name    : GlobalTheory.T.sum_rank_one_integral_rescaling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:13:58.867499+00:00
 -- url     : https://prove2.me/theorems/0254287b-6f32-53d6-ae0c-7885e1f938cd

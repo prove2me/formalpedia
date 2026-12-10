@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_02.Thm_GlobalTheory_SmallVac_vac_datumB
 -- name    : GlobalTheory.SmallVac.vac_datumB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:47:30.193186+00:00
 -- url     : https://prove2.me/theorems/d0020142-d87e-5540-a86b-9f87e9a0ee5d

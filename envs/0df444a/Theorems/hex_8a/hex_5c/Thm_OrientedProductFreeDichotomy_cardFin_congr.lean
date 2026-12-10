@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_5c.Thm_OrientedProductFreeDichotomy_cardFin_congr
 -- name    : OrientedProductFreeDichotomy.cardFin_congr
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:44:45.095974+00:00
 -- url     : https://prove2.me/theorems/8a5c97a6-5b1a-5b4b-9da4-c021f93252dd

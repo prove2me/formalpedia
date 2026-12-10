@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_49.Thm_GlobalTheory_UnifTan_prime_subsingleton
 -- name    : GlobalTheory.UnifTan.prime_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:36.686186+00:00
 -- url     : https://prove2.me/theorems/e0498f8b-016b-5107-80a9-1757b00854aa

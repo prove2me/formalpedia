@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a6.Thm_GlobalTheory_CompanionTheory_Conc_WeightedCauchySchwarzLintegral_sq_mean_translate_le
 -- name    : GlobalTheory.CompanionTheory.Conc.WeightedCauchySchwarzLintegral.sq_mean_translate_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:10:13.849329+00:00
 -- url     : https://prove2.me/theorems/d5a67a7b-1513-5b1c-9813-bd9bf312a42c

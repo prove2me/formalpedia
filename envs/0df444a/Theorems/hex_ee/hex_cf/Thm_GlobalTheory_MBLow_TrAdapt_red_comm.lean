@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_cf.Thm_GlobalTheory_MBLow_TrAdapt_red_comm
 -- name    : GlobalTheory.MBLow.TrAdapt.red_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:23:49.487892+00:00
 -- url     : https://prove2.me/theorems/eecf4715-d0cd-523d-ac1d-afd0f7395c37

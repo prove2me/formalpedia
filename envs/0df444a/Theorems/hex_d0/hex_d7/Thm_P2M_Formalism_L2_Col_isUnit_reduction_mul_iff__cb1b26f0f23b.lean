@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d7.Thm_P2M_Formalism_L2_Col_isUnit_reduction_mul_iff__cb1b26f0f23b
 -- name    : P2M_Formalism_L2_Col_isUnit_reduction_mul_iff__cb1b26f0f23b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:42:47.150611+00:00
 -- url     : https://prove2.me/theorems/d0d7d5ba-ea6a-509b-9e40-19714f4f11d5

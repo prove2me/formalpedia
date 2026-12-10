@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_b0.Thm_GlobalTheory_CompanionTheory_GroupLaw_bas_triple
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.bas_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:09:29.207346+00:00
 -- url     : https://prove2.me/theorems/5fb05142-79bb-5dc8-8c55-e960b3135c90

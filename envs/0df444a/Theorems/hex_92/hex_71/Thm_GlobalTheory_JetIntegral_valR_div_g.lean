@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_71.Thm_GlobalTheory_JetIntegral_valR_div_g
 -- name    : GlobalTheory.JetIntegral.valR_div_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:08:54.950532+00:00
 -- url     : https://prove2.me/theorems/92713f71-9025-5a9d-92af-8bd7eb15a0ff

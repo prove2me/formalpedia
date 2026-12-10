@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9e.Thm_GlobalTheory_T_character_trivial_on_sum_transvections
 -- name    : GlobalTheory.T.character_trivial_on_sum_transvections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:10:44.899036+00:00
 -- url     : https://prove2.me/theorems/389e6d0b-bc59-5434-9896-f3c19667040a

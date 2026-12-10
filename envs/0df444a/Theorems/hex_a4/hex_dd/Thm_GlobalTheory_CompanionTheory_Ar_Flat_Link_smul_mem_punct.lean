@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_dd.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Link_smul_mem_punct
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Link.smul_mem_punct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:05:37.247966+00:00
 -- url     : https://prove2.me/theorems/a4dd3a5e-5b35-5250-8ad8-01b697c541f1

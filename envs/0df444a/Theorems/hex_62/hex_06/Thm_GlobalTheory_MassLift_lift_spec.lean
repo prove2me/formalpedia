@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_06.Thm_GlobalTheory_MassLift_lift_spec
 -- name    : GlobalTheory.MassLift.lift_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:53:07.52747+00:00
 -- url     : https://prove2.me/theorems/620684f9-f737-56c6-b0f0-e31fac409c1a

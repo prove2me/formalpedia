@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_91.Thm_GlobalTheory_MBLow_TanVal_exists_ptG
 -- name    : GlobalTheory.MBLow.TanVal.exists_ptG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:11:36.177563+00:00
 -- url     : https://prove2.me/theorems/7b915c32-47a8-5b03-bef7-0a8c51a1edf4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c3.Thm_GlobalTheory_T_limit_twist_bound
 -- name    : GlobalTheory.T.limit_twist_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:36:36.498614+00:00
 -- url     : https://prove2.me/theorems/dfc3bac8-927e-50dc-b5b4-238ddd4bc397

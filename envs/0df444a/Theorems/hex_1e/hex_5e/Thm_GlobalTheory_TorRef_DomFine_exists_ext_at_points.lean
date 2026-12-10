@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_5e.Thm_GlobalTheory_TorRef_DomFine_exists_ext_at_points
 -- name    : GlobalTheory.TorRef.DomFine.exists_ext_at_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:10:34.922128+00:00
 -- url     : https://prove2.me/theorems/1e5eb393-1713-5be7-aa44-4d461b324531

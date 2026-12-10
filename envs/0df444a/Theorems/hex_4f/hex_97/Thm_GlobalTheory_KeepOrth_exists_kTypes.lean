@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_97.Thm_GlobalTheory_KeepOrth_exists_kTypes
 -- name    : GlobalTheory.KeepOrth.exists_kTypes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:04:29.467511+00:00
 -- url     : https://prove2.me/theorems/4f97f8d4-9574-5121-becd-3249b2028dd6

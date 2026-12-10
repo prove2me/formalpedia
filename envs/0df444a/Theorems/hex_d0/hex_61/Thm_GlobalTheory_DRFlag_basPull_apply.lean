@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_61.Thm_GlobalTheory_DRFlag_basPull_apply
 -- name    : GlobalTheory.DRFlag.basPull_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:08:56.540256+00:00
 -- url     : https://prove2.me/theorems/d061790d-ef21-5516-b7a5-5468ecd900dd

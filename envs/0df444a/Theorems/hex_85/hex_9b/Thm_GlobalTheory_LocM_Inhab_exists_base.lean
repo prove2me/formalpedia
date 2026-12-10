@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9b.Thm_GlobalTheory_LocM_Inhab_exists_base
 -- name    : GlobalTheory.LocM.Inhab.exists_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:09:28.165726+00:00
 -- url     : https://prove2.me/theorems/859bec75-6660-57e0-96cd-cf16effc7658

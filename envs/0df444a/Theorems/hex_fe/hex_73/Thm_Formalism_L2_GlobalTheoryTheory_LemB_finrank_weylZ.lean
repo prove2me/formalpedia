@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_73.Thm_Formalism_L2_GlobalTheoryTheory_LemB_finrank_weylZ
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.finrank_weylZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:44:43.183785+00:00
 -- url     : https://prove2.me/theorems/fe736470-049c-501a-afe0-c09a3e9232a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_77.Thm_GlobalTheory_LocM_isGrpPullback_htToModel
 -- name    : GlobalTheory.LocM.isGrpPullback_htToModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:07:27.419519+00:00
 -- url     : https://prove2.me/theorems/5e779c06-8a07-5054-bc3f-c42867002cc9

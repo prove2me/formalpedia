@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ec.Thm_LiqProvision_Oligopoly_theorem_3_8
 -- name    : LiqProvision.Oligopoly.theorem_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:41:47.812995+00:00
 -- url     : https://prove2.me/theorems/49ec2851-bd3a-4fe4-9aa5-419b96113ca3

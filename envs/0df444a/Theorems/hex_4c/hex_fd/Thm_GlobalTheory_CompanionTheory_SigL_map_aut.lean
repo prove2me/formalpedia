@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_fd.Thm_GlobalTheory_CompanionTheory_SigL_map_aut
 -- name    : GlobalTheory.CompanionTheory.SigL.map_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:13:08.516544+00:00
 -- url     : https://prove2.me/theorems/4cfd3bcd-97ab-5c83-b9da-c8d780ac7117

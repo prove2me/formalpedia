@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_1a.Thm_GlobalTheory_FinPl_LineAct_line_act
 -- name    : GlobalTheory.FinPl.LineAct.line_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:13:10.658472+00:00
 -- url     : https://prove2.me/theorems/b51ad2ab-47a5-5c71-85c3-6de56cf809b6

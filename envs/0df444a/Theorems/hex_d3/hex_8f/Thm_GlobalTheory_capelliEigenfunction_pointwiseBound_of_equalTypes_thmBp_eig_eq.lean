@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_8f.Thm_GlobalTheory_capelliEigenfunction_pointwiseBound_of_equalTypes_thmBp_eig_eq
 -- name    : GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:39:19.139053+00:00
 -- url     : https://prove2.me/theorems/d38f6f0a-87bf-57bf-a287-c1d89e19160e

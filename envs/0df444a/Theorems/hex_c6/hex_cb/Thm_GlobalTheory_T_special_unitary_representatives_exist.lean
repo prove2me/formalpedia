@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_cb.Thm_GlobalTheory_T_special_unitary_representatives_exist
 -- name    : GlobalTheory.T.special_unitary_representatives_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:11:56.7326+00:00
 -- url     : https://prove2.me/theorems/c6cbc026-cc0d-576b-afc0-b28897cebf00

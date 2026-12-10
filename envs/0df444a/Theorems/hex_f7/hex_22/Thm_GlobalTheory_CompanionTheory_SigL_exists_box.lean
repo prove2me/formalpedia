@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_22.Thm_GlobalTheory_CompanionTheory_SigL_exists_box
 -- name    : GlobalTheory.CompanionTheory.SigL.exists_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:05:26.941454+00:00
 -- url     : https://prove2.me/theorems/f7228161-d036-5151-9594-4035e5a6c271

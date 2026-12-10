@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_26.Thm_Formalism_L2_SG_ThmSOwn_offDiagonalK0_of_rows
 -- name    : Formalism.L2.SG.ThmSOwn.offDiagonalK0_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:07:11.377729+00:00
 -- url     : https://prove2.me/theorems/2c26b0ea-8854-5a70-a9ac-92e8b380123e

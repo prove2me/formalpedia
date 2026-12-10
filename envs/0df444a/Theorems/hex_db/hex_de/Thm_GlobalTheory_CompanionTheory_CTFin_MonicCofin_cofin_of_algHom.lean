@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_de.Thm_GlobalTheory_CompanionTheory_CTFin_MonicCofin_cofin_of_algHom
 -- name    : GlobalTheory.CompanionTheory.CTFin.MonicCofin.cofin_of_algHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:29:28.036156+00:00
 -- url     : https://prove2.me/theorems/dbde401b-27df-5d9d-90ac-78b6f6a4e542

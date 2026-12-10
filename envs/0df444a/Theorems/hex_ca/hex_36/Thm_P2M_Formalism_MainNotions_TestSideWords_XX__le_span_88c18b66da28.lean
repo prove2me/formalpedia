@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_36.Thm_P2M_Formalism_MainNotions_TestSideWords_XX__le_span_88c18b66da28
 -- name    : P2M_Formalism_MainNotions_TestSideWords_XX__le_span_88c18b66da28
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:34:31.667379+00:00
 -- url     : https://prove2.me/theorems/ca36b316-ef01-5f93-aea0-001838ea5fbc

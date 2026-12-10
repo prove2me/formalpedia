@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_5d.Thm_Formalism_L2_Col_clXQ_conj_mem
 -- name    : Formalism.L2.Col.clXQ_conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:42:35.374699+00:00
 -- url     : https://prove2.me/theorems/0b5d9d38-25c4-5500-83d1-ac23c0dd377b

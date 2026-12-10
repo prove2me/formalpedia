@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_bc.Thm_PositivityTheory_JMult1_dualSubC_iso
 -- name    : PositivityTheory.JMult1.dualSubC_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:34:37.303915+00:00
 -- url     : https://prove2.me/theorems/e7bc37c9-290b-5bb6-b4a6-138f2ad8b57a

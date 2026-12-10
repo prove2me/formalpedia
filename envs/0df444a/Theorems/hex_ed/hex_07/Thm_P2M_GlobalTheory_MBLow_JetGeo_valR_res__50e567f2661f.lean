@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_07.Thm_P2M_GlobalTheory_MBLow_JetGeo_valR_res__50e567f2661f
 -- name    : P2M_GlobalTheory_MBLow_JetGeo_valR_res__50e567f2661f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:36:04.899913+00:00
 -- url     : https://prove2.me/theorems/ed077a34-0a4a-5a42-b627-192c1a00542a

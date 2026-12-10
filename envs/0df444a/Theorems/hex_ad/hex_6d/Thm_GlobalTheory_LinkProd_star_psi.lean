@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_6d.Thm_GlobalTheory_LinkProd_star_psi
 -- name    : GlobalTheory.LinkProd.star_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:01:29.249248+00:00
 -- url     : https://prove2.me/theorems/ad6d455d-1d81-55aa-a31b-978fc135c2f3

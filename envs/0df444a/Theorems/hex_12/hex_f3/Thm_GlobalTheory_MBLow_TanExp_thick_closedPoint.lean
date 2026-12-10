@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f3.Thm_GlobalTheory_MBLow_TanExp_thick_closedPoint
 -- name    : GlobalTheory.MBLow.TanExp.thick_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:05:54.270534+00:00
 -- url     : https://prove2.me/theorems/12f35eb6-7190-5119-8c3d-2b6781f2ddb9

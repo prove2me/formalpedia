@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_77.Thm_GlobalTheory_SpanBall_gs_jT
 -- name    : GlobalTheory.SpanBall.gs_jT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:32:21.29898+00:00
 -- url     : https://prove2.me/theorems/3f7786e5-338f-5b49-b65c-27ddc7980ed1

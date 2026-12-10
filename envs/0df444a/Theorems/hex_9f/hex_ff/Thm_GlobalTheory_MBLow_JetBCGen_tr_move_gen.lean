@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ff.Thm_GlobalTheory_MBLow_JetBCGen_tr_move_gen
 -- name    : GlobalTheory.MBLow.JetBCGen.tr_move_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:06:55.869946+00:00
 -- url     : https://prove2.me/theorems/9fff365e-6eed-5066-9fda-b15fe76942b7

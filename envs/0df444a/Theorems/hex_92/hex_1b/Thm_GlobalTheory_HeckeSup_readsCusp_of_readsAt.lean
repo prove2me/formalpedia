@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_1b.Thm_GlobalTheory_HeckeSup_readsCusp_of_readsAt
 -- name    : GlobalTheory.HeckeSup.readsCusp_of_readsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:09:12.478627+00:00
 -- url     : https://prove2.me/theorems/921b2483-1689-525e-92e0-2e1bad5e101f

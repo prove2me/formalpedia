@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_9e.Thm_GlobalTheory_TanLinComb_homF_toTF
 -- name    : GlobalTheory.TanLinComb.homF_toTF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:34:30.247072+00:00
 -- url     : https://prove2.me/theorems/c19e026f-c65f-565a-bd54-74e71e5e776d

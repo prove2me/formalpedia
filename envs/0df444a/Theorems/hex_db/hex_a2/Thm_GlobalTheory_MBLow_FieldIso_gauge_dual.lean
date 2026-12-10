@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a2.Thm_GlobalTheory_MBLow_FieldIso_gauge_dual
 -- name    : GlobalTheory.MBLow.FieldIso.gauge_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:51:52.29321+00:00
 -- url     : https://prove2.me/theorems/dba23d7d-ec61-5a3f-97f6-c1ade82216bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ff.Thm_Formalism_MainNotions_ColumnSystems_Pf_identity_lift_monomial
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.identity_lift_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:00:00.963195+00:00
 -- url     : https://prove2.me/theorems/f4ffadc2-3863-59eb-9feb-1a0f7002a6fa

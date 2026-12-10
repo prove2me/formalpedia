@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f9.Thm_GlobalTheory_LieMetConj_isBlockMetric_add
 -- name    : GlobalTheory.LieMetConj.isBlockMetric_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:10:17.156767+00:00
 -- url     : https://prove2.me/theorems/3bf928df-03ad-50ba-9419-5a06c748c1ac

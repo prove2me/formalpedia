@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_47.Thm_Formalism_MainNotions_Proposition5Numerics_CoefGe_monomial
 -- name    : Formalism.MainNotions.Proposition5Numerics.CoefGe.monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:41:39.642818+00:00
 -- url     : https://prove2.me/theorems/ba476b61-fafa-5b77-8621-cf5b5621126c

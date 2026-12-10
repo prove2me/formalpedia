@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b6.Thm_Formalism_L2_Ker_Cd_KapChoice_rt_ne_zero
 -- name    : Formalism.L2.Ker.Cd.KapChoice.rt_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:04:01.975983+00:00
 -- url     : https://prove2.me/theorems/edb6cf15-78c8-558d-8a65-01811d1010ef

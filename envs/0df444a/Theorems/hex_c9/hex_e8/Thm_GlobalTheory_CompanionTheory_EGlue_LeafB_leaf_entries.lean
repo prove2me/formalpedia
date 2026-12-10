@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e8.Thm_GlobalTheory_CompanionTheory_EGlue_LeafB_leaf_entries
 -- name    : GlobalTheory.CompanionTheory.EGlue.LeafB.leaf_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:07:10.666759+00:00
 -- url     : https://prove2.me/theorems/c9e8017e-fccf-5352-9db4-f47d29943197

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_63.Thm_GlobalTheory_StdFstInv_fixed_mul
 -- name    : GlobalTheory.StdFstInv.fixed_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:31:24.383715+00:00
 -- url     : https://prove2.me/theorems/65630e34-03cd-5960-8ef3-20e50baaf226

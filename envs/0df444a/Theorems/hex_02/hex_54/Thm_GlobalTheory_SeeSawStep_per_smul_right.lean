@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_54.Thm_GlobalTheory_SeeSawStep_per_smul_right
 -- name    : GlobalTheory.SeeSawStep.per_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:06:21.268456+00:00
 -- url     : https://prove2.me/theorems/02545274-8b4e-53e5-bbee-7070556dc163

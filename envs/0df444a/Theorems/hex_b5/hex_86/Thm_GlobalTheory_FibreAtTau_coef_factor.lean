@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_86.Thm_GlobalTheory_FibreAtTau_coef_factor
 -- name    : GlobalTheory.FibreAtTau.coef_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:06:35.635269+00:00
 -- url     : https://prove2.me/theorems/b5866921-17d9-56bb-9aca-78d91fbfd991

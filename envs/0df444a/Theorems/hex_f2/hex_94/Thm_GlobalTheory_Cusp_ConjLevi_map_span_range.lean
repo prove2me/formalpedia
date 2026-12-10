@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_94.Thm_GlobalTheory_Cusp_ConjLevi_map_span_range
 -- name    : GlobalTheory.Cusp.ConjLevi.map_span_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:04:47.807491+00:00
 -- url     : https://prove2.me/theorems/f294a972-72c4-58b1-a987-b89fe823ad1c

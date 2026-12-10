@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_37.Thm_GlobalTheory_DblSplitForm_exists_invForm_dbl
 -- name    : GlobalTheory.DblSplitForm.exists_invForm_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:32:43.237853+00:00
 -- url     : https://prove2.me/theorems/743707c7-9606-57e2-abaf-d63559f3ea80

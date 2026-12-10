@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_90.Thm_GlobalTheory_MBLow_Cl_CubHol_isOpen_and_differentiableOn_valF_pt3_cubW
 -- name    : GlobalTheory.MBLow.Cl.CubHol.isOpen_and_differentiableOn_valF_pt3_cubW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:02:26.008021+00:00
 -- url     : https://prove2.me/theorems/e390ff0f-338d-5304-bca8-d8ff4ff23864

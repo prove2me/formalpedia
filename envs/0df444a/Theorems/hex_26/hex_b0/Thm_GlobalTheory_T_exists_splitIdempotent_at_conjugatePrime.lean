@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b0.Thm_GlobalTheory_T_exists_splitIdempotent_at_conjugatePrime
 -- name    : GlobalTheory.T.exists_splitIdempotent_at_conjugatePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:42:52.150506+00:00
 -- url     : https://prove2.me/theorems/26b06640-9c60-578e-af13-6a8c41dad16e

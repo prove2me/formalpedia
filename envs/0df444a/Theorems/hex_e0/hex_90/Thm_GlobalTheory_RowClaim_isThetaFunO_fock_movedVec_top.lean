@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_90.Thm_GlobalTheory_RowClaim_isThetaFunO_fock_movedVec_top
 -- name    : GlobalTheory.RowClaim.isThetaFunO_fock_movedVec_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:36:54.298922+00:00
 -- url     : https://prove2.me/theorems/e090b13a-ab83-5e97-8d72-1b115db87b36

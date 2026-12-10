@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e7.Thm_GlobalTheory_JetIntegral_mem_filt
 -- name    : GlobalTheory.JetIntegral.mem_filt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:12:10.623485+00:00
 -- url     : https://prove2.me/theorems/36e714c0-b657-566c-b2be-87cbb2632682

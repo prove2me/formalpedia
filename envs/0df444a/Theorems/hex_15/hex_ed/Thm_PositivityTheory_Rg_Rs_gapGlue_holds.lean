@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ed.Thm_PositivityTheory_Rg_Rs_gapGlue_holds
 -- name    : PositivityTheory.Rg.Rs.gapGlue_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:45:53.388641+00:00
 -- url     : https://prove2.me/theorems/15eda068-3eed-5cdb-ac49-153c32159163

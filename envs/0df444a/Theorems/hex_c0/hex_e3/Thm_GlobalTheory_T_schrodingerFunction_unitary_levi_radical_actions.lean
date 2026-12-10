@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e3.Thm_GlobalTheory_T_schrodingerFunction_unitary_levi_radical_actions
 -- name    : GlobalTheory.T.schrodingerFunction_unitary_levi_radical_actions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:45:28.212689+00:00
 -- url     : https://prove2.me/theorems/c0e32452-d8e1-5e43-92b6-e06eebed2821

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_85.Thm_GlobalTheory_MBLow_Cl_Exp_secondBlock_add
 -- name    : GlobalTheory.MBLow.Cl.Exp.secondBlock_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:17:54.066968+00:00
 -- url     : https://prove2.me/theorems/ac8540cd-d8c9-5e77-8ab1-85671c5ba056

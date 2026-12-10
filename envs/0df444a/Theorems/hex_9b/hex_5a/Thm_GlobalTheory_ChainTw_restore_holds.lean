@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5a.Thm_GlobalTheory_ChainTw_restore_holds
 -- name    : GlobalTheory.ChainTw.restore_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:11:25.671586+00:00
 -- url     : https://prove2.me/theorems/9b5a8a1e-cf10-54ed-b8f5-45181f7e3a4b

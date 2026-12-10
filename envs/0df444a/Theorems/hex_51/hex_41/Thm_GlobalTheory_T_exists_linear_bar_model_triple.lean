@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_41.Thm_GlobalTheory_T_exists_linear_bar_model_triple
 -- name    : GlobalTheory.T.exists_linear_bar_model_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:55:22.577969+00:00
 -- url     : https://prove2.me/theorems/514190a4-975c-58c2-98cf-0efe2f557626

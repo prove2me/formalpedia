@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_fb.Thm_GlobalTheory_T_theta_pair_list_product
 -- name    : GlobalTheory.T.theta_pair_list_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:19:45.404658+00:00
 -- url     : https://prove2.me/theorems/cefb20e9-fbfb-5d9a-a1fc-71cc2fd9f106

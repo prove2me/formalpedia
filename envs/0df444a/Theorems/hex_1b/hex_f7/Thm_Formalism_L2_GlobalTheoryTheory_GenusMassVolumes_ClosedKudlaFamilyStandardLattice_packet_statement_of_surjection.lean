@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_f7.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_ClosedKudlaFamilyStandardLattice_packet_statement_of_surjection
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.ClosedKudlaFamilyStandardLattice.packet_statement_of_surjection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:53:11.801547+00:00
 -- url     : https://prove2.me/theorems/1bf7b9fe-d9a4-50b3-ab4a-6b69476f7729

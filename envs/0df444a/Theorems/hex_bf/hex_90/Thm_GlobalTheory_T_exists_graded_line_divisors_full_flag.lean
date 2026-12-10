@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_90.Thm_GlobalTheory_T_exists_graded_line_divisors_full_flag
 -- name    : GlobalTheory.T.exists_graded_line_divisors_full_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:38:46.916234+00:00
 -- url     : https://prove2.me/theorems/bf9089af-654c-5434-843e-9240a1c74feb

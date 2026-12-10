@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_2f.Thm_GlobalTheory_JetsOne_liftC_right
 -- name    : GlobalTheory.JetsOne.liftC_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:49:06.177329+00:00
 -- url     : https://prove2.me/theorems/2f2fdfc4-6791-53e4-9100-ae65e86c1f72

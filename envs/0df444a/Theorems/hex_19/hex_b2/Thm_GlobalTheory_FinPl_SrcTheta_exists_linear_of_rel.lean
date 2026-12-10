@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b2.Thm_GlobalTheory_FinPl_SrcTheta_exists_linear_of_rel
 -- name    : GlobalTheory.FinPl.SrcTheta.exists_linear_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:07:21.444958+00:00
 -- url     : https://prove2.me/theorems/19b2a1fb-776a-5b61-b199-d498f989fa55

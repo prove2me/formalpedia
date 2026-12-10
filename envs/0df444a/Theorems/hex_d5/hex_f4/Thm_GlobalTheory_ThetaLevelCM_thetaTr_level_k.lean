@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f4.Thm_GlobalTheory_ThetaLevelCM_thetaTr_level_k
 -- name    : GlobalTheory.ThetaLevelCM.thetaTr_level_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:49:08.188361+00:00
 -- url     : https://prove2.me/theorems/d5f4343f-0ce1-516b-8a45-ff0f5e5088b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_9f.Thm_GlobalTheory_MBLow_Cl_WpK_full_transpose
 -- name    : GlobalTheory.MBLow.Cl.WpK.full_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:07:05.51854+00:00
 -- url     : https://prove2.me/theorems/849f7662-31c3-5379-aade-a45b4193bc3e

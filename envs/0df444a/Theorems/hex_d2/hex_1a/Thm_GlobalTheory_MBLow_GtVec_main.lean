@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_1a.Thm_GlobalTheory_MBLow_GtVec_main
 -- name    : GlobalTheory.MBLow.GtVec.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:53:54.827624+00:00
 -- url     : https://prove2.me/theorems/d21a4b3b-b3d3-5046-bb2b-73523fb5ba2c

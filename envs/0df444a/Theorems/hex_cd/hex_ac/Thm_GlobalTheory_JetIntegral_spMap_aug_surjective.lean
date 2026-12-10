@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ac.Thm_GlobalTheory_JetIntegral_spMap_aug_surjective
 -- name    : GlobalTheory.JetIntegral.spMap_aug_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:54:52.067518+00:00
 -- url     : https://prove2.me/theorems/cdac1354-322c-5dac-9eff-aa755c53e2d5

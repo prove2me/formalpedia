@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_54.Thm_Formalism_L2_Ker_matEquiv_ofQ
 -- name    : Formalism.L2.Ker.matEquiv_ofQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:06:33.449016+00:00
 -- url     : https://prove2.me/theorems/c954ae9d-13da-5c03-a5c9-ddc76e5c219f

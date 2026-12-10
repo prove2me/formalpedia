@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_a4.Thm_GlobalTheory_FlagZ_permute_id
 -- name    : GlobalTheory.FlagZ.permute_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:14:55.387483+00:00
 -- url     : https://prove2.me/theorems/40a4e6ca-e2d5-50c3-a0ef-5de1025790e9

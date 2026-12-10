@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_82.Thm_GlobalTheory_SplitLat_latV_le_of_off
 -- name    : GlobalTheory.SplitLat.latV_le_of_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:18:15.928884+00:00
 -- url     : https://prove2.me/theorems/b982e6e1-ec2b-59c0-83dc-cb799328951f

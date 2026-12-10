@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_29.Thm_GlobalTheory_ShFam_OpenReg_evR_eq_of_tri
 -- name    : GlobalTheory.ShFam.OpenReg.evR_eq_of_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:12:54.424483+00:00
 -- url     : https://prove2.me/theorems/4929629d-5cc2-574f-a308-f3c75eef990c

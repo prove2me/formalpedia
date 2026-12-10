@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a8.Thm_GlobalTheory_T_siegelWeilSection_degeneratePrincipalSeries_law
 -- name    : GlobalTheory.T.siegelWeilSection_degeneratePrincipalSeries_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:10:06.382643+00:00
 -- url     : https://prove2.me/theorems/eba8d3bf-a648-5e4c-b4e4-7e7c4f4bbab2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_04.Thm_GlobalTheory_DRFlag_tanPull_tanPull
 -- name    : GlobalTheory.DRFlag.tanPull_tanPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:06:15.57498+00:00
 -- url     : https://prove2.me/theorems/380491da-fbbf-5f83-bdb0-623f053ebe4e

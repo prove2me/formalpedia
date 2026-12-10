@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_75.Thm_GlobalTheory_T_skew_plane_intertwining_identity
 -- name    : GlobalTheory.T.skew_plane_intertwining_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:30:09.33549+00:00
 -- url     : https://prove2.me/theorems/3375007f-b5b3-5c50-8bce-490f6c513211

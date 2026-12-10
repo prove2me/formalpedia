@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_33.Thm_GlobalTheory_PointSig_rTau_patPoint
 -- name    : GlobalTheory.PointSig.rTau_patPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:53:19.105115+00:00
 -- url     : https://prove2.me/theorems/073309c0-e3b9-50d2-8474-4b916f76922f

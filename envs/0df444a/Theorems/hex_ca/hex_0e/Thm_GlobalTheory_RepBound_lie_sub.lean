@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_0e.Thm_GlobalTheory_RepBound_lie_sub
 -- name    : GlobalTheory.RepBound.lie_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:35:27.673367+00:00
 -- url     : https://prove2.me/theorems/ca0ef453-efef-5945-a6b7-6d545b2c33c7

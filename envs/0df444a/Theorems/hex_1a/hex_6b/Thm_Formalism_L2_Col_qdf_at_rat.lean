@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_6b.Thm_Formalism_L2_Col_qdf_at_rat
 -- name    : Formalism.L2.Col.qdf_at_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:44:34.4623+00:00
 -- url     : https://prove2.me/theorems/1a6bc679-d79f-5501-96ee-cb568c8be822

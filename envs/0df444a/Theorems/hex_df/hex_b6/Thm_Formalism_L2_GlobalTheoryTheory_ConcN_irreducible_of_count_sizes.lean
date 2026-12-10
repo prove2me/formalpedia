@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b6.Thm_Formalism_L2_GlobalTheoryTheory_ConcN_irreducible_of_count_sizes
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcN.irreducible_of_count_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:41:44.132291+00:00
 -- url     : https://prove2.me/theorems/dfb61262-52c5-51b0-a359-7fb29aa34944

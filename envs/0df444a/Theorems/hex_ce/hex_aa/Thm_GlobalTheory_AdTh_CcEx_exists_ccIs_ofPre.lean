@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_aa.Thm_GlobalTheory_AdTh_CcEx_exists_ccIs_ofPre
 -- name    : GlobalTheory.AdTh.CcEx.exists_ccIs_ofPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:29:12.13265+00:00
 -- url     : https://prove2.me/theorems/ceaa1d19-e1bf-5574-b98b-98dae8410228

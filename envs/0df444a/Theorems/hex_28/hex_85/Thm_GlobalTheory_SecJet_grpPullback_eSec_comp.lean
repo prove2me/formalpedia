@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_85.Thm_GlobalTheory_SecJet_grpPullback_eSec_comp
 -- name    : GlobalTheory.SecJet.grpPullback_eSec_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:29:59.234475+00:00
 -- url     : https://prove2.me/theorems/28857a8c-f3d6-5adc-9f74-12aba6bf6141

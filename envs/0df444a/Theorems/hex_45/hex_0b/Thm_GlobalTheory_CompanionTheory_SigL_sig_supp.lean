@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_0b.Thm_GlobalTheory_CompanionTheory_SigL_sig_supp
 -- name    : GlobalTheory.CompanionTheory.SigL.sig_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:12:07.273558+00:00
 -- url     : https://prove2.me/theorems/450b7274-037d-5a5c-8daa-eaf4130cb0e6

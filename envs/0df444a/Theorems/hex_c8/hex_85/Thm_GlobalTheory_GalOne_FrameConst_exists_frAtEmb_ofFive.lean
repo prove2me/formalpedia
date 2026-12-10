@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_85.Thm_GlobalTheory_GalOne_FrameConst_exists_frAtEmb_ofFive
 -- name    : GlobalTheory.GalOne.FrameConst.exists_frAtEmb_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:39:20.199561+00:00
 -- url     : https://prove2.me/theorems/c88579d1-08e5-588d-b5a6-764c339dec32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e4.Thm_GlobalTheory_ShFam_BdArc_exists_matches
 -- name    : GlobalTheory.ShFam.BdArc.exists_matches
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:43:45.030157+00:00
 -- url     : https://prove2.me/theorems/8fe4b43b-9a16-5938-9e6c-5da28d0f2922

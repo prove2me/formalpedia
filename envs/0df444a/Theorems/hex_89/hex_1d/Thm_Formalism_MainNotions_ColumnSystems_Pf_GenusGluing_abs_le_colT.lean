@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_1d.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_abs_le_colT
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.abs_le_colT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:06:27.031785+00:00
 -- url     : https://prove2.me/theorems/891de6db-a029-54f9-8843-44059a782db5

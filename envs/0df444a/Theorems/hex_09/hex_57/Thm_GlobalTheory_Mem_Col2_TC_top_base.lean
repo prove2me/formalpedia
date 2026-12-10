@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_57.Thm_GlobalTheory_Mem_Col2_TC_top_base
 -- name    : GlobalTheory.Mem.Col2.TC.top_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:09:09.459305+00:00
 -- url     : https://prove2.me/theorems/0957af5d-c215-5b4f-892b-82a201d17ba5

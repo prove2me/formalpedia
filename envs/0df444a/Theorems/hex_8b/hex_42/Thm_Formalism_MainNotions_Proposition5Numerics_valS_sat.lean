@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_42.Thm_Formalism_MainNotions_Proposition5Numerics_valS_sat
 -- name    : Formalism.MainNotions.Proposition5Numerics.valS_sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:07:02.170379+00:00
 -- url     : https://prove2.me/theorems/8b42f1aa-62cd-5af9-a619-6208379b1555

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7a.Thm_GlobalTheory_T_mixedCoordinate_absSum_weilTranslate_moderateGrowth
 -- name    : GlobalTheory.T.mixedCoordinate_absSum_weilTranslate_moderateGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:15:06.012803+00:00
 -- url     : https://prove2.me/theorems/0d7a164f-6064-524b-9c69-f61722c0ab80

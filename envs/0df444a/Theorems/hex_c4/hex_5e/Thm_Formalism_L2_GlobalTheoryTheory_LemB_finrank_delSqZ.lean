@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_5e.Thm_Formalism_L2_GlobalTheoryTheory_LemB_finrank_delSqZ
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.finrank_delSqZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:42:15.631643+00:00
 -- url     : https://prove2.me/theorems/c45eed13-c8e0-522c-9714-c12ee140a87f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_03.Thm_GlobalTheory_T_finiteDatum_localFunctions_eq_pureTensor_scalar
 -- name    : GlobalTheory.T.finiteDatum_localFunctions_eq_pureTensor_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:50:08.508014+00:00
 -- url     : https://prove2.me/theorems/89030ad3-4244-55a3-89be-09ce2b1afc17

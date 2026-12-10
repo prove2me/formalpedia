@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4b.Thm_GlobalTheory_ShFam_leviV_comp_conjV
 -- name    : GlobalTheory.ShFam.leviV_comp_conjV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:09:28.382634+00:00
 -- url     : https://prove2.me/theorems/1b4b1e6c-4811-5e94-b844-fc6b03cbebe8

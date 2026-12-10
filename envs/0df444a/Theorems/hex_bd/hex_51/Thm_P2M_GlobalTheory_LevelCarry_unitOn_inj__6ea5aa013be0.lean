@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_51.Thm_P2M_GlobalTheory_LevelCarry_unitOn_inj__6ea5aa013be0
 -- name    : P2M_GlobalTheory_LevelCarry_unitOn_inj__6ea5aa013be0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:41:54.137277+00:00
 -- url     : https://prove2.me/theorems/bd51cdec-7f80-5ee4-98b8-a86711559761

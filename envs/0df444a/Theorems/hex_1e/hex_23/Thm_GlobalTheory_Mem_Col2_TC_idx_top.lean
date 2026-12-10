@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_23.Thm_GlobalTheory_Mem_Col2_TC_idx_top
 -- name    : GlobalTheory.Mem.Col2.TC.idx_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:11:00.494033+00:00
 -- url     : https://prove2.me/theorems/1e23079b-06cd-5bcf-8c23-80fe503a300b

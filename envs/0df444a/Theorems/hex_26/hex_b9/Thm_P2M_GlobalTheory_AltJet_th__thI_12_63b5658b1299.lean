@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b9.Thm_P2M_GlobalTheory_AltJet_th__thI_12_63b5658b1299
 -- name    : P2M_GlobalTheory_AltJet_th__thI_12_63b5658b1299
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:35:57.28043+00:00
 -- url     : https://prove2.me/theorems/26b9ba47-6eac-5d9a-bb6b-cd176a5644b6

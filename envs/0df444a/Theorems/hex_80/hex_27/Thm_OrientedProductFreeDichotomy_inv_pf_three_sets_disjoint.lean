@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_27.Thm_OrientedProductFreeDichotomy_inv_pf_three_sets_disjoint
 -- name    : OrientedProductFreeDichotomy.inv_pf_three_sets_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:43:10.678481+00:00
 -- url     : https://prove2.me/theorems/80273cbd-8b1a-5d92-9052-c10ed80f13d6

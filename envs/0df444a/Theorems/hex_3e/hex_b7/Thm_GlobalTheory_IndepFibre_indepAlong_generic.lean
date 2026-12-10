@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b7.Thm_GlobalTheory_IndepFibre_indepAlong_generic
 -- name    : GlobalTheory.IndepFibre.indepAlong_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:13:47.355849+00:00
 -- url     : https://prove2.me/theorems/3eb70d47-531e-5c99-9fa1-dd16952ba35e

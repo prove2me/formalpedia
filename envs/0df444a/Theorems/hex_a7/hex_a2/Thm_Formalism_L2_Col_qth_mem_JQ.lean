@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a2.Thm_Formalism_L2_Col_qth_mem_JQ
 -- name    : Formalism.L2.Col.qth_mem_JQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:04:26.100575+00:00
 -- url     : https://prove2.me/theorems/a7a23e16-7843-5a6e-aef6-a7a58564afae

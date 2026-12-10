@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a4.Thm_GlobalTheory_T_grp_pullback_basis_lift_compatible
 -- name    : GlobalTheory.T.grp_pullback_basis_lift_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:40:15.496703+00:00
 -- url     : https://prove2.me/theorems/5ea4e9d9-e8f4-55e2-ae09-b0e2eac516a6

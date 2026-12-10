@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_46.Thm_GlobalTheory_FlagTan_exists_retraction_of_kodaira_spencer_zero
 -- name    : GlobalTheory.FlagTan.exists_retraction_of_kodaira_spencer_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:03:38.896053+00:00
 -- url     : https://prove2.me/theorems/c24633b5-d1c4-5b94-a02b-84f691d01ee3

@@ -1907,17 +1907,17 @@
 {"parent": "GlobalTheory.CompanionTheory.AlgRich.isClosedEmbedding_jn", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TemperateMultiplierPreservesSchwartz", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.AlgRich.isClosedEmbedding_jn", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsClopenCompactNbhdZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.AlgRich.isClosedEmbedding_jn", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ZeroCoefficientTotal", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_DatEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_CoverMulShortThetaSeriesIndepOfFramedLift", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ShortThetaValueExistsUniqueNaturalOfLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelMapsRankZero", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CoverProductIndepOfLift", "via": ["statement"]}
+{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_DatEqZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_CoverMulShortThetaSeriesIndepOfFramedLift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ShortThetaValueExistsUniqueNaturalOfLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelMapsRankZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CoverProductIndepOfLift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "GlobalTheory.ShortLiftInvariance.cover_product_indep_of_lift", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ShortThetaValueUnderLevelMove", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllUniformizationLawsHold", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFree", "via": ["statement"]}
+{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ShortThetaValueUnderLevelMove", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllUniformizationLawsHold", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivariantLiftInvariance.cover_product_indep_of_lift", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFree", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OffPlaceRed.bc_eq_one_of_isRed", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ReductionEqOneOfSupportedAtOrthogonalSplitPlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OffPlaceRed.bc_eq_one_of_isRed", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceLocalGroupElementsJacobiBessel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OffPlaceRed.bc_eq_one_of_isRed", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LevelHyperspecialTrivialCharacterSplitsOffPlaces", "via": ["solution", "statement"]}
@@ -20507,33 +20507,33 @@
 {"parent": "GlobalTheory.CompanionTheory.Jp.B3.shift", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Jp.B3.shift", "child": "GlobalTheory.IsGradedMap.shift", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Jp.B3.shift", "child": "GlobalTheory.LGrp.IsRatIn.shift", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsCartanInvOneOfOnb", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_InjectiveOfInnerEq", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RealLow", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_InnerNeSpherical", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaIPEqStarL2", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TrivAtOne", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormIntegralStarMulSqLe", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoeffSpaceLevelFixesFockVectors", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AdjFormula", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksStage", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IndexSumOfRank", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RawLiftOntoOfUpInj", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FockVacOmFin", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIsFinIdem", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UnderEqOfConj", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdjointInjectiveSurjectiveAndPositiveScalar", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_InnerPosOfInnerNe", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_LengthPosOfPosDef", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DownwardLiftAdjointEqUpwardThetaIntegralStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalCoeffVanishesOffLevelBadPlacesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RatSpanOfLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LevelSubgroupRestrictedProductOfLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsBasisVec", "via": ["statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsCartanInvOneOfOnb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_InjectiveOfInnerEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RealLow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_InnerNeSpherical", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaIPEqStarL2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TrivAtOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormIntegralStarMulSqLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoeffSpaceLevelFixesFockVectors", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AdjFormula", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksStage", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IndexSumOfRank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RawLiftOntoOfUpInj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FockVacOmFin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIsFinIdem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UnderEqOfConj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdjointInjectiveSurjectiveAndPositiveScalar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_InnerPosOfInnerNe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_LengthPosOfPosDef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DownwardLiftAdjointEqUpwardThetaIntegralStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalCoeffVanishesOffLevelBadPlacesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RatSpanOfLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LevelSubgroupRestrictedProductOfLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.rawLift_main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsBasisVec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BiJoinDeriv.dLine_join", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeisenbergOneParamDerivOrthDecJoinedEqSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BiJoinDeriv.dLine_join", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BiJoinDeriv.dLine_join", "child": "GlobalTheory.SmGL.IsSmoothChar.comp", "via": ["solution", "statement"]}

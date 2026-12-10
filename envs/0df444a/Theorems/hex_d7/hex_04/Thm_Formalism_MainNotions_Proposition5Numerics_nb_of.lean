@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_04.Thm_Formalism_MainNotions_Proposition5Numerics_nb_of
 -- name    : Formalism.MainNotions.Proposition5Numerics.nb_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:41:47.715418+00:00
 -- url     : https://prove2.me/theorems/d7046980-60ee-515c-9ba0-413469c31b29

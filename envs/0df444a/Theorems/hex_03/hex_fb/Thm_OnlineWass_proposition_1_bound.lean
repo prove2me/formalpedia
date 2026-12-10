@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_fb.Thm_OnlineWass_proposition_1_bound
 -- name    : OnlineWass.proposition_1_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T09:17:52.119317+00:00
 -- url     : https://prove2.me/theorems/03fb3aa0-e71c-45cc-9338-de6daa2d35b1

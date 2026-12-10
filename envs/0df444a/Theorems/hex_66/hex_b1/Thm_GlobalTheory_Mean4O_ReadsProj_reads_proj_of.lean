@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b1.Thm_GlobalTheory_Mean4O_ReadsProj_reads_proj_of
 -- name    : GlobalTheory.Mean4O.ReadsProj.reads_proj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:54:27.972487+00:00
 -- url     : https://prove2.me/theorems/66b12795-02cc-51e2-9f77-54952fd14b93

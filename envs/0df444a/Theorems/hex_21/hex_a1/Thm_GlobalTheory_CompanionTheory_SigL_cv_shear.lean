@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a1.Thm_GlobalTheory_CompanionTheory_SigL_cv_shear
 -- name    : GlobalTheory.CompanionTheory.SigL.cv_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:12:19.569521+00:00
 -- url     : https://prove2.me/theorems/21a11f68-d345-5193-afaa-0b16bdff361c

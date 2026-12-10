@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8b.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_ofFibre_one
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.ofFibre_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:11:47.853828+00:00
 -- url     : https://prove2.me/theorems/358b25fe-c873-5832-a3e2-6bca4b76063b

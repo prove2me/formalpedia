@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_90.Thm_GlobalTheory_T_exists_thetaFunction_mixedCoordinate_bump_mul_core
 -- name    : GlobalTheory.T.exists_thetaFunction_mixedCoordinate_bump_mul_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:08:40.822705+00:00
 -- url     : https://prove2.me/theorems/4f90616c-2c43-527f-bd25-6e73fd6b2803

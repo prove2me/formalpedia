@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e4.Thm_GlobalTheory_T_liftFormLevel_splits_at_offLevel_splitPlace
 -- name    : GlobalTheory.T.liftFormLevel_splits_at_offLevel_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:08:57.077849+00:00
 -- url     : https://prove2.me/theorems/92e48e78-1964-5fa3-b92e-8a39851f552b

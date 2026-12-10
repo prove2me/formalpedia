@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a3.Thm_GlobalTheory_RowLevel_Std_loc_tgt
 -- name    : GlobalTheory.RowLevel.Std.loc_tgt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:06:26.140837+00:00
 -- url     : https://prove2.me/theorems/38a32337-2cc9-59e7-b597-10fad8443af1

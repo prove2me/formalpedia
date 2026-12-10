@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e7.Thm_GlobalTheory_JSW_MirSemi_kirillov_semiLocal
 -- name    : GlobalTheory.JSW.MirSemi.kirillov_semiLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:43:41.530596+00:00
 -- url     : https://prove2.me/theorems/70e78011-375f-5a6b-8b10-8d1c32351e40

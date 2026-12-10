@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_6e.Thm_GlobalTheory_Mem_Col2_TwTop_localComponent_eq_one
 -- name    : GlobalTheory.Mem.Col2.TwTop.localComponent_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:11:47.895701+00:00
 -- url     : https://prove2.me/theorems/836e1047-c98b-566e-8700-63ea2ccbb2a7

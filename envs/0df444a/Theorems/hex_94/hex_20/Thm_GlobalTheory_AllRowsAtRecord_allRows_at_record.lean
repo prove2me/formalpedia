@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_20.Thm_GlobalTheory_AllRowsAtRecord_allRows_at_record
 -- name    : GlobalTheory.AllRowsAtRecord.allRows_at_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:10:02.409542+00:00
 -- url     : https://prove2.me/theorems/94202fd9-c1f7-50aa-93e5-6fd157d2dfad

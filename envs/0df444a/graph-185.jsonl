@@ -3514,16 +3514,16 @@
 {"parent": "GlobalTheory.CompanionTheory.CellDecomp.ptM_map_of_one", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CellDecomp.ptM_map_of_one", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k2081", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Development_AbelianVarietyTheory_PublishedTheorems_BesselIntegrals_BesselXiIntegrable", "via": ["statement"]}
-{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Formalism_HermitianCurvature_HerGenC", "via": ["statement"]}
-{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SupWOfSup", "via": ["statement"]}
-{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_Cut_BPEq", "via": ["statement"]}
-{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutLimENF", "via": ["statement"]}
-{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CapelliEigenfunctionPointwiseBoundOfEqualTypes", "via": ["statement"]}
-{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_WignerShiftedPlacesExistProofStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_GridsAtPlaceLongCutNormaliserPositiveStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CapelliEigenfunctionBoundThreePlacesStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Development_AbelianVarietyTheory_PublishedTheorems_BesselIntegrals_BesselXiIntegrable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Formalism_HermitianCurvature_HerGenC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SupWOfSup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_Cut_BPEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutLimENF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CapelliEigenfunctionPointwiseBoundOfEqualTypes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_WignerShiftedPlacesExistProofStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_GridsAtPlaceLongCutNormaliserPositiveStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.capelliEigenfunction_pointwiseBound_of_equalTypes.thmBp_eig_eq", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CapelliEigenfunctionBoundThreePlacesStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsDROfLinksStatement", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_TrivIsCr", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsDROfLinksStatement", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsDROfLinks", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsDROfLinksStatement", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AcrisTorsionFreeComplete", "via": ["statement"]}
@@ -26100,14 +26100,14 @@
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LinkedFamiliesKernelFrame", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LinkedFamiliesFixedValues", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LinkedFamiliesKernelFrame", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k3753", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoeffSpaceLevelFixesFockVectorsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AdjFormula", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_LengthPosOfPosDef", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksStage", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MatrixCoeffFinitePlaceOffLevelConstMulStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TrivAtOne", "via": ["statement"]}
-{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoefficientVanishesOffLevelGroupAtBadPrimeStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoeffSpaceLevelFixesFockVectorsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AdjFormula", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_LengthPosOfPosDef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksStage", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MatrixCoeffFinitePlaceOffLevelConstMulStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TrivAtOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RawLift.LocalFactor.finMult", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoefficientVanishesOffLevelGroupAtBadPrimeStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_RedWpEtaA", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_InertCompletionIsField", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_RedWpEtaA", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_RedWpEtaA", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SplitOrInertKStatement", "via": ["statement"]}

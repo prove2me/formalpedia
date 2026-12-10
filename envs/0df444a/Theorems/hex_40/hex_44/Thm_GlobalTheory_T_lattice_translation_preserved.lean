@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_44.Thm_GlobalTheory_T_lattice_translation_preserved
 -- name    : GlobalTheory.T.lattice_translation_preserved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:07:55.864081+00:00
 -- url     : https://prove2.me/theorems/404459fe-b4b8-52a1-b38c-dc9e2e8e5b23

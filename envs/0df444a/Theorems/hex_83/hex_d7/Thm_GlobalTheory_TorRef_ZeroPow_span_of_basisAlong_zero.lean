@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d7.Thm_GlobalTheory_TorRef_ZeroPow_span_of_basisAlong_zero
 -- name    : GlobalTheory.TorRef.ZeroPow.span_of_basisAlong_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:25:06.166366+00:00
 -- url     : https://prove2.me/theorems/83d71448-1467-5053-92fc-0d14468c3022

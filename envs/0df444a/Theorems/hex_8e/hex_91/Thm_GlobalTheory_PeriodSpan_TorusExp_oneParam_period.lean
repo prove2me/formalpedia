@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_91.Thm_GlobalTheory_PeriodSpan_TorusExp_oneParam_period
 -- name    : GlobalTheory.PeriodSpan.TorusExp.oneParam_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:39:03.581693+00:00
 -- url     : https://prove2.me/theorems/8e91b69f-84f7-5890-957c-984968ae63ad

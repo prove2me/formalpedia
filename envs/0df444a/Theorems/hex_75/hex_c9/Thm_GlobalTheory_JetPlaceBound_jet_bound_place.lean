@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c9.Thm_GlobalTheory_JetPlaceBound_jet_bound_place
 -- name    : GlobalTheory.JetPlaceBound.jet_bound_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:09:28.39113+00:00
 -- url     : https://prove2.me/theorems/75c9b3bf-0161-5652-a445-8311fae968d1

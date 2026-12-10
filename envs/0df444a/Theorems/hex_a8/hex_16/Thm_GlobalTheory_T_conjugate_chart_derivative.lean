@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_16.Thm_GlobalTheory_T_conjugate_chart_derivative
 -- name    : GlobalTheory.T.conjugate_chart_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:16:59.895417+00:00
 -- url     : https://prove2.me/theorems/a816485b-2594-5bc4-98db-612a60972d23

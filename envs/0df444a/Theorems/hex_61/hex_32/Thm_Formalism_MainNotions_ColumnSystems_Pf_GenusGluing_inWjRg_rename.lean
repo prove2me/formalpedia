@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_32.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_inWjRg_rename
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.inWjRg_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:02:40.404161+00:00
 -- url     : https://prove2.me/theorems/6132098d-00f2-5df7-a4da-e4ae65f891e0

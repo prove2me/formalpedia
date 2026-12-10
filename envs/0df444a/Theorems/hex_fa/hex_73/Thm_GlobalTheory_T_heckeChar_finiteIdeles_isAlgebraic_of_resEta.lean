@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_73.Thm_GlobalTheory_T_heckeChar_finiteIdeles_isAlgebraic_of_resEta
 -- name    : GlobalTheory.T.heckeChar_finiteIdeles_isAlgebraic_of_resEta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:11:37.537272+00:00
 -- url     : https://prove2.me/theorems/fa7389e0-d298-5653-acd0-730072642044

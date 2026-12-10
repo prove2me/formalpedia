@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_16.Thm_GlobalTheory_SplitFactorIdem_exists_root
 -- name    : GlobalTheory.SplitFactorIdem.exists_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:07:23.001808+00:00
 -- url     : https://prove2.me/theorems/02166418-5f45-5d42-97e5-f9f3699a6e3e

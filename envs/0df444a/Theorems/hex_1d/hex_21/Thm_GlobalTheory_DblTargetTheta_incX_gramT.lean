@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_21.Thm_GlobalTheory_DblTargetTheta_incX_gramT
 -- name    : GlobalTheory.DblTargetTheta.incX_gramT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:08:58.5044+00:00
 -- url     : https://prove2.me/theorems/1d2103c9-679c-500f-bcab-a5208806d0b6

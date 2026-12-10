@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_07.Thm_GlobalTheory_SplitLin_JacGeom_idl_val
 -- name    : GlobalTheory.SplitLin.JacGeom.idl_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:07:57.583717+00:00
 -- url     : https://prove2.me/theorems/a80704fb-e648-5869-9174-de3f24c602ee

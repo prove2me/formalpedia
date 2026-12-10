@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_86.Thm_Formalism_L2_Col_twNormDC_of
 -- name    : Formalism.L2.Col.twNormDC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:46:18.958974+00:00
 -- url     : https://prove2.me/theorems/0e868f86-8d18-5d6d-9cc6-2f341e4a9d7f

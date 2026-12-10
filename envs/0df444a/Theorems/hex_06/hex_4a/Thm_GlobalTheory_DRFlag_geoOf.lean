@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_4a.Thm_GlobalTheory_DRFlag_geoOf
 -- name    : GlobalTheory.DRFlag.geoOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:07:33.722252+00:00
 -- url     : https://prove2.me/theorems/064a3856-f466-5b99-a936-0307306747fe

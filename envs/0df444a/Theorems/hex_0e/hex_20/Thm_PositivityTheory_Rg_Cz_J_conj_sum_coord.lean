@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_20.Thm_PositivityTheory_Rg_Cz_J_conj_sum_coord
 -- name    : PositivityTheory.Rg.Cz.J.conj_sum_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:51.437748+00:00
 -- url     : https://prove2.me/theorems/0e204d9a-58d1-516c-9bdb-f4cc42c7f0d6

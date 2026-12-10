@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_88.Thm_GlobalTheory_MBLow_JetBC_polAVSectionInverseImage_chartwisePullback
 -- name    : GlobalTheory.MBLow.JetBC.polAVSectionInverseImage_chartwisePullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:52:44.991093+00:00
 -- url     : https://prove2.me/theorems/d68893fc-ba33-56d2-bd58-4e2cb04fd09c

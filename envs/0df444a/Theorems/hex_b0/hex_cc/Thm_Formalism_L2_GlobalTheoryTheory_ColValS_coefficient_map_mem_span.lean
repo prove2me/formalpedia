@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_cc.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_coefficient_map_mem_span
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.coefficient_map_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:42:25.693034+00:00
 -- url     : https://prove2.me/theorems/b0cc1eb4-dee3-5e35-b2a2-5ccc3ff6ddbb

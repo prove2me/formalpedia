@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_28.Thm_PositivityTheory_JMult1_paired_of_dualSubC_iso
 -- name    : PositivityTheory.JMult1.paired_of_dualSubC_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:34:10.985905+00:00
 -- url     : https://prove2.me/theorems/5028a04d-fcec-55e0-9207-941b09506c10

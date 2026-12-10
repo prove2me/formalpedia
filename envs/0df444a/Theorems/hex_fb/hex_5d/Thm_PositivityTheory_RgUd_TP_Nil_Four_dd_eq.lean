@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5d.Thm_PositivityTheory_RgUd_TP_Nil_Four_dd_eq
 -- name    : PositivityTheory.RgUd.TP.Nil.Four.dd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:34:19.379916+00:00
 -- url     : https://prove2.me/theorems/fb5dd6ae-adaa-566d-a692-9fde3388c1b8

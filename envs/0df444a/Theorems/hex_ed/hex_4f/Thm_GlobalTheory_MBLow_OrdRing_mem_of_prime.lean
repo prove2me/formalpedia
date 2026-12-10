@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_4f.Thm_GlobalTheory_MBLow_OrdRing_mem_of_prime
 -- name    : GlobalTheory.MBLow.OrdRing.mem_of_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:26:53.275038+00:00
 -- url     : https://prove2.me/theorems/ed4f9133-6cac-536f-b03b-a5591d9b96e9

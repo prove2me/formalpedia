@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a0.Thm_GlobalTheory_MBLow_Cl_TwistExp_secondBlock_full_mulVec
 -- name    : GlobalTheory.MBLow.Cl.TwistExp.secondBlock_full_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:03:19.754637+00:00
 -- url     : https://prove2.me/theorems/27a098c1-ef64-5fe2-a529-f8004b9115be

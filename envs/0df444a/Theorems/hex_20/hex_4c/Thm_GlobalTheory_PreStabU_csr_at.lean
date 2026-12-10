@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_4c.Thm_GlobalTheory_PreStabU_csr_at
 -- name    : GlobalTheory.PreStabU.csr_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:22:21.497205+00:00
 -- url     : https://prove2.me/theorems/204c6a3c-6077-57ea-a981-2d0819b39df3

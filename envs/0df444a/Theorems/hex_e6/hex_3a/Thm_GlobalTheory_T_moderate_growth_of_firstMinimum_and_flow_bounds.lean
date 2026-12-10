@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3a.Thm_GlobalTheory_T_moderate_growth_of_firstMinimum_and_flow_bounds
 -- name    : GlobalTheory.T.moderate_growth_of_firstMinimum_and_flow_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:37:28.085147+00:00
 -- url     : https://prove2.me/theorems/e63a71ba-b654-525c-9562-9faf40f0ff46

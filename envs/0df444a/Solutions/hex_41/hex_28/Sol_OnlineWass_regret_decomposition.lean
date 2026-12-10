@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OnlineWass.regret_decomposition
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @OvermanOu
 -- created : 2026-12-10T04:42:23.696911+00:00
 -- url     : https://prove2.me/submissions/e75e3e18-133b-409e-bd0d-f1da3ef7f51f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_33.hex_98.Def_OnlineWass_Model

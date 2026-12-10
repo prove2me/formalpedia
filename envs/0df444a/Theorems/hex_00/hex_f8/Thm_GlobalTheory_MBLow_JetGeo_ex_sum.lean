@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f8.Thm_GlobalTheory_MBLow_JetGeo_ex_sum
 -- name    : GlobalTheory.MBLow.JetGeo.ex_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:23:08.926389+00:00
 -- url     : https://prove2.me/theorems/00f8a5fa-0cfa-545b-be65-378082dd4e2d

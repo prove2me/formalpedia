@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_be.Thm_GlobalTheory_IntGaugePull_redE_dual
 -- name    : GlobalTheory.IntGaugePull.redE_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:18:35.828177+00:00
 -- url     : https://prove2.me/theorems/17beb4f3-f8ef-56a9-9364-aeeaf9815150

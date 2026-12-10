@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3d.Thm_P2M_GlobalTheory_TanLinComb_toUnit_left__8d960818bce3
 -- name    : P2M_GlobalTheory_TanLinComb_toUnit_left__8d960818bce3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:40:19.759783+00:00
 -- url     : https://prove2.me/theorems/253d8fe5-0114-5b44-a322-883d57001657

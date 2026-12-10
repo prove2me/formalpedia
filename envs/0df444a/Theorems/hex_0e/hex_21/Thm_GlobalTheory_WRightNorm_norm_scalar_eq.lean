@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_21.Thm_GlobalTheory_WRightNorm_norm_scalar_eq
 -- name    : GlobalTheory.WRightNorm.norm_scalar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:27:33.711174+00:00
 -- url     : https://prove2.me/theorems/0e2128fd-d086-5d53-966b-a309ab67279a

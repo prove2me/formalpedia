@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a9.Thm_GlobalTheory_ChowRigid_torsion_factor
 -- name    : GlobalTheory.ChowRigid.torsion_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:05:44.328423+00:00
 -- url     : https://prove2.me/theorems/90a9e01c-1320-5c16-886c-9d168188044f

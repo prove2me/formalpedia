@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_c2.Thm_GlobalTheory_IsoNegIdx_hT_coords
 -- name    : GlobalTheory.IsoNegIdx.hT_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:04:03.169501+00:00
 -- url     : https://prove2.me/theorems/adc29614-e159-5517-9850-539ffc3c8b86

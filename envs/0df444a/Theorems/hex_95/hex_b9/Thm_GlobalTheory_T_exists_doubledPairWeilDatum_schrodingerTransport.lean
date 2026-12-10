@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b9.Thm_GlobalTheory_T_exists_doubledPairWeilDatum_schrodingerTransport
 -- name    : GlobalTheory.T.exists_doubledPairWeilDatum_schrodingerTransport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:05:21.02392+00:00
 -- url     : https://prove2.me/theorems/95b97aea-3bf7-53be-9d01-cd33a67d614c

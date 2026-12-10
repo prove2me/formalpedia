@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_cc.Thm_P2M_Formalism_MainNotions_ColumnSystems_Pf_PreSys_deg__0e378f7641b0
 -- name    : P2M_Formalism_MainNotions_ColumnSystems_Pf_PreSys_deg__0e378f7641b0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:20:45.474773+00:00
 -- url     : https://prove2.me/theorems/b8cc91c6-2f38-5843-acc0-8add7e73da78

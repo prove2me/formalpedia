@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_63.Thm_GlobalTheory_StdUnn_Unip_incA_xiZero_mul_inv_eq_algebraMap_neg
 -- name    : GlobalTheory.StdUnn.Unip.incA_xiZero_mul_inv_eq_algebraMap_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:07:44.493815+00:00
 -- url     : https://prove2.me/theorems/8a637bea-cb48-59d0-99cd-57ccda3b67b1

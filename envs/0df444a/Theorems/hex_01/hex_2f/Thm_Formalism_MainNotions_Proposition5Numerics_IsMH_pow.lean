@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2f.Thm_Formalism_MainNotions_Proposition5Numerics_IsMH_pow
 -- name    : Formalism.MainNotions.Proposition5Numerics.IsMH.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:43:35.982998+00:00
 -- url     : https://prove2.me/theorems/012f68b9-a511-5ab8-a826-25356fbe6e31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e1.Thm_GlobalTheory_UnifTransfer_mul_comp_of_isGrpPullback
 -- name    : GlobalTheory.UnifTransfer.mul_comp_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:36:23.199509+00:00
 -- url     : https://prove2.me/theorems/24e12a4f-bba9-5e7e-92f8-41e4c72e0829

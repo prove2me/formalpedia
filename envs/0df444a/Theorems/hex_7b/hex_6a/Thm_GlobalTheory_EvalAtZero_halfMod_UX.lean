@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6a.Thm_GlobalTheory_EvalAtZero_halfMod_UX
 -- name    : GlobalTheory.EvalAtZero.halfMod_UX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:45:55.062749+00:00
 -- url     : https://prove2.me/theorems/7b6a91bc-f87c-5e3d-a38c-a6720133d17d

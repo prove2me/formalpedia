@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_c3.Thm_GlobalTheory_T_hyperbolic_plane_unitary_stabiliser
 -- name    : GlobalTheory.T.hyperbolic_plane_unitary_stabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:05:38.528133+00:00
 -- url     : https://prove2.me/theorems/1cc31fff-e352-5d74-b8a7-b94483f342a1

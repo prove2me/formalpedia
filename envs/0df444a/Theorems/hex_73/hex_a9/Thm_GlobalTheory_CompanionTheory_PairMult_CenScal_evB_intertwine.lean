@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a9.Thm_GlobalTheory_CompanionTheory_PairMult_CenScal_evB_intertwine
 -- name    : GlobalTheory.CompanionTheory.PairMult.CenScal.evB_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:47:11.25255+00:00
 -- url     : https://prove2.me/theorems/73a96565-147c-5314-b6ce-19dd62c9e445

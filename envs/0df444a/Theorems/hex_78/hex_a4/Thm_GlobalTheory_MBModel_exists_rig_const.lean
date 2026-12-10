@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a4.Thm_GlobalTheory_MBModel_exists_rig_const
 -- name    : GlobalTheory.MBModel.exists_rig_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:26:42.156484+00:00
 -- url     : https://prove2.me/theorems/78a4dbc5-2565-5aa6-8d54-68e43936f4a2

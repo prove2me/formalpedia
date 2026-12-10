@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_8d.Thm_GlobalTheory_ShFam_BdArc_LatSec_isHolTo_spMap
 -- name    : GlobalTheory.ShFam.BdArc.LatSec.isHolTo_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:07:06.076913+00:00
 -- url     : https://prove2.me/theorems/2c8d21b3-f41a-5ff7-8755-c237cef5474e

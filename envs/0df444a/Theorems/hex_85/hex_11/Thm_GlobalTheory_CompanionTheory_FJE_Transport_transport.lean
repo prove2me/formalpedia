@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_11.Thm_GlobalTheory_CompanionTheory_FJE_Transport_transport
 -- name    : GlobalTheory.CompanionTheory.FJE.Transport.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:05:22.771418+00:00
 -- url     : https://prove2.me/theorems/85115f6b-8f66-52e2-99da-1a8e81465b33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_67.Thm_GlobalTheory_MBLow_OrdRing_ker_eq_span
 -- name    : GlobalTheory.MBLow.OrdRing.ker_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:22:41.559719+00:00
 -- url     : https://prove2.me/theorems/d9671fa3-cf30-56b2-992e-1a69509b637f

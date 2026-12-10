@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_cd.Thm_GlobalTheory_DblPolArch_pureA_add
 -- name    : GlobalTheory.DblPolArch.pureA_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:07:06.631485+00:00
 -- url     : https://prove2.me/theorems/e9cda8ac-780b-591a-b2c4-d3e6b1933e75

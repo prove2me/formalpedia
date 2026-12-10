@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a3.Thm_GlobalTheory_Mem_Col2_TC_lev_top
 -- name    : GlobalTheory.Mem.Col2.TC.lev_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:11:42.10079+00:00
 -- url     : https://prove2.me/theorems/62a3698d-62e9-5078-a25c-3bb3c0a2d8d7

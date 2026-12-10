@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_88.Thm_GlobalTheory_Mem_Col2_TwTop_bc_prV_eq_one
 -- name    : GlobalTheory.Mem.Col2.TwTop.bc_prV_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:10:42.368956+00:00
 -- url     : https://prove2.me/theorems/b588c047-0703-5ac4-b86f-3eec617ec90f

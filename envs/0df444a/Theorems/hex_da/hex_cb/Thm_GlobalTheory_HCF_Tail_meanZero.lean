@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_cb.Thm_GlobalTheory_HCF_Tail_meanZero
 -- name    : GlobalTheory.HCF.Tail.meanZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:06:55.2367+00:00
 -- url     : https://prove2.me/theorems/dacbc6b7-07e1-585a-a096-835abca5c7e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c6.Thm_GlobalTheory_SiegelTransposeInverse_conj_mulVec_diag
 -- name    : GlobalTheory.SiegelTransposeInverse.conj_mulVec_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:15:10.23119+00:00
 -- url     : https://prove2.me/theorems/e3c6b6eb-545d-58bd-acdf-f71cacc3870d

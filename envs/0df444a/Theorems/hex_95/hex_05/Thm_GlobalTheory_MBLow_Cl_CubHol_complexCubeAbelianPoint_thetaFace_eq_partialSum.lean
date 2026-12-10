@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_05.Thm_GlobalTheory_MBLow_Cl_CubHol_complexCubeAbelianPoint_thetaFace_eq_partialSum
 -- name    : GlobalTheory.MBLow.Cl.CubHol.complexCubeAbelianPoint_thetaFace_eq_partialSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:54:33.201576+00:00
 -- url     : https://prove2.me/theorems/9505ccb2-4d4f-589a-afb5-e867b1b07a84

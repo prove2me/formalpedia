@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e0.Thm_GlobalTheory_SchwOnto_schw_onto
 -- name    : GlobalTheory.SchwOnto.schw_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:07:21.548993+00:00
 -- url     : https://prove2.me/theorems/63e01534-c53b-54e1-a7ac-2a63db2fe1f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_af.Thm_GlobalTheory_JetIntegral_epsMap_comp
 -- name    : GlobalTheory.JetIntegral.epsMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:09:43.381951+00:00
 -- url     : https://prove2.me/theorems/0aaf7f21-dccd-5f86-b524-e97505ff2bd0

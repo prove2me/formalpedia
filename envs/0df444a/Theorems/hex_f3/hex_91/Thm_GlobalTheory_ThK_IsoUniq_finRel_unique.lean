@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_91.Thm_GlobalTheory_ThK_IsoUniq_finRel_unique
 -- name    : GlobalTheory.ThK.IsoUniq.finRel_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:50:02.174589+00:00
 -- url     : https://prove2.me/theorems/f391e728-8926-5341-8fab-0adc6c9d01df

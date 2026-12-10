@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_fe.Thm_GlobalTheory_StripBorel_eFin_mul_eInf
 -- name    : GlobalTheory.StripBorel.eFin_mul_eInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:44:25.427318+00:00
 -- url     : https://prove2.me/theorems/3cfe291c-3e5d-5251-ae07-94c41cd87d80

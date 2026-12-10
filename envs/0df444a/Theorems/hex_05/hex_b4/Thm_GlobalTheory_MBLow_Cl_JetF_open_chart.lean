@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b4.Thm_GlobalTheory_MBLow_Cl_JetF_open_chart
 -- name    : GlobalTheory.MBLow.Cl.JetF.open_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:20:33.707867+00:00
 -- url     : https://prove2.me/theorems/05b454de-a7a4-513a-9858-4a523998df84

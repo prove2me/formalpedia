@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b9.Thm_GlobalTheory_Unf_FB_det_of_mem_UX
 -- name    : GlobalTheory.Unf.FB.det_of_mem_UX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:44:46.92029+00:00
 -- url     : https://prove2.me/theorems/bcb925c5-6c80-5b44-90d8-4bcc683a4b8c

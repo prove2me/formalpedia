@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_bc.Thm_GlobalTheory_LocM_Bdy_residue_comp
 -- name    : GlobalTheory.LocM.Bdy.residue_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:11:26.789818+00:00
 -- url     : https://prove2.me/theorems/b9bc1896-b24c-5ab7-b9d6-6236671f0523

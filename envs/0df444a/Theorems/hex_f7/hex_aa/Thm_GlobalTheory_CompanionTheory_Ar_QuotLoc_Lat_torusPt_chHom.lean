@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_aa.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_Lat_torusPt_chHom
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.Lat.torusPt_chHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:16:15.812582+00:00
 -- url     : https://prove2.me/theorems/f7aa00e5-0493-560b-b802-36cc9727c573

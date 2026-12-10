@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_4c.Thm_GlobalTheory_SphEis_SphericalEisensteinCover_cT_cT
 -- name    : GlobalTheory.SphEis.SphericalEisensteinCover.cT_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:09:34.934136+00:00
 -- url     : https://prove2.me/theorems/974c5ee9-7b4b-5168-8a62-6efa5ade6c75

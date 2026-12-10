@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_2d.Thm_GlobalTheory_T_divisibility_on_closed_fibre_spreads
 -- name    : GlobalTheory.T.divisibility_on_closed_fibre_spreads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:39:06.011475+00:00
 -- url     : https://prove2.me/theorems/3e2d2764-ec11-5daa-b028-5ef746acbb37

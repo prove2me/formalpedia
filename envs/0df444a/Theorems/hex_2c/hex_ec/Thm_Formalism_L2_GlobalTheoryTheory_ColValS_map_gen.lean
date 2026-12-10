@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ec.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_map_gen
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.map_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:07:31.141172+00:00
 -- url     : https://prove2.me/theorems/2cecda39-d294-54ac-9827-82dbf7185405

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6b.Thm_GlobalTheory_KernelIntegral_dens_kaF_eq
 -- name    : GlobalTheory.KernelIntegral.dens_kaF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:15:41.075577+00:00
 -- url     : https://prove2.me/theorems/8d6b0f46-d1ea-5b19-987d-10df92d52b8b

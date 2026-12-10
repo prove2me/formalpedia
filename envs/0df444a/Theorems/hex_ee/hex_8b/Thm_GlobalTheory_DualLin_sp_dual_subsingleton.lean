@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8b.Thm_GlobalTheory_DualLin_sp_dual_subsingleton
 -- name    : GlobalTheory.DualLin.sp_dual_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:15:57.054101+00:00
 -- url     : https://prove2.me/theorems/ee8b05da-0fef-50f6-a02d-cff631f60342

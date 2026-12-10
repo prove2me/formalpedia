@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_66.Thm_GlobalTheory_DblPolArch_botC_smul
 -- name    : GlobalTheory.DblPolArch.botC_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:42:40.940322+00:00
 -- url     : https://prove2.me/theorems/f66672c3-c430-5a15-94cc-e1db81cd98ad

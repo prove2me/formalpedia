@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_9b.Thm_OrientedProductFreeDichotomy_pf_disjoint_translate
 -- name    : OrientedProductFreeDichotomy.pf_disjoint_translate
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:42:59.830652+00:00
 -- url     : https://prove2.me/theorems/809bc5b1-a419-52f8-9280-0b0e528eefee

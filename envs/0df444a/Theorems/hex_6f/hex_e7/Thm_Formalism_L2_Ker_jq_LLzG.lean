@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e7.Thm_Formalism_L2_Ker_jq_LLzG
 -- name    : Formalism.L2.Ker.jq_LLzG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:46:52.275093+00:00
 -- url     : https://prove2.me/theorems/6fe7bd45-ce85-5e13-b2ba-e6d6fedb030f

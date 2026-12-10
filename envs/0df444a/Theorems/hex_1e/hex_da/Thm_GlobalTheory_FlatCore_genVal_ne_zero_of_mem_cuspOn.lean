@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_da.Thm_GlobalTheory_FlatCore_genVal_ne_zero_of_mem_cuspOn
 -- name    : GlobalTheory.FlatCore.genVal_ne_zero_of_mem_cuspOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:49:46.243587+00:00
 -- url     : https://prove2.me/theorems/1edad005-b7d6-5c42-a79d-70eb80bd4b96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_05.Thm_GlobalTheory_FreeBlockMove_vecFree_translate
 -- name    : GlobalTheory.FreeBlockMove.vecFree_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:28:48.827633+00:00
 -- url     : https://prove2.me/theorems/9b057ca6-c7b5-5f09-956f-1f06c06841a8

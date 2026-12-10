@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_45.Thm_GlobalTheory_PreStabU_sign_mul
 -- name    : GlobalTheory.PreStabU.sign_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:21:54.785684+00:00
 -- url     : https://prove2.me/theorems/78456773-4895-5210-9721-bb60daffde9a

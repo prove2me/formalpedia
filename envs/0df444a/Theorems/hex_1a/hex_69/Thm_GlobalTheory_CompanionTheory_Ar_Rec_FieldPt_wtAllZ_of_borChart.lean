@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_69.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FieldPt_wtAllZ_of_borChart
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FieldPt.wtAllZ_of_borChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:05:15.180098+00:00
 -- url     : https://prove2.me/theorems/1a6914a4-8067-5931-8939-161c4072679d

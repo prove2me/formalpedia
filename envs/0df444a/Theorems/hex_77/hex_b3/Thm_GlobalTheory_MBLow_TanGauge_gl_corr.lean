@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b3.Thm_GlobalTheory_MBLow_TanGauge_gl_corr
 -- name    : GlobalTheory.MBLow.TanGauge.gl_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:06:50.547347+00:00
 -- url     : https://prove2.me/theorems/77b3a407-2258-5aaf-8309-616a98abb5cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_97.Thm_GlobalTheory_HeckeSup_model_inv_cl
 -- name    : GlobalTheory.HeckeSup.model_inv_cl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:50:14.843098+00:00
 -- url     : https://prove2.me/theorems/d897115a-a698-58ba-a4c6-a91a1d7ddce7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_8b.Thm_GlobalTheory_ChernReg_jet_const
 -- name    : GlobalTheory.ChernReg.jet_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:45:55.2395+00:00
 -- url     : https://prove2.me/theorems/6c8bdd9b-e54c-5ace-ad13-089ae5f7ff61

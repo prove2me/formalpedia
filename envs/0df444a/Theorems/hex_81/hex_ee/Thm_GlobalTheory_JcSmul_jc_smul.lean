@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ee.Thm_GlobalTheory_JcSmul_jc_smul
 -- name    : GlobalTheory.JcSmul.jc_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:56:16.176555+00:00
 -- url     : https://prove2.me/theorems/81eeddf5-6d3f-594d-913a-a873cf438278

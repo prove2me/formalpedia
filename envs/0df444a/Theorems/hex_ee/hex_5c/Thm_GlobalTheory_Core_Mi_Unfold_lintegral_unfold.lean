@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_5c.Thm_GlobalTheory_Core_Mi_Unfold_lintegral_unfold
 -- name    : GlobalTheory.Core.Mi.Unfold.lintegral_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:36:48.58593+00:00
 -- url     : https://prove2.me/theorems/ee5c6d24-211e-59fe-bc52-232363dac43c

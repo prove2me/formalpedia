@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_73.Thm_GlobalTheory_DblSiegelScal_exists_factor
 -- name    : GlobalTheory.DblSiegelScal.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:09:21.505722+00:00
 -- url     : https://prove2.me/theorems/7e73e585-9bf0-5a7b-85c6-6ce772366419

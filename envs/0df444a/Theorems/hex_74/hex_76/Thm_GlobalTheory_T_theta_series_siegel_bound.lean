@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_76.Thm_GlobalTheory_T_theta_series_siegel_bound
 -- name    : GlobalTheory.T.theta_series_siegel_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:19:28.349873+00:00
 -- url     : https://prove2.me/theorems/747675c6-fab5-5aaf-b160-c01b73ad5850

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_8d.Thm_Formalism_L2_GlobalTheoryTheory_LemB_second_branch_coordinates_of_surjectivity
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.second_branch_coordinates_of_surjectivity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:45:27.125069+00:00
 -- url     : https://prove2.me/theorems/398d87ea-fdc2-58fb-872c-7598c25abe51

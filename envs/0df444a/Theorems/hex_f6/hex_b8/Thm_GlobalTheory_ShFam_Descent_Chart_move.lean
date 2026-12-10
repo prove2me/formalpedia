@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b8.Thm_GlobalTheory_ShFam_Descent_Chart_move
 -- name    : GlobalTheory.ShFam.Descent.Chart.move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:53:56.714412+00:00
 -- url     : https://prove2.me/theorems/f6b83d40-1a1c-5f20-94a3-cca2b6c03d64

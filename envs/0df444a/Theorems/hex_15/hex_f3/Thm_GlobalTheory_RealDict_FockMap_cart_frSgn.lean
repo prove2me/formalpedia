@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f3.Thm_GlobalTheory_RealDict_FockMap_cart_frSgn
 -- name    : GlobalTheory.RealDict.FockMap.cart_frSgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:34:18.676051+00:00
 -- url     : https://prove2.me/theorems/15f3922e-66bd-55c3-97a6-69d85b99d608

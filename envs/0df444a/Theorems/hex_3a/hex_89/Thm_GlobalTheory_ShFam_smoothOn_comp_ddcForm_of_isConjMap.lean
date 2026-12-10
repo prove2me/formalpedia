@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_89.Thm_GlobalTheory_ShFam_smoothOn_comp_ddcForm_of_isConjMap
 -- name    : GlobalTheory.ShFam.smoothOn_comp_ddcForm_of_isConjMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:08:07.695093+00:00
 -- url     : https://prove2.me/theorems/3a8993e7-a58d-5354-9cb3-ed5ef6852f29

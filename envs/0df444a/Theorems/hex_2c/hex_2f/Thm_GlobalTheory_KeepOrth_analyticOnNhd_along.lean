@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2f.Thm_GlobalTheory_KeepOrth_analyticOnNhd_along
 -- name    : GlobalTheory.KeepOrth.analyticOnNhd_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:03:41.814021+00:00
 -- url     : https://prove2.me/theorems/2c2f7e5b-4195-55dc-aa49-0fd4ecefe277

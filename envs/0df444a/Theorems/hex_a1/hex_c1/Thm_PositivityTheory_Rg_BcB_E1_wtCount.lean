@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c1.Thm_PositivityTheory_Rg_BcB_E1_wtCount
 -- name    : PositivityTheory.Rg.BcB.E1.wtCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:46:01.612186+00:00
 -- url     : https://prove2.me/theorems/a1c19c81-3f5d-53bd-8d56-995ba6c2f260

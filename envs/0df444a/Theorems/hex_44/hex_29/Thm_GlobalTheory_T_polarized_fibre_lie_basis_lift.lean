@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_29.Thm_GlobalTheory_T_polarized_fibre_lie_basis_lift
 -- name    : GlobalTheory.T.polarized_fibre_lie_basis_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:14:24.632933+00:00
 -- url     : https://prove2.me/theorems/44299bf5-f6a1-5fdf-9206-2d2807c76c66

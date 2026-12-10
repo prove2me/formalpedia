@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_98.Thm_GlobalTheory_CompanionTheory_EGlue_LeafB_sum_map_add_const
 -- name    : GlobalTheory.CompanionTheory.EGlue.LeafB.sum_map_add_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:08:32.005077+00:00
 -- url     : https://prove2.me/theorems/eb98ed6c-a7f4-57e5-84e5-b83371ae04d2

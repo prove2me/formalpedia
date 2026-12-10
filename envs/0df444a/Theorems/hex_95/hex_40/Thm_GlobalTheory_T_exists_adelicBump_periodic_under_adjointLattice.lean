@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_40.Thm_GlobalTheory_T_exists_adelicBump_periodic_under_adjointLattice
 -- name    : GlobalTheory.T.exists_adelicBump_periodic_under_adjointLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:10:33.552147+00:00
 -- url     : https://prove2.me/theorems/9540e82c-86d5-5aa2-b968-5269de374bcb

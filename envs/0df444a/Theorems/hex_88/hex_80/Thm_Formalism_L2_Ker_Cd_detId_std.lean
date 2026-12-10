@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_80.Thm_Formalism_L2_Ker_Cd_detId_std
 -- name    : Formalism.L2.Ker.Cd.detId_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:03:04.329694+00:00
 -- url     : https://prove2.me/theorems/888039b7-74b3-55cc-90da-4abcfbeed71d

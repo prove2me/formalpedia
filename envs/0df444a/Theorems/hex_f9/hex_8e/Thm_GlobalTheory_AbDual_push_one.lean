@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8e.Thm_GlobalTheory_AbDual_push_one
 -- name    : GlobalTheory.AbDual.push_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:44:38.963409+00:00
 -- url     : https://prove2.me/theorems/f98e874d-fc45-50d4-8b8f-8ffa9082794d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a6.Thm_GlobalTheory_localInverse_fst_prod
 -- name    : GlobalTheory.localInverse_fst_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:42:25.863715+00:00
 -- url     : https://prove2.me/theorems/23a6aa63-7f0c-5898-93b7-f531d9801d8a

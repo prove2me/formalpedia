@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ba.Thm_GlobalTheory_CompanionTheory_FJE_parseval
 -- name    : GlobalTheory.CompanionTheory.FJE.parseval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:34:32.730145+00:00
 -- url     : https://prove2.me/theorems/b8ba2fa9-0b9d-5543-9224-c1f12dedc3c8

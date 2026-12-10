@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e3.Thm_GlobalTheory_LineLatModel_sbHalf_of_nsmul
 -- name    : GlobalTheory.LineLatModel.sbHalf_of_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:00:58.860033+00:00
 -- url     : https://prove2.me/theorems/9ce35bb6-8ce9-5ea6-947e-5aee0fd7e944

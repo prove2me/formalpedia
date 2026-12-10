@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b7.Thm_GlobalTheory_MBLow_TanAdd_dual_scale
 -- name    : GlobalTheory.MBLow.TanAdd.dual_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:16:07.198169+00:00
 -- url     : https://prove2.me/theorems/8bb7802f-379b-51f8-9484-113d53cde460

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ba.Thm_GlobalTheory_LocM_Unim_hInt_unimodular
 -- name    : GlobalTheory.LocM.Unim.hInt_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:10:07.956474+00:00
 -- url     : https://prove2.me/theorems/78ba4025-294a-5e80-8cfc-f6ed18513583

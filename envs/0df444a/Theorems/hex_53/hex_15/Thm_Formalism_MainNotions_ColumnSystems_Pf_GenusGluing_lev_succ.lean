@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_15.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_lev_succ
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.lev_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:41:35.535311+00:00
 -- url     : https://prove2.me/theorems/5315f1a9-ca60-5940-ade9-03eea54b25de

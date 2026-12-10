@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b6.Thm_GlobalTheory_SplitLin_OppLagr_comp_comp
 -- name    : GlobalTheory.SplitLin.OppLagr.comp_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:07:46.536036+00:00
 -- url     : https://prove2.me/theorems/c8b6c3f9-22c1-5ad1-84e3-a1ffe0133374

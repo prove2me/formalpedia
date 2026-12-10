@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b3.Thm_GlobalTheory_LocSW_Lin_trace_conj
 -- name    : GlobalTheory.LocSW.Lin.trace_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:10:24.790087+00:00
 -- url     : https://prove2.me/theorems/afb3fda1-3405-5d56-9fe9-0b00437546aa

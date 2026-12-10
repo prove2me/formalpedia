@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f4.Thm_GlobalTheory_T_linear_bar_local_functional_scalar
 -- name    : GlobalTheory.T.linear_bar_local_functional_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:41:57.751805+00:00
 -- url     : https://prove2.me/theorems/5af4160f-8f00-59c9-9f01-b5c1fd821198

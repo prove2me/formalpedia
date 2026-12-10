@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d8.Thm_GlobalTheory_MBLow_Cl_BlockPos_full_posDef
 -- name    : GlobalTheory.MBLow.Cl.BlockPos.full_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:15:19.283709+00:00
 -- url     : https://prove2.me/theorems/d6d8ed93-6cd1-591e-9bd7-e3846594f4ba

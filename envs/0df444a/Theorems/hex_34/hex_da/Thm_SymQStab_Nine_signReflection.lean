@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_da.Thm_SymQStab_Nine_signReflection
 -- name    : SymQStab.Nine.signReflection
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:24:54.75303+00:00
 -- url     : https://prove2.me/theorems/34da6279-cab0-506e-877c-83052fe7ed5c

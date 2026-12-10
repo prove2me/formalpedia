@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_4e.Thm_GlobalTheory_IrrCoinvSmall_irr_small
 -- name    : GlobalTheory.IrrCoinvSmall.irr_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:15:34.415995+00:00
 -- url     : https://prove2.me/theorems/b84ec2d3-42b1-5a1a-b87d-f03affa2569d

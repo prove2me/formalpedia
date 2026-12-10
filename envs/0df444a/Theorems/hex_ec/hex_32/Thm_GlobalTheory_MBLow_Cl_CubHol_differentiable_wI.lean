@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_32.Thm_GlobalTheory_MBLow_Cl_CubHol_differentiable_wI
 -- name    : GlobalTheory.MBLow.Cl.CubHol.differentiable_wI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:01:31.602298+00:00
 -- url     : https://prove2.me/theorems/ec32f248-0f73-5d1c-aa42-121f047e6867

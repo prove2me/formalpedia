@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e5.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_glRel_conj_f80a84eb5ae2
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_glRel_conj_f80a84eb5ae2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:35:47.318583+00:00
 -- url     : https://prove2.me/theorems/f7e579b9-5862-569e-8a4d-46ba9bfe7d8a

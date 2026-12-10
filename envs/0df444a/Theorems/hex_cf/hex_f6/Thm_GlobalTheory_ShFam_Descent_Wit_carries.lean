@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f6.Thm_GlobalTheory_ShFam_Descent_Wit_carries
 -- name    : GlobalTheory.ShFam.Descent.Wit.carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:31:47.565804+00:00
 -- url     : https://prove2.me/theorems/cff63d54-15e4-5016-b0b6-718cc7058c8f

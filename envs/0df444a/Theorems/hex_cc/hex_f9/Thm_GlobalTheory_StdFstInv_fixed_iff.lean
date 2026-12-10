@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f9.Thm_GlobalTheory_StdFstInv_fixed_iff
 -- name    : GlobalTheory.StdFstInv.fixed_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:31:11.787368+00:00
 -- url     : https://prove2.me/theorems/ccf98507-2c90-50e6-a2c3-b420e65518ba

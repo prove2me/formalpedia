@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_d8.Thm_GlobalTheory_PtNorm_isAffineOpen_inf_gen
 -- name    : GlobalTheory.PtNorm.isAffineOpen_inf_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:09:01.581179+00:00
 -- url     : https://prove2.me/theorems/24d8951f-e534-590a-b2b6-f8f90a1b36b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e2.Thm_GlobalTheory_MBLow_Cl_TwistExp_leftComponent_fullMatrix_mulVec
 -- name    : GlobalTheory.MBLow.Cl.TwistExp.leftComponent_fullMatrix_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:09:19.056669+00:00
 -- url     : https://prove2.me/theorems/cce201a5-c606-534f-9ae6-77c6aafddb9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6e.Thm_GlobalTheory_MBLow_Cl_JetF_ptB_fam
 -- name    : GlobalTheory.MBLow.Cl.JetF.ptB_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:55:02.542465+00:00
 -- url     : https://prove2.me/theorems/746e0e46-7f90-5929-949c-7395daca117b

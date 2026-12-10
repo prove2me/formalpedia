@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_8a.Thm_GlobalTheory_MBLow_Cl_Exp_fr_shift
 -- name    : GlobalTheory.MBLow.Cl.Exp.fr_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:57:24.651469+00:00
 -- url     : https://prove2.me/theorems/268a4355-f2ad-5984-ab42-fac608ff7947

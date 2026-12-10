@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_87.Thm_GlobalTheory_T_exists_keyDatum_polarisedAbelian_localDomain
 -- name    : GlobalTheory.T.exists_keyDatum_polarisedAbelian_localDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:10:51.861151+00:00
 -- url     : https://prove2.me/theorems/3a87075d-63ec-5a55-8e04-79023b2d5cdc

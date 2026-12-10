@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_09.Thm_GlobalTheory_MixTargetProof_quadratic_form_xi_inverse
 -- name    : GlobalTheory.MixTargetProof.quadratic_form_xi_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:22:09.795628+00:00
 -- url     : https://prove2.me/theorems/d309b76a-810a-5f5e-a258-33db9617c928

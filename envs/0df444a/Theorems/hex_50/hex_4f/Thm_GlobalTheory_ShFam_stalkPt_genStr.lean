@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_4f.Thm_GlobalTheory_ShFam_stalkPt_genStr
 -- name    : GlobalTheory.ShFam.stalkPt_genStr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:51:46.27651+00:00
 -- url     : https://prove2.me/theorems/504fb09f-425e-54ba-97fe-00ec9dfd0008

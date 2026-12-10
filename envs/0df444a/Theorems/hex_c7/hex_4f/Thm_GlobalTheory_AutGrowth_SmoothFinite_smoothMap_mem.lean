@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_4f.Thm_GlobalTheory_AutGrowth_SmoothFinite_smoothMap_mem
 -- name    : GlobalTheory.AutGrowth.SmoothFinite.smoothMap_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:41:57.131939+00:00
 -- url     : https://prove2.me/theorems/c74f6316-c145-5673-8d51-2085588aed3c
