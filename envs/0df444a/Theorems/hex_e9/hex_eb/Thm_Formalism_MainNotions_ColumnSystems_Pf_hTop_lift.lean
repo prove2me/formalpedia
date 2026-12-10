@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_eb.Thm_Formalism_MainNotions_ColumnSystems_Pf_hTop_lift
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.hTop_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:41:03.342704+00:00
 -- url     : https://prove2.me/theorems/e9eb8f08-623a-5028-b24e-0c3c8d0faedd

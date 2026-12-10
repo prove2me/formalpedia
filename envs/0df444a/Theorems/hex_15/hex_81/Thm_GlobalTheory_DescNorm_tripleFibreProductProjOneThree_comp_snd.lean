@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_81.Thm_GlobalTheory_DescNorm_tripleFibreProductProjOneThree_comp_snd
 -- name    : GlobalTheory.DescNorm.tripleFibreProductProjOneThree_comp_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:42:13.537796+00:00
 -- url     : https://prove2.me/theorems/1581ab67-63ad-5c68-8c48-f2362557d4b5

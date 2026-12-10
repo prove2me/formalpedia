@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_99.Thm_GlobalTheory_LocM_Check_expo_hodge
 -- name    : GlobalTheory.LocM.Check.expo_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:45:14.638698+00:00
 -- url     : https://prove2.me/theorems/fd99d463-94d3-5424-ac0e-dea2d5975fc9

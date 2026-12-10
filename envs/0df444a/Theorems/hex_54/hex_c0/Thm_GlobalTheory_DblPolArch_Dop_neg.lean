@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c0.Thm_GlobalTheory_DblPolArch_Dop_neg
 -- name    : GlobalTheory.DblPolArch.Dop_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:02:03.932615+00:00
 -- url     : https://prove2.me/theorems/54c00e82-e6ba-55ae-8ad9-eb289925f990

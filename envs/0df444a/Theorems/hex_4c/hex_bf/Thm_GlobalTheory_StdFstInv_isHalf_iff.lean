@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_bf.Thm_GlobalTheory_StdFstInv_isHalf_iff
 -- name    : GlobalTheory.StdFstInv.isHalf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:38:46.786431+00:00
 -- url     : https://prove2.me/theorems/4cbfc304-99fb-5e93-b2e7-5e88b31c44ae

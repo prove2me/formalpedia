@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_55.Thm_GlobalTheory_IkedaK_integrable_om_Kmax
 -- name    : GlobalTheory.IkedaK.integrable_om_Kmax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:01:26.686644+00:00
 -- url     : https://prove2.me/theorems/4955c197-ee5a-58e8-b4f5-e0e49cf6b910

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e4.Thm_GlobalTheory_AdTh_SerAll_exists_serOf
 -- name    : GlobalTheory.AdTh.SerAll.exists_serOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:24:00.518797+00:00
 -- url     : https://prove2.me/theorems/afe4b813-f558-5c20-b72e-b9303c4b92ca

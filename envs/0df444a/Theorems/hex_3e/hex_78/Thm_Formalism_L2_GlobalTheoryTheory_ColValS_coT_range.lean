@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_78.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_coT_range
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.coT_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:11:47.321271+00:00
 -- url     : https://prove2.me/theorems/3e7840c8-4274-529f-9af9-3ef54b0b2ac2

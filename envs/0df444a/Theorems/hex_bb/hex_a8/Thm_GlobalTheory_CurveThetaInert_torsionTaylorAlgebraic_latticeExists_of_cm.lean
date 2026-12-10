@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a8.Thm_GlobalTheory_CurveThetaInert_torsionTaylorAlgebraic_latticeExists_of_cm
 -- name    : GlobalTheory.CurveThetaInert.torsionTaylorAlgebraic_latticeExists_of_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:10:14.492841+00:00
 -- url     : https://prove2.me/theorems/bba8f92e-bed2-5778-b8b6-459079d85cd9

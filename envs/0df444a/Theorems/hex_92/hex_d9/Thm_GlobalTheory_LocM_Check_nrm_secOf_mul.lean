@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d9.Thm_GlobalTheory_LocM_Check_nrm_secOf_mul
 -- name    : GlobalTheory.LocM.Check.nrm_secOf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:38:52.796777+00:00
 -- url     : https://prove2.me/theorems/92d9d9fb-8e42-5fe0-bad3-33948a15e5c5

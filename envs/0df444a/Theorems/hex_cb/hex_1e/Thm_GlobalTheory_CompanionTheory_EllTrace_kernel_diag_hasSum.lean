@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_1e.Thm_GlobalTheory_CompanionTheory_EllTrace_kernel_diag_hasSum
 -- name    : GlobalTheory.CompanionTheory.EllTrace.kernel_diag_hasSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:13:56.080681+00:00
 -- url     : https://prove2.me/theorems/cb1eaf5a-b8b0-50f8-81f6-973a337edc78

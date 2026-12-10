@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_17.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_add_expand
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.add_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:35:48.48718+00:00
 -- url     : https://prove2.me/theorems/7017f578-f74a-5a73-bc5a-ab6ae659c175

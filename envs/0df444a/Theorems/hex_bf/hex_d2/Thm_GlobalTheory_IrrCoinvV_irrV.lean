@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d2.Thm_GlobalTheory_IrrCoinvV_irrV
 -- name    : GlobalTheory.IrrCoinvV.irrV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:16:40.334461+00:00
 -- url     : https://prove2.me/theorems/bfd2cd1b-6150-5ab6-9312-7c61e46722bc

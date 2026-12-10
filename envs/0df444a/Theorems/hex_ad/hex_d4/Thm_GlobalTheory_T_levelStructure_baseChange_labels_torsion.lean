@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d4.Thm_GlobalTheory_T_levelStructure_baseChange_labels_torsion
 -- name    : GlobalTheory.T.levelStructure_baseChange_labels_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:44:11.565687+00:00
 -- url     : https://prove2.me/theorems/add4fd46-5c39-510f-95a4-d09550f9fc49

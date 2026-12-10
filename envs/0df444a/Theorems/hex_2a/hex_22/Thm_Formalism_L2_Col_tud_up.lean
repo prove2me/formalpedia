@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_22.Thm_Formalism_L2_Col_tud_up
 -- name    : Formalism.L2.Col.tud_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:49:46.829482+00:00
 -- url     : https://prove2.me/theorems/2a228181-7791-577e-8c16-6dac4e682754

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9d.Thm_GlobalTheory_FlatSup_uni_bound
 -- name    : GlobalTheory.FlatSup.uni_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:15:38.918512+00:00
 -- url     : https://prove2.me/theorems/be9df7fd-7f44-5853-ae00-4afb08b4b839

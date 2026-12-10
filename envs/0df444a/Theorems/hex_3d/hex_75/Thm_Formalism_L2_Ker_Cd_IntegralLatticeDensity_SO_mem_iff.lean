@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_75.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_mem_iff
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:09:59.041489+00:00
 -- url     : https://prove2.me/theorems/3d75a06e-031d-5041-b79d-b6a0d8e957f4

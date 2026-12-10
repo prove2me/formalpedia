@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_9e.Thm_PositivityTheory_Rg_BcB_E1_cutRed
 -- name    : PositivityTheory.Rg.BcB.E1.cutRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:22:52.982497+00:00
 -- url     : https://prove2.me/theorems/939e5684-e62c-5bd3-9b05-4931ca314537

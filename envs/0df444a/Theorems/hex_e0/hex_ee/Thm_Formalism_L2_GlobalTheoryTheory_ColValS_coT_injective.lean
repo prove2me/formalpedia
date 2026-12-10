@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ee.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_coT_injective
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.coT_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:07:04.001045+00:00
 -- url     : https://prove2.me/theorems/e0ee2c33-deb1-542a-861d-9e487b29a1c9

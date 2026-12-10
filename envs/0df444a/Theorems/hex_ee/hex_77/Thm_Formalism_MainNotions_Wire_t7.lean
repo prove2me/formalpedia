@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_77.Thm_Formalism_MainNotions_Wire_t7
 -- name    : Formalism.MainNotions.Wire.t7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:44:03.717455+00:00
 -- url     : https://prove2.me/theorems/ee77313e-cb13-5971-92bc-3587380caea6

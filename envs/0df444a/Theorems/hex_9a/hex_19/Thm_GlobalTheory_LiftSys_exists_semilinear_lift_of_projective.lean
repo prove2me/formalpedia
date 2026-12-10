@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_19.Thm_GlobalTheory_LiftSys_exists_semilinear_lift_of_projective
 -- name    : GlobalTheory.LiftSys.exists_semilinear_lift_of_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:12:07.128397+00:00
 -- url     : https://prove2.me/theorems/9a19dfd8-f74c-523e-ac21-d5dc2e4fc69b

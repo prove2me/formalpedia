@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_4e.Thm_Formalism_L2_Ker_jq_scal
 -- name    : Formalism.L2.Ker.jq_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:46:34.271385+00:00
 -- url     : https://prove2.me/theorems/0c4ec2dc-deb7-5a00-9af1-4c1ce4bcc89d

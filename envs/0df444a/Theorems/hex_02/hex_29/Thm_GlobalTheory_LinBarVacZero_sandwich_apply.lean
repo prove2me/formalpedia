@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_29.Thm_GlobalTheory_LinBarVacZero_sandwich_apply
 -- name    : GlobalTheory.LinBarVacZero.sandwich_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:16:24.345625+00:00
 -- url     : https://prove2.me/theorems/0229b850-ef1b-5c18-b432-3e2ba4648b44

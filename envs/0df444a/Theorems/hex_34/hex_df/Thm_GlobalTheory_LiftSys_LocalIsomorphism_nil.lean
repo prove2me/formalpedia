@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_df.Thm_GlobalTheory_LiftSys_LocalIsomorphism_nil
 -- name    : GlobalTheory.LiftSys.LocalIsomorphism.nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:12:44.413369+00:00
 -- url     : https://prove2.me/theorems/34dffae8-dbba-5130-a48e-45ffd71d7931

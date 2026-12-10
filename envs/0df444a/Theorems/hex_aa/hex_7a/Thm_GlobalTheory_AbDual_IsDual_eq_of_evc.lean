@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_7a.Thm_GlobalTheory_AbDual_IsDual_eq_of_evc
 -- name    : GlobalTheory.AbDual.IsDual.eq_of_evc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:50:03.247051+00:00
 -- url     : https://prove2.me/theorems/aa7a5e4c-428f-5d2d-8fa1-ddd1460323f8

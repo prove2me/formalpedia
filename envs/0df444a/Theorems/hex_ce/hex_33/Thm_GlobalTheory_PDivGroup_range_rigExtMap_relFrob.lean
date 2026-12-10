@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_33.Thm_GlobalTheory_PDivGroup_range_rigExtMap_relFrob
 -- name    : GlobalTheory.PDivGroup.range_rigExtMap_relFrob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:17:48.273574+00:00
 -- url     : https://prove2.me/theorems/ce332458-38c2-526d-b923-a40fe611efb6

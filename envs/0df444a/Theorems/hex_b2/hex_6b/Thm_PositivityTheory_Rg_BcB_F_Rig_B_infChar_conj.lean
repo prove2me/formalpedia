@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6b.Thm_PositivityTheory_Rg_BcB_F_Rig_B_infChar_conj
 -- name    : PositivityTheory.Rg.BcB.F.Rig.B.infChar_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:37:55.414596+00:00
 -- url     : https://prove2.me/theorems/b26b3e9e-97a9-5694-8a51-36895bf3757c

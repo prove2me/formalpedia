@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_fa.Thm_GlobalTheory_MBLow_ScaleJet_scale_key
 -- name    : GlobalTheory.MBLow.ScaleJet.scale_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:18:55.634907+00:00
 -- url     : https://prove2.me/theorems/0cfa0d9e-76be-53d3-980b-92fe0816001c

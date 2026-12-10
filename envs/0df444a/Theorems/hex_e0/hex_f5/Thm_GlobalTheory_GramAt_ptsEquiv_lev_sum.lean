@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f5.Thm_GlobalTheory_GramAt_ptsEquiv_lev_sum
 -- name    : GlobalTheory.GramAt.ptsEquiv_lev_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:18:32.243709+00:00
 -- url     : https://prove2.me/theorems/e0f5222f-c21f-51fe-b477-897c0c8f98a5

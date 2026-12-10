@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_83.Thm_GlobalTheory_AscFlatEquiFB_linearIndependent_bxRat
 -- name    : GlobalTheory.AscFlatEquiFB.linearIndependent_bxRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:36:29.730724+00:00
 -- url     : https://prove2.me/theorems/7b8305ab-8ef5-5da6-b6a0-a59f62feb892

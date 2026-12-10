@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_eb.Thm_GlobalTheory_LinExactAt_normOff
 -- name    : GlobalTheory.LinExactAt.normOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:10:12.858486+00:00
 -- url     : https://prove2.me/theorems/ceeb4fda-f55c-5c8c-a68e-eae885f0f5ca

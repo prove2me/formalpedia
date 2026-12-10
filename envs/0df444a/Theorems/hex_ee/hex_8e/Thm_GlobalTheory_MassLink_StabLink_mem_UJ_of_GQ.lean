@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8e.Thm_GlobalTheory_MassLink_StabLink_mem_UJ_of_GQ
 -- name    : GlobalTheory.MassLink.StabLink.mem_UJ_of_GQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:15:08.513607+00:00
 -- url     : https://prove2.me/theorems/ee8e9140-b818-51f7-b94e-dce2786da22d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ff.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Untw_untw_of_infOf
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Untw.untw_of_infOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:44:22.941112+00:00
 -- url     : https://prove2.me/theorems/deff7b72-8104-5968-b98c-4245df8512c7

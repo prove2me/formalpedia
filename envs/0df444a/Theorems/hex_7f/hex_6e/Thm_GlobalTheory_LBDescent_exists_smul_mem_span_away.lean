@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_6e.Thm_GlobalTheory_LBDescent_exists_smul_mem_span_away
 -- name    : GlobalTheory.LBDescent.exists_smul_mem_span_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:55:56.054211+00:00
 -- url     : https://prove2.me/theorems/7f6e38ca-169e-5f73-88a5-f3b3bb7c84cf

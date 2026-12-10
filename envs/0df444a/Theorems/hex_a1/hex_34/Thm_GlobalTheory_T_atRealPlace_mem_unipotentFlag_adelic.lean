@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_34.Thm_GlobalTheory_T_atRealPlace_mem_unipotentFlag_adelic
 -- name    : GlobalTheory.T.atRealPlace_mem_unipotentFlag_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:09:06.322478+00:00
 -- url     : https://prove2.me/theorems/a134e921-ef19-55e6-8490-ef58897d12a2

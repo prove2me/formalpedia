@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_de.Thm_GlobalTheory_TwBridge_repsOnto
 -- name    : GlobalTheory.TwBridge.repsOnto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:40:14.75271+00:00
 -- url     : https://prove2.me/theorems/90deac41-8a24-59a1-9d88-3bd6775fbcc2

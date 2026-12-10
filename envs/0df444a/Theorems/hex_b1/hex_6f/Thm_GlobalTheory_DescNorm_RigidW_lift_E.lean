@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_6f.Thm_GlobalTheory_DescNorm_RigidW_lift_E
 -- name    : GlobalTheory.DescNorm.RigidW.lift_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:14:37.35178+00:00
 -- url     : https://prove2.me/theorems/b16f26a3-3b6b-50ff-8a4d-c099dd674060

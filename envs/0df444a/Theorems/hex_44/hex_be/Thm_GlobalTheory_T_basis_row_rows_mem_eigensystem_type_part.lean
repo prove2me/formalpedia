@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_be.Thm_GlobalTheory_T_basis_row_rows_mem_eigensystem_type_part
 -- name    : GlobalTheory.T.basis_row_rows_mem_eigensystem_type_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:28:18.963094+00:00
 -- url     : https://prove2.me/theorems/44bed81a-911c-519d-97e2-73599f798d3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_44.Thm_GlobalTheory_UnifTan_top_le_of_red
 -- name    : GlobalTheory.UnifTan.top_le_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:49.989831+00:00
 -- url     : https://prove2.me/theorems/6e446f56-f3fe-528e-9409-c9bb9f8526c1

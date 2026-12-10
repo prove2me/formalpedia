@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_8d.Thm_GlobalTheory_ShFam_DivFam_isDivNorm_comp
 -- name    : GlobalTheory.ShFam.DivFam.isDivNorm_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:34:47.075061+00:00
 -- url     : https://prove2.me/theorems/8c8d0b76-7f8b-5650-83c3-c7512552e490

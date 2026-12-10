@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_23.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_exists_nat_mul
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.exists_nat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:09:14.00042+00:00
 -- url     : https://prove2.me/theorems/792369aa-553b-5ff1-b849-0a66af65c8ea

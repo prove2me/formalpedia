@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_55.Thm_UpperTheory_Lit_Rallis_SiegelWeilFinite_thetaMean_smul
 -- name    : UpperTheory.Lit.Rallis.SiegelWeilFinite.thetaMean_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:41:43.577558+00:00
 -- url     : https://prove2.me/theorems/1c551640-d574-5523-a0f9-cffe1cbb98ca

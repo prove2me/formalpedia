@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9d.Thm_GlobalTheory_MilFlat_isPullback_of_flat
 -- name    : GlobalTheory.MilFlat.isPullback_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:19:43.614365+00:00
 -- url     : https://prove2.me/theorems/449d9cb5-fa4b-5035-a0d4-4d60838a27f7

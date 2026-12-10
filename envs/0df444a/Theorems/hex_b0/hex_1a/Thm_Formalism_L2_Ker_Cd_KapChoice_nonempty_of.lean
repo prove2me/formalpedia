@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_1a.Thm_Formalism_L2_Ker_Cd_KapChoice_nonempty_of
 -- name    : Formalism.L2.Ker.Cd.KapChoice.nonempty_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:03:21.761716+00:00
 -- url     : https://prove2.me/theorems/b01a9921-f8ba-546c-9f25-93ff4b62ee72

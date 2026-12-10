@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e0.Thm_GlobalTheory_CompanionTheory_EllTrace_countable_GF
 -- name    : GlobalTheory.CompanionTheory.EllTrace.countable_GF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:12:27.612384+00:00
 -- url     : https://prove2.me/theorems/bce082de-417b-5db0-a5db-c2c148518202

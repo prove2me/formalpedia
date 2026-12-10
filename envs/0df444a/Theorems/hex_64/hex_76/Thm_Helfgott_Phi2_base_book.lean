@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_76.Thm_Helfgott_Phi2_base_book
 -- name    : Helfgott.Phi2_base_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T11:11:09.766471+00:00
 -- url     : https://prove2.me/theorems/6476be75-bccc-51c6-8999-f049bc8e371f

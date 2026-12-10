@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_fc.Thm_GlobalTheory_MBLow_Cl_Ev_cubN_fr
 -- name    : GlobalTheory.MBLow.Cl.Ev.cubN_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:48:30.684614+00:00
 -- url     : https://prove2.me/theorems/c6fcf1b2-32bc-58b7-b257-bf960dcf76aa

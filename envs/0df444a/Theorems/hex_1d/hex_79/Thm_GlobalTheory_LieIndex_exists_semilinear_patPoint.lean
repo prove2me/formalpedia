@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_79.Thm_GlobalTheory_LieIndex_exists_semilinear_patPoint
 -- name    : GlobalTheory.LieIndex.exists_semilinear_patPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:07:54.459438+00:00
 -- url     : https://prove2.me/theorems/1d79e63c-72ae-57e7-aee5-ffae18b467d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_0a.Thm_GlobalTheory_StripVanish_mean_eq_zero_of_strips
 -- name    : GlobalTheory.StripVanish.mean_eq_zero_of_strips
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:16:30.863709+00:00
 -- url     : https://prove2.me/theorems/670af1c2-aaa9-5400-9954-52cb772ed4d3

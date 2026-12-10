@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_52.Thm_GlobalTheory_LocM_Diag_isLocallyNoetherian
 -- name    : GlobalTheory.LocM.Diag.isLocallyNoetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:10:50.513155+00:00
 -- url     : https://prove2.me/theorems/0652f911-8178-55d0-9f03-3a44ccfed77a

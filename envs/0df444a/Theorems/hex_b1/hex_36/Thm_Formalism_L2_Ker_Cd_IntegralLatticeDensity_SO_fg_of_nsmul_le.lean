@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_36.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_fg_of_nsmul_le
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.fg_of_nsmul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:29:21.522105+00:00
 -- url     : https://prove2.me/theorems/b1369519-ca29-50cc-b1cd-8127c4be66fc

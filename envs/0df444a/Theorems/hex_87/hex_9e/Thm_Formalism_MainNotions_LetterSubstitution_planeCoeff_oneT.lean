@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_9e.Thm_Formalism_MainNotions_LetterSubstitution_planeCoeff_oneT
 -- name    : Formalism.MainNotions.LetterSubstitution.planeCoeff_oneT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:50:51.127097+00:00
 -- url     : https://prove2.me/theorems/879e7d43-59ea-53c2-972b-c84d8b8fe8e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_88.Thm_GlobalTheory_DRFlag_Spez_ext_of_field
 -- name    : GlobalTheory.DRFlag.Spez.ext_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:35:12.158608+00:00
 -- url     : https://prove2.me/theorems/24888c91-8d7c-5351-aa18-2fa51cf4891e

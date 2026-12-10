@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_7c.Thm_Formalism_MainNotions_ColumnSystems_Pf_loc_pol
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.loc_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:49:25.384927+00:00
 -- url     : https://prove2.me/theorems/9b7ce9ec-d901-51a5-9b5b-db88abb6199b

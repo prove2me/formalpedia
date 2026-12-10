@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c5.Thm_GlobalTheory_T_unitaryAdelic_inf_fin_split_periods_unimodular
 -- name    : GlobalTheory.T.unitaryAdelic_inf_fin_split_periods_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:42:40.923259+00:00
 -- url     : https://prove2.me/theorems/78c5b56f-e8c9-5b9f-b4e4-278b22d37671

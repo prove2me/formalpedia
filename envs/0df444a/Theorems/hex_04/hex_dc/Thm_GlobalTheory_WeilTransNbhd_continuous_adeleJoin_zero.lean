@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_dc.Thm_GlobalTheory_WeilTransNbhd_continuous_adeleJoin_zero
 -- name    : GlobalTheory.WeilTransNbhd.continuous_adeleJoin_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:33:48.001329+00:00
 -- url     : https://prove2.me/theorems/04dc00d9-cd9c-5084-befa-97e265f9db4a

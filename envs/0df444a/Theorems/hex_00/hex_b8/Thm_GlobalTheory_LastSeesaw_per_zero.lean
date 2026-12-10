@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_b8.Thm_GlobalTheory_LastSeesaw_per_zero
 -- name    : GlobalTheory.LastSeesaw.per_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:10:37.011479+00:00
 -- url     : https://prove2.me/theorems/00b84f77-ecc7-5300-ab91-5af1fba86b43

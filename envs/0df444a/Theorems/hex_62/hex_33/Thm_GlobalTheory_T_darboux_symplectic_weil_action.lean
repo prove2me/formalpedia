@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_33.Thm_GlobalTheory_T_darboux_symplectic_weil_action
 -- name    : GlobalTheory.T.darboux_symplectic_weil_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:41:49.319793+00:00
 -- url     : https://prove2.me/theorems/6233208c-43c5-5372-a59a-9f14c88f5b89

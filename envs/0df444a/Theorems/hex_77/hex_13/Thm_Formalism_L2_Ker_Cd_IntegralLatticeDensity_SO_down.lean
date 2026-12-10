@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_13.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_down
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:08:44.501581+00:00
 -- url     : https://prove2.me/theorems/7713a267-2312-522e-9611-b8446d7a675f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d6.Thm_GlobalTheory_LocM_Unim_gramE_isHermitian
 -- name    : GlobalTheory.LocM.Unim.gramE_isHermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:40:49.835116+00:00
 -- url     : https://prove2.me/theorems/b9d6b86b-eb20-53e9-8917-8ad2f68f24a7

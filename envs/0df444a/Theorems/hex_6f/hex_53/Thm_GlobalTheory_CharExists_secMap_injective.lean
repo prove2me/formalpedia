@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_53.Thm_GlobalTheory_CharExists_secMap_injective
 -- name    : GlobalTheory.CharExists.secMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:43:05.694857+00:00
 -- url     : https://prove2.me/theorems/6f535369-59ad-5ea5-a679-050233a09412

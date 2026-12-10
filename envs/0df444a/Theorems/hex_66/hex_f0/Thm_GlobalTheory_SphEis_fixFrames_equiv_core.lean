@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f0.Thm_GlobalTheory_SphEis_fixFrames_equiv_core
 -- name    : GlobalTheory.SphEis.fixFrames_equiv_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:07:48.871637+00:00
 -- url     : https://prove2.me/theorems/66f0cb03-54b9-5a53-bb44-ea1dd1259e7c

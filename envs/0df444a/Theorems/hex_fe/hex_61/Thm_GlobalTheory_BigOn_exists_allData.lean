@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_61.Thm_GlobalTheory_BigOn_exists_allData
 -- name    : GlobalTheory.BigOn.exists_allData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:42:04.798414+00:00
 -- url     : https://prove2.me/theorems/fe6171de-308a-509e-9b1e-8c1b757977e3

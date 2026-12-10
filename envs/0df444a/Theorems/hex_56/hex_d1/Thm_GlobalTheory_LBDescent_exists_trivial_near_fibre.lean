@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d1.Thm_GlobalTheory_LBDescent_exists_trivial_near_fibre
 -- name    : GlobalTheory.LBDescent.exists_trivial_near_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:47:03.365654+00:00
 -- url     : https://prove2.me/theorems/56d14a13-da1d-5e97-99f4-405d6e1bca00

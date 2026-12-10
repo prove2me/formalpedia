@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_76.Thm_GlobalTheory_CharKer_res_res_pull
 -- name    : GlobalTheory.CharKer.res_res_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:42:36.333037+00:00
 -- url     : https://prove2.me/theorems/e7761af3-f422-581e-9faf-c465ff707602

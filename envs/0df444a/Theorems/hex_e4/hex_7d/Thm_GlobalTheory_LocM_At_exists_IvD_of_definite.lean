@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_7d.Thm_GlobalTheory_LocM_At_exists_IvD_of_definite
 -- name    : GlobalTheory.LocM.At.exists_IvD_of_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:41:02.449189+00:00
 -- url     : https://prove2.me/theorems/e47d7a58-138d-51bc-bd6f-341967dd8e9e

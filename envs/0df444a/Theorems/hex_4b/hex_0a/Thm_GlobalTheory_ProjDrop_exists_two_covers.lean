@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_0a.Thm_GlobalTheory_ProjDrop_exists_two_covers
 -- name    : GlobalTheory.ProjDrop.exists_two_covers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:19:28.168738+00:00
 -- url     : https://prove2.me/theorems/4b0a0f14-d6d9-5f04-b354-23e28e29bc75

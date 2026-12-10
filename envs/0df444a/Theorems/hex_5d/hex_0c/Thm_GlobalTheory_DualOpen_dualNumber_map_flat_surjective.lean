@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_0c.Thm_GlobalTheory_DualOpen_dualNumber_map_flat_surjective
 -- name    : GlobalTheory.DualOpen.dualNumber_map_flat_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:16:11.69985+00:00
 -- url     : https://prove2.me/theorems/5d0c6c74-e32a-54c0-add3-7aeeb9913913

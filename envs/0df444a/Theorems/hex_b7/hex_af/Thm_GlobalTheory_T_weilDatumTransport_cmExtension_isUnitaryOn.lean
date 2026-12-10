@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_af.Thm_GlobalTheory_T_weilDatumTransport_cmExtension_isUnitaryOn
 -- name    : GlobalTheory.T.weilDatumTransport_cmExtension_isUnitaryOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:16:02.217784+00:00
 -- url     : https://prove2.me/theorems/b7af187d-f68d-52be-b147-3f2fd6f4c5f4

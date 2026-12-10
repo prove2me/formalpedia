@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3f.Thm_GlobalTheory_ArtinOpen_isOpenImmersion_of_lift
 -- name    : GlobalTheory.ArtinOpen.isOpenImmersion_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:53:54.085693+00:00
 -- url     : https://prove2.me/theorems/253fbfb1-2c2f-5546-bea2-45790c8aa9ac

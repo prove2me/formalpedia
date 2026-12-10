@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ac.Thm_GlobalTheory_T_sectionValue_tangentLift_eq_firstJet
 -- name    : GlobalTheory.T.sectionValue_tangentLift_eq_firstJet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:15:30.84304+00:00
 -- url     : https://prove2.me/theorems/c2ace7b3-0471-5542-8100-e365b3eb0b8e

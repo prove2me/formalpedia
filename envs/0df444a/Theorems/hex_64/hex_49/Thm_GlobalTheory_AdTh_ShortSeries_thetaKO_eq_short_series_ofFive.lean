@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_49.Thm_GlobalTheory_AdTh_ShortSeries_thetaKO_eq_short_series_ofFive
 -- name    : GlobalTheory.AdTh.ShortSeries.thetaKO_eq_short_series_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:55:48.128048+00:00
 -- url     : https://prove2.me/theorems/64493d59-a70c-558a-b518-751483015ecc

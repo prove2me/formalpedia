@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_27.Thm_GlobalTheory_Unf_EvalInv_mean_continuous
 -- name    : GlobalTheory.Unf.EvalInv.mean_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:15:40.877258+00:00
 -- url     : https://prove2.me/theorems/6c27390d-b4cf-5b6d-b208-1d4e8a540c7e

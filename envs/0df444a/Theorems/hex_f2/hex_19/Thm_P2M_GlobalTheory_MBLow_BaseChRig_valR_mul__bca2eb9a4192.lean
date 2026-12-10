@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_19.Thm_P2M_GlobalTheory_MBLow_BaseChRig_valR_mul__bca2eb9a4192
 -- name    : P2M_GlobalTheory_MBLow_BaseChRig_valR_mul__bca2eb9a4192
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:45:37.922073+00:00
 -- url     : https://prove2.me/theorems/f219e18a-cbd1-5f47-8759-246b75c9b809

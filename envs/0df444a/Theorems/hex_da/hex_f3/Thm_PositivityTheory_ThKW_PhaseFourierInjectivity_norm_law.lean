@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f3.Thm_PositivityTheory_ThKW_PhaseFourierInjectivity_norm_law
 -- name    : PositivityTheory.ThKW.PhaseFourierInjectivity.norm_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:44:55.246399+00:00
 -- url     : https://prove2.me/theorems/daf33062-c983-5b81-83c2-faa946175e2b

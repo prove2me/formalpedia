@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_01.Thm_GlobalTheory_FlatCodimOne_preimage_contains_codim_le_one
 -- name    : GlobalTheory.FlatCodimOne.preimage_contains_codim_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:43:14.23677+00:00
 -- url     : https://prove2.me/theorems/1201a6b5-c98c-5ad8-be2e-5c4bcc23fd25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ed.Thm_GlobalTheory_CharKer_triv_pull_of_isPullGen
 -- name    : GlobalTheory.CharKer.triv_pull_of_isPullGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:42:29.786996+00:00
 -- url     : https://prove2.me/theorems/3eedebd9-58db-5868-a695-7ee6b3a4dd20

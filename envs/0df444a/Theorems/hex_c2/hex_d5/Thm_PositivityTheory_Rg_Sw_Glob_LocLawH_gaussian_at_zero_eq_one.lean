@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d5.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_gaussian_at_zero_eq_one
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.gaussian_at_zero_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:18:37.256692+00:00
 -- url     : https://prove2.me/theorems/c2d5257b-6b97-57bc-80ae-5bff12c05ed8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_db.Thm_GlobalTheory_SqLift_Hom_one_left_comp
 -- name    : GlobalTheory.SqLift.Hom.one_left_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:14:24.932403+00:00
 -- url     : https://prove2.me/theorems/f4db5ef5-7d6e-5aa4-b22e-ee3e36430ea5

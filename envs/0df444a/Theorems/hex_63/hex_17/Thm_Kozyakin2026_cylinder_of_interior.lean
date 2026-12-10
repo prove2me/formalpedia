@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_17.Thm_Kozyakin2026_cylinder_of_interior
 -- name    : Kozyakin2026.cylinder_of_interior
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:56:31.830861+00:00
 -- url     : https://prove2.me/theorems/6317c68f-54ff-587f-8e74-0dde78e965f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_fd.Thm_GlobalTheory_LocM_SharedLaws_not_inQ_iff
 -- name    : GlobalTheory.LocM.SharedLaws.not_inQ_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:07:14.3557+00:00
 -- url     : https://prove2.me/theorems/74fdad48-6ff7-5550-a666-13e25b96502a

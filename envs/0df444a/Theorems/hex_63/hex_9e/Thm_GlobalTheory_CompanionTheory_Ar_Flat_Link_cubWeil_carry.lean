@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9e.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Link_cubWeil_carry
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Link.cubWeil_carry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:04:52.724821+00:00
 -- url     : https://prove2.me/theorems/639ea903-7359-5489-86f4-4f78ea0d51b1

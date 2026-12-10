@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_83.Thm_GlobalTheory_StdUnnFockRev_killed_of_subfamily
 -- name    : GlobalTheory.StdUnnFockRev.killed_of_subfamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:15:42.864771+00:00
 -- url     : https://prove2.me/theorems/1683c70b-2b2a-5ea4-b739-223129883bfa

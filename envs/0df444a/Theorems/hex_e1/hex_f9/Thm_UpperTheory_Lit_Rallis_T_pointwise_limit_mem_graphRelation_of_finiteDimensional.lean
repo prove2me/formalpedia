@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f9.Thm_UpperTheory_Lit_Rallis_T_pointwise_limit_mem_graphRelation_of_finiteDimensional
 -- name    : UpperTheory.Lit.Rallis.T.pointwise_limit_mem_graphRelation_of_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:34:24.007478+00:00
 -- url     : https://prove2.me/theorems/e1f98bb5-7efa-550a-bdc1-4b1f2f42bc24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_23.Thm_GlobalTheory_T_geodesic_jet_holomorphic
 -- name    : GlobalTheory.T.geodesic_jet_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:39:30.382626+00:00
 -- url     : https://prove2.me/theorems/e723966a-3813-545e-aa23-c3ff32c8948b

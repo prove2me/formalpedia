@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d8.Thm_GlobalTheory_LocM_Inhab_isDiag_self
 -- name    : GlobalTheory.LocM.Inhab.isDiag_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:08:18.900867+00:00
 -- url     : https://prove2.me/theorems/2cd8ec90-df8f-557a-8074-6e725a01db65

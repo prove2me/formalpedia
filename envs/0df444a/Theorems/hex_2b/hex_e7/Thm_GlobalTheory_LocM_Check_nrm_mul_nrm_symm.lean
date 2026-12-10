@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_e7.Thm_GlobalTheory_LocM_Check_nrm_mul_nrm_symm
 -- name    : GlobalTheory.LocM.Check.nrm_mul_nrm_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:46:25.548486+00:00
 -- url     : https://prove2.me/theorems/2be7b96f-b125-5a5f-a4a1-a965ac0843f4

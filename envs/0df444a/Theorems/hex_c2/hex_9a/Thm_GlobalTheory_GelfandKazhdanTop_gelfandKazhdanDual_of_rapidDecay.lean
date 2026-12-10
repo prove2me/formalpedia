@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9a.Thm_GlobalTheory_GelfandKazhdanTop_gelfandKazhdanDual_of_rapidDecay
 -- name    : GlobalTheory.GelfandKazhdanTop.gelfandKazhdanDual_of_rapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:04:43.318729+00:00
 -- url     : https://prove2.me/theorems/c29ab961-fbe5-54f6-be43-3be50a023280

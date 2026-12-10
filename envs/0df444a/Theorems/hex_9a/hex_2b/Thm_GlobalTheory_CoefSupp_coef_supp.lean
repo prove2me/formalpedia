@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_2b.Thm_GlobalTheory_CoefSupp_coef_supp
 -- name    : GlobalTheory.CoefSupp.coef_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:54:38.136729+00:00
 -- url     : https://prove2.me/theorems/9a2b160f-2214-5f34-9a6e-2cfc87442c20

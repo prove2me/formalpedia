@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ca.Thm_GlobalTheory_DRFlag_Spez_isFrame_of_flagAt
 -- name    : GlobalTheory.DRFlag.Spez.isFrame_of_flagAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:34:50.455327+00:00
 -- url     : https://prove2.me/theorems/c3ca9321-7fcc-5e4a-b33e-0da7793b7fc1

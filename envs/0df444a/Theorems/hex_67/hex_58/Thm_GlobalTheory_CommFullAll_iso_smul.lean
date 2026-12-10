@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_58.Thm_GlobalTheory_CommFullAll_iso_smul
 -- name    : GlobalTheory.CommFullAll.iso_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:54:08.254533+00:00
 -- url     : https://prove2.me/theorems/6758359a-c085-585f-82fa-22df29bc3427

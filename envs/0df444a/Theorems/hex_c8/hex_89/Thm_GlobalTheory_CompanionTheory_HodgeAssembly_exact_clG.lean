@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_89.Thm_GlobalTheory_CompanionTheory_HodgeAssembly_exact_clG
 -- name    : GlobalTheory.CompanionTheory.HodgeAssembly.exact_clG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:17:34.615253+00:00
 -- url     : https://prove2.me/theorems/c8897204-bc52-5df2-befd-cd50e8f05f23

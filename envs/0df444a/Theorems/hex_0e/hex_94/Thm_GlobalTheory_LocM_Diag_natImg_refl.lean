@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_94.Thm_GlobalTheory_LocM_Diag_natImg_refl
 -- name    : GlobalTheory.LocM.Diag.natImg_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:52:51.017223+00:00
 -- url     : https://prove2.me/theorems/0e94a4ed-0384-5887-a416-dcf2e2b8a385

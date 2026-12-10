@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_04.Thm_GlobalTheory_MBLow_DimZero_main
 -- name    : GlobalTheory.MBLow.DimZero.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:04:00.848381+00:00
 -- url     : https://prove2.me/theorems/60042fa8-0480-5e04-8620-d7d15595aa59

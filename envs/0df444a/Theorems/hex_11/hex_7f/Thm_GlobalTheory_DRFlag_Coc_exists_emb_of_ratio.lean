@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7f.Thm_GlobalTheory_DRFlag_Coc_exists_emb_of_ratio
 -- name    : GlobalTheory.DRFlag.Coc.exists_emb_of_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:40:37.538222+00:00
 -- url     : https://prove2.me/theorems/117f0bed-1e9e-5086-bac0-4a6748840271

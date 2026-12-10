@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_13.Thm_GlobalTheory_BotMatch_exists_pure_pair
 -- name    : GlobalTheory.BotMatch.exists_pure_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:45:05.821848+00:00
 -- url     : https://prove2.me/theorems/f4131c2f-7707-5b2e-839e-0d49b0d34aba

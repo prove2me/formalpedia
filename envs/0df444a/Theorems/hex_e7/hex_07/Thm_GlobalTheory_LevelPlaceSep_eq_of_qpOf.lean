@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_07.Thm_GlobalTheory_LevelPlaceSep_eq_of_qpOf
 -- name    : GlobalTheory.LevelPlaceSep.eq_of_qpOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:15:59.668481+00:00
 -- url     : https://prove2.me/theorems/e707bd8c-ccd4-526d-8609-134271bb9afe

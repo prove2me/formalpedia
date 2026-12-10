@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_29.Thm_GlobalTheory_RealGeo_RowAll_exists_extension
 -- name    : GlobalTheory.RealGeo.RowAll.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:24:24.459632+00:00
 -- url     : https://prove2.me/theorems/4929beda-0c57-5198-a1ef-52b8627eb433

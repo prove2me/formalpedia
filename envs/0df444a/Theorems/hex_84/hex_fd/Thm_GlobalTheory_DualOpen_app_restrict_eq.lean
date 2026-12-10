@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_fd.Thm_GlobalTheory_DualOpen_app_restrict_eq
 -- name    : GlobalTheory.DualOpen.app_restrict_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:42:15.028103+00:00
 -- url     : https://prove2.me/theorems/84fd512f-07b5-523f-84cb-f44992bd95ce

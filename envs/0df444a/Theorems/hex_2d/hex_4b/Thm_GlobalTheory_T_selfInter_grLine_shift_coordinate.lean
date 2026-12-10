@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_4b.Thm_GlobalTheory_T_selfInter_grLine_shift_coordinate
 -- name    : GlobalTheory.T.selfInter_grLine_shift_coordinate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:36:03.176719+00:00
 -- url     : https://prove2.me/theorems/2d4b9337-67c5-5062-94f9-a9dfbc7ed04f

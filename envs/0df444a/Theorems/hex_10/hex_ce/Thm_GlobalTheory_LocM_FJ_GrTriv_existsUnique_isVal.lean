@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ce.Thm_GlobalTheory_LocM_FJ_GrTriv_existsUnique_isVal
 -- name    : GlobalTheory.LocM.FJ.GrTriv.existsUnique_isVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:18:37.327178+00:00
 -- url     : https://prove2.me/theorems/10cef1d2-6e81-59aa-a257-216f24e0077b

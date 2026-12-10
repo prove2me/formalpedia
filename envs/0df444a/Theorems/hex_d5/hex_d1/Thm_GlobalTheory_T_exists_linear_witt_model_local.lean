@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d1.Thm_GlobalTheory_T_exists_linear_witt_model_local
 -- name    : GlobalTheory.T.exists_linear_witt_model_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:48:43.091804+00:00
 -- url     : https://prove2.me/theorems/d5d13b48-9b9b-5af4-b2bc-8a1cd6ecd088

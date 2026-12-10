@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7f.Thm_GlobalTheory_CompanionTheory_MixZ_readComb
 -- name    : GlobalTheory.CompanionTheory.MixZ.readComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:44:15.004095+00:00
 -- url     : https://prove2.me/theorems/fe7f00bf-3154-5203-8f99-435e553266b0

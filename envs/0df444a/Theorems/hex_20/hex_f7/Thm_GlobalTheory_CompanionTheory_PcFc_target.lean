@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f7.Thm_GlobalTheory_CompanionTheory_PcFc_target
 -- name    : GlobalTheory.CompanionTheory.PcFc.target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:45:24.721622+00:00
 -- url     : https://prove2.me/theorems/20f711a4-a049-549b-a6ec-f06e75c399be

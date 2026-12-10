@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c1.Thm_Formalism_L2_SG_Pf_CarrierXAll_lift_compact_test_towers
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.lift_compact_test_towers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:37:42.009466+00:00
 -- url     : https://prove2.me/theorems/5ec1b668-dbf0-5d42-af04-320354169227

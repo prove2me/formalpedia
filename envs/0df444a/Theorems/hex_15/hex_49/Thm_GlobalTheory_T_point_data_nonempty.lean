@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_49.Thm_GlobalTheory_T_point_data_nonempty
 -- name    : GlobalTheory.T.point_data_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:35:23.409198+00:00
 -- url     : https://prove2.me/theorems/15490ff9-850a-5947-9da3-51807326075c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_58.Thm_Formalism_L2_Ker_Cd_Base_kappa_ne_zero
 -- name    : Formalism.L2.Ker.Cd.Base.kappa_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:03:15.404488+00:00
 -- url     : https://prove2.me/theorems/fb583e2b-33c9-5385-bd49-986324c76ba9

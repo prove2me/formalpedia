@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ae.Thm_GlobalTheory_MBLow_Cl_SymLiftCl_half_dot
 -- name    : GlobalTheory.MBLow.Cl.SymLiftCl.half_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:12:45.761983+00:00
 -- url     : https://prove2.me/theorems/ffae3148-7fed-5d0c-b83c-044be2ded9e2

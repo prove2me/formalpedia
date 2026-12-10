@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1b.Thm_Formalism_L2_Ker_md_bad
 -- name    : Formalism.L2.Ker.md_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:04:57.672388+00:00
 -- url     : https://prove2.me/theorems/3b1bbce4-14f9-5f4a-adab-78fe6c69e4c7

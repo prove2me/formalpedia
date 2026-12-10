@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_41.Thm_GlobalTheory_T_kodaira_spencer_matrix_unique
 -- name    : GlobalTheory.T.kodaira_spencer_matrix_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:58:08.719236+00:00
 -- url     : https://prove2.me/theorems/2e41c59e-9df3-5845-9897-17c07ed4e1a1

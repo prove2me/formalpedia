@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d9.Thm_GlobalTheory_DblSiegelScal_scalar_siegel
 -- name    : GlobalTheory.DblSiegelScal.scalar_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:12:28.714063+00:00
 -- url     : https://prove2.me/theorems/7bd9fee2-349a-5c1e-baad-f0625eaee8bf

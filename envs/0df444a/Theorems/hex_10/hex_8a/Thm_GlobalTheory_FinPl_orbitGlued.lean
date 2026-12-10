@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_8a.Thm_GlobalTheory_FinPl_orbitGlued
 -- name    : GlobalTheory.FinPl.orbitGlued
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:35:42.029706+00:00
 -- url     : https://prove2.me/theorems/108a9fc4-e295-5d91-99f1-5aa0de25cc06

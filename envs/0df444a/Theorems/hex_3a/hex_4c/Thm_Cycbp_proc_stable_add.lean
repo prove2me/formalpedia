@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_4c.Thm_Cycbp_proc_stable_add
 -- name    : Cycbp.proc_stable_add
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-10T07:29:34.66984+00:00
 -- url     : https://prove2.me/theorems/3a4cfe5c-ea42-5a35-8336-d6f3a71d0aa7

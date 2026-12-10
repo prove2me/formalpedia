@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b3.Thm_GlobalTheory_JSW_KirSemi_comm_of_supp
 -- name    : GlobalTheory.JSW.KirSemi.comm_of_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:13:30.596003+00:00
 -- url     : https://prove2.me/theorems/eab39a98-3b13-5e91-a0f7-0d9c91fcfc6d

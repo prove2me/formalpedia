@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_cc.Thm_GlobalTheory_DiagThetaRule_scalar_rule
 -- name    : GlobalTheory.DiagThetaRule.scalar_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:40:48.574547+00:00
 -- url     : https://prove2.me/theorems/93ccb99c-9a73-5cc9-bc9e-971462473f3c

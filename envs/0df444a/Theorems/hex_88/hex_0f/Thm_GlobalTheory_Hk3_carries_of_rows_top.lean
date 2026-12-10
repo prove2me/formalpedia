@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_0f.Thm_GlobalTheory_Hk3_carries_of_rows_top
 -- name    : GlobalTheory.Hk3.carries_of_rows_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:31:27.007539+00:00
 -- url     : https://prove2.me/theorems/880f9cbf-bbec-5780-8163-ef02b3504dcc

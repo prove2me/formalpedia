@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ee.Thm_GlobalTheory_LBDescent_CocycleTensor_cocycle_tensor_of_pointwise
 -- name    : GlobalTheory.LBDescent.CocycleTensor.cocycle_tensor_of_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:54:04.77453+00:00
 -- url     : https://prove2.me/theorems/24ee882e-404f-5e7c-8688-912054139211

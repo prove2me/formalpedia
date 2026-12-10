@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_eb.Thm_GlobalTheory_T_exists_local_inverse_fst_prod
 -- name    : GlobalTheory.T.exists_local_inverse_fst_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:24:51.834106+00:00
 -- url     : https://prove2.me/theorems/64ebe5c2-f031-5da0-94a2-839f8e8d37f6

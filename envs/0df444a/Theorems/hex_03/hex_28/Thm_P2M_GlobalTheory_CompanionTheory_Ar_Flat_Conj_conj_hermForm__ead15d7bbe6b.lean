@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_28.Thm_P2M_GlobalTheory_CompanionTheory_Ar_Flat_Conj_conj_hermForm__ead15d7bbe6b
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_Flat_Conj_conj_hermForm__ead15d7bbe6b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:38:45.291101+00:00
 -- url     : https://prove2.me/theorems/032841ba-6bcd-5328-bf53-8be02b474a61

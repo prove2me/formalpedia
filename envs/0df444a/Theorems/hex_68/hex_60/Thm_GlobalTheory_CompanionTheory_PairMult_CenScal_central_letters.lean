@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_60.Thm_GlobalTheory_CompanionTheory_PairMult_CenScal_central_letters
 -- name    : GlobalTheory.CompanionTheory.PairMult.CenScal.central_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:43:11.678124+00:00
 -- url     : https://prove2.me/theorems/68606b5b-f5b2-5031-aaab-9a7fe2b9330c

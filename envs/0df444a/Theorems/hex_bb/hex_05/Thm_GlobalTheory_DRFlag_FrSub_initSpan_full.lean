@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_05.Thm_GlobalTheory_DRFlag_FrSub_initSpan_full
 -- name    : GlobalTheory.DRFlag.FrSub.initSpan_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:35:43.935259+00:00
 -- url     : https://prove2.me/theorems/bb05c9a4-a36d-53e9-aaee-3601b0ec60af

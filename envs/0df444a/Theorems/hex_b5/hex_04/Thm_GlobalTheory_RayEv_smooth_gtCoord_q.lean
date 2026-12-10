@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_04.Thm_GlobalTheory_RayEv_smooth_gtCoord_q
 -- name    : GlobalTheory.RayEv.smooth_gtCoord_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:11:12.443385+00:00
 -- url     : https://prove2.me/theorems/b50491ef-6801-53cf-8563-ad8276239ef0

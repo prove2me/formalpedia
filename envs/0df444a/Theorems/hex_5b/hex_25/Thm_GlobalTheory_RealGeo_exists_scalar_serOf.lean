@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_25.Thm_GlobalTheory_RealGeo_exists_scalar_serOf
 -- name    : GlobalTheory.RealGeo.exists_scalar_serOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:19:57.434595+00:00
 -- url     : https://prove2.me/theorems/5b25b870-0f30-5adc-9f9e-ff00f512bf86

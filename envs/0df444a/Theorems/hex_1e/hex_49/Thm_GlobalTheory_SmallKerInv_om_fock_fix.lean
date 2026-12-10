@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_49.Thm_GlobalTheory_SmallKerInv_om_fock_fix
 -- name    : GlobalTheory.SmallKerInv.om_fock_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:45:56.080799+00:00
 -- url     : https://prove2.me/theorems/1e490b66-1592-5aee-9ec5-e98a1abe8d9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_fd.Thm_GlobalTheory_GtBasis_dn_inj
 -- name    : GlobalTheory.GtBasis.dn_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:12:30.566626+00:00
 -- url     : https://prove2.me/theorems/53fdcb94-a3da-5114-b502-f3dbfd75e15b

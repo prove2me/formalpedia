@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2d.Thm_GlobalTheory_T_trivial_monodromy_orbit_converges_symmetric_domain
 -- name    : GlobalTheory.T.trivial_monodromy_orbit_converges_symmetric_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:11:09.710979+00:00
 -- url     : https://prove2.me/theorems/122d1c83-b79c-59e5-9db2-f1c1ae55eae0

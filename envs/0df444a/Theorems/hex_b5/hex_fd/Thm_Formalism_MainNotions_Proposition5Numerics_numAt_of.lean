@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_fd.Thm_Formalism_MainNotions_Proposition5Numerics_numAt_of
 -- name    : Formalism.MainNotions.Proposition5Numerics.numAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:04:35.605743+00:00
 -- url     : https://prove2.me/theorems/b5fdff14-3243-5acf-9506-1eddf06e30c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a4.Thm_GlobalTheory_LocM_InvFun_minVal_three
 -- name    : GlobalTheory.LocM.InvFun.minVal_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:40:52.4015+00:00
 -- url     : https://prove2.me/theorems/f6a497c4-4e6e-54fb-9480-bde89a71be36

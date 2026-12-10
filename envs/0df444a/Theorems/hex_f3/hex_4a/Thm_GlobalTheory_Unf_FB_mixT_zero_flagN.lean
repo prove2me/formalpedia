@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_4a.Thm_GlobalTheory_Unf_FB_mixT_zero_flagN
 -- name    : GlobalTheory.Unf.FB.mixT_zero_flagN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:47:34.063773+00:00
 -- url     : https://prove2.me/theorems/f34ab586-16bf-55eb-b533-e52eb7de2dcd

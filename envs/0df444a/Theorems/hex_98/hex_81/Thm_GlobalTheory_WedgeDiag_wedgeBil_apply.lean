@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_81.Thm_GlobalTheory_WedgeDiag_wedgeBil_apply
 -- name    : GlobalTheory.WedgeDiag.wedgeBil_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:17:32.885892+00:00
 -- url     : https://prove2.me/theorems/98810ba6-9194-55ee-a3d0-9825938a2936

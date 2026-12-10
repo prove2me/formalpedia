@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_dd.Thm_Helfgott_Phi2_reduce_book
 -- name    : Helfgott.Phi2_reduce_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T11:11:04.596885+00:00
 -- url     : https://prove2.me/theorems/ccddf227-d45d-5ee5-ae9d-7fa920e8db1e

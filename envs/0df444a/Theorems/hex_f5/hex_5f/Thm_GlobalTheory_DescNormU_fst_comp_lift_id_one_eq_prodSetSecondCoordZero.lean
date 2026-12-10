@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_5f.Thm_GlobalTheory_DescNormU_fst_comp_lift_id_one_eq_prodSetSecondCoordZero
 -- name    : GlobalTheory.DescNormU.fst_comp_lift_id_one_eq_prodSetSecondCoordZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:18:00.11952+00:00
 -- url     : https://prove2.me/theorems/f55f3ede-dd54-5c26-bcba-1e34d78b620b

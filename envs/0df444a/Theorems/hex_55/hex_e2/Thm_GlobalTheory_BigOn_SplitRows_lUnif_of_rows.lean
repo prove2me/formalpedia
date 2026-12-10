@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e2.Thm_GlobalTheory_BigOn_SplitRows_lUnif_of_rows
 -- name    : GlobalTheory.BigOn.SplitRows.lUnif_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:36:00.990629+00:00
 -- url     : https://prove2.me/theorems/55e24c15-96bc-59cf-87b4-8feb9dbe066f

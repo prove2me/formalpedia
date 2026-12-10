@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_64.Thm_GlobalTheory_JacBridge_sb_comp_mul
 -- name    : GlobalTheory.JacBridge.sb_comp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:41:54.503853+00:00
 -- url     : https://prove2.me/theorems/d7643b00-1790-51ef-986f-112f43371336

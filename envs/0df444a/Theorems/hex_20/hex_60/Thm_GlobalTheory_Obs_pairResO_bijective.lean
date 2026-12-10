@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_60.Thm_GlobalTheory_Obs_pairResO_bijective
 -- name    : GlobalTheory.Obs.pairResO_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:17:02.428226+00:00
 -- url     : https://prove2.me/theorems/20603357-ae98-5577-91aa-167a7430084e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_08.Thm_GlobalTheory_LevelPlaceSep_g_ne_g
 -- name    : GlobalTheory.LevelPlaceSep.g_ne_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:10:14.284379+00:00
 -- url     : https://prove2.me/theorems/c0086920-83b6-52f5-b567-ce97a90247fd

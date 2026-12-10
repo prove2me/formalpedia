@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_05.Thm_GlobalTheory_BigOn_Exp_rowAt_of_ratStep
 -- name    : GlobalTheory.BigOn.Exp.rowAt_of_ratStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:35:39.619152+00:00
 -- url     : https://prove2.me/theorems/6205627c-012e-5306-8d5d-471e0ce80c33

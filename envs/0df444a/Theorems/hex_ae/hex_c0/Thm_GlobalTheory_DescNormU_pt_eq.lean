@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c0.Thm_GlobalTheory_DescNormU_pt_eq
 -- name    : GlobalTheory.DescNormU.pt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:13:17.088047+00:00
 -- url     : https://prove2.me/theorems/aec062b1-5bcc-5b2a-83a8-8c7319d265d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0e.Thm_Formalism_MainNotions_Proposition5Numerics_CoefGe_prod
 -- name    : Formalism.MainNotions.Proposition5Numerics.CoefGe.prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:41:26.006021+00:00
 -- url     : https://prove2.me/theorems/a20e2c99-e82c-580a-8177-739259a8389c

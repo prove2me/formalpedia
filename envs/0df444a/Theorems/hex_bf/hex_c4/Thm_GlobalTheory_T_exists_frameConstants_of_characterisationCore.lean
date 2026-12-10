@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c4.Thm_GlobalTheory_T_exists_frameConstants_of_characterisationCore
 -- name    : GlobalTheory.T.exists_frameConstants_of_characterisationCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:22:53.350604+00:00
 -- url     : https://prove2.me/theorems/bfc46d3d-2b88-565d-9b34-9f932b1ef9b4

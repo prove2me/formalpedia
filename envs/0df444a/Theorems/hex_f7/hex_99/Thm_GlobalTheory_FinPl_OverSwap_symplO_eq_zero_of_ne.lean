@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_99.Thm_GlobalTheory_FinPl_OverSwap_symplO_eq_zero_of_ne
 -- name    : GlobalTheory.FinPl.OverSwap.symplO_eq_zero_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:08:48.405535+00:00
 -- url     : https://prove2.me/theorems/f7999e5f-dec4-52d0-a8ad-eac334c88d96

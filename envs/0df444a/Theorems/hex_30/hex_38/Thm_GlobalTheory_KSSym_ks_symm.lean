@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_38.Thm_GlobalTheory_KSSym_ks_symm
 -- name    : GlobalTheory.KSSym.ks_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:16:36.300202+00:00
 -- url     : https://prove2.me/theorems/3038a75b-6050-53c3-87d3-3012bd4a61d2

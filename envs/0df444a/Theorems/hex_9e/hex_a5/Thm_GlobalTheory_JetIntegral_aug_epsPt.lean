@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a5.Thm_GlobalTheory_JetIntegral_aug_epsPt
 -- name    : GlobalTheory.JetIntegral.aug_epsPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:57:05.854339+00:00
 -- url     : https://prove2.me/theorems/9ea5710a-7eb2-590b-8f07-c665538f4de5

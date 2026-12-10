@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a7.Thm_GlobalTheory_MBLow_TranslateSection_translT_surjective
 -- name    : GlobalTheory.MBLow.TranslateSection.translT_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:14:45.741962+00:00
 -- url     : https://prove2.me/theorems/48a7f99f-14a0-5840-a1f5-7e2b2ce6cea2

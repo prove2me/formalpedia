@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_82.Thm_GlobalTheory_StdUnnFockRev_isFockVec_of_sch_mem_fockA
 -- name    : GlobalTheory.StdUnnFockRev.isFockVec_of_sch_mem_fockA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:20:00.542937+00:00
 -- url     : https://prove2.me/theorems/6482e3ef-4595-57a2-aba0-64dd079eed74

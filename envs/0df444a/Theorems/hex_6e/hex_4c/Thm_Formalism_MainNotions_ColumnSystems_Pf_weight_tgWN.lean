@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_4c.Thm_Formalism_MainNotions_ColumnSystems_Pf_weight_tgWN
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.weight_tgWN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:34:10.002297+00:00
 -- url     : https://prove2.me/theorems/6e4c0ddf-be15-591d-98aa-d50584dacff3

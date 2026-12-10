@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a1.Thm_GlobalTheory_T_isCompact_annihilator_openSubgroup_finiteAdeles
 -- name    : GlobalTheory.T.isCompact_annihilator_openSubgroup_finiteAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:09:21.330791+00:00
 -- url     : https://prove2.me/theorems/92a1b62c-d1b1-5275-bc88-948fc4a0f57f

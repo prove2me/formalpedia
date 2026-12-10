@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_46.Thm_GlobalTheory_CompanionTheory_HodgeAssembly_exists_abelian
 -- name    : GlobalTheory.CompanionTheory.HodgeAssembly.exists_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:43:37.911487+00:00
 -- url     : https://prove2.me/theorems/30464377-03a6-53bc-92a4-11b92c29333e

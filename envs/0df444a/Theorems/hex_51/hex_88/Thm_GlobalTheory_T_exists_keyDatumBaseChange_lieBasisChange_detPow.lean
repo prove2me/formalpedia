@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_88.Thm_GlobalTheory_T_exists_keyDatumBaseChange_lieBasisChange_detPow
 -- name    : GlobalTheory.T.exists_keyDatumBaseChange_lieBasisChange_detPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:10:26.628176+00:00
 -- url     : https://prove2.me/theorems/51881789-05ed-5fcf-b818-b5131915ebce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_39.Thm_P2M_GlobalTheory_MBLow_BaseChRig_valR_pow__733b8a828713
 -- name    : P2M_GlobalTheory_MBLow_BaseChRig_valR_pow__733b8a828713
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:42:10.444684+00:00
 -- url     : https://prove2.me/theorems/a5394371-234c-58a7-94c1-6062c0c6b70f

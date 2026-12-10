@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b2.Thm_GlobalTheory_AutGrowth_RankLocal_finiteDimensional_capEigen_maps_rank
 -- name    : GlobalTheory.AutGrowth.RankLocal.finiteDimensional_capEigen_maps_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:51:55.950671+00:00
 -- url     : https://prove2.me/theorems/e4b2ade0-c2fc-5572-a2d1-787f36e2c076

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_1e.Thm_GlobalTheory_PtNorm_exists_isInt
 -- name    : GlobalTheory.PtNorm.exists_isInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:05:51.819317+00:00
 -- url     : https://prove2.me/theorems/ff1e2454-4e31-5bcf-a20c-b68a6dd0230b

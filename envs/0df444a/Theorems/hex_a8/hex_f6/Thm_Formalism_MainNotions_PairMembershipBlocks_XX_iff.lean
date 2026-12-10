@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f6.Thm_Formalism_MainNotions_PairMembershipBlocks_XX_iff
 -- name    : Formalism.MainNotions.PairMembershipBlocks.XX_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:44:11.179318+00:00
 -- url     : https://prove2.me/theorems/a8f66c92-168c-56f0-9165-cf0e5128c33f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a3.Thm_GlobalTheory_FrameExt_exists_fr
 -- name    : GlobalTheory.FrameExt.exists_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:10:21.975017+00:00
 -- url     : https://prove2.me/theorems/04a3e024-78da-5288-9d81-0236eb9a3882

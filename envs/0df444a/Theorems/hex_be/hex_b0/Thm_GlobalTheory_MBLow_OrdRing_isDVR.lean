@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b0.Thm_GlobalTheory_MBLow_OrdRing_isDVR
 -- name    : GlobalTheory.MBLow.OrdRing.isDVR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:25:25.496871+00:00
 -- url     : https://prove2.me/theorems/beb09572-9a97-5383-bea6-4e54dbba62e7

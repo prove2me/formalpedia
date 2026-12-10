@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ac.Thm_GlobalTheory_LocM_Recode_exists_model_of_modification
 -- name    : GlobalTheory.LocM.Recode.exists_model_of_modification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:09:47.793245+00:00
 -- url     : https://prove2.me/theorems/2bacf931-c87c-5c9d-82dd-736234060555

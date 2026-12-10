@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_3d.Thm_Formalism_MainNotions_ColumnSystems_Pf_ColF_md_plS
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ColF.md_plS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:53:04.719021+00:00
 -- url     : https://prove2.me/theorems/d53d2ebd-b300-5bbe-afc7-760d20b60568

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_19.Thm_GlobalTheory_FinSepChar_exists_compact_open_separating
 -- name    : GlobalTheory.FinSepChar.exists_compact_open_separating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:40:28.641263+00:00
 -- url     : https://prove2.me/theorems/32192824-4e83-520f-8f92-5911b8d5c9d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_d1.Thm_GlobalTheory_DualCon_SameLocal_same_of_local
 -- name    : GlobalTheory.DualCon.SameLocal.same_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:42:41.821951+00:00
 -- url     : https://prove2.me/theorems/0fd1baf4-0194-5bf9-b93e-37bdaafa755c

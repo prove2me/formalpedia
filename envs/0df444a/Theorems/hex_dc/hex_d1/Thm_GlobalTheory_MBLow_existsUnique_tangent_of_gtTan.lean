@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d1.Thm_GlobalTheory_MBLow_existsUnique_tangent_of_gtTan
 -- name    : GlobalTheory.MBLow.existsUnique_tangent_of_gtTan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:30:23.667347+00:00
 -- url     : https://prove2.me/theorems/dcd1afcf-a910-55f0-8a7d-5e7ab9efd96a

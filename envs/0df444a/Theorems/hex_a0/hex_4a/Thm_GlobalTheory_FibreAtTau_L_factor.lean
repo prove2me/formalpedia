@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_4a.Thm_GlobalTheory_FibreAtTau_L_factor
 -- name    : GlobalTheory.FibreAtTau.L_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:55:41.568861+00:00
 -- url     : https://prove2.me/theorems/a04aa5cf-5f20-5340-b35c-73c53edd864c

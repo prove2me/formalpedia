@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1b.Thm_GlobalTheory_ConjTwist_Test_sq_eq_one_of_fixDat
 -- name    : GlobalTheory.ConjTwist.Test.sq_eq_one_of_fixDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:45:44.328532+00:00
 -- url     : https://prove2.me/theorems/711b6909-c3a6-5d3f-b885-6be06aa540f9

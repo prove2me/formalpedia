@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ea.Thm_UpperTheory_ConvolutionTheory_Rs_analyticAt_tsum
 -- name    : UpperTheory.ConvolutionTheory.Rs.analyticAt_tsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:35:19.607264+00:00
 -- url     : https://prove2.me/theorems/96eaf337-270d-5020-8810-57ce7adccc6f

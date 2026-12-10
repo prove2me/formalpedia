@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_37.Thm_GlobalTheory_PDForm_ctr_ctr
 -- name    : GlobalTheory.PDForm.ctr_ctr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:16:07.631401+00:00
 -- url     : https://prove2.me/theorems/72377082-d5df-5443-be13-3ec63ccb5c30

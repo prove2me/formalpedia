@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_4f.Thm_GlobalTheory_GramAt_exists_tateEquiv
 -- name    : GlobalTheory.GramAt.exists_tateEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:12:33.100847+00:00
 -- url     : https://prove2.me/theorems/114fd43c-9680-5682-921a-7aa5a4b69a13

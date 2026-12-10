@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ef.Thm_Formalism_MainNotions_PairMembershipBlocks_mono_mem_Pol
 -- name    : Formalism.MainNotions.PairMembershipBlocks.mono_mem_Pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:09:52.085399+00:00
 -- url     : https://prove2.me/theorems/8def4867-e07e-52ee-9f42-d5256eb138b0

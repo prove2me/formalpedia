@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e9.Thm_GlobalTheory_TotalFrame_exists_basis_map
 -- name    : GlobalTheory.TotalFrame.exists_basis_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:05:01.667969+00:00
 -- url     : https://prove2.me/theorems/7ce96461-050c-5b11-b94f-143e94349f0d

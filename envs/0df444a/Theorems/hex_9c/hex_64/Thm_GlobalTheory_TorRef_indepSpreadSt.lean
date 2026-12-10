@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_64.Thm_GlobalTheory_TorRef_indepSpreadSt
 -- name    : GlobalTheory.TorRef.indepSpreadSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:38:02.390375+00:00
 -- url     : https://prove2.me/theorems/9c64e2d2-4f10-5082-a9ee-a2dae36c7701

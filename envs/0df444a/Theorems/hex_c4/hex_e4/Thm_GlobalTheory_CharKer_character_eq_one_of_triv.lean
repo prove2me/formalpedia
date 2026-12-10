@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e4.Thm_GlobalTheory_CharKer_character_eq_one_of_triv
 -- name    : GlobalTheory.CharKer.character_eq_one_of_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:36:29.39349+00:00
 -- url     : https://prove2.me/theorems/c4e4d404-6287-5d11-b487-fdf3fb39673b

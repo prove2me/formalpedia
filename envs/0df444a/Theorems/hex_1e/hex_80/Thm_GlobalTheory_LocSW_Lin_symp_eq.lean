@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_80.Thm_GlobalTheory_LocSW_Lin_symp_eq
 -- name    : GlobalTheory.LocSW.Lin.symp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:05:25.887829+00:00
 -- url     : https://prove2.me/theorems/1e80cc95-4738-5bd4-87b7-9d1c1417edee

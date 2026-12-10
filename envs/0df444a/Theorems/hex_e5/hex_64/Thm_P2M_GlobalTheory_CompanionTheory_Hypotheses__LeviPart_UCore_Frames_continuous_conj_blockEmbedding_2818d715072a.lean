@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_64.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_continuous_conj_blockEmbedding_2818d715072a
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_continuous_conj_blockEmbedding_2818d715072a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:34:38.790283+00:00
 -- url     : https://prove2.me/theorems/e5648fc5-f5b6-5bea-b85c-a200a6b6011b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_3c.Thm_GlobalTheory_ShFam_Descent_exists_wit
 -- name    : GlobalTheory.ShFam.Descent.exists_wit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:54:56.159271+00:00
 -- url     : https://prove2.me/theorems/b93c589a-cb1f-5025-80bd-0ec227b556ec

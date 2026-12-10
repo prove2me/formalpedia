@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ff.Thm_Formalism_L2_DIV_DivisionPackageKernel_pin
 -- name    : Formalism.L2.DIV.DivisionPackageKernel.pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:10:42.852984+00:00
 -- url     : https://prove2.me/theorems/3dff0249-0b13-5ea0-91b8-ab14e4e40afb

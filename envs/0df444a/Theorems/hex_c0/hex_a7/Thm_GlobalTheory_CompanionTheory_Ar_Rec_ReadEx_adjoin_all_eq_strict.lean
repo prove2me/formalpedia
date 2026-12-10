@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a7.Thm_GlobalTheory_CompanionTheory_Ar_Rec_ReadEx_adjoin_all_eq_strict
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.ReadEx.adjoin_all_eq_strict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:10:35.886841+00:00
 -- url     : https://prove2.me/theorems/c0a73c24-61e5-588f-99d4-16ca3943ab97

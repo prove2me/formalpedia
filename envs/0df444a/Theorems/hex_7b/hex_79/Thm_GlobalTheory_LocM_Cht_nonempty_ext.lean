@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_79.Thm_GlobalTheory_LocM_Cht_nonempty_ext
 -- name    : GlobalTheory.LocM.Cht.nonempty_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:17:11.032231+00:00
 -- url     : https://prove2.me/theorems/7b7931d2-e98f-5649-bac5-fac7040e5b91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ba.Thm_GlobalTheory_CompanionTheory_GroupLaw_isPullForm_comp
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.isPullForm_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:15:45.253013+00:00
 -- url     : https://prove2.me/theorems/79ba0b77-982e-5d92-aed3-00a3dfe4ef32

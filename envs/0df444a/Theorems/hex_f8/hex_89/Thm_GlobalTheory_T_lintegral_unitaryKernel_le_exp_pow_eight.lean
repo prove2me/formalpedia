@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_89.Thm_GlobalTheory_T_lintegral_unitaryKernel_le_exp_pow_eight
 -- name    : GlobalTheory.T.lintegral_unitaryKernel_le_exp_pow_eight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:50.22286+00:00
 -- url     : https://prove2.me/theorems/f889cf62-0222-5ba2-a528-b37d8af2e983

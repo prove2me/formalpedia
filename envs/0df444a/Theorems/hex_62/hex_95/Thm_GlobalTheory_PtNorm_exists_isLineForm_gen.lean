@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_95.Thm_GlobalTheory_PtNorm_exists_isLineForm_gen
 -- name    : GlobalTheory.PtNorm.exists_isLineForm_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:09:22.843831+00:00
 -- url     : https://prove2.me/theorems/62951578-9bca-5636-925c-c6f2ac4fc3f1

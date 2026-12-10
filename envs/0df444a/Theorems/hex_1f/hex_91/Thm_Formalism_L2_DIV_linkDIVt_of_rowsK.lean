@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_91.Thm_Formalism_L2_DIV_linkDIVt_of_rowsK
 -- name    : Formalism.L2.DIV.linkDIVt_of_rowsK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:32:07.74886+00:00
 -- url     : https://prove2.me/theorems/1f916b95-02b3-5fc4-93ef-fb80102993ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f4.Thm_Formalism_MainNotions_Proposition5Numerics_CoefGe_aeval
 -- name    : Formalism.MainNotions.Proposition5Numerics.CoefGe.aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:41:23.081316+00:00
 -- url     : https://prove2.me/theorems/aaf41daa-3f8e-51c1-b118-78bda6211470

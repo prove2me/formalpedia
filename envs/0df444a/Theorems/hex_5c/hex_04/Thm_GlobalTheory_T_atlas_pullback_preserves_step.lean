@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_04.Thm_GlobalTheory_T_atlas_pullback_preserves_step
 -- name    : GlobalTheory.T.atlas_pullback_preserves_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:13:08.454191+00:00
 -- url     : https://prove2.me/theorems/5c04fb18-742f-58c6-bc99-d50801ec4a57

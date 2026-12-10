@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_80.Thm_GlobalTheory_MassLink_StabLink_mem_hat_iff_swap
 -- name    : GlobalTheory.MassLink.StabLink.mem_hat_iff_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:10:39.946963+00:00
 -- url     : https://prove2.me/theorems/aa80e00a-9c98-52f6-8211-e754e989d76e

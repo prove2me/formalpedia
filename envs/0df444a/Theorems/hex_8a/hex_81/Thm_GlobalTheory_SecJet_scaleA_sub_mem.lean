@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_81.Thm_GlobalTheory_SecJet_scaleA_sub_mem
 -- name    : GlobalTheory.SecJet.scaleA_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:36:18.596483+00:00
 -- url     : https://prove2.me/theorems/8a811d18-3802-5d9e-aa27-06e53f3baa29

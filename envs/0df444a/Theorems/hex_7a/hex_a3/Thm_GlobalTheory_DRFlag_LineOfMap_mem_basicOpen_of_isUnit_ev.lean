@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a3.Thm_GlobalTheory_DRFlag_LineOfMap_mem_basicOpen_of_isUnit_ev
 -- name    : GlobalTheory.DRFlag.LineOfMap.mem_basicOpen_of_isUnit_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:52:34.153159+00:00
 -- url     : https://prove2.me/theorems/7aa3f0fa-fc09-5840-94b7-db22ea8928cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_90.Thm_Formalism_L2_Col_tam_up
 -- name    : Formalism.L2.Col.tam_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:41:03.582505+00:00
 -- url     : https://prove2.me/theorems/519009b3-5e89-5910-8e34-7253856e693d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_dc.Thm_GlobalTheory_T_weil_operator_one_variable_preserves_sq_norm_orthogonal_sum
 -- name    : GlobalTheory.T.weil_operator_one_variable_preserves_sq_norm_orthogonal_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:08:06.079728+00:00
 -- url     : https://prove2.me/theorems/93dcd653-60d9-578f-9fa8-db665e4cc002

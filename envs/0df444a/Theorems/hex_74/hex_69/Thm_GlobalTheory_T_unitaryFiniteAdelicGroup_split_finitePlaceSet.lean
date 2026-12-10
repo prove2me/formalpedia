@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_69.Thm_GlobalTheory_T_unitaryFiniteAdelicGroup_split_finitePlaceSet
 -- name    : GlobalTheory.T.unitaryFiniteAdelicGroup_split_finitePlaceSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:48:31.883219+00:00
 -- url     : https://prove2.me/theorems/746977ad-e609-54fc-9aee-64e7dac72ca3

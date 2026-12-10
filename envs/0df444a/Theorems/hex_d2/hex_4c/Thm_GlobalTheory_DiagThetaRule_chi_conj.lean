@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4c.Thm_GlobalTheory_DiagThetaRule_chi_conj
 -- name    : GlobalTheory.DiagThetaRule.chi_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:50:34.766893+00:00
 -- url     : https://prove2.me/theorems/d24c321e-8342-5c07-b151-7a9c00b418ca

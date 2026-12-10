@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_4d.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_pull_comp
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.pull_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:43:47.076927+00:00
 -- url     : https://prove2.me/theorems/724d5cca-022b-54a4-9869-4f830f26f744

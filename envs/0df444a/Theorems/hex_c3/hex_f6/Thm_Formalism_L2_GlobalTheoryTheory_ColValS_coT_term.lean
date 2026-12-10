@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f6.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_coT_term
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.coT_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:30:56.268129+00:00
 -- url     : https://prove2.me/theorems/c3f610cf-d1e6-5a76-938c-449dc69466b7

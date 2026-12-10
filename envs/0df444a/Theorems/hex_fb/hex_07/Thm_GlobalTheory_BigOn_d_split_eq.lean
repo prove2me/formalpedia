@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_07.Thm_GlobalTheory_BigOn_d_split_eq
 -- name    : GlobalTheory.BigOn.d_split_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:40:44.582384+00:00
 -- url     : https://prove2.me/theorems/fb0704dc-6000-5397-8015-45e16bd81b27

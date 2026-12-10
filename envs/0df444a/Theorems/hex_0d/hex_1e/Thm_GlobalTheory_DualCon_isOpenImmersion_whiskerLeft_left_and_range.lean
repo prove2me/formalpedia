@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_1e.Thm_GlobalTheory_DualCon_isOpenImmersion_whiskerLeft_left_and_range
 -- name    : GlobalTheory.DualCon.isOpenImmersion_whiskerLeft_left_and_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:56:47.567777+00:00
 -- url     : https://prove2.me/theorems/0d1ecd8b-8bf9-55e3-b6d9-64782b4ec45a

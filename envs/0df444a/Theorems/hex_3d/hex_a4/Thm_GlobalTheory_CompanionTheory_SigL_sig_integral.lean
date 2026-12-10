@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a4.Thm_GlobalTheory_CompanionTheory_SigL_sig_integral
 -- name    : GlobalTheory.CompanionTheory.SigL.sig_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:17:38.121193+00:00
 -- url     : https://prove2.me/theorems/3da4c56f-b9a2-5ed0-907b-4e5a270eb21d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c6.Thm_GlobalTheory_T_mixed_cycle_read_combination
 -- name    : GlobalTheory.T.mixed_cycle_read_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:35:14.976826+00:00
 -- url     : https://prove2.me/theorems/87c61a3f-825b-51a0-9491-289dcad3d963

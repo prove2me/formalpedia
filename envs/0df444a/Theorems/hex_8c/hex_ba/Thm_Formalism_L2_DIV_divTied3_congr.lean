@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ba.Thm_Formalism_L2_DIV_divTied3_congr
 -- name    : Formalism.L2.DIV.divTied3_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:11:13.95349+00:00
 -- url     : https://prove2.me/theorems/8cbabd95-f796-529c-9ab0-ca6733ec506c

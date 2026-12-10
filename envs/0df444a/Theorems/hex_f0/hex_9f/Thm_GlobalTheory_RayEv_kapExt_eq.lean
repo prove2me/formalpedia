@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_9f.Thm_GlobalTheory_RayEv_kapExt_eq
 -- name    : GlobalTheory.RayEv.kapExt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:17:24.035588+00:00
 -- url     : https://prove2.me/theorems/f09fa563-4c1a-5871-9173-4a61cd9f93a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_8e.Thm_GlobalTheory_CechPic_eq_zero_of_pull_eq_zero_of_units_split
 -- name    : GlobalTheory.CechPic.eq_zero_of_pull_eq_zero_of_units_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:42:42.896377+00:00
 -- url     : https://prove2.me/theorems/a58eeb60-cc7c-56eb-8c98-2b1e018f9729

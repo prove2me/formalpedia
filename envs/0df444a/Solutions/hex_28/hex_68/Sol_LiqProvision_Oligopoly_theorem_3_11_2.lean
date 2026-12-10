@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for LiqProvision.Oligopoly.theorem_3_11
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @OvermanOu
 -- created : 2026-12-10T06:49:49.496225+00:00
 -- url     : https://prove2.me/submissions/5a7d7211-e45d-4e6e-9483-e91bcc9e4048
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_8b.hex_27.Def_LiqProvision_Oligopoly_Model

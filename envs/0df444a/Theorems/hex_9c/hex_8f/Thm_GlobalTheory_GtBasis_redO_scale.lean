@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_8f.Thm_GlobalTheory_GtBasis_redO_scale
 -- name    : GlobalTheory.GtBasis.redO_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:43:00.996246+00:00
 -- url     : https://prove2.me/theorems/9c8fddc0-49ba-5164-a8c0-ea019feb8f3b

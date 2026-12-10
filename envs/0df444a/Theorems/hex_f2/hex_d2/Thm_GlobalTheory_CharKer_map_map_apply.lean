@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d2.Thm_GlobalTheory_CharKer_map_map_apply
 -- name    : GlobalTheory.CharKer.map_map_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:46:59.558042+00:00
 -- url     : https://prove2.me/theorems/f2d29e94-e84c-5549-bb10-4a4b65938c39

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_43.Thm_GlobalTheory_FrameDescent_comb_frame
 -- name    : GlobalTheory.FrameDescent.comb_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:16:03.09248+00:00
 -- url     : https://prove2.me/theorems/c44371a5-ec70-5135-8d57-75fae81535cf

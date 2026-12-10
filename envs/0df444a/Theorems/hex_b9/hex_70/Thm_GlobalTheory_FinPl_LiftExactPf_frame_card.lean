@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_70.Thm_GlobalTheory_FinPl_LiftExactPf_frame_card
 -- name    : GlobalTheory.FinPl.LiftExactPf.frame_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:36:40.66535+00:00
 -- url     : https://prove2.me/theorems/b970610e-3638-5e5d-b490-3ef85629eed8

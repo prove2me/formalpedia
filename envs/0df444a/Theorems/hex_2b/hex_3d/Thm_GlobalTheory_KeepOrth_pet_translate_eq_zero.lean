@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_3d.Thm_GlobalTheory_KeepOrth_pet_translate_eq_zero
 -- name    : GlobalTheory.KeepOrth.pet_translate_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:42:13.847749+00:00
 -- url     : https://prove2.me/theorems/2b3d136b-4d43-50e8-9c63-be0b7eaefe8b

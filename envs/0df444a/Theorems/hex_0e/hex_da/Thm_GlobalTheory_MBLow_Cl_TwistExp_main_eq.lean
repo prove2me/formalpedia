@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_da.Thm_GlobalTheory_MBLow_Cl_TwistExp_main_eq
 -- name    : GlobalTheory.MBLow.Cl.TwistExp.main_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:02:47.945005+00:00
 -- url     : https://prove2.me/theorems/0eda14f6-a1d5-5dd4-b3bc-88000424e213

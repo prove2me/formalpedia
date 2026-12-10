@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ca.Thm_AccelSGDGrowth_eq_4_7
 -- name    : AccelSGDGrowth.eq_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T02:31:31.873039+00:00
 -- url     : https://prove2.me/theorems/70ca4001-baa0-4cf1-ba3b-2b873345a90d

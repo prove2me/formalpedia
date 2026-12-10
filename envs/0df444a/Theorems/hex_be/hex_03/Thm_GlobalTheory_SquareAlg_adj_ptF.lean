@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_03.Thm_GlobalTheory_SquareAlg_adj_ptF
 -- name    : GlobalTheory.SquareAlg.adj_ptF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:51:44.605301+00:00
 -- url     : https://prove2.me/theorems/be031f65-19d6-5253-8ab8-92644e6ae1e2

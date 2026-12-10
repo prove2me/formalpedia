@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f6.Thm_GlobalTheory_ChowRigid_compare
 -- name    : GlobalTheory.ChowRigid.compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:11:38.368123+00:00
 -- url     : https://prove2.me/theorems/22f686c8-f1a9-5cb5-a738-e23d7fd74542

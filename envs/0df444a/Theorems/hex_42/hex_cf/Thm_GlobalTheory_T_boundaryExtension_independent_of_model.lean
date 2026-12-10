@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_cf.Thm_GlobalTheory_T_boundaryExtension_independent_of_model
 -- name    : GlobalTheory.T.boundaryExtension_independent_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:13:40.452594+00:00
 -- url     : https://prove2.me/theorems/42cfd4e8-c830-5a5d-89e4-3806ce6f4d0c

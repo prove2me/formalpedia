@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_09.Thm_GlobalTheory_KeyFourth_keySec_of_generic
 -- name    : GlobalTheory.KeyFourth.keySec_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:53:16.660431+00:00
 -- url     : https://prove2.me/theorems/000909e1-dc66-5207-bee4-2e43cc552017

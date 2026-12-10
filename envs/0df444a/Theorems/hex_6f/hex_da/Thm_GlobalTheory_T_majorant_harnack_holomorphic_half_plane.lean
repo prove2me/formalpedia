@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_da.Thm_GlobalTheory_T_majorant_harnack_holomorphic_half_plane
 -- name    : GlobalTheory.T.majorant_harnack_holomorphic_half_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:10:47.56524+00:00
 -- url     : https://prove2.me/theorems/6fdac285-6621-58a3-86a0-215781503f84

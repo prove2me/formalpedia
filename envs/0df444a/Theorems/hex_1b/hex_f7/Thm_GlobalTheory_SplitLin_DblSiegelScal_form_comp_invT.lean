@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_f7.Thm_GlobalTheory_SplitLin_DblSiegelScal_form_comp_invT
 -- name    : GlobalTheory.SplitLin.DblSiegelScal.form_comp_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:18:54.123933+00:00
 -- url     : https://prove2.me/theorems/1bf79ae4-1d6a-582b-8522-32e0559bd65a

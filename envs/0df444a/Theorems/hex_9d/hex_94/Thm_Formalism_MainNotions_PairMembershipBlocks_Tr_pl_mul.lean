@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_94.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_pl_mul
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.pl_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:09:57.675916+00:00
 -- url     : https://prove2.me/theorems/9d94f9a2-ec4e-5898-b438-a3bb31530432

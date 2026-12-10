@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_40.Thm_GlobalTheory_Unf_TermLaw_term_laws
 -- name    : GlobalTheory.Unf.TermLaw.term_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:22:21.164969+00:00
 -- url     : https://prove2.me/theorems/3f409bf6-38e2-502a-baba-c420a769c77e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_3d.Thm_GlobalTheory_T_carriedPart_eigensystem_passage_of_type
 -- name    : GlobalTheory.T.carriedPart_eigensystem_passage_of_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:39:24.385705+00:00
 -- url     : https://prove2.me/theorems/713d7c98-9e02-55c5-8889-993fe3f35940

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_de.Thm_GlobalTheory_RegClass_classKernel_eq
 -- name    : GlobalTheory.RegClass.classKernel_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:21:58.852528+00:00
 -- url     : https://prove2.me/theorems/72dea5c7-2a76-5495-a052-4c922a21449e

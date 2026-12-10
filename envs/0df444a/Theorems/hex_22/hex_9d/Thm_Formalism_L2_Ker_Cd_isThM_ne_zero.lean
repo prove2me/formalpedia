@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_9d.Thm_Formalism_L2_Ker_Cd_isThM_ne_zero
 -- name    : Formalism.L2.Ker.Cd.isThM_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:51:15.736974+00:00
 -- url     : https://prove2.me/theorems/229df31d-ffef-519d-b7b4-f43f0612e1e6

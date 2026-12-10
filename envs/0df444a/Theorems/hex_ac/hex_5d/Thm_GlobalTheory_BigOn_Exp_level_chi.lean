@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5d.Thm_GlobalTheory_BigOn_Exp_level_chi
 -- name    : GlobalTheory.BigOn.Exp.level_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:54:08.154591+00:00
 -- url     : https://prove2.me/theorems/ac5d68e1-6822-5b36-b136-9e899384a568

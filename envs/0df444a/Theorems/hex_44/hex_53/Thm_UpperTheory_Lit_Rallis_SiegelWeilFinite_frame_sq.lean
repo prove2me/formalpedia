@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_53.Thm_UpperTheory_Lit_Rallis_SiegelWeilFinite_frame_sq
 -- name    : UpperTheory.Lit.Rallis.SiegelWeilFinite.frame_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:41:13.809819+00:00
 -- url     : https://prove2.me/theorems/4453b9c6-3059-5e38-a345-7b52e5bbc740

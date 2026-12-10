@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_4a.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_monomialSubstitution_monomial
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.monomialSubstitution_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:10:13.915708+00:00
 -- url     : https://prove2.me/theorems/eb4addd1-9581-5a0d-a340-81897f902995

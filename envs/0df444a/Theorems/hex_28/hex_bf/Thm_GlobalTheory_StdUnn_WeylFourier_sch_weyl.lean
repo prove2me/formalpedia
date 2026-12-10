@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_bf.Thm_GlobalTheory_StdUnn_WeylFourier_sch_weyl
 -- name    : GlobalTheory.StdUnn.WeylFourier.sch_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:17:41.169128+00:00
 -- url     : https://prove2.me/theorems/28bfc48a-0ca0-5197-b07d-3cf85ffcf7c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_9b.Thm_GlobalTheory_TotalFrame_span_eq_eigenSub
 -- name    : GlobalTheory.TotalFrame.span_eq_eigenSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:35:50.809694+00:00
 -- url     : https://prove2.me/theorems/1b9b5595-61f3-5ee1-a9b0-c3e2c790f39f

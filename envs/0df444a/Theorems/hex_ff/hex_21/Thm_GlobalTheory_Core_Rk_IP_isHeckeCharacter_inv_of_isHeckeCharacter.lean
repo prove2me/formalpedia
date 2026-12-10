@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_21.Thm_GlobalTheory_Core_Rk_IP_isHeckeCharacter_inv_of_isHeckeCharacter
 -- name    : GlobalTheory.Core.Rk.IP.isHeckeCharacter_inv_of_isHeckeCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:13:21.435537+00:00
 -- url     : https://prove2.me/theorems/ff21730e-b95a-59bf-b1d3-de3790447332

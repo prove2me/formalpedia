@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1c.Thm_GlobalTheory_UnifTransfer_exists_linearEquiv_of_isPolFibre
 -- name    : GlobalTheory.UnifTransfer.exists_linearEquiv_of_isPolFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:38:57.922462+00:00
 -- url     : https://prove2.me/theorems/de1c5bc6-f784-5f9b-9dcf-804ce4fa2538

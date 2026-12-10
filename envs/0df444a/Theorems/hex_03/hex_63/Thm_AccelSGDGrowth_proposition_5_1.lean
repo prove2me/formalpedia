@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_63.Thm_AccelSGDGrowth_proposition_5_1
 -- name    : AccelSGDGrowth.proposition_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T02:31:46.159724+00:00
 -- url     : https://prove2.me/theorems/0363bc4e-5d3b-4050-b1c8-ac67e2a550f5

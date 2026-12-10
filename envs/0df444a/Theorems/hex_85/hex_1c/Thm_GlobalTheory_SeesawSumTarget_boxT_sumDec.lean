@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1c.Thm_GlobalTheory_SeesawSumTarget_boxT_sumDec
 -- name    : GlobalTheory.SeesawSumTarget.boxT_sumDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T04:53:52.288157+00:00
 -- url     : https://prove2.me/theorems/851caecd-ecc1-5f00-8d4c-5ac95ccb81d1

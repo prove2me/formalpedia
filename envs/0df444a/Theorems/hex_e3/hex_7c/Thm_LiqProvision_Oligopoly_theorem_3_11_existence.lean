@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_7c.Thm_LiqProvision_Oligopoly_theorem_3_11_existence
 -- name    : LiqProvision.Oligopoly.theorem_3_11_existence
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-11-01T22:42:15.978773+00:00
 -- url     : https://prove2.me/theorems/e37ce1cf-abd7-4720-9947-e3acd7f88fd9

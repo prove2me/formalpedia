@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7c.Thm_GlobalTheory_SplitLin_DblSiegelScal_pairing_mul
 -- name    : GlobalTheory.SplitLin.DblSiegelScal.pairing_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:20:33.31366+00:00
 -- url     : https://prove2.me/theorems/597c7da9-91df-5f3b-82d1-0f0f7a1f95c6

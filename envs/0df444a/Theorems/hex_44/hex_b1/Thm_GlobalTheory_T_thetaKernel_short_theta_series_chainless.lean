@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b1.Thm_GlobalTheory_T_thetaKernel_short_theta_series_chainless
 -- name    : GlobalTheory.T.thetaKernel_short_theta_series_chainless
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:34:28.309486+00:00
 -- url     : https://prove2.me/theorems/44b10ea1-455a-541c-870d-7a83a48f4da9

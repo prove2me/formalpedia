@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_65.Thm_GlobalTheory_ShFam_PerLim_span_proj
 -- name    : GlobalTheory.ShFam.PerLim.span_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:17:15.071006+00:00
 -- url     : https://prove2.me/theorems/1b655052-40b0-5fc4-aead-cec43e2d0dee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_56.Thm_GlobalTheory_WeilTransNbhd_finIdem_smul_adeleJoin
 -- name    : GlobalTheory.WeilTransNbhd.finIdem_smul_adeleJoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:38:19.213939+00:00
 -- url     : https://prove2.me/theorems/89568e0c-8f10-56ea-ba1b-2e4feb322d7c

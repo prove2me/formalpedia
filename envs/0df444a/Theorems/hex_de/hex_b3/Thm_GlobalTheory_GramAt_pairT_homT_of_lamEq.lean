@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b3.Thm_GlobalTheory_GramAt_pairT_homT_of_lamEq
 -- name    : GlobalTheory.GramAt.pairT_homT_of_lamEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:15:16.12156+00:00
 -- url     : https://prove2.me/theorems/deb36085-5406-5a04-b167-8574e43daced

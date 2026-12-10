@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_bf.Thm_Formalism_L2_Col_firstUnfolding_eq_doubleCosetDatum
 -- name    : Formalism.L2.Col.firstUnfolding_eq_doubleCosetDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:10:37.14859+00:00
 -- url     : https://prove2.me/theorems/43bf382f-3070-5d8b-8bae-d08406564283

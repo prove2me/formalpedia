@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_eb.Thm_Formalism_L2_SG_ThmSOwn_gapRowT
 -- name    : Formalism.L2.SG.ThmSOwn.gapRowT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:37:04.873409+00:00
 -- url     : https://prove2.me/theorems/f5eb002f-23e7-5b30-af93-a10b118a5532

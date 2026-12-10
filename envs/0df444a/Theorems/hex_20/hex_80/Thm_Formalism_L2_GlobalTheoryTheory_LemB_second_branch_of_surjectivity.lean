@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_80.Thm_Formalism_L2_GlobalTheoryTheory_LemB_second_branch_of_surjectivity
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.second_branch_of_surjectivity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:45:26.096902+00:00
 -- url     : https://prove2.me/theorems/208025be-6096-5373-a36a-398737a9d2b4

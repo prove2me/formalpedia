@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_6d.Thm_GlobalTheory_placeShiftSt_of_scholzeWeinstein
 -- name    : GlobalTheory.placeShiftSt_of_scholzeWeinstein
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:37:12.402336+00:00
 -- url     : https://prove2.me/theorems/506d3c3d-d945-5966-86c3-fd4742afb5f8

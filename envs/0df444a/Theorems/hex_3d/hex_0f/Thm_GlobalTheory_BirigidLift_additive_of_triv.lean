@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_0f.Thm_GlobalTheory_BirigidLift_additive_of_triv
 -- name    : GlobalTheory.BirigidLift.additive_of_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:53:56.50219+00:00
 -- url     : https://prove2.me/theorems/3d0f5999-9174-5872-bd0c-a49ad31a0057

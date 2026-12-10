@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e5.Thm_GlobalTheory_T_geometricallyIrreducible_components_weberValues
 -- name    : GlobalTheory.T.geometricallyIrreducible_components_weberValues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:45:22.440582+00:00
 -- url     : https://prove2.me/theorems/e4e5b7ad-05da-5a54-9cdd-79946e7b2bb7

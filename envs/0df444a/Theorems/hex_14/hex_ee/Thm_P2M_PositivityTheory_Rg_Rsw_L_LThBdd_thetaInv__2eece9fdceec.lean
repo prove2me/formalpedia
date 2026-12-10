@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ee.Thm_P2M_PositivityTheory_Rg_Rsw_L_LThBdd_thetaInv__2eece9fdceec
 -- name    : P2M_PositivityTheory_Rg_Rsw_L_LThBdd_thetaInv__2eece9fdceec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:12:32.886853+00:00
 -- url     : https://prove2.me/theorems/14eef859-2b92-5ae8-bf7d-015e26c62c29

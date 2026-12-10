@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_25.Thm_GlobalTheory_JacBridge_det_diagFirst
 -- name    : GlobalTheory.JacBridge.det_diagFirst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:40:53.75875+00:00
 -- url     : https://prove2.me/theorems/45252239-1d26-5f47-9a88-f3aa8ca6f021

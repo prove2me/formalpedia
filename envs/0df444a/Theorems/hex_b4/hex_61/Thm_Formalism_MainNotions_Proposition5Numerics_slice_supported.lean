@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_61.Thm_Formalism_MainNotions_Proposition5Numerics_slice_supported
 -- name    : Formalism.MainNotions.Proposition5Numerics.slice_supported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:52:14.0784+00:00
 -- url     : https://prove2.me/theorems/b4619967-7947-5fcb-be60-14f860ef588f

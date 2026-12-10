@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ba.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_deg_upd
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.deg_upd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:09:56.199814+00:00
 -- url     : https://prove2.me/theorems/afbad906-98a7-5cda-ad91-93ce4a48fcf0

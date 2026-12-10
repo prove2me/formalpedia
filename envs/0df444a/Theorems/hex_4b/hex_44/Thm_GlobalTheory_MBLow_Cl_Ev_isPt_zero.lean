@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_44.Thm_GlobalTheory_MBLow_Cl_Ev_isPt_zero
 -- name    : GlobalTheory.MBLow.Cl.Ev.isPt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:06:57.242186+00:00
 -- url     : https://prove2.me/theorems/4b44e66e-ad82-5694-84e3-5d480d715163

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_49.Thm_GlobalTheory_BdryUnitVal_pt_ext
 -- name    : GlobalTheory.BdryUnitVal.pt_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:14:14.589889+00:00
 -- url     : https://prove2.me/theorems/fb4985a9-b78e-56c3-9a90-97ab5af37b06

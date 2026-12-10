@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_08.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_S1
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.S1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:46:44.82605+00:00
 -- url     : https://prove2.me/theorems/c108b97a-4033-50cc-935d-82d45248deea

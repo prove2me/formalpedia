@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_93.Thm_GlobalTheory_EigenDescent_pullU_injective_of_flat_surjective
 -- name    : GlobalTheory.EigenDescent.pullU_injective_of_flat_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:40:22.997697+00:00
 -- url     : https://prove2.me/theorems/3e933a01-cb85-5dd2-a57f-d1405964405b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_eb.Thm_GlobalTheory_T_exists_abelianScheme_baseChange_and_square
 -- name    : GlobalTheory.T.exists_abelianScheme_baseChange_and_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:15:58.087416+00:00
 -- url     : https://prove2.me/theorems/a7eb540c-24eb-5d31-aecb-fd579d7e6fb1

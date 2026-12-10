@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_5e.Thm_Cycbp_bip_to_cl_compose
 -- name    : Cycbp.bip_to_cl_compose
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-10T07:29:34.872238+00:00
 -- url     : https://prove2.me/theorems/045e7105-6e44-5a66-9733-dd2144f45aba

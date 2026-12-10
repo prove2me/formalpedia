@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_65.Thm_GlobalTheory_MBLow_Cl_SymLiftCl_cv_dot
 -- name    : GlobalTheory.MBLow.Cl.SymLiftCl.cv_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:18:13.236107+00:00
 -- url     : https://prove2.me/theorems/9f650254-194e-5122-b992-4bd4c07e360b

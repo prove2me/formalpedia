@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_14.Thm_GlobalTheory_JetsOne_sum_last
 -- name    : GlobalTheory.JetsOne.sum_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:13:30.123093+00:00
 -- url     : https://prove2.me/theorems/2014e180-73cd-5bad-868d-992277afa1cd

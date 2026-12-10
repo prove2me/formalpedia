@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1f.Thm_GlobalTheory_T_freeLowerBlockVector_eq_translate_kernelDatum
 -- name    : GlobalTheory.T.freeLowerBlockVector_eq_translate_kernelDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:28:19.937828+00:00
 -- url     : https://prove2.me/theorems/231f83e7-00f5-58ac-bd5e-d79c707e05d1

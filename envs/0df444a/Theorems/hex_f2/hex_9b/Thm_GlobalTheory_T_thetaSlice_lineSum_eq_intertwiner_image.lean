@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_9b.Thm_GlobalTheory_T_thetaSlice_lineSum_eq_intertwiner_image
 -- name    : GlobalTheory.T.thetaSlice_lineSum_eq_intertwiner_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:38:37.140849+00:00
 -- url     : https://prove2.me/theorems/f29b3428-6dbe-592c-8d85-5b86e5b986f0

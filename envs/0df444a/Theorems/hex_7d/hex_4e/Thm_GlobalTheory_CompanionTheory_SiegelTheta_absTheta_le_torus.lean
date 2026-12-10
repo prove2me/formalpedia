@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4e.Thm_GlobalTheory_CompanionTheory_SiegelTheta_absTheta_le_torus
 -- name    : GlobalTheory.CompanionTheory.SiegelTheta.absTheta_le_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:15:07.484476+00:00
 -- url     : https://prove2.me/theorems/7d4eb087-8f66-5d18-9908-e3e152e5fd42

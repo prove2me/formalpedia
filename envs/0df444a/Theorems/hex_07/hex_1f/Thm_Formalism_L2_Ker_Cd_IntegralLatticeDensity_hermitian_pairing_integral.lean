@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_1f.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_hermitian_pairing_integral
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.hermitian_pairing_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:04:55.136359+00:00
 -- url     : https://prove2.me/theorems/071ff318-8fc4-57bf-8e04-62115883a745

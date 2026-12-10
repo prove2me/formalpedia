@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_46.Thm_GlobalTheory_TorRef_freeTrait
 -- name    : GlobalTheory.TorRef.freeTrait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:37:33.883305+00:00
 -- url     : https://prove2.me/theorems/8446620a-1f26-51ee-841f-a01cfada7389

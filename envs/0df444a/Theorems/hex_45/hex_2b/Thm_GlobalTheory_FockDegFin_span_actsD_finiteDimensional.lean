@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_2b.Thm_GlobalTheory_FockDegFin_span_actsD_finiteDimensional
 -- name    : GlobalTheory.FockDegFin.span_actsD_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:40:33.083906+00:00
 -- url     : https://prove2.me/theorems/452bbe11-9239-5d58-8b80-2cb3587170e0

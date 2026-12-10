@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_53.Thm_GlobalTheory_CompanionTheory_EGlue_LeafB_leaves_of_entries
 -- name    : GlobalTheory.CompanionTheory.EGlue.LeafB.leaves_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:10:36.585685+00:00
 -- url     : https://prove2.me/theorems/ab5317e3-6ec6-5aaf-aa89-0f2d3b4ab782

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_18.Thm_GlobalTheory_BigOn_ompins_onto
 -- name    : GlobalTheory.BigOn.ompins_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:41:35.255392+00:00
 -- url     : https://prove2.me/theorems/0318e2cc-a5ae-5328-8f17-e34814e3f557

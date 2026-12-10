@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_52.Thm_Formalism_L2_GlobalTheoryTheory_AllJoin_weight_of_join
 -- name    : Formalism.L2.GlobalTheoryTheory.AllJoin.weight_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:04:05.77984+00:00
 -- url     : https://prove2.me/theorems/2c528aed-4269-54bd-a787-24da46b2d42d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e6.Thm_GlobalTheory_BdryUnitVal_conj_ne
 -- name    : GlobalTheory.BdryUnitVal.conj_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:11:10.715099+00:00
 -- url     : https://prove2.me/theorems/7ee66a14-231d-5393-a9ae-1419627a1411

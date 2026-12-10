@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_14.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_basis_change
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.basis_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:07:22.841879+00:00
 -- url     : https://prove2.me/theorems/ab1436cd-c48e-5d18-a1b3-fe7831cdd5fe

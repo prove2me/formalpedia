@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a1.Thm_GlobalTheory_T_lattice_twisted_sum_periodic
 -- name    : GlobalTheory.T.lattice_twisted_sum_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:49:51.220485+00:00
 -- url     : https://prove2.me/theorems/eea1b3d3-0748-5fec-89bf-5e9dc480c7ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_70.Thm_PositivityTheory_Rg_Sw_Glob_WEq_coord_hT
 -- name    : PositivityTheory.Rg.Sw.Glob.WEq.coord_hT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:42:54.349813+00:00
 -- url     : https://prove2.me/theorems/18701921-3b92-5977-9261-d5863cc9f0a6

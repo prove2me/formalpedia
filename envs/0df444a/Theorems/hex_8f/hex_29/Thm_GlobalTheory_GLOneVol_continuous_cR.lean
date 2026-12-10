@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_29.Thm_GlobalTheory_GLOneVol_continuous_cR
 -- name    : GlobalTheory.GLOneVol.continuous_cR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:39:02.616713+00:00
 -- url     : https://prove2.me/theorems/8f29adee-3b1a-5dee-874b-d3c42877d7fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_07.Thm_Formalism_MainNotions_PairMembershipBlocks_thLe_up
 -- name    : Formalism.MainNotions.PairMembershipBlocks.thLe_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:09:55.376107+00:00
 -- url     : https://prove2.me/theorems/b50774e7-213b-53b3-ab62-7f2afab377b2

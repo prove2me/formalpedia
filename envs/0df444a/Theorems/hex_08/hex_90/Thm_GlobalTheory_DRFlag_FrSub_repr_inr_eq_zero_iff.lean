@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_90.Thm_GlobalTheory_DRFlag_FrSub_repr_inr_eq_zero_iff
 -- name    : GlobalTheory.DRFlag.FrSub.repr_inr_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:36:06.476351+00:00
 -- url     : https://prove2.me/theorems/08903b33-1c24-5c22-997d-30ea7cbc62a6

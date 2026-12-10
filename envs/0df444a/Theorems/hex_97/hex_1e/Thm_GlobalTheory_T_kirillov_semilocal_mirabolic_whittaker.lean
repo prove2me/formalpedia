@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_1e.Thm_GlobalTheory_T_kirillov_semilocal_mirabolic_whittaker
 -- name    : GlobalTheory.T.kirillov_semilocal_mirabolic_whittaker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:41:59.792969+00:00
 -- url     : https://prove2.me/theorems/971e7a75-a09c-510d-bfbe-2fe1c8c31917

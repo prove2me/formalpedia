@@ -54005,23 +54005,23 @@
 {"parent": "GlobalTheory.BumpPts.exists_finset_closure_eq_top", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CxForm.RealPull.cjCoef_bas", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsTypeIsRealConst_d34033258439b38c", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CxForm.RealPull.cjCoef_bas", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullbackPreservesRealForm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelInductionFromPairs", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaPairAnalyticHypothesesOfDiscreteSeries", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_GridMinimalGapEqChiGridGapGammaOne", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FirstOccurrenceRuleThetaChainStepBothDirections", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsThetaFunOOfThetaAt", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsRealDiscreteSeriesDataThetaProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsFockVacAtOfIsThetaAt", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsNegatedSpaceDiscreteSeriesModelTransport", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ParRowZero", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVectorFrameChangeSameCartan", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LowerTowerLiftsVanishOfVanishOnFock", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PairThetaLiftFactorsThroughIntertwiner", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LowerTowerLiftsVanishOnFock", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaLiftsCuspidalOfLowerTowerLiftsVanish", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContragredientThetaParamsAddBlockArrow", "via": ["statement"]}
-{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HasInfExpOfOrder", "via": ["statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelInductionFromPairs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaPairAnalyticHypothesesOfDiscreteSeries", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_GridMinimalGapEqChiGridGapGammaOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FirstOccurrenceRuleThetaChainStepBothDirections", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsThetaFunOOfThetaAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsRealDiscreteSeriesDataThetaProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsFockVacAtOfIsThetaAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsNegatedSpaceDiscreteSeriesModelTransport", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ParRowZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVectorFrameChangeSameCartan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LowerTowerLiftsVanishOfVanishOnFock", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PairThetaLiftFactorsThroughIntertwiner", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LowerTowerLiftsVanishOnFock", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaLiftsCuspidalOfLowerTowerLiftsVanish", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContragredientThetaParamsAddBlockArrow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowArrow.rowStep", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HasInfExpOfOrder", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockTransl.integrable_exp_lin_sub_gq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegrableGaussianExpLinearNormTermComplexMatrix", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockTransl.integrable_exp_lin_sub_gq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConjMono", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.Model.single_mem_idAt", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_GLintEqKOAndPrincEqKOne", "via": ["solution", "statement"]}

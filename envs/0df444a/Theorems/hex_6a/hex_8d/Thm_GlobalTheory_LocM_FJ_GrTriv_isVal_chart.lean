@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8d.Thm_GlobalTheory_LocM_FJ_GrTriv_isVal_chart
 -- name    : GlobalTheory.LocM.FJ.GrTriv.isVal_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:39:48.459404+00:00
 -- url     : https://prove2.me/theorems/6a8d5b71-742f-5bbd-99a1-40a69647a990

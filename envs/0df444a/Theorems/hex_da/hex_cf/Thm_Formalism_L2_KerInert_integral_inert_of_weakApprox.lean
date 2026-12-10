@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_cf.Thm_Formalism_L2_KerInert_integral_inert_of_weakApprox
 -- name    : Formalism.L2.KerInert.integral_inert_of_weakApprox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:17:54.570818+00:00
 -- url     : https://prove2.me/theorems/dacf9a29-5b92-5e91-bdb1-97590e6843d1

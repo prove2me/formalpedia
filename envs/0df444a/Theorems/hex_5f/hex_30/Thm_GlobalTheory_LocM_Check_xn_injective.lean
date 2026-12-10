@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_30.Thm_GlobalTheory_LocM_Check_xn_injective
 -- name    : GlobalTheory.LocM.Check.xn_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:40:19.075474+00:00
 -- url     : https://prove2.me/theorems/5f305678-11c7-521e-9067-7d92f6eef741

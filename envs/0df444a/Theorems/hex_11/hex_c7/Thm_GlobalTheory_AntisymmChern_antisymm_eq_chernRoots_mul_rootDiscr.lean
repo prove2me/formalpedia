@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c7.Thm_GlobalTheory_AntisymmChern_antisymm_eq_chernRoots_mul_rootDiscr
 -- name    : GlobalTheory.AntisymmChern.antisymm_eq_chernRoots_mul_rootDiscr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:43:58.819092+00:00
 -- url     : https://prove2.me/theorems/11c7e29d-02d9-577d-b993-69b80c1dd8bd

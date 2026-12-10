@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_da.Thm_Formalism_L2_KerInert_jets_inert_of_weakApprox
 -- name    : Formalism.L2.KerInert.jets_inert_of_weakApprox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:49:07.100716+00:00
 -- url     : https://prove2.me/theorems/3dda4cac-a178-5125-9e4c-e99423c69494

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e0.Thm_GlobalTheory_TopIntegral_real_average
 -- name    : GlobalTheory.TopIntegral.real_average
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:45:28.147855+00:00
 -- url     : https://prove2.me/theorems/a1e01d29-f972-571c-a0d4-006617d808a0

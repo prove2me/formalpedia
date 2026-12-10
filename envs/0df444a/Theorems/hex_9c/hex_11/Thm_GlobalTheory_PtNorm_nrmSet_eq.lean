@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_11.Thm_GlobalTheory_PtNorm_nrmSet_eq
 -- name    : GlobalTheory.PtNorm.nrmSet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:07:54.368153+00:00
 -- url     : https://prove2.me/theorems/9c11dd49-3e29-5611-ae49-8f2de1a4ecaa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a0.Thm_GlobalTheory_JacBridge_mul_conj_cancel
 -- name    : GlobalTheory.JacBridge.mul_conj_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:41:22.559325+00:00
 -- url     : https://prove2.me/theorems/e0a02d3a-5a23-5d9d-9ab2-5a4ed9d730d9

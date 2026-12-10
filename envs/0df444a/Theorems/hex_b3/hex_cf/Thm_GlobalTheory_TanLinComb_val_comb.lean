@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_cf.Thm_GlobalTheory_TanLinComb_val_comb
 -- name    : GlobalTheory.TanLinComb.val_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:06:06.276485+00:00
 -- url     : https://prove2.me/theorems/b3cf51b2-89ed-5332-a264-01af5624920e

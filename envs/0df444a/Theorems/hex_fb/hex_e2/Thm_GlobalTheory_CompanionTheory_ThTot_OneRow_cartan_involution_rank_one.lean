@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_e2.Thm_GlobalTheory_CompanionTheory_ThTot_OneRow_cartan_involution_rank_one
 -- name    : GlobalTheory.CompanionTheory.ThTot.OneRow.cartan_involution_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:12:19.783385+00:00
 -- url     : https://prove2.me/theorems/fbe20027-e9ee-50c0-9b0f-11aa98dee50c

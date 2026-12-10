@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_30.Thm_GlobalTheory_SiegelSchwartz_Model_rhs_eq
 -- name    : GlobalTheory.SiegelSchwartz.Model.rhs_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:37:37.690743+00:00
 -- url     : https://prove2.me/theorems/08304551-7e17-5557-8dee-14d15db569c8

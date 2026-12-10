@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_8e.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_LinkThIndep_of_arith
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.LinkThIndep_of_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:10:44.232875+00:00
 -- url     : https://prove2.me/theorems/758ea79e-4bb4-5a4a-835c-e7e479267b6a

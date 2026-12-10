@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_8e.Thm_GlobalTheory_T_exists_homeomorph_columnFixator_coreUnitaryGroup
 -- name    : GlobalTheory.T.exists_homeomorph_columnFixator_coreUnitaryGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:33:33.196326+00:00
 -- url     : https://prove2.me/theorems/208e4a5f-60bf-51e2-bdf0-df6f778a4d78

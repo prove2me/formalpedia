@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ba.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_mem_intSpanAt_iff_map
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.mem_intSpanAt_iff_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:10:55.064744+00:00
 -- url     : https://prove2.me/theorems/20ba1f58-ca08-58a7-b976-8fede1f7cd97

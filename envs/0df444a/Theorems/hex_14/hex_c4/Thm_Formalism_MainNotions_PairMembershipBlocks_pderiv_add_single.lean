@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c4.Thm_Formalism_MainNotions_PairMembershipBlocks_pderiv_add_single
 -- name    : Formalism.MainNotions.PairMembershipBlocks.pderiv_add_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:37:03.322827+00:00
 -- url     : https://prove2.me/theorems/14c4a443-0074-5626-bd06-6a113ea7f401

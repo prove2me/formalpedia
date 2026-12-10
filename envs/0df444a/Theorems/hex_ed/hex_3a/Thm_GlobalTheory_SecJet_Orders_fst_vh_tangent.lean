@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_3a.Thm_GlobalTheory_SecJet_Orders_fst_vh_tangent
 -- name    : GlobalTheory.SecJet.Orders.fst_vh_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:56:54.323919+00:00
 -- url     : https://prove2.me/theorems/ed3a34a2-1157-528d-8aac-e19786ffa64c

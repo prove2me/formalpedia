@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for Kyprianou.Ch02.smallJumpLimitStochasticUniformCoreV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-23T20:40:12.949416+00:00
 -- url     : https://prove2.me/submissions/d7932253-42bb-46d6-a658-767a354b9a53
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_10.hex_8b.Thm_Kyprianou_Ch02_completedPoissonFiltrationExistsGeneralV1
 import Theorems.hex_84.hex_ff.Thm_Kyprianou_Ch02_compensatedSmallJumpUniformLimitExistsV1

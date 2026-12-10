@@ -95280,28 +95280,28 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HasSumNormSphericalZetaKernelUnramifiedUnitaryStatement", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_PairwiseDisjointCell", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k1342", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k0910", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ThetaKernelOrthonormalFrameInDomainPeriodLinearStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemSpanThetaSeriesOfBoundedHolomorphic", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_WeilPairLevelTrivialMapsLevelVectorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FockPolynomialVectorLawsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelTestFunctionFiniteSumEquivariantStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelThetaSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EqOfRationalLevelInvariantAgreeChosenStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsTrivialAtLevelUnitaryTransportSelfDualStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelDatumVectorEqThetaOfTestFunctionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FockPolynomialVectorTestThetaZeroEqThetaSeriesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsAdelicMatrix", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaSeriesEvalLevelTrivialMulRealStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AdelicZakThetaExistsUniqueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ReadOffFormsAutomorphicInverseMultiplierStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_SelfDualLatticesAtLevelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsVacuaAndMultipliers", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelGroupCongruentOfTwoLatticeMovesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CompAtOfFin", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaSeriesFockVectorInvarianceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FormsOfBoundedAdelicFunctionNormBoundedStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RevPosRevPos", "via": ["statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ThetaKernelOrthonormalFrameInDomainPeriodLinearStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemSpanThetaSeriesOfBoundedHolomorphic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_WeilPairLevelTrivialMapsLevelVectorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FockPolynomialVectorLawsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelTestFunctionFiniteSumEquivariantStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelThetaSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EqOfRationalLevelInvariantAgreeChosenStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsTrivialAtLevelUnitaryTransportSelfDualStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelDatumVectorEqThetaOfTestFunctionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FockPolynomialVectorTestThetaZeroEqThetaSeriesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsAdelicMatrix", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaSeriesEvalLevelTrivialMulRealStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AdelicZakThetaExistsUniqueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ReadOffFormsAutomorphicInverseMultiplierStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_SelfDualLatticesAtLevelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsVacuaAndMultipliers", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelGroupCongruentOfTwoLatticeMovesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CompAtOfFin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaSeriesFockVectorInvarianceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FormsOfBoundedAdelicFunctionNormBoundedStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RevPosRevPos", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k2539", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDict.InterpolationCoefficientsInL2.mul_mem_UG", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtremalVectorMatrixCoeffHolomorphicType", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDict.InterpolationCoefficientsInL2.mul_mem_UG", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralHolomorphicTypeFamilyHolomorphicType", "via": ["solution", "statement"]}

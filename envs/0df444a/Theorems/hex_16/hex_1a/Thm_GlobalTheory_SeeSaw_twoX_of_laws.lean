@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_1a.Thm_GlobalTheory_SeeSaw_twoX_of_laws
 -- name    : GlobalTheory.SeeSaw.twoX_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:45:20.807253+00:00
 -- url     : https://prove2.me/theorems/161a215f-6ba9-5c14-a20c-297f6a3d5d0c

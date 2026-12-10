@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_aa.Thm_GlobalTheory_Core_Deg_smallOn_univ_unconditional
 -- name    : GlobalTheory.Core.Deg.smallOn_univ_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:40:08.274209+00:00
 -- url     : https://prove2.me/theorems/4aaae5fc-8a0e-5c04-a7eb-f8cab1d5e2c9

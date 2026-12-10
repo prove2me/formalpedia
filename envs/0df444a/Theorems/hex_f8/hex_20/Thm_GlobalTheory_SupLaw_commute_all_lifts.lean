@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_20.Thm_GlobalTheory_SupLaw_commute_all_lifts
 -- name    : GlobalTheory.SupLaw.commute_all_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:45:43.348083+00:00
 -- url     : https://prove2.me/theorems/f820ef6b-4757-5fcc-871a-f6de8aca9c8e

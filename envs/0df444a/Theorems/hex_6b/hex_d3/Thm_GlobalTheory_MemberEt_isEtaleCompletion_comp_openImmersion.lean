@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d3.Thm_GlobalTheory_MemberEt_isEtaleCompletion_comp_openImmersion
 -- name    : GlobalTheory.MemberEt.isEtaleCompletion_comp_openImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:52:53.730625+00:00
 -- url     : https://prove2.me/theorems/6bd352e3-b7b6-5131-a9c6-0e85d81bb68f

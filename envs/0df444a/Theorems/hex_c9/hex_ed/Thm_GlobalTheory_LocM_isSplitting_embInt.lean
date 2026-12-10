@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ed.Thm_GlobalTheory_LocM_isSplitting_embInt
 -- name    : GlobalTheory.LocM.isSplitting_embInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:07:12.268981+00:00
 -- url     : https://prove2.me/theorems/c9ed1843-4a66-505a-b77b-631561ac1424

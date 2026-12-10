@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_66.Thm_GlobalTheory_NsmulPull_gen_shape
 -- name    : GlobalTheory.NsmulPull.gen_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:38:27.299338+00:00
 -- url     : https://prove2.me/theorems/70663481-e8a5-5029-987a-ea9de24d2ade

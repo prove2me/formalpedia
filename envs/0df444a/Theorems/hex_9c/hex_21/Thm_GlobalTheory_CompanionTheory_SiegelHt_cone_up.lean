@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_21.Thm_GlobalTheory_CompanionTheory_SiegelHt_cone_up
 -- name    : GlobalTheory.CompanionTheory.SiegelHt.cone_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:34:48.031849+00:00
 -- url     : https://prove2.me/theorems/9c2179db-ac74-55e7-bf43-72084a98b51e

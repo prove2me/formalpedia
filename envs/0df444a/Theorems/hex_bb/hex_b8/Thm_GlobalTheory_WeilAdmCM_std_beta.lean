@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b8.Thm_GlobalTheory_WeilAdmCM_std_beta
 -- name    : GlobalTheory.WeilAdmCM.std_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:37:40.360639+00:00
 -- url     : https://prove2.me/theorems/bbb81326-5da7-5455-8083-872c0e5d10f9

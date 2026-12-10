@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_9c.Thm_GlobalTheory_SeeSawStep_perF_comb
 -- name    : GlobalTheory.SeeSawStep.perF_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:22:06.132459+00:00
 -- url     : https://prove2.me/theorems/799cc041-63c2-512d-b2a9-27f6a13ac5cc

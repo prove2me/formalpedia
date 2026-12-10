@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7c.Thm_GlobalTheory_BigOn_OntoX_at_sel
 -- name    : GlobalTheory.BigOn.OntoX.at_sel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:41:34.16175+00:00
 -- url     : https://prove2.me/theorems/db7ccc0c-c84b-5877-9951-56e575d8e939

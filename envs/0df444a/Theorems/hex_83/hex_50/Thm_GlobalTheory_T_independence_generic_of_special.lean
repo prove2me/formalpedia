@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_50.Thm_GlobalTheory_T_independence_generic_of_special
 -- name    : GlobalTheory.T.independence_generic_of_special
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:32:56.159027+00:00
 -- url     : https://prove2.me/theorems/83505fbc-04e2-5777-8486-2f86dc0a691e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c9.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Conj_isRiem_of_chart
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Conj.isRiem_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:58:45.101563+00:00
 -- url     : https://prove2.me/theorems/e8c9fe97-2242-5b61-a3ac-2540891c56ef

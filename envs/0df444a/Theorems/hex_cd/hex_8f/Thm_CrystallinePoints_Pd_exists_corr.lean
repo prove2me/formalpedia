@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8f.Thm_CrystallinePoints_Pd_exists_corr
 -- name    : CrystallinePoints.Pd.exists_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:19:05.692094+00:00
 -- url     : https://prove2.me/theorems/cd8f7b65-d28d-569a-8cac-c4730781c133

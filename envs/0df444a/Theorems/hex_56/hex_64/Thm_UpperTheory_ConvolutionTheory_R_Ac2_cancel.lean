@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_64.Thm_UpperTheory_ConvolutionTheory_R_Ac2_cancel
 -- name    : UpperTheory.ConvolutionTheory.R.Ac2.cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:38:40.164469+00:00
 -- url     : https://prove2.me/theorems/566435d6-5f0d-573e-b803-0c2ff8825f36

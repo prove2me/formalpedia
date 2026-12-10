@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_52.Thm_GlobalTheory_T_config_b_triple_evaluation_compatible
 -- name    : GlobalTheory.T.config_b_triple_evaluation_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:54:50.248163+00:00
 -- url     : https://prove2.me/theorems/2d52a28e-fc6f-5b78-a694-4678cae9db03

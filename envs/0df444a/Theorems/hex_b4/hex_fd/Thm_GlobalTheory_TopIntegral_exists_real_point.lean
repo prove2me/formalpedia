@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fd.Thm_GlobalTheory_TopIntegral_exists_real_point
 -- name    : GlobalTheory.TopIntegral.exists_real_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:36:17.573222+00:00
 -- url     : https://prove2.me/theorems/b4fdc68a-dde0-5cd3-b8e3-3229b76fa5b6

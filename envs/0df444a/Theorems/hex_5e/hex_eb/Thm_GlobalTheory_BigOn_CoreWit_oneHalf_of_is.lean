@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_eb.Thm_GlobalTheory_BigOn_CoreWit_oneHalf_of_is
 -- name    : GlobalTheory.BigOn.CoreWit.oneHalf_of_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:56:20.514322+00:00
 -- url     : https://prove2.me/theorems/5eeb994e-7d14-5f74-b3ab-296ffb5ff0d6

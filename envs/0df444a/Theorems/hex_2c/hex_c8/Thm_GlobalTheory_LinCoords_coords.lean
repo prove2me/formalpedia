@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c8.Thm_GlobalTheory_LinCoords_coords
 -- name    : GlobalTheory.LinCoords.coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:50:51.342063+00:00
 -- url     : https://prove2.me/theorems/2cc87254-2095-5c28-b8fe-e89429095a2a

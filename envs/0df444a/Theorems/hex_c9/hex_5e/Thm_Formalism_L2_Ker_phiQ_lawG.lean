@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_5e.Thm_Formalism_L2_Ker_phiQ_lawG
 -- name    : Formalism.L2.Ker.phiQ_lawG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:45:58.40735+00:00
 -- url     : https://prove2.me/theorems/c95e9faa-d1a0-568e-90c4-16e3f07ee291

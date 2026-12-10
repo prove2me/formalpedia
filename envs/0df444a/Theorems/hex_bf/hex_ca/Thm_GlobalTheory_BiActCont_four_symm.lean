@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ca.Thm_GlobalTheory_BiActCont_four_symm
 -- name    : GlobalTheory.BiActCont.four_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:36:47.177086+00:00
 -- url     : https://prove2.me/theorems/bfca4e20-3496-5ffe-95cd-c3f9f00f590e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_43.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_theta_eq
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.theta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:09:18.558458+00:00
 -- url     : https://prove2.me/theorems/cd43a6d9-7959-5dd2-9680-f92ab346a2fd

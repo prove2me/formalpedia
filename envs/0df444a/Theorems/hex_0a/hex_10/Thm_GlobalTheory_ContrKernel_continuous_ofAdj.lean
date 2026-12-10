@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_10.Thm_GlobalTheory_ContrKernel_continuous_ofAdj
 -- name    : GlobalTheory.ContrKernel.continuous_ofAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:39:27.892513+00:00
 -- url     : https://prove2.me/theorems/0a1026a3-2911-5f21-a226-893ffdc4dfe9

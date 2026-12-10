@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c0.Thm_GlobalTheory_CompanionTheory_SigL_map_right_gl
 -- name    : GlobalTheory.CompanionTheory.SigL.map_right_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:14:29.026811+00:00
 -- url     : https://prove2.me/theorems/99c0407d-f620-51ef-a356-def88bfe7f43

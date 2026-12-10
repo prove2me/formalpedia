@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_1b.Thm_GlobalTheory_DblSiegelScal_psi_symp
 -- name    : GlobalTheory.DblSiegelScal.psi_symp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:12:20.815717+00:00
 -- url     : https://prove2.me/theorems/651b6a9b-ba62-5eab-9cc9-d35b2efdae7e

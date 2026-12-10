@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_64.Thm_Formalism_L2_SG_Pf_CarrierXAll_parNums_ITc
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.parNums_ITc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:40:11.132249+00:00
 -- url     : https://prove2.me/theorems/cd648716-6911-5c33-a1af-a5e754a62561

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_11.Thm_GlobalTheory_CompanionTheory_PcFc_pcFc
 -- name    : GlobalTheory.CompanionTheory.PcFc.pcFc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:45:11.573696+00:00
 -- url     : https://prove2.me/theorems/9811f7df-e815-5e9d-990e-7694a875a127

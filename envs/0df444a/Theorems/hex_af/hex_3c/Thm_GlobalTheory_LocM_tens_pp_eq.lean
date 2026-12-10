@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_3c.Thm_GlobalTheory_LocM_tens_pp_eq
 -- name    : GlobalTheory.LocM.tens.pp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:42:47.639487+00:00
 -- url     : https://prove2.me/theorems/af3c0421-f78b-5cce-b004-0763fb278932

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1a.Thm_GlobalTheory_T_exists_unipotent_maps_for_theta_triple
 -- name    : GlobalTheory.T.exists_unipotent_maps_for_theta_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:15:16.857902+00:00
 -- url     : https://prove2.me/theorems/271af42e-1c8d-526d-8f35-372e0865b5d9

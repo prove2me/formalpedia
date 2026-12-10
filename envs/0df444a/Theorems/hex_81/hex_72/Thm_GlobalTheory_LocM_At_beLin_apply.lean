@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_72.Thm_GlobalTheory_LocM_At_beLin_apply
 -- name    : GlobalTheory.LocM.At.beLin_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:44:53.563302+00:00
 -- url     : https://prove2.me/theorems/8172a7f5-1d41-5ccb-92fb-bf0479603326

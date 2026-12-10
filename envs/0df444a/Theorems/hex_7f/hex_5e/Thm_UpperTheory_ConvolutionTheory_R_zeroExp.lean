@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5e.Thm_UpperTheory_ConvolutionTheory_R_zeroExp
 -- name    : UpperTheory.ConvolutionTheory.R.zeroExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:44:11.497558+00:00
 -- url     : https://prove2.me/theorems/7f5ec73c-17de-5dfe-a592-e887577ab31b

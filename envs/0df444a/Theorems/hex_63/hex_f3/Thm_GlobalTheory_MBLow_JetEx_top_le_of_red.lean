@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f3.Thm_GlobalTheory_MBLow_JetEx_top_le_of_red
 -- name    : GlobalTheory.MBLow.JetEx.top_le_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:02:28.372963+00:00
 -- url     : https://prove2.me/theorems/63f33667-da12-5d69-891c-2ed723f3cc4b

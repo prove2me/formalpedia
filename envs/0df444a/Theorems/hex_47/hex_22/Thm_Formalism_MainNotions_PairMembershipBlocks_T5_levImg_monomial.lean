@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_22.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_levImg_monomial
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.levImg_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:32:18.24262+00:00
 -- url     : https://prove2.me/theorems/47223ab8-c259-5a77-96e9-849af8d07a3a

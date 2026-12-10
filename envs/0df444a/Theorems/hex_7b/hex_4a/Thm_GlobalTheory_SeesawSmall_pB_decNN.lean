@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_4a.Thm_GlobalTheory_SeesawSmall_pB_decNN
 -- name    : GlobalTheory.SeesawSmall.pB_decNN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:16:49.110487+00:00
 -- url     : https://prove2.me/theorems/7b4a24b3-8fee-5d41-950b-8600ea4326de

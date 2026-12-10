@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_61.Thm_P2M_Formalism_MainNotions_Wire_VolumeRatio__b6f5a3f63b54
 -- name    : P2M_Formalism_MainNotions_Wire_VolumeRatio__b6f5a3f63b54
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:37:04.348004+00:00
 -- url     : https://prove2.me/theorems/9d61d477-4f8f-5848-8ed6-2ddd2136028c

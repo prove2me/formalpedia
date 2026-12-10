@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d9.Thm_Formalism_L2_KerInert_integral_inert_of_weakApprox_theta
 -- name    : Formalism.L2.KerInert.integral_inert_of_weakApprox_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:13:26.770518+00:00
 -- url     : https://prove2.me/theorems/32d983ea-04a7-5c26-a00c-783e805c9382

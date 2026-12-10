@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6d.Thm_Formalism_L2_KerInert_jets_inert_of_weakApprox_theta
 -- name    : Formalism.L2.KerInert.jets_inert_of_weakApprox_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:11:44.550349+00:00
 -- url     : https://prove2.me/theorems/a86dde9c-0cb0-5532-98c6-53784b6c0d31

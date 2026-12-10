@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a0.Thm_GlobalTheory_AdTh_MovedDatum_moved_datum_ofFive
 -- name    : GlobalTheory.AdTh.MovedDatum.moved_datum_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:56:26.384439+00:00
 -- url     : https://prove2.me/theorems/8da02c18-aa30-5a12-b5d2-6635209f9f09

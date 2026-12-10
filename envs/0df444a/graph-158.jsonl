@@ -98177,24 +98177,24 @@
 {"parent": "Formalism.L2.SG.Pf.NcVal.OmVSt.OmVZ.omVLocU_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_OmegaUnramifiedHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "Development_AbelianVarietyTheory_Counterexamples_ModuliSurvey_HeckeKerZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ObjMapIdCompCancel", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
-{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
+{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjIsAbelianSchemeDimRigidifiedSym", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
+{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ClsLinCombSingle", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsSplitPrimeOutsideLevel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsIsHeckeIsog", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabCancel", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
+{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsReducedIsNormalSchemeIsLocallyNoetherianOfSmoo", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
-{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
+{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_KerScheme", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
+{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_ExistsAdmissibleKernelScheme", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkFam.IndexZero.exists_kerScheme", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModuliNonemptyPositiveDim", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsScaleNormalisedLocalReading", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_NGData", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsScaleNormalisedLocalReading", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_PlacesOf", "via": ["statement"]}

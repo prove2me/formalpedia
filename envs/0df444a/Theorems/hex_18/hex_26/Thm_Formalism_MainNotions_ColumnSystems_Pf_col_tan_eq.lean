@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_26.Thm_Formalism_MainNotions_ColumnSystems_Pf_col_tan_eq
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.col_tan_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:51:50.410354+00:00
 -- url     : https://prove2.me/theorems/182659a3-afa4-50ac-b8c3-72abe52810d1

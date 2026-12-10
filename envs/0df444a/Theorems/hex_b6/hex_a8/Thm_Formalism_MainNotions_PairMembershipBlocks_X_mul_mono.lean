@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a8.Thm_Formalism_MainNotions_PairMembershipBlocks_X_mul_mono
 -- name    : Formalism.MainNotions.PairMembershipBlocks.X_mul_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:33:23.61519+00:00
 -- url     : https://prove2.me/theorems/b6a8be4d-a9b9-5aef-a6d1-f4d2add09989

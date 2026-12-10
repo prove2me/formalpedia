@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_39.Thm_GlobalTheory_BiTransfer_isBiTheta_act_left
 -- name    : GlobalTheory.BiTransfer.isBiTheta_act_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T06:58:15.290385+00:00
 -- url     : https://prove2.me/theorems/f339c381-06c1-5fdc-9950-459f2ea653ba

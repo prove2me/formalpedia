@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_94.Thm_PositivityTheory_Rg_Rs_PrSt_exists_adj
 -- name    : PositivityTheory.Rg.Rs.PrSt.exists_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:11:28.719902+00:00
 -- url     : https://prove2.me/theorems/a694f344-5468-5196-9caa-792db89c9d33

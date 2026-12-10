@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_2c.Thm_GlobalTheory_GoodMetric_conn_curvPoly_ev
 -- name    : GlobalTheory.GoodMetric.conn_curvPoly_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:37:17.168388+00:00
 -- url     : https://prove2.me/theorems/c32cc5ad-85ca-5e7f-800a-8dbe731bb7a0

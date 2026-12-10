@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_9d.Thm_Formalism_MainNotions_ColumnSystems_Pf_tg_head_wh
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.tg_head_wh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:31:44.561603+00:00
 -- url     : https://prove2.me/theorems/c89d1ecf-b756-5914-9e01-181dbd7ccc8e

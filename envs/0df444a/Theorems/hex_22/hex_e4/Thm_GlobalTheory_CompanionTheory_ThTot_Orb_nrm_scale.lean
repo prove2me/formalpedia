@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e4.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_nrm_scale
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.nrm_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:33:44.220754+00:00
 -- url     : https://prove2.me/theorems/22e46780-42fd-5003-8be8-bc9d3e0eca6e

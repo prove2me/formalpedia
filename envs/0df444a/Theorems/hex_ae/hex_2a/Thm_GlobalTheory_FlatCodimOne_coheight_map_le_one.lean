@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_2a.Thm_GlobalTheory_FlatCodimOne_coheight_map_le_one
 -- name    : GlobalTheory.FlatCodimOne.coheight_map_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:45:32.011036+00:00
 -- url     : https://prove2.me/theorems/ae2a9fb9-2b08-5c56-ba05-48383326a2d1

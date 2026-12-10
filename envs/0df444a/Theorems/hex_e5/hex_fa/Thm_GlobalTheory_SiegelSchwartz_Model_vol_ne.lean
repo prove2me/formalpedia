@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_fa.Thm_GlobalTheory_SiegelSchwartz_Model_vol_ne
 -- name    : GlobalTheory.SiegelSchwartz.Model.vol_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:42:54.084535+00:00
 -- url     : https://prove2.me/theorems/e5fa7b6e-d770-5223-af60-beb92e65e523

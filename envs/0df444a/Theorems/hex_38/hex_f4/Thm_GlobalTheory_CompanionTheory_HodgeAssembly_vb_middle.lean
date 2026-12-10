@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_f4.Thm_GlobalTheory_CompanionTheory_HodgeAssembly_vb_middle
 -- name    : GlobalTheory.CompanionTheory.HodgeAssembly.vb_middle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:48:55.147057+00:00
 -- url     : https://prove2.me/theorems/38f4739a-8c65-5904-b09a-d7e7609a81cc

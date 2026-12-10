@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fe.Thm_GlobalTheory_BirigidLift_dual_ext
 -- name    : GlobalTheory.BirigidLift.dual_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:53:43.605247+00:00
 -- url     : https://prove2.me/theorems/6dfea799-53a9-5772-bd14-09d560a0ac42

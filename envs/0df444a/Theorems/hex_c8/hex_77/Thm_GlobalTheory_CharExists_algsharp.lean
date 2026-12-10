@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_77.Thm_GlobalTheory_CharExists_algsharp
 -- name    : GlobalTheory.CharExists.algsharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:16:25.231455+00:00
 -- url     : https://prove2.me/theorems/c877a8d0-a7a1-5359-8f4e-ff8b3e3aa93e

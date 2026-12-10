@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f8.Thm_GlobalTheory_LiftCuspObj_liftCusp
 -- name    : GlobalTheory.LiftCuspObj.liftCusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:27:26.042531+00:00
 -- url     : https://prove2.me/theorems/c0f8bd87-5103-586b-85bb-0c3113a5bf8d

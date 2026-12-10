@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_35.Thm_GlobalTheory_DRFlag_Atlas_FlagAt_point_eq
 -- name    : GlobalTheory.DRFlag.Atlas.FlagAt.point_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:08:07.492258+00:00
 -- url     : https://prove2.me/theorems/12357403-8a04-537a-b01a-06b9bea08b32

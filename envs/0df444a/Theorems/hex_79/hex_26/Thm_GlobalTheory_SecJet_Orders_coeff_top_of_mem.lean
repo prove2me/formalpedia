@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_26.Thm_GlobalTheory_SecJet_Orders_coeff_top_of_mem
 -- name    : GlobalTheory.SecJet.Orders.coeff_top_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:52:45.965008+00:00
 -- url     : https://prove2.me/theorems/7926cc8a-f654-5675-a2d4-6348b4d8e12a

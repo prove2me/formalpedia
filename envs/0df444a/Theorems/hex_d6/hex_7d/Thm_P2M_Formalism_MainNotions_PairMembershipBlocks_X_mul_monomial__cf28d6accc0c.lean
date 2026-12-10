@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_7d.Thm_P2M_Formalism_MainNotions_PairMembershipBlocks_X_mul_monomial__cf28d6accc0c
 -- name    : P2M_Formalism_MainNotions_PairMembershipBlocks_X_mul_monomial__cf28d6accc0c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:13:17.809321+00:00
 -- url     : https://prove2.me/theorems/d67d3718-7f23-5a8b-8270-f90f7f66ff1b

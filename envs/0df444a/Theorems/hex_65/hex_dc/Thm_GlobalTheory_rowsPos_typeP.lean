@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_dc.Thm_GlobalTheory_rowsPos_typeP
 -- name    : GlobalTheory.rowsPos_typeP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:39:42.996859+00:00
 -- url     : https://prove2.me/theorems/65dc49a2-b41a-5a8d-8746-99f76bd37055

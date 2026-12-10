@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_4d.Thm_GlobalTheory_DblPolArch_Dm_zero
 -- name    : GlobalTheory.DblPolArch.Dm_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:05:02.129181+00:00
 -- url     : https://prove2.me/theorems/514d5e13-1e57-5096-808a-c61df74d474e

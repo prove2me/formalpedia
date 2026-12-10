@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_12.Thm_GlobalTheory_LocM_Lat_isTop_iff
 -- name    : GlobalTheory.LocM.Lat.isTop_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:44:50.050234+00:00
 -- url     : https://prove2.me/theorems/56124d01-e5c2-5369-9be8-0e15df67a37e

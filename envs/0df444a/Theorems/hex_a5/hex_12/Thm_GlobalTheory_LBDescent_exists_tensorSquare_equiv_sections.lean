@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_12.Thm_GlobalTheory_LBDescent_exists_tensorSquare_equiv_sections
 -- name    : GlobalTheory.LBDescent.exists_tensorSquare_equiv_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:47:38.728482+00:00
 -- url     : https://prove2.me/theorems/a512c1ee-fa10-541c-abf4-761d184aaebc

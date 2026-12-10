@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_4b.Thm_GlobalTheory_MBLow_Cl_CubeVal_prod_three
 -- name    : GlobalTheory.MBLow.Cl.CubeVal.prod_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:46:46.78414+00:00
 -- url     : https://prove2.me/theorems/e44bfd2f-20e4-52a3-ab6b-a57fb488a013

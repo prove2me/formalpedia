@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_65.Thm_Golovanov2026ParallelSum_drazin_family
 -- name    : Golovanov2026ParallelSum.drazin_family
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:46:33.981557+00:00
 -- url     : https://prove2.me/theorems/5865397d-62ef-50b8-96c9-86b0d09fc40e

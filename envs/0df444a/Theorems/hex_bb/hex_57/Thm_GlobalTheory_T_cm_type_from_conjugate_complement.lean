@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_57.Thm_GlobalTheory_T_cm_type_from_conjugate_complement
 -- name    : GlobalTheory.T.cm_type_from_conjugate_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:09:46.583562+00:00
 -- url     : https://prove2.me/theorems/bb57b945-151d-5d90-a660-847e310d1f0c

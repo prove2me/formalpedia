@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e8.Thm_Formalism_MainNotions_ColumnSystems_Pf_ColF_colDgQ
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ColF.colDgQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:34:51.640452+00:00
 -- url     : https://prove2.me/theorems/39e89e49-b24c-5bd0-a07a-f06f88bc32a4

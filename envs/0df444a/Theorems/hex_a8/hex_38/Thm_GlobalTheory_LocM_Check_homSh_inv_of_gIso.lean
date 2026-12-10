@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_38.Thm_GlobalTheory_LocM_Check_homSh_inv_of_gIso
 -- name    : GlobalTheory.LocM.Check.homSh_inv_of_gIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:41:50.575604+00:00
 -- url     : https://prove2.me/theorems/a838a680-8330-536a-93dc-0b5329bdc8d3

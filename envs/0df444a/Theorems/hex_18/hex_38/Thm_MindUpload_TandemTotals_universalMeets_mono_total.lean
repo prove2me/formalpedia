@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_38.Thm_MindUpload_TandemTotals_universalMeets_mono_total
 -- name    : MindUpload.TandemTotals.universalMeets_mono_total
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-10T07:26:12.221569+00:00
 -- url     : https://prove2.me/theorems/18388f67-8163-5c73-9865-37080030c959

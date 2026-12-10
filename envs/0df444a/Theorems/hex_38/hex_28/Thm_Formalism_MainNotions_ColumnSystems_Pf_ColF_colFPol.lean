@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_28.Thm_Formalism_MainNotions_ColumnSystems_Pf_ColF_colFPol
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ColF.colFPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:33:47.160618+00:00
 -- url     : https://prove2.me/theorems/382861e0-86e6-562d-9f7c-8e4be442955d

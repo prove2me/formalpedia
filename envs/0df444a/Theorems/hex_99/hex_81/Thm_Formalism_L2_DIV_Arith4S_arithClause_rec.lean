@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_81.Thm_Formalism_L2_DIV_Arith4S_arithClause_rec
 -- name    : Formalism.L2.DIV.Arith4S.arithClause_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:43:09.714954+00:00
 -- url     : https://prove2.me/theorems/9981b7a5-697e-5b9d-bf96-1545ef6b8113

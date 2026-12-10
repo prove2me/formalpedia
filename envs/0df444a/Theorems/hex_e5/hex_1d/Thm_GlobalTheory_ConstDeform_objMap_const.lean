@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1d.Thm_GlobalTheory_ConstDeform_objMap_const
 -- name    : GlobalTheory.ConstDeform.objMap_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:05:47.588811+00:00
 -- url     : https://prove2.me/theorems/e51de219-9cfe-517d-9287-7102eedf9ce8

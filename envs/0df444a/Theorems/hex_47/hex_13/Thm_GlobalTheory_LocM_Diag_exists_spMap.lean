@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_13.Thm_GlobalTheory_LocM_Diag_exists_spMap
 -- name    : GlobalTheory.LocM.Diag.exists_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:13:36.02193+00:00
 -- url     : https://prove2.me/theorems/4713620e-af49-57e6-9af5-e66a77d3127b

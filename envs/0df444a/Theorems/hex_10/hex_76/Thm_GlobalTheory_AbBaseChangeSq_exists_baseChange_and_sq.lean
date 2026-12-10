@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_76.Thm_GlobalTheory_AbBaseChangeSq_exists_baseChange_and_sq
 -- name    : GlobalTheory.AbBaseChangeSq.exists_baseChange_and_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:34:10.702508+00:00
 -- url     : https://prove2.me/theorems/107644b3-e8c4-561e-92b5-f0d46ff60fce

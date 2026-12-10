@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ef.Thm_GlobalTheory_T_rigidified_model_section_nonvanishing
 -- name    : GlobalTheory.T.rigidified_model_section_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:17:11.663127+00:00
 -- url     : https://prove2.me/theorems/2fef43a1-748e-5f37-a454-43bd03cdda0a

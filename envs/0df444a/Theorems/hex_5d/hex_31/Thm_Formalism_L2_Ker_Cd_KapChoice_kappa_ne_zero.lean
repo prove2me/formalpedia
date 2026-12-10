@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_31.Thm_Formalism_L2_Ker_Cd_KapChoice_kappa_ne_zero
 -- name    : Formalism.L2.Ker.Cd.KapChoice.kappa_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:03:16.210856+00:00
 -- url     : https://prove2.me/theorems/5d319de0-1cf3-546e-bef8-c40948cbda60

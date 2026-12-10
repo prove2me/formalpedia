@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_5a.Thm_GlobalTheory_BigOn_Exp_TwAdmProof_not_mem_of_dvd
 -- name    : GlobalTheory.BigOn.Exp.TwAdmProof.not_mem_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:12:01.450581+00:00
 -- url     : https://prove2.me/theorems/485a7610-9772-5925-ad5f-a78d56b35976

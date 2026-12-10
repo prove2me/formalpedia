@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_98.Thm_GlobalTheory_Mem_Col2_TC_reads_top
 -- name    : GlobalTheory.Mem.Col2.TC.reads_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:10:29.951502+00:00
 -- url     : https://prove2.me/theorems/929834a8-0123-54c1-85eb-b89c927bf2ab

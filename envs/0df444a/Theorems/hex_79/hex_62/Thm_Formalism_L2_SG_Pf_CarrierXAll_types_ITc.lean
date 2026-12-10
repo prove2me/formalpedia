@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_62.Thm_Formalism_L2_SG_Pf_CarrierXAll_types_ITc
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.types_ITc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:36:31.479561+00:00
 -- url     : https://prove2.me/theorems/7962f4c8-c294-53b0-9dab-b168dd949856

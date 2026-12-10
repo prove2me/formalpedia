@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_42.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_pl_der_zero
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.pl_der_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:34:19.493488+00:00
 -- url     : https://prove2.me/theorems/c3420fb7-a850-5f61-88da-8855d2830c19

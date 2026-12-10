@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_1a.Thm_Formalism_MainNotions_ColumnSystems_Pf_wh_prodStart
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.wh_prodStart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:46:44.103866+00:00
 -- url     : https://prove2.me/theorems/621a0e37-ece5-5f7a-ac78-eb5c20304a12

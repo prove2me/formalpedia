@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_1b.Thm_GlobalTheory_CompanionTheory_ThTw_thTwist
 -- name    : GlobalTheory.CompanionTheory.ThTw.thTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:04:12.072087+00:00
 -- url     : https://prove2.me/theorems/ba1b55f0-b991-5863-8b87-126d733b9e9a

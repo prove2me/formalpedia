@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b2.Thm_GlobalTheory_FinPl_ExtAllPf_chainOp_vac
 -- name    : GlobalTheory.FinPl.ExtAllPf.chainOp_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:46:39.296661+00:00
 -- url     : https://prove2.me/theorems/13b263eb-64e8-5904-a32f-99426a3fa54d

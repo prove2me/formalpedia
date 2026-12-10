@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c7.Thm_Formalism_L2_Col_tam_dn
 -- name    : Formalism.L2.Col.tam_dn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:41:37.159329+00:00
 -- url     : https://prove2.me/theorems/47c78b23-d438-5ce1-8d1b-f5928a056b53

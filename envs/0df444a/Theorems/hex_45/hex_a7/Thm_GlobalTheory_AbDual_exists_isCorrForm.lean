@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a7.Thm_GlobalTheory_AbDual_exists_isCorrForm
 -- name    : GlobalTheory.AbDual.exists_isCorrForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:46:27.990078+00:00
 -- url     : https://prove2.me/theorems/45a76bbd-2d33-5236-b62b-4eaa39bc5f84

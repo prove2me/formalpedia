@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_5b.Thm_GlobalTheory_LevPullNorm_relab_eF
 -- name    : GlobalTheory.LevPullNorm.relab_eF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:12:51.309911+00:00
 -- url     : https://prove2.me/theorems/f85b3af9-bddb-5924-8439-b4c99203aa92

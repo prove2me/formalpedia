@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e7.Thm_GlobalTheory_DualSummand_exists_dual_descent
 -- name    : GlobalTheory.DualSummand.exists_dual_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:17:29.810466+00:00
 -- url     : https://prove2.me/theorems/d1e728b8-116e-55db-a8b1-0c513a3fa1a8

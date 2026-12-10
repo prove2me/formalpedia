@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c7.Thm_Formalism_L2_Ker_Cd_Base_thMoved_mem
 -- name    : Formalism.L2.Ker.Cd.Base.thMoved_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:03:02.669301+00:00
 -- url     : https://prove2.me/theorems/d8c786ed-b5fa-5eee-8ed4-e0dc8451120c

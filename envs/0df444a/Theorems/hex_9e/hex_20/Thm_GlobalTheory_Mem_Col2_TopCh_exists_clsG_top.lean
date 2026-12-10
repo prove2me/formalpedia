@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_20.Thm_GlobalTheory_Mem_Col2_TopCh_exists_clsG_top
 -- name    : GlobalTheory.Mem.Col2.TopCh.exists_clsG_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:43:39.742901+00:00
 -- url     : https://prove2.me/theorems/9e20746f-b768-534d-9396-0ef64b9b6667

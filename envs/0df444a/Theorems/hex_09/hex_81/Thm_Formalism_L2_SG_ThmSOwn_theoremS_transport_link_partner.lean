@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_81.Thm_Formalism_L2_SG_ThmSOwn_theoremS_transport_link_partner
 -- name    : Formalism.L2.SG.ThmSOwn.theoremS_transport_link_partner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:41:22.458285+00:00
 -- url     : https://prove2.me/theorems/0981b000-1a9a-5b0a-8350-5fa3aa9bb1de

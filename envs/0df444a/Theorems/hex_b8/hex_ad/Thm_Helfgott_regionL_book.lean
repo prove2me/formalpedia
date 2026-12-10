@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ad.Thm_Helfgott_regionL_book
 -- name    : Helfgott.regionL_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T11:11:04.44808+00:00
 -- url     : https://prove2.me/theorems/b8adcd4e-4cdd-51a7-9d9d-c3dc1432de50

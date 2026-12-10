@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7b.Thm_P2M_GlobalTheory_DescNormU_zb_fst__2752d8cf6a5a
 -- name    : P2M_GlobalTheory_DescNormU_zb_fst__2752d8cf6a5a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:21:22.363765+00:00
 -- url     : https://prove2.me/theorems/497b709d-9282-56db-a267-15abe2ea82e2

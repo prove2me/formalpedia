@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a2.Thm_PositivityTheory_Rg_Sw_Glob_WEq_mod_std
 -- name    : PositivityTheory.Rg.Sw.Glob.WEq.mod_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:38:54.711608+00:00
 -- url     : https://prove2.me/theorems/03a2cdcc-5e3d-5724-8c4c-e0b8878f752b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f0.Thm_GlobalTheory_T_flatMap_integrable_and_bounded_linearForm
 -- name    : GlobalTheory.T.flatMap_integrable_and_bounded_linearForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:47:18.557848+00:00
 -- url     : https://prove2.me/theorems/8cf0ebe6-33af-5aac-b802-f3991ae1dc24

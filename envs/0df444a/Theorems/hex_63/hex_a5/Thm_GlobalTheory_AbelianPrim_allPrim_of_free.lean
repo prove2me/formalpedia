@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a5.Thm_GlobalTheory_AbelianPrim_allPrim_of_free
 -- name    : GlobalTheory.AbelianPrim.allPrim_of_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:57:20.558058+00:00
 -- url     : https://prove2.me/theorems/63a5a9ca-b1f8-5925-b4ff-ad55c5781948

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_1c.Thm_GlobalTheory_Obs_BasisExt_hdir_of_basis
 -- name    : GlobalTheory.Obs.BasisExt.hdir_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:12:50.945196+00:00
 -- url     : https://prove2.me/theorems/211c35c2-22b9-5573-b328-fbd7336e6417

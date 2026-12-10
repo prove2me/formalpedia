@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c0.Thm_Formalism_MainNotions_ColumnSystems_Pf_ColF_sum_lam_le
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ColF.sum_lam_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:52:56.755087+00:00
 -- url     : https://prove2.me/theorems/80c018f6-ee22-5aa1-8e40-67ca2f6f47d9

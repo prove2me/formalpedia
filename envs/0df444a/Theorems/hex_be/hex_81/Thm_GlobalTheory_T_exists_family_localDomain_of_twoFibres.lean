@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_81.Thm_GlobalTheory_T_exists_family_localDomain_of_twoFibres
 -- name    : GlobalTheory.T.exists_family_localDomain_of_twoFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:08:46.743951+00:00
 -- url     : https://prove2.me/theorems/be8197ee-5f85-50e6-8bfd-ec600d229dab

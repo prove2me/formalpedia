@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d9.Thm_GlobalTheory_CompanionTheory_SigL_sig_finite
 -- name    : GlobalTheory.CompanionTheory.SigL.sig_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:11:28.083487+00:00
 -- url     : https://prove2.me/theorems/ead9ef40-dfb3-54ee-9ffb-51bf23db104c

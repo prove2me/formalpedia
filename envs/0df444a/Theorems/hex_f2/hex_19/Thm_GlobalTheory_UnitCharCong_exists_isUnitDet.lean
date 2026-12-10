@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_19.Thm_GlobalTheory_UnitCharCong_exists_isUnitDet
 -- name    : GlobalTheory.UnitCharCong.exists_isUnitDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:26:21.840735+00:00
 -- url     : https://prove2.me/theorems/f219c5ee-7ace-5eeb-87cc-0e57bdbfeff9

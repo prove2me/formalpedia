@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_df.Thm_GlobalTheory_PDForm_ctr_mul
 -- name    : GlobalTheory.PDForm.ctr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:14:22.540105+00:00
 -- url     : https://prove2.me/theorems/7fdf219b-c138-5df8-acb6-e2afba75f826

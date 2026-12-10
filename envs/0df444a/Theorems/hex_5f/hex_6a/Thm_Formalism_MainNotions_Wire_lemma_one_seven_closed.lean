@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_6a.Thm_Formalism_MainNotions_Wire_lemma_one_seven_closed
 -- name    : Formalism.MainNotions.Wire.lemma_one_seven_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:39:48.826698+00:00
 -- url     : https://prove2.me/theorems/5f6aef7c-a278-566e-bf47-368eaa730238

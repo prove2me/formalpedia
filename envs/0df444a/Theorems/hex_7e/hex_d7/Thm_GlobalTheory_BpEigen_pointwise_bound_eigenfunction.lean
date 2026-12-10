@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d7.Thm_GlobalTheory_BpEigen_pointwise_bound_eigenfunction
 -- name    : GlobalTheory.BpEigen.pointwise_bound_eigenfunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:11:30.661636+00:00
 -- url     : https://prove2.me/theorems/7ed7678a-1db8-5804-aeb8-ce13e44f474f

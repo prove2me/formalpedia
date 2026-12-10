@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_73.Thm_GlobalTheory_BigOn_CoreWit_exists_frame_of_richRec
 -- name    : GlobalTheory.BigOn.CoreWit.exists_frame_of_richRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:58:40.905453+00:00
 -- url     : https://prove2.me/theorems/5b73a46d-83af-5515-be90-8f174be10d45

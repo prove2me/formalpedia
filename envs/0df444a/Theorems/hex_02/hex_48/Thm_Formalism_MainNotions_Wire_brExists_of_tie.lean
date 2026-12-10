@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_48.Thm_Formalism_MainNotions_Wire_brExists_of_tie
 -- name    : Formalism.MainNotions.Wire.brExists_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:38:43.470628+00:00
 -- url     : https://prove2.me/theorems/02483ab1-d985-58da-8e59-bf1cc0f92038

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ed.Thm_GlobalTheory_VacShapeBd_bd_sub
 -- name    : GlobalTheory.VacShapeBd.bd_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:27:16.207463+00:00
 -- url     : https://prove2.me/theorems/1eedc3d4-88ff-5603-b601-7bbee3869e0a

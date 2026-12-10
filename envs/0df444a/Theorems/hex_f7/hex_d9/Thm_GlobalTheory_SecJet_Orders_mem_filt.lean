@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d9.Thm_GlobalTheory_SecJet_Orders_mem_filt
 -- name    : GlobalTheory.SecJet.Orders.mem_filt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:16:43.690034+00:00
 -- url     : https://prove2.me/theorems/f7d961fd-3810-51ff-8f3c-3f9b2db89100

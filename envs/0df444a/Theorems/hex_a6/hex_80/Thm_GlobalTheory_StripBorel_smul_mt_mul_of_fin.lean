@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_80.Thm_GlobalTheory_StripBorel_smul_mt_mul_of_fin
 -- name    : GlobalTheory.StripBorel.smul_mt_mul_of_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:42:19.65022+00:00
 -- url     : https://prove2.me/theorems/a680fd1d-c66f-541b-a352-13dd6eea5e51

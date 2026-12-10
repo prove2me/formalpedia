@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_8d.Thm_GlobalTheory_KernelIntegral_lintegral_kaF_le
 -- name    : GlobalTheory.KernelIntegral.lintegral_kaF_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:14:05.944253+00:00
 -- url     : https://prove2.me/theorems/d68ddfe5-0420-5e35-8a25-6eae0f63d557

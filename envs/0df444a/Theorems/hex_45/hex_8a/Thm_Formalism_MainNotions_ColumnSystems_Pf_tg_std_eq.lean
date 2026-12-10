@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8a.Thm_Formalism_MainNotions_ColumnSystems_Pf_tg_std_eq
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.tg_std_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:50:31.83252+00:00
 -- url     : https://prove2.me/theorems/458af26a-99cd-50f3-a94e-a885d8f8ef0b

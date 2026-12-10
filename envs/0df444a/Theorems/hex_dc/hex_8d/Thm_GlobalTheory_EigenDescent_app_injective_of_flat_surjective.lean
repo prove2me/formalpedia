@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_8d.Thm_GlobalTheory_EigenDescent_app_injective_of_flat_surjective
 -- name    : GlobalTheory.EigenDescent.app_injective_of_flat_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:11:55.16248+00:00
 -- url     : https://prove2.me/theorems/dc8d02b9-c6ef-55d6-baa3-a02a28e58ad2

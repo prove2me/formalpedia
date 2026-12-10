@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_0e.Thm_GlobalTheory_T_lintegral_besselGroup_haar_eq_const_mul_prod
 -- name    : GlobalTheory.T.lintegral_besselGroup_haar_eq_const_mul_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:35:01.02641+00:00
 -- url     : https://prove2.me/theorems/da0e5722-0e7e-55cf-b743-fb073d083912

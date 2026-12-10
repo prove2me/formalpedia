@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_78.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_termN_oc
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.termN_oc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:33:41.047357+00:00
 -- url     : https://prove2.me/theorems/2f78c20f-b071-554a-8583-7de00755d09b

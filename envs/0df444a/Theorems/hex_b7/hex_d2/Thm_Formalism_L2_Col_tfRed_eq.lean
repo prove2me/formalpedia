@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d2.Thm_Formalism_L2_Col_tfRed_eq
 -- name    : Formalism.L2.Col.tfRed_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:10:39.901315+00:00
 -- url     : https://prove2.me/theorems/b7d23673-0834-5414-bf04-60261b2eac5b

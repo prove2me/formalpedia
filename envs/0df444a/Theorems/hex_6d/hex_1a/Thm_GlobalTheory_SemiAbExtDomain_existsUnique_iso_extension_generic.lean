@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_1a.Thm_GlobalTheory_SemiAbExtDomain_existsUnique_iso_extension_generic
 -- name    : GlobalTheory.SemiAbExtDomain.existsUnique_iso_extension_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:53:49.746146+00:00
 -- url     : https://prove2.me/theorems/6d1ad45d-b013-5c77-b88c-ce23ba39b07e

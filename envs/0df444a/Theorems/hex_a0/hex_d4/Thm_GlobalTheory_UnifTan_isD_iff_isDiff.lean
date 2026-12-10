@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d4.Thm_GlobalTheory_UnifTan_isD_iff_isDiff
 -- name    : GlobalTheory.UnifTan.isD_iff_isDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:41.038473+00:00
 -- url     : https://prove2.me/theorems/a0d4ec7e-4d36-5ebc-973e-49df7f287335

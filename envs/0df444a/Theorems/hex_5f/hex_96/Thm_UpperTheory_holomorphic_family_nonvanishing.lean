@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_96.Thm_UpperTheory_holomorphic_family_nonvanishing
 -- name    : UpperTheory.holomorphic_family_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:42:57.600615+00:00
 -- url     : https://prove2.me/theorems/5f96da18-78a2-5acb-8fac-0f30ae72a95c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b4.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Conj_spMap_dualMap_conj_conj
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Conj.spMap_dualMap_conj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:58:55.252266+00:00
 -- url     : https://prove2.me/theorems/abb4cf3d-d1ed-544f-ab80-ba6d02ec460e

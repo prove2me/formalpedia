@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_81.Thm_GlobalTheory_T_mixedThetaSeries_terms_laws_unipotent_rational
 -- name    : GlobalTheory.T.mixedThetaSeries_terms_laws_unipotent_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:48:15.7105+00:00
 -- url     : https://prove2.me/theorems/8f812e06-07a4-5f9b-b6f0-b5e218510df0

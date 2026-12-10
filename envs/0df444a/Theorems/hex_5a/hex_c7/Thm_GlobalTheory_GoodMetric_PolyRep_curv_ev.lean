@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c7.Thm_GlobalTheory_GoodMetric_PolyRep_curv_ev
 -- name    : GlobalTheory.GoodMetric.PolyRep.curv_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:35:48.497325+00:00
 -- url     : https://prove2.me/theorems/5ac71c6f-770a-559c-8c47-93f24449b625

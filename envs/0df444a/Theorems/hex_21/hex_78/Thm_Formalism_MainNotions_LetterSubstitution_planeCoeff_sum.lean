@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_78.Thm_Formalism_MainNotions_LetterSubstitution_planeCoeff_sum
 -- name    : Formalism.MainNotions.LetterSubstitution.planeCoeff_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:50:54.2565+00:00
 -- url     : https://prove2.me/theorems/2178cbb7-da5f-53a0-b40e-0afe7edcc923

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_3a.Thm_Formalism_L2_Col_stepDnNatTied
 -- name    : Formalism.L2.Col.stepDnNatTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:50:41.832823+00:00
 -- url     : https://prove2.me/theorems/5c3a6386-8201-5a9e-a2da-aa30964584b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_cf.Thm_Formalism_MainNotions_TestSideWords_stmtE_of_MP
 -- name    : Formalism.MainNotions.TestSideWords.stmtE_of_MP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:50:23.505455+00:00
 -- url     : https://prove2.me/theorems/21cfa951-39fb-5cb7-8dc9-f265847d3cc0

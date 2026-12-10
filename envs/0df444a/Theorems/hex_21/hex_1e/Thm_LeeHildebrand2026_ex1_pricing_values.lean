@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_1e.Thm_LeeHildebrand2026_ex1_pricing_values
 -- name    : LeeHildebrand2026.ex1_pricing_values
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:27:45.968119+00:00
 -- url     : https://prove2.me/theorems/211e0644-f37a-50b5-847e-58592fdda51f

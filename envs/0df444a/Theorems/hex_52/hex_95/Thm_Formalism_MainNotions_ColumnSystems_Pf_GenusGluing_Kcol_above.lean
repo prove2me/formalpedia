@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_95.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_Kcol_above
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.Kcol_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:51:21.499505+00:00
 -- url     : https://prove2.me/theorems/52959082-f416-5329-a6fe-272e30ac5ae1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f1.Thm_GlobalTheory_T_doubleLift_reduction_to_fockVectors_uniform
 -- name    : GlobalTheory.T.doubleLift_reduction_to_fockVectors_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:02:51.734072+00:00
 -- url     : https://prove2.me/theorems/d9f1199d-f588-5917-80c4-9c175017ac3e

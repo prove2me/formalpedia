@@ -1,0 +1,168 @@
+-- Prove2me | solution 1 for Formalism.L2.Col.tud_dn
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-10T08:12:17.140003+00:00
+-- url     : https://prove2.me/submissions/a78a0047-5325-4039-99f7-4c17f2747f81
+
+import Definitions.hex_04.hex_d2.Def_Formalism_LocalToGlobal_Columns_TiedUpDnB
+import Definitions.hex_56.hex_9d.Def_Formalism_LocalToGlobal_Columns_TiedVal
+import Definitions.hex_59.hex_f7.Def_Formalism_LocalToGlobal_Columns_TiedUpDn
+import Theorems.hex_bf.hex_a2.Thm_Formalism_L2_Col_tud_prk
+import Theorems.hex_89.hex_d7.Thm_Formalism_L2_Col_tud_trPt
+import Theorems.hex_5e.hex_af.Thm_Formalism_L2_Col_tud_frame
+import Theorems.hex_80.hex_2c.Thm_Formalism_FrobeniusOrbits_Cond_emb
+import Theorems.hex_df.hex_7f.Thm_Formalism_FrobeniusOrbits_galEquiv_apply
+import Theorems.hex_6d.hex_fb.Thm_Formalism_GaloisCohomology_scalRep_apply
+import Theorems.hex_05.hex_e2.Thm_Formalism_GradedWeylDivisibility_rowDivL_apply
+import Theorems.hex_56.hex_7a.Thm_Formalism_HC_Frame_iotaInv_iota
+import Theorems.hex_a9.hex_63.Thm_Formalism_HC_Frame_iota_iotaInv
+import Theorems.hex_ac.hex_5c.Thm_Formalism_HC_HostRaw_jOf_coe
+import Theorems.hex_7a.hex_33.Thm_Formalism_H_dualEquiv_apply
+import Theorems.hex_b7.hex_a1.Thm_Formalism_L2_Col_moveHyp_of_ok
+import Theorems.hex_30.hex_3b.Thm_Formalism_L2_Col_sepElt_of_ok
+import Theorems.hex_e4.hex_c6.Thm_Formalism_L2_Col_tieEV_over
+import Theorems.hex_fa.hex_ef.Thm_Formalism_L2_Col_tud_dn_core
+import Theorems.hex_a1.hex_e4.Thm_Formalism_L2_Host_algC_coe
+import Theorems.hex_27.hex_00.Thm_Formalism_L2_Host_jOf_coe
+import Theorems.hex_33.hex_e0.Thm_Formalism_L2_Host_restr_apply
+import Theorems.hex_3e.hex_6d.Thm_Formalism_MainNotions_S_Loc_Pt_cast_blocks
+import Theorems.hex_4a.hex_de.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_e_cd4c86133218
+import Theorems.hex_23.hex_10.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_f_95382bea84da
+import Theorems.hex_5e.hex_7e.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_k_8a59f7856bba
+import Theorems.hex_cd.hex_a5.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_m_92f5719d2794
+import Theorems.hex_b6.hex_ed.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_n_ddfb24727e1c
+import Theorems.hex_69.hex_0e.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_order_e93fa31b6760
+import Theorems.hex_71.hex_6c.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_r_6b0f69a7b59a
+import Theorems.hex_b7.hex_d0.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537
+import Theorems.hex_e9.hex_ef.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304
+import Theorems.hex_3c.hex_4d.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_vertexCount_b44560ac9584
+import Theorems.hex_a7.hex_79.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_wittIndex_e86ea14fff7c
+import Theorems.hex_17.hex_5b.Thm_Reformulated_AutPerF_AinfInv_liftFracWitt_algebraMap
+import Theorems.hex_6e.hex_fa.Thm_Reformulated_AutPerF_Ainf_ofWitt_teichmuller
+import Theorems.hex_cd.hex_fd.Thm_Reformulated_AutPerF_Ainf_theta_xi
+import Theorems.hex_a8.hex_6a.Thm_Reformulated_AutPerF_Bcris_logTeich_one
+import Theorems.hex_b8.hex_3c.Thm_Reformulated_AutPerF_BdRPlus_mapEquiv_apply
+import Theorems.hex_ec.hex_21.Thm_Reformulated_AutPerF_BdRPlus_thetaC_wittSection
+import Theorems.hex_c9.hex_36.Thm_Reformulated_AutPerF_BdR_map_algebraMap
+import Theorems.hex_24.hex_3f.Thm_Reformulated_AutPerF_BdR_map_algebraMap_padic
+import Theorems.hex_66.hex_ea.Thm_Reformulated_AutPerF_BdR_map_refl
+import Theorems.hex_54.hex_a7.Thm_Reformulated_AutPerF_Bst_frob_algebraMap
+import Theorems.hex_4b.hex_33.Thm_Reformulated_AutPerF_Bst_frob_algebraMap_padic
+import Theorems.hex_a9.hex_03.Thm_Reformulated_AutPerF_Bst_frob_logFlat
+import Theorems.hex_b9.hex_38.Thm_Reformulated_AutPerF_Bst_map_algebraMap
+import Theorems.hex_b2.hex_9e.Thm_Reformulated_AutPerF_Bst_map_algebraMap_padic
+import Theorems.hex_7c.hex_95.Thm_Reformulated_AutPerF_Bst_map_id
+import Theorems.hex_00.hex_38.Thm_Reformulated_AutPerF_Bst_map_logFlat
+import Theorems.hex_51.hex_36.Thm_Reformulated_AutPerF_Bst_monodromy_algebraMap
+import Theorems.hex_32.hex_c0.Thm_Reformulated_AutPerF_Bst_monodromy_logFlat
+import Theorems.hex_2e.hex_0c.Thm_Reformulated_AutPerF_OCK_coe_ofInteger
+import Theorems.hex_c4.hex_d8.Thm_Reformulated_AutPerF_awayMap_algebraMap
+import Theorems.hex_31.hex_43.Thm_Reformulated_AutPerF_fracWittLift_algebraMap
+import Theorems.hex_b5.hex_a0.Thm_Reformulated_AutPerF_thetaC_padicAlgClToBdRPlus
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Formalism.FrobeniusOrbits.galEquiv_apply
+attribute [local simp] Formalism.GaloisCohomology.scalRep_apply
+attribute [local simp] Formalism.GradedWeylDivisibility.rowDivL_apply
+attribute [local simp] Formalism.H.dualEquiv_apply
+attribute [local simp] Formalism.HC.Frame.iotaInv_iota
+attribute [local simp] Formalism.HC.Frame.iota_iotaInv
+attribute [local simp] Formalism.HC.HostRaw.jOf_coe
+attribute [local simp] Formalism.L2.Host.algC_coe
+attribute [local simp] Formalism.L2.Host.jOf_coe
+attribute [local simp] Formalism.L2.Host.restr_apply
+attribute [local simp] Formalism.MainNotions.S.Loc.Pt.cast_blocks
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_e_cd4c86133218
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_f_95382bea84da
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_k_8a59f7856bba
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_m_92f5719d2794
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_n_ddfb24727e1c
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_order_e93fa31b6760
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_r_6b0f69a7b59a
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_vertexCount_b44560ac9584
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_wittIndex_e86ea14fff7c
+attribute [local simp] Reformulated.AutPerF.Ainf.ofWitt_teichmuller
+attribute [local simp] Reformulated.AutPerF.Ainf.theta_xi
+attribute [local simp] Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bcris.logTeich_one
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BdR.map_refl
+attribute [local simp] Reformulated.AutPerF.BdRPlus.mapEquiv_apply
+attribute [local simp] Reformulated.AutPerF.BdRPlus.thetaC_wittSection
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.frob_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.map_id
+attribute [local simp] Reformulated.AutPerF.Bst.map_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_logFlat
+attribute [local simp] Reformulated.AutPerF.OCK.coe_ofInteger
+attribute [local simp] Reformulated.AutPerF.awayMap_algebraMap
+attribute [local simp] Reformulated.AutPerF.fracWittLift_algebraMap
+attribute [local simp] Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus
+
+
+
+set_option autoImplicit false
+open NumberField IsDedekindDomain Module Matrix
+open scoped TensorProduct
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.Col
+open Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.L2.DIV Formalism.UG Formalism.L2.Forms
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {X : Fields} {Pr : Primes X} {R : Ranks} (W : Wts X Pr.Word R) (Λ : ∀ j, LevFam X.E X.K (R.N j) Pr.vGs)
+  (hc : CMData X.F X.E) (hX : X.Ok) (hPr : Pr.Ok) (σ₀ : X.K →+* ℂ) (hσ : ∀ x : X.K, σ₀ (star x) = starRingEnd ℂ (σ₀ x))
+  (u : Pr.Word) (i : ℕ) (c₀ : DiaG X.E (Pr.vT u)) (hS : DecoPtSurj hc (R.N i) (Pr.vT u) Pr.vGs)
+set_option maxHeartbeats 1000000
+namespace Formalism.L2.Col
+theorem _root_.solution (Q : StepCrd Pr σ₀ (R.N i) fun c : StCl W Λ u i => (tudR W Λ u i c).1.L)
+    (eY : FrS X σ₀ (R.N i) ≃ Frames (gramC Q.J Q.emb)) (hW : ∀ s, (eY s).1 = s.1) (P : Pr.vT u) (c : StCl W Λ u i)
+    (g : Module.Dual (𝓞 X.E ⧸ P.1.asIdeal) ((tudR W Λ u i c).lk P)) (hg : g ≠ 0) :
+    ∃ (γ : UJ (hc.sig : X.E →+* X.E) Q.J) (η : UPts hc.sig Q.J (FiniteAdeleRing (𝓞 X.F) X.F))
+      (κ : (tudK W Λ hc hX hPr σ₀ u i c₀ hS Q).lev.U),
+      (∀ v', v' ≠ (tieEV hc hX hPr u P).1 → bc (prV (E := X.E) v') η.1 = 1) ∧
+      bc (inclE (F := X.F) (FiniteAdeleRing (𝓞 X.F) X.F)) γ.1 *
+          ((tudK W Λ hc hX hPr σ₀ u i c₀ hS Q).y (tudDn W Λ u i P c g)).1 =
+        ((tudK W Λ hc hX hPr σ₀ u i c₀ hS Q).y c).1 * η.1 * κ.1 ∧
+      Formalism.HermitianLatticesTheory.localization₂ (RingHom.ker (Ideal.Quotient.mk P.1.asIdeal))
+                (Formalism.L2.Forms.mulLat γ.1.1 (dualL (hc.sig : X.E →+* X.E) Q.J (Q.lat (tudDn W Λ u i P c g)))) =
+        Formalism.HermitianLatticesTheory.localization₂ (RingHom.ker (Ideal.Quotient.mk P.1.asIdeal)) (Q.lat c) ∧
+      (∀ (x : ↥(dualL (hc.sig : X.E →+* X.E) Q.J (Q.lat (tudDn W Λ u i P c g))))
+        (hx : γ.1.1 *ᵥ x.1 ∈ Q.lat c ⊔ RingHom.ker (Ideal.Quotient.mk P.1.asIdeal) • dualL (hc.sig : X.E →+* X.E) Q.J (Q.lat c)),
+        (tudR W Λ u i (tudDn W Λ u i P c g)).fv P (tiePr hc hPr σ₀ u (tudR W Λ u i) Q P (tudDn W Λ u i P c g) x) =
+          g (tiePrk hc hPr σ₀ u (tudR W Λ u i) Q P c (RingHom.ker (Ideal.Quotient.mk P.1.asIdeal)) Ideal.mk_ker ⟨_, hx⟩)) ∧
+      ∀ (h : FrS X σ₀ (R.N i) → ℂ) s s', IsTr (atInf Q.emb γ.1.1) (eY s') (eY s) →
+        (stepEv W Λ σ₀ hσ u i).trPt ((tudR W Λ u i c).dnL P g) h s =
+          ((((tudK W Λ hc hX hPr σ₀ u i c₀ hS Q).lev.chi κ)⁻¹ : ℂˣ) : ℂ) * h s' := by
+  classical
+  have ha := sepElt_of_ok hPr u
+  have hP := moveHyp_of_ok hPr u P
+  have hLd' := tie_Ld_eq hc σ₀ u (tudR W Λ u i) Q (tudDn W Λ u i P c g)
+  have hfv := tie_fv hc hPr σ₀ u (tudR W Λ u i) Q P
+  have hprk := tud_prk hc hPr σ₀ u (tudR W Λ u i) Q P c _ Ideal.mk_ker g
+  obtain ⟨γ, η, κ, hγ, hκ, hη, e, h3, h5⟩ := tud_dn_core hc (R.N i) (Pr.vT u) Pr.vGs (Λ i).grp hS c₀
+    (tudR W Λ u i c) (tudR W Λ u i (tudDn W Λ u i P c g)) P (tieEV_over hc hX hPr u P) hP ha g hg
+    ((stepGSD W Λ u i).outSec.mv _) ((stepGSD W Λ u i).outSec.mv_smul _)
+  have htr := tud_trPt W Λ hc σ₀ hσ u i _ γ κ hγ hκ
+  obtain ⟨J, f, bad, emb, lat, l0, rfl, rfl, rfl, rfl, rfl, rfl⟩ := Q
+  refine ⟨⟨γ.1, γ.2⟩, η, κ, hη, e, ?_, ?_, ?_⟩
+  · simp only [Ideal.mk_ker]
+    rw [hLd']
+    exact h3
+  · intro x hx
+    rw [hfv, hprk]
+    exact h5 x.1
+  · intro h s s' hs
+    rw [htr h s, tud_frame W Λ σ₀ u i eY hW rfl γ.1 hs]
+    rfl
+end Formalism.L2.Col

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c9.Thm_GlobalTheory_BigOn_lamLowX_iff
 -- name    : GlobalTheory.BigOn.lamLowX_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:46:36.964163+00:00
 -- url     : https://prove2.me/theorems/30c9f7a1-946f-5e55-817f-c8a203ef862f

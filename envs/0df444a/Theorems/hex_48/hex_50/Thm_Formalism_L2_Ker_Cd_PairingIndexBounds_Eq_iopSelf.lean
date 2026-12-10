@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_50.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_iopSelf
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.iopSelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:08:15.634724+00:00
 -- url     : https://prove2.me/theorems/4850649b-40d8-54ab-bc76-22a5b2feed0f

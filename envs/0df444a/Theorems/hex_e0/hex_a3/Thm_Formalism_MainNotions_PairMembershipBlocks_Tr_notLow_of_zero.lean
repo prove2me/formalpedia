@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a3.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_notLow_of_zero
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.notLow_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:10:20.617604+00:00
 -- url     : https://prove2.me/theorems/e0a3704d-40b7-59be-8a8c-37be65d0e5bd

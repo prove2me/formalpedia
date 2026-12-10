@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_28.Thm_GlobalTheory_UnitCharCong_isUnit_add
 -- name    : GlobalTheory.UnitCharCong.isUnit_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:28:39.305509+00:00
 -- url     : https://prove2.me/theorems/3328d73d-9de2-5ab8-a4fc-5adf4673cdb7

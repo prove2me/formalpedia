@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_9d.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_lam_mul
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.lam_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:09:59.725186+00:00
 -- url     : https://prove2.me/theorems/169d96b0-54d2-5f43-8a26-81ed4e304283

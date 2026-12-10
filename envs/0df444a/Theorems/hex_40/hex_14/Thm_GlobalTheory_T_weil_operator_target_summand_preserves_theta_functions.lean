@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_14.Thm_GlobalTheory_T_weil_operator_target_summand_preserves_theta_functions
 -- name    : GlobalTheory.T.weil_operator_target_summand_preserves_theta_functions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:09:39.320199+00:00
 -- url     : https://prove2.me/theorems/4014623d-f27f-5289-8987-52e16accc271

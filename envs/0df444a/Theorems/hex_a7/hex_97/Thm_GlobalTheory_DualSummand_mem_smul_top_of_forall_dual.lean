@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_97.Thm_GlobalTheory_DualSummand_mem_smul_top_of_forall_dual
 -- name    : GlobalTheory.DualSummand.mem_smul_top_of_forall_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:16:01.442847+00:00
 -- url     : https://prove2.me/theorems/a79722ca-dc96-54c6-b628-50734a15c797

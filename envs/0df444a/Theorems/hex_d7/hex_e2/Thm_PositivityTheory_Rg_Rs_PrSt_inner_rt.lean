@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e2.Thm_PositivityTheory_Rg_Rs_PrSt_inner_rt
 -- name    : PositivityTheory.Rg.Rs.PrSt.inner_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:11:56.826877+00:00
 -- url     : https://prove2.me/theorems/d7e21b44-e0d0-586e-8424-e504806d016b

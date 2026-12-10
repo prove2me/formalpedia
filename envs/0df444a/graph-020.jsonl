@@ -17289,7 +17289,7 @@
 {"parent": "LiqPremiaEq_candPhi", "child": "LiqPremiaEq_colKron", "via": ["statement"]}
 {"parent": "LiqPremiaEq_candPhi", "child": "LiqPremiaEq_phiCoeff", "via": ["statement"]}
 {"parent": "LiqProvision.Oligopoly.lemma_2_5_a", "child": "LiqProvision_Oligopoly_Model", "via": ["solution", "statement"]}
-{"parent": "LiqProvision.Oligopoly.lemma_3_6", "child": "LiqProvision_Oligopoly_Model", "via": ["statement"]}
+{"parent": "LiqProvision.Oligopoly.lemma_3_6", "child": "LiqProvision_Oligopoly_Model", "via": ["solution", "statement"]}
 {"parent": "LiqProvision.Oligopoly.proposition_3_1", "child": "LiqProvision.Oligopoly.proposition_D_1", "via": ["solution"]}
 {"parent": "LiqProvision.Oligopoly.proposition_3_1", "child": "LiqProvision.Oligopoly.proposition_D_2", "via": ["solution"]}
 {"parent": "LiqProvision.Oligopoly.proposition_3_1", "child": "LiqProvision.Oligopoly.proposition_D_3", "via": ["solution"]}
@@ -17304,8 +17304,8 @@
 {"parent": "LiqProvision.Oligopoly.theorem_3_11", "child": "LiqProvision.Oligopoly.theorem_3_11_existence", "via": ["solution"]}
 {"parent": "LiqProvision.Oligopoly.theorem_3_11", "child": "LiqProvision.Oligopoly.theorem_3_8", "via": ["solution"]}
 {"parent": "LiqProvision.Oligopoly.theorem_3_11", "child": "LiqProvision_Oligopoly_Model", "via": ["solution", "statement"]}
-{"parent": "LiqProvision.Oligopoly.theorem_3_11_existence", "child": "LiqProvision_Oligopoly_Model", "via": ["statement"]}
-{"parent": "LiqProvision.Oligopoly.theorem_3_11_pointwise", "child": "LiqProvision_Oligopoly_Model", "via": ["statement"]}
+{"parent": "LiqProvision.Oligopoly.theorem_3_11_existence", "child": "LiqProvision_Oligopoly_Model", "via": ["solution", "statement"]}
+{"parent": "LiqProvision.Oligopoly.theorem_3_11_pointwise", "child": "LiqProvision_Oligopoly_Model", "via": ["solution", "statement"]}
 {"parent": "LiqProvision.Oligopoly.theorem_3_8", "child": "LiqProvision_Oligopoly_Model", "via": ["solution", "statement"]}
 {"parent": "LiqProvision.Oligopoly.theorem_3_8_claim_b", "child": "LiqProvision_Oligopoly_Model", "via": ["solution", "statement"]}
 {"parent": "LiquidDemocracy.Upward.bin_domination", "child": "LiquidDemocracy_Upward_Urn", "via": ["solution", "statement"]}

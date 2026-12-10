@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_5a.Thm_GlobalTheory_mu0Tie_of_colsTiedSym
 -- name    : GlobalTheory.mu0Tie_of_colsTiedSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:34:18.396574+00:00
 -- url     : https://prove2.me/theorems/125a8c8a-2f9e-5be8-a027-98327ebe788f

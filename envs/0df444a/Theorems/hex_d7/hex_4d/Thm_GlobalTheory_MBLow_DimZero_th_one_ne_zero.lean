@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_4d.Thm_GlobalTheory_MBLow_DimZero_th_one_ne_zero
 -- name    : GlobalTheory.MBLow.DimZero.th_one_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:10:34.061205+00:00
 -- url     : https://prove2.me/theorems/d74ddd59-cfa1-554a-bfd3-418ecc5d539d

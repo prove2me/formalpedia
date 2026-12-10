@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c9.Thm_GlobalTheory_BigOn_Exp_Fit_pin
 -- name    : GlobalTheory.BigOn.Exp.Fit.pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:15:14.762483+00:00
 -- url     : https://prove2.me/theorems/82c98810-293c-5457-b838-ae5557c9fcbe

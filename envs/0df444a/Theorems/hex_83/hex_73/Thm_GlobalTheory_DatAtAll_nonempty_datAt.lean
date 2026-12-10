@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_73.Thm_GlobalTheory_DatAtAll_nonempty_datAt
 -- name    : GlobalTheory.DatAtAll.nonempty_datAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:03:58.177298+00:00
 -- url     : https://prove2.me/theorems/837364ae-9288-59c7-b0ac-8e0b5d52b7a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_79.Thm_GlobalTheory_T_thetaChainLifts_areCuspForms
 -- name    : GlobalTheory.T.thetaChainLifts_areCuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:01:48.525662+00:00
 -- url     : https://prove2.me/theorems/5f794db9-cb3d-5dc9-8edd-73e92d754a50

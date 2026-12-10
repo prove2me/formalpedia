@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_88.Thm_GlobalTheory_FamCalc_evc_whisker
 -- name    : GlobalTheory.FamCalc.evc_whisker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:42:52.31307+00:00
 -- url     : https://prove2.me/theorems/a98812e4-f3ca-5dd1-9362-622f7be15382

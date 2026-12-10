@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_0b.Thm_GlobalTheory_SWAbsGrowth_hgt_mul_le
 -- name    : GlobalTheory.SWAbsGrowth.hgt_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:55:16.932612+00:00
 -- url     : https://prove2.me/theorems/480b9ce5-3b9e-57af-b8ae-938e175293a6

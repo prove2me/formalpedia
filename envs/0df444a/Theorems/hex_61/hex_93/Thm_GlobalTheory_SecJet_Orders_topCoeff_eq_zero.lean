@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_93.Thm_GlobalTheory_SecJet_Orders_topCoeff_eq_zero
 -- name    : GlobalTheory.SecJet.Orders.topCoeff_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:14:31.829296+00:00
 -- url     : https://prove2.me/theorems/619357b5-5ff1-5f79-bb7e-b0ae1f6a8d1c

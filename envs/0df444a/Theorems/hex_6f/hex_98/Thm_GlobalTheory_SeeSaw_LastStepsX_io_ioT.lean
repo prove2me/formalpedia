@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_98.Thm_GlobalTheory_SeeSaw_LastStepsX_io_ioT
 -- name    : GlobalTheory.SeeSaw.LastStepsX.io_ioT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:22:13.91323+00:00
 -- url     : https://prove2.me/theorems/6f98bf6b-7a66-55fc-b4e5-3b73ff64a41a

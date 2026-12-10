@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_2e.Thm_GlobalTheory_T_holomorphic_functionValues_classicalUniformisation
 -- name    : GlobalTheory.T.holomorphic_functionValues_classicalUniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:08:32.816832+00:00
 -- url     : https://prove2.me/theorems/be2e6a0c-75aa-5573-bd0c-0ab383f6a1fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_7c.Thm_GlobalTheory_Mem_R3_partsRec_of_eig
 -- name    : GlobalTheory.Mem.R3.partsRec_of_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:35:24.737512+00:00
 -- url     : https://prove2.me/theorems/a37c6893-e859-5bd2-bfc3-bba32bf006ed

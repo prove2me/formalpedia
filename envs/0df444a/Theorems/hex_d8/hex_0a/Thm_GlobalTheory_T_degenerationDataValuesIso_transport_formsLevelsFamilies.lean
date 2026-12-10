@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0a.Thm_GlobalTheory_T_degenerationDataValuesIso_transport_formsLevelsFamilies
 -- name    : GlobalTheory.T.degenerationDataValuesIso_transport_formsLevelsFamilies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:15:42.010078+00:00
 -- url     : https://prove2.me/theorems/d80aa1c1-d387-5872-99a2-13eb3446abc7

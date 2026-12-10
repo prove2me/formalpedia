@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_69.Thm_UpperTheory_Lit_Rallis_SiegelWeilFinite_thetaMean_add
 -- name    : UpperTheory.Lit.Rallis.SiegelWeilFinite.thetaMean_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:41:15.589355+00:00
 -- url     : https://prove2.me/theorems/73693100-fc28-5e46-90e8-6d4f6909c0c7

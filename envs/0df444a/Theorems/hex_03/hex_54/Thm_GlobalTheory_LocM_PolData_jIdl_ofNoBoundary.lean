@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_54.Thm_GlobalTheory_LocM_PolData_jIdl_ofNoBoundary
 -- name    : GlobalTheory.LocM.PolData.jIdl_ofNoBoundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:10:17.414048+00:00
 -- url     : https://prove2.me/theorems/0354367f-da09-58a8-8db1-a01855adabaa

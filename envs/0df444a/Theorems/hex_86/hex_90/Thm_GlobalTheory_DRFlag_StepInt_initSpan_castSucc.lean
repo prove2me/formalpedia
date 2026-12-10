@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_90.Thm_GlobalTheory_DRFlag_StepInt_initSpan_castSucc
 -- name    : GlobalTheory.DRFlag.StepInt.initSpan_castSucc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:42:42.840625+00:00
 -- url     : https://prove2.me/theorems/86907c75-edf6-5405-9de7-fb1e1b119c58

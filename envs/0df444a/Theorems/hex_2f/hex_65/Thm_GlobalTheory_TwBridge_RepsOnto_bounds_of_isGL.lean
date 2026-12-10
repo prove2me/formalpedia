@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_65.Thm_GlobalTheory_TwBridge_RepsOnto_bounds_of_isGL
 -- name    : GlobalTheory.TwBridge.RepsOnto.bounds_of_isGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:38:41.572635+00:00
 -- url     : https://prove2.me/theorems/2f65cf54-6b58-5d9c-abf5-1176d8cc7b7b

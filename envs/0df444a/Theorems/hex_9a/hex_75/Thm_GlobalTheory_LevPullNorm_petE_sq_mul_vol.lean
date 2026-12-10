@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_75.Thm_GlobalTheory_LevPullNorm_petE_sq_mul_vol
 -- name    : GlobalTheory.LevPullNorm.petE_sq_mul_vol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:47:49.298816+00:00
 -- url     : https://prove2.me/theorems/9a755d8e-1ebd-551e-a710-732f0dec13aa

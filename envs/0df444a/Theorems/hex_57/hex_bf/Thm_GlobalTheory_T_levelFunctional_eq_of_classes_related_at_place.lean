@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_bf.Thm_GlobalTheory_T_levelFunctional_eq_of_classes_related_at_place
 -- name    : GlobalTheory.T.levelFunctional_eq_of_classes_related_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:45:38.300629+00:00
 -- url     : https://prove2.me/theorems/57bfa443-a56e-58df-b5fd-7196057f0082

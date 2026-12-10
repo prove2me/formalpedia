@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_88.Thm_GlobalTheory_MBLow_Cl_Qk_perV_nsmul
 -- name    : GlobalTheory.MBLow.Cl.Qk.perV_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:04:43.359376+00:00
 -- url     : https://prove2.me/theorems/3a8818ff-1a09-5017-8272-bdc3d4ea0a20

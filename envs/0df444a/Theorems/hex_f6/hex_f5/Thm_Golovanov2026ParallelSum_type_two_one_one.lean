@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f5.Thm_Golovanov2026ParallelSum_type_two_one_one
 -- name    : Golovanov2026ParallelSum.type_two_one_one
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:45:29.651169+00:00
 -- url     : https://prove2.me/theorems/f6f5b1b8-c370-56be-902b-eb30bda9e78b

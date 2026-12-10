@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_02.Thm_GlobalTheory_T_capelliEigenfunction_pointwiseBound_of_differentTypes
 -- name    : GlobalTheory.T.capelliEigenfunction_pointwiseBound_of_differentTypes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:56:06.224255+00:00
 -- url     : https://prove2.me/theorems/3502d987-77e2-5acc-98c1-1b587aff3afd

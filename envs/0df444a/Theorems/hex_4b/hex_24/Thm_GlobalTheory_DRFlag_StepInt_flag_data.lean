@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_24.Thm_GlobalTheory_DRFlag_StepInt_flag_data
 -- name    : GlobalTheory.DRFlag.StepInt.flag_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:41:39.850784+00:00
 -- url     : https://prove2.me/theorems/4b24b8ec-b541-5279-be8a-2257b3b8c9ae

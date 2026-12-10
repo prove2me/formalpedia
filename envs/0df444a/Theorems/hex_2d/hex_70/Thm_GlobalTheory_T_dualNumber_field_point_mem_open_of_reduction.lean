@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_70.Thm_GlobalTheory_T_dualNumber_field_point_mem_open_of_reduction
 -- name    : GlobalTheory.T.dualNumber_field_point_mem_open_of_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:17:27.227561+00:00
 -- url     : https://prove2.me/theorems/2d7097ae-ec60-5174-9749-3155043690c9

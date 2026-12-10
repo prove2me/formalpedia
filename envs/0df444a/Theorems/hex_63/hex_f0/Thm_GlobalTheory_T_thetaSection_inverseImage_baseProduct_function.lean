@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f0.Thm_GlobalTheory_T_thetaSection_inverseImage_baseProduct_function
 -- name    : GlobalTheory.T.thetaSection_inverseImage_baseProduct_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:10:37.716663+00:00
 -- url     : https://prove2.me/theorems/63f0c0a0-6975-5a35-ae3d-838386df1791

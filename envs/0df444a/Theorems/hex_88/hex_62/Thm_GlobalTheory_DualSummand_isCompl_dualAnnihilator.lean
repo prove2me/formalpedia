@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_62.Thm_GlobalTheory_DualSummand_isCompl_dualAnnihilator
 -- name    : GlobalTheory.DualSummand.isCompl_dualAnnihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:40:38.197377+00:00
 -- url     : https://prove2.me/theorems/8862f96b-83a1-5484-b061-d8bcf139163d

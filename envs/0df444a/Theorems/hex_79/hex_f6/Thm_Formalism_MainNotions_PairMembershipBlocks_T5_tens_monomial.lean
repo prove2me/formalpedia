@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f6.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_tens_monomial
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.tens_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:32:59.992222+00:00
 -- url     : https://prove2.me/theorems/79f69584-66f1-5462-b12d-ad9a6fc33da3

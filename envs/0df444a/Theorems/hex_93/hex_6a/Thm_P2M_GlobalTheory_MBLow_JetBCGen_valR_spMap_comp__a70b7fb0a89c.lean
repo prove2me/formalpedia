@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_6a.Thm_P2M_GlobalTheory_MBLow_JetBCGen_valR_spMap_comp__a70b7fb0a89c
 -- name    : P2M_GlobalTheory_MBLow_JetBCGen_valR_spMap_comp__a70b7fb0a89c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:34:38.267466+00:00
 -- url     : https://prove2.me/theorems/936a7b17-f558-56ce-bdb7-f61996c25dfe

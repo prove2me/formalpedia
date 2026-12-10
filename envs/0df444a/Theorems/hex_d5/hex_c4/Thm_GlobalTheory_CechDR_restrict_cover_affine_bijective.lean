@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c4.Thm_GlobalTheory_CechDR_restrict_cover_affine_bijective
 -- name    : GlobalTheory.CechDR.restrict_cover_affine_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:41:19.770488+00:00
 -- url     : https://prove2.me/theorems/d5c4f6c8-d413-5c2b-bf83-6d3606c6d9ca

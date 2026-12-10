@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_53.Thm_GlobalTheory_FormsBaseChange_bijective_liftSemi_iff
 -- name    : GlobalTheory.FormsBaseChange.bijective_liftSemi_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:42:37.492684+00:00
 -- url     : https://prove2.me/theorems/7b5311d2-6f4b-5379-a024-f0770fba91c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_1a.Thm_GlobalTheory_DualCon_LiftInduct_liftsVia_of_list
 -- name    : GlobalTheory.DualCon.LiftInduct.liftsVia_of_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:11:58.858242+00:00
 -- url     : https://prove2.me/theorems/d11a2f4b-9c8b-5ff0-ab40-3621f8b6679e

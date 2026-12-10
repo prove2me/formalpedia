@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_25.Thm_GlobalTheory_T_oscillator_model_extension_second
 -- name    : GlobalTheory.T.oscillator_model_extension_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:25:14.040166+00:00
 -- url     : https://prove2.me/theorems/1f25cf91-4fdd-58c2-8619-7b5aa6366734

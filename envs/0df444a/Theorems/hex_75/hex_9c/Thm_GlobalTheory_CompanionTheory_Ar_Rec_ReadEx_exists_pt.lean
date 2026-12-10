@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_9c.Thm_GlobalTheory_CompanionTheory_Ar_Rec_ReadEx_exists_pt
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.ReadEx.exists_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:14:21.230195+00:00
 -- url     : https://prove2.me/theorems/759cf939-ad84-56e7-823c-c3002f656b84

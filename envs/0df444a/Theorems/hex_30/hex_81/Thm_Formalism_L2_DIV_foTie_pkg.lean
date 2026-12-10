@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_81.Thm_Formalism_L2_DIV_foTie_pkg
 -- name    : Formalism.L2.DIV.foTie_pkg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:21:06.320333+00:00
 -- url     : https://prove2.me/theorems/30813478-9fc9-542a-a2f8-efcebdf50ad2

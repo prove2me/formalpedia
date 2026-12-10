@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f4.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_levN_zero
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.levN_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:32:51.408507+00:00
 -- url     : https://prove2.me/theorems/d9f4aafb-d0ba-5074-92f6-48b49f7d20f6

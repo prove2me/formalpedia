@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_9f.Thm_Formalism_L2_Col_til_tmv_move
 -- name    : Formalism.L2.Col.til_tmv_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:07:19.654552+00:00
 -- url     : https://prove2.me/theorems/e39fc9cd-b53c-56fc-9507-6ee04efe6080

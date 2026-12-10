@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ae.Thm_GlobalTheory_ExtendClass_exists_ratio
 -- name    : GlobalTheory.ExtendClass.exists_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:57:25.367312+00:00
 -- url     : https://prove2.me/theorems/c3ae1583-62f2-5e52-92a2-51b9c6d4d9b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a4.Thm_UpperTheory_Lit_Rallis_SiegelWeilFinite_valuePairs_graph
 -- name    : UpperTheory.Lit.Rallis.SiegelWeilFinite.valuePairs_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:45:33.233138+00:00
 -- url     : https://prove2.me/theorems/5ba48256-f120-503e-b887-486ef819d1b5

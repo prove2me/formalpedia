@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_26.Thm_Formalism_L2_Col_th_sameCar_refl
 -- name    : Formalism.L2.Col.th_sameCar_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:08:18.417279+00:00
 -- url     : https://prove2.me/theorems/1b2640fe-29c3-535f-bb8e-5fcd75fff9c1

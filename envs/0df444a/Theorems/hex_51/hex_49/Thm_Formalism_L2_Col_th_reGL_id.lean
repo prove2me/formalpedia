@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_49.Thm_Formalism_L2_Col_th_reGL_id
 -- name    : Formalism.L2.Col.th_reGL_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:32:22.590177+00:00
 -- url     : https://prove2.me/theorems/5149fc3a-9f10-5644-bf94-5b82fc191add

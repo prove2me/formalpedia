@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f2.Thm_GlobalTheory_T_kernel_eigenfunction_equicontinuous
 -- name    : GlobalTheory.T.kernel_eigenfunction_equicontinuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:07:25.726156+00:00
 -- url     : https://prove2.me/theorems/2ef288bd-9807-5839-a9f4-1bf201df63de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_39.Thm_GlobalTheory_LevelPlaceSep_levelPlaces_sep
 -- name    : GlobalTheory.LevelPlaceSep.levelPlaces_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:12:05.513786+00:00
 -- url     : https://prove2.me/theorems/17397c2d-b231-5702-be3c-42eeed5d7ff4

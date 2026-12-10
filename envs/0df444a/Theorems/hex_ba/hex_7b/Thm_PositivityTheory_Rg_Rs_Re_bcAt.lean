@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_7b.Thm_PositivityTheory_Rg_Rs_Re_bcAt
 -- name    : PositivityTheory.Rg.Rs.Re.bcAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:42:18.488075+00:00
 -- url     : https://prove2.me/theorems/ba7b1456-1107-5a39-9e3d-54c849874cad

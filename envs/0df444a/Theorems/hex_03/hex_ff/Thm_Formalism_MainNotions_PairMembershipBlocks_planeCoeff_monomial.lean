@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ff.Thm_Formalism_MainNotions_PairMembershipBlocks_planeCoeff_monomial
 -- name    : Formalism.MainNotions.PairMembershipBlocks.planeCoeff_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:10:20.956597+00:00
 -- url     : https://prove2.me/theorems/03ff011b-9288-5dd6-9b1b-fea16ca03009

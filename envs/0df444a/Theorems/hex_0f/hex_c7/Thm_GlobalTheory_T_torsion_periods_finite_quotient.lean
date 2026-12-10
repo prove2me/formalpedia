@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c7.Thm_GlobalTheory_T_torsion_periods_finite_quotient
 -- name    : GlobalTheory.T.torsion_periods_finite_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:48:10.950792+00:00
 -- url     : https://prove2.me/theorems/0fc79dc7-9869-5bbc-96c0-6bd7bf6e4a89

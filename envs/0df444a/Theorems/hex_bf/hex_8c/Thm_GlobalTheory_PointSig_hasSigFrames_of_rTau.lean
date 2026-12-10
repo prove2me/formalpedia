@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_8c.Thm_GlobalTheory_PointSig_hasSigFrames_of_rTau
 -- name    : GlobalTheory.PointSig.hasSigFrames_of_rTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:40:50.945491+00:00
 -- url     : https://prove2.me/theorems/bf8cfca9-4913-582e-b424-f938be64cab1

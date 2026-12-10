@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e4.Thm_GlobalTheory_ShFam_Descent_Wit_transfer
 -- name    : GlobalTheory.ShFam.Descent.Wit.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:53:15.083096+00:00
 -- url     : https://prove2.me/theorems/4ae41390-b001-53ef-b30d-6e992871c515

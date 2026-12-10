@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6a.Thm_GlobalTheory_CompanionTheory_Ar_Rec_ReadEx_exists_change
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.ReadEx.exists_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:37:30.6304+00:00
 -- url     : https://prove2.me/theorems/626a9a5d-2415-5cb5-b915-ea5d2b65e648

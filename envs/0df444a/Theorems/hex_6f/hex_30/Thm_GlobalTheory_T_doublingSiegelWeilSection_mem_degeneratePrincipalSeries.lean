@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_30.Thm_GlobalTheory_T_doublingSiegelWeilSection_mem_degeneratePrincipalSeries
 -- name    : GlobalTheory.T.doublingSiegelWeilSection_mem_degeneratePrincipalSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:08:23.65465+00:00
 -- url     : https://prove2.me/theorems/6f3088ed-61b4-5091-a8bc-a9fa0977c8aa

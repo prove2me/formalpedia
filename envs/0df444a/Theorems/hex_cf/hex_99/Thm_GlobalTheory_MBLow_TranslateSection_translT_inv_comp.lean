@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_99.Thm_GlobalTheory_MBLow_TranslateSection_translT_inv_comp
 -- name    : GlobalTheory.MBLow.TranslateSection.translT_inv_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:15:08.601643+00:00
 -- url     : https://prove2.me/theorems/cf99494f-2e5d-5cac-8aac-2bacb35b3c8c

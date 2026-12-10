@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_75.Thm_Formalism_L2_Ker_top_local_law_at_Q_primes
 -- name    : Formalism.L2.Ker.top_local_law_at_Q_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:03:53.186881+00:00
 -- url     : https://prove2.me/theorems/4f750bb7-24ec-526d-81c7-c14a8459e59e

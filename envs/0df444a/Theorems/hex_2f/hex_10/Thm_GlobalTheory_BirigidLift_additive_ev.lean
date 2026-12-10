@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_10.Thm_GlobalTheory_BirigidLift_additive_ev
 -- name    : GlobalTheory.BirigidLift.additive_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:54:08.097644+00:00
 -- url     : https://prove2.me/theorems/2f107462-9665-583e-bbf0-038a00dcd5b3

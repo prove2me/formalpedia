@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_88.Thm_GlobalTheory_T_exists_hecke_operators_rows_intertwine_theta_lifts
 -- name    : GlobalTheory.T.exists_hecke_operators_rows_intertwine_theta_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:30:48.12947+00:00
 -- url     : https://prove2.me/theorems/a8889fc1-5216-5e24-97d0-4457485dcb0e

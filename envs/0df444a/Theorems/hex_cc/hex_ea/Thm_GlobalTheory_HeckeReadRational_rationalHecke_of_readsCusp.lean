@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ea.Thm_GlobalTheory_HeckeReadRational_rationalHecke_of_readsCusp
 -- name    : GlobalTheory.HeckeReadRational.rationalHecke_of_readsCusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:12:03.106539+00:00
 -- url     : https://prove2.me/theorems/ccea5b28-1934-5e28-81ec-801c894a06d4

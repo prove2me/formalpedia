@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a6.Thm_GlobalTheory_AutGrowth_RankLocal_finiteDimensional_mapsJ_rank
 -- name    : GlobalTheory.AutGrowth.RankLocal.finiteDimensional_mapsJ_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:51:29.343232+00:00
 -- url     : https://prove2.me/theorems/efa6c746-8820-5914-9398-e9095c76f23d

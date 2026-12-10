@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_47.Thm_GlobalTheory_RealRatAct_real_translate
 -- name    : GlobalTheory.RealRatAct.real_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:16:40.337126+00:00
 -- url     : https://prove2.me/theorems/6a47db1c-a4c3-5a17-b213-a64c52b82336

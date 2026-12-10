@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a7.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_tens_zero_right
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.tens_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:10:06.845586+00:00
 -- url     : https://prove2.me/theorems/47a7cb7d-b10a-5575-b417-bfacbb6d7644

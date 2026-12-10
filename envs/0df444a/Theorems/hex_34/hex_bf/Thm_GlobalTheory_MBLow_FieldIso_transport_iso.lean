@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_bf.Thm_GlobalTheory_MBLow_FieldIso_transport_iso
 -- name    : GlobalTheory.MBLow.FieldIso.transport_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:15:46.707963+00:00
 -- url     : https://prove2.me/theorems/34bf9813-40c7-556e-9c92-546ca0f5b80d

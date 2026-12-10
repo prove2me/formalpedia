@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a4.Thm_GlobalTheory_DualCon_BaseChange_toBase_ofBase
 -- name    : GlobalTheory.DualCon.BaseChange.toBase_ofBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:40:55.387559+00:00
 -- url     : https://prove2.me/theorems/89a472be-007f-5a13-bd73-e4b437ee8433

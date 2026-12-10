@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_2f.Thm_GlobalTheory_BigOn_Exp_placesAt
 -- name    : GlobalTheory.BigOn.Exp.placesAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:50:10.609136+00:00
 -- url     : https://prove2.me/theorems/a72ff416-7dd3-514b-b5ff-f4a1c4d04987

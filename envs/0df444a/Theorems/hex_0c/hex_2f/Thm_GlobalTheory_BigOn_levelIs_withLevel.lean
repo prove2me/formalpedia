@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2f.Thm_GlobalTheory_BigOn_levelIs_withLevel
 -- name    : GlobalTheory.BigOn.levelIs_withLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:42:28.731852+00:00
 -- url     : https://prove2.me/theorems/0c2ff85d-9aa6-5009-8987-f2e3f824ca83

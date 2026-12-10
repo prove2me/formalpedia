@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_bf.Thm_GlobalTheory_ResidueEisenstein_ChartU_uMat_mul_Z
 -- name    : GlobalTheory.ResidueEisenstein.ChartU.uMat_mul_Z
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:20:12.356678+00:00
 -- url     : https://prove2.me/theorems/4ebf5982-4737-5d6c-9938-58864b069cde

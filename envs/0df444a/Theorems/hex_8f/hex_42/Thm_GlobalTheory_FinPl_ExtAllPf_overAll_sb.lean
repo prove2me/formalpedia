@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_42.Thm_GlobalTheory_FinPl_ExtAllPf_overAll_sb
 -- name    : GlobalTheory.FinPl.ExtAllPf.overAll_sb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:47:39.488977+00:00
 -- url     : https://prove2.me/theorems/8f426e72-3abd-55ce-8125-1ec1260a4eee

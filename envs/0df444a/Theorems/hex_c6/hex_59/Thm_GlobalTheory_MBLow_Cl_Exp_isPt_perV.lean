@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_59.Thm_GlobalTheory_MBLow_Cl_Exp_isPt_perV
 -- name    : GlobalTheory.MBLow.Cl.Exp.isPt_perV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:20:01.873066+00:00
 -- url     : https://prove2.me/theorems/c65950f6-6f26-5381-9624-793a1e8c875d

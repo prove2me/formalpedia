@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_1d.Thm_GlobalTheory_LabPinTop_labTie_of_series
 -- name    : GlobalTheory.LabPinTop.labTie_of_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:09:01.279981+00:00
 -- url     : https://prove2.me/theorems/081d6068-fbd3-5631-8340-4cb4de9316ec

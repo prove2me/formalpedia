@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a6.Thm_GlobalTheory_CharKer_pullTop_comp_apply
 -- name    : GlobalTheory.CharKer.pullTop_comp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:42:15.105591+00:00
 -- url     : https://prove2.me/theorems/dda66c06-d60d-5720-a6d3-9191e073e1a3

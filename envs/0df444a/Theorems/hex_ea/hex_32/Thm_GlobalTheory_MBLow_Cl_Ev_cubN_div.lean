@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_32.Thm_GlobalTheory_MBLow_Cl_Ev_cubN_div
 -- name    : GlobalTheory.MBLow.Cl.Ev.cubN_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:46:44.867205+00:00
 -- url     : https://prove2.me/theorems/ea323a9f-00f7-509e-9a93-481ca62e6393

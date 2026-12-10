@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_8b.Thm_GlobalTheory_SeeSaw_kBack_of_classData
 -- name    : GlobalTheory.SeeSaw.kBack_of_classData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:44:53.783728+00:00
 -- url     : https://prove2.me/theorems/a78b8e8f-bcec-58d1-b6b7-2a1147650c86

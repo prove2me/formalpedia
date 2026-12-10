@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_82.Thm_GlobalTheory_CompanionTheory_GrowthConv_toGL_inv
 -- name    : GlobalTheory.CompanionTheory.GrowthConv.toGL_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:40:15.905112+00:00
 -- url     : https://prove2.me/theorems/cd828099-e2e7-5382-9b59-a5364d0fda06

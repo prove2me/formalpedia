@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_de.Thm_GlobalTheory_NondegSpread_cls_translDiff
 -- name    : GlobalTheory.NondegSpread.cls_translDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:15:55.099622+00:00
 -- url     : https://prove2.me/theorems/76de11ac-6913-5ca7-823d-19764c721689

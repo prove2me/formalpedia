@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_2b.Thm_GlobalTheory_ProjDrop_isSelfInter_zero_of_dim_lt
 -- name    : GlobalTheory.ProjDrop.isSelfInter_zero_of_dim_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:48:57.388963+00:00
 -- url     : https://prove2.me/theorems/c82b033c-bc12-5d02-944b-9c72c59d004f

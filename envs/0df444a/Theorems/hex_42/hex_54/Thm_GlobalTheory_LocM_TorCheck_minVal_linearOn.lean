@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_54.Thm_GlobalTheory_LocM_TorCheck_minVal_linearOn
 -- name    : GlobalTheory.LocM.TorCheck.minVal_linearOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:13:38.977465+00:00
 -- url     : https://prove2.me/theorems/4254be24-55ff-583f-a5a9-8295583709b6

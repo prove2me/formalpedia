@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_67.Thm_GlobalTheory_VacLinW_vac_linW
 -- name    : GlobalTheory.VacLinW.vac_linW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:55.33766+00:00
 -- url     : https://prove2.me/theorems/9967cfe9-d4d1-584d-8fb1-ea380486610d

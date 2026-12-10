@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a5.Thm_GlobalTheory_T_exists_frame_conjugate_level_symmetricLevel
 -- name    : GlobalTheory.T.exists_frame_conjugate_level_symmetricLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:05:14.560463+00:00
 -- url     : https://prove2.me/theorems/89a51765-9899-5bc3-999d-1f623ccff639

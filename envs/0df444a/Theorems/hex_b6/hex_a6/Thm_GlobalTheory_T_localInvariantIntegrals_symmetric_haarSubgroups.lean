@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a6.Thm_GlobalTheory_T_localInvariantIntegrals_symmetric_haarSubgroups
 -- name    : GlobalTheory.T.localInvariantIntegrals_symmetric_haarSubgroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:07:53.596035+00:00
 -- url     : https://prove2.me/theorems/b6a6e31c-8e1e-558d-982b-e3efdac53ebd

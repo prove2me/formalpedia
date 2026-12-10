@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_1e.Thm_GlobalTheory_GLSlice_exists_slice_space
 -- name    : GlobalTheory.GLSlice.exists_slice_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:36:37.522947+00:00
 -- url     : https://prove2.me/theorems/031e5f2d-c8b0-5011-a2e9-1ee3cb19b832

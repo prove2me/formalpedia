@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_aa.Thm_CrystallinePoints_Pd_isPerfPair_of_surjective
 -- name    : CrystallinePoints.Pd.isPerfPair_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:18:57.487173+00:00
 -- url     : https://prove2.me/theorems/26aa1798-e43b-5233-971e-c13ba1c54c2d

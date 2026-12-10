@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e8.Thm_Formalism_L2_Col_th_prk
 -- name    : Formalism.L2.Col.th_prk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:33:27.058923+00:00
 -- url     : https://prove2.me/theorems/38e8b826-0368-531d-871b-7fb52a95e590

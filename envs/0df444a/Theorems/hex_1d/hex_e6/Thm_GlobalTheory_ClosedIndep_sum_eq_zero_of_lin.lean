@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e6.Thm_GlobalTheory_ClosedIndep_sum_eq_zero_of_lin
 -- name    : GlobalTheory.ClosedIndep.sum_eq_zero_of_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:09:00.193015+00:00
 -- url     : https://prove2.me/theorems/1de61f29-7bf6-5f62-9b43-6fc708d9c2fe

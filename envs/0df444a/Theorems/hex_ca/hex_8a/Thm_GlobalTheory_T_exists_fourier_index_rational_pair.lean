@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_8a.Thm_GlobalTheory_T_exists_fourier_index_rational_pair
 -- name    : GlobalTheory.T.exists_fourier_index_rational_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:13:05.767969+00:00
 -- url     : https://prove2.me/theorems/ca8a0ee2-f6c0-51ad-bd97-f4a6f9d94509

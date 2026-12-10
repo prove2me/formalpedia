@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d9.Thm_GlobalTheory_T_exists_frameConstants_of_heckeChoice_without_chain
 -- name    : GlobalTheory.T.exists_frameConstants_of_heckeChoice_without_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:36:03.174076+00:00
 -- url     : https://prove2.me/theorems/e3d9086f-40b5-50fa-b80c-caf18ac2c114

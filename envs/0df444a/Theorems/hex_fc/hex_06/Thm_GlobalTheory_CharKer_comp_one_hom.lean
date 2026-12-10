@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_06.Thm_GlobalTheory_CharKer_comp_one_hom
 -- name    : GlobalTheory.CharKer.comp_one_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:36:53.854562+00:00
 -- url     : https://prove2.me/theorems/fc06d010-753e-55d0-a159-2a65116f4156

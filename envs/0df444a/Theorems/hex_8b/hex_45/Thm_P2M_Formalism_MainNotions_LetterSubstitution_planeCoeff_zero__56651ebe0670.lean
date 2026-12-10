@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_45.Thm_P2M_Formalism_MainNotions_LetterSubstitution_planeCoeff_zero__56651ebe0670
 -- name    : P2M_Formalism_MainNotions_LetterSubstitution_planeCoeff_zero__56651ebe0670
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:36:20.199825+00:00
 -- url     : https://prove2.me/theorems/8b45e33b-b0de-53a8-8ddc-a35596752a6c

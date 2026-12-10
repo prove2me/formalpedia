@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e7.Thm_Formalism_MainNotions_Proposition5Numerics_kapFl_le
 -- name    : Formalism.MainNotions.Proposition5Numerics.kapFl_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:01:15.483913+00:00
 -- url     : https://prove2.me/theorems/b3e7f93a-e6d5-5109-b685-ab475f26009b

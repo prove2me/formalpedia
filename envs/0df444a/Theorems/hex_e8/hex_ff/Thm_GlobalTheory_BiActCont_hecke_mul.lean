@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ff.Thm_GlobalTheory_BiActCont_hecke_mul
 -- name    : GlobalTheory.BiActCont.hecke_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:33:42.249597+00:00
 -- url     : https://prove2.me/theorems/e8ff0db9-01b3-59ed-9b34-de535f703d79

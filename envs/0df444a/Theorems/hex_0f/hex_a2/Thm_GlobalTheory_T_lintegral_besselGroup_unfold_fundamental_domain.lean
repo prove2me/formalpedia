@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a2.Thm_GlobalTheory_T_lintegral_besselGroup_unfold_fundamental_domain
 -- name    : GlobalTheory.T.lintegral_besselGroup_unfold_fundamental_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:37:19.566499+00:00
 -- url     : https://prove2.me/theorems/0fa2d54a-9646-5efd-95c3-dd69089f55ac

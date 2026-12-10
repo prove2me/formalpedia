@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_11.Thm_GlobalTheory_T_genericThetaExpansion_scalar_ne_zero
 -- name    : GlobalTheory.T.genericThetaExpansion_scalar_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:49:22.470435+00:00
 -- url     : https://prove2.me/theorems/b5115156-e0db-588d-af5a-65d9bff85212

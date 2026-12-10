@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_5c.Thm_GlobalTheory_T_kodairaSpencer_pairing_symmetric
 -- name    : GlobalTheory.T.kodairaSpencer_pairing_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:15:42.496944+00:00
 -- url     : https://prove2.me/theorems/d45cebe2-458a-59b0-9ba6-732244010254

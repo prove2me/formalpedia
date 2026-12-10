@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_cb.Thm_GlobalTheory_DualCon_fam_ev_param
 -- name    : GlobalTheory.DualCon.fam_ev_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:37:15.19161+00:00
 -- url     : https://prove2.me/theorems/53cb85e6-423f-5098-ae5e-4520c5e9d681

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_56.Thm_GlobalTheory_PtId_ad_value_ofFive
 -- name    : GlobalTheory.PtId.ad_value_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:14:09.456567+00:00
 -- url     : https://prove2.me/theorems/cc567e33-4fdf-5f2d-9cf1-2e6f94b79882

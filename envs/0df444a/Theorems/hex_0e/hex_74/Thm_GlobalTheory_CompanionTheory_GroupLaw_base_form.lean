@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_74.Thm_GlobalTheory_CompanionTheory_GroupLaw_base_form
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.base_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:08:00.267708+00:00
 -- url     : https://prove2.me/theorems/0e74ad31-0892-51c6-ad74-9d947f9a19b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c4.Thm_GlobalTheory_T_exists_integer_exponent_section_of_chart_regular
 -- name    : GlobalTheory.T.exists_integer_exponent_section_of_chart_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:12:56.008681+00:00
 -- url     : https://prove2.me/theorems/bbc4145a-d443-5e28-92a5-ba8393660943

@@ -12218,39 +12218,39 @@
 {"parent": "AccelPPM.FPR.weak_duality_D", "child": "AccelPPM_FPR_IsMaximalMonotone", "via": ["solution", "statement"]}
 {"parent": "AccelPPM.FPR.weak_duality_D", "child": "AccelPPM_FPR_boundBD", "via": ["solution", "statement"]}
 {"parent": "AccelPPM.FPR.weak_duality_D", "child": "AccelPPM_FPR_kimCoeff", "via": ["solution"]}
-{"parent": "AccelSGDGrowth.eq_4_14", "child": "AccelSGDGrowth_IsDAMPlusRun", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.eq_4_15_4_16", "child": "AccelSGDGrowth_ClassF", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.eq_4_15_4_16", "child": "AccelSGDGrowth_IsDAMPlusRun", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.eq_4_15_4_16", "child": "AccelSGDGrowth_gapV", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.eq_4_7", "child": "AccelSGDGrowth_cumWeight", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.eq_4_7", "child": "AccelSGDGrowth_phiStar", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.jensen_theorem_5_1", "child": "AccelSGDGrowth_TailDAMSetting", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.jensen_theorem_5_1", "child": "AccelSGDGrowth_tailAverage", "via": ["statement"]}
+{"parent": "AccelSGDGrowth.eq_4_14", "child": "AccelSGDGrowth_IsDAMPlusRun", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.eq_4_15_4_16", "child": "AccelSGDGrowth_ClassF", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.eq_4_15_4_16", "child": "AccelSGDGrowth_IsDAMPlusRun", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.eq_4_15_4_16", "child": "AccelSGDGrowth_gapV", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.eq_4_7", "child": "AccelSGDGrowth_cumWeight", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.eq_4_7", "child": "AccelSGDGrowth_phiStar", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.jensen_theorem_5_1", "child": "AccelSGDGrowth_TailDAMSetting", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.jensen_theorem_5_1", "child": "AccelSGDGrowth_tailAverage", "via": ["solution", "statement"]}
 {"parent": "AccelSGDGrowth.lemma_2_1", "child": "AccelSGDGrowth_ClassFInf", "via": ["solution", "statement"]}
 {"parent": "AccelSGDGrowth.lemma_2_2", "child": "AccelSGDGrowth_ClassF", "via": ["solution", "statement"]}
-{"parent": "AccelSGDGrowth.lemma_4_1", "child": "AccelSGDGrowth_ClassF", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.lemma_4_1", "child": "AccelSGDGrowth_lowerL", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.lemma_4_2", "child": "AccelSGDGrowth_ClassF", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.lemma_4_2", "child": "AccelSGDGrowth_IsDAMPlusRun", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.lemma_4_2", "child": "AccelSGDGrowth_lowerL", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.moment_bounds_schedule", "child": "AccelSGDGrowth_TailDAMSetting", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.moment_bounds_schedule", "child": "AccelSGDGrowth_gapV", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.moment_integrability", "child": "AccelSGDGrowth_ClassF", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.moment_integrability", "child": "AccelSGDGrowth_GrowthCondition", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.moment_integrability", "child": "AccelSGDGrowth_IsDAMPlusRun", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.moment_integrability", "child": "AccelSGDGrowth_lowerL", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.proposition_5_1", "child": "AccelSGDGrowth_scheduleR", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.proposition_5_1", "child": "AccelSGDGrowth_totalWeight", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.recursion_theorem_5_1", "child": "AccelSGDGrowth_ClassF", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.recursion_theorem_5_1", "child": "AccelSGDGrowth_GrowthCondition", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.recursion_theorem_5_1", "child": "AccelSGDGrowth_IsDAMPlusRun", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.recursion_theorem_5_1", "child": "AccelSGDGrowth_gapV", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.theorem_4_1", "child": "AccelSGDGrowth_ClassF", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.theorem_4_1", "child": "AccelSGDGrowth_GrowthCondition", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.theorem_4_1", "child": "AccelSGDGrowth_IsDAMPlusRun", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.theorem_4_1", "child": "AccelSGDGrowth_gapV", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.theorem_5_1", "child": "AccelSGDGrowth_TailDAMSetting", "via": ["statement"]}
-{"parent": "AccelSGDGrowth.theorem_5_1", "child": "AccelSGDGrowth_tailAverage", "via": ["statement"]}
+{"parent": "AccelSGDGrowth.lemma_4_1", "child": "AccelSGDGrowth_ClassF", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.lemma_4_1", "child": "AccelSGDGrowth_lowerL", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.lemma_4_2", "child": "AccelSGDGrowth_ClassF", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.lemma_4_2", "child": "AccelSGDGrowth_IsDAMPlusRun", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.lemma_4_2", "child": "AccelSGDGrowth_lowerL", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.moment_bounds_schedule", "child": "AccelSGDGrowth_TailDAMSetting", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.moment_bounds_schedule", "child": "AccelSGDGrowth_gapV", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.moment_integrability", "child": "AccelSGDGrowth_ClassF", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.moment_integrability", "child": "AccelSGDGrowth_GrowthCondition", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.moment_integrability", "child": "AccelSGDGrowth_IsDAMPlusRun", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.moment_integrability", "child": "AccelSGDGrowth_lowerL", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.proposition_5_1", "child": "AccelSGDGrowth_scheduleR", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.proposition_5_1", "child": "AccelSGDGrowth_totalWeight", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.recursion_theorem_5_1", "child": "AccelSGDGrowth_ClassF", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.recursion_theorem_5_1", "child": "AccelSGDGrowth_GrowthCondition", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.recursion_theorem_5_1", "child": "AccelSGDGrowth_IsDAMPlusRun", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.recursion_theorem_5_1", "child": "AccelSGDGrowth_gapV", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.theorem_4_1", "child": "AccelSGDGrowth_ClassF", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.theorem_4_1", "child": "AccelSGDGrowth_GrowthCondition", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.theorem_4_1", "child": "AccelSGDGrowth_IsDAMPlusRun", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.theorem_4_1", "child": "AccelSGDGrowth_gapV", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.theorem_5_1", "child": "AccelSGDGrowth_TailDAMSetting", "via": ["solution", "statement"]}
+{"parent": "AccelSGDGrowth.theorem_5_1", "child": "AccelSGDGrowth_tailAverage", "via": ["solution", "statement"]}
 {"parent": "AccelSGDGrowth.unique_minimizer", "child": "AccelSGDGrowth_ClassF", "via": ["solution", "statement"]}
 {"parent": "AccelSGDGrowth_IsDAMPlusRun", "child": "AccelSGDGrowth_cumWeight", "via": ["statement"]}
 {"parent": "AccelSGDGrowth_IsDAMPlusRun", "child": "AccelSGDGrowth_phiStar", "via": ["statement"]}

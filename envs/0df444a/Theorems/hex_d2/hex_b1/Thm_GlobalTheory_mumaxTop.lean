@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_b1.Thm_GlobalTheory_mumaxTop
 -- name    : GlobalTheory.mumaxTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:24:43.260995+00:00
 -- url     : https://prove2.me/theorems/d2b1739e-711e-5f04-b155-094780897aae

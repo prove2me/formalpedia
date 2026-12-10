@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_5d.Thm_GlobalTheory_NondegSpread_eq_one_of_generic_nondeg
 -- name    : GlobalTheory.NondegSpread.eq_one_of_generic_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:15:56.325648+00:00
 -- url     : https://prove2.me/theorems/765da413-1e50-5d89-a45a-44316b5ed8bf

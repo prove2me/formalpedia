@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_1f.Thm_GlobalTheory_VMove_seeSaw_iteratedIntegrand_vacuumForm_base_points_alt
 -- name    : GlobalTheory.VMove.seeSaw_iteratedIntegrand_vacuumForm_base_points_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:54.962663+00:00
 -- url     : https://prove2.me/theorems/141f4d9e-25f2-5cde-aac0-2b6245998aec

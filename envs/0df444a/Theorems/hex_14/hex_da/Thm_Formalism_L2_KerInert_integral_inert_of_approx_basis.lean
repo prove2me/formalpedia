@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_da.Thm_Formalism_L2_KerInert_integral_inert_of_approx_basis
 -- name    : Formalism.L2.KerInert.integral_inert_of_approx_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:08:06.47611+00:00
 -- url     : https://prove2.me/theorems/14dafd26-e088-57df-9ce2-3cf63708dae4

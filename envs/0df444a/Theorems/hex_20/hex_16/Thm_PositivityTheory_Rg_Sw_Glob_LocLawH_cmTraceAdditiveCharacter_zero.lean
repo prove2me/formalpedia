@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_16.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_cmTraceAdditiveCharacter_zero
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.cmTraceAdditiveCharacter_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:11:35.328958+00:00
 -- url     : https://prove2.me/theorems/2016e19d-0a9b-5a22-9f87-e703b7ccb97c

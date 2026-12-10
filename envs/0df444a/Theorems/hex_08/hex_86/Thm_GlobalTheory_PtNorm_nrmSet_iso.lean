@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_86.Thm_GlobalTheory_PtNorm_nrmSet_iso
 -- name    : GlobalTheory.PtNorm.nrmSet_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:07:39.667874+00:00
 -- url     : https://prove2.me/theorems/08863d9c-66c7-5df8-82ff-7db312402b28

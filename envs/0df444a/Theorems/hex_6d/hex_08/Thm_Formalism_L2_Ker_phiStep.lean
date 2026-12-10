@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_08.Thm_Formalism_L2_Ker_phiStep
 -- name    : Formalism.L2.Ker.phiStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:28:49.878107+00:00
 -- url     : https://prove2.me/theorems/6d0808b4-478d-565c-84d6-ae5aec9025ab

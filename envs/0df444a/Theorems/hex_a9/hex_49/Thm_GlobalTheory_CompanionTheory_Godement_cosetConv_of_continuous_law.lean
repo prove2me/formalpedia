@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_49.Thm_GlobalTheory_CompanionTheory_Godement_cosetConv_of_continuous_law
 -- name    : GlobalTheory.CompanionTheory.Godement.cosetConv_of_continuous_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:14:14.866127+00:00
 -- url     : https://prove2.me/theorems/a949cc97-e0d9-5cc4-a604-6680d6531621

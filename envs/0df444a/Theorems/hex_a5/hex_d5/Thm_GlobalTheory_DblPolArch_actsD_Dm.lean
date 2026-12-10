@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d5.Thm_GlobalTheory_DblPolArch_actsD_Dm
 -- name    : GlobalTheory.DblPolArch.actsD_Dm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:45:36.752525+00:00
 -- url     : https://prove2.me/theorems/a5d53bd0-4430-5478-bf69-ca9c4958dbe9

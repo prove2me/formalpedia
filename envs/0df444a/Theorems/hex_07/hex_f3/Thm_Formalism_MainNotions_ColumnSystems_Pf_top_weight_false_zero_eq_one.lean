@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f3.Thm_Formalism_MainNotions_ColumnSystems_Pf_top_weight_false_zero_eq_one
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.top_weight_false_zero_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:10:21.922912+00:00
 -- url     : https://prove2.me/theorems/07f3472a-0785-58ba-b044-47d15ba5a663

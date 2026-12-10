@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6e.Thm_GlobalTheory_DblTargetRestrictCore_restrict_core_k
 -- name    : GlobalTheory.DblTargetRestrictCore.restrict_core_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:12:27.028306+00:00
 -- url     : https://prove2.me/theorems/ca6e3a9c-d565-59dd-9d4d-b7e01b3a9a74

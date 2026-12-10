@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_9f.Thm_GlobalTheory_T_exists_puncturedDisc_injective_evalAtPoint
 -- name    : GlobalTheory.T.exists_puncturedDisc_injective_evalAtPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:15:32.430003+00:00
 -- url     : https://prove2.me/theorems/329f42ae-daf3-5041-8952-b9ad28cfdf55

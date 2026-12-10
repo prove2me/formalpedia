@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_59.Thm_GlobalTheory_MassLink_StabLink_inclAF_injective
 -- name    : GlobalTheory.MassLink.StabLink.inclAF_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:12:06.710034+00:00
 -- url     : https://prove2.me/theorems/fb59358d-f5bf-5238-969a-1e36a1d9454b

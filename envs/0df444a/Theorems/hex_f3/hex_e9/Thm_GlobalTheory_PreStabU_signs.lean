@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_e9.Thm_GlobalTheory_PreStabU_signs
 -- name    : GlobalTheory.PreStabU.signs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:22:30.645233+00:00
 -- url     : https://prove2.me/theorems/f3e99777-3074-599a-885c-36ad634cf030

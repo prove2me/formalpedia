@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_46.Thm_GlobalTheory_HTShiftPf_prime_mem
 -- name    : GlobalTheory.HTShiftPf.prime_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:18:56.638548+00:00
 -- url     : https://prove2.me/theorems/a5468678-6770-53dc-a402-6d0a5f6acec8

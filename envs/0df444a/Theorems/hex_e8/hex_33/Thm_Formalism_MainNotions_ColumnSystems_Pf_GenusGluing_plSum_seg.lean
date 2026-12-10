@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_33.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_plSum_seg
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.plSum_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:50:49.930615+00:00
 -- url     : https://prove2.me/theorems/e8332b93-74ad-5814-a12c-e938ffa19c88

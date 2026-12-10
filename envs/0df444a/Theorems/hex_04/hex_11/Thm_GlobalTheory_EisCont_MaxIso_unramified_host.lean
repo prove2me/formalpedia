@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_11.Thm_GlobalTheory_EisCont_MaxIso_unramified_host
 -- name    : GlobalTheory.EisCont.MaxIso.unramified_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:45:38.655644+00:00
 -- url     : https://prove2.me/theorems/0411cd75-9c10-5f03-a9d6-372a111dab89

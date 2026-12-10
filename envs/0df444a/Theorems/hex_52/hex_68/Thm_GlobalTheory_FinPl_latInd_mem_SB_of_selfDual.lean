@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_68.Thm_GlobalTheory_FinPl_latInd_mem_SB_of_selfDual
 -- name    : GlobalTheory.FinPl.latInd_mem_SB_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:06:56.08482+00:00
 -- url     : https://prove2.me/theorems/5268bf30-8ae7-5cb9-af92-d3c63a9a8158

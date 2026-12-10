@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_be.Thm_GlobalTheory_HCF_bounded_on_band_of_cuspidal
 -- name    : GlobalTheory.HCF.bounded_on_band_of_cuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:13:26.309146+00:00
 -- url     : https://prove2.me/theorems/92beff45-2dec-512d-b95b-951f06bb36ed

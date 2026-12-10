@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_48.Thm_GlobalTheory_HorFrame_combDer_fst
 -- name    : GlobalTheory.HorFrame.combDer_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:42:38.092213+00:00
 -- url     : https://prove2.me/theorems/1448c9e2-62cc-54a9-9b9d-0023eeb41df0

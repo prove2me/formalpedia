@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_8e.Thm_GlobalTheory_SphEis_cover_unipRad
 -- name    : GlobalTheory.SphEis.cover_unipRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:08:26.91295+00:00
 -- url     : https://prove2.me/theorems/6c8e69f6-721c-57fa-a9ac-47b14cc0bb1b

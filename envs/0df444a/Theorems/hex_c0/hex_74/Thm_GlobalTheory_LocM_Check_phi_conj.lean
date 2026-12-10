@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_74.Thm_GlobalTheory_LocM_Check_phi_conj
 -- name    : GlobalTheory.LocM.Check.phi_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:40:16.687345+00:00
 -- url     : https://prove2.me/theorems/c074b5cc-a192-5525-b89d-372ec10fa36f

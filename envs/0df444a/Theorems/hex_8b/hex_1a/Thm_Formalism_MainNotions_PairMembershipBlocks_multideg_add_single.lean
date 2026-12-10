@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_1a.Thm_Formalism_MainNotions_PairMembershipBlocks_multideg_add_single
 -- name    : Formalism.MainNotions.PairMembershipBlocks.multideg_add_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:09:48.95258+00:00
 -- url     : https://prove2.me/theorems/8b1a342e-45d2-51b3-ac58-57b9dacec815

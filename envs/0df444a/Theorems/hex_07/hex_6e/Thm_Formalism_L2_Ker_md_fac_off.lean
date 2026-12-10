@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_6e.Thm_Formalism_L2_Ker_md_fac_off
 -- name    : Formalism.L2.Ker.md_fac_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:05:26.647623+00:00
 -- url     : https://prove2.me/theorems/076ebf50-fe0c-54eb-95f7-4b0064cf8c6c

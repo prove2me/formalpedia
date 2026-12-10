@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a1.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_sum_deg_le
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.sum_deg_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:51:26.382933+00:00
 -- url     : https://prove2.me/theorems/dea1f4c4-6b98-560b-b880-82bc978b19cb

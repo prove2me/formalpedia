@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b4.Thm_CrystallinePoints_Pd_perfect_ring_of
 -- name    : CrystallinePoints.Pd.perfect_ring_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:18:07.529099+00:00
 -- url     : https://prove2.me/theorems/17b4133d-e088-56ea-abc1-0b544d4970af

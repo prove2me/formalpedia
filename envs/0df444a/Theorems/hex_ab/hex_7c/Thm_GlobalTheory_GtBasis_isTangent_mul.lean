@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7c.Thm_GlobalTheory_GtBasis_isTangent_mul
 -- name    : GlobalTheory.GtBasis.isTangent_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:15:59.082841+00:00
 -- url     : https://prove2.me/theorems/ab7cdac0-913b-5591-8f2f-b20a2a8034c0

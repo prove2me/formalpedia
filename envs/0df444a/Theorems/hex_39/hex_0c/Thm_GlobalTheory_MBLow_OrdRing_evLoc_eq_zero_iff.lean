@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0c.Thm_GlobalTheory_MBLow_OrdRing_evLoc_eq_zero_iff
 -- name    : GlobalTheory.MBLow.OrdRing.evLoc_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:24:41.546765+00:00
 -- url     : https://prove2.me/theorems/390c548d-b063-538b-b275-fc84bc2c3b44

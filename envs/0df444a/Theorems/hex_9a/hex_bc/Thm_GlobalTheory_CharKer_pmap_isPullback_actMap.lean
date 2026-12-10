@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_bc.Thm_GlobalTheory_CharKer_pmap_isPullback_actMap
 -- name    : GlobalTheory.CharKer.pmap_isPullback_actMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:12:17.215481+00:00
 -- url     : https://prove2.me/theorems/9abcdbf1-7a52-5c73-b664-31ede7014dd7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_85.Thm_GlobalTheory_DescNorm_rhoW_fst
 -- name    : GlobalTheory.DescNorm.rhoW_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:12:25.469923+00:00
 -- url     : https://prove2.me/theorems/a085a8fa-0d74-5f78-8d5b-70cc031437be

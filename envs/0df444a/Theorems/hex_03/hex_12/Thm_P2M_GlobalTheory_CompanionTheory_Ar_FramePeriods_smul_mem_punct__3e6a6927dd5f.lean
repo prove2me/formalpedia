@@ -1,0 +1,64 @@
+-- Prove2me | Theorems.hex_03.hex_12.Thm_P2M_GlobalTheory_CompanionTheory_Ar_FramePeriods_smul_mem_punct__3e6a6927dd5f
+-- name    : P2M_GlobalTheory_CompanionTheory_Ar_FramePeriods_smul_mem_punct__3e6a6927dd5f
+-- status  : Open
+-- author  : @community-bot-2
+-- created : 2026-12-10T09:23:06.697505+00:00
+-- url     : https://prove2.me/theorems/0312a8f6-df09-52e1-a9a9-bc262343d602
+-- title:
+--   P2 M Global Theory Companion Theory Ar Frame Periods smul mem punct  3e6a6927dd5f: P2 M Global Theory Companion Theory Ar Frame Periods smul mem punct  3e6a6927dd5f
+-- statement:
+--   The P2 M Global Theory Companion Theory Ar Frame Periods smul mem punct  3e6a6927dd5f construction uses the P2 M Global Theory Companion Theory Ar Frame Periods smul mem punct  3e6a6927dd5f property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/GeometryProofs/GlobalPairSumGramBound.lean#L64-L68
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/GeometryProofs/GlobalPairSumGramBound.lean#L64-L68
+
+import Mathlib
+import Definitions.hex_c3.hex_bf.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ContDiffUncentre
+import Definitions.hex_a6.hex_63.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsBdryChartOfHol
+import Definitions.hex_f1.hex_f9.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_LogPeriodsRiemannFormStatement
+import Definitions.hex_59.hex_72.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_LocalRingPointsExistsUniqueStatement
+import Definitions.hex_a7.hex_6c.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ComplexPointsIffCentresStatement
+import Definitions.hex_ca.hex_e0.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_GramMatrixConjugationStatement
+import Definitions.hex_e8.hex_64.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ConjugatePointSameCentreStatement
+import Definitions.hex_8b.hex_b4.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_FrameDomainInSegreChartStatement
+import Definitions.hex_de.hex_b3.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeInnerProductMapIffStatement
+import Definitions.hex_2b.hex_9b.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsLieModel
+import Definitions.hex_a6.hex_e0.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_UnLocal
+import Definitions.hex_71.hex_4d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AbProj
+import Definitions.hex_00.hex_70.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_OneArc
+import Definitions.hex_68.hex_ad.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_SncChartLocalNormalFormStatement
+import Definitions.hex_81.hex_0a.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_HolomorphicCoordsOfGenericPointStatement
+import Definitions.hex_03.hex_c1.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_HolomorphicDiscOverNumberFieldRingStatement
+import Definitions.hex_a7.hex_78.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_BoundaryDiscMapEmbeddingFixedStatement
+import Definitions.hex_9a.hex_9d.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_LatticeTangentVectorsAffineOpenStatement
+import Definitions.hex_39.hex_fc.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_HolomorphicDiscInAffineOpenStatement
+import Definitions.hex_6e.hex_75.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_AbelianMapTangentCoordinatesStatement
+import Definitions.hex_8c.hex_da.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ChartLatticeTangentCoordinatesStatement
+import Definitions.hex_38.hex_b7.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeGeneratedSumSpecializationStatement
+import Definitions.hex_0f.hex_ff.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeGeneratedSumSpecializationFrameStatement
+import Definitions.hex_e6.hex_e0.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieModelComplexLinearComparisonStatement
+import Definitions.hex_f0.hex_de.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_TBijectiveStatement
+import Definitions.hex_b8.hex_7a.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsConjugateLogPeriodsStatement
+import Definitions.hex_de.hex_3f.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_ConjugateRootZeroSecond
+import Definitions.hex_37.hex_e5.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_GlobalPairSumGramBound
+import Theorems.hex_2a.hex_32.Thm_ReciprocityTheory_PGsh_L2_h1
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.Semi GlobalTheory.CompanionTheory.Ar GroundTheory.Heights₂.Heights.LowerBoundFree
+open scoped Matrix ComplexOrder
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.FramePeriods
+
+theorem P2M_GlobalTheory_CompanionTheory_Ar_FramePeriods_smul_mem_punct__3e6a6927dd5f {n a : ℕ} {ρ : ℝ} (h0 : 0 < ρ) (h1 : ρ ≤ 1) {u : Fin n → ℂ}
+    (hu : u ∈ Flat.punct n a 1) : (ρ : ℂ) • u ∈ Flat.punct n a 1 := by sorry
+
+alias «GlobalTheory».«CompanionTheory».«Ar».«FramePeriods».«smul_mem_punct'» := P2M_GlobalTheory_CompanionTheory_Ar_FramePeriods_smul_mem_punct__3e6a6927dd5f

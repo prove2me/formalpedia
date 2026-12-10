@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_62.Thm_GlobalTheory_Published_AbelianDualCrystal_polForm_unique
 -- name    : GlobalTheory.Published.AbelianDualCrystal.polForm_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:06:58.165311+00:00
 -- url     : https://prove2.me/theorems/f7623b8e-ed8a-5ec0-8988-ef9d3381f719

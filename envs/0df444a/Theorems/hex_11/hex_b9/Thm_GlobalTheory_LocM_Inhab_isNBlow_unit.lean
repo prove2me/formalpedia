@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b9.Thm_GlobalTheory_LocM_Inhab_isNBlow_unit
 -- name    : GlobalTheory.LocM.Inhab.isNBlow_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:08:25.633531+00:00
 -- url     : https://prove2.me/theorems/11b992c6-301c-55ff-95e4-2a99432f9692

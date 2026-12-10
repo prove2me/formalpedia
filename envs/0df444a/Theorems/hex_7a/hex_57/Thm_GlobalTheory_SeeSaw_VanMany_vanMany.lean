@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_57.Thm_GlobalTheory_SeeSaw_VanMany_vanMany
 -- name    : GlobalTheory.SeeSaw.VanMany.vanMany
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:29:54.042088+00:00
 -- url     : https://prove2.me/theorems/7a577d4a-ea62-5411-9c69-9b5901d1fdbd

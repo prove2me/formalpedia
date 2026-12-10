@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_aa.Thm_P2M_Formalism_MainNotions_PairMembershipBlocks_valS_congr3__5a55febfad62
 -- name    : P2M_Formalism_MainNotions_PairMembershipBlocks_valS_congr3__5a55febfad62
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:39:39.544324+00:00
 -- url     : https://prove2.me/theorems/71aa078f-46f1-53bf-a248-2747cbcfd7d3

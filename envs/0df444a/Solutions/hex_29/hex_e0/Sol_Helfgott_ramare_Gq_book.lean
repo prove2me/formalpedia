@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.ramare_Gq_book
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-10T02:46:19.629249+00:00
 -- url     : https://prove2.me/submissions/2dfa46ab-2dee-46b1-9cda-78228eb4c7a8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_09.hex_d3.Def_Helfgott_LargeSieveWeights

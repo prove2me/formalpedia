@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_78.Thm_GlobalTheory_CompanionTheory_ThTot_OneRow_pr_eq
 -- name    : GlobalTheory.CompanionTheory.ThTot.OneRow.pr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:54:16.162763+00:00
 -- url     : https://prove2.me/theorems/1b78a4d0-c699-5245-a9bd-15adc2ffd5b4

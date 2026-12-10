@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_39.Thm_GlobalTheory_DownInert_unrCorr_inert
 -- name    : GlobalTheory.DownInert.unrCorr_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:06:07.846036+00:00
 -- url     : https://prove2.me/theorems/44394558-21a2-5f17-a71e-69cf77470133

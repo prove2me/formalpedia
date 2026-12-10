@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_47.Thm_GlobalTheory_CompanionTheory_GroupLaw_Bas_stein
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.Bas.stein
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:06:56.637188+00:00
 -- url     : https://prove2.me/theorems/76475e06-94d1-5526-8da0-56d6da1e9196

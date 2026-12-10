@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_bb.Thm_GlobalTheory_CompanionTheory_FJE_fold_parseval
 -- name    : GlobalTheory.CompanionTheory.FJE.fold_parseval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:10:44.607484+00:00
 -- url     : https://prove2.me/theorems/abbb0a20-c2cf-5cbf-882b-ebfc523714ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_87.Thm_Golovanov2026ParallelSum_commutator_criterion
 -- name    : Golovanov2026ParallelSum.commutator_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:44:28.55524+00:00
 -- url     : https://prove2.me/theorems/cd871062-dfde-5c5e-94c8-876d964a56c9

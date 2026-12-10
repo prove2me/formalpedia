@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ee.Thm_GlobalTheory_AbDual_transport
 -- name    : GlobalTheory.AbDual.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:01:15.915696+00:00
 -- url     : https://prove2.me/theorems/04eee3f7-d7cd-598a-90c9-118fdacabc51

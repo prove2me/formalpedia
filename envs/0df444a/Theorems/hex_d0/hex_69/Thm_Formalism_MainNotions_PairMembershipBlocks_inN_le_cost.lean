@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_69.Thm_Formalism_MainNotions_PairMembershipBlocks_inN_le_cost
 -- name    : Formalism.MainNotions.PairMembershipBlocks.inN_le_cost
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:39:03.666648+00:00
 -- url     : https://prove2.me/theorems/d069aa5f-9ddd-5382-9517-2695c60071bf

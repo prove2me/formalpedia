@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e8.Thm_LeeHildebrand2026_ex1_G1
 -- name    : LeeHildebrand2026.ex1_G1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:27:07.600937+00:00
 -- url     : https://prove2.me/theorems/09e881c3-cc06-546c-a36f-6043e295e612

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_f6.Thm_GlobalTheory_T_dualNumberSectionValue_linearCombination
 -- name    : GlobalTheory.T.dualNumberSectionValue_linearCombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:15:52.838267+00:00
 -- url     : https://prove2.me/theorems/08f6d54d-afe4-54c6-8978-3759b7952a59

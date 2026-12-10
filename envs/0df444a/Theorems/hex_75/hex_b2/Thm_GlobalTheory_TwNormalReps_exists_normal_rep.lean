@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b2.Thm_GlobalTheory_TwNormalReps_exists_normal_rep
 -- name    : GlobalTheory.TwNormalReps.exists_normal_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:36:57.110006+00:00
 -- url     : https://prove2.me/theorems/75b2436d-3dbf-57dc-a76d-4715bff970a6

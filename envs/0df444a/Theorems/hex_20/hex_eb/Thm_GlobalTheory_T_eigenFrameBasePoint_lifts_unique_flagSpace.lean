@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_eb.Thm_GlobalTheory_T_eigenFrameBasePoint_lifts_unique_flagSpace
 -- name    : GlobalTheory.T.eigenFrameBasePoint_lifts_unique_flagSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:16:27.898131+00:00
 -- url     : https://prove2.me/theorems/20ebb2b4-d924-5e0b-9a7f-ef42a6517be5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_dc.Thm_GlobalTheory_MBLow_TranslateSection_mem_nonzeroLocus_of_isTwistPull
 -- name    : GlobalTheory.MBLow.TranslateSection.mem_nonzeroLocus_of_isTwistPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:16:12.860948+00:00
 -- url     : https://prove2.me/theorems/74dced82-cb56-5302-bef7-9a1ddbe10db7

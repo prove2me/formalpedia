@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_71.Thm_GlobalTheory_T_cuspidal_harishChandraFiniteForm_bounded_detNormBand
 -- name    : GlobalTheory.T.cuspidal_harishChandraFiniteForm_bounded_detNormBand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:10:41.676187+00:00
 -- url     : https://prove2.me/theorems/9c718cb0-e989-5058-891b-d11132faf096

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_54.Thm_PositivityTheory_Rg_Rs_Re_baseChangeDefinite_of_cmDatum_recLaws
 -- name    : PositivityTheory.Rg.Rs.Re.baseChangeDefinite_of_cmDatum_recLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:42:26.422423+00:00
 -- url     : https://prove2.me/theorems/3e548a00-ec68-5363-b42f-aebb4480b779

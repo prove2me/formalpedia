@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_0e.Thm_GlobalTheory_CharKer_appLE_map_top
 -- name    : GlobalTheory.CharKer.appLE_map_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:36:38.512306+00:00
 -- url     : https://prove2.me/theorems/210e8a1a-1a36-5c4f-a796-4f7e1fd58fce

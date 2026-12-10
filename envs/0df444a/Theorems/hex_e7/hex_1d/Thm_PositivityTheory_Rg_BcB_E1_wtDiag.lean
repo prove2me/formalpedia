@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1d.Thm_PositivityTheory_Rg_BcB_E1_wtDiag
 -- name    : PositivityTheory.Rg.BcB.E1.wtDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:27:20.723098+00:00
 -- url     : https://prove2.me/theorems/e71d8f92-e7c2-5327-92a0-f2d70ecd80c1

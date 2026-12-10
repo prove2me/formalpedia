@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_25.Thm_GlobalTheory_T_seeSaw_unfoldedSupport_fixedLevelPlaces
 -- name    : GlobalTheory.T.seeSaw_unfoldedSupport_fixedLevelPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:39:58.8874+00:00
 -- url     : https://prove2.me/theorems/bf253bfd-e97e-5f21-9767-5de1cdfa533b

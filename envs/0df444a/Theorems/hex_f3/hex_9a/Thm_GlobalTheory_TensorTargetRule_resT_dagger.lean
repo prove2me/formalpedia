@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9a.Thm_GlobalTheory_TensorTargetRule_resT_dagger
 -- name    : GlobalTheory.TensorTargetRule.resT_dagger
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:13:33.191634+00:00
 -- url     : https://prove2.me/theorems/f39a92a0-7409-576d-a785-d9b0aa866c8e

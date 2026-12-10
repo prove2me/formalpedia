@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ce.Thm_GlobalTheory_CompanionTheory_Ar_Flat_span_per_eq_top
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.span_per_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:07:24.233844+00:00
 -- url     : https://prove2.me/theorems/73ce88cb-3995-5a31-93fc-d0073b1d2501

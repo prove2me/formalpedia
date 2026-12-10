@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_36.Thm_Formalism_L2_Ker_phiQ_law
 -- name    : Formalism.L2.Ker.phiQ_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:41:50.125503+00:00
 -- url     : https://prove2.me/theorems/8a36c83d-23cc-5caf-99a0-6e2c8f88bdb3

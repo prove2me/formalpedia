@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ca.Thm_GlobalTheory_DualCon_hasRepAF_of_isEmpty
 -- name    : GlobalTheory.DualCon.hasRepAF_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:43:32.281589+00:00
 -- url     : https://prove2.me/theorems/8fcab503-eddc-5720-956c-05e850ebc64f

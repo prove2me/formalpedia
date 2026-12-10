@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_6c.Thm_GlobalTheory_T_generatorValue_linComb_change_of_charts
 -- name    : GlobalTheory.T.generatorValue_linComb_change_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:17:02.364723+00:00
 -- url     : https://prove2.me/theorems/9e6cb40f-fe6a-5e8d-a249-0cec168a7352

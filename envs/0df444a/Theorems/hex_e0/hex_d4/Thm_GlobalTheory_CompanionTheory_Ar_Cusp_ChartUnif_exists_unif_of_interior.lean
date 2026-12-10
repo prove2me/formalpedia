@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d4.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_ChartUnif_exists_unif_of_interior
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.ChartUnif.exists_unif_of_interior
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:08:25.239474+00:00
 -- url     : https://prove2.me/theorems/e0d454dc-d215-55c5-a3a5-abbb201ab26b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_55.Thm_GlobalTheory_GradedPieces_linInd_bc
 -- name    : GlobalTheory.GradedPieces.linInd_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:47:43.93908+00:00
 -- url     : https://prove2.me/theorems/5d5563c4-5339-5fa4-8a89-e8b6dbf95190

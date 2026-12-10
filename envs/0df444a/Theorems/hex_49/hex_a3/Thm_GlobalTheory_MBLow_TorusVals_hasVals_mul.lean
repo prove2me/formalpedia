@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a3.Thm_GlobalTheory_MBLow_TorusVals_hasVals_mul
 -- name    : GlobalTheory.MBLow.TorusVals.hasVals_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:10:20.331499+00:00
 -- url     : https://prove2.me/theorems/49a3451a-302e-575b-94cc-62e84f4cbfde

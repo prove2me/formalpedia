@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_fb.Thm_GlobalTheory_Mem_Col2_HAt_Dil_move_end
 -- name    : GlobalTheory.Mem.Col2.HAt.Dil.move_end
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:07:52.848729+00:00
 -- url     : https://prove2.me/theorems/d6fbe252-7c5f-5c17-9879-608829fbb858

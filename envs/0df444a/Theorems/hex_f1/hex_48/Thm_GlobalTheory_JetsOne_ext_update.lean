@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_48.Thm_GlobalTheory_JetsOne_ext_update
 -- name    : GlobalTheory.JetsOne.ext_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:18:39.104771+00:00
 -- url     : https://prove2.me/theorems/f1481948-0c0e-5aed-a60c-1b796a65116b

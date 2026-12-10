@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_7a.Thm_Kyprianou_Ch02_compensatedSmallJumpLimitCompletedL2VersionV1
 -- name    : Kyprianou.Ch02.compensatedSmallJumpLimitCompletedL2VersionV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T20:39:26.456136+00:00
 -- url     : https://prove2.me/theorems/227ad44c-61cf-430d-8ff3-7a8ebadceecb

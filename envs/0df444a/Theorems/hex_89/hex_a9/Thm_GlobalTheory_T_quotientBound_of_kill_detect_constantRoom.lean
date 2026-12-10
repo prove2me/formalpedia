@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a9.Thm_GlobalTheory_T_quotientBound_of_kill_detect_constantRoom
 -- name    : GlobalTheory.T.quotientBound_of_kill_detect_constantRoom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:50:53.053101+00:00
 -- url     : https://prove2.me/theorems/89a9109c-5965-57e4-bf2f-958307b0a523

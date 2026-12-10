@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e3.Thm_P2M_GlobalTheory_ResidueEisenstein_ChartU_cT_smul__998e801c3c32
 -- name    : P2M_GlobalTheory_ResidueEisenstein_ChartU_cT_smul__998e801c3c32
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:42:07.068162+00:00
 -- url     : https://prove2.me/theorems/24e30418-82ea-526a-b70c-a8ef3dfc6ef2

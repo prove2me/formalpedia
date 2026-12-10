@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fc.Thm_GlobalTheory_DualCon_FinAffAmple_finAff_of_isAmpleLB
 -- name    : GlobalTheory.DualCon.FinAffAmple.finAff_of_isAmpleLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:13:44.770991+00:00
 -- url     : https://prove2.me/theorems/60fcedbe-0e84-57a7-b60d-632a31c2977b

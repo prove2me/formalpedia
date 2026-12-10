@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_68.Thm_GlobalTheory_DiagThetaRule_ddr_rat
 -- name    : GlobalTheory.DiagThetaRule.ddr_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:43:08.359359+00:00
 -- url     : https://prove2.me/theorems/c9683028-d46e-545a-8f70-5cf37f4bf72b

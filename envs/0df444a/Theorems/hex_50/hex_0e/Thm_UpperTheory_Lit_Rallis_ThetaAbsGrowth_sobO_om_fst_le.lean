@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_0e.Thm_UpperTheory_Lit_Rallis_ThetaAbsGrowth_sobO_om_fst_le
 -- name    : UpperTheory.Lit.Rallis.ThetaAbsGrowth.sobO_om_fst_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:42:44.93554+00:00
 -- url     : https://prove2.me/theorems/500ef7c7-63f7-5ead-9b6a-affb3e336849

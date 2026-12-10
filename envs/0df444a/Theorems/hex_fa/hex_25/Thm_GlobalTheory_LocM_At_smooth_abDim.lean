@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_25.Thm_GlobalTheory_LocM_At_smooth_abDim
 -- name    : GlobalTheory.LocM.At.smooth_abDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:46:58.465756+00:00
 -- url     : https://prove2.me/theorems/fa254792-a658-58a1-854d-f7d549716fa8

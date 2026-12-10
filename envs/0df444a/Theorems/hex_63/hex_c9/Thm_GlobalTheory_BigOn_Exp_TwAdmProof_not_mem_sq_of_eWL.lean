@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c9.Thm_GlobalTheory_BigOn_Exp_TwAdmProof_not_mem_sq_of_eWL
 -- name    : GlobalTheory.BigOn.Exp.TwAdmProof.not_mem_sq_of_eWL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:46:30.620864+00:00
 -- url     : https://prove2.me/theorems/63c9dce8-8bc0-5686-9cfd-ab630ea43c32

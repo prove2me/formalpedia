@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_32.Thm_GlobalTheory_SeeSaw_perF_rel_of_steps
 -- name    : GlobalTheory.SeeSaw.perF_rel_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:28:56.814363+00:00
 -- url     : https://prove2.me/theorems/b932c32a-6dba-536e-95a6-316b0cc35462

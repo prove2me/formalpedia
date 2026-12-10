@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e6.Thm_GlobalTheory_T_class_conditions_core_from_mixedCoordinateFunction
 -- name    : GlobalTheory.T.class_conditions_core_from_mixedCoordinateFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:15:39.512773+00:00
 -- url     : https://prove2.me/theorems/9be6d140-e808-5262-9640-4b94616e05d9

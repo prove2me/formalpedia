@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_0f.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_compAt_atT_ne
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.compAt_atT_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:11:38.656874+00:00
 -- url     : https://prove2.me/theorems/2c0f36d8-c7da-531e-b0b5-9d3e5fc44da6

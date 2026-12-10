@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_52.Thm_GlobalTheory_LocM_tens_abLocus_subset
 -- name    : GlobalTheory.LocM.tens.abLocus_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:42:17.491397+00:00
 -- url     : https://prove2.me/theorems/e552c861-27d6-5722-94cf-fd435de9113e

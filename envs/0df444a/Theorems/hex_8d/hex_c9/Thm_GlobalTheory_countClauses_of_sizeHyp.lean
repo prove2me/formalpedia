@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c9.Thm_GlobalTheory_countClauses_of_sizeHyp
 -- name    : GlobalTheory.countClauses_of_sizeHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:34:18.539372+00:00
 -- url     : https://prove2.me/theorems/8dc924a3-96fc-5b24-80f7-ea1ed3302fb5

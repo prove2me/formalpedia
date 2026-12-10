@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_cc.Thm_GlobalTheory_GLOneVol_cR_comm
 -- name    : GlobalTheory.GLOneVol.cR_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:33:22.998671+00:00
 -- url     : https://prove2.me/theorems/b9cc86b7-2513-5e68-ae12-7c35737b5142

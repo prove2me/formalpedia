@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_2d.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_monomialSubstitution_zero
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.monomialSubstitution_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:32:08.970208+00:00
 -- url     : https://prove2.me/theorems/832d9b02-96d6-5696-8b60-9c14b5f38ebb

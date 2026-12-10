@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_99.Thm_GlobalTheory_LocM_tanForm_dUnit
 -- name    : GlobalTheory.LocM.tanForm_dUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:11:44.704091+00:00
 -- url     : https://prove2.me/theorems/5199d41d-d64e-58bb-896f-397cab78332c

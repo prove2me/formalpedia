@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6a.Thm_GlobalTheory_CompanionTheory_GrowthConv_continuous_lmul
 -- name    : GlobalTheory.CompanionTheory.GrowthConv.continuous_lmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:42:54.365917+00:00
 -- url     : https://prove2.me/theorems/5c6a4130-1122-5f98-8059-c6b9eb3e84e9

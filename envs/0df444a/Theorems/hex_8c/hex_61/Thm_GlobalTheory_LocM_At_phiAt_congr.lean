@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_61.Thm_GlobalTheory_LocM_At_phiAt_congr
 -- name    : GlobalTheory.LocM.At.phiAt_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:40:36.611481+00:00
 -- url     : https://prove2.me/theorems/8c61c545-451b-50ae-a91b-a3646b2d840f

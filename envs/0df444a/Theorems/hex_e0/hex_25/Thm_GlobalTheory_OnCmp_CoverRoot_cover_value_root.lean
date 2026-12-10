@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_25.Thm_GlobalTheory_OnCmp_CoverRoot_cover_value_root
 -- name    : GlobalTheory.OnCmp.CoverRoot.cover_value_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:25:16.847922+00:00
 -- url     : https://prove2.me/theorems/e0255489-14b4-57a6-9663-77d51c7f3c47

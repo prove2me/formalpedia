@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_2d.Thm_MainStatements_Hodge_Sh_smooth_tensor
 -- name    : MainStatements.Hodge.Sh.smooth_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:40:42.729945+00:00
 -- url     : https://prove2.me/theorems/f82daf87-1902-5595-a0c5-79cb8804f0ed

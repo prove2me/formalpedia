@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ba.Thm_UpperTheory_theta_transform_fock_model_eq_of_standard_char
 -- name    : UpperTheory.theta_transform_fock_model_eq_of_standard_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:45:49.779517+00:00
 -- url     : https://prove2.me/theorems/09badc37-fd39-5130-9354-2095e677e0b6

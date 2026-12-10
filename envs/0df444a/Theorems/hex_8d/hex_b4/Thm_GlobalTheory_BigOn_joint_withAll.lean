@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b4.Thm_GlobalTheory_BigOn_joint_withAll
 -- name    : GlobalTheory.BigOn.joint_withAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:46:46.524502+00:00
 -- url     : https://prove2.me/theorems/8db43ae3-deeb-54ea-9833-b5952e75b3ad

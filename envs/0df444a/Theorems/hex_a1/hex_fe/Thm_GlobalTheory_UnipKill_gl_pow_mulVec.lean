@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_fe.Thm_GlobalTheory_UnipKill_gl_pow_mulVec
 -- name    : GlobalTheory.UnipKill.gl_pow_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:37:55.531654+00:00
 -- url     : https://prove2.me/theorems/a1feec97-e683-5654-bef4-0ec991d91e01

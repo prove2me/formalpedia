@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_6a.Thm_GlobalTheory_BigOn_ontoX_of_onto
 -- name    : GlobalTheory.BigOn.ontoX_of_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:42:12.700526+00:00
 -- url     : https://prove2.me/theorems/e06abef9-1843-5c23-bbd6-fe9a696dcbac

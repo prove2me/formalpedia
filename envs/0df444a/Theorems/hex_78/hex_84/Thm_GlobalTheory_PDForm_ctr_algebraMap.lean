@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_84.Thm_GlobalTheory_PDForm_ctr_algebraMap
 -- name    : GlobalTheory.PDForm.ctr_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:13:49.631485+00:00
 -- url     : https://prove2.me/theorems/78846bd2-2dec-5d01-a6ab-82b664ce5a12

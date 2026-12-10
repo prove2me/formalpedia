@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_bc.Thm_GlobalTheory_MBLow_TanGauge_valR_gen_linComb
 -- name    : GlobalTheory.MBLow.TanGauge.valR_gen_linComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:16:27.655276+00:00
 -- url     : https://prove2.me/theorems/14bc3a7c-5782-51db-a964-121794cac7ee

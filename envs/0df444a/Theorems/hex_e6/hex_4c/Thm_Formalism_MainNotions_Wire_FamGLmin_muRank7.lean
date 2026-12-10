@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_4c.Thm_Formalism_MainNotions_Wire_FamGLmin_muRank7
 -- name    : Formalism.MainNotions.Wire.FamGLmin.muRank7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:45:14.431588+00:00
 -- url     : https://prove2.me/theorems/e64c1569-e52b-5ae8-b193-6786ab9b61eb

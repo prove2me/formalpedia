@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_97.Thm_GlobalTheory_JetsOne_exists_fine_chain
 -- name    : GlobalTheory.JetsOne.exists_fine_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:13:01.355264+00:00
 -- url     : https://prove2.me/theorems/f097ca7f-138e-5c6f-aa1a-e5f63692078a

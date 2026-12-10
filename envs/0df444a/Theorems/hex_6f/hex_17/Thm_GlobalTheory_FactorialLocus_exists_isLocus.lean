@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_17.Thm_GlobalTheory_FactorialLocus_exists_isLocus
 -- name    : GlobalTheory.FactorialLocus.exists_isLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:14:54.98869+00:00
 -- url     : https://prove2.me/theorems/6f172e4a-bd6e-5f91-a612-4f6d27550f0f

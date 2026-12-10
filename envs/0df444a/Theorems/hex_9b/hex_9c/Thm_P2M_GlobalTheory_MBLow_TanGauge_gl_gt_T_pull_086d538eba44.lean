@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_9c.Thm_P2M_GlobalTheory_MBLow_TanGauge_gl_gt_T_pull_086d538eba44
 -- name    : P2M_GlobalTheory_MBLow_TanGauge_gl_gt_T_pull_086d538eba44
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:35:13.855249+00:00
 -- url     : https://prove2.me/theorems/9b9cd5bb-fdb5-5c55-a5e3-ef035f7b27d6

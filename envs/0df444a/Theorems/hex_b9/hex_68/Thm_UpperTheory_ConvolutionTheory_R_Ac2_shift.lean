@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_68.Thm_UpperTheory_ConvolutionTheory_R_Ac2_shift
 -- name    : UpperTheory.ConvolutionTheory.R.Ac2.shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:44:35.609342+00:00
 -- url     : https://prove2.me/theorems/b9687d6b-482b-55e3-ad99-243bfbf5e789

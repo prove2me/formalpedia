@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_e2.Thm_Formalism_L2_SG_Pf_CarrierXAll_polys
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.polys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:39:56.533902+00:00
 -- url     : https://prove2.me/theorems/1be28bf2-34a0-59a7-9a9d-50127d227606

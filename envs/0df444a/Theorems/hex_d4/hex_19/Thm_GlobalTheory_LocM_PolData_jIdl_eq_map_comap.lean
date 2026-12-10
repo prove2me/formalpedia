@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_19.Thm_GlobalTheory_LocM_PolData_jIdl_eq_map_comap
 -- name    : GlobalTheory.LocM.PolData.jIdl_eq_map_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:41:22.453681+00:00
 -- url     : https://prove2.me/theorems/d419585f-9f8e-59b6-a2fd-de638690c0a5

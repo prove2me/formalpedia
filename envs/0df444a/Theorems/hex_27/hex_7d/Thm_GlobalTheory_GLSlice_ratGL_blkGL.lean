@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_7d.Thm_GlobalTheory_GLSlice_ratGL_blkGL
 -- name    : GlobalTheory.GLSlice.ratGL_blkGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:40:44.157602+00:00
 -- url     : https://prove2.me/theorems/277d324f-d43f-563b-bf67-f2efb0b0bd48

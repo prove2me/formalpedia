@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c4.Thm_CrystallinePoints_Pd_exists_mem_Fil_corr
 -- name    : CrystallinePoints.Pd.exists_mem_Fil_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:18:17.008866+00:00
 -- url     : https://prove2.me/theorems/6cc41316-7371-5ea5-90c9-90be649b7e7e

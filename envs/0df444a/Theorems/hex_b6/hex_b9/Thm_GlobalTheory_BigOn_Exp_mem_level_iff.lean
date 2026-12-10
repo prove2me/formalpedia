@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b9.Thm_GlobalTheory_BigOn_Exp_mem_level_iff
 -- name    : GlobalTheory.BigOn.Exp.mem_level_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:49:42.033311+00:00
 -- url     : https://prove2.me/theorems/b6b9899f-1487-5da7-863e-80b9510b26f3

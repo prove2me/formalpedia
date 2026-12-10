@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0a.Thm_GlobalTheory_T_sectionValue_genericTangent_eq_unit_mul_combination
 -- name    : GlobalTheory.T.sectionValue_genericTangent_eq_unit_mul_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:15:04.106455+00:00
 -- url     : https://prove2.me/theorems/c30a84d9-c3bb-54de-9b2b-30577b447d21

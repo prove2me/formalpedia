@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_45.Thm_P2M_GlobalTheory_CtrFil_rel_le_filDR__5d9730311c81
 -- name    : P2M_GlobalTheory_CtrFil_rel_le_filDR__5d9730311c81
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:13:47.566126+00:00
 -- url     : https://prove2.me/theorems/25453595-e3a0-5ac5-9e4b-a49a05cabab1

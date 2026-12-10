@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_a2.Thm_GlobalTheory_LocM_tens_kTriv
 -- name    : GlobalTheory.LocM.tens.kTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:46:13.436556+00:00
 -- url     : https://prove2.me/theorems/eaa288c5-d584-5898-974c-aae9c218d792

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_80.Thm_GlobalTheory_DescNorm_defect_eq_one_of_coboundary
 -- name    : GlobalTheory.DescNorm.defect_eq_one_of_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:37:18.20548+00:00
 -- url     : https://prove2.me/theorems/3280dd18-2146-53d8-a600-557ee54d9537

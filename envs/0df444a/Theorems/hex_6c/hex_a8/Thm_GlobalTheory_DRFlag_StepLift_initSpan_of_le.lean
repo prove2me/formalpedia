@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a8.Thm_GlobalTheory_DRFlag_StepLift_initSpan_of_le
 -- name    : GlobalTheory.DRFlag.StepLift.initSpan_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:15:30.957737+00:00
 -- url     : https://prove2.me/theorems/6ca8208d-ee51-59b4-b262-326387c905f4

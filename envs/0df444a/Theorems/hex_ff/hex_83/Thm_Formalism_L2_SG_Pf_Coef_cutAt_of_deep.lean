@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_83.Thm_Formalism_L2_SG_Pf_Coef_cutAt_of_deep
 -- name    : Formalism.L2.SG.Pf.Coef.cutAt_of_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:52:41.759312+00:00
 -- url     : https://prove2.me/theorems/ff83aab9-320e-526d-85e3-6bc961c8e2fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_22.Thm_Formalism_L2_GlobalTheoryTheory_ConcN_irr_of_count_sizes
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcN.irr_of_count_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:20:22.878486+00:00
 -- url     : https://prove2.me/theorems/71220a67-f3e5-59ea-b64d-4f2ad2ec6bd5

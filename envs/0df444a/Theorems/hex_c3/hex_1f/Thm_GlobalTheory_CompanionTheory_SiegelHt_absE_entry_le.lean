@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_1f.Thm_GlobalTheory_CompanionTheory_SiegelHt_absE_entry_le
 -- name    : GlobalTheory.CompanionTheory.SiegelHt.absE_entry_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:35:40.040509+00:00
 -- url     : https://prove2.me/theorems/c31f2b63-8e61-5c2c-b700-55522521d704

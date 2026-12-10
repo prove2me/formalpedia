@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_f3.Thm_P2M_GlobalTheory_CtrFil_ctr_algebraMap__2838ca1527dd
 -- name    : P2M_GlobalTheory_CtrFil_ctr_algebraMap__2838ca1527dd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:16:16.895727+00:00
 -- url     : https://prove2.me/theorems/35f39a0f-a1d3-5a21-9308-f3840d454627

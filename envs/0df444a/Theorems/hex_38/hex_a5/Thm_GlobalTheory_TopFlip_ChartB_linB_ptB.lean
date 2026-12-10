@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a5.Thm_GlobalTheory_TopFlip_ChartB_linB_ptB
 -- name    : GlobalTheory.TopFlip.ChartB.linB_ptB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:39:46.396325+00:00
 -- url     : https://prove2.me/theorems/38a5ba22-48e5-57af-a1ce-f57cfc172ed5

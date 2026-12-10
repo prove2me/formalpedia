@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e0.Thm_UpperTheory_theta_geometry_triple_schwartz
 -- name    : UpperTheory.theta_geometry_triple_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:36:19.027099+00:00
 -- url     : https://prove2.me/theorems/a7e0b0d2-c29a-5d03-8d5e-5ade508801f4

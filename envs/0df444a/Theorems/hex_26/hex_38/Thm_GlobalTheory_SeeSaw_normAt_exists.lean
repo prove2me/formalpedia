@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_38.Thm_GlobalTheory_SeeSaw_normAt_exists
 -- name    : GlobalTheory.SeeSaw.normAt_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:18:03.424212+00:00
 -- url     : https://prove2.me/theorems/26385e03-5946-5af3-b4ef-efeeb988c85e

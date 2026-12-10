@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_8e.Thm_GlobalTheory_DescNorm_RigidW_triple_ext
 -- name    : GlobalTheory.DescNorm.RigidW.triple_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:12:25.515473+00:00
 -- url     : https://prove2.me/theorems/f78eadfa-9b70-5972-92fa-5c86887d7524

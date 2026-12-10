@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_1f.Thm_GlobalTheory_IoConj_pG_map
 -- name    : GlobalTheory.IoConj.pG_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:43:07.261041+00:00
 -- url     : https://prove2.me/theorems/371f8997-30a1-5141-8028-b2a49dcc680f

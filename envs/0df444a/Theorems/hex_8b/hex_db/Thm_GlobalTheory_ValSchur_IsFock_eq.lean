@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_db.Thm_GlobalTheory_ValSchur_IsFock_eq
 -- name    : GlobalTheory.ValSchur.IsFock.eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:12:35.979657+00:00
 -- url     : https://prove2.me/theorems/8bdbde3c-ad9c-5dcf-b7a6-991217b1d4ad

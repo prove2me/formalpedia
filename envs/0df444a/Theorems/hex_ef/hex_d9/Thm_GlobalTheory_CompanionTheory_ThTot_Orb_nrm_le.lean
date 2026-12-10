@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d9.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_nrm_le
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.nrm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:34:58.695984+00:00
 -- url     : https://prove2.me/theorems/efd9fe55-b047-5e62-88d6-9875b6aa1dc2

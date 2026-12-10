@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_13.Thm_GlobalTheory_DualCon_cls_trans
 -- name    : GlobalTheory.DualCon.cls_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:36:50.753968+00:00
 -- url     : https://prove2.me/theorems/9213a047-5d07-5b65-b87c-06bed3464e2c

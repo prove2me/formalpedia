@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_91.Thm_GlobalTheory_MBLow_exists_localRing_of_order
 -- name    : GlobalTheory.MBLow.exists_localRing_of_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:20:59.942639+00:00
 -- url     : https://prove2.me/theorems/2b91c4a1-3ba8-552b-a66c-797d256a0905

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_43.Thm_GlobalTheory_T_exists_holomorphicFrameOrbit_lift_of_arc
 -- name    : GlobalTheory.T.exists_holomorphicFrameOrbit_lift_of_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:50:51.111371+00:00
 -- url     : https://prove2.me/theorems/e6435eaa-1cd0-584c-85db-ae0c94a53caa

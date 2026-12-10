@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_1e.Thm_GlobalTheory_FlatDescent_exists_unit_of_gm_eq
 -- name    : GlobalTheory.FlatDescent.exists_unit_of_gm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:18:55.2517+00:00
 -- url     : https://prove2.me/theorems/d41e645d-09ce-5c42-a2e6-6f1de3c7b13f

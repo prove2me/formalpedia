@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2f.Thm_GlobalTheory_LinBarExist_locCo_form
 -- name    : GlobalTheory.LinBarExist.locCo_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:14:44.463365+00:00
 -- url     : https://prove2.me/theorems/0a2f11eb-a213-5909-9a69-52e73a7e7591

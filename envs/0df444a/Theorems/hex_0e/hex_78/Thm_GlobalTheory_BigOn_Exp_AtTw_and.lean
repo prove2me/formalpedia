@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_78.Thm_GlobalTheory_BigOn_Exp_AtTw_and
 -- name    : GlobalTheory.BigOn.Exp.AtTw.and
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:14:41.825614+00:00
 -- url     : https://prove2.me/theorems/0e787de1-f1cd-5caf-9806-9c3a9f81a5dc

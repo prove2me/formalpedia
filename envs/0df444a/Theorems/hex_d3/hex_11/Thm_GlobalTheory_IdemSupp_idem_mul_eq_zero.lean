@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_11.Thm_GlobalTheory_IdemSupp_idem_mul_eq_zero
 -- name    : GlobalTheory.IdemSupp.idem_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:09:15.905136+00:00
 -- url     : https://prove2.me/theorems/d3118b6c-eae5-58cd-8aa5-ca5fe299da9e

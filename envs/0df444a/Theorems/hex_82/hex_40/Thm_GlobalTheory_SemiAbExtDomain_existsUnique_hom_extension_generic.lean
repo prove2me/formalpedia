@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_40.Thm_GlobalTheory_SemiAbExtDomain_existsUnique_hom_extension_generic
 -- name    : GlobalTheory.SemiAbExtDomain.existsUnique_hom_extension_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:54:44.500907+00:00
 -- url     : https://prove2.me/theorems/824041a2-b1dc-5f8b-be3f-652ee8e8e81a

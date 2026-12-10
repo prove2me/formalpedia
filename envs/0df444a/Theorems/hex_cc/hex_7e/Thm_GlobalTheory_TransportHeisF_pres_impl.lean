@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_7e.Thm_GlobalTheory_TransportHeisF_pres_impl
 -- name    : GlobalTheory.TransportHeisF.pres_impl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:21:20.252555+00:00
 -- url     : https://prove2.me/theorems/cc7e9066-67f4-58d6-9767-a55c02198d56

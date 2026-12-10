@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9c.Thm_GlobalTheory_SecJet_Orders_multinomial_topMon
 -- name    : GlobalTheory.SecJet.Orders.multinomial_topMon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:17:47.396396+00:00
 -- url     : https://prove2.me/theorems/9e9c03a8-4348-588c-8309-7c5d776bc95a

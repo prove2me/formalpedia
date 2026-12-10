@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_d3.Thm_P2M_GlobalTheory_ExtendClass_eq_of_gm___d05f23ea18b5
 -- name    : P2M_GlobalTheory_ExtendClass_eq_of_gm___d05f23ea18b5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:43:36.298204+00:00
 -- url     : https://prove2.me/theorems/3fd308c6-043d-55b1-b8db-c380c4e4157c

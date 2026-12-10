@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_0b.Thm_GlobalTheory_HCAlphaEll_exists_alpha_smoothing
 -- name    : GlobalTheory.HCAlphaEll.exists_alpha_smoothing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:31:36.211434+00:00
 -- url     : https://prove2.me/theorems/930be38f-3408-5c49-a363-257fae9d83f2

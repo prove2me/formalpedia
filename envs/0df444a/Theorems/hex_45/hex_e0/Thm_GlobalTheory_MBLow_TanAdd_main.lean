@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e0.Thm_GlobalTheory_MBLow_TanAdd_main
 -- name    : GlobalTheory.MBLow.TanAdd.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:49:40.079621+00:00
 -- url     : https://prove2.me/theorems/45e05f8c-e107-5316-9ecf-eacce3aba2af

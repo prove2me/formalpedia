@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_db.Thm_GlobalTheory_TrueCx_FlatConst_exists_key_four
 -- name    : GlobalTheory.TrueCx.FlatConst.exists_key_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:40:23.533834+00:00
 -- url     : https://prove2.me/theorems/90db9e2c-c93d-5c50-8917-f45567f23326

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_7c.Thm_GlobalTheory_CompanionTheory_GrowthConv_height_mul_le_bnd
 -- name    : GlobalTheory.CompanionTheory.GrowthConv.height_mul_le_bnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:09:56.356759+00:00
 -- url     : https://prove2.me/theorems/857c6e84-aa14-5fe0-aa43-844ba64b6b50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_56.Thm_GlobalTheory_SecJet_Orders_jetVal_comb
 -- name    : GlobalTheory.SecJet.Orders.jetVal_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:20:55.382937+00:00
 -- url     : https://prove2.me/theorems/f75627a5-7123-5b5e-8fa6-65b070616e78

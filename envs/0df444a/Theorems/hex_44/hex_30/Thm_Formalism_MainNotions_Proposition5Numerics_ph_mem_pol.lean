@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_30.Thm_Formalism_MainNotions_Proposition5Numerics_ph_mem_pol
 -- name    : Formalism.MainNotions.Proposition5Numerics.ph_mem_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:10:34.488955+00:00
 -- url     : https://prove2.me/theorems/44302422-9f0e-594c-8f6d-bb75146ef2ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7c.Thm_GlobalTheory_RayEv_natToLie_natLift
 -- name    : GlobalTheory.RayEv.natToLie_natLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:46:56.650552+00:00
 -- url     : https://prove2.me/theorems/3f7ce595-bd08-5685-883b-2efdeb7755e8

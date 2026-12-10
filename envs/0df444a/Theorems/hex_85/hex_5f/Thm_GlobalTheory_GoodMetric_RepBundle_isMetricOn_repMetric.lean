@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_5f.Thm_GlobalTheory_GoodMetric_RepBundle_isMetricOn_repMetric
 -- name    : GlobalTheory.GoodMetric.RepBundle.isMetricOn_repMetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:32:27.183597+00:00
 -- url     : https://prove2.me/theorems/855fb360-09a7-5fc5-9cc5-0c4e88444f2c

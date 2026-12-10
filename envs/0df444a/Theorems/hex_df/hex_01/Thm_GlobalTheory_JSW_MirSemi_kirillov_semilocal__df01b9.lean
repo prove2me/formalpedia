@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_01.Thm_GlobalTheory_JSW_MirSemi_kirillov_semilocal__df01b9
 -- name    : GlobalTheory.JSW.MirSemi.kirillov_semilocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:11:05.893478+00:00
 -- url     : https://prove2.me/theorems/df01b9fb-1615-5574-a795-208081f3d70a

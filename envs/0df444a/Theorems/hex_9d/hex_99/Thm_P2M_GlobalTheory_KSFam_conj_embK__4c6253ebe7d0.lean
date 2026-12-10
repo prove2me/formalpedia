@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_99.Thm_P2M_GlobalTheory_KSFam_conj_embK__4c6253ebe7d0
 -- name    : P2M_GlobalTheory_KSFam_conj_embK__4c6253ebe7d0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:45:29.229319+00:00
 -- url     : https://prove2.me/theorems/9d992335-434d-5cc9-a5b3-25c28d4e48b0

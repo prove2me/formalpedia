@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f6.Thm_GlobalTheory_AnisoCovol_continuous_centFlip
 -- name    : GlobalTheory.AnisoCovol.continuous_centFlip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:52:40.273943+00:00
 -- url     : https://prove2.me/theorems/c0f6c333-1bba-5210-954a-64e4ccc84a98

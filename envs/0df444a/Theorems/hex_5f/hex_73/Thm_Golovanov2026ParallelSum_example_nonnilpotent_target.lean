@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_73.Thm_Golovanov2026ParallelSum_example_nonnilpotent_target
 -- name    : Golovanov2026ParallelSum.example_nonnilpotent_target
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:45:03.653416+00:00
 -- url     : https://prove2.me/theorems/5f73ae2a-26fe-5036-a02e-dbbb91316dbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_4e.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_inBlock_iff
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.inBlock_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:30:46.246662+00:00
 -- url     : https://prove2.me/theorems/7f4e3222-ef8a-5b09-b58f-ab0a0e264d23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_da.Thm_PositivityTheory_Rg_Rs_gap_of
 -- name    : PositivityTheory.Rg.Rs.gap_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:22:28.359689+00:00
 -- url     : https://prove2.me/theorems/73da7f50-3884-5c7a-ace1-40f049f0d748

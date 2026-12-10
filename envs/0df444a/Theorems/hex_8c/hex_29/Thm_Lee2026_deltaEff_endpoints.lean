@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_29.Thm_Lee2026_deltaEff_endpoints
 -- name    : Lee2026.deltaEff_endpoints
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:37:26.171273+00:00
 -- url     : https://prove2.me/theorems/8c29cc53-d6f0-5327-84d8-3fd3381178b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_76.Thm_GlobalTheory_KLFinite_kl_finite
 -- name    : GlobalTheory.KLFinite.kl_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:21:18.105822+00:00
 -- url     : https://prove2.me/theorems/4d766c33-1462-5887-ba26-4b7e2e1521e9

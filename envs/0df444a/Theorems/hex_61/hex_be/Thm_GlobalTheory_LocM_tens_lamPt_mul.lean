@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_be.Thm_GlobalTheory_LocM_tens_lamPt_mul
 -- name    : GlobalTheory.LocM.tens.lamPt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:43:28.714055+00:00
 -- url     : https://prove2.me/theorems/61be0ea5-870d-5398-9301-456bf24b1bc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_4d.Thm_GlobalTheory_Core_Rk_IP_lagr_eq_lagr
 -- name    : GlobalTheory.Core.Rk.IP.lagr_eq_lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:34:36.613431+00:00
 -- url     : https://prove2.me/theorems/874d3805-dbf2-574f-a731-c7ce720dfa01

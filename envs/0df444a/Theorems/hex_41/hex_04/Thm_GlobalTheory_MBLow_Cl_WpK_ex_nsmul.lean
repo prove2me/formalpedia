@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_04.Thm_GlobalTheory_MBLow_Cl_WpK_ex_nsmul
 -- name    : GlobalTheory.MBLow.Cl.WpK.ex_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:04:59.577515+00:00
 -- url     : https://prove2.me/theorems/4104470e-984a-572b-9243-6b8cc1646ad4

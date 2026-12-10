@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d4.Thm_GlobalTheory_LocM_comap_eq_ofIdealTop
 -- name    : GlobalTheory.LocM.comap_eq_ofIdealTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:16:53.478317+00:00
 -- url     : https://prove2.me/theorems/bdd4ea5d-de34-55c8-b7ad-e8b51d5e73f6

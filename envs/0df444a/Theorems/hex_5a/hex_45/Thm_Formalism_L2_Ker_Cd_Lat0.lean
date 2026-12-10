@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_45.Thm_Formalism_L2_Ker_Cd_Lat0
 -- name    : Formalism.L2.Ker.Cd.Lat0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:03:30.976807+00:00
 -- url     : https://prove2.me/theorems/5a458da9-5c23-5fd5-b63d-54719d00439a

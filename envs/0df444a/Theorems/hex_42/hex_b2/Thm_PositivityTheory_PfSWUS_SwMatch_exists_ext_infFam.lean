@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b2.Thm_PositivityTheory_PfSWUS_SwMatch_exists_ext_infFam
 -- name    : PositivityTheory.PfSWUS.SwMatch.exists_ext_infFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:41:06.335916+00:00
 -- url     : https://prove2.me/theorems/42b2320d-3447-56f1-8023-eeffce492a91

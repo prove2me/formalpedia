@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_58.Thm_GlobalTheory_BigOn_thetaRowData_pins_splitPart
 -- name    : GlobalTheory.BigOn.thetaRowData_pins_splitPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:16:42.563348+00:00
 -- url     : https://prove2.me/theorems/1058d36c-ed99-5831-b8af-481fd5b40f4a

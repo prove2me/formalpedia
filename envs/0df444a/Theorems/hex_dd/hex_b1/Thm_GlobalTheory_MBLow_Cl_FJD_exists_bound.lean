@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b1.Thm_GlobalTheory_MBLow_Cl_FJD_exists_bound
 -- name    : GlobalTheory.MBLow.Cl.FJD.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:06:09.262388+00:00
 -- url     : https://prove2.me/theorems/ddb19eda-8317-53a4-bf79-8ad41a2bb54d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ab.Thm_GlobalTheory_DRFlag_StepInt_exists_basis_succ
 -- name    : GlobalTheory.DRFlag.StepInt.exists_basis_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:43:37.389724+00:00
 -- url     : https://prove2.me/theorems/70ab2103-d743-5afb-98e8-3a4e482f5ec3

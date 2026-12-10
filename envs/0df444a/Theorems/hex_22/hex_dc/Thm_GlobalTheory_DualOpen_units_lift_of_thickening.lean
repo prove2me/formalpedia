@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_dc.Thm_GlobalTheory_DualOpen_units_lift_of_thickening
 -- name    : GlobalTheory.DualOpen.units_lift_of_thickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:10:05.447375+00:00
 -- url     : https://prove2.me/theorems/22dc2f30-c0bd-5f0c-a2ce-28ad682f40aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_e1.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_noMon_eq_zero
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.noMon_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:34:11.198642+00:00
 -- url     : https://prove2.me/theorems/b1e1a7a3-e6af-59ab-98e0-44d6c0bb8b61

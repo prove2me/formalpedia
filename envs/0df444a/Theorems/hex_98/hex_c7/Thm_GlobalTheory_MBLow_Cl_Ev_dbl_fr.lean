@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c7.Thm_GlobalTheory_MBLow_Cl_Ev_dbl_fr
 -- name    : GlobalTheory.MBLow.Cl.Ev.dbl_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:10:31.596613+00:00
 -- url     : https://prove2.me/theorems/98c7a292-c464-54bd-827f-23c1cfa42114

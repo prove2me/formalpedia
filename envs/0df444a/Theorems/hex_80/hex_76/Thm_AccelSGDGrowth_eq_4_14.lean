@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_76.Thm_AccelSGDGrowth_eq_4_14
 -- name    : AccelSGDGrowth.eq_4_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T02:32:28.411187+00:00
 -- url     : https://prove2.me/theorems/8076d53f-5634-4a54-aa26-c04977fc1cec

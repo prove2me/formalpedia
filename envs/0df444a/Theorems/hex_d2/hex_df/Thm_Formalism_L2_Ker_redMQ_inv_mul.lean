@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_df.Thm_Formalism_L2_Ker_redMQ_inv_mul
 -- name    : Formalism.L2.Ker.redMQ_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:46:19.794575+00:00
 -- url     : https://prove2.me/theorems/d2dfc32c-3062-571c-ae19-f64259ca61e4

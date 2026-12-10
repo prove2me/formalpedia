@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_94.Thm_GlobalTheory_T_genericCharacter_eq_realPartChar_on_bumpSupport
 -- name    : GlobalTheory.T.genericCharacter_eq_realPartChar_on_bumpSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:20:23.273257+00:00
 -- url     : https://prove2.me/theorems/ff94a6e4-14da-5121-b9e3-8d6658b35e30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9e.Thm_GlobalTheory_T_thetaKeyRule_scale_section_pow_eight
 -- name    : GlobalTheory.T.thetaKeyRule_scale_section_pow_eight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:44:08.005655+00:00
 -- url     : https://prove2.me/theorems/349ef984-85f6-5078-a5a7-52cf20753fef

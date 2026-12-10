@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_22.Thm_GlobalTheory_DoublingTheta_boxS_apply
 -- name    : GlobalTheory.DoublingTheta.boxS_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:03:30.446761+00:00
 -- url     : https://prove2.me/theorems/0022d5a1-f1ec-5b84-a5c8-b2832daf892a

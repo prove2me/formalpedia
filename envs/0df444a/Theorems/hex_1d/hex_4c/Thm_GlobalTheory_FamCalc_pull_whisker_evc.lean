@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_4c.Thm_GlobalTheory_FamCalc_pull_whisker_evc
 -- name    : GlobalTheory.FamCalc.pull_whisker_evc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:42:39.099711+00:00
 -- url     : https://prove2.me/theorems/1d4cbba9-8453-5cd5-9bdc-941d54f66b50

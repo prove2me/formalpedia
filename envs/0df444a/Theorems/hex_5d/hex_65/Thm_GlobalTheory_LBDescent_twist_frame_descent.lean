@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_65.Thm_GlobalTheory_LBDescent_twist_frame_descent
 -- name    : GlobalTheory.LBDescent.twist_frame_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:47:48.898482+00:00
 -- url     : https://prove2.me/theorems/5d6560d6-9463-5838-88a5-83b650afb04a

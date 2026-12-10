@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f7.Thm_GlobalTheory_IkedaSch_sch_ikeda
 -- name    : GlobalTheory.IkedaSch.sch_ikeda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T06:17:06.793673+00:00
 -- url     : https://prove2.me/theorems/7ff7fe73-c443-5a93-8c0d-8e55140860c8

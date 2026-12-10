@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_78.Thm_GlobalTheory_PtNorm_isFiniteQC_homMod
 -- name    : GlobalTheory.PtNorm.isFiniteQC_homMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:10:39.046052+00:00
 -- url     : https://prove2.me/theorems/0a781fa4-4cc0-574c-a8d4-7212fa92638d

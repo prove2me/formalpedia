@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5d.Thm_GlobalTheory_TensorTargetRule_cj_boxT
 -- name    : GlobalTheory.TensorTargetRule.cj_boxT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:21:06.169815+00:00
 -- url     : https://prove2.me/theorems/2c5d8976-d4be-5d37-abe0-88ba1f5edf94

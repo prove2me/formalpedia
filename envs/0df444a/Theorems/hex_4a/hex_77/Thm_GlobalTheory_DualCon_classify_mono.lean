@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_77.Thm_GlobalTheory_DualCon_classify_mono
 -- name    : GlobalTheory.DualCon.classify_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:43:45.186649+00:00
 -- url     : https://prove2.me/theorems/4a7718b9-eb60-5158-9824-b2b5113df483

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f7.Thm_Formalism_L2_Col_twLocChar_mul_unit
 -- name    : Formalism.L2.Col.twLocChar_mul_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:41:23.45479+00:00
 -- url     : https://prove2.me/theorems/eff7bc2b-b87d-5011-b08d-8f03bc57c56c

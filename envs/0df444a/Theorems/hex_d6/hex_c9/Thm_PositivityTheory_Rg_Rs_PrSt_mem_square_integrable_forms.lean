@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c9.Thm_PositivityTheory_Rg_Rs_PrSt_mem_square_integrable_forms
 -- name    : PositivityTheory.Rg.Rs.PrSt.mem_square_integrable_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:11:41.469357+00:00
 -- url     : https://prove2.me/theorems/d6c925a3-6286-5d02-bfa8-73235d7186f1

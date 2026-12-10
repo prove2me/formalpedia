@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_6e.Thm_GlobalTheory_MBLow_Cl_MulFrame_cv_nsmul
 -- name    : GlobalTheory.MBLow.Cl.MulFrame.cv_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:12:17.433824+00:00
 -- url     : https://prove2.me/theorems/9e6e2e42-f994-5dbf-b3b2-d5ba654df486

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_fb.Thm_GlobalTheory_Unf_EvalInv_exists_uni
 -- name    : GlobalTheory.Unf.EvalInv.exists_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:18:10.89358+00:00
 -- url     : https://prove2.me/theorems/67fb5872-8afe-5728-873f-ca463c54791f

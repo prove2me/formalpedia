@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b5.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_lamMM_smul
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.lamMM_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:29:04.670358+00:00
 -- url     : https://prove2.me/theorems/57b5bd32-086e-52c3-9c6f-b9692c07f0ef

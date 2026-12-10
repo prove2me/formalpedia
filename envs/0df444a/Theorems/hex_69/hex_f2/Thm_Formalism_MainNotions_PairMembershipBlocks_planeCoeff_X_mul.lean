@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f2.Thm_Formalism_MainNotions_PairMembershipBlocks_planeCoeff_X_mul
 -- name    : Formalism.MainNotions.PairMembershipBlocks.planeCoeff_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:10:02.033581+00:00
 -- url     : https://prove2.me/theorems/69f28e0b-a36e-512b-bf77-940d8eee8a63

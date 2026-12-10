@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_cf.Thm_GlobalTheory_weight_split_places
 -- name    : GlobalTheory.weight_split_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:51:40.141726+00:00
 -- url     : https://prove2.me/theorems/70cfa3cd-8b14-5eef-b08f-aa876d4e9814

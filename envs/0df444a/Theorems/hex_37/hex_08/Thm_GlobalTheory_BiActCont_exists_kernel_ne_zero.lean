@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_08.Thm_GlobalTheory_BiActCont_exists_kernel_ne_zero
 -- name    : GlobalTheory.BiActCont.exists_kernel_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:40:56.209835+00:00
 -- url     : https://prove2.me/theorems/370853e4-3d46-529a-a6b1-da94880dfd7e

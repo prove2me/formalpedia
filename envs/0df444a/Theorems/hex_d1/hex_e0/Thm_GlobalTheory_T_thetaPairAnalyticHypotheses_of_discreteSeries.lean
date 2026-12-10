@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e0.Thm_GlobalTheory_T_thetaPairAnalyticHypotheses_of_discreteSeries
 -- name    : GlobalTheory.T.thetaPairAnalyticHypotheses_of_discreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:18:10.624517+00:00
 -- url     : https://prove2.me/theorems/d1e012bc-5c41-5c04-861f-14c2a06690e5

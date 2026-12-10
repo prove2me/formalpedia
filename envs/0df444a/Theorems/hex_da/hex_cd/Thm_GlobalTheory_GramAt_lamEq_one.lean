@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_cd.Thm_GlobalTheory_GramAt_lamEq_one
 -- name    : GlobalTheory.GramAt.lamEq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:13:44.493712+00:00
 -- url     : https://prove2.me/theorems/dacd9ded-cfa0-5710-a132-5eee25528d08

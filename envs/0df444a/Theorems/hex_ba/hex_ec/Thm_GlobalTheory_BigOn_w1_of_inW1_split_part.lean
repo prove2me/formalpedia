@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ec.Thm_GlobalTheory_BigOn_w1_of_inW1_split_part
 -- name    : GlobalTheory.BigOn.w1_of_inW1_split_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:36:49.007606+00:00
 -- url     : https://prove2.me/theorems/baec5fad-9754-52a4-96ec-565b93c3b770

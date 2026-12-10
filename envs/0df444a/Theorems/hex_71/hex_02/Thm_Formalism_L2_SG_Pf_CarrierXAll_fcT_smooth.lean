@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_02.Thm_Formalism_L2_SG_Pf_CarrierXAll_fcT_smooth
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.fcT_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:34:36.667727+00:00
 -- url     : https://prove2.me/theorems/710267fb-0b29-5b4d-b6e9-dc0131abe1f3

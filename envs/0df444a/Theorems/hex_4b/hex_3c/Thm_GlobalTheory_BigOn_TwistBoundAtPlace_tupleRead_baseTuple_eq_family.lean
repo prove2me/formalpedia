@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_3c.Thm_GlobalTheory_BigOn_TwistBoundAtPlace_tupleRead_baseTuple_eq_family
 -- name    : GlobalTheory.BigOn.TwistBoundAtPlace.tupleRead_baseTuple_eq_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:42:59.09913+00:00
 -- url     : https://prove2.me/theorems/4b3c413e-c2ff-5e2b-81d1-55d98ab74759

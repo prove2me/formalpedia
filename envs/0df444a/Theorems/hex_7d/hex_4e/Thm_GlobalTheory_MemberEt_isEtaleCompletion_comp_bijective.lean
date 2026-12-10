@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4e.Thm_GlobalTheory_MemberEt_isEtaleCompletion_comp_bijective
 -- name    : GlobalTheory.MemberEt.isEtaleCompletion_comp_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:16:43.622789+00:00
 -- url     : https://prove2.me/theorems/7d4e1ea2-a16c-5c4f-a5fd-ff7d8e9d2579

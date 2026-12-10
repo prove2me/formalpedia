@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b9.Thm_GlobalTheory_CharExists_transfer
 -- name    : GlobalTheory.CharExists.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:43:46.673686+00:00
 -- url     : https://prove2.me/theorems/41b9dbff-1193-53d6-945a-d48ab884af67

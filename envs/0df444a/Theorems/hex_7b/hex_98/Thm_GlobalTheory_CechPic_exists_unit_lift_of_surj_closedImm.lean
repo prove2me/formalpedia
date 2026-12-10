@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_98.Thm_GlobalTheory_CechPic_exists_unit_lift_of_surj_closedImm
 -- name    : GlobalTheory.CechPic.exists_unit_lift_of_surj_closedImm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:47:06.165895+00:00
 -- url     : https://prove2.me/theorems/7b98fc67-646f-5f16-b31f-ac1f603738ed

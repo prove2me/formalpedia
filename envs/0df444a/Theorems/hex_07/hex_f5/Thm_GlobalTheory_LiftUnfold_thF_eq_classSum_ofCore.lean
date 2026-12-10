@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f5.Thm_GlobalTheory_LiftUnfold_thF_eq_classSum_ofCore
 -- name    : GlobalTheory.LiftUnfold.thF_eq_classSum_ofCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:08:33.043513+00:00
 -- url     : https://prove2.me/theorems/07f5bb97-f934-55b4-8acb-9c7a4c852712

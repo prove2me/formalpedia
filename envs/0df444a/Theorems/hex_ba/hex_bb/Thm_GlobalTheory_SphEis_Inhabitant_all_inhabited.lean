@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_bb.Thm_GlobalTheory_SphEis_Inhabitant_all_inhabited
 -- name    : GlobalTheory.SphEis.Inhabitant.all_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:36:52.199564+00:00
 -- url     : https://prove2.me/theorems/babbaa54-ca64-53e5-ba3c-aa5502f187a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_17.Thm_Formalism_MainNotions_PairMembershipBlocks_planeCoeff_pderiv
 -- name    : Formalism.MainNotions.PairMembershipBlocks.planeCoeff_pderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:32:23.78813+00:00
 -- url     : https://prove2.me/theorems/af170bff-5770-5415-b249-e0811172c291

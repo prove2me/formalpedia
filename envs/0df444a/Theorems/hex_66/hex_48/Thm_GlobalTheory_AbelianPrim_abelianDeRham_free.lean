@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_48.Thm_GlobalTheory_AbelianPrim_abelianDeRham_free
 -- name    : GlobalTheory.AbelianPrim.abelianDeRham_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:11:05.829021+00:00
 -- url     : https://prove2.me/theorems/6648858e-3060-5c9d-9344-c1df43ff166b

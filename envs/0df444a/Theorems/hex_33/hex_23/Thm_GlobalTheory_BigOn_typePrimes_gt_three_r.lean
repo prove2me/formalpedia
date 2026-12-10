@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_23.Thm_GlobalTheory_BigOn_typePrimes_gt_three_r
 -- name    : GlobalTheory.BigOn.typePrimes_gt_three_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:36:30.334345+00:00
 -- url     : https://prove2.me/theorems/3323faaf-cc4d-5f8c-9c2b-39c7fb075088

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_40.Thm_GlobalTheory_Cusp_ConjLevi_conj_maps
 -- name    : GlobalTheory.Cusp.ConjLevi.conj_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:04:00.603341+00:00
 -- url     : https://prove2.me/theorems/3640c409-9226-53e0-98d5-fd3b132a3452

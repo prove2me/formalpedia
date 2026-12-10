@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_58.Thm_GlobalTheory_VacShapeBd_coBar_onto
 -- name    : GlobalTheory.VacShapeBd.coBar_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:25:25.735536+00:00
 -- url     : https://prove2.me/theorems/be58a25e-44a5-52fc-9b5f-7d049ab4d0d0

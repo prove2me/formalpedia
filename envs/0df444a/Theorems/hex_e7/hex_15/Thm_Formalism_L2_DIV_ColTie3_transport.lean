@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_15.Thm_Formalism_L2_DIV_ColTie3_transport
 -- name    : Formalism.L2.DIV.ColTie3.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:10:07.754969+00:00
 -- url     : https://prove2.me/theorems/e715e012-d2da-551a-9510-2f137d1ba37b

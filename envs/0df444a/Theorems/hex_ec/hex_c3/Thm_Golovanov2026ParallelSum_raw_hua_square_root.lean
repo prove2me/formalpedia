@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c3.Thm_Golovanov2026ParallelSum_raw_hua_square_root
 -- name    : Golovanov2026ParallelSum.raw_hua_square_root
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:44:41.388983+00:00
 -- url     : https://prove2.me/theorems/ecc36321-8a90-51cf-8b32-6edfbb908a2c

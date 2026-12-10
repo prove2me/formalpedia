@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_48.Thm_P2M_GlobalTheory_IdemIsotropic_cT_sub__28197e1797c1
 -- name    : P2M_GlobalTheory_IdemIsotropic_cT_sub__28197e1797c1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:41:40.8016+00:00
 -- url     : https://prove2.me/theorems/2e488de1-be3e-5160-a79c-d8b6b4c47278

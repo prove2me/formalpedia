@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e2.Thm_GlobalTheory_LocM_Bdy_exists_bdat
 -- name    : GlobalTheory.LocM.Bdy.exists_bdat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:10:39.494707+00:00
 -- url     : https://prove2.me/theorems/71e2dea0-2b92-587d-abda-1f09dd0a53f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_22.Thm_GlobalTheory_Published_PoincareDeRhamDuality_Test_unit_hyp
 -- name    : GlobalTheory.Published.PoincareDeRhamDuality.Test.unit_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:42:13.224846+00:00
 -- url     : https://prove2.me/theorems/2f222b46-4309-56d3-9f9b-581af2d33416

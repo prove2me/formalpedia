@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_14.Thm_GlobalTheory_T_perfect_pairing_dual_symplectic
 -- name    : GlobalTheory.T.perfect_pairing_dual_symplectic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:49:12.648578+00:00
 -- url     : https://prove2.me/theorems/b914e3aa-0544-54e6-8173-7b80b83b420b

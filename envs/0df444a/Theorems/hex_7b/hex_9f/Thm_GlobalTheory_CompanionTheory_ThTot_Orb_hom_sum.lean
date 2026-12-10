@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9f.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_hom_sum
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.hom_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:34:44.585892+00:00
 -- url     : https://prove2.me/theorems/7b9fffb9-f681-5639-812d-5afacf1293e1

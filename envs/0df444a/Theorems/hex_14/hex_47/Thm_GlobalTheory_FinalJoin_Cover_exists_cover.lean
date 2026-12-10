@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_47.Thm_GlobalTheory_FinalJoin_Cover_exists_cover
 -- name    : GlobalTheory.FinalJoin.Cover.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:05:31.589388+00:00
 -- url     : https://prove2.me/theorems/1447a2eb-2662-53ab-a597-896c69235d4e

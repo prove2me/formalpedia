@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_16.Thm_GlobalTheory_T_existsUnique_genericFibreDualNumberPoint_of_model
 -- name    : GlobalTheory.T.existsUnique_genericFibreDualNumberPoint_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:46:41.343652+00:00
 -- url     : https://prove2.me/theorems/0f16d4c7-fd55-5d02-921d-93b1772bd6d1

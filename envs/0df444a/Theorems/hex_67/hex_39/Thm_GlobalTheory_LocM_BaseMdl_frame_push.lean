@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_39.Thm_GlobalTheory_LocM_BaseMdl_frame_push
 -- name    : GlobalTheory.LocM.BaseMdl.frame_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:49:09.580186+00:00
 -- url     : https://prove2.me/theorems/67398756-088a-566e-ab43-a3a439ec0c6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_cb.Thm_Formalism_MainNotions_Ext_Lw_mu0Tie_of_sym
 -- name    : Formalism.MainNotions.Ext.Lw.mu0Tie_of_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:47:08.56835+00:00
 -- url     : https://prove2.me/theorems/b7cb1380-cab3-5d7d-b563-6b513fa1980d

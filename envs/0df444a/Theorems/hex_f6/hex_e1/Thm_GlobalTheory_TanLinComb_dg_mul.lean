@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e1.Thm_GlobalTheory_TanLinComb_dg_mul
 -- name    : GlobalTheory.TanLinComb.dg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:35:12.118237+00:00
 -- url     : https://prove2.me/theorems/f6e15bc2-a5b9-5dc8-bf5a-fe33ddf25667

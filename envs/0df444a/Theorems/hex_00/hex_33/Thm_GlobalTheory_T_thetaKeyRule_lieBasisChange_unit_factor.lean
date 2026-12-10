@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_33.Thm_GlobalTheory_T_thetaKeyRule_lieBasisChange_unit_factor
 -- name    : GlobalTheory.T.thetaKeyRule_lieBasisChange_unit_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:49:16.65659+00:00
 -- url     : https://prove2.me/theorems/0033fd0c-866a-5856-b4f3-4026cd8acc1f

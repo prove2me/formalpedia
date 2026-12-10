@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_75.Thm_Formalism_L2_Col_mhl_split_bij
 -- name    : Formalism.L2.Col.mhl_split_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:07:30.901506+00:00
 -- url     : https://prove2.me/theorems/5b75d4b5-a148-5732-9640-6983ccadad71

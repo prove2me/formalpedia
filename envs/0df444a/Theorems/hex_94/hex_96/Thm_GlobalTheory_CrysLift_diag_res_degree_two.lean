@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_96.Thm_GlobalTheory_CrysLift_diag_res_degree_two
 -- name    : GlobalTheory.CrysLift.diag_res_degree_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:44:32.282111+00:00
 -- url     : https://prove2.me/theorems/94962ad5-182d-5ece-8c91-108be9af044d

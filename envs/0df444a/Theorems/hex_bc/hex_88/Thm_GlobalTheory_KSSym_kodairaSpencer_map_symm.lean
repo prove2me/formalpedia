@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_88.Thm_GlobalTheory_KSSym_kodairaSpencer_map_symm
 -- name    : GlobalTheory.KSSym.kodairaSpencer_map_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:14:15.754011+00:00
 -- url     : https://prove2.me/theorems/bc8841e0-33eb-5c96-8289-02bc0183b9e6

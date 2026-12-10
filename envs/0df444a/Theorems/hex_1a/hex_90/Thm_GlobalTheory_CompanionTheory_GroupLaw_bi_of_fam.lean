@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_90.Thm_GlobalTheory_CompanionTheory_GroupLaw_bi_of_fam
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.bi_of_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:22:51.150151+00:00
 -- url     : https://prove2.me/theorems/1a900f3a-192b-5a9d-b37d-08424d078e92

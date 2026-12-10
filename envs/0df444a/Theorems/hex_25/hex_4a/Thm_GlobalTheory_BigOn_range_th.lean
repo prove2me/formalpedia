@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_4a.Thm_GlobalTheory_BigOn_range_th
 -- name    : GlobalTheory.BigOn.range_th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:57:13.878897+00:00
 -- url     : https://prove2.me/theorems/254a8283-33b4-5150-9bef-54e162a62bf1

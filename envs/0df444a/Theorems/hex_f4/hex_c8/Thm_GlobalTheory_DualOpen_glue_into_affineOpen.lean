@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_c8.Thm_GlobalTheory_DualOpen_glue_into_affineOpen
 -- name    : GlobalTheory.DualOpen.glue_into_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:50:39.948303+00:00
 -- url     : https://prove2.me/theorems/f4c85ee2-fefe-5253-a5fc-24f90fa5b8f2

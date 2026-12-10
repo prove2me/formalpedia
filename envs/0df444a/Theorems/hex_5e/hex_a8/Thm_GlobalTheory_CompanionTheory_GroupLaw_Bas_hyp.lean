@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a8.Thm_GlobalTheory_CompanionTheory_GroupLaw_Bas_hyp
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.Bas.hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:43:08.873992+00:00
 -- url     : https://prove2.me/theorems/5ea8a718-9ba4-534e-b1a5-a9c130debc1d

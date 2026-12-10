@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ab.Thm_GlobalTheory_Obs_BasisExt_cover_of_local
 -- name    : GlobalTheory.Obs.BasisExt.cover_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:13:14.302616+00:00
 -- url     : https://prove2.me/theorems/f3ab77ea-6c41-555c-83b0-620a26f2fb6c

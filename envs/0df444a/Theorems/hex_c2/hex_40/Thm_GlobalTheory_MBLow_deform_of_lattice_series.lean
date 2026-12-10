@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_40.Thm_GlobalTheory_MBLow_deform_of_lattice_series
 -- name    : GlobalTheory.MBLow.deform_of_lattice_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:11:44.668614+00:00
 -- url     : https://prove2.me/theorems/c24075f8-c5b6-5927-9436-24ddebd3865b

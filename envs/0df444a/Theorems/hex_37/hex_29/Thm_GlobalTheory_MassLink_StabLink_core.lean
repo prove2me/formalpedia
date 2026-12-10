@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_29.Thm_GlobalTheory_MassLink_StabLink_core
 -- name    : GlobalTheory.MassLink.StabLink.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:11:43.066977+00:00
 -- url     : https://prove2.me/theorems/37299039-9ce4-5fc5-b578-88bfdcd4edfe

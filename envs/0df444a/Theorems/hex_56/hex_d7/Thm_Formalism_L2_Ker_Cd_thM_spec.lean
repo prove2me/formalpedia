@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d7.Thm_Formalism_L2_Ker_Cd_thM_spec
 -- name    : Formalism.L2.Ker.Cd.thM_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:51:25.368049+00:00
 -- url     : https://prove2.me/theorems/56d795ab-338a-58d1-bbe8-df8d04b525a4

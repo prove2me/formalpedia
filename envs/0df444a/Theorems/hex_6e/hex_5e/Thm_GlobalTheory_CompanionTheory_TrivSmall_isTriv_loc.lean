@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5e.Thm_GlobalTheory_CompanionTheory_TrivSmall_isTriv_loc
 -- name    : GlobalTheory.CompanionTheory.TrivSmall.isTriv_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:42:00.870394+00:00
 -- url     : https://prove2.me/theorems/6e5e3fb8-7cef-5fc1-a9bb-646ecbbc6495

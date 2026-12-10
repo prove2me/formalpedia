@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_31.Thm_GlobalTheory_RayEv_contr_comp
 -- name    : GlobalTheory.RayEv.contr_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:15:09.864476+00:00
 -- url     : https://prove2.me/theorems/593190b1-b501-5c46-856d-30a349a32959

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d5.Thm_GlobalTheory_CompanionTheory_SiegelHt_exists_scale
 -- name    : GlobalTheory.CompanionTheory.SiegelHt.exists_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:40:32.345942+00:00
 -- url     : https://prove2.me/theorems/e2d59d06-0d8c-52cd-bc3d-c4ec6d419900

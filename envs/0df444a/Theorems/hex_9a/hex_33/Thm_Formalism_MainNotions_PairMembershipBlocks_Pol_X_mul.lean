@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_33.Thm_Formalism_MainNotions_PairMembershipBlocks_Pol_X_mul
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Pol_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:35:34.204366+00:00
 -- url     : https://prove2.me/theorems/9a338cca-5734-5b6a-a87f-a15a9292609f

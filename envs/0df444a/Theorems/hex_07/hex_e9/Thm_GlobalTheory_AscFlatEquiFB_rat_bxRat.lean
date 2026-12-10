@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e9.Thm_GlobalTheory_AscFlatEquiFB_rat_bxRat
 -- name    : GlobalTheory.AscFlatEquiFB.rat_bxRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:33:19.035741+00:00
 -- url     : https://prove2.me/theorems/07e95a86-11f3-5050-92a8-cf4dde5c2675

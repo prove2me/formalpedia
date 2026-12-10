@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b0.Thm_GlobalTheory_T_self_dual_lattice_of_level_class
 -- name    : GlobalTheory.T.self_dual_lattice_of_level_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:16:05.390653+00:00
 -- url     : https://prove2.me/theorems/36b0e8d0-dd71-5ae5-9f63-5c19bf44bc1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_eb.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_emb_star_unit
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.emb_star_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:07:53.703866+00:00
 -- url     : https://prove2.me/theorems/4eeb9515-ebf5-5401-99ab-0eaec66a6b8a

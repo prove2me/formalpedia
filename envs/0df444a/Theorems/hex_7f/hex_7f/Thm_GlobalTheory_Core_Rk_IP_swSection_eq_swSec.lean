@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7f.Thm_GlobalTheory_Core_Rk_IP_swSection_eq_swSec
 -- name    : GlobalTheory.Core.Rk.IP.swSection_eq_swSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:47:55.288231+00:00
 -- url     : https://prove2.me/theorems/7f7f230b-5c4d-5ee4-8f2a-e066d9f61ceb

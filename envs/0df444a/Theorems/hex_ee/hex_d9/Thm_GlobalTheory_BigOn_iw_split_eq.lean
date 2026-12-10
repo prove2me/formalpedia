@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d9.Thm_GlobalTheory_BigOn_iw_split_eq
 -- name    : GlobalTheory.BigOn.iw_split_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:41:30.667289+00:00
 -- url     : https://prove2.me/theorems/eed97dfc-b7fd-57f5-8575-cbd52f3051cf

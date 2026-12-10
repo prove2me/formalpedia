@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_85.Thm_GlobalTheory_ContrKernel_symm_resS_symm
 -- name    : GlobalTheory.ContrKernel.symm_resS_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:40:05.994061+00:00
 -- url     : https://prove2.me/theorems/b6854599-cd30-5837-8456-c28cafbba6a8

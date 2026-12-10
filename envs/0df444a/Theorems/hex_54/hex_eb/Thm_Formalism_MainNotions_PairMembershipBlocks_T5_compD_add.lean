@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_eb.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_compD_add
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.compD_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:09:33.161477+00:00
 -- url     : https://prove2.me/theorems/54eb2ebc-5a4c-5410-99f8-c1afea57dab6

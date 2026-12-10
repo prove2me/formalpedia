@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_82.Thm_GlobalTheory_AnisoCovol_exists_compact_cover
 -- name    : GlobalTheory.AnisoCovol.exists_compact_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:54:03.645459+00:00
 -- url     : https://prove2.me/theorems/87823550-7ca9-51f5-94b0-99c4e6fee346

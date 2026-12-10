@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a0.Thm_UpperTheory_Lit_Rallis_FockDensCart_isFockVec_of_mem
 -- name    : UpperTheory.Lit.Rallis.FockDensCart.isFockVec_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:35:03.488556+00:00
 -- url     : https://prove2.me/theorems/32a0c809-88a4-5b2f-93b5-162471eb858d

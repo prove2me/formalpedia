@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_84.Thm_Formalism_MainNotions_Wire_FamGLmin_link8
 -- name    : Formalism.MainNotions.Wire.FamGLmin.link8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:53:21.604377+00:00
 -- url     : https://prove2.me/theorems/2984bf07-0229-52f0-9b84-0a7125f89ff1

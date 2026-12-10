@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_2f.Thm_GlobalTheory_ShFam_Descent_rep_of_mem
 -- name    : GlobalTheory.ShFam.Descent.rep_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:29:16.6228+00:00
 -- url     : https://prove2.me/theorems/402f4f11-a131-5e2d-9963-c529e8099a16

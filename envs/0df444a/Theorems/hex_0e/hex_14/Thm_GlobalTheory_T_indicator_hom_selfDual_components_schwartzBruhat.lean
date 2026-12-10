@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_14.Thm_GlobalTheory_T_indicator_hom_selfDual_components_schwartzBruhat
 -- name    : GlobalTheory.T.indicator_hom_selfDual_components_schwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:17:49.113486+00:00
 -- url     : https://prove2.me/theorems/0e14ec30-6a55-5f4d-9112-5cadb8c736a0

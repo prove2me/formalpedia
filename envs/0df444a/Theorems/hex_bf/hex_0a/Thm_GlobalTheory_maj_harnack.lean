@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_0a.Thm_GlobalTheory_maj_harnack
 -- name    : GlobalTheory.maj_harnack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:47:14.791841+00:00
 -- url     : https://prove2.me/theorems/bf0ac24a-1c78-5adb-85b1-65e15a4f5199

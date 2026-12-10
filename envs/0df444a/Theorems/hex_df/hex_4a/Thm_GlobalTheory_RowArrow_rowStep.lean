@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_4a.Thm_GlobalTheory_RowArrow_rowStep
 -- name    : GlobalTheory.RowArrow.rowStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:24:22.957528+00:00
 -- url     : https://prove2.me/theorems/df4a6174-5edf-5872-940d-286740e3c684

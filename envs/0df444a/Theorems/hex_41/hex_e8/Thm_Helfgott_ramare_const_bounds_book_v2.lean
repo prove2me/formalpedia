@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e8.Thm_Helfgott_ramare_const_bounds_book_v2
 -- name    : Helfgott.ramare_const_bounds_book_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-10T02:43:38.23432+00:00
 -- url     : https://prove2.me/theorems/41e82218-eec3-59e0-b20e-8264d98d68d8

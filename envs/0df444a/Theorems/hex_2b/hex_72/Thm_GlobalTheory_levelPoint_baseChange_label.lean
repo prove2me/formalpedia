@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_72.Thm_GlobalTheory_levelPoint_baseChange_label
 -- name    : GlobalTheory.levelPoint_baseChange_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:36:13.575481+00:00
 -- url     : https://prove2.me/theorems/2b72a3cf-487b-534d-ba22-f1400097acc4

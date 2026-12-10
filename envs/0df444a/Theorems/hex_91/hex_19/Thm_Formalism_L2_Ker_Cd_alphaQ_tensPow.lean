@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_19.Thm_Formalism_L2_Ker_Cd_alphaQ_tensPow
 -- name    : Formalism.L2.Ker.Cd.alphaQ_tensPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:07:48.672351+00:00
 -- url     : https://prove2.me/theorems/9119c6fb-4305-5853-9eae-445c6a029b3d

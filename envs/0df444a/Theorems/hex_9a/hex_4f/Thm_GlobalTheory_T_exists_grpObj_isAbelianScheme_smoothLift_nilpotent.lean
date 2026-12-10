@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_4f.Thm_GlobalTheory_T_exists_grpObj_isAbelianScheme_smoothLift_nilpotent
 -- name    : GlobalTheory.T.exists_grpObj_isAbelianScheme_smoothLift_nilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:14:19.965406+00:00
 -- url     : https://prove2.me/theorems/9a4f1d8a-591d-57c1-b43e-ef8ff7481519

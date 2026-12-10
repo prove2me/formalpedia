@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_7c.Thm_Formalism_L2_Ker_Cd_sqrt_in_K
 -- name    : Formalism.L2.Ker.Cd.sqrt_in_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:53:29.526621+00:00
 -- url     : https://prove2.me/theorems/5c7c4d33-1714-5b6c-8d6f-70c4097a9810

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_64.Thm_GlobalTheory_T_unramified_class_of_cm_host
 -- name    : GlobalTheory.T.unramified_class_of_cm_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:20:28.64253+00:00
 -- url     : https://prove2.me/theorems/2e64b400-6ac0-5e98-b8f1-9b89927494d4

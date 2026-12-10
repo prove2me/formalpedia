@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_4e.Thm_GlobalTheory_BigOn_Exp_TwAdmProof_psiAt_comp
 -- name    : GlobalTheory.BigOn.Exp.TwAdmProof.psiAt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:17:50.357651+00:00
 -- url     : https://prove2.me/theorems/514e37f4-d3ab-5bc8-b5ca-0d09e92c19aa

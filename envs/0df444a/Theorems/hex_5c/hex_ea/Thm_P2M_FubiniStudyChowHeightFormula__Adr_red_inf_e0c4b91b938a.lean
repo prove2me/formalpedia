@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ea.Thm_P2M_FubiniStudyChowHeightFormula__Adr_red_inf_e0c4b91b938a
 -- name    : P2M_FubiniStudyChowHeightFormula__Adr_red_inf_e0c4b91b938a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:14:24.641241+00:00
 -- url     : https://prove2.me/theorems/5cea574d-557e-50d3-a689-5286e0276e16

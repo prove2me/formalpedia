@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1c.Thm_Helfgott_thm_13_2_1_repaired_book_v3
 -- name    : Helfgott.thm_13_2_1_repaired_book_v3
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-07T16:05:17.216122+00:00
 -- url     : https://prove2.me/theorems/271cb9c5-efcf-57b3-a53c-94aed681ac61

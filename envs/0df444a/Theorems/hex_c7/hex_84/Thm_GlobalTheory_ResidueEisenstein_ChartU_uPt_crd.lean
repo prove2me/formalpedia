@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_84.Thm_GlobalTheory_ResidueEisenstein_ChartU_uPt_crd
 -- name    : GlobalTheory.ResidueEisenstein.ChartU.uPt_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:25:11.207871+00:00
 -- url     : https://prove2.me/theorems/c784b5fd-5ba5-5457-b829-21939954e2ca

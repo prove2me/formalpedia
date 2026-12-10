@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_4d.Thm_GlobalTheory_MBLow_Cl_fj_expansion_fderiv
 -- name    : GlobalTheory.MBLow.Cl.fj_expansion_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:08:40.770962+00:00
 -- url     : https://prove2.me/theorems/7f4d3a38-421c-563e-933a-ff6cccbef71d

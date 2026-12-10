@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9a.Thm_GlobalTheory_JSW_KirSemi_exists_mirabolic_nonzero
 -- name    : GlobalTheory.JSW.KirSemi.exists_mirabolic_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:06:59.052479+00:00
 -- url     : https://prove2.me/theorems/109a2023-e4f0-5b81-a168-14a35febe5ac

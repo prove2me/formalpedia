@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_85.Thm_GlobalTheory_Obs_chart_ext
 -- name    : GlobalTheory.Obs.chart_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:12:52.071404+00:00
 -- url     : https://prove2.me/theorems/ce85c6b5-df2a-5193-a78c-fa6a5c8ea4af

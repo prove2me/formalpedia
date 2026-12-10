@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_05.Thm_GlobalTheory_Obs_BasisExt_comm_ext
 -- name    : GlobalTheory.Obs.BasisExt.comm_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:16:18.131316+00:00
 -- url     : https://prove2.me/theorems/3c058fd5-d53a-59d9-8eb1-46f8e9d4af69

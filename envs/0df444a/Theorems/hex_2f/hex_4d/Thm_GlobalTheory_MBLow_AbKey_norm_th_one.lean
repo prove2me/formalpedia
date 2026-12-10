@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_4d.Thm_GlobalTheory_MBLow_AbKey_norm_th_one
 -- name    : GlobalTheory.MBLow.AbKey.norm_th_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:11:40.461731+00:00
 -- url     : https://prove2.me/theorems/2f4d08f4-71f3-5c19-afab-a9aaee571f1d

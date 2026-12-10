@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_fe.Thm_GlobalTheory_LocM_Cht_img_spz
 -- name    : GlobalTheory.LocM.Cht.img_spz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:10:23.087598+00:00
 -- url     : https://prove2.me/theorems/22fe1670-518e-5a09-aca4-a612964249f9

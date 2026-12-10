@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_9a.Thm_GlobalTheory_LocM_Unim_form_eq_sum
 -- name    : GlobalTheory.LocM.Unim.form_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:41:40.891092+00:00
 -- url     : https://prove2.me/theorems/829a54aa-8ed3-5959-9c8d-6c504d8d3db4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_36.Thm_P2M_GlobalTheory_QProd_at_le_off__50790a5e38aa
 -- name    : P2M_GlobalTheory_QProd_at_le_off__50790a5e38aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:35:10.122644+00:00
 -- url     : https://prove2.me/theorems/fb36ecb8-42f7-50b1-908f-ea4aa57495e7

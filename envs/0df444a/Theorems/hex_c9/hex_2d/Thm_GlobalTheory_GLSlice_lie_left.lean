@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2d.Thm_GlobalTheory_GLSlice_lie_left
 -- name    : GlobalTheory.GLSlice.lie_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:09:16.132224+00:00
 -- url     : https://prove2.me/theorems/c92d29b2-1857-5d21-9fff-c8c71559b5ec

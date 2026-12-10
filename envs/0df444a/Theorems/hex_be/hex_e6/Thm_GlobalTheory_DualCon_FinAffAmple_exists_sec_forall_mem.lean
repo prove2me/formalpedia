@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e6.Thm_GlobalTheory_DualCon_FinAffAmple_exists_sec_forall_mem
 -- name    : GlobalTheory.DualCon.FinAffAmple.exists_sec_forall_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:19:58.167067+00:00
 -- url     : https://prove2.me/theorems/bee6546c-e302-50ae-86b8-3a73fd4b271d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_64.Thm_GlobalTheory_T_seesaw_unfolding_swap
 -- name    : GlobalTheory.T.seesaw_unfolding_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:09:46.330477+00:00
 -- url     : https://prove2.me/theorems/0664cb20-f4f4-5a27-9b7c-94e6d2377f85

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_39.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_theta_vector_family_iff_parts
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.theta_vector_family_iff_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:33:33.449601+00:00
 -- url     : https://prove2.me/theorems/4039afbc-9cb2-5591-975e-1003e14ff12a

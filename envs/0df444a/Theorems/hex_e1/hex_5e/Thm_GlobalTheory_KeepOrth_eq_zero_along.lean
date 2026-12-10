@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5e.Thm_GlobalTheory_KeepOrth_eq_zero_along
 -- name    : GlobalTheory.KeepOrth.eq_zero_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:04:27.150687+00:00
 -- url     : https://prove2.me/theorems/e15e6de1-ebad-53eb-934a-95807c11dfad

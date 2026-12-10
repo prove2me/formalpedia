@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_9c.Thm_Formalism_L2_SG_Pf_CarrierXAll_scale_le
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.scale_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:35:58.715288+00:00
 -- url     : https://prove2.me/theorems/949c6ada-dd7a-5eab-a748-add15df4bad9

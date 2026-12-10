@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_27.Thm_GlobalTheory_T_liftScalarIdentity_offFixedPlace_baseLevel
 -- name    : GlobalTheory.T.liftScalarIdentity_offFixedPlace_baseLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:24:08.904439+00:00
 -- url     : https://prove2.me/theorems/e127e8bc-3a42-557c-b4b6-437b01207094

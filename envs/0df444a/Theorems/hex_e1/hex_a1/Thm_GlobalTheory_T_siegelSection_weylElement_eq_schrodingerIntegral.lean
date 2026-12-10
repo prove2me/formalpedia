@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a1.Thm_GlobalTheory_T_siegelSection_weylElement_eq_schrodingerIntegral
 -- name    : GlobalTheory.T.siegelSection_weylElement_eq_schrodingerIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:33:36.756191+00:00
 -- url     : https://prove2.me/theorems/e1a1d934-0661-5de6-b4b0-7934f241ab11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_58.Thm_GlobalTheory_CompanionTheory_HodgeAssembly_first_hypercohomology_base_change
 -- name    : GlobalTheory.CompanionTheory.HodgeAssembly.first_hypercohomology_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:41:50.310275+00:00
 -- url     : https://prove2.me/theorems/cc584575-5fcc-5d5f-badb-33ab0b53c25a

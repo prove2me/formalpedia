@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f3.Thm_GlobalTheory_DualCon_dimLe_of_local
 -- name    : GlobalTheory.DualCon.dimLe_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:13:04.966933+00:00
 -- url     : https://prove2.me/theorems/c8f30f80-f4a1-5acd-bd62-7876d8c1a28d

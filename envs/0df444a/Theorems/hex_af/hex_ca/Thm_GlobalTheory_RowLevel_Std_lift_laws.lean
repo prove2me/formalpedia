@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ca.Thm_GlobalTheory_RowLevel_Std_lift_laws
 -- name    : GlobalTheory.RowLevel.Std.lift_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T06:47:17.758925+00:00
 -- url     : https://prove2.me/theorems/afcab2c6-2436-5d14-b188-5740dc734077

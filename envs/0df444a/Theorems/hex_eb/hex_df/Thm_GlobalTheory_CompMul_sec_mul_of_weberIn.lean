@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_df.Thm_GlobalTheory_CompMul_sec_mul_of_weberIn
 -- name    : GlobalTheory.CompMul.sec_mul_of_weberIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:53:18.642996+00:00
 -- url     : https://prove2.me/theorems/ebdfb248-3c57-5f3a-834e-2b846efcce68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_3b.Thm_Formalism_MainNotions_Proposition5Numerics_twistSub_support
 -- name    : Formalism.MainNotions.Proposition5Numerics.twistSub_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:44:36.118479+00:00
 -- url     : https://prove2.me/theorems/8c3b31f4-14cb-5277-b63c-172e27c317d6

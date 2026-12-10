@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_bd.Thm_Formalism_L2_Col_tfFinite_quot
 -- name    : Formalism.L2.Col.tfFinite_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:10:30.567119+00:00
 -- url     : https://prove2.me/theorems/f8bd12fa-69e7-5ada-8d29-311f5c6da7fc

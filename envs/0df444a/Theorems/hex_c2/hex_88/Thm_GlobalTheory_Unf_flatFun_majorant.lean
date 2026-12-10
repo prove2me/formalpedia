@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_88.Thm_GlobalTheory_Unf_flatFun_majorant
 -- name    : GlobalTheory.Unf.flatFun_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:13:06.381932+00:00
 -- url     : https://prove2.me/theorems/c2884231-5458-5aa4-83ec-2e7024f1d6ac

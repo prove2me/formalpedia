@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d5.Thm_GlobalTheory_FockDegFin_fockDeg_finiteDimensional
 -- name    : GlobalTheory.FockDegFin.fockDeg_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:12:47.420317+00:00
 -- url     : https://prove2.me/theorems/73d53f14-7bb7-587a-8c4e-269eac5397bb

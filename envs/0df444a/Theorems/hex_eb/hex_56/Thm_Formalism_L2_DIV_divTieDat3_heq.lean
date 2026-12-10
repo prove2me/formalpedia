@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_56.Thm_Formalism_L2_DIV_divTieDat3_heq
 -- name    : Formalism.L2.DIV.divTieDat3_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:11:22.417015+00:00
 -- url     : https://prove2.me/theorems/eb564dc9-963c-59ad-8982-06b3eec42080

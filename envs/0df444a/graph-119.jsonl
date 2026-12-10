@@ -96101,12 +96101,12 @@
 {"parent": "GlobalTheory.LeviIdx.ext_zero_transpose", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_k3216", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClsDescent.value_descends", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsSectionOneClassSeriesDescends", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ClsDescent.value_descends", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.ClsDescent.value_descends", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClsDescent.value_descends", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFree", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClsDescent.value_descends", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllUniformizationLawsHold", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClsDescent.value_descends", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelMapsRankZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClsDescent.value_descends", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FramedModuliAlgebraicLawsChartWeightIntegrality", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ClsDescent.value_descends", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["statement"]}
+{"parent": "GlobalTheory.ClsDescent.value_descends", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClsDescent.value_descends", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CoverProductIndepOfLift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClsDescent.value_descends", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FramedPointReducedFromTestRing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClsDescent.value_descends", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}

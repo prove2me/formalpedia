@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d2.Thm_GlobalTheory_JetIntegral_rigVal_eq
 -- name    : GlobalTheory.JetIntegral.rigVal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:14:21.818795+00:00
 -- url     : https://prove2.me/theorems/e8d261d6-7e0c-5ea1-8d30-9dfaad73d86e

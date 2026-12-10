@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c7.Thm_GlobalTheory_CoverGood_exists_good_cover
 -- name    : GlobalTheory.CoverGood.exists_good_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:46:57.581538+00:00
 -- url     : https://prove2.me/theorems/77c74ee5-a0fa-5834-8d54-c22373cabf6b

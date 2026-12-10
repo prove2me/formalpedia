@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_cb.Thm_GlobalTheory_CellDec_cell_integral
 -- name    : GlobalTheory.CellDec.cell_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:47:35.621292+00:00
 -- url     : https://prove2.me/theorems/87cbc54d-4e9a-5ba0-8011-b4b0e819cbfd

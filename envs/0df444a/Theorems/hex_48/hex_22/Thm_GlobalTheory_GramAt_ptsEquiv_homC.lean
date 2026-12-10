@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_22.Thm_GlobalTheory_GramAt_ptsEquiv_homC
 -- name    : GlobalTheory.GramAt.ptsEquiv_homC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:05:46.987281+00:00
 -- url     : https://prove2.me/theorems/48229586-b9cc-5237-8992-a3ab65772fd8

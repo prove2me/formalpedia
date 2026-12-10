@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a6.Thm_GlobalTheory_AbCoh_PrimForm_pF_unit
 -- name    : GlobalTheory.AbCoh.PrimForm.pF_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:15:23.93418+00:00
 -- url     : https://prove2.me/theorems/0ca6003f-1747-52d5-94fa-b100dc86258d

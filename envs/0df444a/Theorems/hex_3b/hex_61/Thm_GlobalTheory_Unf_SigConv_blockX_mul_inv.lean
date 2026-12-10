@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_61.Thm_GlobalTheory_Unf_SigConv_blockX_mul_inv
 -- name    : GlobalTheory.Unf.SigConv.blockX_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:35:51.048388+00:00
 -- url     : https://prove2.me/theorems/3b611f11-b2bf-51be-8713-4c9aa4a3e294

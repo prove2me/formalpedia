@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ad.Thm_GlobalTheory_BigOn_SplitRows_level_proviso_of_split_data
 -- name    : GlobalTheory.BigOn.SplitRows.level_proviso_of_split_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:37:45.011187+00:00
 -- url     : https://prove2.me/theorems/baad19a5-4658-5993-bfd2-63982e1a14e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_29.Thm_GlobalTheory_UnipKill_skew_eq_sum_rk1_of_finrank
 -- name    : GlobalTheory.UnipKill.skew_eq_sum_rk1_of_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:36:22.519516+00:00
 -- url     : https://prove2.me/theorems/9729e30e-3d1a-53b8-9db5-b2122dd21285

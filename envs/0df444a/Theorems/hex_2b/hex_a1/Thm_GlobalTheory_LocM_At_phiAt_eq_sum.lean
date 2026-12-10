@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a1.Thm_GlobalTheory_LocM_At_phiAt_eq_sum
 -- name    : GlobalTheory.LocM.At.phiAt_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:40:43.156089+00:00
 -- url     : https://prove2.me/theorems/2ba1b5ac-8be6-58ff-aa99-1a75774ace7b

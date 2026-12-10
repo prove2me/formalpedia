@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_97.Thm_GlobalTheory_DRFlag_StepInt_initSpan_step
 -- name    : GlobalTheory.DRFlag.StepInt.initSpan_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:39:45.276379+00:00
 -- url     : https://prove2.me/theorems/7f9792cd-5e73-5b4a-b9b4-00dca752724b

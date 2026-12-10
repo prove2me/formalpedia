@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_aa.Thm_GlobalTheory_LocM_SharedLaws_setOf_not_inQ
 -- name    : GlobalTheory.LocM.SharedLaws.setOf_not_inQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:08:27.84752+00:00
 -- url     : https://prove2.me/theorems/deaa67f1-d244-5d45-8869-c242d2cdc3f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_3e.Thm_GlobalTheory_MBLow_FieldIso_vE_pull
 -- name    : GlobalTheory.MBLow.FieldIso.vE_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:19:31.719689+00:00
 -- url     : https://prove2.me/theorems/343e8294-bcd5-56ff-ad73-5a73378a38a1

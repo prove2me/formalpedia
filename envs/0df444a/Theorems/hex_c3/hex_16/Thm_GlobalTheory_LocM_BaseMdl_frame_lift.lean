@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_16.Thm_GlobalTheory_LocM_BaseMdl_frame_lift
 -- name    : GlobalTheory.LocM.BaseMdl.frame_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:20:16.187487+00:00
 -- url     : https://prove2.me/theorems/c316c5ff-90ad-5927-b9c4-e325bb686138

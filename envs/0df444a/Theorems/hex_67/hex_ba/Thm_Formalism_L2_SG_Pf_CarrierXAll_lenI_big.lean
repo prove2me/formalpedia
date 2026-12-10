@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ba.Thm_Formalism_L2_SG_Pf_CarrierXAll_lenI_big
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.lenI_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:34:35.865503+00:00
 -- url     : https://prove2.me/theorems/67ba3a52-6147-58c0-8406-f21b53506afe

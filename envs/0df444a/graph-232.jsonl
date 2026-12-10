@@ -70243,33 +70243,33 @@
 {"parent": "GlobalTheory.CompanionTheory.Jp.SplitK.Jst_map_sq", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Jp.SplitK.Jst_map_sq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemMaximalCompactIffIntegralImage", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Jp.SplitK.Jst_map_sq", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FnAlgClosedOfFixedPoints", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsAmpleLBOfRelAmpleOfIsAffine", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DatProofs", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_NormsFree", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism.L2.Geo.datW_N", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_PermutesRefl", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompactifiedModuliPartOne", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_GenFrExAndGenFromTest", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsSplitLatticeDatumEverySignature", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_MapRingEquivTransApply", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDatumRankOne", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NumericalConsequencesOfPins", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_UnFree", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism.L2.Geo.datW_j", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspidalL2Subspace", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsChartOfIsLocalRing", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "GlobalTheory.Ex.OneGen.UnivBasis.ex", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsProperToroidalModelStructureMap", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsUnfFamily", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_ExistsCtxOkOfPins", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CmHostRootComplexEqPmSqrt", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LevelPb", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_LatticeGeometry_LevPrPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_PartitionExtendByZeroAntitone", "via": ["statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FnAlgClosedOfFixedPoints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsAmpleLBOfRelAmpleOfIsAffine", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DatProofs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_NormsFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism.L2.Geo.datW_N", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_PermutesRefl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompactifiedModuliPartOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_GenFrExAndGenFromTest", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsSplitLatticeDatumEverySignature", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_MapRingEquivTransApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDatumRankOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NumericalConsequencesOfPins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_UnFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism.L2.Geo.datW_j", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspidalL2Subspace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsChartOfIsLocalRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "GlobalTheory.Ex.OneGen.UnivBasis.ex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsProperToroidalModelStructureMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsUnfFamily", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_ExistsCtxOkOfPins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CmHostRootComplexEqPmSqrt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LevelPb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_LatticeGeometry_LevPrPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.exists_srcFam", "child": "Formalism_LocalToGlobal_ProjectiveLattices_PartitionExtendByZeroAntitone", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.TBij.Adp.decomp", "child": "GlobalTheory.LGrp.LeviDatum.decomp", "via": ["statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.TBij.Adp.decomp", "child": "GlobalTheory.UnitarySwap.SelfDual.decomp", "via": ["statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.TBij.Adp.decomp", "child": "GlobalTheory.ArchUniq.Coord.decomp", "via": ["statement"]}
@@ -88383,11 +88383,11 @@
 {"parent": "GlobalTheory.Mean4O.Cover.deg_pos", "child": "P2M_Formalism_L2_PjFree_regular__int_f20b464cd2c4", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mean4O.Cover.deg_pos", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_ExistsRetractTensorTriple", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mean4O.Cover.deg_pos", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ChernOn", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.seeSaw_scalarForms_continuous_automorphic_central", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.seeSaw_scalarForms_continuous_automorphic_central", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_OnFramesRdApply", "via": ["statement"]}
-{"parent": "GlobalTheory.T.seeSaw_scalarForms_continuous_automorphic_central", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SeeSawScalarFormsContinuousAutomorphicCentral", "via": ["statement"]}
-{"parent": "GlobalTheory.T.seeSaw_scalarForms_continuous_automorphic_central", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SeeSawScalarFormsContinuousAutomorphicCentralStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.seeSaw_scalarForms_continuous_automorphic_central", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
+{"parent": "GlobalTheory.T.seeSaw_scalarForms_continuous_automorphic_central", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.seeSaw_scalarForms_continuous_automorphic_central", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_OnFramesRdApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.seeSaw_scalarForms_continuous_automorphic_central", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SeeSawScalarFormsContinuousAutomorphicCentral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.seeSaw_scalarForms_continuous_automorphic_central", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SeeSawScalarFormsContinuousAutomorphicCentralStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.seeSaw_scalarForms_continuous_automorphic_central", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HaarR.map_prodR_isMulLeftInvariant", "child": "Formalism.FourierDecayAlt.P.AdicNeighbourhood.Near.prod", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HaarR.map_prodR_isMulLeftInvariant", "child": "Formalism.MainNotions.BridgeLemma.IsOrthogonalProjection.app", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HaarR.map_prodR_isMulLeftInvariant", "child": "GlobalTheory.ThetaConj.ProdLin.Rel.prod", "via": ["solution", "statement"]}

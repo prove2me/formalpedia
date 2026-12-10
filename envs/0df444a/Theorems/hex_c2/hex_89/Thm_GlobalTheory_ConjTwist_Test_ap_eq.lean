@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_89.Thm_GlobalTheory_ConjTwist_Test_ap_eq
 -- name    : GlobalTheory.ConjTwist.Test.ap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:42:57.1677+00:00
 -- url     : https://prove2.me/theorems/c2893ede-0dc8-5f49-b42e-eb21d295f56b

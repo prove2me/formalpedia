@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c1.Thm_GlobalTheory_CompanionTheory_LieConv_mMap_surjective
 -- name    : GlobalTheory.CompanionTheory.LieConv.mMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:34:01.366509+00:00
 -- url     : https://prove2.me/theorems/6cc11f43-c156-5405-afe5-675743e53616

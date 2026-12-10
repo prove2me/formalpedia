@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_88.Thm_GlobalTheory_MBLow_TanGauge_valR_secLin
 -- name    : GlobalTheory.MBLow.TanGauge.valR_secLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:16:08.629439+00:00
 -- url     : https://prove2.me/theorems/84882cce-27c7-526d-9aae-d46d6711f624

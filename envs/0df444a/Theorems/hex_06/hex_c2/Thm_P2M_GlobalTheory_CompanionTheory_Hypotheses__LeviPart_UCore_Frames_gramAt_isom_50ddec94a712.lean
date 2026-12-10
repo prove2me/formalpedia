@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c2.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_gramAt_isom_50ddec94a712
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_gramAt_isom_50ddec94a712
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:35:27.133287+00:00
 -- url     : https://prove2.me/theorems/06c2ec7e-2613-5cb4-9fa9-fbd4f585ca85

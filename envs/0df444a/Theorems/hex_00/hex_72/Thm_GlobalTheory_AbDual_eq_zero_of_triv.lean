@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_72.Thm_GlobalTheory_AbDual_eq_zero_of_triv
 -- name    : GlobalTheory.AbDual.eq_zero_of_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:07:12.023584+00:00
 -- url     : https://prove2.me/theorems/0072e304-9642-5543-a193-00255823e0ec

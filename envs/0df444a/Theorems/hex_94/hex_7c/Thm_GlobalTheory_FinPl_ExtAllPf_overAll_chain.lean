@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_7c.Thm_GlobalTheory_FinPl_ExtAllPf_overAll_chain
 -- name    : GlobalTheory.FinPl.ExtAllPf.overAll_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:47:01.333485+00:00
 -- url     : https://prove2.me/theorems/947c86f3-605d-5134-951a-083f4cbbb9d3

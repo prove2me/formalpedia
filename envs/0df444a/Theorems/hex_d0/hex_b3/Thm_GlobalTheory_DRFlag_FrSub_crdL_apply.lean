@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b3.Thm_GlobalTheory_DRFlag_FrSub_crdL_apply
 -- name    : GlobalTheory.DRFlag.FrSub.crdL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:40:19.041993+00:00
 -- url     : https://prove2.me/theorems/d0b367a7-11e4-5e0e-a1bd-0797b27bee9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a0.Thm_Formalism_L2_Col_tud_dn
 -- name    : Formalism.L2.Col.tud_dn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:49:58.241807+00:00
 -- url     : https://prove2.me/theorems/81a00728-5484-5625-a23d-68af07e5713c

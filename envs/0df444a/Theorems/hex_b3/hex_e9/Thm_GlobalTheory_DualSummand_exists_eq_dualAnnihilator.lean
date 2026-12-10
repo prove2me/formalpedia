@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e9.Thm_GlobalTheory_DualSummand_exists_eq_dualAnnihilator
 -- name    : GlobalTheory.DualSummand.exists_eq_dualAnnihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:45:19.347347+00:00
 -- url     : https://prove2.me/theorems/b3e9d1be-ffac-5d52-887f-f1eaadb66459

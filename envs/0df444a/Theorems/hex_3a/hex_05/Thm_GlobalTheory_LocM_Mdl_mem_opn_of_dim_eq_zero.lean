@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_05.Thm_GlobalTheory_LocM_Mdl_mem_opn_of_dim_eq_zero
 -- name    : GlobalTheory.LocM.Mdl.mem_opn_of_dim_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:08:36.810526+00:00
 -- url     : https://prove2.me/theorems/3a056a59-a48c-5b09-9fa0-cca52dc70d3b

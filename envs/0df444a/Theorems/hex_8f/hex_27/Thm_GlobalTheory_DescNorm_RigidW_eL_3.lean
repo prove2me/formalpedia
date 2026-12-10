@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_27.Thm_GlobalTheory_DescNorm_RigidW_eL_3
 -- name    : GlobalTheory.DescNorm.RigidW.eL_3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:11:45.435257+00:00
 -- url     : https://prove2.me/theorems/8f27b68d-8c23-512f-bf29-f23b65e6744f

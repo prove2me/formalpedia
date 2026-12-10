@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_7a.Thm_GlobalTheory_CompanionTheory_GroupLaw_isPullForm_zero
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.isPullForm_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:15:21.972291+00:00
 -- url     : https://prove2.me/theorems/047a6802-f1f7-5805-8c77-6d6dc13ed796

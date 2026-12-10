@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f3.Thm_GlobalTheory_Obs_isUnit_of_isUnit_map_of_sqZero_ker
 -- name    : GlobalTheory.Obs.isUnit_of_isUnit_map_of_sqZero_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:15:58.287734+00:00
 -- url     : https://prove2.me/theorems/9cf35949-4bdf-5a9e-aeb9-8b829176c5c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_43.Thm_P2M_GlobalTheory_MBLow_JetGeo_th__pt_f5fa63aa5797
 -- name    : P2M_GlobalTheory_MBLow_JetGeo_th__pt_f5fa63aa5797
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:33:36.92719+00:00
 -- url     : https://prove2.me/theorems/6943cc99-02e3-576f-9e1e-61765fd916b8

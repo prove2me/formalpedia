@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b0.Thm_UpperTheory_ConvolutionTheory_R_Ac2_ps
 -- name    : UpperTheory.ConvolutionTheory.R.Ac2.ps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:44:31.901171+00:00
 -- url     : https://prove2.me/theorems/d8b08005-99ed-59cd-8fc9-970d6b503969

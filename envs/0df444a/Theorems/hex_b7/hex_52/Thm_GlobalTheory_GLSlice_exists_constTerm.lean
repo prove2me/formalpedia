@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_52.Thm_GlobalTheory_GLSlice_exists_constTerm
 -- name    : GlobalTheory.GLSlice.exists_constTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:39:47.623559+00:00
 -- url     : https://prove2.me/theorems/b752009f-9cf3-5bcc-9647-b3a598ac570f

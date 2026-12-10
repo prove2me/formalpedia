@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_71.Thm_GlobalTheory_PtNorm_exists_isGreatest_vals
 -- name    : GlobalTheory.PtNorm.exists_isGreatest_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:10:33.487366+00:00
 -- url     : https://prove2.me/theorems/0071fc5b-b361-58ce-8617-ca1c38b33384

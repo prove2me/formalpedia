@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_0e.Thm_Formalism_L2_Col_twistedMultiplier_ne_zero
 -- name    : Formalism.L2.Col.twistedMultiplier_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:38:37.606567+00:00
 -- url     : https://prove2.me/theorems/f90e3f1e-8bbe-5d30-b14e-04d0e93ccc1c

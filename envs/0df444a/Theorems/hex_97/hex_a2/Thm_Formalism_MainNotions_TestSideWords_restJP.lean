@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a2.Thm_Formalism_MainNotions_TestSideWords_restJP
 -- name    : Formalism.MainNotions.TestSideWords.restJP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:33:56.717906+00:00
 -- url     : https://prove2.me/theorems/97a2e4ab-4145-5428-881e-cb1917c8c0c4

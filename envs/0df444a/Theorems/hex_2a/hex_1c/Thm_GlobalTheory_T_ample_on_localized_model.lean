@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1c.Thm_GlobalTheory_T_ample_on_localized_model
 -- name    : GlobalTheory.T.ample_on_localized_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:21:42.380103+00:00
 -- url     : https://prove2.me/theorems/2a1c7321-a9b6-5d74-9a68-b88cc4c7762b

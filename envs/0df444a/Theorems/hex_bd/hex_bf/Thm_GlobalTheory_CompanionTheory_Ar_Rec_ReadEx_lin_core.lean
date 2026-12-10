@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_bf.Thm_GlobalTheory_CompanionTheory_Ar_Rec_ReadEx_lin_core
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.ReadEx.lin_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:53:27.743573+00:00
 -- url     : https://prove2.me/theorems/bdbf770a-7a2d-5bcd-9377-b0939865c6d2

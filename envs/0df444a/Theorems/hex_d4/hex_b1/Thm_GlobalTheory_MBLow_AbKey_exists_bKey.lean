@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b1.Thm_GlobalTheory_MBLow_AbKey_exists_bKey
 -- name    : GlobalTheory.MBLow.AbKey.exists_bKey
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:11:23.258845+00:00
 -- url     : https://prove2.me/theorems/d4b1d41c-87a5-55a9-b42a-9b6587cf710a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_81.Thm_Formalism_MainNotions_PairMembershipBlocks_liftMon_w
 -- name    : Formalism.MainNotions.PairMembershipBlocks.liftMon_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:32:57.129672+00:00
 -- url     : https://prove2.me/theorems/66815de4-6b9b-5dcb-96a1-e6be1346ade5

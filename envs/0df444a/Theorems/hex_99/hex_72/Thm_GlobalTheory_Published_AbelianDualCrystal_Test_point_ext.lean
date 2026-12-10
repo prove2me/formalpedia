@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_72.Thm_GlobalTheory_Published_AbelianDualCrystal_Test_point_ext
 -- name    : GlobalTheory.Published.AbelianDualCrystal.Test.point_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:19:11.171794+00:00
 -- url     : https://prove2.me/theorems/9972fe3b-6443-50bb-b49e-4b12aa42f575

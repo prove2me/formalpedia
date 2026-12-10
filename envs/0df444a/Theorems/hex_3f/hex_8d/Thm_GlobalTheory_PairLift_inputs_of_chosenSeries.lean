@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_8d.Thm_GlobalTheory_PairLift_inputs_of_chosenSeries
 -- name    : GlobalTheory.PairLift.inputs_of_chosenSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:16:11.657802+00:00
 -- url     : https://prove2.me/theorems/3f8d085f-dd46-5211-a0b1-454ca18dc873

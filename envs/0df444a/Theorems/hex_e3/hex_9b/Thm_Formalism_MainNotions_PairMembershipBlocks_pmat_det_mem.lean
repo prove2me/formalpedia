@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_9b.Thm_Formalism_MainNotions_PairMembershipBlocks_pmat_det_mem
 -- name    : Formalism.MainNotions.PairMembershipBlocks.pmat_det_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:32:11.515954+00:00
 -- url     : https://prove2.me/theorems/e39b7faf-be44-5542-ad24-77137c70c43b

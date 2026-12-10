@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b0.Thm_GlobalTheory_ShFam_BdArc_LatSec_exists_lieEquiv
 -- name    : GlobalTheory.ShFam.BdArc.LatSec.exists_lieEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:06:34.580932+00:00
 -- url     : https://prove2.me/theorems/f0b0186d-bda5-5cb1-8599-9ee49fd0b983

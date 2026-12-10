@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_33.Thm_GlobalTheory_JetIntegral_top_le_epsPt
 -- name    : GlobalTheory.JetIntegral.top_le_epsPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:53:17.564892+00:00
 -- url     : https://prove2.me/theorems/d0330f19-c63c-5f20-90d1-9e12423ded0b

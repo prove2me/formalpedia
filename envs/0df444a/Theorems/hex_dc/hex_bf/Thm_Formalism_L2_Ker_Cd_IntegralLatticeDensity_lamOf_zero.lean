@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_bf.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_lamOf_zero
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.lamOf_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:29:52.888396+00:00
 -- url     : https://prove2.me/theorems/dcbf9091-266f-5e45-9a9b-7cdafcb56ed6

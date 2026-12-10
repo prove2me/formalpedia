@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_05.Thm_GlobalTheory_DomFine_dominates_of_fineData
 -- name    : GlobalTheory.DomFine.dominates_of_fineData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:35:48.468704+00:00
 -- url     : https://prove2.me/theorems/c805600c-8108-5389-9c68-ce0de24f32bf

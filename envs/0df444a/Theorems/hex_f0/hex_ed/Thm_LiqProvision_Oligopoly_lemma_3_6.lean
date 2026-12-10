@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ed.Thm_LiqProvision_Oligopoly_lemma_3_6
 -- name    : LiqProvision.Oligopoly.lemma_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:41:38.595299+00:00
 -- url     : https://prove2.me/theorems/f0ed64ff-1b7c-4a46-85ce-9b05d9963910

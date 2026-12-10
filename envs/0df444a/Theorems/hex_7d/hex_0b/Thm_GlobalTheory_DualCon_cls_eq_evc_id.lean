@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_0b.Thm_GlobalTheory_DualCon_cls_eq_evc_id
 -- name    : GlobalTheory.DualCon.cls_eq_evc_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:43:52.252905+00:00
 -- url     : https://prove2.me/theorems/7d0b848c-7c81-526d-ba19-5047c3a0bc24

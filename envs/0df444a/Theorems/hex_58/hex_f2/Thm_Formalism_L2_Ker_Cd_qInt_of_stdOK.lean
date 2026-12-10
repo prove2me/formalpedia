@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f2.Thm_Formalism_L2_Ker_Cd_qInt_of_stdOK
 -- name    : Formalism.L2.Ker.Cd.qInt_of_stdOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:50:22.583431+00:00
 -- url     : https://prove2.me/theorems/58f299c1-6833-524c-90e6-b3ebfe1d17a0

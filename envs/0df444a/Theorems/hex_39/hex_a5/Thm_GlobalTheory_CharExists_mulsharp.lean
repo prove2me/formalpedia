@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_a5.Thm_GlobalTheory_CharExists_mulsharp
 -- name    : GlobalTheory.CharExists.mulsharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:18:55.487085+00:00
 -- url     : https://prove2.me/theorems/39a524c1-d467-51c0-b132-e71e21d5fb4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ff.Thm_GlobalTheory_ShFam_ChartValue_value_at_point
 -- name    : GlobalTheory.ShFam.ChartValue.value_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:34:27.031689+00:00
 -- url     : https://prove2.me/theorems/d5fff8ad-9aab-56d0-96d7-606371bf5785

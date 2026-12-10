@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e1.Thm_GlobalTheory_MBLow_OrdRing_exists_of_dvr
 -- name    : GlobalTheory.MBLow.OrdRing.exists_of_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:21:10.879563+00:00
 -- url     : https://prove2.me/theorems/0ce1ee8e-647d-5d85-9382-303a0ec489ab

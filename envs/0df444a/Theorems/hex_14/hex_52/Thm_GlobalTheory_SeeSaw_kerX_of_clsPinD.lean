@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_52.Thm_GlobalTheory_SeeSaw_kerX_of_clsPinD
 -- name    : GlobalTheory.SeeSaw.kerX_of_clsPinD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:44:31.977515+00:00
 -- url     : https://prove2.me/theorems/14526c7e-c9d1-5d5e-8595-d7ecacae3b94

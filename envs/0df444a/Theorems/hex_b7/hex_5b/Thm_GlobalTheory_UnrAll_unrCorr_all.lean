@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_5b.Thm_GlobalTheory_UnrAll_unrCorr_all
 -- name    : GlobalTheory.UnrAll.unrCorr_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:08:17.771749+00:00
 -- url     : https://prove2.me/theorems/b75b1dbc-c933-572f-bf39-dfe0ab5e4b75

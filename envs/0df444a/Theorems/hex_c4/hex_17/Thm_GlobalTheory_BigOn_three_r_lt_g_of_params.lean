@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_17.Thm_GlobalTheory_BigOn_three_r_lt_g_of_params
 -- name    : GlobalTheory.BigOn.three_r_lt_g_of_params
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:15:13.77155+00:00
 -- url     : https://prove2.me/theorems/c41734ec-1e14-5e68-9dfa-c7ca56db5a3f

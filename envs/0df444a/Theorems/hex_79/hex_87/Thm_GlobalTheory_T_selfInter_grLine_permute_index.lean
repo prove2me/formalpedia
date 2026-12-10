@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_87.Thm_GlobalTheory_T_selfInter_grLine_permute_index
 -- name    : GlobalTheory.T.selfInter_grLine_permute_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:40:22.545322+00:00
 -- url     : https://prove2.me/theorems/798738a9-9550-50a5-9def-0da6f0090da6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c4.Thm_GlobalTheory_Published_CrystallineSmoothLift_toCrystallineDeRham
 -- name    : GlobalTheory.Published.CrystallineSmoothLift.toCrystallineDeRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:55:01.46204+00:00
 -- url     : https://prove2.me/theorems/40c4f4f2-f5eb-5b6c-94b9-2c19e2584f15

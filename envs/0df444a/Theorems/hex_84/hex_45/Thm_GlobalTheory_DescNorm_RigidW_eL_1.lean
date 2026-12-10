@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_45.Thm_GlobalTheory_DescNorm_RigidW_eL_1
 -- name    : GlobalTheory.DescNorm.RigidW.eL_1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:15:23.926872+00:00
 -- url     : https://prove2.me/theorems/8445f245-bb55-5586-ae30-11cbb2cbc0e2

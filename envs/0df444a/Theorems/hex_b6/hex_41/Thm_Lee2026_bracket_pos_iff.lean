@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_41.Thm_Lee2026_bracket_pos_iff
 -- name    : Lee2026.bracket_pos_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:35:35.568258+00:00
 -- url     : https://prove2.me/theorems/b6411f19-e062-5e73-b6cd-b215d704f5d5

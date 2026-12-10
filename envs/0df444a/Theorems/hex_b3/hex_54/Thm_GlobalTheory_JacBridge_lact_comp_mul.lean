@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_54.Thm_GlobalTheory_JacBridge_lact_comp_mul
 -- name    : GlobalTheory.JacBridge.lact_comp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:41:45.081498+00:00
 -- url     : https://prove2.me/theorems/b3540c39-a341-5a69-aa21-ed8c4c655962

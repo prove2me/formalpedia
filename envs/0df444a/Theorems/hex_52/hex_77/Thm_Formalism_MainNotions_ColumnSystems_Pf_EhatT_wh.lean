@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_77.Thm_Formalism_MainNotions_ColumnSystems_Pf_EhatT_wh
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.EhatT_wh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:47:11.089174+00:00
 -- url     : https://prove2.me/theorems/52770655-0d34-5f11-a97d-7b95fa933c06

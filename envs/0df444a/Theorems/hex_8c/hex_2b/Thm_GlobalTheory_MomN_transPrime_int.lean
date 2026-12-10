@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_2b.Thm_GlobalTheory_MomN_transPrime_int
 -- name    : GlobalTheory.MomN.transPrime_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:36:29.207388+00:00
 -- url     : https://prove2.me/theorems/8c2bd466-001f-5550-82c8-770782b3ad72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_11.Thm_Formalism_L2_Col_thetaOpen_twLevQ
 -- name    : Formalism.L2.Col.thetaOpen_twLevQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:43:16.633927+00:00
 -- url     : https://prove2.me/theorems/8111967f-4c29-5fac-9267-e84c534c39ae

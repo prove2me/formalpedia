@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_0b.Thm_GlobalTheory_CompanionTheory_LieConv_exists_kernel_basis
 -- name    : GlobalTheory.CompanionTheory.LieConv.exists_kernel_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:44:31.732723+00:00
 -- url     : https://prove2.me/theorems/050b399b-0759-5120-81a0-b3be11be3e4e

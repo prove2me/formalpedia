@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_93.Thm_GlobalTheory_SecJet_Orders_exists_sep
 -- name    : GlobalTheory.SecJet.Orders.exists_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:55:25.841512+00:00
 -- url     : https://prove2.me/theorems/6093b703-53fa-514d-87d6-451c354417c5

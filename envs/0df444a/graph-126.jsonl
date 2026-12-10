@@ -78305,9 +78305,7 @@
 {"parent": "GlobalTheory.LocM.Bdy.tauCls_half", "child": "GlobalTheory.LocM.Bdy.tauCls_add", "via": ["solution"]}
 {"parent": "GlobalTheory.LocM.Bdy.tauCls_half", "child": "GlobalTheory.LocM.Bdy.tauCls_symm", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.helmholtz_weak_continuous_regular", "child": "RoughSurfaceScattering.helmholtz_mollify_classical_gen", "via": ["solution"]}
-{"parent": "RoughSurfaceScattering.helmholtz_weak_continuous_regular", "child": "RoughSurfaceScattering.helmholtz_radial_mean_bump", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.helmholtz_weak_continuous_regular", "child": "RoughSurfaceScattering.helmholtz_radial_mean", "via": ["solution"]}
-{"parent": "RoughSurfaceScattering.helmholtz_weak_continuous_regular", "child": "RoughSurfaceScattering.helmholtz_mollify_classical", "via": ["solution"]}
 {"parent": "GlobalTheory.UU.Eqv.main", "child": "GlobalTheory.UU.IsWt.inv", "via": ["solution"]}
 {"parent": "GlobalTheory.UU.Eqv.main", "child": "GlobalTheory.UU.RedOnto.Coords.succ", "via": ["solution"]}
 {"parent": "GlobalTheory.UU.Eqv.main", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.trans", "via": ["solution"]}

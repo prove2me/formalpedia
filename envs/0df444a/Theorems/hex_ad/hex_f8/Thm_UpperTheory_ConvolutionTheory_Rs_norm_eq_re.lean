@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f8.Thm_UpperTheory_ConvolutionTheory_Rs_norm_eq_re
 -- name    : UpperTheory.ConvolutionTheory.Rs.norm_eq_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:40:38.61381+00:00
 -- url     : https://prove2.me/theorems/adf8030d-5a54-542b-978f-1aea945d2c99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c5.Thm_GlobalTheory_CuspStabFin_growth_mul_const
 -- name    : GlobalTheory.CuspStabFin.growth_mul_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:09:56.943303+00:00
 -- url     : https://prove2.me/theorems/70c572e0-9298-5133-8010-794a2a539f5f

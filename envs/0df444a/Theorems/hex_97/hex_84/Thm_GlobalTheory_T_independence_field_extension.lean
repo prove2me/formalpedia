@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_84.Thm_GlobalTheory_T_independence_field_extension
 -- name    : GlobalTheory.T.independence_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:41:14.552094+00:00
 -- url     : https://prove2.me/theorems/97849596-86f8-5131-aa1b-e67ecade9ff6

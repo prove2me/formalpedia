@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_a1.Thm_GlobalTheory_FamCalc_famCalc
 -- name    : GlobalTheory.FamCalc.famCalc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:18:27.164462+00:00
 -- url     : https://prove2.me/theorems/cfa15491-f42d-52bc-b8ad-17a3b1a9a96b

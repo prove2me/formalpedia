@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e8.Thm_GlobalTheory_exists_injective_evalAt_closure
 -- name    : GlobalTheory.exists_injective_evalAt_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:35:45.289886+00:00
 -- url     : https://prove2.me/theorems/93e871ee-cc36-5566-bca3-308989b9f539

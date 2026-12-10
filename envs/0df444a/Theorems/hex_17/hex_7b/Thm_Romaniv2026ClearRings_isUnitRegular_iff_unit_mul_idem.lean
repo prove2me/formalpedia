@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_7b.Thm_Romaniv2026ClearRings_isUnitRegular_iff_unit_mul_idem
 -- name    : Romaniv2026ClearRings.isUnitRegular_iff_unit_mul_idem
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:34:44.393883+00:00
 -- url     : https://prove2.me/theorems/177bce3f-0d7e-5ab4-b945-23cd2f2a4365

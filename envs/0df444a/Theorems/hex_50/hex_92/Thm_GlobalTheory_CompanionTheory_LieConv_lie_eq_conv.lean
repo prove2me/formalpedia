@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_92.Thm_GlobalTheory_CompanionTheory_LieConv_lie_eq_conv
 -- name    : GlobalTheory.CompanionTheory.LieConv.lie_eq_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:34:01.734932+00:00
 -- url     : https://prove2.me/theorems/509214e8-1d7d-55d4-9793-7a7d27379d2f

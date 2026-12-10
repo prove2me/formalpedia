@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_90.Thm_GlobalTheory_BdryUnitVal_exists_factor
 -- name    : GlobalTheory.BdryUnitVal.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:12:25.339807+00:00
 -- url     : https://prove2.me/theorems/bf90e13a-8da5-5fb2-9091-b4a655811e5f

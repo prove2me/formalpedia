@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c8.Thm_Formalism_L2_GlobalTheoryTheory_ConcN_linkIRR_of_allRowsArg
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcN.linkIRR_of_allRowsArg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:19:47.901422+00:00
 -- url     : https://prove2.me/theorems/bcc8bedb-d41c-59ed-babd-3ced8c8ec977

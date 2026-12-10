@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e5.Thm_LeeHildebrand2026_ex1_pricing_feasible
 -- name    : LeeHildebrand2026.ex1_pricing_feasible
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:27:32.87206+00:00
 -- url     : https://prove2.me/theorems/f8e51ce1-387e-504d-9b3c-7a35c2f656aa

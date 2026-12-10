@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_90.Thm_Golovanov2026ParallelSum_cycle_inputs_five
 -- name    : Golovanov2026ParallelSum.cycle_inputs_five
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:45:16.700397+00:00
 -- url     : https://prove2.me/theorems/ad90184d-c1ee-5aed-973e-4fdd5b1cffa2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4b.Thm_GlobalTheory_AnisoCovol_matHom_centFlip
 -- name    : GlobalTheory.AnisoCovol.matHom_centFlip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:06:12.209187+00:00
 -- url     : https://prove2.me/theorems/934b5817-3526-5498-9fb2-f87c07e63eaa

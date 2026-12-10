@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_08.Thm_GlobalTheory_DRFlag_AdaptedOfStep_crd_inl_field
 -- name    : GlobalTheory.DRFlag.AdaptedOfStep.crd_inl_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:44:06.661622+00:00
 -- url     : https://prove2.me/theorems/7408c765-6e6e-5dec-9417-3a40fc749cf9

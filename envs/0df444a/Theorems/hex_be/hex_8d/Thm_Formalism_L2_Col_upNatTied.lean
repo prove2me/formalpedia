@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_8d.Thm_Formalism_L2_Col_upNatTied
 -- name    : Formalism.L2.Col.upNatTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:53:25.903231+00:00
 -- url     : https://prove2.me/theorems/be8d872c-829b-59dd-b42a-cceb1c8a3d5c

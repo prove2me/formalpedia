@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_26.Thm_P2M_GlobalTheory_MBLow_Cl_WpK_dot_split__2972a55ecd2b
 -- name    : P2M_GlobalTheory_MBLow_Cl_WpK_dot_split__2972a55ecd2b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:34:32.827308+00:00
 -- url     : https://prove2.me/theorems/2c261a1a-32bf-56c7-80cd-e0be9ea515a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d1.Thm_GlobalTheory_AbMonoIso_isIso_of_mono
 -- name    : GlobalTheory.AbMonoIso.isIso_of_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:15:41.798876+00:00
 -- url     : https://prove2.me/theorems/95d13c22-03af-5811-b218-bb54da222f32

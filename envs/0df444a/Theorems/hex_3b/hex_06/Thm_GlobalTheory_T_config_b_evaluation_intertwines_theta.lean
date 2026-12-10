@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_06.Thm_GlobalTheory_T_config_b_evaluation_intertwines_theta
 -- name    : GlobalTheory.T.config_b_evaluation_intertwines_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:45:08.957129+00:00
 -- url     : https://prove2.me/theorems/3b068be9-7f6a-50d9-a043-4a8d6c5b5166

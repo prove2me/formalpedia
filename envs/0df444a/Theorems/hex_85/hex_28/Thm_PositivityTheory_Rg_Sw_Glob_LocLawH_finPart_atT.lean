@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_28.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_finPart_atT
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.finPart_atT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:11:59.299906+00:00
 -- url     : https://prove2.me/theorems/8528e4f2-25af-550a-bc0d-cc383520bc28

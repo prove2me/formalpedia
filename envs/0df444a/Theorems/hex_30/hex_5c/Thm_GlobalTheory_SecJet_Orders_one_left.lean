@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_5c.Thm_GlobalTheory_SecJet_Orders_one_left
 -- name    : GlobalTheory.SecJet.Orders.one_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:41:18.610938+00:00
 -- url     : https://prove2.me/theorems/305c2886-8ff7-5a14-ba61-69a0f52517e8

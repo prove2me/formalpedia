@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_66.Thm_Formalism_L2_Ker_ml_ratio
 -- name    : Formalism.L2.Ker.ml_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:01:38.529603+00:00
 -- url     : https://prove2.me/theorems/47661691-56bf-5db8-b6db-0f9380bbe895

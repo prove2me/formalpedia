@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_03.Thm_GlobalTheory_ValSchur_continuous_val
 -- name    : GlobalTheory.ValSchur.continuous_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:13:38.713628+00:00
 -- url     : https://prove2.me/theorems/3a03df61-9715-5f79-835f-419d15a36b5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_89.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_isLocBasis_dual
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.isLocBasis_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:06:56.087033+00:00
 -- url     : https://prove2.me/theorems/16890e8a-7fd6-5e9d-9932-0a592c023d5d

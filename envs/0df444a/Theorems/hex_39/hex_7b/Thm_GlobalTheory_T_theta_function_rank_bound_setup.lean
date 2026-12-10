@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7b.Thm_GlobalTheory_T_theta_function_rank_bound_setup
 -- name    : GlobalTheory.T.theta_function_rank_bound_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:16:43.301529+00:00
 -- url     : https://prove2.me/theorems/397bc410-2db1-506e-bb66-cea5d4c6c8ac

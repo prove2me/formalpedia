@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5d.Thm_LeeHildebrand2026_ex2_third_iteration
 -- name    : LeeHildebrand2026.ex2_third_iteration
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:28:26.168423+00:00
 -- url     : https://prove2.me/theorems/215d00b0-5121-5464-82ac-e54d59c4fbe2

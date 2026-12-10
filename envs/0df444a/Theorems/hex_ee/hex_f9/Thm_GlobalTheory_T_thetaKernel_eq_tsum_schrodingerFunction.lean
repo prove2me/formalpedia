@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f9.Thm_GlobalTheory_T_thetaKernel_eq_tsum_schrodingerFunction
 -- name    : GlobalTheory.T.thetaKernel_eq_tsum_schrodingerFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:45:39.718947+00:00
 -- url     : https://prove2.me/theorems/eef9ea9f-5d93-5f47-aa02-20c0468eb282

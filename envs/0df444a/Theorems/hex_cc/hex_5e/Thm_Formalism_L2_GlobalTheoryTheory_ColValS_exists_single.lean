@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_5e.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_exists_single
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.exists_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:35:10.487061+00:00
 -- url     : https://prove2.me/theorems/cc5e4a18-da99-56b7-bc37-49dc4d382cd8

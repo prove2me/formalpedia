@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_39.Thm_GlobalTheory_CharKer_appLE_map_eq_appLE
 -- name    : GlobalTheory.CharKer.appLE_map_eq_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:35:46.369014+00:00
 -- url     : https://prove2.me/theorems/6c39c9c9-2d58-5c9e-a803-b4def76aad7c

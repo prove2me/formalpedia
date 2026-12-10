@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f3.Thm_GlobalTheory_AbMonoIsoAny_exists_away_bijective_of_fg
 -- name    : GlobalTheory.AbMonoIsoAny.exists_away_bijective_of_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:39:47.452268+00:00
 -- url     : https://prove2.me/theorems/96f341b4-b107-57b4-b8eb-8bf8c0d3cc85

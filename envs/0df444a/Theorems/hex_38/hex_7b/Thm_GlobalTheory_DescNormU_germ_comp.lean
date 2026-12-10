@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7b.Thm_GlobalTheory_DescNormU_germ_comp
 -- name    : GlobalTheory.DescNormU.germ_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:43:47.459779+00:00
 -- url     : https://prove2.me/theorems/387b6176-2bff-52b5-9e4f-58446179c142

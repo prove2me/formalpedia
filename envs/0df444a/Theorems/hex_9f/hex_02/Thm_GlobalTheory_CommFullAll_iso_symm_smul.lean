@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_02.Thm_GlobalTheory_CommFullAll_iso_symm_smul
 -- name    : GlobalTheory.CommFullAll.iso_symm_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:58:50.572247+00:00
 -- url     : https://prove2.me/theorems/9f02b788-5600-5b3f-81a0-2c71399d1bcd

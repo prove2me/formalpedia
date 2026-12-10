@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e9.Thm_GlobalTheory_BdryUnitVal_nval_unit
 -- name    : GlobalTheory.BdryUnitVal.nval_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:14:35.113416+00:00
 -- url     : https://prove2.me/theorems/04e939b2-2127-5392-bebb-48502f4503c1

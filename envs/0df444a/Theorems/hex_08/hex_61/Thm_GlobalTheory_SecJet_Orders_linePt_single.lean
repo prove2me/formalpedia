@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_61.Thm_GlobalTheory_SecJet_Orders_linePt_single
 -- name    : GlobalTheory.SecJet.Orders.linePt_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:16:13.472625+00:00
 -- url     : https://prove2.me/theorems/0861ef3d-741f-5d15-b0dc-ecec7bd726e4

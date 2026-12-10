@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_5d.Thm_GlobalTheory_LinExactAt_absAt
 -- name    : GlobalTheory.LinExactAt.absAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:06:01.735645+00:00
 -- url     : https://prove2.me/theorems/6a5d683d-535e-5000-ba83-53229c1e380f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_8b.Thm_Formalism_MainNotions_Proposition5Numerics_atl
 -- name    : Formalism.MainNotions.Proposition5Numerics.atl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:46:36.467198+00:00
 -- url     : https://prove2.me/theorems/7d8bb757-f625-5681-bd94-55ae61f8c9f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e4.Thm_GlobalTheory_TopStepPrimes_primes_top_ok
 -- name    : GlobalTheory.TopStepPrimes.primes_top_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:34:07.082829+00:00
 -- url     : https://prove2.me/theorems/71e44c3e-2fc4-5356-bbe9-bf3e5a70577e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_96.Thm_GlobalTheory_BigOn_Check_twoRunDatum_boundUnit_at_indefinitePoint
 -- name    : GlobalTheory.BigOn.Check.twoRunDatum_boundUnit_at_indefinitePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:15:59.068481+00:00
 -- url     : https://prove2.me/theorems/b8967649-16b1-55f6-a863-5d6934cd1498

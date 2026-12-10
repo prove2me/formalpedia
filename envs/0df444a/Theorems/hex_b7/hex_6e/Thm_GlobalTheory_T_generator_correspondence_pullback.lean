@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_6e.Thm_GlobalTheory_T_generator_correspondence_pullback
 -- name    : GlobalTheory.T.generator_correspondence_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:22:52.978619+00:00
 -- url     : https://prove2.me/theorems/b76e5252-f4a4-5747-9354-045302199aec

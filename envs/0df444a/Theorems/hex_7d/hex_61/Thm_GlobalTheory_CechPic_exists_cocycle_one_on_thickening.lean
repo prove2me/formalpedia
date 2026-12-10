@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_61.Thm_GlobalTheory_CechPic_exists_cocycle_one_on_thickening
 -- name    : GlobalTheory.CechPic.exists_cocycle_one_on_thickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:18:26.988423+00:00
 -- url     : https://prove2.me/theorems/7d618fd4-209c-5cca-9260-54d0dfc0c51f

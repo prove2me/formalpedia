@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_09.Thm_GlobalTheory_T_conj_smoothOn_preimage_charts
 -- name    : GlobalTheory.T.conj_smoothOn_preimage_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:46:27.633752+00:00
 -- url     : https://prove2.me/theorems/3e09c846-4e62-570b-af8a-2b857bf54e09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_51.Thm_GlobalTheory_StripBorel_smul_mt_mul_of_inf
 -- name    : GlobalTheory.StripBorel.smul_mt_mul_of_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:16:30.20774+00:00
 -- url     : https://prove2.me/theorems/74516fab-aeb9-594f-8896-5b7ca52bbf5a

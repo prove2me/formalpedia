@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a3.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Conj_spMap_conj_conj
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Conj.spMap_conj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:57:58.155508+00:00
 -- url     : https://prove2.me/theorems/90a3bc66-a7a2-5420-b56d-b8d56d25aa57

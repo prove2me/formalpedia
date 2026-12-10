@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_08.Thm_UpperTheory_ConvolutionTheory_R_Ac2_logsum
 -- name    : UpperTheory.ConvolutionTheory.R.Ac2.logsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:39:27.994466+00:00
 -- url     : https://prove2.me/theorems/740868af-d595-51a6-97cd-5d53c5191433

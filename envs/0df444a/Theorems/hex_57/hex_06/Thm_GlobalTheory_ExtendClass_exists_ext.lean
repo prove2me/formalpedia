@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_06.Thm_GlobalTheory_ExtendClass_exists_ext
 -- name    : GlobalTheory.ExtendClass.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:14:25.739975+00:00
 -- url     : https://prove2.me/theorems/57063996-cf64-5d44-aef6-209b06254b49

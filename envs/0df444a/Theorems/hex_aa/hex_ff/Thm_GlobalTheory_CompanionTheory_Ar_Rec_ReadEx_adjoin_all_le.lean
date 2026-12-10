@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ff.Thm_GlobalTheory_CompanionTheory_Ar_Rec_ReadEx_adjoin_all_le
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.ReadEx.adjoin_all_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:38:16.810247+00:00
 -- url     : https://prove2.me/theorems/aaff9201-4031-5010-b928-d04c479b2c9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_10.Thm_GlobalTheory_CompanionTheory_SiegelTheta_absTheta_pure_le
 -- name    : GlobalTheory.CompanionTheory.SiegelTheta.absTheta_pure_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:10:44.325913+00:00
 -- url     : https://prove2.me/theorems/4410a5e2-eda3-5e2b-9272-b9d7eddea4c2

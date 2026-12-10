@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_27.Thm_GlobalTheory_T_exists_siegelParabolic_conj_invTranspose
 -- name    : GlobalTheory.T.exists_siegelParabolic_conj_invTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:26:18.310566+00:00
 -- url     : https://prove2.me/theorems/5727fb8a-e35e-5420-bdcb-05880157efaf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e9.Thm_PositivityTheory_Rg_Sw_Glob_WEq_extL_injective
 -- name    : PositivityTheory.Rg.Sw.Glob.WEq.extL_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:39:36.519753+00:00
 -- url     : https://prove2.me/theorems/4ce9a67a-91d1-5659-b05e-fa79d9326381

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_3a.Thm_UpperTheory_ConvolutionTheory_Rs_bdd_zero
 -- name    : UpperTheory.ConvolutionTheory.Rs.bdd_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:40:41.494123+00:00
 -- url     : https://prove2.me/theorems/413a6bed-a102-521a-bc59-ce4438bea2a8

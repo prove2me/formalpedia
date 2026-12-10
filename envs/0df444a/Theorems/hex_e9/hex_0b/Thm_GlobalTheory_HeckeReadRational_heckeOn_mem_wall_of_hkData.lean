@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0b.Thm_GlobalTheory_HeckeReadRational_heckeOn_mem_wall_of_hkData
 -- name    : GlobalTheory.HeckeReadRational.heckeOn_mem_wall_of_hkData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:19:47.276116+00:00
 -- url     : https://prove2.me/theorems/e90ba44b-f864-5f4c-8d53-4e6c437f4790

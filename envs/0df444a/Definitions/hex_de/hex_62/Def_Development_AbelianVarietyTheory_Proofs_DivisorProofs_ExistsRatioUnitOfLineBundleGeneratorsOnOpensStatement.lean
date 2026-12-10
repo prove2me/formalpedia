@@ -1,0 +1,34 @@
+-- Prove2me | Definitions.hex_de.hex_62.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRatioUnitOfLineBundleGeneratorsOnOpensStatement
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRatioUnitOfLineBundleGeneratorsOnOpensStatement
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-10T08:43:16.437397+00:00
+-- url     : https://prove2.me/theorems/de623a3c-c70a-5c0e-9eb5-901163be3c7b
+-- title:
+--   Exists Ratio Unit Of Line Bundle Generators On Opens Statement
+-- statement:
+--   Definitions and structural lemmas for Exists Ratio Unit Of Line Bundle Generators On Opens Statement, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsRatioUnitOfLineBundleGeneratorsOnOpensStatement.lean
+
+import Mathlib
+import Definitions.hex_a2.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRatioUnitOfLineBundleGeneratorsOnOpens
+import Mathlib
+import Definitions.hex_88.hex_c9.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SameIdIff
+import Definitions.hex_3d.hex_64.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCrystalPairing_2ad229ba9dec169c
+import Definitions.hex_77.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_Glues
+import Definitions.hex_04.hex_1b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_Matched
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory MonObj
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.AbLaw GlobalTheory.CechPic GlobalTheory.AbDual GlobalTheory.DualCon
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c6.Thm_PositivityTheory_Rg_Rsw_L_LFixW_map_one_entry
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.map_one_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:44:07.72504+00:00
 -- url     : https://prove2.me/theorems/98c64dab-8036-57c3-b290-df1b47cb20a6

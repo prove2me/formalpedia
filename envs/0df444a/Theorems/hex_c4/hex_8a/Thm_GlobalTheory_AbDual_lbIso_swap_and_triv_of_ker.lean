@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_8a.Thm_GlobalTheory_AbDual_lbIso_swap_and_triv_of_ker
 -- name    : GlobalTheory.AbDual.lbIso_swap_and_triv_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:41:25.878224+00:00
 -- url     : https://prove2.me/theorems/c48ad73b-e266-5fb1-a912-e0e5f1af9f4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4b.Thm_GlobalTheory_BigOn_phaseCompatible_splitPart_of_liftUniformisation
 -- name    : GlobalTheory.BigOn.phaseCompatible_splitPart_of_liftUniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:16:20.698841+00:00
 -- url     : https://prove2.me/theorems/944b8a92-6f98-595f-a6e1-685aa6f45ed1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_7d.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_change_count
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.change_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:04:06.882965+00:00
 -- url     : https://prove2.me/theorems/047d0af3-6c19-554d-9e65-7a66d7d059c0

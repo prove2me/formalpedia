@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_8b.Thm_P2M_GlobalTheory_SchrFixFin_nonarch_pi__a3ef0d45a4ec
 -- name    : P2M_GlobalTheory_SchrFixFin_nonarch_pi__a3ef0d45a4ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:34:51.377572+00:00
 -- url     : https://prove2.me/theorems/738b126a-a4e4-5f20-bff6-97aece8a0c68

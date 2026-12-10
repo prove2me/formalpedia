@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b1.Thm_GlobalTheory_GLSlice_isOpen_stab
 -- name    : GlobalTheory.GLSlice.isOpen_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:09:05.026912+00:00
 -- url     : https://prove2.me/theorems/30b1ff78-691e-5eaa-a5e2-1d17d06569bf

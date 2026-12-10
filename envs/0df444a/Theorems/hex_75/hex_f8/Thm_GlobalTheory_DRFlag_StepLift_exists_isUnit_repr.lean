@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_f8.Thm_GlobalTheory_DRFlag_StepLift_exists_isUnit_repr
 -- name    : GlobalTheory.DRFlag.StepLift.exists_isUnit_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:47:44.147945+00:00
 -- url     : https://prove2.me/theorems/75f8be55-20d0-5b5f-8781-78a3afab3bf5

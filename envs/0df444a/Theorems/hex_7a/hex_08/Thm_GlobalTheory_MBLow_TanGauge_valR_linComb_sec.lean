@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_08.Thm_GlobalTheory_MBLow_TanGauge_valR_linComb_sec
 -- name    : GlobalTheory.MBLow.TanGauge.valR_linComb_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:15:07.074111+00:00
 -- url     : https://prove2.me/theorems/7a084e70-374b-5618-aab1-379ed8a58d5a

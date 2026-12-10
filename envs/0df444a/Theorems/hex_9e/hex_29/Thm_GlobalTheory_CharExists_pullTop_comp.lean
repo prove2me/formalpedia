@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_29.Thm_GlobalTheory_CharExists_pullTop_comp
 -- name    : GlobalTheory.CharExists.pullTop_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:19:08.653539+00:00
 -- url     : https://prove2.me/theorems/9e29f69d-20c5-50d5-ac02-bc0bfd768f40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d1.Thm_Formalism_MainNotions_Ext_Lw_rankTiesF_of_C2S_alt
 -- name    : Formalism.MainNotions.Ext.Lw.rankTiesF_of_C2S_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:57:06.195897+00:00
 -- url     : https://prove2.me/theorems/2ed191eb-bcd0-54f2-9cbf-d7632be99790

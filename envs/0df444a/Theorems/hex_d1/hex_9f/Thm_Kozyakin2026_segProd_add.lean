@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_9f.Thm_Kozyakin2026_segProd_add
 -- name    : Kozyakin2026.segProd_add
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:25:35.951668+00:00
 -- url     : https://prove2.me/theorems/d19f6acc-fcdb-5d08-a9cc-fc67fb621d13

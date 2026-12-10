@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_46.Thm_GlobalTheory_DescNormU_pullbackSnd_fst_comp_lift_id_one
 -- name    : GlobalTheory.DescNormU.pullbackSnd_fst_comp_lift_id_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:41:22.023984+00:00
 -- url     : https://prove2.me/theorems/e846f2b7-557c-5a02-a077-ba6cc87e514b

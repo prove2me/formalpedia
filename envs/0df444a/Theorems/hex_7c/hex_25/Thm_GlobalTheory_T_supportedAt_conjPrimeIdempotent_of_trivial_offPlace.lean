@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_25.Thm_GlobalTheory_T_supportedAt_conjPrimeIdempotent_of_trivial_offPlace
 -- name    : GlobalTheory.T.supportedAt_conjPrimeIdempotent_of_trivial_offPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:06:19.727478+00:00
 -- url     : https://prove2.me/theorems/7c25f7a6-c0e3-59f6-9d2f-0da2afde0933

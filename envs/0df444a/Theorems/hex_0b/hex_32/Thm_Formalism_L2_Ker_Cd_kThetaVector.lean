@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_32.Thm_Formalism_L2_Ker_Cd_kThetaVector
 -- name    : Formalism.L2.Ker.Cd.kThetaVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:02:38.26791+00:00
 -- url     : https://prove2.me/theorems/0b325a5c-1f40-55d6-8bf9-7742035f919f

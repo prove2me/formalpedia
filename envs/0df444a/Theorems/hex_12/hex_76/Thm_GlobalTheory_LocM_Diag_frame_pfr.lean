@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_76.Thm_GlobalTheory_LocM_Diag_frame_pfr
 -- name    : GlobalTheory.LocM.Diag.frame_pfr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:49:47.777564+00:00
 -- url     : https://prove2.me/theorems/1276ac02-eaea-5069-a797-533d5ba2cf60

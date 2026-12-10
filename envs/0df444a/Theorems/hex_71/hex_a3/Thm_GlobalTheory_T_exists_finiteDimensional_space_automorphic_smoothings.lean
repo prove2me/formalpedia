@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a3.Thm_GlobalTheory_T_exists_finiteDimensional_space_automorphic_smoothings
 -- name    : GlobalTheory.T.exists_finiteDimensional_space_automorphic_smoothings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:01:37.486253+00:00
 -- url     : https://prove2.me/theorems/71a324da-c941-56b1-81fd-9e67620dc409

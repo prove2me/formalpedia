@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a6.Thm_GlobalTheory_GtBasis_isTangent_inv
 -- name    : GlobalTheory.GtBasis.isTangent_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:36:41.116105+00:00
 -- url     : https://prove2.me/theorems/b5a6b5d4-a4c7-56a6-b141-d3c72eca480b

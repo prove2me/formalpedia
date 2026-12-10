@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_9d.Thm_GlobalTheory_Obs_mvPolynomial_map_pderiv_lift
 -- name    : GlobalTheory.Obs.mvPolynomial_map_pderiv_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:16:06.851253+00:00
 -- url     : https://prove2.me/theorems/6c9d34a0-82c2-534f-8367-76759c4e4908

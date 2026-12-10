@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_84.Thm_GlobalTheory_Hk3_Back_wc_le_wp_of_passage
 -- name    : GlobalTheory.Hk3.Back.wc_le_wp_of_passage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:00:47.156828+00:00
 -- url     : https://prove2.me/theorems/a38439f8-d5c0-58ef-bd23-799115ff7f63

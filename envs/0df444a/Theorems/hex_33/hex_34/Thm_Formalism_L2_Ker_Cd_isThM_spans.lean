@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_34.Thm_Formalism_L2_Ker_Cd_isThM_spans
 -- name    : Formalism.L2.Ker.Cd.isThM_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:53:12.286605+00:00
 -- url     : https://prove2.me/theorems/3334f82b-3491-5237-8963-7147e238f4ef

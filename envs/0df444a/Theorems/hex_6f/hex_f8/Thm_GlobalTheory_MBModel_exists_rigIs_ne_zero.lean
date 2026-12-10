@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f8.Thm_GlobalTheory_MBModel_exists_rigIs_ne_zero
 -- name    : GlobalTheory.MBModel.exists_rigIs_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:27:22.567292+00:00
 -- url     : https://prove2.me/theorems/6ff8d508-46f4-5eff-80c4-3795a3786d1e

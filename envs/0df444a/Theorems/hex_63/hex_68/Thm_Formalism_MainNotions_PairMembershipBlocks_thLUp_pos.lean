@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_68.Thm_Formalism_MainNotions_PairMembershipBlocks_thLUp_pos
 -- name    : Formalism.MainNotions.PairMembershipBlocks.thLUp_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:09:44.019921+00:00
 -- url     : https://prove2.me/theorems/6368325e-151e-52a7-a615-6c8c53bb9a95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a2.Thm_GlobalTheory_KaehlerFamily_isPotential_conj
 -- name    : GlobalTheory.KaehlerFamily.isPotential_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:51:18.908187+00:00
 -- url     : https://prove2.me/theorems/e1a28394-8065-5d24-a875-7ce248f61a70

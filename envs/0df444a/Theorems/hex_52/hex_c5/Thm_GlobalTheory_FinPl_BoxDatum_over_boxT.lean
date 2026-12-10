@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c5.Thm_GlobalTheory_FinPl_BoxDatum_over_boxT
 -- name    : GlobalTheory.FinPl.BoxDatum.over_boxT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:13:25.781854+00:00
 -- url     : https://prove2.me/theorems/52c5a9b2-16f2-5330-b810-957678c8d812

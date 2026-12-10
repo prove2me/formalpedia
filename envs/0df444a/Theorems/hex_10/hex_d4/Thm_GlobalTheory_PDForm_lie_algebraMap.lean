@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d4.Thm_GlobalTheory_PDForm_lie_algebraMap
 -- name    : GlobalTheory.PDForm.lie_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:13:16.319139+00:00
 -- url     : https://prove2.me/theorems/10d44b42-89dc-5087-9bb2-3a0b18449652

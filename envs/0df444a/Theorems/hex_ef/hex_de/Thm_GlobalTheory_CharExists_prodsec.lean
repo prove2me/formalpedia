@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_de.Thm_GlobalTheory_CharExists_prodsec
 -- name    : GlobalTheory.CharExists.prodsec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:49:05.629713+00:00
 -- url     : https://prove2.me/theorems/efdee176-a926-5b1a-b61a-f0a79de3adc3

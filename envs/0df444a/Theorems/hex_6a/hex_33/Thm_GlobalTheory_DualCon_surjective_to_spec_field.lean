@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_33.Thm_GlobalTheory_DualCon_surjective_to_spec_field
 -- name    : GlobalTheory.DualCon.surjective_to_spec_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:41:39.539204+00:00
 -- url     : https://prove2.me/theorems/6a33741a-ade4-5fa6-9e59-f1b28c3f47da

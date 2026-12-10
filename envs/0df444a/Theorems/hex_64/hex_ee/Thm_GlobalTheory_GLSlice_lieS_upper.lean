@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ee.Thm_GlobalTheory_GLSlice_lieS_upper
 -- name    : GlobalTheory.GLSlice.lieS_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:39:53.135045+00:00
 -- url     : https://prove2.me/theorems/64ee39d1-e7e1-522d-b46f-b3bddc720b2f

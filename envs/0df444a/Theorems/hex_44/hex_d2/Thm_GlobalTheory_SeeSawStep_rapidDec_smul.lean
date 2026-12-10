@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d2.Thm_GlobalTheory_SeeSawStep_rapidDec_smul
 -- name    : GlobalTheory.SeeSawStep.rapidDec_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:14:10.324668+00:00
 -- url     : https://prove2.me/theorems/44d21a98-9ebc-5029-82f6-ba800370a4e8

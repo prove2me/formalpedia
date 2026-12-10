@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6f.Thm_GlobalTheory_ProdGlue_tens_hom
 -- name    : GlobalTheory.ProdGlue.tens_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:20:13.633879+00:00
 -- url     : https://prove2.me/theorems/106f465d-0c37-5ce6-9b65-e8ada179ec1f

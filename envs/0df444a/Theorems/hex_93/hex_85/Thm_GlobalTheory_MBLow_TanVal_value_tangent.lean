@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_85.Thm_GlobalTheory_MBLow_TanVal_value_tangent
 -- name    : GlobalTheory.MBLow.TanVal.value_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:06:47.797167+00:00
 -- url     : https://prove2.me/theorems/9385b9e6-ed36-50f9-97fe-32eb684ac25e

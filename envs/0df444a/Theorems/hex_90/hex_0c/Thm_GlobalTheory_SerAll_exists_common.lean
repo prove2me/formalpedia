@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_0c.Thm_GlobalTheory_SerAll_exists_common
 -- name    : GlobalTheory.SerAll.exists_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:18:39.973708+00:00
 -- url     : https://prove2.me/theorems/900cb1d4-8704-5280-b5e9-0f3bd5743513

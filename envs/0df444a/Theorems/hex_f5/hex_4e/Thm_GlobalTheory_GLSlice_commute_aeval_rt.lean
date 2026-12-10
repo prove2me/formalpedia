@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_4e.Thm_GlobalTheory_GLSlice_commute_aeval_rt
 -- name    : GlobalTheory.GLSlice.commute_aeval_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:35:44.448525+00:00
 -- url     : https://prove2.me/theorems/f54e650d-e89a-5709-b610-300e4a4d1491

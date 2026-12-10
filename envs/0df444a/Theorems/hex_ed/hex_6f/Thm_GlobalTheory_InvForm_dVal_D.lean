@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_6f.Thm_GlobalTheory_InvForm_dVal_D
 -- name    : GlobalTheory.InvForm.dVal_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:18:56.107173+00:00
 -- url     : https://prove2.me/theorems/ed6fea1b-052a-5e38-ae2f-6737d6e179cd

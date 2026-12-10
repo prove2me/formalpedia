@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_64.Thm_GlobalTheory_DescNorm_RigidW_rigidityTripleThirdCoord_snd_eq_groupCoord
 -- name    : GlobalTheory.DescNorm.RigidW.rigidityTripleThirdCoord_snd_eq_groupCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:48:17.530643+00:00
 -- url     : https://prove2.me/theorems/e564d18a-4f62-5e06-b98e-a83e7d46d6c0

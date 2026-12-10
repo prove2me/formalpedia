@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ed.Thm_GlobalTheory_SiegelSchwartz_Model_at_point
 -- name    : GlobalTheory.SiegelSchwartz.Model.at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:41:38.13355+00:00
 -- url     : https://prove2.me/theorems/e3ed5139-32ba-53e0-a797-11c144785b7b

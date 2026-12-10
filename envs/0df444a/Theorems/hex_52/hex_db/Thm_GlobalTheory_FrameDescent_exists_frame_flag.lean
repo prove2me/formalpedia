@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_db.Thm_GlobalTheory_FrameDescent_exists_frame_flag
 -- name    : GlobalTheory.FrameDescent.exists_frame_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:16:51.700213+00:00
 -- url     : https://prove2.me/theorems/52db5923-ff9c-5d05-a528-9839a74d2053

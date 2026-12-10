@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_cf.Thm_Lee2026_lemma31
 -- name    : Lee2026.lemma31
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:34:05.336676+00:00
 -- url     : https://prove2.me/theorems/3dcfea66-5b8a-57aa-9b9f-172bfa68d155

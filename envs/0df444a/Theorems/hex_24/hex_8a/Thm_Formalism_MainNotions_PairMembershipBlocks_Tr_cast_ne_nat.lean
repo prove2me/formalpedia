@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_8a.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_cast_ne_nat
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.cast_ne_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:09:26.24397+00:00
 -- url     : https://prove2.me/theorems/248ac589-3f87-5d09-be0a-8c78813dc8d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_92.Thm_GlobalTheory_LieHt_nrm_eq_sqrt_pi_hermForm
 -- name    : GlobalTheory.LieHt.nrm_eq_sqrt_pi_hermForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:17:10.848243+00:00
 -- url     : https://prove2.me/theorems/6692d238-11e0-5f90-b025-7e4da3d4d6b1

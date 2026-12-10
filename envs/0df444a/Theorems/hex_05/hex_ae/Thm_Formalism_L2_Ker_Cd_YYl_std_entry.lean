@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ae.Thm_Formalism_L2_Ker_Cd_YYl_std_entry
 -- name    : Formalism.L2.Ker.Cd.YYl_std_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:05:42.365348+00:00
 -- url     : https://prove2.me/theorems/05ae7c97-ba8e-5348-bad8-5f655e9b1410

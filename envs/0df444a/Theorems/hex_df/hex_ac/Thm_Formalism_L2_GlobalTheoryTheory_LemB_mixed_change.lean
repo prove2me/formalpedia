@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ac.Thm_Formalism_L2_GlobalTheoryTheory_LemB_mixed_change
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.mixed_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:31:04.341953+00:00
 -- url     : https://prove2.me/theorems/dfacffd8-6bed-5988-af54-51132126043f

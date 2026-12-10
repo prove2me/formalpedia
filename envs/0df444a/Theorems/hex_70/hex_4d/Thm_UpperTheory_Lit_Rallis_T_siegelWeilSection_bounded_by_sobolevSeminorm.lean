@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_4d.Thm_UpperTheory_Lit_Rallis_T_siegelWeilSection_bounded_by_sobolevSeminorm
 -- name    : UpperTheory.Lit.Rallis.T.siegelWeilSection_bounded_by_sobolevSeminorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:35:57.582932+00:00
 -- url     : https://prove2.me/theorems/704d6798-99f5-5b96-9e10-ca502360b120

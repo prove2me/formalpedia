@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_47.Thm_GlobalTheory_T_mean_primitive_corank_one_sublattices_bound
 -- name    : GlobalTheory.T.mean_primitive_corank_one_sublattices_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:48:35.290784+00:00
 -- url     : https://prove2.me/theorems/be47dbd3-25df-5390-bd09-90d322170275

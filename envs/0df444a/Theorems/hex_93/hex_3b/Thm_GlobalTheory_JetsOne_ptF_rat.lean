@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3b.Thm_GlobalTheory_JetsOne_ptF_rat
 -- name    : GlobalTheory.JetsOne.ptF_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:03:57.660416+00:00
 -- url     : https://prove2.me/theorems/933bb57f-c59d-5d94-b9fd-b466b08dc1eb

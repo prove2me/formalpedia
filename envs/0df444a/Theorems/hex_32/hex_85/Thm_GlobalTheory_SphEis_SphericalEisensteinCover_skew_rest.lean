@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_85.Thm_GlobalTheory_SphEis_SphericalEisensteinCover_skew_rest
 -- name    : GlobalTheory.SphEis.SphericalEisensteinCover.skew_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:07:47.96967+00:00
 -- url     : https://prove2.me/theorems/328559e8-92c0-50ff-9db2-4d710a7a3052

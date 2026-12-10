@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_03.Thm_GlobalTheory_PointMap_mapV_mem_eigV
 -- name    : GlobalTheory.PointMap.mapV_mem_eigV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:34:18.993718+00:00
 -- url     : https://prove2.me/theorems/d60395c1-64d0-5b1e-b0a3-0938661fb189

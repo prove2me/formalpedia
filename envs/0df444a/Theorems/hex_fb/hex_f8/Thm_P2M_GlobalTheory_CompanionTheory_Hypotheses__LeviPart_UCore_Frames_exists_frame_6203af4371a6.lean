@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f8.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_exists_frame_6203af4371a6
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_exists_frame_6203af4371a6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:39:52.070605+00:00
 -- url     : https://prove2.me/theorems/fbf8af66-a490-5870-8eb0-f370a8ed1fe3

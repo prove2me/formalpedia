@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_5e.Thm_GlobalTheory_T_torusExtDualNumberTermValue_smul
 -- name    : GlobalTheory.T.torusExtDualNumberTermValue_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:49:32.307812+00:00
 -- url     : https://prove2.me/theorems/805e8cb6-303c-5a00-90a5-2b1a3768342a

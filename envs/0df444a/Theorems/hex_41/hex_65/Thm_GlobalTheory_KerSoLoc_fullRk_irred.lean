@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_65.Thm_GlobalTheory_KerSoLoc_fullRk_irred
 -- name    : GlobalTheory.KerSoLoc.fullRk_irred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:42:54.359577+00:00
 -- url     : https://prove2.me/theorems/4165ec95-62e1-509d-b108-0462af957717

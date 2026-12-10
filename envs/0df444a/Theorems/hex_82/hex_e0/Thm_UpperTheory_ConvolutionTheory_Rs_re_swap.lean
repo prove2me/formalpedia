@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e0.Thm_UpperTheory_ConvolutionTheory_Rs_re_swap
 -- name    : UpperTheory.ConvolutionTheory.Rs.re_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:41:00.372289+00:00
 -- url     : https://prove2.me/theorems/82e03e7a-e386-5c21-b980-a0e24bd18f70

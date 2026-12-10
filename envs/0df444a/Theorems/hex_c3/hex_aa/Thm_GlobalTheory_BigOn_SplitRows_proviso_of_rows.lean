@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_aa.Thm_GlobalTheory_BigOn_SplitRows_proviso_of_rows
 -- name    : GlobalTheory.BigOn.SplitRows.proviso_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:41:10.140013+00:00
 -- url     : https://prove2.me/theorems/c3aa3d1b-6886-5965-8c0c-b41744d8b382

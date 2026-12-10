@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ff.Thm_GlobalTheory_DiagThetaRule_epsD_mem_GQ
 -- name    : GlobalTheory.DiagThetaRule.epsD_mem_GQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:46:09.909154+00:00
 -- url     : https://prove2.me/theorems/8fff9128-cd7f-5050-a7a0-2dc2b52f87ff

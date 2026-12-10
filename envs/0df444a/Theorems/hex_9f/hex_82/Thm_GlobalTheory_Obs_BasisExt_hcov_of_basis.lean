@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_82.Thm_GlobalTheory_Obs_BasisExt_hcov_of_basis
 -- name    : GlobalTheory.Obs.BasisExt.hcov_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:12:52.901615+00:00
 -- url     : https://prove2.me/theorems/9f82a1d1-8b52-5620-b71b-a02d611b1a73

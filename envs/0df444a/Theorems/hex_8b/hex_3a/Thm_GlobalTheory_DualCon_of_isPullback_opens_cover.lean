@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3a.Thm_GlobalTheory_DualCon_of_isPullback_opens_cover
 -- name    : GlobalTheory.DualCon.of_isPullback_opens_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:43:22.53074+00:00
 -- url     : https://prove2.me/theorems/8b3abd53-77c5-5e2b-8e26-b4411ac2d716

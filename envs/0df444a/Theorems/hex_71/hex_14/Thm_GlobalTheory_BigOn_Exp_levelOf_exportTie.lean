@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_14.Thm_GlobalTheory_BigOn_Exp_levelOf_exportTie
 -- name    : GlobalTheory.BigOn.Exp.levelOf_exportTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:13:56.040677+00:00
 -- url     : https://prove2.me/theorems/711480d5-3079-5e6b-9f32-b93ade39102f

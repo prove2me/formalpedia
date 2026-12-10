@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_cb.Thm_GlobalTheory_LocM_motTrue_psiV_eq_vPsiAt
 -- name    : GlobalTheory.LocM.motTrue_psiV_eq_vPsiAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:45:52.747696+00:00
 -- url     : https://prove2.me/theorems/e0cbd39d-f0be-52ac-8c65-8322507c9cca

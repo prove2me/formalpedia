@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_99.Thm_GlobalTheory_DualApprox_exists_stage_pull_eq
 -- name    : GlobalTheory.DualApprox.exists_stage_pull_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:36:19.00689+00:00
 -- url     : https://prove2.me/theorems/ba992d2a-bab3-53db-8923-082af20c6ea3

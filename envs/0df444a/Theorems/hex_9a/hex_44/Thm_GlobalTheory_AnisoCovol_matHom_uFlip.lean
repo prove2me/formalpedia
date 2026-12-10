@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_44.Thm_GlobalTheory_AnisoCovol_matHom_uFlip
 -- name    : GlobalTheory.AnisoCovol.matHom_uFlip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:52:13.46721+00:00
 -- url     : https://prove2.me/theorems/9a443d38-008e-54bd-a06f-ff4ad68537cc

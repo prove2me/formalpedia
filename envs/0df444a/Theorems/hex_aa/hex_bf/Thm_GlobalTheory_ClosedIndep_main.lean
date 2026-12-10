@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_bf.Thm_GlobalTheory_ClosedIndep_main
 -- name    : GlobalTheory.ClosedIndep.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:06:09.992013+00:00
 -- url     : https://prove2.me/theorems/aabf5138-0f57-50e4-b234-a1ae98e350ec

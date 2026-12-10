@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for GlobalTheory.placeShiftSt_of_scholzeWeinstein
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-10T08:48:49.304886+00:00
+-- url     : https://prove2.me/submissions/568f5ab1-ebb9-49ad-8991-0e0916d74552
+
+import Mathlib
+import Definitions.hex_f4.hex_e0.Def_Development_AbelianVarietyTheory_Definitions_Divisors_LieInj
+import Definitions.hex_52.hex_e7.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ScholzeWeinsteinB_b46feb887be11d09
+import Definitions.hex_88.hex_c8.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_EpsilonPairingZeta
+import Definitions.hex_48.hex_22.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_HodgeTateKernel
+import Definitions.hex_9e.hex_dd.Def_Development_AbelianVarietyTheory_Definitions_Divisors_TorsionTowersOfDivisibleGroup
+import Definitions.hex_eb.hex_26.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsLatBasisHtLatIffSpanEq
+import Definitions.hex_82.hex_80.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_PlaceShiftSt
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_57.hex_10.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__InjectiveOfSmulMemRange_2dd4f395430d1cd0
+import Definitions.hex_2f.hex_8c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaceShiftOfDieudonneStatement
+import Definitions.hex_e5.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HodgeTateKernelAtPointStatement
+import Definitions.hex_cd.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaceShiftStOfPublished
+import Theorems.hex_74.hex_d7.Thm_Formalism_HC_D7_q4
+import Theorems.hex_20.hex_46.Thm_GlobalTheory_T_hodge_tate_kernel_at_point
+import Theorems.hex_3a.hex_bc.Thm_GlobalTheory_T_place_shift_of_dieudonne
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.Sandwich GlobalTheory.IndefiniteRowSideFullHecke.SandwichMaps GlobalTheory.DetInv GlobalTheory.HTLat GlobalTheory.CompHt GlobalTheory.PDivGroup Matrix TensorProduct NumberField CategoryTheory
+open GlobalTheory
+namespace GlobalTheory
+theorem _root_.solution (hP : GlobalTheory.CovTop.Hypotheses2) (hSW : GlobalTheory.Published.ScholzeWeinsteinB) :
+    GlobalTheory.FlatCM.PlaceShiftSt :=
+  GlobalTheory.T.place_shift_of_dieudonne hSW hP.q4 (GlobalTheory.T.hodge_tate_kernel_at_point hP)
+end GlobalTheory

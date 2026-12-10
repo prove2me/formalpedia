@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_84.Thm_PositivityTheory_PfSWUS_SwMatch_valueSide
 -- name    : PositivityTheory.PfSWUS.SwMatch.valueSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:43:56.307504+00:00
 -- url     : https://prove2.me/theorems/e0849173-b87d-50c1-9725-1d86e8a9d89b

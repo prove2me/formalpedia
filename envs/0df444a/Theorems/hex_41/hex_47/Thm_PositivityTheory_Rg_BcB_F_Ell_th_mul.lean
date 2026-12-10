@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_47.Thm_PositivityTheory_Rg_BcB_F_Ell_th_mul
 -- name    : PositivityTheory.Rg.BcB.F.Ell.th_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:41:46.416455+00:00
 -- url     : https://prove2.me/theorems/414796e0-b8e2-55c1-88c7-e41e5ac372d8

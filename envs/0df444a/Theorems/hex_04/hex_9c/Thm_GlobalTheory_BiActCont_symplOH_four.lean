@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9c.Thm_GlobalTheory_BiActCont_symplOH_four
 -- name    : GlobalTheory.BiActCont.symplOH_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:41:02.530277+00:00
 -- url     : https://prove2.me/theorems/049c921a-e091-52f1-a4ba-030ded947654

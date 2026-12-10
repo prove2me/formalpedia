@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_24.Thm_GlobalTheory_RayEv_hom_lieMap
 -- name    : GlobalTheory.RayEv.hom_lieMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:41:44.380369+00:00
 -- url     : https://prove2.me/theorems/7824930d-689b-5721-b5ab-a5299288bd13

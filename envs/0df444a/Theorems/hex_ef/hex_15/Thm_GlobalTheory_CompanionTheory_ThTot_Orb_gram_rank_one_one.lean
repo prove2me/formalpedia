@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_15.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_gram_rank_one_one
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.gram_rank_one_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:47:57.739202+00:00
 -- url     : https://prove2.me/theorems/ef15aa39-1c8a-5d0f-8f9a-8de84e495671

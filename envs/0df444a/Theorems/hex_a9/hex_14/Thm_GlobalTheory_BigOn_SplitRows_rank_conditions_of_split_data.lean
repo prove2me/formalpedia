@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_14.Thm_GlobalTheory_BigOn_SplitRows_rank_conditions_of_split_data
 -- name    : GlobalTheory.BigOn.SplitRows.rank_conditions_of_split_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:38:40.053622+00:00
 -- url     : https://prove2.me/theorems/a9146ec7-dcf5-53a6-bdeb-ffc7baf0f92d

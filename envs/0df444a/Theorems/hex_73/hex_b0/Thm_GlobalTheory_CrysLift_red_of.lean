@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b0.Thm_GlobalTheory_CrysLift_red_of
 -- name    : GlobalTheory.CrysLift.red_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:43:31.407286+00:00
 -- url     : https://prove2.me/theorems/73b02319-1ac5-54dd-870d-b76c7d5d8991

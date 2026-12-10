@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_fd.Thm_P2M_Formalism_L2_Col_twIdx_ok__3494dbe1f422
 -- name    : P2M_Formalism_L2_Col_twIdx_ok__3494dbe1f422
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:23:04.185334+00:00
 -- url     : https://prove2.me/theorems/f9fdff99-aa1d-552b-8c3f-0c8d8b166f13

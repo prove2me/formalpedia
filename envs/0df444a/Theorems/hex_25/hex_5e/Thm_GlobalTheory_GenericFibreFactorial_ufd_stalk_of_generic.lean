@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_5e.Thm_GlobalTheory_GenericFibreFactorial_ufd_stalk_of_generic
 -- name    : GlobalTheory.GenericFibreFactorial.ufd_stalk_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:09:23.483054+00:00
 -- url     : https://prove2.me/theorems/255e2c57-3e26-5483-8574-f514d23ccf66

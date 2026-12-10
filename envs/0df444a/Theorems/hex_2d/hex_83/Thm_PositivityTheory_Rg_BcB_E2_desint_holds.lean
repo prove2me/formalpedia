@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_83.Thm_PositivityTheory_Rg_BcB_E2_desint_holds
 -- name    : PositivityTheory.Rg.BcB.E2.desint_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:41:33.678075+00:00
 -- url     : https://prove2.me/theorems/2d83c8b3-9b72-5220-a76a-2597088ea938

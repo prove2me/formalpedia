@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_28.Thm_Formalism_L2_Col_dnNatTied
 -- name    : Formalism.L2.Col.dnNatTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:50:41.816624+00:00
 -- url     : https://prove2.me/theorems/fb283619-3dc9-5d2e-8254-9636ca6d1ce6

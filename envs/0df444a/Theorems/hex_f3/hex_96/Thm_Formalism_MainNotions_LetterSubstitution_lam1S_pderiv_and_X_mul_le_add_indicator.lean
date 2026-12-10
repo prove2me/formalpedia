@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_96.Thm_Formalism_MainNotions_LetterSubstitution_lam1S_pderiv_and_X_mul_le_add_indicator
 -- name    : Formalism.MainNotions.LetterSubstitution.lam1S_pderiv_and_X_mul_le_add_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:32:52.186672+00:00
 -- url     : https://prove2.me/theorems/f3961f61-e3f8-59fc-8c50-a003228f4eec

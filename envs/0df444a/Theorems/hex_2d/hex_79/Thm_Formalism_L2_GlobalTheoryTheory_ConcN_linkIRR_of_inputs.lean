@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_79.Thm_Formalism_L2_GlobalTheoryTheory_ConcN_linkIRR_of_inputs
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcN.linkIRR_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:21:36.976879+00:00
 -- url     : https://prove2.me/theorems/2d796751-e3cc-5904-8882-2bbc15d64c30

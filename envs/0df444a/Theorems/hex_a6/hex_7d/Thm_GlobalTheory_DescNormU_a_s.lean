@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_7d.Thm_GlobalTheory_DescNormU_a_s
 -- name    : GlobalTheory.DescNormU.a_s
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:43:04.8819+00:00
 -- url     : https://prove2.me/theorems/a67dede8-8d9a-5fcf-ac2c-4dbd5519f749

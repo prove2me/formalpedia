@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_6e.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_compAt_zero
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.compAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:14:33.89255+00:00
 -- url     : https://prove2.me/theorems/506ef062-bffa-50b2-ab23-f39aea0f6360

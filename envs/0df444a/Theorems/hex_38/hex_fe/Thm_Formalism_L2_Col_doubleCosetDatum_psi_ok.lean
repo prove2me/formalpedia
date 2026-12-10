@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fe.Thm_Formalism_L2_Col_doubleCosetDatum_psi_ok
 -- name    : Formalism.L2.Col.doubleCosetDatum_psi_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:10:44.780585+00:00
 -- url     : https://prove2.me/theorems/38fea973-5206-5e6c-910f-b6fb681334e8

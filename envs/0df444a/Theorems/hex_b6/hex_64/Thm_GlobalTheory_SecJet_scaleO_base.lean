@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_64.Thm_GlobalTheory_SecJet_scaleO_base
 -- name    : GlobalTheory.SecJet.scaleO_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:30:43.298943+00:00
 -- url     : https://prove2.me/theorems/b664dce2-cd37-5d0d-905c-3b0009a00333

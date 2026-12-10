@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_dc.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_cutLeavesDeep_of_betaInt
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.cutLeavesDeep_of_betaInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:37:49.443872+00:00
 -- url     : https://prove2.me/theorems/06dc0b68-085d-59f7-87f0-4f013ae12918

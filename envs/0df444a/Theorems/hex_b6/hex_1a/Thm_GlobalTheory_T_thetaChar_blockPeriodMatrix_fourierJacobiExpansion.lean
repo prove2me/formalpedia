@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_1a.Thm_GlobalTheory_T_thetaChar_blockPeriodMatrix_fourierJacobiExpansion
 -- name    : GlobalTheory.T.thetaChar_blockPeriodMatrix_fourierJacobiExpansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:10:33.127203+00:00
 -- url     : https://prove2.me/theorems/b61a28d4-fc43-5276-9ab0-37cf9d904d15

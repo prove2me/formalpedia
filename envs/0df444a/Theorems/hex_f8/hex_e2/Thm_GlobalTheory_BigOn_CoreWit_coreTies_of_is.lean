@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e2.Thm_GlobalTheory_BigOn_CoreWit_coreTies_of_is
 -- name    : GlobalTheory.BigOn.CoreWit.coreTies_of_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:57:47.962086+00:00
 -- url     : https://prove2.me/theorems/f8e2dc5a-1670-515c-b89f-40af5a5bbc45

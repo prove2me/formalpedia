@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_11.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_step_apply
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.step_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:47:11.680488+00:00
 -- url     : https://prove2.me/theorems/dc11f841-ad5d-5da7-a576-b1bbb526a1cc

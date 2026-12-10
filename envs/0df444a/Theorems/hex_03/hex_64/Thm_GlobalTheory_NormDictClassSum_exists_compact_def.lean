@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_64.Thm_GlobalTheory_NormDictClassSum_exists_compact_def
 -- name    : GlobalTheory.NormDictClassSum.exists_compact_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:06:25.413882+00:00
 -- url     : https://prove2.me/theorems/03643403-8770-5b3b-b8ab-d0918f3d8c38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_e3.Thm_GlobalTheory_AnnCompactStd_isCompact_annihilator
 -- name    : GlobalTheory.AnnCompactStd.isCompact_annihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:46:30.271956+00:00
 -- url     : https://prove2.me/theorems/96e3f9de-2f06-511e-b221-89c7e6069e49

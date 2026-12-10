@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_64.Thm_Formalism_L2_Col_kOneCharacter_trivial_near_one
 -- name    : Formalism.L2.Col.kOneCharacter_trivial_near_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:40:34.416094+00:00
 -- url     : https://prove2.me/theorems/3a6404b0-1f95-5ed0-8f50-c1944c212779

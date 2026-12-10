@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_16.Thm_GlobalTheory_CharKer_gm_equivGen
 -- name    : GlobalTheory.CharKer.gm_equivGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:45:37.450824+00:00
 -- url     : https://prove2.me/theorems/341683bc-886c-537a-aa37-52459668fa22

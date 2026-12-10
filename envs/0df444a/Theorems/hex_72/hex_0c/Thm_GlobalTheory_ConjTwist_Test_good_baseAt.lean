@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_0c.Thm_GlobalTheory_ConjTwist_Test_good_baseAt
 -- name    : GlobalTheory.ConjTwist.Test.good_baseAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:40:02.444373+00:00
 -- url     : https://prove2.me/theorems/720c738b-c7c2-540d-a23c-f2f669823f7f

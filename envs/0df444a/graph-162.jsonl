@@ -23916,7 +23916,7 @@
 {"parent": "PositivityTheory.HtPt.Ppic.dvr", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_ClopenCondOnto", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ppic.dvr", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_PointEqOfSubsingleton", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ppic.dvr", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_PpicPic", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.HtPt.Ppic.dvr", "child": "GlobalTheory.IsoDesc.Eqns.ker", "via": ["statement"]}
+{"parent": "PositivityTheory.HtPt.Ppic.dvr", "child": "GlobalTheory.IsoDesc.Eqns.ker", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ppic.dvr", "child": "Development_AbelianVarietyTheory_PublishedTheorems_SemiabelianTori_GeometricallyConnectedSplitTorusAff", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ppic.dvr", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_PpicTransl", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ppic.dvr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement", "via": ["solution", "statement"]}

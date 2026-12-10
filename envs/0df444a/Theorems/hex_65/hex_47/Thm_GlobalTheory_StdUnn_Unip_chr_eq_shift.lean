@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_47.Thm_GlobalTheory_StdUnn_Unip_chr_eq_shift
 -- name    : GlobalTheory.StdUnn.Unip.chr_eq_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:12:30.436038+00:00
 -- url     : https://prove2.me/theorems/6547ca74-719e-572d-91d9-5ab6308ef260

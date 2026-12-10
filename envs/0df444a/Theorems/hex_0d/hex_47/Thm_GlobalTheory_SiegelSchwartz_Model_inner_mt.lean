@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_47.Thm_GlobalTheory_SiegelSchwartz_Model_inner_mt
 -- name    : GlobalTheory.SiegelSchwartz.Model.inner_mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:46:55.25327+00:00
 -- url     : https://prove2.me/theorems/0d47c786-7b53-57af-adbe-b10d689e02ad

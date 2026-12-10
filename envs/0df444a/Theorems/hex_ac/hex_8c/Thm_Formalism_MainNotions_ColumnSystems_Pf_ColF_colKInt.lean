@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_8c.Thm_Formalism_MainNotions_ColumnSystems_Pf_ColF_colKInt
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ColF.colKInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:33:47.260937+00:00
 -- url     : https://prove2.me/theorems/ac8c7b35-7167-5b87-ae2c-b9bc07b5a550

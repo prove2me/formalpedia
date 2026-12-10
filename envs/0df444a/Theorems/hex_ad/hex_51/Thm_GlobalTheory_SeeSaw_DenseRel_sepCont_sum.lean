@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_51.Thm_GlobalTheory_SeeSaw_DenseRel_sepCont_sum
 -- name    : GlobalTheory.SeeSaw.DenseRel.sepCont_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:29:33.757737+00:00
 -- url     : https://prove2.me/theorems/ad51a667-65f9-5e11-a454-a57a56bdacb5

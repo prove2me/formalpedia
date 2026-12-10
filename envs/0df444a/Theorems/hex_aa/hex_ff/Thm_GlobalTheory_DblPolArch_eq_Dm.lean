@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ff.Thm_GlobalTheory_DblPolArch_eq_Dm
 -- name    : GlobalTheory.DblPolArch.eq_Dm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:03:02.404427+00:00
 -- url     : https://prove2.me/theorems/aafff668-02f2-5e12-a794-da536b8cb2cc

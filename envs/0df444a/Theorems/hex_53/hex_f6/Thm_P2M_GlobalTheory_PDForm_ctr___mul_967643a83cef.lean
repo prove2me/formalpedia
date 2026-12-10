@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_f6.Thm_P2M_GlobalTheory_PDForm_ctr___mul_967643a83cef
 -- name    : P2M_GlobalTheory_PDForm_ctr___mul_967643a83cef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:12:17.955961+00:00
 -- url     : https://prove2.me/theorems/53f661c4-1045-5c98-9e5f-a2faa14b5771

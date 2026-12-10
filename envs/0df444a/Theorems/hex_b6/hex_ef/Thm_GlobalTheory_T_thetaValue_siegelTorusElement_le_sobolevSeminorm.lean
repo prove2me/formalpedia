@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ef.Thm_GlobalTheory_T_thetaValue_siegelTorusElement_le_sobolevSeminorm
 -- name    : GlobalTheory.T.thetaValue_siegelTorusElement_le_sobolevSeminorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:16:46.355518+00:00
 -- url     : https://prove2.me/theorems/b6ef104e-38b3-5e61-848f-63d6a8f9ea4d

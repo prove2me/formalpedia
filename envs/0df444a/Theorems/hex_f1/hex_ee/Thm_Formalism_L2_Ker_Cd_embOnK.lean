@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ee.Thm_Formalism_L2_Ker_Cd_embOnK
 -- name    : Formalism.L2.Ker.Cd.embOnK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:50:09.931874+00:00
 -- url     : https://prove2.me/theorems/f1ee4254-155e-5862-aa79-2e02372ca1ad

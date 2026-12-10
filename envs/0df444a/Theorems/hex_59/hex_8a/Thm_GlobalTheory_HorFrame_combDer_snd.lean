@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_8a.Thm_GlobalTheory_HorFrame_combDer_snd
 -- name    : GlobalTheory.HorFrame.combDer_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:40:04.669744+00:00
 -- url     : https://prove2.me/theorems/598ac625-2ab3-5692-b247-ea6eb1344150

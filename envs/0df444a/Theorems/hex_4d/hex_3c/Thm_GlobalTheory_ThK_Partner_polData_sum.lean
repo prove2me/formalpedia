@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_3c.Thm_GlobalTheory_ThK_Partner_polData_sum
 -- name    : GlobalTheory.ThK.Partner.polData_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T04:54:32.942056+00:00
 -- url     : https://prove2.me/theorems/4d3c578e-e728-5417-88a3-66b072ed9c0e

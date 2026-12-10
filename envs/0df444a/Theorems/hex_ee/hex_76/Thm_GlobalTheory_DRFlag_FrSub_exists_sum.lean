@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_76.Thm_GlobalTheory_DRFlag_FrSub_exists_sum
 -- name    : GlobalTheory.DRFlag.FrSub.exists_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:49:20.913717+00:00
 -- url     : https://prove2.me/theorems/ee767a76-3416-56ce-a9b3-9f87d845aca4

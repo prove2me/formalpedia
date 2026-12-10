@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_53.Thm_GlobalTheory_LocM_SharedLaws_abP_of_isGenP
 -- name    : GlobalTheory.LocM.SharedLaws.abP_of_isGenP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:43:26.842557+00:00
 -- url     : https://prove2.me/theorems/69535944-970c-5eb0-928c-d8316cf19d42

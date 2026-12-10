@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_5d.Thm_Formalism_L2_Ker_Cd_Test_tr_one
 -- name    : Formalism.L2.Ker.Cd.Test.tr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:50:28.03545+00:00
 -- url     : https://prove2.me/theorems/3a5d3dbc-c714-55e0-86e6-6e343fe677a8

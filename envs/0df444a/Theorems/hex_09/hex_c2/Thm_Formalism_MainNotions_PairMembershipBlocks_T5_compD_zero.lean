@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c2.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_compD_zero
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.compD_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:09:48.494607+00:00
 -- url     : https://prove2.me/theorems/09c2f2c8-ea40-5676-8789-cb8c48ddfdf7

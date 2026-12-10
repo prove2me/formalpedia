@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_bc.Thm_GlobalTheory_BirigidLift_additive_pull
 -- name    : GlobalTheory.BirigidLift.additive_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:53:20.114522+00:00
 -- url     : https://prove2.me/theorems/0abcae00-7555-5f2f-89eb-3fb3b92dea08

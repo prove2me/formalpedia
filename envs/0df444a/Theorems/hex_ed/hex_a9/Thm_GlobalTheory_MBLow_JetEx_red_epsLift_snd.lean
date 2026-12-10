@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_a9.Thm_GlobalTheory_MBLow_JetEx_red_epsLift_snd
 -- name    : GlobalTheory.MBLow.JetEx.red_epsLift_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:09:30.305649+00:00
 -- url     : https://prove2.me/theorems/eda91f3d-9cfc-5396-8ac2-268e55389e05

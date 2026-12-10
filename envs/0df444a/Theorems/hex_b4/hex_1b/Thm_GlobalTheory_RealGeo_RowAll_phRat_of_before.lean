@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_1b.Thm_GlobalTheory_RealGeo_RowAll_phRat_of_before
 -- name    : GlobalTheory.RealGeo.RowAll.phRat_of_before
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:22:15.266839+00:00
 -- url     : https://prove2.me/theorems/b41b1452-0c81-59f9-beff-a88b5f04fd35

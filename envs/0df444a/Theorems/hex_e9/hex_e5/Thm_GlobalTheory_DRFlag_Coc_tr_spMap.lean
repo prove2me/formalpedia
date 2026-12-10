@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e5.Thm_GlobalTheory_DRFlag_Coc_tr_spMap
 -- name    : GlobalTheory.DRFlag.Coc.tr_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:40:30.168739+00:00
 -- url     : https://prove2.me/theorems/e9e5af81-33f3-50bd-b27f-01bc8100a941

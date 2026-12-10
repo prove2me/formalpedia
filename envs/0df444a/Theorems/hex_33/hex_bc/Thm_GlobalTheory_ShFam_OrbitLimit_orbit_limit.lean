@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_bc.Thm_GlobalTheory_ShFam_OrbitLimit_orbit_limit
 -- name    : GlobalTheory.ShFam.OrbitLimit.orbit_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:40:14.147228+00:00
 -- url     : https://prove2.me/theorems/33bc3aca-187e-5fcc-b6f3-356fcaf321f6

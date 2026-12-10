@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_51.Thm_GlobalTheory_SeeSawComm_isBiTheta_left
 -- name    : GlobalTheory.SeeSawComm.isBiTheta_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:30:41.106857+00:00
 -- url     : https://prove2.me/theorems/fc511a68-b406-5348-9d80-4c469d80061a

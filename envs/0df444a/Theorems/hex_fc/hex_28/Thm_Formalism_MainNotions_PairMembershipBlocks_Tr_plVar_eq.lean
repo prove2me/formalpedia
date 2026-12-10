@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_28.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_plVar_eq
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.plVar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:13:43.465654+00:00
 -- url     : https://prove2.me/theorems/fc28d377-816d-5f07-b646-3082cf68faee

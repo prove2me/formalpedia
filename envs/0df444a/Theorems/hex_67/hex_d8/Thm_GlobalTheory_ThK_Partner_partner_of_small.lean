@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d8.Thm_GlobalTheory_ThK_Partner_partner_of_small
 -- name    : GlobalTheory.ThK.Partner.partner_of_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:17:34.875944+00:00
 -- url     : https://prove2.me/theorems/67d8515c-87cd-55c7-9806-95a8c600b881

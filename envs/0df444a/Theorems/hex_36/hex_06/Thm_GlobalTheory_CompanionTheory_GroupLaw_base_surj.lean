@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_06.Thm_GlobalTheory_CompanionTheory_GroupLaw_base_surj
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.base_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:16:53.208752+00:00
 -- url     : https://prove2.me/theorems/36060da5-f4d7-54c2-a631-af82296678fb

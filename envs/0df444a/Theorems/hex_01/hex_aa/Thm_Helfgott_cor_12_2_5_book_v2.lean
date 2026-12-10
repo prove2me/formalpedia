@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_aa.Thm_Helfgott_cor_12_2_5_book_v2
 -- name    : Helfgott.cor_12_2_5_book_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-07T15:04:19.162391+00:00
 -- url     : https://prove2.me/theorems/01aae6b3-f774-5f79-a5ed-22f9bbb6e9df

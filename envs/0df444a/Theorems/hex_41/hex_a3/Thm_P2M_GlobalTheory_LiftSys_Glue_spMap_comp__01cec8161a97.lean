@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a3.Thm_P2M_GlobalTheory_LiftSys_Glue_spMap_comp__01cec8161a97
 -- name    : P2M_GlobalTheory_LiftSys_Glue_spMap_comp__01cec8161a97
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:12:33.580237+00:00
 -- url     : https://prove2.me/theorems/41a33aae-301a-594f-9ebd-911ee360ae16

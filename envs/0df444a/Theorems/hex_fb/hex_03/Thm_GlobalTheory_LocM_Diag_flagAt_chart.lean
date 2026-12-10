@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_03.Thm_GlobalTheory_LocM_Diag_flagAt_chart
 -- name    : GlobalTheory.LocM.Diag.flagAt_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:50:59.089121+00:00
 -- url     : https://prove2.me/theorems/fb032905-4380-575c-80f0-f5666e9a8b49

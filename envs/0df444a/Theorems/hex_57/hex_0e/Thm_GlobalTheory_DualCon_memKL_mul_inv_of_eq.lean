@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_0e.Thm_GlobalTheory_DualCon_memKL_mul_inv_of_eq
 -- name    : GlobalTheory.DualCon.memKL_mul_inv_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:40:11.513487+00:00
 -- url     : https://prove2.me/theorems/570e48f5-f5f2-5b6e-8dbe-67e79a974e7c

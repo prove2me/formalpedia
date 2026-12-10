@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_6d.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_reix_isom
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.reix_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:28:49.350592+00:00
 -- url     : https://prove2.me/theorems/fe6d109a-0023-5b50-aa6b-cd959c567389

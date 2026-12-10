@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b3.Thm_GlobalTheory_FlagZ_isSelfInter_comb_grLine_perm
 -- name    : GlobalTheory.FlagZ.isSelfInter_comb_grLine_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:08:41.091087+00:00
 -- url     : https://prove2.me/theorems/13b395b0-cd2c-5e75-ba17-eaaedf5859ad

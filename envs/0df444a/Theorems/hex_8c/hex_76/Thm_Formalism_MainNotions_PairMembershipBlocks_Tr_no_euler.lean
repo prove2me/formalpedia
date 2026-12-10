@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_76.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_no_euler
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.no_euler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:32:31.292941+00:00
 -- url     : https://prove2.me/theorems/8c766bb1-8beb-57bb-825e-1be5f8dd7b10

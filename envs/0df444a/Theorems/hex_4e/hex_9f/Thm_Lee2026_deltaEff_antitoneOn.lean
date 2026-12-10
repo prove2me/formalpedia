@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_9f.Thm_Lee2026_deltaEff_antitoneOn
 -- name    : Lee2026.deltaEff_antitoneOn
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:36:23.389486+00:00
 -- url     : https://prove2.me/theorems/4e9f68b8-2cee-5a54-bf5b-67d7ecc31130

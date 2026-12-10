@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_9d.Thm_GlobalTheory_NRows_LamUsedProof_main
 -- name    : GlobalTheory.NRows.LamUsedProof.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:43:32.837673+00:00
 -- url     : https://prove2.me/theorems/cc9dfee0-3f79-5173-bd0e-db37bfb1d679

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e1.Thm_GlobalTheory_FormsBaseChange_bijective_liftSemi_mOm
 -- name    : GlobalTheory.FormsBaseChange.bijective_liftSemi_mOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:36:13.171838+00:00
 -- url     : https://prove2.me/theorems/9ce12587-6e46-5e7c-b758-01cb9366ec5d

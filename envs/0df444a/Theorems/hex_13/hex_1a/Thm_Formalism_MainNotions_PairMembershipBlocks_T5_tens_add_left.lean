@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1a.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_tens_add_left
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.tens_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:36:12.625459+00:00
 -- url     : https://prove2.me/theorems/131aac16-bce2-5c1a-aaf3-9145e99bf594

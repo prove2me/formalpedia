@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_0b.Thm_LiqProvision_Oligopoly_theorem_3_11_pointwise
 -- name    : LiqProvision.Oligopoly.theorem_3_11_pointwise
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:41:36.729221+00:00
 -- url     : https://prove2.me/theorems/1c0b9a86-9768-4dda-bc8c-0fa4c29e8ab1

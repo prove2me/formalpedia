@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_91.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_monic_gelf_block_e591137a8072
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_monic_gelf_block_e591137a8072
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:35:54.549694+00:00
 -- url     : https://prove2.me/theorems/7c9116f7-4c97-5481-849a-84848adbc133

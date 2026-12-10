@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_6b.Thm_GlobalTheory_GLSlice_infGL_unip
 -- name    : GlobalTheory.GLSlice.infGL_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:40:09.844316+00:00
 -- url     : https://prove2.me/theorems/386b3378-2d86-5964-b474-be7cc5a06b99

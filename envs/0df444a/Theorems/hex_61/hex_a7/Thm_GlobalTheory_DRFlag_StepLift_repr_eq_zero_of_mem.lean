@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a7.Thm_GlobalTheory_DRFlag_StepLift_repr_eq_zero_of_mem
 -- name    : GlobalTheory.DRFlag.StepLift.repr_eq_zero_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:36:04.921372+00:00
 -- url     : https://prove2.me/theorems/61a7c403-7a87-5d41-8d88-002af6e31806

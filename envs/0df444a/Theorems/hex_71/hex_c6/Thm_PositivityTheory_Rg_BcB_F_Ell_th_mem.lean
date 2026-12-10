@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c6.Thm_PositivityTheory_Rg_BcB_F_Ell_th_mem
 -- name    : PositivityTheory.Rg.BcB.F.Ell.th_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:33:32.48454+00:00
 -- url     : https://prove2.me/theorems/71c66ff2-1965-52aa-9dbc-cad308c577d0

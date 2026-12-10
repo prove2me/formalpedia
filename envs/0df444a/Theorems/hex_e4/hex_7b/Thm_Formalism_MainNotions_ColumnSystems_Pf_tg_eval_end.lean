@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_7b.Thm_Formalism_MainNotions_ColumnSystems_Pf_tg_eval_end
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.tg_eval_end
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:38:50.155056+00:00
 -- url     : https://prove2.me/theorems/e47b9f0f-6afa-5c3f-b73e-94282b542c9d

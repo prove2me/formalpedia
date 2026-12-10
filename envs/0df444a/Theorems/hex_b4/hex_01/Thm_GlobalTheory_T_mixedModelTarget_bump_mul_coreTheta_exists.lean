@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_01.Thm_GlobalTheory_T_mixedModelTarget_bump_mul_coreTheta_exists
 -- name    : GlobalTheory.T.mixedModelTarget_bump_mul_coreTheta_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:32:00.037713+00:00
 -- url     : https://prove2.me/theorems/b4011d04-7d59-50e7-9274-874af3bebe5b

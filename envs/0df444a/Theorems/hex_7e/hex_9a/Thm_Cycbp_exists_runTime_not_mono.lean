@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_9a.Thm_Cycbp_exists_runTime_not_mono
 -- name    : Cycbp.exists_runTime_not_mono
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-10T07:29:34.260953+00:00
 -- url     : https://prove2.me/theorems/7e9a0bbc-fd5d-53bd-87d6-08ebc21f982d

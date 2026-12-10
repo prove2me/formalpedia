@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_4f.Thm_GlobalTheory_IdeleAA_exists_idele_AA
 -- name    : GlobalTheory.IdeleAA.exists_idele_AA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:46:51.210213+00:00
 -- url     : https://prove2.me/theorems/9a4f7378-d3ea-5a75-b102-a601afc7e77a

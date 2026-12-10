@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_1c.Thm_GlobalTheory_LocM_FanFun_divGe_zero_iff
 -- name    : GlobalTheory.LocM.FanFun.divGe_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:44:41.403134+00:00
 -- url     : https://prove2.me/theorems/221cfdc8-bf4f-5aad-8de1-578c05e26123

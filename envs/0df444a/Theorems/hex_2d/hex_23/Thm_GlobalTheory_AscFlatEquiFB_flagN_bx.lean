@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_23.Thm_GlobalTheory_AscFlatEquiFB_flagN_bx
 -- name    : GlobalTheory.AscFlatEquiFB.flagN_bx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:33:24.31158+00:00
 -- url     : https://prove2.me/theorems/2d238db1-2a0f-5ebf-9606-23e10c721f9f

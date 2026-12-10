@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c3.Thm_GlobalTheory_WeilTransNbhd_exists_compact_open_subgroup
 -- name    : GlobalTheory.WeilTransNbhd.exists_compact_open_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:33:53.613229+00:00
 -- url     : https://prove2.me/theorems/a1c3efaf-316a-5766-b0cb-906d70136ccb

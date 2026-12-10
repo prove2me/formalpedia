@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_bb.Thm_GlobalTheory_ModelExtend_exists_placeModel_ext
 -- name    : GlobalTheory.ModelExtend.exists_placeModel_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:27:45.352716+00:00
 -- url     : https://prove2.me/theorems/25bbf158-9c07-5ab0-b01f-d0cda2a8a661

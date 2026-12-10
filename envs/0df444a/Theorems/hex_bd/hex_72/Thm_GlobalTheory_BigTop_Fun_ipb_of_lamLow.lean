@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_72.Thm_GlobalTheory_BigTop_Fun_ipb_of_lamLow
 -- name    : GlobalTheory.BigTop.Fun.ipb_of_lamLow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:08:08.703697+00:00
 -- url     : https://prove2.me/theorems/bd723c6d-bdf8-5ad4-b607-eff079965b0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d9.Thm_GlobalTheory_T_rowEigensystem_carried_by_finite_type
 -- name    : GlobalTheory.T.rowEigensystem_carried_by_finite_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:31:04.543268+00:00
 -- url     : https://prove2.me/theorems/f6d956ca-693d-538a-81af-c1413cc45526

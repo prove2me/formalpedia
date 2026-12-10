@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_31.Thm_GlobalTheory_ResidueEisenstein_ChartU_uPt_inv
 -- name    : GlobalTheory.ResidueEisenstein.ChartU.uPt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:19:38.833053+00:00
 -- url     : https://prove2.me/theorems/d0312efd-4f88-5736-b7ba-95e09f23a7af

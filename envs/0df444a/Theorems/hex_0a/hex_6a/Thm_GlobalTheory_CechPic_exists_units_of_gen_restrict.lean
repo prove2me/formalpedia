@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_6a.Thm_GlobalTheory_CechPic_exists_units_of_gen_restrict
 -- name    : GlobalTheory.CechPic.exists_units_of_gen_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:47:14.729632+00:00
 -- url     : https://prove2.me/theorems/0a6a396e-0a0c-5393-85a5-0a931cee80be

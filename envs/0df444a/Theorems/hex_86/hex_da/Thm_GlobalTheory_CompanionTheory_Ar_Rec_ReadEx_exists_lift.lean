@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_da.Thm_GlobalTheory_CompanionTheory_Ar_Rec_ReadEx_exists_lift
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.ReadEx.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:13:08.044527+00:00
 -- url     : https://prove2.me/theorems/86da191d-c24b-56e8-996b-77b5bf0fdbb1

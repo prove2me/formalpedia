@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_77.Thm_GlobalTheory_LocSW_Lin_exists_coord
 -- name    : GlobalTheory.LocSW.Lin.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:13:20.223794+00:00
 -- url     : https://prove2.me/theorems/5977e12e-d02b-5b09-a825-5a22adf284b4

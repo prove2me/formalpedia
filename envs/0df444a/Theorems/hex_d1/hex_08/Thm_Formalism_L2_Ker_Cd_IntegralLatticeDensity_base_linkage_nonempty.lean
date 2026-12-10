@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_08.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_base_linkage_nonempty
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.base_linkage_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:47:05.092483+00:00
 -- url     : https://prove2.me/theorems/d108fd91-1726-584e-ba78-a67a9974d0cd

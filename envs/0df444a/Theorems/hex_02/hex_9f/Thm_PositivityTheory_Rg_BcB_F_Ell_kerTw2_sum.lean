@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_9f.Thm_PositivityTheory_Rg_BcB_F_Ell_kerTw2_sum
 -- name    : PositivityTheory.Rg.BcB.F.Ell.kerTw2_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:42:40.628371+00:00
 -- url     : https://prove2.me/theorems/029f99b6-8df4-506d-862a-3d3aeef91107

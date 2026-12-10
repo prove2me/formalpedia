@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_58.Thm_GlobalTheory_CompanionTheory_Ar_Flat_logSize_smul_le_lb
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.logSize_smul_le_lb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:37:26.226596+00:00
 -- url     : https://prove2.me/theorems/02588982-8983-58d1-9ca4-3a2d19ce2426

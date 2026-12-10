@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7e.Thm_GlobalTheory_CharExists_pres
 -- name    : GlobalTheory.CharExists.pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:16:42.300508+00:00
 -- url     : https://prove2.me/theorems/337ee0e7-9570-5e42-aa54-f3fb9ee0543c

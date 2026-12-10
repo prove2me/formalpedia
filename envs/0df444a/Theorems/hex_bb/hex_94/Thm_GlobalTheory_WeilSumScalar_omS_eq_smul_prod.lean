@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_94.Thm_GlobalTheory_WeilSumScalar_omS_eq_smul_prod
 -- name    : GlobalTheory.WeilSumScalar.omS_eq_smul_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:13:44.533916+00:00
 -- url     : https://prove2.me/theorems/bb94791b-4e59-5973-be2f-370f388db4e6

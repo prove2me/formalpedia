@@ -91172,18 +91172,18 @@
 {"parent": "GlobalTheory.GenericRatSec.unitAt_tau", "child": "ReciprocityTheory.ChartRestriction.G.Semi.LB.pullU_res", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_NonemptyOfFourPropertiesGroupSchemeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SemiAbelianSchemeUniformisationExistsGeometric", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_OLinBaseChangeSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_CompanionTheory", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_CharEqZeroOfIsProper", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_IsAffineSplitTorusLeft", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
+{"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsSemiAbelianGroupSchemeCubicalBundleClosureStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsTwistSections", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SemistableReduction__SemistableReductionSt_184d2c70c106979e", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsSectionExtendingTorsionPointsSupport", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["statement"]}
+{"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsUniformisationCompleteLocalNormalDomainStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_BaseFacts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.GeoHalf.zhGeo", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_MorAlgSt", "via": ["solution", "statement"]}
@@ -96705,38 +96705,38 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothingAffineFamilyEqIntegralKernelStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OnMatInfOfIsUnit", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothingAffineFamilyEqIntegralKernelStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothingAffineFamilyEqIntegralKernel", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothingAffineFamilyEqIntegralKernelStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SandCLMInfApply", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "Formalism_LocalToGlobal_CharacterGerms_NondegenerateCharts", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_UniformisationTriplesCompleteDVRTorsion", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsLocalExtension", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ModuliModelUltrametricPoints", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.GenSystem.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.Ex.RealAt.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.GenSystem.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.Ex.RealAt.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.Degen.FormalEmb.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.Degen.FormalEmb.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissiblePadicIntMaximalIdeal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_DegenerationDataCoordsNeZeroLatticesIsomorphic", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnifAnyResidue.exists_ext_pelUnif", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_PsJetEqToJetOfNonempty", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TwAtStd.deco_stab_trivial", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StdLvPr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TwAtStd.deco_stab_trivial", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DecoStabTrivial", "via": ["solution", "statement"]}

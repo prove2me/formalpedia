@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_82.Thm_GlobalTheory_AbDual_comp_mul_eq
 -- name    : GlobalTheory.AbDual.comp_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:40:26.273595+00:00
 -- url     : https://prove2.me/theorems/ea8250ec-bff4-5e2b-9618-0f413c070b97

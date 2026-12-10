@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ce.Thm_GlobalTheory_DoublingTheta_sumDec_emb
 -- name    : GlobalTheory.DoublingTheta.sumDec_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:08:22.945562+00:00
 -- url     : https://prove2.me/theorems/9cceda15-8a26-5a2b-8d0b-77421c48e9c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e3.Thm_GlobalTheory_DoublingTheta_sumDec_jA
 -- name    : GlobalTheory.DoublingTheta.sumDec_jA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:04:21.092988+00:00
 -- url     : https://prove2.me/theorems/b3e3922f-0479-5a1e-9e6d-034dedb7d581

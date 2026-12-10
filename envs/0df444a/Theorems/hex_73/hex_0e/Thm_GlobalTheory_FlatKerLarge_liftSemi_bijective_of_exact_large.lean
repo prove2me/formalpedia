@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0e.Thm_GlobalTheory_FlatKerLarge_liftSemi_bijective_of_exact_large
 -- name    : GlobalTheory.FlatKerLarge.liftSemi_bijective_of_exact_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:48:05.254369+00:00
 -- url     : https://prove2.me/theorems/730e60ef-c203-5ce9-97b8-05bf403ed4f9

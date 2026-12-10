@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_72.Thm_GlobalTheory_MBLow_Cl_Exp_isPt_one_iff
 -- name    : GlobalTheory.MBLow.Cl.Exp.isPt_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:53:38.134986+00:00
 -- url     : https://prove2.me/theorems/d1726e70-06a3-51df-b72a-3abb398ec63d

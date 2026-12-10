@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_70.Thm_GlobalTheory_WittCarry_exists_GF_carry_hyperbolic
 -- name    : GlobalTheory.WittCarry.exists_GF_carry_hyperbolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:36:21.119761+00:00
 -- url     : https://prove2.me/theorems/35700b49-531b-5287-95fb-c33f01d866ea

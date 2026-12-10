@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_1e.Thm_GlobalTheory_SchwartzSch_isSchwartzBruhat_sch
 -- name    : GlobalTheory.SchwartzSch.isSchwartzBruhat_sch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:41:10.098485+00:00
 -- url     : https://prove2.me/theorems/d51efd68-60db-5f83-b9af-cee25d762164

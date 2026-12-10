@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_3a.Thm_Formalism_MainNotions_PairMembershipBlocks_rest5aPairBStep_of
 -- name    : Formalism.MainNotions.PairMembershipBlocks.rest5aPairBStep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T04:50:57.347941+00:00
 -- url     : https://prove2.me/theorems/713a6d9d-232b-51e6-9f52-8c260eb1b0f4

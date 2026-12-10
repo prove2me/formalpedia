@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_01.Thm_GlobalTheory_FinPl_OverSwap_comb_comm
 -- name    : GlobalTheory.FinPl.OverSwap.comb_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:10:39.245058+00:00
 -- url     : https://prove2.me/theorems/09018473-2942-58b1-a1a6-0e7313cde33a

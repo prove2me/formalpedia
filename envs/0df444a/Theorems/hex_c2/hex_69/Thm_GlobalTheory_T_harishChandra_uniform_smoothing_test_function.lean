@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_69.Thm_GlobalTheory_T_harishChandra_uniform_smoothing_test_function
 -- name    : GlobalTheory.T.harishChandra_uniform_smoothing_test_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:18:59.015411+00:00
 -- url     : https://prove2.me/theorems/c26973cc-a4a1-56b1-b99d-018f3e37b59e

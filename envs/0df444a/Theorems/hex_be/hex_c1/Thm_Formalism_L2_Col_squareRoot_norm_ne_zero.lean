@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c1.Thm_Formalism_L2_Col_squareRoot_norm_ne_zero
 -- name    : Formalism.L2.Col.squareRoot_norm_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:12:02.043149+00:00
 -- url     : https://prove2.me/theorems/bec14405-5f19-598f-beb2-389565206f5f

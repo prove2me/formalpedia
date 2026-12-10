@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c9.Thm_GlobalTheory_IoConj_eq_top_of_span
 -- name    : GlobalTheory.IoConj.eq_top_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:41:02.194976+00:00
 -- url     : https://prove2.me/theorems/41c9546d-57cb-5c93-8a28-e0c9dc5c9100

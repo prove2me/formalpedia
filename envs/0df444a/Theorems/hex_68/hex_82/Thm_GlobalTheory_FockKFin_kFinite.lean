@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_82.Thm_GlobalTheory_FockKFin_kFinite
 -- name    : GlobalTheory.FockKFin.kFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:41:15.060654+00:00
 -- url     : https://prove2.me/theorems/6882181a-1038-5cbf-860b-050d3ff09769

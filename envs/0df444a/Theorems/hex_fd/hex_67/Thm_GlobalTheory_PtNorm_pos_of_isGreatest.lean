@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_67.Thm_GlobalTheory_PtNorm_pos_of_isGreatest
 -- name    : GlobalTheory.PtNorm.pos_of_isGreatest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:08:14.716063+00:00
 -- url     : https://prove2.me/theorems/fd67415b-b80a-5c4d-a230-e75ac5f2f341

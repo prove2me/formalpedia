@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_bf.Thm_GlobalTheory_OnCmp_CoverRoot_value_mem
 -- name    : GlobalTheory.OnCmp.CoverRoot.value_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:25:34.636061+00:00
 -- url     : https://prove2.me/theorems/e6bf43c7-ede1-50d4-8db9-8db9e3bec4b1

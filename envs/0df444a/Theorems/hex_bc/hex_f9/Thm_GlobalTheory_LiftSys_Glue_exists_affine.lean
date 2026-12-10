@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f9.Thm_GlobalTheory_LiftSys_Glue_exists_affine
 -- name    : GlobalTheory.LiftSys.Glue.exists_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:15:07.717887+00:00
 -- url     : https://prove2.me/theorems/bcf92eee-a521-5130-a258-6d4efc0fa7d7

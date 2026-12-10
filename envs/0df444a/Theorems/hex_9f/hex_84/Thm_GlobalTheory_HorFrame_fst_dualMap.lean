@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_84.Thm_GlobalTheory_HorFrame_fst_dualMap
 -- name    : GlobalTheory.HorFrame.fst_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:42:40.005782+00:00
 -- url     : https://prove2.me/theorems/9f846c5d-474d-57d8-9250-045381892a23

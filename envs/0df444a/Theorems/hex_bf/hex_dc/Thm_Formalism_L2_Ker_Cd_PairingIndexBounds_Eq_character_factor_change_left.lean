@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_dc.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_character_factor_change_left
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.character_factor_change_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:32:48.276255+00:00
 -- url     : https://prove2.me/theorems/bfdc7e10-6e12-5dfd-bbb4-81c1ce9da293

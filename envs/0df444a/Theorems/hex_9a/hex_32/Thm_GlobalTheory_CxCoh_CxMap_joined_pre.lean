@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_32.Thm_GlobalTheory_CxCoh_CxMap_joined_pre
 -- name    : GlobalTheory.CxCoh.CxMap.joined_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:41:46.072103+00:00
 -- url     : https://prove2.me/theorems/9a32d6e4-013c-599c-b6ef-1eca19318371

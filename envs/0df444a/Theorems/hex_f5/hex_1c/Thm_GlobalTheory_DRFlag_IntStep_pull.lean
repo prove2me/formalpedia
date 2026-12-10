@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_1c.Thm_GlobalTheory_DRFlag_IntStep_pull
 -- name    : GlobalTheory.DRFlag.IntStep.pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T04:52:35.561019+00:00
 -- url     : https://prove2.me/theorems/f51c66b7-7196-55c8-a045-fb6e3f21cdb5

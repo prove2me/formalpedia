@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a3.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_exists_leftInv_6d29427fe02d
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_exists_leftInv_6d29427fe02d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:35:27.738825+00:00
 -- url     : https://prove2.me/theorems/c2a34640-66cf-5561-924c-fc0240185442

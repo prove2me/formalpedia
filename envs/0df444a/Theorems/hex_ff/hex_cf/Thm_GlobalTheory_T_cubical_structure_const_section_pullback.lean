@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_cf.Thm_GlobalTheory_T_cubical_structure_const_section_pullback
 -- name    : GlobalTheory.T.cubical_structure_const_section_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:22:38.494868+00:00
 -- url     : https://prove2.me/theorems/ffcf2fb1-13a1-5680-b15c-f69392641906

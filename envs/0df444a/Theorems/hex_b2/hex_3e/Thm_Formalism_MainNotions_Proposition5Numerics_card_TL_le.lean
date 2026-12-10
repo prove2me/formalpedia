@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_3e.Thm_Formalism_MainNotions_Proposition5Numerics_card_TL_le
 -- name    : Formalism.MainNotions.Proposition5Numerics.card_TL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:43:07.098358+00:00
 -- url     : https://prove2.me/theorems/b23e6dc2-171f-57e4-b84a-aef0dfadca87

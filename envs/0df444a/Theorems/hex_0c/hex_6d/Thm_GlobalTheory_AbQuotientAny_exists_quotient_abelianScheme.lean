@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6d.Thm_GlobalTheory_AbQuotientAny_exists_quotient_abelianScheme
 -- name    : GlobalTheory.AbQuotientAny.exists_quotient_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:15:41.473027+00:00
 -- url     : https://prove2.me/theorems/0c6d7bc1-34d7-57e4-b3ac-a00be96d6319

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_26.Thm_GlobalTheory_T_splitPlace_homLattice_completion_openCompact
 -- name    : GlobalTheory.T.splitPlace_homLattice_completion_openCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:25:29.934756+00:00
 -- url     : https://prove2.me/theorems/922627dd-96a8-5583-a113-6cd0b6e346e3

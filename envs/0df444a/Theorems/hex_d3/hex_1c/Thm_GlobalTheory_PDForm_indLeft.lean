@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1c.Thm_GlobalTheory_PDForm_indLeft
 -- name    : GlobalTheory.PDForm.indLeft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:13:33.912626+00:00
 -- url     : https://prove2.me/theorems/d31c2549-23e1-5f81-be1c-c070faf711da

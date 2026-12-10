@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_25.Thm_GlobalTheory_PtNorm_evq_res
 -- name    : GlobalTheory.PtNorm.evq_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:06:23.730034+00:00
 -- url     : https://prove2.me/theorems/af255a84-ce45-5df3-887b-6028f17cf5e4

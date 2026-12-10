@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_64.Thm_GlobalTheory_DRFlag_exists_pow_mul_eq_of_ev
 -- name    : GlobalTheory.DRFlag.exists_pow_mul_eq_of_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:42:26.131473+00:00
 -- url     : https://prove2.me/theorems/7e64b852-8b6a-5d38-bfa6-010b0c3fa450

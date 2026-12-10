@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d3.Thm_P2M_Formalism_L2_Ker_valuation_mul__581a31df251e
 -- name    : P2M_Formalism_L2_Ker_valuation_mul__581a31df251e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:25:19.285906+00:00
 -- url     : https://prove2.me/theorems/5ad3cbab-ca02-5f81-9149-f6a0ef626780

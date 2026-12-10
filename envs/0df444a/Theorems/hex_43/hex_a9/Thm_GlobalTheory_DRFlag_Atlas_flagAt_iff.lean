@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a9.Thm_GlobalTheory_DRFlag_Atlas_flagAt_iff
 -- name    : GlobalTheory.DRFlag.Atlas.flagAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:12:24.452046+00:00
 -- url     : https://prove2.me/theorems/43a936c5-9d95-5373-b058-5e7c119f0016

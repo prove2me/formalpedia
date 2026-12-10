@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_72.Thm_GlobalTheory_GoodMetric_RepBundle_exists_repBundle
 -- name    : GlobalTheory.GoodMetric.RepBundle.exists_repBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:34:58.611955+00:00
 -- url     : https://prove2.me/theorems/8672b13f-d694-50cd-9b33-8a6219e494db

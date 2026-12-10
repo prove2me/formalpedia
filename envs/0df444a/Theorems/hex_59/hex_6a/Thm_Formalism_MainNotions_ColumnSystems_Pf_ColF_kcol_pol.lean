@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_6a.Thm_Formalism_MainNotions_ColumnSystems_Pf_ColF_kcol_pol
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ColF.kcol_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:31:34.458762+00:00
 -- url     : https://prove2.me/theorems/596afb2a-f294-5b1b-be49-613504e8467e

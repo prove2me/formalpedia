@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_0d.Thm_GlobalTheory_DRFlag_LineOfMap_fnOn_ev
 -- name    : GlobalTheory.DRFlag.LineOfMap.fnOn_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:53:51.561545+00:00
 -- url     : https://prove2.me/theorems/ee0daef1-3bf1-5620-87d2-0ee77e4fbea9

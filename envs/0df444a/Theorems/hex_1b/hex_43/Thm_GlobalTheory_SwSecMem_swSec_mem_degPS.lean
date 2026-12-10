@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_43.Thm_GlobalTheory_SwSecMem_swSec_mem_degPS
 -- name    : GlobalTheory.SwSecMem.swSec_mem_degPS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:43:20.281223+00:00
 -- url     : https://prove2.me/theorems/1b439fe4-dcc5-5b61-aaca-efa4ca5ea318

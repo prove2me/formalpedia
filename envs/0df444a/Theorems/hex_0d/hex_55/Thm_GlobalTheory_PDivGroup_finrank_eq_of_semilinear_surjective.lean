@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_55.Thm_GlobalTheory_PDivGroup_finrank_eq_of_semilinear_surjective
 -- name    : GlobalTheory.PDivGroup.finrank_eq_of_semilinear_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:15:50.525345+00:00
 -- url     : https://prove2.me/theorems/0d55e913-4bb7-51aa-9f4f-80cc751ee6e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_2d.Thm_Formalism_L2_Col_fvTied
 -- name    : Formalism.L2.Col.fvTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:17:29.467038+00:00
 -- url     : https://prove2.me/theorems/f92d2af1-82da-51f2-9908-6995d65c0ef8

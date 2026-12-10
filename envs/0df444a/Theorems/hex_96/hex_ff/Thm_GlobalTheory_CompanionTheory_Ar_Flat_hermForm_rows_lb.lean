@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ff.Thm_GlobalTheory_CompanionTheory_Ar_Flat_hermForm_rows_lb
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.hermForm_rows_lb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:37:24.675097+00:00
 -- url     : https://prove2.me/theorems/96ff76a8-f85d-5652-98bb-90580702c039

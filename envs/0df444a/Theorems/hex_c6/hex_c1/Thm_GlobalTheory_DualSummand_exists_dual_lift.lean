@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c1.Thm_GlobalTheory_DualSummand_exists_dual_lift
 -- name    : GlobalTheory.DualSummand.exists_dual_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:45:25.404493+00:00
 -- url     : https://prove2.me/theorems/c6c1ad09-d25d-5dff-8ac9-8606bf10631a

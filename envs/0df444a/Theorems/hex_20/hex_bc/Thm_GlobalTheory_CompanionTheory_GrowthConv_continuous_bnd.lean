@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_bc.Thm_GlobalTheory_CompanionTheory_GrowthConv_continuous_bnd
 -- name    : GlobalTheory.CompanionTheory.GrowthConv.continuous_bnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:42:19.078172+00:00
 -- url     : https://prove2.me/theorems/20bc70e3-5fc3-5a70-9e06-20f47d96004f

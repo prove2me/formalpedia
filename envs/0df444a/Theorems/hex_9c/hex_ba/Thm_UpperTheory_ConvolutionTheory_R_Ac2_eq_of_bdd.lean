@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ba.Thm_UpperTheory_ConvolutionTheory_R_Ac2_eq_of_bdd
 -- name    : UpperTheory.ConvolutionTheory.R.Ac2.eq_of_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:38:29.98662+00:00
 -- url     : https://prove2.me/theorems/9cbae9c6-72f5-5735-b730-1d37ff0ef044

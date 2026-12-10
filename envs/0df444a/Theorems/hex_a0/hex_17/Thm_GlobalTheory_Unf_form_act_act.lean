@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_17.Thm_GlobalTheory_Unf_form_act_act
 -- name    : GlobalTheory.Unf.form_act_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:36:19.268231+00:00
 -- url     : https://prove2.me/theorems/a017c249-a3ba-5982-a11e-50eefb0b7fba

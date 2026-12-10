@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_42.Thm_Formalism_MainNotions_PairMembershipBlocks_XXg_add
 -- name    : Formalism.MainNotions.PairMembershipBlocks.XXg_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:10:04.579485+00:00
 -- url     : https://prove2.me/theorems/ab4269e7-3672-5ce7-9fb6-b0c3d907410e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2e.Thm_GlobalTheory_FinSepChar_algebraMap_mul_inv
 -- name    : GlobalTheory.FinSepChar.algebraMap_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:42:41.000565+00:00
 -- url     : https://prove2.me/theorems/b82e4db9-ece6-5488-b4dd-9b64440bf124

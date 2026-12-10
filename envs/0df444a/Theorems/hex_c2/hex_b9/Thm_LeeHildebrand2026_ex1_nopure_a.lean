@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b9.Thm_LeeHildebrand2026_ex1_nopure_a
 -- name    : LeeHildebrand2026.ex1_nopure_a
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:27:20.046098+00:00
 -- url     : https://prove2.me/theorems/c2b9d74f-240a-576f-bfd1-d7211ebddce5

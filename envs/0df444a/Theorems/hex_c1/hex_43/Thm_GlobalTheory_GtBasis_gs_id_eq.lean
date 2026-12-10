@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_43.Thm_GlobalTheory_GtBasis_gs_id_eq
 -- name    : GlobalTheory.GtBasis.gs_id_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:51:07.838724+00:00
 -- url     : https://prove2.me/theorems/c1433731-ba7b-57c1-a61a-eb46eb4072eb

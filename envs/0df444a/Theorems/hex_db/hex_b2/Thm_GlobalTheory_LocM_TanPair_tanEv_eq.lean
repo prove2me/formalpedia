@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b2.Thm_GlobalTheory_LocM_TanPair_tanEv_eq
 -- name    : GlobalTheory.LocM.TanPair.tanEv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:11:32.846013+00:00
 -- url     : https://prove2.me/theorems/dbb2cb51-ed4d-5e1c-a61a-8fdf3647474a

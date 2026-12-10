@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_0e.Thm_GlobalTheory_T_completion_representative_mem_previous_index_set
 -- name    : GlobalTheory.T.completion_representative_mem_previous_index_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:15:00.280482+00:00
 -- url     : https://prove2.me/theorems/940efbad-1f5e-5cf3-bb2d-6943a8acdd86

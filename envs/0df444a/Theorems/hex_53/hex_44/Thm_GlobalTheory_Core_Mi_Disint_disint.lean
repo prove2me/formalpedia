@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_44.Thm_GlobalTheory_Core_Mi_Disint_disint
 -- name    : GlobalTheory.Core.Mi.Disint.disint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:04:58.697369+00:00
 -- url     : https://prove2.me/theorems/53448a66-8037-540d-8627-85ef58674f28

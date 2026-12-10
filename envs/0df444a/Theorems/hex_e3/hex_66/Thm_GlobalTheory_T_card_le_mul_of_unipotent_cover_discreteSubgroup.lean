@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_66.Thm_GlobalTheory_T_card_le_mul_of_unipotent_cover_discreteSubgroup
 -- name    : GlobalTheory.T.card_le_mul_of_unipotent_cover_discreteSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:10:28.258075+00:00
 -- url     : https://prove2.me/theorems/e3660fea-fdbc-5799-8e22-ac46524fa5d1

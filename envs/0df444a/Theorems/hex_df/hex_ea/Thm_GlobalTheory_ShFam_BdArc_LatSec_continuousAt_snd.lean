@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ea.Thm_GlobalTheory_ShFam_BdArc_LatSec_continuousAt_snd
 -- name    : GlobalTheory.ShFam.BdArc.LatSec.continuousAt_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:10:08.092439+00:00
 -- url     : https://prove2.me/theorems/dfea3903-ad33-5c75-b022-f5632109f926

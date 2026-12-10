@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ac.Thm_GlobalTheory_RayEv_Ray_surjective_quasiCompact_q
 -- name    : GlobalTheory.RayEv.Ray.surjective_quasiCompact_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:13:16.733281+00:00
 -- url     : https://prove2.me/theorems/19acafaf-3515-5b9f-bc4a-2b502320aa1d

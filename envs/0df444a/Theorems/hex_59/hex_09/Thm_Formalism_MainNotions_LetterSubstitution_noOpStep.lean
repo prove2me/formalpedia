@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_09.Thm_Formalism_MainNotions_LetterSubstitution_noOpStep
 -- name    : Formalism.MainNotions.LetterSubstitution.noOpStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:35:28.673815+00:00
 -- url     : https://prove2.me/theorems/5909f0ce-1b7d-5755-86cf-baf09edc2e7f

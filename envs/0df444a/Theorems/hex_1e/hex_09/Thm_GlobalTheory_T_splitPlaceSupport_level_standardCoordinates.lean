@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_09.Thm_GlobalTheory_T_splitPlaceSupport_level_standardCoordinates
 -- name    : GlobalTheory.T.splitPlaceSupport_level_standardCoordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:13:46.871846+00:00
 -- url     : https://prove2.me/theorems/1e09fe87-fd35-57f9-b57e-ed4e38cb05fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c3.Thm_GlobalTheory_LiftSys_Coh_surjective_spMap_of_sq
 -- name    : GlobalTheory.LiftSys.Coh.surjective_spMap_of_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:18:29.320286+00:00
 -- url     : https://prove2.me/theorems/e8c31f99-071b-5ae0-9929-3fd01468b06f

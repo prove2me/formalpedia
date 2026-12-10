@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_c2.Thm_GlobalTheory_T_levelAction_shortThetaSeries_rootOfUnity_mul
 -- name    : GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:24.860606+00:00
 -- url     : https://prove2.me/theorems/8bc2ca50-56a8-53bd-aa76-898ec05d68d1

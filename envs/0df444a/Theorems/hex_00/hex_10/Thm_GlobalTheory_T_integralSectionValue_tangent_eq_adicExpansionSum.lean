@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_10.Thm_GlobalTheory_T_integralSectionValue_tangent_eq_adicExpansionSum
 -- name    : GlobalTheory.T.integralSectionValue_tangent_eq_adicExpansionSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:17:34.581586+00:00
 -- url     : https://prove2.me/theorems/0010e2dd-e0e0-5348-b7e4-adc3918e834d

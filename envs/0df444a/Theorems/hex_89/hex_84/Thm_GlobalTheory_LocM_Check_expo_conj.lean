@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_84.Thm_GlobalTheory_LocM_Check_expo_conj
 -- name    : GlobalTheory.LocM.Check.expo_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:09:40.495958+00:00
 -- url     : https://prove2.me/theorems/898454e6-055a-5924-809b-5ac3fa7d7461

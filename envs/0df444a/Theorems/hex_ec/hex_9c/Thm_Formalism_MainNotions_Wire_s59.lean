@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9c.Thm_Formalism_MainNotions_Wire_s59
 -- name    : Formalism.MainNotions.Wire.s59
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:40:10.304417+00:00
 -- url     : https://prove2.me/theorems/ec9ccb70-7338-5f09-990d-abbd425015c3

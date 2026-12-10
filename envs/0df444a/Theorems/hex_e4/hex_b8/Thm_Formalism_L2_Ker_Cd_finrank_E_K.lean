@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b8.Thm_Formalism_L2_Ker_Cd_finrank_E_K
 -- name    : Formalism.L2.Ker.Cd.finrank_E_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:50:13.713527+00:00
 -- url     : https://prove2.me/theorems/e4b83c75-a1d4-5281-bdb2-3d66ea78ae7d

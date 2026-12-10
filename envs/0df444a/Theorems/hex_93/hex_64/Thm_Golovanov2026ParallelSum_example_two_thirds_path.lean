@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_64.Thm_Golovanov2026ParallelSum_example_two_thirds_path
 -- name    : Golovanov2026ParallelSum.example_two_thirds_path
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:46:08.41572+00:00
 -- url     : https://prove2.me/theorems/936424f9-51dc-5cf4-822b-cab721a8a2e1

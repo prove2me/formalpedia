@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0c.Thm_GlobalTheory_T_eigen_intertwiner_skew_plane_unique
 -- name    : GlobalTheory.T.eigen_intertwiner_skew_plane_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:34:26.115525+00:00
 -- url     : https://prove2.me/theorems/280c1055-a48d-5109-8db1-f94079dcb3e4

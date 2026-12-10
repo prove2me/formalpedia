@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_85.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_exists_clopen_superset
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.exists_clopen_superset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:40:04.164172+00:00
 -- url     : https://prove2.me/theorems/5b85834e-cab0-5de1-a022-0b6f6fe49b30

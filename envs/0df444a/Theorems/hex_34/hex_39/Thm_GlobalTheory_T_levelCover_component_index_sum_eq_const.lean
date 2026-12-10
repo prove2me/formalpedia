@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_39.Thm_GlobalTheory_T_levelCover_component_index_sum_eq_const
 -- name    : GlobalTheory.T.levelCover_component_index_sum_eq_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:17:25.182296+00:00
 -- url     : https://prove2.me/theorems/34394b9f-22be-5658-86fd-97a07314d559

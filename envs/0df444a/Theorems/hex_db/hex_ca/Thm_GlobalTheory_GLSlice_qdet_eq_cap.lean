@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ca.Thm_GlobalTheory_GLSlice_qdet_eq_cap
 -- name    : GlobalTheory.GLSlice.qdet_eq_cap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:09:04.387854+00:00
 -- url     : https://prove2.me/theorems/dbca71a6-db48-5dfe-8f87-2cf9178b9279

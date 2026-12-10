@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_22.Thm_GlobalTheory_DRFlag_Atlas_FlagAt_exists_point
 -- name    : GlobalTheory.DRFlag.Atlas.FlagAt.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:05:16.836524+00:00
 -- url     : https://prove2.me/theorems/fc2294c4-e05a-59fa-af8c-2e384a71adb4

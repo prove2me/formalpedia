@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_73.Thm_GlobalTheory_ContrTheta_contr_isTheta
 -- name    : GlobalTheory.ContrTheta.contr_isTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:05:57.494984+00:00
 -- url     : https://prove2.me/theorems/9373a90b-5bc5-5426-871d-3b10eed437cf

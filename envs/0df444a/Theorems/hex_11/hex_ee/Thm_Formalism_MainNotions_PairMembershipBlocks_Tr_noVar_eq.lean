@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ee.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_noVar_eq
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.noVar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:10:23.431572+00:00
 -- url     : https://prove2.me/theorems/11ee579a-0f26-5e6d-9693-16819fe8ccac

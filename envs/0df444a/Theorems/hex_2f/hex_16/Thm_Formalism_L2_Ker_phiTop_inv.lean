@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_16.Thm_Formalism_L2_Ker_phiTop_inv
 -- name    : Formalism.L2.Ker.phiTop_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:08:06.294554+00:00
 -- url     : https://prove2.me/theorems/2f160deb-bd33-53ca-bde9-300648a6fa69

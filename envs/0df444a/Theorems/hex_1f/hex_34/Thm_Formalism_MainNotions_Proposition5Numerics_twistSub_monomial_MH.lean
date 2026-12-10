@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_34.Thm_Formalism_MainNotions_Proposition5Numerics_twistSub_monomial_MH
 -- name    : Formalism.MainNotions.Proposition5Numerics.twistSub_monomial_MH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:01:21.317429+00:00
 -- url     : https://prove2.me/theorems/1f34c726-89e6-5485-b43a-0e4a1db024e3

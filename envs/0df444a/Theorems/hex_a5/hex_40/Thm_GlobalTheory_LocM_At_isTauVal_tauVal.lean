@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_40.Thm_GlobalTheory_LocM_At_isTauVal_tauVal
 -- name    : GlobalTheory.LocM.At.isTauVal_tauVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:41:13.245467+00:00
 -- url     : https://prove2.me/theorems/a5401e76-ec8d-583b-aa58-5cf89f3f7d8a

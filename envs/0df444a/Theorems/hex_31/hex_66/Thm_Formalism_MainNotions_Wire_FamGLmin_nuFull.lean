@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_66.Thm_Formalism_MainNotions_Wire_FamGLmin_nuFull
 -- name    : Formalism.MainNotions.Wire.FamGLmin.nuFull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:38:27.685978+00:00
 -- url     : https://prove2.me/theorems/31667bad-b835-5894-9392-a26d127e1d1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_3f.Thm_Formalism_L2_DIV_Arith4S_arithAt_rec
 -- name    : Formalism.L2.DIV.Arith4S.arithAt_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:06:02.292697+00:00
 -- url     : https://prove2.me/theorems/2f3f4124-c41f-5a0d-8e6d-580de0b56ec1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_38.Thm_GlobalTheory_LocM_Diag_local_model_chart_section_comp
 -- name    : GlobalTheory.LocM.Diag.local_model_chart_section_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:14:14.863482+00:00
 -- url     : https://prove2.me/theorems/c33858e6-9488-54be-929b-c882f798c095

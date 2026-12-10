@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_4a.Thm_GlobalTheory_DualCon_geometricallyConnected_of_isPullback
 -- name    : GlobalTheory.DualCon.geometricallyConnected_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:43:18.080742+00:00
 -- url     : https://prove2.me/theorems/b24a1856-d0ab-5a6a-8206-d43192399f2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_20.Thm_GlobalTheory_DimSplit_exists_idempotents_of_isLocallyConstant
 -- name    : GlobalTheory.DimSplit.exists_idempotents_of_isLocallyConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:43:01.77888+00:00
 -- url     : https://prove2.me/theorems/8420a9e2-e109-5524-bb56-a416213620d7

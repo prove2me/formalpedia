@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e8.Thm_GlobalTheory_BigOn_onWith_of_split
 -- name    : GlobalTheory.BigOn.onWith_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:41:55.108253+00:00
 -- url     : https://prove2.me/theorems/ffe85212-c84b-5b34-84b9-db2cb3bda88c

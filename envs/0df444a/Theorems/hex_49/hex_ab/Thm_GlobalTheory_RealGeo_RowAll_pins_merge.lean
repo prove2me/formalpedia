@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ab.Thm_GlobalTheory_RealGeo_RowAll_pins_merge
 -- name    : GlobalTheory.RealGeo.RowAll.pins_merge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:22:37.052886+00:00
 -- url     : https://prove2.me/theorems/49ab7bf7-02b6-5248-a689-06f541c2c0a3

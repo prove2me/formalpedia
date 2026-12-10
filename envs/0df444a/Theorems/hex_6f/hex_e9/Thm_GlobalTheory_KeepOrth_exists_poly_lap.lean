@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e9.Thm_GlobalTheory_KeepOrth_exists_poly_lap
 -- name    : GlobalTheory.KeepOrth.exists_poly_lap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:09:19.283776+00:00
 -- url     : https://prove2.me/theorems/6fe93eec-8d2b-52a8-94f0-7176410f56f3

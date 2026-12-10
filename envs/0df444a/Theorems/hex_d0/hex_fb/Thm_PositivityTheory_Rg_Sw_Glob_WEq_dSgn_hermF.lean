@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_fb.Thm_PositivityTheory_Rg_Sw_Glob_WEq_dSgn_hermF
 -- name    : PositivityTheory.Rg.Sw.Glob.WEq.dSgn_hermF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:45:25.070432+00:00
 -- url     : https://prove2.me/theorems/d0fbe42b-44ca-53d2-8f8d-0de522b8d3c6

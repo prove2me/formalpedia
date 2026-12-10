@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_72.Thm_Formalism_MainNotions_PairMembershipBlocks_oneT_X_mul
 -- name    : Formalism.MainNotions.PairMembershipBlocks.oneT_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:10:07.222917+00:00
 -- url     : https://prove2.me/theorems/d372dbd6-3c2c-5e73-94a8-76a46f7188cd

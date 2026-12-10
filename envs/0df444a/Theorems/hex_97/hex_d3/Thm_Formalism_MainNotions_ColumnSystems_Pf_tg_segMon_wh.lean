@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d3.Thm_Formalism_MainNotions_ColumnSystems_Pf_tg_segMon_wh
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.tg_segMon_wh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:38:28.19581+00:00
 -- url     : https://prove2.me/theorems/97d3150a-885e-5fab-ab3a-aa33a2910094

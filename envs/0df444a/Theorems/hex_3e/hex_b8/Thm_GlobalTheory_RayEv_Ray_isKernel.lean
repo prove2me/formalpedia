@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b8.Thm_GlobalTheory_RayEv_Ray_isKernel
 -- name    : GlobalTheory.RayEv.Ray.isKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:44:08.262004+00:00
 -- url     : https://prove2.me/theorems/3eb839a2-c75d-5d14-b7c7-0de4e2b3f455

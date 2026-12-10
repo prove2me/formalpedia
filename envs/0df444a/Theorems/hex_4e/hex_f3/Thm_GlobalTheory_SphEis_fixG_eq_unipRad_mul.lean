@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f3.Thm_GlobalTheory_SphEis_fixG_eq_unipRad_mul
 -- name    : GlobalTheory.SphEis.fixG_eq_unipRad_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:11:28.17039+00:00
 -- url     : https://prove2.me/theorems/4ef3fd74-8b29-5d40-8dc9-51b2322bea09

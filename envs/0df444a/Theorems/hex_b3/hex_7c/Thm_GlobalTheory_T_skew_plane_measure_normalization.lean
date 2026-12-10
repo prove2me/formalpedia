@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_7c.Thm_GlobalTheory_T_skew_plane_measure_normalization
 -- name    : GlobalTheory.T.skew_plane_measure_normalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:35:32.718196+00:00
 -- url     : https://prove2.me/theorems/b37cb187-3455-58db-9086-60b4b74cb38a

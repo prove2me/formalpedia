@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b1.Thm_GlobalTheory_DualSummand_eq_zero_of_forall_dual_reduction
 -- name    : GlobalTheory.DualSummand.eq_zero_of_forall_dual_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:42:16.687651+00:00
 -- url     : https://prove2.me/theorems/b8b100e0-8a61-57f9-a3ee-4906691e037d

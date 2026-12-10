@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_95.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_dKsum_seg
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.dKsum_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:53:36.319711+00:00
 -- url     : https://prove2.me/theorems/44957076-54ae-5e89-a6b2-45794e7e2708

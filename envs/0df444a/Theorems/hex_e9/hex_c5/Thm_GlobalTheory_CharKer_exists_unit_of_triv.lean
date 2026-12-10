@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_c5.Thm_GlobalTheory_CharKer_exists_unit_of_triv
 -- name    : GlobalTheory.CharKer.exists_unit_of_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:46:25.340261+00:00
 -- url     : https://prove2.me/theorems/e9c51f8a-1764-56a4-9c07-f4c3de2a4eb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_5a.Thm_GlobalTheory_FinSepChar_mem_ann
 -- name    : GlobalTheory.FinSepChar.mem_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:41:00.121156+00:00
 -- url     : https://prove2.me/theorems/415a5e45-1a2c-5460-aa36-ede19acc5f45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_0c.Thm_GlobalTheory_DualOpen_exists_lift_of_fpqc_cover
 -- name    : GlobalTheory.DualOpen.exists_lift_of_fpqc_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:50:28.330932+00:00
 -- url     : https://prove2.me/theorems/9a0c92de-8ae3-5145-a3cc-0ed594ea267d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_96.Thm_GlobalTheory_SplitLin_OppLagr_exists_isQuad
 -- name    : GlobalTheory.SplitLin.OppLagr.exists_isQuad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:16:10.18019+00:00
 -- url     : https://prove2.me/theorems/c7964099-d789-5682-8d2e-0ed604fc9ac7

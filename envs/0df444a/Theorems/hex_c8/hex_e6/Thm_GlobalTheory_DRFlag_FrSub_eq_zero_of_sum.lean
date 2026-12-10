@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e6.Thm_GlobalTheory_DRFlag_FrSub_eq_zero_of_sum
 -- name    : GlobalTheory.DRFlag.FrSub.eq_zero_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:42:05.495629+00:00
 -- url     : https://prove2.me/theorems/c8e6fc13-e212-5ce9-b4b3-c8e4b4bb4ec8

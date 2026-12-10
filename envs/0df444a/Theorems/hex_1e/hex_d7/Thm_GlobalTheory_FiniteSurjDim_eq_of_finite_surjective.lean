@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_d7.Thm_GlobalTheory_FiniteSurjDim_eq_of_finite_surjective
 -- name    : GlobalTheory.FiniteSurjDim.eq_of_finite_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:18:15.280682+00:00
 -- url     : https://prove2.me/theorems/1ed7940b-ff32-58dd-a0cb-b8bfb80abe6f

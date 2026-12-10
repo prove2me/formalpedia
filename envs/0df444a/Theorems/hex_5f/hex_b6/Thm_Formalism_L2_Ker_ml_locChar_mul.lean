@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_b6.Thm_Formalism_L2_Ker_ml_locChar_mul
 -- name    : Formalism.L2.Ker.ml_locChar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:01:27.643145+00:00
 -- url     : https://prove2.me/theorems/5fb69b6b-2c57-5055-a07d-51783a5fcd3d

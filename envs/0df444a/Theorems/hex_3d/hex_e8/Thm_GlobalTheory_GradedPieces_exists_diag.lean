@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e8.Thm_GlobalTheory_GradedPieces_exists_diag
 -- name    : GlobalTheory.GradedPieces.exists_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:44:32.432343+00:00
 -- url     : https://prove2.me/theorems/3de8adf4-25c4-5ad5-afe6-d0cdb70ec861

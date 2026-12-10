@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_15.Thm_GlobalTheory_SplitLin_OppLagr_chrW_comp
 -- name    : GlobalTheory.SplitLin.OppLagr.chrW_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:10:48.466554+00:00
 -- url     : https://prove2.me/theorems/75153dc6-5a0c-5c13-a1e0-0cf7939012f1

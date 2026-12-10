@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c3.Thm_GlobalTheory_T_rep_ev_of_isPullback
 -- name    : GlobalTheory.T.rep_ev_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:50:03.026439+00:00
 -- url     : https://prove2.me/theorems/cac349f8-4be6-54fc-8232-7e90e9969864

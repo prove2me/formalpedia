@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_81.Thm_GlobalTheory_CharKer_pullTop_pullTop_comp
 -- name    : GlobalTheory.CharKer.pullTop_pullTop_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:13:17.929179+00:00
 -- url     : https://prove2.me/theorems/0d811621-321b-5ceb-8cdb-844681ffd329

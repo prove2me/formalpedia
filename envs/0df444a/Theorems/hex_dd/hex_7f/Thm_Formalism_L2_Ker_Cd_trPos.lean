@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_7f.Thm_Formalism_L2_Ker_Cd_trPos
 -- name    : Formalism.L2.Ker.Cd.trPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:50:11.632519+00:00
 -- url     : https://prove2.me/theorems/dd7fb71f-dfea-5f4a-8a82-3ce5c0f09cc2

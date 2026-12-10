@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e7.Thm_Formalism_MainNotions_PairMembershipBlocks_liftExp_eq
 -- name    : Formalism.MainNotions.PairMembershipBlocks.liftExp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:31:19.339784+00:00
 -- url     : https://prove2.me/theorems/75e7e81e-ddb0-58f6-9f18-49cc765c9926

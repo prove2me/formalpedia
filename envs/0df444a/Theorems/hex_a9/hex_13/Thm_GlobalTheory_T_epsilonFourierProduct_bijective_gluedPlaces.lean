@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_13.Thm_GlobalTheory_T_epsilonFourierProduct_bijective_gluedPlaces
 -- name    : GlobalTheory.T.epsilonFourierProduct_bijective_gluedPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T17:21:06.746586+00:00
 -- url     : https://prove2.me/theorems/a9136885-b0b7-5cbc-a0f5-d7b1a35ecb2b

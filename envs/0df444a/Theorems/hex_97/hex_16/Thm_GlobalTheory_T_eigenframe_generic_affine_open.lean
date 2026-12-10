@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_16.Thm_GlobalTheory_T_eigenframe_generic_affine_open
 -- name    : GlobalTheory.T.eigenframe_generic_affine_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:15:52.948481+00:00
 -- url     : https://prove2.me/theorems/97163e66-a421-5d16-9a26-7bd922dcc23d

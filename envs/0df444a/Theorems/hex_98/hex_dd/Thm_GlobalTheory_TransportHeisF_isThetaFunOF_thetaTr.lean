@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_dd.Thm_GlobalTheory_TransportHeisF_isThetaFunOF_thetaTr
 -- name    : GlobalTheory.TransportHeisF.isThetaFunOF_thetaTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:03:07.523936+00:00
 -- url     : https://prove2.me/theorems/98dd62b5-7803-517b-a526-9d5474951730

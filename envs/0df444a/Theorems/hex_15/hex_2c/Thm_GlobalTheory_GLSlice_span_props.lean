@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_2c.Thm_GlobalTheory_GLSlice_span_props
 -- name    : GlobalTheory.GLSlice.span_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:39:37.379698+00:00
 -- url     : https://prove2.me/theorems/152cbf08-da6f-532e-8aa8-6e18534917c5

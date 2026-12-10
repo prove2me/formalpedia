@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0a.Thm_GlobalTheory_T_matched_maps_local_sum
 -- name    : GlobalTheory.T.matched_maps_local_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:32:31.180395+00:00
 -- url     : https://prove2.me/theorems/460ad6d8-feef-5af4-bdb8-e5c03e57ae57

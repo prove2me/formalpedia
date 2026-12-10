@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ee.Thm_GlobalTheory_DualCon_lbIso_of_isEmpty
 -- name    : GlobalTheory.DualCon.lbIso_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:43:58.738031+00:00
 -- url     : https://prove2.me/theorems/3cee06d7-00d9-507f-9fe5-7ed47d501043

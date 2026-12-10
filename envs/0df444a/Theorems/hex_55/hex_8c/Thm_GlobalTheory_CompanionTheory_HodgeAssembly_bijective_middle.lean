@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_8c.Thm_GlobalTheory_CompanionTheory_HodgeAssembly_bijective_middle
 -- name    : GlobalTheory.CompanionTheory.HodgeAssembly.bijective_middle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:45:55.44498+00:00
 -- url     : https://prove2.me/theorems/558ccbd2-ccb7-5b59-b99e-2ff70912bbfa

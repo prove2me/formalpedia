@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_12.Thm_GlobalTheory_NonFieldType_zeroClause
 -- name    : GlobalTheory.NonFieldType.zeroClause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:10:25.283496+00:00
 -- url     : https://prove2.me/theorems/fb124701-3cf8-54d6-95b1-4a2f02a85fb4

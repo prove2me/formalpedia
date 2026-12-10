@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_e2.Thm_GlobalTheory_RayEv_contr_of_eigen
 -- name    : GlobalTheory.RayEv.contr_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:45:02.958672+00:00
 -- url     : https://prove2.me/theorems/32e21d3a-d708-55bb-9743-1ea2b9318648

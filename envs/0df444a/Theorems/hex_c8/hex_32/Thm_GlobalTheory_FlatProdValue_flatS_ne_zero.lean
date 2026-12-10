@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_32.Thm_GlobalTheory_FlatProdValue_flatS_ne_zero
 -- name    : GlobalTheory.FlatProdValue.flatS_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:03:25.602959+00:00
 -- url     : https://prove2.me/theorems/c832d32c-5017-51ff-a98b-24d82140e794

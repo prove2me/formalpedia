@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.cor_12_2_5_book_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-07T15:08:13.154172+00:00
 -- url     : https://prove2.me/submissions/7e7f5ef5-04d1-4171-8587-7b553606c919
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_d8.hex_f2.Def_Helfgott_ArcCounting

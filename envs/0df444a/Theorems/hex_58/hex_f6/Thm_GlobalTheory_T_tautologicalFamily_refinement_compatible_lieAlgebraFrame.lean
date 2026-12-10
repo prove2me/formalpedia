@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f6.Thm_GlobalTheory_T_tautologicalFamily_refinement_compatible_lieAlgebraFrame
 -- name    : GlobalTheory.T.tautologicalFamily_refinement_compatible_lieAlgebraFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:33:01.44008+00:00
 -- url     : https://prove2.me/theorems/58f6dd55-3079-52e9-a387-f460fcc7d2e0

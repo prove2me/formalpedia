@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_46.Thm_GlobalTheory_BigOn_SplitRows_split_lifts_bijective_of_split_data
 -- name    : GlobalTheory.BigOn.SplitRows.split_lifts_bijective_of_split_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:41:15.910597+00:00
 -- url     : https://prove2.me/theorems/62467d05-0614-5866-bfac-ee0949b20df6

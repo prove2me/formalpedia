@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_40.Thm_GlobalTheory_LieMetConj_isLieMetric_cj
 -- name    : GlobalTheory.LieMetConj.isLieMetric_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:09:37.05363+00:00
 -- url     : https://prove2.me/theorems/20405f31-6586-5a19-aab5-6950369d4398

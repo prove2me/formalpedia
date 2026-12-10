@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8a.Thm_GlobalTheory_MBLow_Cl_Qk_eq_zero_of_perV_full
 -- name    : GlobalTheory.MBLow.Cl.Qk.eq_zero_of_perV_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:03:28.519896+00:00
 -- url     : https://prove2.me/theorems/498a712c-d252-5ad2-bdf1-fbab9282c086

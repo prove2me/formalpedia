@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c9.Thm_GlobalTheory_SplitLin_DblSiegelScal_exists_siegel
 -- name    : GlobalTheory.SplitLin.DblSiegelScal.exists_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:23:23.848158+00:00
 -- url     : https://prove2.me/theorems/11c98bb2-a739-5c44-8358-bdd244b0bb6b

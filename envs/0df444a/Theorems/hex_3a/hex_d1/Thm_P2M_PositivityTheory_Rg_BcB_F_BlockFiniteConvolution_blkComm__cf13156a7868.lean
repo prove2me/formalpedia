@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d1.Thm_P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_blkComm__cf13156a7868
 -- name    : P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_blkComm__cf13156a7868
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:39:10.292418+00:00
 -- url     : https://prove2.me/theorems/3ad13b52-3712-5c83-9bc3-a3f26df45e34

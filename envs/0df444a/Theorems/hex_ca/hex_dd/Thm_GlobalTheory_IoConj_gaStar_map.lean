@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_dd.Thm_GlobalTheory_IoConj_gaStar_map
 -- name    : GlobalTheory.IoConj.gaStar_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:48:30.19301+00:00
 -- url     : https://prove2.me/theorems/caddd0ce-36a0-5438-81be-2a2c5cf2401b

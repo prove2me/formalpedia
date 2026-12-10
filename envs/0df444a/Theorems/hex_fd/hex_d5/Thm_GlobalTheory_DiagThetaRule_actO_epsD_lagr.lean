@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d5.Thm_GlobalTheory_DiagThetaRule_actO_epsD_lagr
 -- name    : GlobalTheory.DiagThetaRule.actO_epsD_lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:42:23.227045+00:00
 -- url     : https://prove2.me/theorems/fdd52043-4c58-5f60-8d71-7d2360ab77de

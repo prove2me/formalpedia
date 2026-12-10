@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d2.Thm_GlobalTheory_AbCoh_PrimForm_pF_id
 -- name    : GlobalTheory.AbCoh.PrimForm.pF_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:16:58.25275+00:00
 -- url     : https://prove2.me/theorems/51d21afb-15b0-5f32-b239-245ad1e0d31a

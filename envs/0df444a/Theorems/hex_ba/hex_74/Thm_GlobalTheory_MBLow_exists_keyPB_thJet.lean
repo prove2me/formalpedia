@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_74.Thm_GlobalTheory_MBLow_exists_keyPB_thJet
 -- name    : GlobalTheory.MBLow.exists_keyPB_thJet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:20:28.189372+00:00
 -- url     : https://prove2.me/theorems/ba743e0d-5fa0-5fd4-89ae-9c06e9f868ae

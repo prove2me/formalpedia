@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_21.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_der_unip_vanish_dd70961b202c
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_der_unip_vanish_dd70961b202c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:34:38.828905+00:00
 -- url     : https://prove2.me/theorems/f721cd12-5c24-5a60-a788-b4eb7326bdd4

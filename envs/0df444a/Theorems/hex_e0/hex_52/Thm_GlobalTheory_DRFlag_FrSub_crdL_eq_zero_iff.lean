@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_52.Thm_GlobalTheory_DRFlag_FrSub_crdL_eq_zero_iff
 -- name    : GlobalTheory.DRFlag.FrSub.crdL_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:40:42.202696+00:00
 -- url     : https://prove2.me/theorems/e0526fa4-b747-5bf9-b880-19f0225a0d3c

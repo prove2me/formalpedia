@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0d.Thm_Formalism_L2_Ker_Cd_Test_seven_moves
 -- name    : Formalism.L2.Ker.Cd.Test.seven_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:39:37.460696+00:00
 -- url     : https://prove2.me/theorems/0d0dc78e-52e2-5865-bba4-c8099d1a6a5a

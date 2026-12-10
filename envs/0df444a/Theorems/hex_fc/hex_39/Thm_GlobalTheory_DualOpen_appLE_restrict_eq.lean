@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_39.Thm_GlobalTheory_DualOpen_appLE_restrict_eq
 -- name    : GlobalTheory.DualOpen.appLE_restrict_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:42:01.903424+00:00
 -- url     : https://prove2.me/theorems/fc393068-1ad2-5d83-8663-4f19d8092063

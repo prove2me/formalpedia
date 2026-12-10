@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_5b.Thm_GlobalTheory_MBLow_Cl_thetaSection_fnT_thetaChar_and_unique
 -- name    : GlobalTheory.MBLow.Cl.thetaSection_fnT_thetaChar_and_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:17:14.861066+00:00
 -- url     : https://prove2.me/theorems/465b254c-995e-5621-b11a-44b75ef5aae0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_5d.Thm_GlobalTheory_Unf_Flat_flatLaw
 -- name    : GlobalTheory.Unf.Flat.flatLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:05:51.990022+00:00
 -- url     : https://prove2.me/theorems/be5d605e-dcb3-5fb7-b72b-2334697cc63f

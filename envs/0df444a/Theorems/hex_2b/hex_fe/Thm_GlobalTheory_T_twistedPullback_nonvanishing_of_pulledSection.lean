@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_fe.Thm_GlobalTheory_T_twistedPullback_nonvanishing_of_pulledSection
 -- name    : GlobalTheory.T.twistedPullback_nonvanishing_of_pulledSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:17:42.74948+00:00
 -- url     : https://prove2.me/theorems/2bfead20-c49a-5169-b833-0f0c7f96c45d

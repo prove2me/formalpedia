@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_22.Thm_UpperTheory_thetaLift_pure_tensor_of_isFinF
 -- name    : UpperTheory.thetaLift_pure_tensor_of_isFinF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:12:33.033044+00:00
 -- url     : https://prove2.me/theorems/872279f6-5a62-5a2c-9602-e63df8e806c5

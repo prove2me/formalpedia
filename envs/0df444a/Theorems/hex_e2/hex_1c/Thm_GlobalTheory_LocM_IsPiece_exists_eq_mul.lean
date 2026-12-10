@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_1c.Thm_GlobalTheory_LocM_IsPiece_exists_eq_mul
 -- name    : GlobalTheory.LocM.IsPiece.exists_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:41:39.163636+00:00
 -- url     : https://prove2.me/theorems/e21c53cf-5d5a-5d7b-9e4b-6686e14f085e

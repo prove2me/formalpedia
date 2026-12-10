@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_bf.Thm_GlobalTheory_T_jet_smooth_of_invertible_metric
 -- name    : GlobalTheory.T.jet_smooth_of_invertible_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:34:15.294565+00:00
 -- url     : https://prove2.me/theorems/abbfb87a-b6db-5e43-9b62-519241c105a2

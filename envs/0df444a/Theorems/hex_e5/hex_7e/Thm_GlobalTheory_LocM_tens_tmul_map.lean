@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_7e.Thm_GlobalTheory_LocM_tens_tmul_map
 -- name    : GlobalTheory.LocM.tens.tmul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:40:37.17899+00:00
 -- url     : https://prove2.me/theorems/e57e41d8-726e-583a-bbcd-a3699d4dc52f

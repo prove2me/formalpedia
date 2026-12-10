@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_53.Thm_GlobalTheory_T_exists_selfDualLattice_prescribed_splitPlace
 -- name    : GlobalTheory.T.exists_selfDualLattice_prescribed_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:11:07.966727+00:00
 -- url     : https://prove2.me/theorems/2653757e-9131-5d77-ab73-b51e59ca0de4

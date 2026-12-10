@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_84.Thm_GlobalTheory_RegClass_regClass
 -- name    : GlobalTheory.RegClass.regClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:16:47.679034+00:00
 -- url     : https://prove2.me/theorems/d9841135-d0b9-5825-9500-ff8fa4e00719

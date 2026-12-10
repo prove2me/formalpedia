@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_85.Thm_Golovanov2026ParallelSum_adjugate_parallelSum
 -- name    : Golovanov2026ParallelSum.adjugate_parallelSum
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:43:39.269564+00:00
 -- url     : https://prove2.me/theorems/cf859884-86fc-52c1-b9fb-74d843c1a64d

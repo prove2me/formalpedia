@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_07.Thm_GlobalTheory_Unf_SigConv_blockX_rat
 -- name    : GlobalTheory.Unf.SigConv.blockX_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:36:04.823809+00:00
 -- url     : https://prove2.me/theorems/7d07c084-7e2e-5a88-8c08-550085093074

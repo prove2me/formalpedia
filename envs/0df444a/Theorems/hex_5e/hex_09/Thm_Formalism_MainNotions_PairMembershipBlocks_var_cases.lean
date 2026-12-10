@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_09.Thm_Formalism_MainNotions_PairMembershipBlocks_var_cases
 -- name    : Formalism.MainNotions.PairMembershipBlocks.var_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:10:31.053387+00:00
 -- url     : https://prove2.me/theorems/5e09c5e8-4b7a-5616-ae19-db3e09bdbdf0

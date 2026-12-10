@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f5.Thm_Formalism_L2_Col_doubleCosetDatum_hypotheses
 -- name    : Formalism.L2.Col.doubleCosetDatum_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:12:13.386381+00:00
 -- url     : https://prove2.me/theorems/79f56a00-8a30-578e-8f95-8fda2d3b7649

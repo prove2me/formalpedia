@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b6.Thm_Formalism_MainNotions_PairMembershipBlocks_prod_lift
 -- name    : Formalism.MainNotions.PairMembershipBlocks.prod_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:32:16.366557+00:00
 -- url     : https://prove2.me/theorems/f5b6cc9b-b39f-5f22-9b64-25ccab9f9667

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_de.Thm_GlobalTheory_ShFam_BdArc_exists_frame_change
 -- name    : GlobalTheory.ShFam.BdArc.exists_frame_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:19:05.78115+00:00
 -- url     : https://prove2.me/theorems/c0de3eda-34ac-525e-a94f-55106da0ed2e

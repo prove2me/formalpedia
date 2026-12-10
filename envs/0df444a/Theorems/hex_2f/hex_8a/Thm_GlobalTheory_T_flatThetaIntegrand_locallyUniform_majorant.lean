@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8a.Thm_GlobalTheory_T_flatThetaIntegrand_locallyUniform_majorant
 -- name    : GlobalTheory.T.flatThetaIntegrand_locallyUniform_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:58:31.072305+00:00
 -- url     : https://prove2.me/theorems/2f8a978a-c606-52af-80fe-35b6dbf2d093

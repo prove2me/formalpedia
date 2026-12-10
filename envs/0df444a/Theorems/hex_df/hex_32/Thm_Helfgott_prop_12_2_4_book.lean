@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_32.Thm_Helfgott_prop_12_2_4_book
 -- name    : Helfgott.prop_12_2_4_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-07T14:56:27.402615+00:00
 -- url     : https://prove2.me/theorems/df327bbe-2496-599b-b990-56b3cc4203fd

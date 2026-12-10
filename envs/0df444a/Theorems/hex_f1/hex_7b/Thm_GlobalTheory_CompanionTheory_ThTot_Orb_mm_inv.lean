@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_7b.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_mm_inv
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.mm_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:11:14.098279+00:00
 -- url     : https://prove2.me/theorems/f17b0969-c0c0-5232-aa74-74a9e84f52dc

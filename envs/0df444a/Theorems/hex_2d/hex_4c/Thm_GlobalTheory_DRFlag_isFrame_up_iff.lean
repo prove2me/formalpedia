@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_4c.Thm_GlobalTheory_DRFlag_isFrame_up_iff
 -- name    : GlobalTheory.DRFlag.isFrame_up_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:08:18.147675+00:00
 -- url     : https://prove2.me/theorems/2d4ce857-f696-5db2-b523-d4ddec6043c4

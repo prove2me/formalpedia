@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_11.Thm_GlobalTheory_DiagThetaRule_exists_transpose_inv
 -- name    : GlobalTheory.DiagThetaRule.exists_transpose_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:44:51.848375+00:00
 -- url     : https://prove2.me/theorems/fa118e66-a670-5bb6-9b43-0e49e07abb99

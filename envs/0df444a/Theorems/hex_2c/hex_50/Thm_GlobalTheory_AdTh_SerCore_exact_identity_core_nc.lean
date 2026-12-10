@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_50.Thm_GlobalTheory_AdTh_SerCore_exact_identity_core_nc
 -- name    : GlobalTheory.AdTh.SerCore.exact_identity_core_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:24:00.52126+00:00
 -- url     : https://prove2.me/theorems/2c50d171-c36b-534e-852d-61a3e0b91634

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d3.Thm_GlobalTheory_DRFlag_LineOfMap_eq_zero_of_dense
 -- name    : GlobalTheory.DRFlag.LineOfMap.eq_zero_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:53:33.57298+00:00
 -- url     : https://prove2.me/theorems/8ed3e5a8-894e-5536-a585-24ef0335f10e

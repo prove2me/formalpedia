@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d5.Thm_GlobalTheory_ThetaCuspInteg_theta_le_height
 -- name    : GlobalTheory.ThetaCuspInteg.theta_le_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:35:56.242725+00:00
 -- url     : https://prove2.me/theorems/add5655a-7cea-524c-8ab7-ad177468d809

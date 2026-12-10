@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d7.Thm_GlobalTheory_T_exists_dual_bases_isotropic_subspaces_duality
 -- name    : GlobalTheory.T.exists_dual_bases_isotropic_subspaces_duality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:19:24.864081+00:00
 -- url     : https://prove2.me/theorems/80d7df6e-2a90-522f-8b00-dc6869b63703

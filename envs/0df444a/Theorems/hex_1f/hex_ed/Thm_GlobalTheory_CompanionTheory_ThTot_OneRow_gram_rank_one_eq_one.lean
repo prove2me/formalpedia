@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ed.Thm_GlobalTheory_CompanionTheory_ThTot_OneRow_gram_rank_one_eq_one
 -- name    : GlobalTheory.CompanionTheory.ThTot.OneRow.gram_rank_one_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:16:53.722915+00:00
 -- url     : https://prove2.me/theorems/1fed58e1-ec2b-5d4e-9f70-2aae0503925c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_82.Thm_Formalism_L2_GlobalTheoryTheory_ConcNWeight_weightAllRows_of
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcNWeight.weightAllRows_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:01:52.569869+00:00
 -- url     : https://prove2.me/theorems/7d829e0d-a842-5399-a8ab-67ad0fe66d6a

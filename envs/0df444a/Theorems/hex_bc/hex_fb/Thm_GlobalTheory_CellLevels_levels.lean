@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_fb.Thm_GlobalTheory_CellLevels_levels
 -- name    : GlobalTheory.CellLevels.levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:55:12.577382+00:00
 -- url     : https://prove2.me/theorems/bcfbe2ab-7392-5962-a945-158e709f481f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5c.Thm_GlobalTheory_UnipKill_skew_eq_sum_rk1
 -- name    : GlobalTheory.UnipKill.skew_eq_sum_rk1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:40:20.284537+00:00
 -- url     : https://prove2.me/theorems/2c5cd489-c833-5184-9e83-219f31404793

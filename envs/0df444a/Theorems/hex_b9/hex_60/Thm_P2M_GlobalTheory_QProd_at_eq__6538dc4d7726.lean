@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_60.Thm_P2M_GlobalTheory_QProd_at_eq__6538dc4d7726
 -- name    : P2M_GlobalTheory_QProd_at_eq__6538dc4d7726
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:37:59.695736+00:00
 -- url     : https://prove2.me/theorems/b960de68-6965-5b51-a224-b0f2aee8ef70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_44.Thm_GlobalTheory_contDiffOn_mean_along_family
 -- name    : GlobalTheory.contDiffOn_mean_along_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:40:34.003104+00:00
 -- url     : https://prove2.me/theorems/a8447917-335b-561f-9b4f-1f3787580ad7

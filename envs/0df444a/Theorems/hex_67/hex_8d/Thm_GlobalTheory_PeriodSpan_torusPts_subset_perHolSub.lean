@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_8d.Thm_GlobalTheory_PeriodSpan_torusPts_subset_perHolSub
 -- name    : GlobalTheory.PeriodSpan.torusPts_subset_perHolSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:39:39.394208+00:00
 -- url     : https://prove2.me/theorems/678da6d2-8643-5bb2-bf92-b5a452a794b0

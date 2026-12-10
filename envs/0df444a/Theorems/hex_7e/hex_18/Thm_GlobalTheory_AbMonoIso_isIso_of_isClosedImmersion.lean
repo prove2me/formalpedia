@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_18.Thm_GlobalTheory_AbMonoIso_isIso_of_isClosedImmersion
 -- name    : GlobalTheory.AbMonoIso.isIso_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:12:33.444043+00:00
 -- url     : https://prove2.me/theorems/7e186691-6548-509f-b610-b70ea43e359a

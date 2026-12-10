@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_6d.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_periods_map_onto_lattice
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.periods_map_onto_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:10:41.73384+00:00
 -- url     : https://prove2.me/theorems/256db793-f93b-581e-a938-2e8e7c23671e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d6.Thm_GlobalTheory_InertSame_heckeI_comm_same
 -- name    : GlobalTheory.InertSame.heckeI_comm_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:17:42.781487+00:00
 -- url     : https://prove2.me/theorems/fed647ca-ab49-5053-8f06-241511339f61

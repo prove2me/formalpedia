@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d7.Thm_GlobalTheory_T_harishChandraForms_equicontinuous_on_band
 -- name    : GlobalTheory.T.harishChandraForms_equicontinuous_on_band
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:05:05.452297+00:00
 -- url     : https://prove2.me/theorems/15d78e77-a956-5296-a4b3-aa0aa938be3d

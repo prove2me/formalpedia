@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_43.Thm_GlobalTheory_T_familyTerm_translate_bound_functionalEquation
 -- name    : GlobalTheory.T.familyTerm_translate_bound_functionalEquation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:16:24.957522+00:00
 -- url     : https://prove2.me/theorems/2343ff04-d4b0-512a-b72e-95c57cd1e947

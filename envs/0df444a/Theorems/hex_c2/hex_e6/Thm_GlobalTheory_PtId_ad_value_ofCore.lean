@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e6.Thm_GlobalTheory_PtId_ad_value_ofCore
 -- name    : GlobalTheory.PtId.ad_value_ofCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:19:11.147677+00:00
 -- url     : https://prove2.me/theorems/c2e6caff-e91b-5127-857a-9de1699ecf3c

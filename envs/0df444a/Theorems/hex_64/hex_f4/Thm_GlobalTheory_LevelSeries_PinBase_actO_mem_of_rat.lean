@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f4.Thm_GlobalTheory_LevelSeries_PinBase_actO_mem_of_rat
 -- name    : GlobalTheory.LevelSeries.PinBase.actO_mem_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:48:53.897918+00:00
 -- url     : https://prove2.me/theorems/64f474ed-1590-5ab7-bb37-4577b93a7fa4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e0.Thm_P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_adelRep__6c4ac01ca94f
 -- name    : P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_adelRep__6c4ac01ca94f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:09:15.736594+00:00
 -- url     : https://prove2.me/theorems/dbe0d0a1-8cc8-501f-b98e-661be84ab71f

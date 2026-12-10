@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_14.Thm_P2M_GlobalTheory_CtrFil_lie_apply__98a62f4f4813
 -- name    : P2M_GlobalTheory_CtrFil_lie_apply__98a62f4f4813
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:13:18.289367+00:00
 -- url     : https://prove2.me/theorems/e4147747-ddc9-5233-b7b9-c5765eebd571

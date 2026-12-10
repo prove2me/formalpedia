@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_38.Thm_GlobalTheory_T_powerSeriesDeformation_of_boundedLatticeSeries
 -- name    : GlobalTheory.T.powerSeriesDeformation_of_boundedLatticeSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:07:51.454185+00:00
 -- url     : https://prove2.me/theorems/d538fc69-3490-59e3-a443-37ab51b71958

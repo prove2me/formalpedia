@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f4.Thm_P2M_Formalism_L2_Ker_TE_map_jetMap__4f1182674ee7
 -- name    : P2M_Formalism_L2_Ker_TE_map_jetMap__4f1182674ee7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:35:04.669219+00:00
 -- url     : https://prove2.me/theorems/a6f441ca-8db2-53ad-9917-c85f3c503323

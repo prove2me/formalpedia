@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_7c.Thm_Formalism_MainNotions_PairMembershipBlocks_thLe_weak
 -- name    : Formalism.MainNotions.PairMembershipBlocks.thLe_weak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:09:42.986495+00:00
 -- url     : https://prove2.me/theorems/057cdeac-14a5-5391-809b-f2c310a6323d

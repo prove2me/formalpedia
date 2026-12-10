@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_38.Thm_PositivityTheory_Rg_BcB_E2_ker_approx
 -- name    : PositivityTheory.Rg.BcB.E2.ker_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:36:57.26891+00:00
 -- url     : https://prove2.me/theorems/0538248d-c8ae-571f-b105-124c506b31ed

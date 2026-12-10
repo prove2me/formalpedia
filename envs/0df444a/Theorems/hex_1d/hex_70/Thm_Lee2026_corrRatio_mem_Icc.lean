@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_70.Thm_Lee2026_corrRatio_mem_Icc
 -- name    : Lee2026.corrRatio_mem_Icc
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:34:29.030493+00:00
 -- url     : https://prove2.me/theorems/1d705a84-8a2b-550d-95bd-bba4fe1cd968

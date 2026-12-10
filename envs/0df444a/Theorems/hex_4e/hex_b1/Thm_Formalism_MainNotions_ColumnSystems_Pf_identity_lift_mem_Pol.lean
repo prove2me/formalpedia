@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b1.Thm_Formalism_MainNotions_ColumnSystems_Pf_identity_lift_mem_Pol
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.identity_lift_mem_Pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:42:21.988929+00:00
 -- url     : https://prove2.me/theorems/4eb15c70-71ba-50b0-9d70-c7c13ce3ef8f

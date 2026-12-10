@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_cc.Thm_GlobalTheory_DiagThetaRule_siegel_conj
 -- name    : GlobalTheory.DiagThetaRule.siegel_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:41:05.920266+00:00
 -- url     : https://prove2.me/theorems/59cce6f7-1253-5ffc-b17d-06f579a90d03

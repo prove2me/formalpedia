@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_5f.Thm_GlobalTheory_SplitLin_DblSiegelScal_psi_symp
 -- name    : GlobalTheory.SplitLin.DblSiegelScal.psi_symp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:17:39.099982+00:00
 -- url     : https://prove2.me/theorems/325ff004-82b7-5144-b539-a9d1e7e8225c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fc.Thm_GlobalTheory_CompanionTheory_HodgeAssembly_clForm_injective
 -- name    : GlobalTheory.CompanionTheory.HodgeAssembly.clForm_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:43:31.626486+00:00
 -- url     : https://prove2.me/theorems/e6fcf0b6-f96e-5a84-bf96-b16c938669d6

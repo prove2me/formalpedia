@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_83.Thm_GlobalTheory_BigOn_conjugateReadingsVanishing_splitPart
 -- name    : GlobalTheory.BigOn.conjugateReadingsVanishing_splitPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:14:59.416176+00:00
 -- url     : https://prove2.me/theorems/9283b633-11d5-5837-a3d6-384302735744

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ee.Thm_GlobalTheory_DiagThetaRule_rat_act
 -- name    : GlobalTheory.DiagThetaRule.rat_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:40:17.334936+00:00
 -- url     : https://prove2.me/theorems/eaeeb641-25bd-5907-a93f-1d08795bd6c9

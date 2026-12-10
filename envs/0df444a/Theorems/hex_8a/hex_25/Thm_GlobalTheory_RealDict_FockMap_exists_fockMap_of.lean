@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_25.Thm_GlobalTheory_RealDict_FockMap_exists_fockMap_of
 -- name    : GlobalTheory.RealDict.FockMap.exists_fockMap_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:47:19.302651+00:00
 -- url     : https://prove2.me/theorems/8a25f01b-19a3-58a3-aa8c-d633e8d3fe3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_d8.Thm_GlobalTheory_CompanionTheory_SigL_measurableSet_box
 -- name    : GlobalTheory.CompanionTheory.SigL.measurableSet_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:46:45.325049+00:00
 -- url     : https://prove2.me/theorems/f8d85021-bf9b-5205-906b-70ead1ababa3

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.cor_7_1_3_q_one_book
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-09T07:52:01.723548+00:00
 -- url     : https://prove2.me/submissions/de3e5936-32a5-4980-a32d-1f6c1d97c3ab
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt

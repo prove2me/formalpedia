@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_02.Thm_GlobalTheory_ShFam_flagex_lifts
 -- name    : GlobalTheory.ShFam.flagex_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:33:28.871626+00:00
 -- url     : https://prove2.me/theorems/e702fb3c-2ec1-5866-bf8a-d925d353c718

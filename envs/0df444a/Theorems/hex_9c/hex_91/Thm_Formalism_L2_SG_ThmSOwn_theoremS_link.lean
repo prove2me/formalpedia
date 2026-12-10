@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_91.Thm_Formalism_L2_SG_ThmSOwn_theoremS_link
 -- name    : Formalism.L2.SG.ThmSOwn.theoremS_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:26:59.244193+00:00
 -- url     : https://prove2.me/theorems/9c916187-ab70-5f99-b0c0-d1f097228285

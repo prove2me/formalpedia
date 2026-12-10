@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_32.Thm_Formalism_MainNotions_PairMembershipBlocks_XXg_smul
 -- name    : Formalism.MainNotions.PairMembershipBlocks.XXg_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:13:50.112696+00:00
 -- url     : https://prove2.me/theorems/fa325dd6-7cf0-5805-8955-082d7c34105a

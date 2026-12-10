@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_99.Thm_Romaniv2026ClearRings_isClear_iff_isRightUnitClean
 -- name    : Romaniv2026ClearRings.isClear_iff_isRightUnitClean
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:35:11.819048+00:00
 -- url     : https://prove2.me/theorems/f399df8a-7e9c-5556-b131-f30fc72f6cf9

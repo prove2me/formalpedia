@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e4.Thm_GlobalTheory_T_transitionUnitPowValueAtPoint_cocycle
 -- name    : GlobalTheory.T.transitionUnitPowValueAtPoint_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:19:16.54799+00:00
 -- url     : https://prove2.me/theorems/c1e418a0-ad1b-54a8-9d2b-cb030e83e421

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b5.Thm_Formalism_L2_Ker_Cd_opU_tensPow
 -- name    : Formalism.L2.Ker.Cd.opU_tensPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:51:17.312574+00:00
 -- url     : https://prove2.me/theorems/2fb55176-acb7-52a0-b819-0a7760915def

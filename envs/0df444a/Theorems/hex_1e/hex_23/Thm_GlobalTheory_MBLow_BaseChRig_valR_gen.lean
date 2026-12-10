@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_23.Thm_GlobalTheory_MBLow_BaseChRig_valR_gen
 -- name    : GlobalTheory.MBLow.BaseChRig.valR_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:05:35.392694+00:00
 -- url     : https://prove2.me/theorems/1e233781-3e87-50df-b0be-97aa956199b6

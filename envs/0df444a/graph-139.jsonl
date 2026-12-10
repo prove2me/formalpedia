@@ -21325,15 +21325,15 @@
 {"parent": "GlobalTheory.SeeConjGroup.CoefRead.second", "child": "Formalism_LocalToGlobal_IndefiniteReal_EvalTieTOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeConjGroup.CoefRead.second", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DiagGLConjApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeConjGroup.CoefRead.second", "child": "Formalism_LocalToGlobal_IndefiniteReal_ZeroPartEigenvalueConvention", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FullExists", "via": ["statement"]}
-{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_ThetaLeMsupOfSetC", "via": ["statement"]}
-{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_WeightedPrimeSumBound", "via": ["statement"]}
-{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelActionShortThetaSeriesRootOfUnityMul", "via": ["statement"]}
-{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "Development_AbelianVarietyTheory_Definitions_Jets_EmbShortThLeThetaPlain", "via": ["statement"]}
-{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelActionShortThetaSeriesRootOfUnityMulStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_LatOfLamSt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
+{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FullExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_ThetaLeMsupOfSetC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_WeightedPrimeSumBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelActionShortThetaSeriesRootOfUnityMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "Development_AbelianVarietyTheory_Definitions_Jets_EmbShortThLeThetaPlain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelActionShortThetaSeriesRootOfUnityMulStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_LatOfLamSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.levelAction_shortThetaSeries_rootOfUnity_mul", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.blockFieldPairProjections.pair_div", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ThetaMod", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.blockFieldPairProjections.pair_div", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsLocalComponent", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Reformulated.B.SingleLocalAdele.exists_linW", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_FourierTransformBijective", "via": ["solution", "statement"]}
@@ -62928,12 +62928,12 @@
 {"parent": "P2M_Formalism_L2_SG_Pf_KppFrameW_natSmul_Lq__86dd479b2454", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_KppFrameW", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_of_discreteSeries", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_AdelLeftInvAndContinuous", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_of_discreteSeries", "child": "Formalism_LocalToGlobal_LatticeGeometry_CmTypeMeetsConjugatePair", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HolDictModel.exists_goodDict_of_discreteSeries", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
+{"parent": "GlobalTheory.HolDictModel.exists_goodDict_of_discreteSeries", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_of_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_VolPairExAndFinVol", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_of_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdelicUnitaryTopology", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_of_discreteSeries", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HolomorphicSectionSignatureOneOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_of_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsMulRightInvariantHaarAdelicUnitaryGroupHermiti", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HolDictModel.exists_goodDict_of_discreteSeries", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
+{"parent": "GlobalTheory.HolDictModel.exists_goodDict_of_discreteSeries", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_of_discreteSeries", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDefinite_9b8e3915dac6f7ef", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_of_discreteSeries", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_AestronglyMeasurableQuotMeasureIffLift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_of_discreteSeries", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsSmoothVector", "via": ["solution", "statement"]}

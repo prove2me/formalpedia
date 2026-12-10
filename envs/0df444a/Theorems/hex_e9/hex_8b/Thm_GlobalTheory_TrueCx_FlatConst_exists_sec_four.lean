@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_8b.Thm_GlobalTheory_TrueCx_FlatConst_exists_sec_four
 -- name    : GlobalTheory.TrueCx.FlatConst.exists_sec_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:09:22.976764+00:00
 -- url     : https://prove2.me/theorems/e98ba025-a9cf-59c2-bcef-4e1d7f84185e

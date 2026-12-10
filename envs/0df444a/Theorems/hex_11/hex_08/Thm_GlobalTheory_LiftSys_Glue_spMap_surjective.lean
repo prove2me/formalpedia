@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_08.Thm_GlobalTheory_LiftSys_Glue_spMap_surjective
 -- name    : GlobalTheory.LiftSys.Glue.spMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:14:15.862726+00:00
 -- url     : https://prove2.me/theorems/11080e4c-62a5-54dd-8976-7ffdd6d8f3fb

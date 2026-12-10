@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_07.Thm_GlobalTheory_T_normalizedVector_translates_prime_order_integral
 -- name    : GlobalTheory.T.normalizedVector_translates_prime_order_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:20:07.076657+00:00
 -- url     : https://prove2.me/theorems/bc078edc-d72a-53e1-854a-4cf15ec5c440

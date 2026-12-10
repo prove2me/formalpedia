@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e6.Thm_GlobalTheory_MBLow_exists_family_of_two_fibres
 -- name    : GlobalTheory.MBLow.exists_family_of_two_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:15:39.254366+00:00
 -- url     : https://prove2.me/theorems/14e685b8-4dea-5b30-b0a2-5d2cb624ee36

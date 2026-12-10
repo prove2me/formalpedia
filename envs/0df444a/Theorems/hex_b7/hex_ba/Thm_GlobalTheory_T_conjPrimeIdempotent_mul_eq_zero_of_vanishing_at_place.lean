@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ba.Thm_GlobalTheory_T_conjPrimeIdempotent_mul_eq_zero_of_vanishing_at_place
 -- name    : GlobalTheory.T.conjPrimeIdempotent_mul_eq_zero_of_vanishing_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:41:18.143482+00:00
 -- url     : https://prove2.me/theorems/b7ba75cf-d358-5d06-9d89-3610198d137c

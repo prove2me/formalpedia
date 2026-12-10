@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c9.Thm_GlobalTheory_SphEis_SphericalEisensteinCover_rel_half
 -- name    : GlobalTheory.SphEis.SphericalEisensteinCover.rel_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:13:33.918359+00:00
 -- url     : https://prove2.me/theorems/61c9c204-4e2c-516b-97d5-5d073f786524

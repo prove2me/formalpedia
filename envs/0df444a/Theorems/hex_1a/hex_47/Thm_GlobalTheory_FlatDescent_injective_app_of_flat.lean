@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_47.Thm_GlobalTheory_FlatDescent_injective_app_of_flat
 -- name    : GlobalTheory.FlatDescent.injective_app_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:40:55.277741+00:00
 -- url     : https://prove2.me/theorems/1a47b679-b844-571d-90db-ca09e3ccbde5

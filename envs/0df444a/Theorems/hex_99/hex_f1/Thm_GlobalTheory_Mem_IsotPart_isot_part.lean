@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f1.Thm_GlobalTheory_Mem_IsotPart_isot_part
 -- name    : GlobalTheory.Mem.IsotPart.isot_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:22:16.878487+00:00
 -- url     : https://prove2.me/theorems/99f1e844-d356-5628-8e9e-1784a611011d

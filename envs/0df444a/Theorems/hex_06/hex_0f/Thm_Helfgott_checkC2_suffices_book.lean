@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_0f.Thm_Helfgott_checkC2_suffices_book
 -- name    : Helfgott.checkC2_suffices_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T11:11:03.732594+00:00
 -- url     : https://prove2.me/theorems/060f28b2-c402-570f-a1f4-6830080d875f

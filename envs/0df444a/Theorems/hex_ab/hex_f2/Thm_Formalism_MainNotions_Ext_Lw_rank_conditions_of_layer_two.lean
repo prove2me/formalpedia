@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f2.Thm_Formalism_MainNotions_Ext_Lw_rank_conditions_of_layer_two
 -- name    : Formalism.MainNotions.Ext.Lw.rank_conditions_of_layer_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:36:17.120615+00:00
 -- url     : https://prove2.me/theorems/abf2099e-7d72-568d-b45f-1f114b53a821

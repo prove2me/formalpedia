@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_78.Thm_GlobalTheory_CechDR_bijective_liftSemi_secPull
 -- name    : GlobalTheory.CechDR.bijective_liftSemi_secPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:17:32.420471+00:00
 -- url     : https://prove2.me/theorems/39789f95-805d-5ee0-a560-7eb3544049fd

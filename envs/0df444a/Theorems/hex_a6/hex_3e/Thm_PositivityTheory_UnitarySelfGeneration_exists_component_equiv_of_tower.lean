@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_3e.Thm_PositivityTheory_UnitarySelfGeneration_exists_component_equiv_of_tower
 -- name    : PositivityTheory.UnitarySelfGeneration.exists_component_equiv_of_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:44:44.08479+00:00
 -- url     : https://prove2.me/theorems/a63e3def-b4d4-5319-bec2-bf3e890642a6

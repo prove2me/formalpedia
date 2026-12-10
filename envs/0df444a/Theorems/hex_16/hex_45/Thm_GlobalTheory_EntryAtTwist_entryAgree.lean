@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_45.Thm_GlobalTheory_EntryAtTwist_entryAgree
 -- name    : GlobalTheory.EntryAtTwist.entryAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:11:39.635267+00:00
 -- url     : https://prove2.me/theorems/164536a7-cba7-51e9-9f48-2bf2311d3952

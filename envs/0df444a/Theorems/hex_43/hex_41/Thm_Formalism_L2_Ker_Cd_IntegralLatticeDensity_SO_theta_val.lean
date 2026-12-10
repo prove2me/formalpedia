@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_41.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_theta_val
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.theta_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:13:03.388395+00:00
 -- url     : https://prove2.me/theorems/434196cb-b000-5fd2-8141-dbd5d95e6502

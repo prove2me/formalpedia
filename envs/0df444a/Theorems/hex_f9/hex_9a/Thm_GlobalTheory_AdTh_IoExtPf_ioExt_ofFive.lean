@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_9a.Thm_GlobalTheory_AdTh_IoExtPf_ioExt_ofFive
 -- name    : GlobalTheory.AdTh.IoExtPf.ioExt_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:55:57.062782+00:00
 -- url     : https://prove2.me/theorems/f99a90f5-de25-5fde-a6b2-f1c7e1a4809f

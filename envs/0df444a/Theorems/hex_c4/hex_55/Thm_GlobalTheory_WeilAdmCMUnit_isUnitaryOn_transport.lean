@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_55.Thm_GlobalTheory_WeilAdmCMUnit_isUnitaryOn_transport
 -- name    : GlobalTheory.WeilAdmCMUnit.isUnitaryOn_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:40:26.736024+00:00
 -- url     : https://prove2.me/theorems/c455091a-f8c2-58c3-b38c-cb3be92ce50f

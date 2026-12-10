@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e2.Thm_GlobalTheory_JetsOne_one_term
 -- name    : GlobalTheory.JetsOne.one_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:12:48.466123+00:00
 -- url     : https://prove2.me/theorems/97e2aaaf-272a-5857-b8b5-a6e68ab8576a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_8d.Thm_GlobalTheory_MBLow_Cl_SymLiftCl_exAt_neg
 -- name    : GlobalTheory.MBLow.Cl.SymLiftCl.exAt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:15:39.906595+00:00
 -- url     : https://prove2.me/theorems/de8d5c6d-6ca8-58d8-884a-26dba95ecb9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_89.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Link_exists_additive_sections
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Link.exists_additive_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:05:35.108164+00:00
 -- url     : https://prove2.me/theorems/e289a23e-e22d-5300-ae18-daf0894d4e73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ae.Thm_GlobalTheory_T_tangent_group_pullback_epsilon_lift
 -- name    : GlobalTheory.T.tangent_group_pullback_epsilon_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:14:22.17361+00:00
 -- url     : https://prove2.me/theorems/daaed1c6-2e3c-5018-8ab9-a54678349827

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b5.Thm_GlobalTheory_SerAll_ser_of_exact
 -- name    : GlobalTheory.SerAll.ser_of_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:26:42.760248+00:00
 -- url     : https://prove2.me/theorems/deb57aa2-67b5-59fe-97a3-a21720d28b47

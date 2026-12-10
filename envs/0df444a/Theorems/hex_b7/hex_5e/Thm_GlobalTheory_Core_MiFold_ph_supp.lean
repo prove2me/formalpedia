@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_5e.Thm_GlobalTheory_Core_MiFold_ph_supp
 -- name    : GlobalTheory.Core.MiFold.ph_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:11:19.224589+00:00
 -- url     : https://prove2.me/theorems/b75e4f3b-0ee5-5194-b920-c775e95b7721

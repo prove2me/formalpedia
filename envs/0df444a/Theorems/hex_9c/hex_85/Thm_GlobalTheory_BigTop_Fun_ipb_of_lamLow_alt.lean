@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_85.Thm_GlobalTheory_BigTop_Fun_ipb_of_lamLow_alt
 -- name    : GlobalTheory.BigTop.Fun.ipb_of_lamLow_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:54:28.134743+00:00
 -- url     : https://prove2.me/theorems/9c85da84-8137-5b75-9e2c-a989bf937d1b

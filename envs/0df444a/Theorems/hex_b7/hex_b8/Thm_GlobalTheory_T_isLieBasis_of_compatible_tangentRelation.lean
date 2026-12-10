@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_b8.Thm_GlobalTheory_T_isLieBasis_of_compatible_tangentRelation
 -- name    : GlobalTheory.T.isLieBasis_of_compatible_tangentRelation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:20:15.200286+00:00
 -- url     : https://prove2.me/theorems/b7b86fd9-4a8e-5f20-b908-fd2124132eda

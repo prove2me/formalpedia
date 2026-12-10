@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4d.Thm_GlobalTheory_CompanionTheory_ThTot_OneRow_gram_at_place_rank_one
 -- name    : GlobalTheory.CompanionTheory.ThTot.OneRow.gram_at_place_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:15:58.833293+00:00
 -- url     : https://prove2.me/theorems/804d827d-e786-566b-b0a8-f5d42dca3026

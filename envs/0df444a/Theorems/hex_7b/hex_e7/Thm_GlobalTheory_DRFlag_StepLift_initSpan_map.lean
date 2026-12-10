@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e7.Thm_GlobalTheory_DRFlag_StepLift_initSpan_map
 -- name    : GlobalTheory.DRFlag.StepLift.initSpan_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:35:42.314252+00:00
 -- url     : https://prove2.me/theorems/7be77b4d-6639-5fa0-b52f-12d84631578a

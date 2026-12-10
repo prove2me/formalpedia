@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_bb.Thm_GlobalTheory_LiftSys_Sys_Presents_apply_red
 -- name    : GlobalTheory.LiftSys.Sys.Presents.apply_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:16:05.400541+00:00
 -- url     : https://prove2.me/theorems/4dbbdaf0-05b4-50b3-8e27-0186c96d584c

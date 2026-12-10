@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_28.Thm_Formalism_MainNotions_Wire_log_X_lower_family_of_theorems
 -- name    : Formalism.MainNotions.Wire.log_X_lower_family_of_theorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:39:58.870398+00:00
 -- url     : https://prove2.me/theorems/d428e94f-ac2e-5f7a-aaff-9e7074a4ff48

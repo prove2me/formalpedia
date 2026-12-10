@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_bc.Thm_GlobalTheory_PDForm_lie_apply
 -- name    : GlobalTheory.PDForm.lie_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:12:45.562046+00:00
 -- url     : https://prove2.me/theorems/ecbc0dbf-8fb8-5939-aefc-d2d0007dba3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d7.Thm_GlobalTheory_T_exists_unitary_carry_hyperbolicFamily_wittFrame
 -- name    : GlobalTheory.T.exists_unitary_carry_hyperbolicFamily_wittFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:22:59.629868+00:00
 -- url     : https://prove2.me/theorems/ecd706f0-d136-5d9d-804c-1505ae86ab22

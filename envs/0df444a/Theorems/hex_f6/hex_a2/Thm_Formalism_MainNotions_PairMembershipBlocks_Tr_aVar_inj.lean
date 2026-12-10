@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a2.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_aVar_inj
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.aVar_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:36:03.890515+00:00
 -- url     : https://prove2.me/theorems/f6a23ca5-86e5-5e44-9d2f-70ab8c8d803d

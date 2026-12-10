@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_58.Thm_GlobalTheory_BiActCont_four_eq
 -- name    : GlobalTheory.BiActCont.four_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:35:15.119457+00:00
 -- url     : https://prove2.me/theorems/ce58f09d-6081-53e2-b640-6ee44a704f6c

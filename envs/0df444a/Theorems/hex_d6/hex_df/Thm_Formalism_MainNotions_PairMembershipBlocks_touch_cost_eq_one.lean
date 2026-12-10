@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_df.Thm_Formalism_MainNotions_PairMembershipBlocks_touch_cost_eq_one
 -- name    : Formalism.MainNotions.PairMembershipBlocks.touch_cost_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:10:12.729629+00:00
 -- url     : https://prove2.me/theorems/d6df0d18-0329-51bd-869d-7bc3e8d93e1a

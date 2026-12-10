@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8c.Thm_GlobalTheory_TanFibre_exists_form_eq
 -- name    : GlobalTheory.TanFibre.exists_form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:52:46.758068+00:00
 -- url     : https://prove2.me/theorems/cd8ce071-e0b1-513f-8731-91c7640aa20a

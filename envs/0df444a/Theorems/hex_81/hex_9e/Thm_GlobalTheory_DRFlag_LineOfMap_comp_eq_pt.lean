@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_9e.Thm_GlobalTheory_DRFlag_LineOfMap_comp_eq_pt
 -- name    : GlobalTheory.DRFlag.LineOfMap.comp_eq_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:53:00.244191+00:00
 -- url     : https://prove2.me/theorems/819e919f-99cb-506a-8579-5879eaece230

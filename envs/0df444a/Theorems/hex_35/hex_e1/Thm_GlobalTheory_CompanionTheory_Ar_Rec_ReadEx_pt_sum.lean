@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e1.Thm_GlobalTheory_CompanionTheory_Ar_Rec_ReadEx_pt_sum
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.ReadEx.pt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:40:18.782075+00:00
 -- url     : https://prove2.me/theorems/35e196ab-cefc-54a7-95e1-42eaa752a4b4

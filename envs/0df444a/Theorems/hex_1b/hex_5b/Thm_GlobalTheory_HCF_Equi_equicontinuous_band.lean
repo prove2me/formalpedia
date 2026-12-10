@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5b.Thm_GlobalTheory_HCF_Equi_equicontinuous_band
 -- name    : GlobalTheory.HCF.Equi.equicontinuous_band
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:13:43.378223+00:00
 -- url     : https://prove2.me/theorems/1b5b9bbe-92a8-5e36-9ae6-9738893cc55a

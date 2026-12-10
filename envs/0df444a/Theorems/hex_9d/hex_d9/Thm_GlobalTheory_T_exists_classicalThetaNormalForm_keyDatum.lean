@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d9.Thm_GlobalTheory_T_exists_classicalThetaNormalForm_keyDatum
 -- name    : GlobalTheory.T.exists_classicalThetaNormalForm_keyDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:08:12.630379+00:00
 -- url     : https://prove2.me/theorems/9dd9e807-b94c-5477-9aa8-1319366a88d1

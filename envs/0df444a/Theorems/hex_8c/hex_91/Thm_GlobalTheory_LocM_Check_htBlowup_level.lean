@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_91.Thm_GlobalTheory_LocM_Check_htBlowup_level
 -- name    : GlobalTheory.LocM.Check.htBlowup_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:45:15.133427+00:00
 -- url     : https://prove2.me/theorems/8c918d6c-79ce-5a5b-b03a-4debf245ae58

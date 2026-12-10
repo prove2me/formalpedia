@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c8.Thm_Cycbp_step_extensive
 -- name    : Cycbp.step_extensive
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-10T07:29:34.649475+00:00
 -- url     : https://prove2.me/theorems/bdc8c8fe-1554-5fea-9348-06533a0a729d

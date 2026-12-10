@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_73.Thm_GlobalTheory_FinPl_DatumBack_exists_back
 -- name    : GlobalTheory.FinPl.DatumBack.exists_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:49:17.334488+00:00
 -- url     : https://prove2.me/theorems/e273b529-472e-5545-be0c-2d045742506d

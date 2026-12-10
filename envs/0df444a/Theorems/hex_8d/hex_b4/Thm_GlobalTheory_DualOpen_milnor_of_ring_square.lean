@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b4.Thm_GlobalTheory_DualOpen_milnor_of_ring_square
 -- name    : GlobalTheory.DualOpen.milnor_of_ring_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:38:23.350078+00:00
 -- url     : https://prove2.me/theorems/8db45c69-db88-5b9f-877e-04925a0b5664

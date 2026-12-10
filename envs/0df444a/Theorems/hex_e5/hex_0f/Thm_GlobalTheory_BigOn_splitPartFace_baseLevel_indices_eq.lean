@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0f.Thm_GlobalTheory_BigOn_splitPartFace_baseLevel_indices_eq
 -- name    : GlobalTheory.BigOn.splitPartFace_baseLevel_indices_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:49:09.458647+00:00
 -- url     : https://prove2.me/theorems/e50f1f2f-cea4-5302-911c-32f9d59cedcb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_19.Thm_GlobalTheory_LevPullNorm_goodEmb_comp_eF
 -- name    : GlobalTheory.LevPullNorm.goodEmb_comp_eF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:16:12.410229+00:00
 -- url     : https://prove2.me/theorems/42196242-0174-527d-95ea-0d0a99676cea

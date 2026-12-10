@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_48.Thm_GlobalTheory_IoConj_rhoM_map
 -- name    : GlobalTheory.IoConj.rhoM_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:43:20.653232+00:00
 -- url     : https://prove2.me/theorems/8c48d141-136f-5d6e-acd1-9670656ea2a2

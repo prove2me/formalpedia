@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e3.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_Psi_eq_prod
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.Psi_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:52:10.040375+00:00
 -- url     : https://prove2.me/theorems/0fe3bd95-db4a-5ca8-a9e2-9ef265ca9c4c

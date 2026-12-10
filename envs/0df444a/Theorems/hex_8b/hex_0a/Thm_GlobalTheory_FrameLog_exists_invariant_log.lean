@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_0a.Thm_GlobalTheory_FrameLog_exists_invariant_log
 -- name    : GlobalTheory.FrameLog.exists_invariant_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:38:46.496371+00:00
 -- url     : https://prove2.me/theorems/8b0abbbb-deee-5208-94fc-9f84a81a6e0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e5.Thm_P2M_MainStatements_Hodge_Sh_isAbelianScheme_tensor__0a613930ffb1
 -- name    : P2M_MainStatements_Hodge_Sh_isAbelianScheme_tensor__0a613930ffb1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:42:35.377038+00:00
 -- url     : https://prove2.me/theorems/07e5c9f8-3d6d-5027-803b-d64c247474df

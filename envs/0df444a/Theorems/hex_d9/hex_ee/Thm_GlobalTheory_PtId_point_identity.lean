@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ee.Thm_GlobalTheory_PtId_point_identity
 -- name    : GlobalTheory.PtId.point_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:23:03.991484+00:00
 -- url     : https://prove2.me/theorems/d9eeb81f-4734-5971-8f83-bd173efa979c

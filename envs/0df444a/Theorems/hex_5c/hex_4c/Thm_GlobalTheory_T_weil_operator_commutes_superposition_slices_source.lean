@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_4c.Thm_GlobalTheory_T_weil_operator_commutes_superposition_slices_source
 -- name    : GlobalTheory.T.weil_operator_commutes_superposition_slices_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:47:26.909406+00:00
 -- url     : https://prove2.me/theorems/5c4ce50f-8077-5b02-8998-813f7fe66c83

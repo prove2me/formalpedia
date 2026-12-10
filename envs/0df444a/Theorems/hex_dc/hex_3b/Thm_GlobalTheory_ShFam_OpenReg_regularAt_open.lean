@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_3b.Thm_GlobalTheory_ShFam_OpenReg_regularAt_open
 -- name    : GlobalTheory.ShFam.OpenReg.regularAt_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T06:50:26.872635+00:00
 -- url     : https://prove2.me/theorems/dc3be02e-dcb3-54f1-910d-e72809868f1d

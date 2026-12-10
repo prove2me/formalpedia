@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e4.Thm_GlobalTheory_CompanionTheory_Ar_Rec_ReadEx_spc
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.ReadEx.spc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:13:08.386182+00:00
 -- url     : https://prove2.me/theorems/24e480ae-dbdb-5809-8b0a-570021f29e59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0b.Thm_Formalism_L2_KerInert_factsB_of
 -- name    : Formalism.L2.KerInert.factsB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:43:21.424124+00:00
 -- url     : https://prove2.me/theorems/e40bd74b-a568-56f3-9da8-20d798ad940a

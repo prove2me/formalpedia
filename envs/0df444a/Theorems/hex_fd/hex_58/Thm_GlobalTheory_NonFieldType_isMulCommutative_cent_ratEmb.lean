@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_58.Thm_GlobalTheory_NonFieldType_isMulCommutative_cent_ratEmb
 -- name    : GlobalTheory.NonFieldType.isMulCommutative_cent_ratEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:14:55.918464+00:00
 -- url     : https://prove2.me/theorems/fd584afa-ccb7-54f0-902e-d334744284db

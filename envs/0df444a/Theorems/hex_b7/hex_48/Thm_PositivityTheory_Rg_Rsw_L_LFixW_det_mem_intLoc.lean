@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_48.Thm_PositivityTheory_Rg_Rsw_L_LFixW_det_mem_intLoc
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.det_mem_intLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:46:32.161062+00:00
 -- url     : https://prove2.me/theorems/b7483ada-dc63-51a3-a080-c67f7ae916e2

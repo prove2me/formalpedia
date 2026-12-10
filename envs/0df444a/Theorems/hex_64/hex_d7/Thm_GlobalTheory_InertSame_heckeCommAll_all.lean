@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_d7.Thm_GlobalTheory_InertSame_heckeCommAll_all
 -- name    : GlobalTheory.InertSame.heckeCommAll_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:42:22.536977+00:00
 -- url     : https://prove2.me/theorems/64d7653e-8c4d-5078-8b4f-2dc69420b674

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_8e.Thm_Formalism_L2_SG_Pf_ZsVolAsm_volIdxProd_of_prodE
 -- name    : Formalism.L2.SG.Pf.ZsVolAsm.volIdxProd_of_prodE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:46:06.424678+00:00
 -- url     : https://prove2.me/theorems/8a8ef7d3-1836-5223-bc36-d9191aaecdab

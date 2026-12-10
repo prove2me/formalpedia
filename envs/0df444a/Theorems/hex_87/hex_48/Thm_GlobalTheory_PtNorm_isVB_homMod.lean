@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_48.Thm_GlobalTheory_PtNorm_isVB_homMod
 -- name    : GlobalTheory.PtNorm.isVB_homMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:08:38.653691+00:00
 -- url     : https://prove2.me/theorems/87486acc-bce7-58cd-a8c7-1860d6950cce

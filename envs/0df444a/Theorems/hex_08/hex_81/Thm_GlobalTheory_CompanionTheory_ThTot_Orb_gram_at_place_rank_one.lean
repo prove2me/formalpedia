@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_81.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_gram_at_place_rank_one
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.gram_at_place_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:14:57.144089+00:00
 -- url     : https://prove2.me/theorems/08810c03-04d6-5978-99d1-adc5849e412b

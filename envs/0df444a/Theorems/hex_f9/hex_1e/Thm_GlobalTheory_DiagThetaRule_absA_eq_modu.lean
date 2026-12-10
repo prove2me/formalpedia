@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1e.Thm_GlobalTheory_DiagThetaRule_absA_eq_modu
 -- name    : GlobalTheory.DiagThetaRule.absA_eq_modu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:47:20.043878+00:00
 -- url     : https://prove2.me/theorems/f91e005b-e623-5a57-8915-a045bcb90630

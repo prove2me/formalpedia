@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_92.Thm_Formalism_L2_Ker_Cd_phi_thetaK
 -- name    : Formalism.L2.Ker.Cd.phi_thetaK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:50:12.103697+00:00
 -- url     : https://prove2.me/theorems/a8927cae-2a25-5aae-a7d5-5924621af0ed

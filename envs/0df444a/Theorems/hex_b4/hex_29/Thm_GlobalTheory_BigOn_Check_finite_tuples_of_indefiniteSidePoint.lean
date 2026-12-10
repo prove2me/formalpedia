@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_29.Thm_GlobalTheory_BigOn_Check_finite_tuples_of_indefiniteSidePoint
 -- name    : GlobalTheory.BigOn.Check.finite_tuples_of_indefiniteSidePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:12:45.885552+00:00
 -- url     : https://prove2.me/theorems/b429f09b-37f4-504f-9137-735d541c4527

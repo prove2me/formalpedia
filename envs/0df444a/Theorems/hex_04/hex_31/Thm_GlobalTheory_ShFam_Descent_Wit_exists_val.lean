@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_31.Thm_GlobalTheory_ShFam_Descent_Wit_exists_val
 -- name    : GlobalTheory.ShFam.Descent.Wit.exists_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:52:06.048767+00:00
 -- url     : https://prove2.me/theorems/0431c2e9-5ddb-5765-95c5-ceb53f1f54f5

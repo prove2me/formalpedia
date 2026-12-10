@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_2e.Thm_GlobalTheory_BigOn_Check_err_nonneg
 -- name    : GlobalTheory.BigOn.Check.err_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:45:59.386661+00:00
 -- url     : https://prove2.me/theorems/a52e804c-a18f-52e6-992e-c1d886b0d97f

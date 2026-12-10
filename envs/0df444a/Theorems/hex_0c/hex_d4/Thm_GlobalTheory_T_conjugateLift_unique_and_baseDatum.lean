@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d4.Thm_GlobalTheory_T_conjugateLift_unique_and_baseDatum
 -- name    : GlobalTheory.T.conjugateLift_unique_and_baseDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:52:04.287645+00:00
 -- url     : https://prove2.me/theorems/0cd44338-f364-5367-8063-e00b2a53abe0

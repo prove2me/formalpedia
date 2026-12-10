@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_5f.Thm_GlobalTheory_EisCT_constTerm
 -- name    : GlobalTheory.EisCT.constTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:09:07.923492+00:00
 -- url     : https://prove2.me/theorems/595ffa9c-4ea1-59e8-8ce8-3543dc2f4b04

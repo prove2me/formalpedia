@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_82.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_gAway_of
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.gAway_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:17:22.335766+00:00
 -- url     : https://prove2.me/theorems/05822a8f-a558-5534-865e-edbd3543f698

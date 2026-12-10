@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_67.Thm_GlobalTheory_TwistField_coverField_of_containsRayField
 -- name    : GlobalTheory.TwistField.coverField_of_containsRayField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:04:43.666697+00:00
 -- url     : https://prove2.me/theorems/e067ec13-072f-59cb-9242-cec5f4e6dea1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f2.Thm_GlobalTheory_CompanionTheory_Ar_Flat_one_le_logSize_lb
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.one_le_logSize_lb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:40:56.5472+00:00
 -- url     : https://prove2.me/theorems/48f210be-b28d-584a-96c8-05b4e90dfe8f

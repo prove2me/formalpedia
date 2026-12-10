@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_47.Thm_GlobalTheory_BiActRight_isBiTheta_act_right
 -- name    : GlobalTheory.BiActRight.isBiTheta_act_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:01:23.504643+00:00
 -- url     : https://prove2.me/theorems/c4477ea3-03db-5bb3-bac5-7ccc691d071d

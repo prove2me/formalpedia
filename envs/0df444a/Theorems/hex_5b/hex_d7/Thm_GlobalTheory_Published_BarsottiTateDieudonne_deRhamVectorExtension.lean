@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d7.Thm_GlobalTheory_Published_BarsottiTateDieudonne_deRhamVectorExtension
 -- name    : GlobalTheory.Published.BarsottiTateDieudonne.deRhamVectorExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:53:39.346728+00:00
 -- url     : https://prove2.me/theorems/5bd76318-9c18-517d-98b9-620a51fb537f

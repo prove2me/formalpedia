@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_62.Thm_GlobalTheory_CrysLift_diag_res_degree_one
 -- name    : GlobalTheory.CrysLift.diag_res_degree_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:43:36.115947+00:00
 -- url     : https://prove2.me/theorems/fa629c3c-dd34-5599-aa5e-6d99e6703475

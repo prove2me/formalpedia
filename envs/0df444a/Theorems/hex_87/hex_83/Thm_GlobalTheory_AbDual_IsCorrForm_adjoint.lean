@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_83.Thm_GlobalTheory_AbDual_IsCorrForm_adjoint
 -- name    : GlobalTheory.AbDual.IsCorrForm.adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:46:37.342456+00:00
 -- url     : https://prove2.me/theorems/8783c4c4-6992-5c57-ba1e-8cd36fb44352

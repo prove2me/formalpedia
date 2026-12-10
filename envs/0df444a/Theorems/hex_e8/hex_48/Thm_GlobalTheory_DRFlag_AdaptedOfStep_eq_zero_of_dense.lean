@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_48.Thm_GlobalTheory_DRFlag_AdaptedOfStep_eq_zero_of_dense
 -- name    : GlobalTheory.DRFlag.AdaptedOfStep.eq_zero_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:16:17.051883+00:00
 -- url     : https://prove2.me/theorems/e8487af9-6a32-52e3-b18e-52d633637be9

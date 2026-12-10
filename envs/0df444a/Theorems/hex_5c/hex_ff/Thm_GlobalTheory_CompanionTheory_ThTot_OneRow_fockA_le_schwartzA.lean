@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ff.Thm_GlobalTheory_CompanionTheory_ThTot_OneRow_fockA_le_schwartzA
 -- name    : GlobalTheory.CompanionTheory.ThTot.OneRow.fockA_le_schwartzA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:16:05.550048+00:00
 -- url     : https://prove2.me/theorems/5cff93cf-7315-5fa2-8113-1669dbb67f73

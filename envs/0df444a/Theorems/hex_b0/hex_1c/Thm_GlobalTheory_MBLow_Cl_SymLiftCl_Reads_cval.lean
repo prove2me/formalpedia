@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_1c.Thm_GlobalTheory_MBLow_Cl_SymLiftCl_Reads_cval
 -- name    : GlobalTheory.MBLow.Cl.SymLiftCl.Reads.cval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:11:43.895523+00:00
 -- url     : https://prove2.me/theorems/b01ce4f5-e434-5bc7-b8f0-423e8bc7f007

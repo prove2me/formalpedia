@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d7.Thm_GlobalTheory_T_free_trait_holds
 -- name    : GlobalTheory.T.free_trait_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:25:03.584014+00:00
 -- url     : https://prove2.me/theorems/1ad702ba-9515-5455-88eb-bbff19f5ad53

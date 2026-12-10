@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c7.Thm_GlobalTheory_T_cubeLocalUnit_value_holomorphic_third
 -- name    : GlobalTheory.T.cubeLocalUnit_value_holomorphic_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:26:47.358402+00:00
 -- url     : https://prove2.me/theorems/c7c77560-8fd9-5e28-a342-eb9e68285c98

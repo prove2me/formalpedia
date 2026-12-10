@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_50.Thm_Formalism_MainNotions_LetterSubstitution_joint_dec
 -- name    : Formalism.MainNotions.LetterSubstitution.joint_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:50:55.090206+00:00
 -- url     : https://prove2.me/theorems/0250c978-e4ac-533a-b60c-9428dfceeec1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_dc.Thm_GlobalTheory_ThetaCuspInteg_integrableOn_thetaKO
 -- name    : GlobalTheory.ThetaCuspInteg.integrableOn_thetaKO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:38:41.278736+00:00
 -- url     : https://prove2.me/theorems/a3dc94b8-4113-5ed7-9ca6-86cd702177f2

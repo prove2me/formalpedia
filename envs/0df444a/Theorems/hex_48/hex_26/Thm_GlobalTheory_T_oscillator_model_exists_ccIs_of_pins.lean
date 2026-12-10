@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_26.Thm_GlobalTheory_T_oscillator_model_exists_ccIs_of_pins
 -- name    : GlobalTheory.T.oscillator_model_exists_ccIs_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:21:10.569516+00:00
 -- url     : https://prove2.me/theorems/48265620-172d-532f-8a1a-c8c878c4e1f3

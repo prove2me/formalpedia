@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a7.Thm_GlobalTheory_DblPolArch_hasDerivAt_e
 -- name    : GlobalTheory.DblPolArch.hasDerivAt_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:45:03.453933+00:00
 -- url     : https://prove2.me/theorems/7ca754f3-a35a-5962-8592-d066ca521ca3

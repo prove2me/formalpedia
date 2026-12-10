@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f2.Thm_UpperTheory_Lit_Rallis_ThetaAbsGrowth_actO_real
 -- name    : UpperTheory.Lit.Rallis.ThetaAbsGrowth.actO_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:39:58.096779+00:00
 -- url     : https://prove2.me/theorems/e6f2a9a3-cda6-544c-8271-7408451ee984

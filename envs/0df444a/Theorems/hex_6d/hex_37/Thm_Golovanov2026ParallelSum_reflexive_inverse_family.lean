@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_37.Thm_Golovanov2026ParallelSum_reflexive_inverse_family
 -- name    : Golovanov2026ParallelSum.reflexive_inverse_family
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:46:21.178611+00:00
 -- url     : https://prove2.me/theorems/6d37b295-5a75-5bd6-b2bf-09d4049c8f3b

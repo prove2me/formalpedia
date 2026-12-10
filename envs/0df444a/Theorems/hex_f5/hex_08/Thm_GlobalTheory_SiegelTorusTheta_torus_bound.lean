@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_08.Thm_GlobalTheory_SiegelTorusTheta_torus_bound
 -- name    : GlobalTheory.SiegelTorusTheta.torus_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:38:13.293002+00:00
 -- url     : https://prove2.me/theorems/f508fb3c-dd1f-5b3f-9f39-d548671dfc7f

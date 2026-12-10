@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_06.Thm_GlobalTheory_JetsOne_pairP_rat
 -- name    : GlobalTheory.JetsOne.pairP_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:12:47.926011+00:00
 -- url     : https://prove2.me/theorems/2b06f826-bc95-54ce-bf51-94336151bb69

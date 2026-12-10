@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a3.Thm_Formalism_L2_GlobalTheoryTheory_ConcN_linkIRR_of_tied
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcN.linkIRR_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:20:07.235687+00:00
 -- url     : https://prove2.me/theorems/30a3c822-f4bd-5e5c-aead-91c5b78256d0

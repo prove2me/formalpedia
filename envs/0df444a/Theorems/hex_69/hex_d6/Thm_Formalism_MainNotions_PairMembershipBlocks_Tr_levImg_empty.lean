@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d6.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_levImg_empty
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.levImg_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:49:31.044014+00:00
 -- url     : https://prove2.me/theorems/69d6e479-bef5-5e2a-b3bd-7e07a9f8ea94

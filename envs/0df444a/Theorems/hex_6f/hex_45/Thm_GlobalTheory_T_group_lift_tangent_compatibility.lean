@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_45.Thm_GlobalTheory_T_group_lift_tangent_compatibility
 -- name    : GlobalTheory.T.group_lift_tangent_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:38:03.126795+00:00
 -- url     : https://prove2.me/theorems/6f45d958-0f1f-5ca1-8206-1abfb3de86b9

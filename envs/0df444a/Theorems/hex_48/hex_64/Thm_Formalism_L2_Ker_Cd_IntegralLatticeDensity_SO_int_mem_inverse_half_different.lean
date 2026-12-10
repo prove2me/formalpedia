@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_64.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_int_mem_inverse_half_different
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.int_mem_inverse_half_different
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:08:55.12297+00:00
 -- url     : https://prove2.me/theorems/4864c1a4-400a-5635-8f14-4729475bac0b

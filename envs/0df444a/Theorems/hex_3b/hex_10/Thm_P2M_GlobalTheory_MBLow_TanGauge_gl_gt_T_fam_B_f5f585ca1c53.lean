@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_10.Thm_P2M_GlobalTheory_MBLow_TanGauge_gl_gt_T_fam_B_f5f585ca1c53
 -- name    : P2M_GlobalTheory_MBLow_TanGauge_gl_gt_T_fam_B_f5f585ca1c53
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:40:42.210567+00:00
 -- url     : https://prove2.me/theorems/3b107caf-dba8-5123-888d-6b50b841ae41

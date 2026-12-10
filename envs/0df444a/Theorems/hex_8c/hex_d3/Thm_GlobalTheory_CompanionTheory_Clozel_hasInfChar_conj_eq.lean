@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d3.Thm_GlobalTheory_CompanionTheory_Clozel_hasInfChar_conj_eq
 -- name    : GlobalTheory.CompanionTheory.Clozel.hasInfChar_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:41:23.486855+00:00
 -- url     : https://prove2.me/theorems/8cd39856-d18d-5120-85c5-829705db3f18

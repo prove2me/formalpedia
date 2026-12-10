@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_de.Thm_GlobalTheory_StripBorel_mem_Rgrp_of
 -- name    : GlobalTheory.StripBorel.mem_Rgrp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:08:52.478713+00:00
 -- url     : https://prove2.me/theorems/05deb018-71c5-5e83-9eba-efb826e166c4

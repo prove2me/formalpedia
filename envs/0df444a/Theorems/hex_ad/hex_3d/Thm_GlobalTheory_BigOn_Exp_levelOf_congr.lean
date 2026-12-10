@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3d.Thm_GlobalTheory_BigOn_Exp_levelOf_congr
 -- name    : GlobalTheory.BigOn.Exp.levelOf_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:42:27.257702+00:00
 -- url     : https://prove2.me/theorems/ad3dc45b-b838-5497-beb6-229e4f5ee041

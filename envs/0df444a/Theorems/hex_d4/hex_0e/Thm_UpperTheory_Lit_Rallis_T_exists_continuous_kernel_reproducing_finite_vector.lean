@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_0e.Thm_UpperTheory_Lit_Rallis_T_exists_continuous_kernel_reproducing_finite_vector
 -- name    : UpperTheory.Lit.Rallis.T.exists_continuous_kernel_reproducing_finite_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:39:35.383714+00:00
 -- url     : https://prove2.me/theorems/d40e0378-f6aa-5193-85fa-4df1427d68cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6c.Thm_GlobalTheory_LevPullNorm_pnorm_lact_transport
 -- name    : GlobalTheory.LevPullNorm.pnorm_lact_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:55:28.61859+00:00
 -- url     : https://prove2.me/theorems/8b6c564d-ddaf-5b8a-b589-4db6faec3802

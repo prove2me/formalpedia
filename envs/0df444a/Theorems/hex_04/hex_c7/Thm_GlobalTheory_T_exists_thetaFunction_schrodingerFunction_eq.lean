@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c7.Thm_GlobalTheory_T_exists_thetaFunction_schrodingerFunction_eq
 -- name    : GlobalTheory.T.exists_thetaFunction_schrodingerFunction_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:05:23.362125+00:00
 -- url     : https://prove2.me/theorems/04c7dc3a-5abe-5da7-a822-0f1a47300ea9

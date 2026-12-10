@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d8.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_SliceReg_foldr_Rder_eq_2f4babb00717
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_SliceReg_foldr_Rder_eq_2f4babb00717
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:35:46.035436+00:00
 -- url     : https://prove2.me/theorems/35d82fe4-cbf2-5a45-9ab7-5e042a9624cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_0d.Thm_GlobalTheory_LocM_Unim_sumOfNorms_std
 -- name    : GlobalTheory.LocM.Unim.sumOfNorms_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:45:47.327385+00:00
 -- url     : https://prove2.me/theorems/690dcde2-48a8-5904-b3b5-97c87f88877c

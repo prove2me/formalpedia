@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_db.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_key_monic_552309226797
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_key_monic_552309226797
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:35:36.841258+00:00
 -- url     : https://prove2.me/theorems/4cdb000c-204c-5784-b161-3088331144bf

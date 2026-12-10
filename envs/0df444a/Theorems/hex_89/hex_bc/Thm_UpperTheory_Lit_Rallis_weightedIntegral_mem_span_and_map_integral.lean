@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_bc.Thm_UpperTheory_Lit_Rallis_weightedIntegral_mem_span_and_map_integral
 -- name    : UpperTheory.Lit.Rallis.weightedIntegral_mem_span_and_map_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:35:02.326314+00:00
 -- url     : https://prove2.me/theorems/89bc4378-9232-5d75-be87-5b3c8035ed0c

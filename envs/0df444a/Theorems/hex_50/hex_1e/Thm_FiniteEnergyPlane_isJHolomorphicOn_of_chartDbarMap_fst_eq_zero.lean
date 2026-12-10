@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_1e.Thm_FiniteEnergyPlane_isJHolomorphicOn_of_chartDbarMap_fst_eq_zero
 -- name    : FiniteEnergyPlane.isJHolomorphicOn_of_chartDbarMap_fst_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-08T16:39:33.114574+00:00
 -- url     : https://prove2.me/theorems/501e3daf-a6d7-51c5-a4b8-aaa35f5e7b7f

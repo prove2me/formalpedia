@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_27.Thm_GlobalTheory_DRFlag_exists_ev_eq_pow_mul
 -- name    : GlobalTheory.DRFlag.exists_ev_eq_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:39:19.324271+00:00
 -- url     : https://prove2.me/theorems/fe27f12e-1094-5874-b956-f052780000cd

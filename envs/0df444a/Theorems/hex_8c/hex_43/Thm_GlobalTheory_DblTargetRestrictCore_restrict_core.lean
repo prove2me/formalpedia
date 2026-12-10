@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_43.Thm_GlobalTheory_DblTargetRestrictCore_restrict_core
 -- name    : GlobalTheory.DblTargetRestrictCore.restrict_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:07:48.96548+00:00
 -- url     : https://prove2.me/theorems/8c43baf9-1116-5e57-89fd-2133387fb3a3

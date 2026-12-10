@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_be.Thm_GlobalTheory_LocM_idlAlong_eq_top_of_notMem_support
 -- name    : GlobalTheory.LocM.idlAlong_eq_top_of_notMem_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:14:32.902221+00:00
 -- url     : https://prove2.me/theorems/07becb75-b5aa-50d8-9675-742e589194ac

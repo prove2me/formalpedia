@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_13.Thm_GlobalTheory_ChernReg_iteratedDeriv_comp_eq_iterate_holSpray
 -- name    : GlobalTheory.ChernReg.iteratedDeriv_comp_eq_iterate_holSpray
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:05:31.245439+00:00
 -- url     : https://prove2.me/theorems/49130d5b-5818-51a7-abf6-b5610d689011

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_2d.Thm_GlobalTheory_DualOpen_elem_of_isPullback_ring
 -- name    : GlobalTheory.DualOpen.elem_of_isPullback_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:16:20.738911+00:00
 -- url     : https://prove2.me/theorems/672d79cd-dfe5-5b5e-a824-3ce1debb994a

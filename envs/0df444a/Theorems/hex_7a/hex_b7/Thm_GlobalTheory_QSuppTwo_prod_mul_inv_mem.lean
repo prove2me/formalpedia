@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_b7.Thm_GlobalTheory_QSuppTwo_prod_mul_inv_mem
 -- name    : GlobalTheory.QSuppTwo.prod_mul_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:14:41.521366+00:00
 -- url     : https://prove2.me/theorems/7ab7069b-8d6d-5db0-998e-7d19bb91439a

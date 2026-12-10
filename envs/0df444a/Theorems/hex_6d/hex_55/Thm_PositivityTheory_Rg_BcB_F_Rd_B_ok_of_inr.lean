@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_55.Thm_PositivityTheory_Rg_BcB_F_Rd_B_ok_of_inr
 -- name    : PositivityTheory.Rg.BcB.F.Rd.B.ok_of_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:43:25.460695+00:00
 -- url     : https://prove2.me/theorems/6d5507b9-85a0-562f-b659-65afc4792ce4

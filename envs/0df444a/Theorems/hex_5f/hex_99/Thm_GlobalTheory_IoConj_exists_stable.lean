@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_99.Thm_GlobalTheory_IoConj_exists_stable
 -- name    : GlobalTheory.IoConj.exists_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:42:04.026188+00:00
 -- url     : https://prove2.me/theorems/5f998089-9f0c-5ad1-ab2b-7f8e45b82888

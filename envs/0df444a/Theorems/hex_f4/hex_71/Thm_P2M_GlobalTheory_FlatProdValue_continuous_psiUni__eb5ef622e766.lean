@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_71.Thm_P2M_GlobalTheory_FlatProdValue_continuous_psiUni__eb5ef622e766
 -- name    : P2M_GlobalTheory_FlatProdValue_continuous_psiUni__eb5ef622e766
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:38:53.619563+00:00
 -- url     : https://prove2.me/theorems/f471f583-f2e3-563b-a198-dcfd2fcc952f

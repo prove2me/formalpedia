@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_4d.Thm_GlobalTheory_BigOn_SplitRows_rat_theta_of_split_data
 -- name    : GlobalTheory.BigOn.SplitRows.rat_theta_of_split_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:40:23.674631+00:00
 -- url     : https://prove2.me/theorems/464dc98e-e0e0-5a2b-a6b3-d54711a0a990

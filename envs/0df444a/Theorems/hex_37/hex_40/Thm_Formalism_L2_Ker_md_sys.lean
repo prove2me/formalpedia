@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_40.Thm_Formalism_L2_Ker_md_sys
 -- name    : Formalism.L2.Ker.md_sys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:46:08.196189+00:00
 -- url     : https://prove2.me/theorems/37403b48-4c41-5b7c-b5f3-94000b2cd623

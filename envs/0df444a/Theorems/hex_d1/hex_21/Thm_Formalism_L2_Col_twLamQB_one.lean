@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_21.Thm_Formalism_L2_Col_twLamQB_one
 -- name    : Formalism.L2.Col.twLamQB_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:39:11.797166+00:00
 -- url     : https://prove2.me/theorems/d1218d0d-d508-58cb-9e17-f6dd6cf96ba4

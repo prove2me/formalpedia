@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_0c.Thm_GlobalTheory_MBLow_Cl_SymLiftCl_Reads_period
 -- name    : GlobalTheory.MBLow.Cl.SymLiftCl.Reads.period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:16:33.757322+00:00
 -- url     : https://prove2.me/theorems/240ca9da-96ad-5478-9585-faa31a9145bc

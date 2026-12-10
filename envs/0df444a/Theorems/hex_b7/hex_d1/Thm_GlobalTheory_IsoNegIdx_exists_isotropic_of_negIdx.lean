@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d1.Thm_GlobalTheory_IsoNegIdx_exists_isotropic_of_negIdx
 -- name    : GlobalTheory.IsoNegIdx.exists_isotropic_of_negIdx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:04:00.309383+00:00
 -- url     : https://prove2.me/theorems/b7d18235-f00d-551e-9967-bc2661a17533

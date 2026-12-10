@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_59.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_fourth_power_le_closure_embeddings
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.fourth_power_le_closure_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:29:36.869622+00:00
 -- url     : https://prove2.me/theorems/4c59a1b0-8847-5aef-84f2-97d3825e2e80

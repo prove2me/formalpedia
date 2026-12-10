@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e1.Thm_GlobalTheory_ShFam_BdArc_mem_H0_and_vanishOn_of_tendsto
 -- name    : GlobalTheory.ShFam.BdArc.mem_H0_and_vanishOn_of_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:12:50.066218+00:00
 -- url     : https://prove2.me/theorems/01e16631-ab7f-552a-b13e-36c166c53a73

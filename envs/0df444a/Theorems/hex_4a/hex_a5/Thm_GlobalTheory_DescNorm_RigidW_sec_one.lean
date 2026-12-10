@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a5.Thm_GlobalTheory_DescNorm_RigidW_sec_one
 -- name    : GlobalTheory.DescNorm.RigidW.sec_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:35:13.261466+00:00
 -- url     : https://prove2.me/theorems/4aa5c5e4-8dfd-581d-b4cf-caccad7ec0b9

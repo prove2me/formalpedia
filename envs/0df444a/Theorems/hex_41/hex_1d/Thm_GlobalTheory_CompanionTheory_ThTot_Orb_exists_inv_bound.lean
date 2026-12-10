@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_1d.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_exists_inv_bound
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.exists_inv_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:45:16.224405+00:00
 -- url     : https://prove2.me/theorems/411d8abb-25da-5c03-90c0-060bba29f458

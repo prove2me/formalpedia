@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d2.Thm_GlobalTheory_SquareAlg_eq_sum_unitMap
 -- name    : GlobalTheory.SquareAlg.eq_sum_unitMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:15:12.984508+00:00
 -- url     : https://prove2.me/theorems/ebd219c1-5125-546f-99e1-4bd4301245b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_46.Thm_GlobalTheory_T_bottom_triangle_rational_coefficients
 -- name    : GlobalTheory.T.bottom_triangle_rational_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:31:18.997792+00:00
 -- url     : https://prove2.me/theorems/5b46a153-67c8-5569-aa33-2be30746b626

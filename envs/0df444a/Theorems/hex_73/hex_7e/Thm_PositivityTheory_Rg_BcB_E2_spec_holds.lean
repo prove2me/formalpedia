@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_7e.Thm_PositivityTheory_Rg_BcB_E2_spec_holds
 -- name    : PositivityTheory.Rg.BcB.E2.spec_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:42:14.358995+00:00
 -- url     : https://prove2.me/theorems/737e8900-250c-5459-b9d3-57a1e8947bf3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6e.Thm_UpperTheory_Lit_Rallis_T_lsc_seminorm_thetaFunctionsLevel_le_sobolev
 -- name    : UpperTheory.Lit.Rallis.T.lsc_seminorm_thetaFunctionsLevel_le_sobolev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:52:31.58297+00:00
 -- url     : https://prove2.me/theorems/336ee369-966f-5227-8b56-f75789d5b08f

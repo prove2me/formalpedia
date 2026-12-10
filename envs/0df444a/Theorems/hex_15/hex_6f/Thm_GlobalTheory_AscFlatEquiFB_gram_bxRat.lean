@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6f.Thm_GlobalTheory_AscFlatEquiFB_gram_bxRat
 -- name    : GlobalTheory.AscFlatEquiFB.gram_bxRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:39:01.431274+00:00
 -- url     : https://prove2.me/theorems/156fc08b-0cfe-51f4-a5ab-2ef108173f34

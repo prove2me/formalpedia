@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_60.Thm_GlobalTheory_BigOn_SplitRows_ratTh_of_rows
 -- name    : GlobalTheory.BigOn.SplitRows.ratTh_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:47:52.915591+00:00
 -- url     : https://prove2.me/theorems/706078c7-e00c-5506-ad59-79aa744a7088

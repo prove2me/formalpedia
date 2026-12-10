@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_68.Thm_GlobalTheory_SWAbsGrowth_absE_le_heightGL
 -- name    : GlobalTheory.SWAbsGrowth.absE_le_heightGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:16:27.878482+00:00
 -- url     : https://prove2.me/theorems/f768ae00-ea0c-5058-baed-41a94dea79f4

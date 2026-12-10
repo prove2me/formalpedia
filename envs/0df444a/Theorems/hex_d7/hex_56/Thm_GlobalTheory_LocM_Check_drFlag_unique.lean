@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_56.Thm_GlobalTheory_LocM_Check_drFlag_unique
 -- name    : GlobalTheory.LocM.Check.drFlag_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:41:46.418863+00:00
 -- url     : https://prove2.me/theorems/d756a1c9-96bc-5210-9e36-c56cfd26f0f7

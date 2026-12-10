@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_44.Thm_Formalism_L2_Ker_Cd_conj_b
 -- name    : Formalism.L2.Ker.Cd.conj_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:50:09.0448+00:00
 -- url     : https://prove2.me/theorems/f9449dca-3bac-5137-9590-590eeb41c6a9

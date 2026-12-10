@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d3.Thm_GlobalTheory_T_transvectionLemma_of_wittCoreDescent
 -- name    : GlobalTheory.T.transvectionLemma_of_wittCoreDescent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:37:46.048529+00:00
 -- url     : https://prove2.me/theorems/78d30fd7-3d2b-57e1-9ae3-14ad7fe9597d

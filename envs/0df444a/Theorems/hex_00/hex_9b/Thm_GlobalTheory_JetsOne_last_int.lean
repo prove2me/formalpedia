@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_9b.Thm_GlobalTheory_JetsOne_last_int
 -- name    : GlobalTheory.JetsOne.last_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:17:57.830279+00:00
 -- url     : https://prove2.me/theorems/009bfbf0-eb65-5c8d-807d-e84a3fa0a4a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_72.Thm_Formalism_MainNotions_Proposition5Numerics_slack_bound_joint
 -- name    : Formalism.MainNotions.Proposition5Numerics.slack_bound_joint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:09:25.216398+00:00
 -- url     : https://prove2.me/theorems/507263d7-9eec-532c-b656-444e5fd663cf

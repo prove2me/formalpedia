@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c9.Thm_GlobalTheory_ContrKernel_integrable_of_cont_bdd
 -- name    : GlobalTheory.ContrKernel.integrable_of_cont_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:39:37.304309+00:00
 -- url     : https://prove2.me/theorems/47c93f05-2bf8-5f6c-aae6-6ff56e248df4

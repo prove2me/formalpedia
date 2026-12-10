@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_95.Thm_GlobalTheory_ConjTwist_Test_chi_unique
 -- name    : GlobalTheory.ConjTwist.Test.chi_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:43:59.682817+00:00
 -- url     : https://prove2.me/theorems/6c954146-fe3b-5cd7-8444-d2eb13b0b0b2

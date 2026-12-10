@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_9f.Thm_GlobalTheory_HorFrame_snd_dualMap
 -- name    : GlobalTheory.HorFrame.snd_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:40:52.769514+00:00
 -- url     : https://prove2.me/theorems/c39f8d95-722f-579d-b1f4-a73fcfc11d38

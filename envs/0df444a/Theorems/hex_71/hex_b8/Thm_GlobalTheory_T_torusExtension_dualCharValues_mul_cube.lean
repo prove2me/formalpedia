@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b8.Thm_GlobalTheory_T_torusExtension_dualCharValues_mul_cube
 -- name    : GlobalTheory.T.torusExtension_dualCharValues_mul_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:18:21.396907+00:00
 -- url     : https://prove2.me/theorems/71b80f8d-bc00-5286-93bd-b012b0f775f5

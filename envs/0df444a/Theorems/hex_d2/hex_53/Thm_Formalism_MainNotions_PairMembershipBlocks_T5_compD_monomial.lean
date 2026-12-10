@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_53.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_compD_monomial
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.compD_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:34:21.156482+00:00
 -- url     : https://prove2.me/theorems/d253c2bc-8b23-5b3e-9b45-a6bce71979e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_2e.Thm_GlobalTheory_CompanionTheory_Ar_Rec_ReadEx_generic_cast
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.ReadEx.generic_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:12:20.717479+00:00
 -- url     : https://prove2.me/theorems/ae2e378b-0dce-55e5-8197-151aaa67b932

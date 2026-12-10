@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_08.Thm_GlobalTheory_HeckeSup_comm_rho_cl
 -- name    : GlobalTheory.HeckeSup.comm_rho_cl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:50:16.524243+00:00
 -- url     : https://prove2.me/theorems/1e084216-4f85-5846-9fc8-5df6b63924b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a5.Thm_GlobalTheory_ExtendClass_exists_sigma
 -- name    : GlobalTheory.ExtendClass.exists_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:50:04.513487+00:00
 -- url     : https://prove2.me/theorems/0ca5aca5-5961-5238-8e71-a1a6d65e91f3

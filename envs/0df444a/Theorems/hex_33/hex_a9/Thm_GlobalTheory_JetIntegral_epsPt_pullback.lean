@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a9.Thm_GlobalTheory_JetIntegral_epsPt_pullback
 -- name    : GlobalTheory.JetIntegral.epsPt_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:11:46.212221+00:00
 -- url     : https://prove2.me/theorems/33a99ea8-ebd8-5156-ad87-506ff8d47898

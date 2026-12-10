@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_32.Thm_Formalism_MainNotions_ColumnSystems_Pf_sgKS_pow
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.sgKS_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:41:25.843703+00:00
 -- url     : https://prove2.me/theorems/6a32c62c-feb6-5699-a3f8-452403b8cdcd

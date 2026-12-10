@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_47.Thm_GlobalTheory_LocM_amb_w0_eq_boundaryLocalData_w0
 -- name    : GlobalTheory.LocM.amb_w0_eq_boundaryLocalData_w0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:16:25.865015+00:00
 -- url     : https://prove2.me/theorems/4b47094d-d662-5735-a26b-905c73b8d1ea

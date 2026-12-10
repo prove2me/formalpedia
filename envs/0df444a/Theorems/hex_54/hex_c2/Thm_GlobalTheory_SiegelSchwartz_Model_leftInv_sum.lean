@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c2.Thm_GlobalTheory_SiegelSchwartz_Model_leftInv_sum
 -- name    : GlobalTheory.SiegelSchwartz.Model.leftInv_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:45:59.533147+00:00
 -- url     : https://prove2.me/theorems/54c28a26-abb8-5edb-8203-29ba1378d470

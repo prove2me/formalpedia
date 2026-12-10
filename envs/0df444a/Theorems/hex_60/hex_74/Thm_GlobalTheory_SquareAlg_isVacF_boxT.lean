@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_74.Thm_GlobalTheory_SquareAlg_isVacF_boxT
 -- name    : GlobalTheory.SquareAlg.isVacF_boxT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:15:01.062238+00:00
 -- url     : https://prove2.me/theorems/6074ac76-28a2-5b7a-96d4-8e9cb6660f7b

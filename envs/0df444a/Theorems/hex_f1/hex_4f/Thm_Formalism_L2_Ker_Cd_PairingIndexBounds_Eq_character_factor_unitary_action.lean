@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_4f.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_character_factor_unitary_action
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.character_factor_unitary_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:07:47.859729+00:00
 -- url     : https://prove2.me/theorems/f14faeef-29ec-5c8d-9691-dd003fba6d44

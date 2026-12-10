@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_41.Thm_GlobalTheory_PDForm_Inhab_isFree_id
 -- name    : GlobalTheory.PDForm.Inhab.isFree_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:12:25.506433+00:00
 -- url     : https://prove2.me/theorems/3441f9eb-fa0b-53cf-b516-e4e5bc734f65

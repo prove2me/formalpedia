@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_98.Thm_GlobalTheory_T_exists_affine_equation_holomorphic_limit
 -- name    : GlobalTheory.T.exists_affine_equation_holomorphic_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:16:57.537011+00:00
 -- url     : https://prove2.me/theorems/5a986ce8-f36a-57fa-b928-e1039aa5993e

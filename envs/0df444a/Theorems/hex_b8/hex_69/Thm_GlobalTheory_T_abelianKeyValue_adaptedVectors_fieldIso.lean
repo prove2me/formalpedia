@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_69.Thm_GlobalTheory_T_abelianKeyValue_adaptedVectors_fieldIso
 -- name    : GlobalTheory.T.abelianKeyValue_adaptedVectors_fieldIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:11:45.617763+00:00
 -- url     : https://prove2.me/theorems/b8699f4d-5704-541c-ba14-9c7211d6da24

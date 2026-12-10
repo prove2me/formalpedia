@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_59.Thm_Formalism_L2_SG_Pf_CarrierXAll_carrierDataBuilt_of_towers
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.carrierDataBuilt_of_towers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:34:40.531352+00:00
 -- url     : https://prove2.me/theorems/79591fe4-f812-515e-8be8-7b7770277b04

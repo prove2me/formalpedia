@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_35.Thm_Formalism_MainNotions_TestSideWords_monomial_of_generatorProducts
 -- name    : Formalism.MainNotions.TestSideWords.monomial_of_generatorProducts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:34:16.447265+00:00
 -- url     : https://prove2.me/theorems/993591b0-0262-5b1d-8371-9d01ab8b95a7

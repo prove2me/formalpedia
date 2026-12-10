@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6b.Thm_MindUpload_TandemTotals_existsMeets_mono_total
 -- name    : MindUpload.TandemTotals.existsMeets_mono_total
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-10T07:29:33.703509+00:00
 -- url     : https://prove2.me/theorems/566b257a-2443-57a8-b016-dbff1e24ca9c

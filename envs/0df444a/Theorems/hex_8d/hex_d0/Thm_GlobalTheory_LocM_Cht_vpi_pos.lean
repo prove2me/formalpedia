@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d0.Thm_GlobalTheory_LocM_Cht_vpi_pos
 -- name    : GlobalTheory.LocM.Cht.vpi_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:17:34.648451+00:00
 -- url     : https://prove2.me/theorems/8dd03409-4a2b-5646-ab96-d1ff7c44348c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_fd.Thm_GlobalTheory_ClassRank_exists_basis_HtupW
 -- name    : GlobalTheory.ClassRank.exists_basis_HtupW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:51:29.262729+00:00
 -- url     : https://prove2.me/theorems/aefdfdeb-7464-56b0-a9ce-16d1955dce15

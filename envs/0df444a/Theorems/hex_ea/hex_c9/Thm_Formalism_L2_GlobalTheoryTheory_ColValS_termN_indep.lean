@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c9.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_termN_indep
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.termN_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:30:41.185464+00:00
 -- url     : https://prove2.me/theorems/eac96e58-1bd9-5318-9a6c-a58d5bdc6991

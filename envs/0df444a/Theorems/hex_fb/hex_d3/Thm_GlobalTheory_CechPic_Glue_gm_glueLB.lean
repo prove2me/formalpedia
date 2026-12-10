@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d3.Thm_GlobalTheory_CechPic_Glue_gm_glueLB
 -- name    : GlobalTheory.CechPic.Glue.gm_glueLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:57:00.10741+00:00
 -- url     : https://prove2.me/theorems/fbd39146-3699-5400-8bc4-2e2662c8c676

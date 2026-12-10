@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a0.Thm_GlobalTheory_LinBarExist_at_symp
 -- name    : GlobalTheory.LinBarExist.at_symp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:09:13.573254+00:00
 -- url     : https://prove2.me/theorems/9ca09dec-2dd3-5af5-b79e-755b626da3c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_0f.Thm_GlobalTheory_MBLow_Cl_SymLiftCl_const_of_periodic
 -- name    : GlobalTheory.MBLow.Cl.SymLiftCl.const_of_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:13:05.13355+00:00
 -- url     : https://prove2.me/theorems/670f05c9-9811-5d94-b666-ff53d1efe9b1

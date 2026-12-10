@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_50.Thm_GlobalTheory_QSuppTwo_mem_support_conv
 -- name    : GlobalTheory.QSuppTwo.mem_support_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:24:57.437287+00:00
 -- url     : https://prove2.me/theorems/2a50e923-4b07-5175-b8b6-40c77ba3759f

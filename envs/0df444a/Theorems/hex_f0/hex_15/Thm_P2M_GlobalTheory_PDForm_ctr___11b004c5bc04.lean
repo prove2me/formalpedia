@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_15.Thm_P2M_GlobalTheory_PDForm_ctr___11b004c5bc04
 -- name    : P2M_GlobalTheory_PDForm_ctr___11b004c5bc04
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:15:42.86943+00:00
 -- url     : https://prove2.me/theorems/f015aac6-2c67-53fe-9082-8251685c0125

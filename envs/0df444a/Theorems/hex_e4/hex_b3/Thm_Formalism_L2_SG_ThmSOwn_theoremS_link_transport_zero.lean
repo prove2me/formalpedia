@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b3.Thm_Formalism_L2_SG_ThmSOwn_theoremS_link_transport_zero
 -- name    : Formalism.L2.SG.ThmSOwn.theoremS_link_transport_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:34:10.83401+00:00
 -- url     : https://prove2.me/theorems/e4b3a54d-b207-5aea-bf32-1af2c380baf4

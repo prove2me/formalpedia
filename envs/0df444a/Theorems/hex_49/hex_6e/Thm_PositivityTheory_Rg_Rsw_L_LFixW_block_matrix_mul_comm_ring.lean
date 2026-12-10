@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_6e.Thm_PositivityTheory_Rg_Rsw_L_LFixW_block_matrix_mul_comm_ring
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.block_matrix_mul_comm_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:41:11.093553+00:00
 -- url     : https://prove2.me/theorems/496e3bf3-dae2-5180-a21c-05c109b1d4fa

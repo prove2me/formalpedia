@@ -33733,7 +33733,7 @@
 {"parent": "GlobalTheory.T.exists_moduli_nonempty_positive_dim", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_moduli_nonempty_positive_dim", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_moduli_nonempty_positive_dim", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_OneAddZeta21PowSevenAddPowFourteenEqZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_moduli_nonempty_positive_dim", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_moduli_nonempty_positive_dim", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_moduli_nonempty_positive_dim", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_IsPrimitiveRootArcRoot", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_moduli_nonempty_positive_dim", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_moduli_nonempty_positive_dim", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModuliNonemptyPositiveDim", "via": ["solution", "statement"]}
@@ -49430,7 +49430,7 @@
 {"parent": "GlobalTheory.EtaConjType.resFin_eq", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUnramifiedHeckeCharHalfExponentRestrictQua", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SupFull.exists_datum_span", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SupFull.exists_datum_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BddMemSpanShortGen", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SupFull.exists_datum_span", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
+{"parent": "GlobalTheory.SupFull.exists_datum_span", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SupFull.exists_datum_span", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsLeSpanShortThetaSeries", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SupFull.exists_datum_span", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_EmbeddingsDifferOnInteger", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.stepAt_ok", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_PredMemGamRanks", "via": ["solution", "statement"]}
@@ -60339,7 +60339,7 @@
 {"parent": "GlobalTheory.UT.ClModel.rank_one_model", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UnivIdentity", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UT.ClModel.rank_one_model", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllUniformizationLawsHold", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UT.ClModel.rank_one_model", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ValuationsSymmetricFrameAndTerms", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UT.ClModel.rank_one_model", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
+{"parent": "GlobalTheory.UT.ClModel.rank_one_model", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UT.ClModel.rank_one_model", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ProductOfSectionsExpandsToConvolution", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UT.ClModel.rank_one_model", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_IsNsmulIffEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UT.ClModel.rank_one_model", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_QkToAkUInvariantUnderFieldEmbedding", "via": ["solution", "statement"]}
@@ -79693,12 +79693,12 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsRingHomRhoK", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_StdBases", "via": ["statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_last", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_AdelLeftInvAndContinuous", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_last", "child": "Formalism_LocalToGlobal_LatticeGeometry_CmTypeMeetsConjugatePair", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HolDictModel.exists_goodDict_last", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
+{"parent": "GlobalTheory.HolDictModel.exists_goodDict_last", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_last", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_VolPairExAndFinVol", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_last", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdelicUnitaryTopology", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_last", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HolomorphicSectionSignatureOneOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_last", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsMulRightInvariantHaarAdelicUnitaryGroupHermiti", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HolDictModel.exists_goodDict_last", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
+{"parent": "GlobalTheory.HolDictModel.exists_goodDict_last", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_last", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDefinite_9b8e3915dac6f7ef", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_last", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_AestronglyMeasurableQuotMeasureIffLift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDictModel.exists_goodDict_last", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsSmoothVector", "via": ["solution", "statement"]}
@@ -99003,7 +99003,7 @@
 {"parent": "GlobalTheory.T.formal_group_chart_family", "child": "Development_AutomorphicSpectrum_Statements_AlgebraStatements_HodgeTateDatumStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.formal_group_chart_family", "child": "ReciprocityTheory_DualLattices_SubMemOfCompat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.formal_group_chart_family", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_UniversalCharts_LePreimageOfNil", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.formal_group_chart_family", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["statement"]}
+{"parent": "GlobalTheory.T.formal_group_chart_family", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.formal_group_chart_family", "child": "ReciprocityTheory_DualLattices_LinPairStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.formal_group_chart_family", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalGroupChartFamily", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.formal_group_chart_family", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartFH", "via": ["solution", "statement"]}

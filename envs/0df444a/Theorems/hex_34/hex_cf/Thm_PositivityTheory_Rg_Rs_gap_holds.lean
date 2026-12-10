@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_cf.Thm_PositivityTheory_Rg_Rs_gap_holds
 -- name    : PositivityTheory.Rg.Rs.gap_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:02:19.260668+00:00
 -- url     : https://prove2.me/theorems/34cfe0c6-9e0b-50e7-ac1e-8de0d1381a7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_88.Thm_P2M_GlobalTheory_MBLow_TanGauge_gl_fam__930226e67bc0
 -- name    : P2M_GlobalTheory_MBLow_TanGauge_gl_fam__930226e67bc0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:44:26.610364+00:00
 -- url     : https://prove2.me/theorems/d688c15b-c4b6-5a53-96fd-db1781943852

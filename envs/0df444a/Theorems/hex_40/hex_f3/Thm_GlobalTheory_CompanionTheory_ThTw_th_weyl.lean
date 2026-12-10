@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f3.Thm_GlobalTheory_CompanionTheory_ThTw_th_weyl
 -- name    : GlobalTheory.CompanionTheory.ThTw.th_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T07:09:59.143657+00:00
 -- url     : https://prove2.me/theorems/40f3f8e3-75c8-562b-a018-a2c0cf19c3aa

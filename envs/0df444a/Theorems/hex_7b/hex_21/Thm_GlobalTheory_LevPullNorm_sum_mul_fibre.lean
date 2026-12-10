@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_21.Thm_GlobalTheory_LevPullNorm_sum_mul_fibre
 -- name    : GlobalTheory.LevPullNorm.sum_mul_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:48:28.228265+00:00
 -- url     : https://prove2.me/theorems/7b212f87-8084-55d5-b8fe-0b0f374af0de

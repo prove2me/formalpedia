@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d9.Thm_GlobalTheory_T_gaussian_span_finite_dimensional
 -- name    : GlobalTheory.T.gaussian_span_finite_dimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:19:08.881361+00:00
 -- url     : https://prove2.me/theorems/46d952d4-99e4-519e-bd6a-0b0ff4dfc5a2

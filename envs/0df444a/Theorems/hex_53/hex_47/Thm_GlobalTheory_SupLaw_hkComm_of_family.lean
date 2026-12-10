@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_47.Thm_GlobalTheory_SupLaw_hkComm_of_family
 -- name    : GlobalTheory.SupLaw.hkComm_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:11:51.715691+00:00
 -- url     : https://prove2.me/theorems/534759f7-631e-5e60-b605-c873c41ef4d8

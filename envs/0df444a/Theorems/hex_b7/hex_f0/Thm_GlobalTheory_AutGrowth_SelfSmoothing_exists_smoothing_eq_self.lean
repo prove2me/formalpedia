@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f0.Thm_GlobalTheory_AutGrowth_SelfSmoothing_exists_smoothing_eq_self
 -- name    : GlobalTheory.AutGrowth.SelfSmoothing.exists_smoothing_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:41:23.480658+00:00
 -- url     : https://prove2.me/theorems/b7f05e48-4882-5147-8d1f-2bcf17289b4f

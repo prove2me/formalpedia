@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_94.Thm_GlobalTheory_CechPic_mul_twist_eq_of_cocycle
 -- name    : GlobalTheory.CechPic.mul_twist_eq_of_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:43:24.946709+00:00
 -- url     : https://prove2.me/theorems/6c94b28c-09f6-5db7-af37-0ae338f65e18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_be.Thm_GlobalTheory_NormDictClassSum_integral_eq_classSum
 -- name    : GlobalTheory.NormDictClassSum.integral_eq_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:08:41.336222+00:00
 -- url     : https://prove2.me/theorems/2fbe4ba7-931b-58a6-9f95-2f31be8eff87

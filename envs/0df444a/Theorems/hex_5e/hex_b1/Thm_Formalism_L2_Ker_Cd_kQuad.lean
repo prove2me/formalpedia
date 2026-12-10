@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b1.Thm_Formalism_L2_Ker_Cd_kQuad
 -- name    : Formalism.L2.Ker.Cd.kQuad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:50:09.020459+00:00
 -- url     : https://prove2.me/theorems/5eb14048-78e0-55bf-98d5-54fecb8c8581

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c0.Thm_GlobalTheory_T_completion_representatives_normal_form_mod_unipotent
 -- name    : GlobalTheory.T.completion_representatives_normal_form_mod_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:15:24.724003+00:00
 -- url     : https://prove2.me/theorems/bdc0a0c0-9226-57c0-9212-1e46c1e52cf9

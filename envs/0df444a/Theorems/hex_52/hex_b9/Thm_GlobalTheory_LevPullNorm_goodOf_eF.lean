@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b9.Thm_GlobalTheory_LevPullNorm_goodOf_eF
 -- name    : GlobalTheory.LevPullNorm.goodOf_eF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:54:44.088636+00:00
 -- url     : https://prove2.me/theorems/52b945c6-9e1b-5b04-a399-8a3a04eea46a

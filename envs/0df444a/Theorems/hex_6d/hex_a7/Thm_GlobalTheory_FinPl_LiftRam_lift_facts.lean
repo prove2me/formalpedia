@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a7.Thm_GlobalTheory_FinPl_LiftRam_lift_facts
 -- name    : GlobalTheory.FinPl.LiftRam.lift_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:06:54.046731+00:00
 -- url     : https://prove2.me/theorems/6da7e50e-c98e-5ae2-b4e0-dd098f801212

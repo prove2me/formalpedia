@@ -1,0 +1,24 @@
+-- Prove2me | Theorems.hex_1e.hex_b1.Thm_FixedEntropy20261210_randomized_quadratic_lower
+-- name    : FixedEntropy20261210.randomized_quadratic_lower
+-- status  : Open
+-- author  : @Somehow
+-- created : 2026-12-10T10:34:13.343674+00:00
+-- url     : https://prove2.me/theorems/1eb114cd-d7ec-5bf5-83a9-aa0ed2244cc9
+-- title:
+--   Randomized quadratic-dimensional lower bound with a fixed hard objective
+-- statement:
+--   Let $T\ge1$, $L>0$, and $d\ge128(4T+1)^2$. In the same fixed-negative-entropy oracle model, every randomized rule with at most $T$ queries on each run has some fixed valid objective for which the expected objective error is at least
+--   $$
+--   \frac{3L}{16(4T+1)}.
+--   $$
+--   The input is fixed before averaging over the algorithm's random seed. Combined with the deterministic upper bound, this yields a tight order $L/T$ when the dimension also has a fixed quadratic upper bound.
+-- source:
+--   Sharp first-order query bounds for fixed negative-entropy relative smoothness, v2 (10 December 2026). Randomized extension after Contribution 3. Author note Randomized serial complexity for fixed-negative-entropy relative smoothness, Section 5 (9 December 2026).
+
+import Definitions.hex_e0.hex_c3.Def_FixedEntropy20261210_Randomized
+
+open FixedEntropy20261210
+
+theorem FixedEntropy20261210.randomized_quadratic_lower
+    (d T : ℕ) (L : ℝ) (hT : 1 ≤ T) (hL : 0 < L) (hd : 128 * (4*T+1)^2 ≤ d) :
+    RandomUnavoidable d T L (3 * L / (16 * (4*(T : ℝ)+1))) := by sorry

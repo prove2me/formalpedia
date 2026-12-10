@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_45.Thm_GlobalTheory_BirigidLift_exists_hom
 -- name    : GlobalTheory.BirigidLift.exists_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T04:54:16.811409+00:00
 -- url     : https://prove2.me/theorems/1d45592c-c76b-5ac6-96bf-06430a3a0a45

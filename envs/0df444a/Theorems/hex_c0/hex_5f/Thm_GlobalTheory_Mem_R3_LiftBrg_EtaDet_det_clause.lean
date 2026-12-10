@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_5f.Thm_GlobalTheory_Mem_R3_LiftBrg_EtaDet_det_clause
 -- name    : GlobalTheory.Mem.R3.LiftBrg.EtaDet.det_clause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:28:11.14743+00:00
 -- url     : https://prove2.me/theorems/c05f989d-a377-5b10-88f0-23163dcc642b

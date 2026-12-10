@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3f.Thm_Formalism_L2_Ker_Cd_latStable
 -- name    : Formalism.L2.Ker.Cd.latStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:51:04.742044+00:00
 -- url     : https://prove2.me/theorems/a43f2fd8-40bc-54d1-b934-04e065aa2d47

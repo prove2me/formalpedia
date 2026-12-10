@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_66.Thm_GlobalTheory_FinPl_LiftExactPf_chrPow_mul_neg
 -- name    : GlobalTheory.FinPl.LiftExactPf.chrPow_mul_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:36:47.94463+00:00
 -- url     : https://prove2.me/theorems/81664e5c-67ae-581b-86bb-a5f5e4309b8f

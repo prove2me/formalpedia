@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f4.Thm_UpperTheory_holomorphic_points_vanishing_at_origin
 -- name    : UpperTheory.holomorphic_points_vanishing_at_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:41:10.524355+00:00
 -- url     : https://prove2.me/theorems/cef41d88-3e30-53b8-bec5-6484c6bf8adf

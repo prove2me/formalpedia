@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_c9.Thm_GlobalTheory_CompanionTheory_ThTot_OneRow_halfTr_smul
 -- name    : GlobalTheory.CompanionTheory.ThTot.OneRow.halfTr_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:52:26.190597+00:00
 -- url     : https://prove2.me/theorems/e1c9602e-2728-55b3-86bd-5367af24e60d

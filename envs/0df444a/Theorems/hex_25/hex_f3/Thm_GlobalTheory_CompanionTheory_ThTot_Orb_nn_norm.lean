@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f3.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_nn_norm
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.nn_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:35:09.598401+00:00
 -- url     : https://prove2.me/theorems/25f30f57-4a19-51e1-807f-82deab5854b7

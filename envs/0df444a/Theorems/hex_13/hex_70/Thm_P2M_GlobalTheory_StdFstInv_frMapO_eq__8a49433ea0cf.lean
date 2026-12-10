@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_70.Thm_P2M_GlobalTheory_StdFstInv_frMapO_eq__8a49433ea0cf
 -- name    : P2M_GlobalTheory_StdFstInv_frMapO_eq__8a49433ea0cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:34:38.962726+00:00
 -- url     : https://prove2.me/theorems/13707ba3-2cf4-556e-8791-1cf86bfdbd20

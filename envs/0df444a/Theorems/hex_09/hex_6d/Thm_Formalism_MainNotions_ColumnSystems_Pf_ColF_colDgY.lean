@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_6d.Thm_Formalism_MainNotions_ColumnSystems_Pf_ColF_colDgY
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ColF.colDgY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:32:31.709055+00:00
 -- url     : https://prove2.me/theorems/096d674c-a913-56a4-8d69-7fa2635444b7

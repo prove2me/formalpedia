@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_6e.Thm_GlobalTheory_AbCover_cover
 -- name    : GlobalTheory.AbCover.cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:17:48.592599+00:00
 -- url     : https://prove2.me/theorems/9b6eaf3f-c31f-5057-ac60-82654406c2a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_56.Thm_GlobalTheory_DescNorm_RigidW_eL_2
 -- name    : GlobalTheory.DescNorm.RigidW.eL_2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:11:47.675375+00:00
 -- url     : https://prove2.me/theorems/4156953c-2b04-538e-9326-fa5bdd7b93ee

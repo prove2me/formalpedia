@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_d0.Thm_Formalism_L2_Ker_md_off
 -- name    : Formalism.L2.Ker.md_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:06:15.949856+00:00
 -- url     : https://prove2.me/theorems/f4d06bd0-4981-5104-8063-ea9e83e72547

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ed.Thm_GlobalTheory_MBLow_Cl_CubHol_frG_wI_hol_ne
 -- name    : GlobalTheory.MBLow.Cl.CubHol.frG_wI_hol_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:05:24.525551+00:00
 -- url     : https://prove2.me/theorems/3dedc4b3-b037-535f-9826-4c458112829d

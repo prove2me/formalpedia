@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b8.Thm_Helfgott_cor_9_3_3_zeta_new_book
 -- name    : Helfgott.cor_9_3_3_zeta_new_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-09T07:41:52.967165+00:00
 -- url     : https://prove2.me/theorems/a6b8e381-11b0-548b-9ab2-0e44c1f15924

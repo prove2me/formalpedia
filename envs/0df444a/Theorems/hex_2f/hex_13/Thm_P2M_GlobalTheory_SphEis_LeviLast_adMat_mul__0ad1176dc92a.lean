@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_13.Thm_P2M_GlobalTheory_SphEis_LeviLast_adMat_mul__0ad1176dc92a
 -- name    : P2M_GlobalTheory_SphEis_LeviLast_adMat_mul__0ad1176dc92a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:10:47.973489+00:00
 -- url     : https://prove2.me/theorems/2f13876f-ff5d-5f09-a4d3-916f66872808

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_9c.Thm_Formalism_L2_Ker_Cd_phi_nonreal
 -- name    : Formalism.L2.Ker.Cd.phi_nonreal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:50:10.00961+00:00
 -- url     : https://prove2.me/theorems/f09cb0f3-85c4-5920-95f4-b6c649a6f20c

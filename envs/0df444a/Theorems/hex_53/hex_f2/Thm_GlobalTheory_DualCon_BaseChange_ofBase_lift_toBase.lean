@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_f2.Thm_GlobalTheory_DualCon_BaseChange_ofBase_lift_toBase
 -- name    : GlobalTheory.DualCon.BaseChange.ofBase_lift_toBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:43:24.271136+00:00
 -- url     : https://prove2.me/theorems/53f2de90-aaa6-5984-8b62-6a7292ad2400

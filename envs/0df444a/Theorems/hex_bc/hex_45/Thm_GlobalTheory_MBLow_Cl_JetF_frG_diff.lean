@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_45.Thm_GlobalTheory_MBLow_Cl_JetF_frG_diff
 -- name    : GlobalTheory.MBLow.Cl.JetF.frG_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:19:05.031478+00:00
 -- url     : https://prove2.me/theorems/bc45bcf2-ced8-576b-bf42-1f0910bb657c

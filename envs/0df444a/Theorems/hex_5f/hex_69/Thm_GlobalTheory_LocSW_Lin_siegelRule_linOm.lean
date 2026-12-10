@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_69.Thm_GlobalTheory_LocSW_Lin_siegelRule_linOm
 -- name    : GlobalTheory.LocSW.Lin.siegelRule_linOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:10:25.015689+00:00
 -- url     : https://prove2.me/theorems/5f698ac1-460b-50c8-a618-81a6ae074622

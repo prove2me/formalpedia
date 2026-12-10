@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a6.Thm_GlobalTheory_QSuppTwo_main
 -- name    : GlobalTheory.QSuppTwo.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:06:22.066999+00:00
 -- url     : https://prove2.me/theorems/f6a6325b-71a6-578b-885c-d78d1a2f83dc

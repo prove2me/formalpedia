@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_04.Thm_GlobalTheory_T_models_pair_plane_adapted_good
 -- name    : GlobalTheory.T.models_pair_plane_adapted_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:32:08.789329+00:00
 -- url     : https://prove2.me/theorems/9a04320c-53ec-5eba-a1ed-bd5fbbd73a6c

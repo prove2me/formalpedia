@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_cf.Thm_GlobalTheory_SmallKerInv_idemSum_mul_offP
 -- name    : GlobalTheory.SmallKerInv.idemSum_mul_offP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:10:01.733384+00:00
 -- url     : https://prove2.me/theorems/6ecff6a5-e550-583b-9adf-68f8aea3b0a6

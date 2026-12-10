@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_de.Thm_GlobalTheory_Mem_Col2_HAt_dnCl_of_tie
 -- name    : GlobalTheory.Mem.Col2.HAt.dnCl_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:05:40.236751+00:00
 -- url     : https://prove2.me/theorems/62de0e7f-0709-5d01-9b05-9f343e203a4a

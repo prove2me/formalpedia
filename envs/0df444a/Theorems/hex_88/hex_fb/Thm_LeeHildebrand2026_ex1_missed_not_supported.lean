@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_fb.Thm_LeeHildebrand2026_ex1_missed_not_supported
 -- name    : LeeHildebrand2026.ex1_missed_not_supported
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:26:55.055332+00:00
 -- url     : https://prove2.me/theorems/88fb81e8-919c-5e09-baf9-9aaa8776f430

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_64.Thm_PositivityTheory_Rg_Cz_J_unitTw_holds
 -- name    : PositivityTheory.Rg.Cz.J.unitTw_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:50.997479+00:00
 -- url     : https://prove2.me/theorems/96642f66-de4a-5abb-bdb7-b5b76ce1b6df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_60.Thm_GlobalTheory_DRFlag_StepInt_tanPull_basPull
 -- name    : GlobalTheory.DRFlag.StepInt.tanPull_basPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:45:10.915719+00:00
 -- url     : https://prove2.me/theorems/eb600577-d1d4-549e-a2b7-163f5032c94a

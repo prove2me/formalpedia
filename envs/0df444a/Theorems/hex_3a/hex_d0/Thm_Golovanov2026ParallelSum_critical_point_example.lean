@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d0.Thm_Golovanov2026ParallelSum_critical_point_example
 -- name    : Golovanov2026ParallelSum.critical_point_example
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:46:46.894737+00:00
 -- url     : https://prove2.me/theorems/3ad0870b-831f-590d-8d4a-22b11c31ff0d

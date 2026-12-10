@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_4e.Thm_P2M_Formalism_L2_Ker_Cd_Base_stdOK_of__5e102a1ca618
 -- name    : P2M_Formalism_L2_Ker_Cd_Base_stdOK_of__5e102a1ca618
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:34:33.96821+00:00
 -- url     : https://prove2.me/theorems/bf4e4334-cf8f-53f3-88d2-e33ccd88fc34

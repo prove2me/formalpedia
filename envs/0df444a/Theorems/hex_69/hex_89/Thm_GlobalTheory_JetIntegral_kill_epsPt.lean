@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_89.Thm_GlobalTheory_JetIntegral_kill_epsPt
 -- name    : GlobalTheory.JetIntegral.kill_epsPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:11:24.640331+00:00
 -- url     : https://prove2.me/theorems/69899020-15d5-5ad0-b763-f39f3da4fde2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_9f.Thm_GlobalTheory_SeeConj_exists_frame_symLevel
 -- name    : GlobalTheory.SeeConj.exists_frame_symLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:10:36.456037+00:00
 -- url     : https://prove2.me/theorems/4c9f6b13-ca38-576d-9526-7a0798676c42

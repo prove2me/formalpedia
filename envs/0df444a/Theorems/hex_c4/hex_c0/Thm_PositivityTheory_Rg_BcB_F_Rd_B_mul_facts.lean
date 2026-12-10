@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c0.Thm_PositivityTheory_Rg_BcB_F_Rd_B_mul_facts
 -- name    : PositivityTheory.Rg.BcB.F.Rd.B.mul_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:36:28.518114+00:00
 -- url     : https://prove2.me/theorems/c4c08f06-106d-5310-9c96-83fd72b904d2

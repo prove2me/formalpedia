@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b3.Thm_GlobalTheory_DRFlag_tanPull_basAt
 -- name    : GlobalTheory.DRFlag.tanPull_basAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:10:06.590771+00:00
 -- url     : https://prove2.me/theorems/b6b3527f-0da1-52f1-8918-323ea513a9cd

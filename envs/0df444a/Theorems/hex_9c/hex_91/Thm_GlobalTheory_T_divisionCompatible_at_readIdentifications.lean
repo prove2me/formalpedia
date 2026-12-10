@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_91.Thm_GlobalTheory_T_divisionCompatible_at_readIdentifications
 -- name    : GlobalTheory.T.divisionCompatible_at_readIdentifications
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:48:30.408338+00:00
 -- url     : https://prove2.me/theorems/9c91bb6f-c2b1-5c20-8302-cc1a32614ad2

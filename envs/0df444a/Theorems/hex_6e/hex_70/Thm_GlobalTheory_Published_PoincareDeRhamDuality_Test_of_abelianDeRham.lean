@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_70.Thm_GlobalTheory_Published_PoincareDeRhamDuality_Test_of_abelianDeRham
 -- name    : GlobalTheory.Published.PoincareDeRhamDuality.Test.of_abelianDeRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:47:09.844586+00:00
 -- url     : https://prove2.me/theorems/6e705100-a5e6-5119-8c3f-ba693bdc10a0

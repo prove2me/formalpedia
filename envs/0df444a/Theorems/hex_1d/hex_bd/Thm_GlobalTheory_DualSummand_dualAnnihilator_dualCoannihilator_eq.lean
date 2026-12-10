@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_bd.Thm_GlobalTheory_DualSummand_dualAnnihilator_dualCoannihilator_eq
 -- name    : GlobalTheory.DualSummand.dualAnnihilator_dualCoannihilator_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:42:53.433634+00:00
 -- url     : https://prove2.me/theorems/1dbd7742-eb6f-50f1-bcef-7595e49e2651

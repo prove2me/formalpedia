@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_30.Thm_GlobalTheory_ConjRatLiftFive_lift_unique5
 -- name    : GlobalTheory.ConjRatLiftFive.lift_unique5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:12:07.136854+00:00
 -- url     : https://prove2.me/theorems/25307aa1-afbd-5e70-b86c-7bb0a99e36b8

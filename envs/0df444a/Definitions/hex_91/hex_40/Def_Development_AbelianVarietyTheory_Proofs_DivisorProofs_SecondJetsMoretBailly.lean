@@ -1,0 +1,48 @@
+-- Prove2me | Definitions.hex_91.hex_40.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecondJetsMoretBailly
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecondJetsMoretBailly
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-10T09:49:37.525465+00:00
+-- url     : https://prove2.me/theorems/91403956-01d4-53da-a8f4-f70f3e975f0a
+-- title:
+--   Second Jets Moret Bailly
+-- statement:
+--   Definitions and structural lemmas for Second Jets Moret Bailly, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SecondJetsMoretBailly.lean
+
+import Mathlib
+import Definitions.hex_06.hex_8c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero
+import Definitions.hex_ff.hex_59.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianLatticeBaseChangeStatement
+import Definitions.hex_bb.hex_4b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemiFibrationLieLatticeFullStatement
+import Definitions.hex_a5.hex_da.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TangentLinearCombinationIsTangentStatement
+import Definitions.hex_66.hex_59.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetValueTangentCombinationSmulStatement
+import Definitions.hex_a4.hex_ed.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarizedFibreLieBasisLiftStatement
+import Definitions.hex_9f.hex_a0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RigidifiedModelSectionNonvanishingStatement
+import Definitions.hex_36.hex_46.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetFiltrationSectionCombinationStatement
+import Definitions.hex_d8.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarizedFibreRigidModelJetsStatement
+import Definitions.hex_6c.hex_62.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RigidModelSectionJetEvaluationStatement
+import Definitions.hex_0e.hex_82.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSectionIndexCoveringStatement
+import Definitions.hex_e9.hex_34.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplexEmbeddingSectionPullback
+import Definitions.hex_58.hex_18.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarizedFibreHermitianRigidDataStatement
+import Definitions.hex_84.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaFunctionRankBoundSetupStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace GlobalTheory.SecJetLem
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField MeasureTheory
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.GeometryOfNumbersTheory
+open GlobalTheory.LieHt GlobalTheory.Cartier GlobalTheory.ThetaOnto GlobalTheory.MBModel GlobalTheory.SecJet GlobalTheory.CovTop
+end GlobalTheory.SecJetLem
+namespace GlobalTheory.SecJetLem
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField MeasureTheory
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.GeometryOfNumbersTheory
+open GlobalTheory.LieHt GlobalTheory.Cartier GlobalTheory.ThetaOnto GlobalTheory.MBModel GlobalTheory.SecJet GlobalTheory.CovTop
+end GlobalTheory.SecJetLem
+
+

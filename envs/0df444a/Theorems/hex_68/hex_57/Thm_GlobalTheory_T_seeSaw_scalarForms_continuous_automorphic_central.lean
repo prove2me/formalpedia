@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_57.Thm_GlobalTheory_T_seeSaw_scalarForms_continuous_automorphic_central
 -- name    : GlobalTheory.T.seeSaw_scalarForms_continuous_automorphic_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:26:28.875942+00:00
 -- url     : https://prove2.me/theorems/685716ef-3776-5912-b4d2-6903aa3de08d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d9.Thm_GlobalTheory_T_gram_matrix_of_mass_frame_diagonal
 -- name    : GlobalTheory.T.gram_matrix_of_mass_frame_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:08:25.149329+00:00
 -- url     : https://prove2.me/theorems/2bd9828f-dad1-5393-b9e1-1c9e8ee82a5d

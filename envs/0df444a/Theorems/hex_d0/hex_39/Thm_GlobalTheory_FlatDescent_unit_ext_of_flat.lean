@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_39.Thm_GlobalTheory_FlatDescent_unit_ext_of_flat
 -- name    : GlobalTheory.FlatDescent.unit_ext_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:12:52.878119+00:00
 -- url     : https://prove2.me/theorems/d03972f1-1084-56f4-9727-9d12f845b7c8

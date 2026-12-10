@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4f.Thm_GlobalTheory_FinPl_ExtAllPf_comb_extS_slice
 -- name    : GlobalTheory.FinPl.ExtAllPf.comb_extS_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:16:13.731385+00:00
 -- url     : https://prove2.me/theorems/c64f1c07-4519-5731-b665-d2b440a6604e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b9.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_termN_single
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.termN_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:33:53.328135+00:00
 -- url     : https://prove2.me/theorems/c5b98c75-8f17-52f1-a2af-8cefeea0e41d

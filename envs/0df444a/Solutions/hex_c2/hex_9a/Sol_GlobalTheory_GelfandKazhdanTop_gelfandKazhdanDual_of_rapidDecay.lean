@@ -1,0 +1,53 @@
+-- Prove2me | solution 1 for GlobalTheory.GelfandKazhdanTop.gelfandKazhdanDual_of_rapidDecay
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-10T08:14:29.569966+00:00
+-- url     : https://prove2.me/submissions/9d8fa6a7-eb51-4d9e-bc61-1374edabd6ac
+
+import Mathlib
+import Definitions.hex_d8.hex_d9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__GelfandKazhdanDual_95b1c2ca7179b087
+import Definitions.hex_ca.hex_df.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StrongMultiplicityOne_59bf7b91776426f4
+import Definitions.hex_6b.hex_3a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspDiscreteDecompositionGL_cc6f76c3b871ab14
+import Definitions.hex_a3.hex_4c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsSpanFormsNeBot_6dc011777b75f87a
+import Definitions.hex_57.hex_1e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsNormalisedOfIsDiscrete_4716b443fa233e01
+import Definitions.hex_29.hex_37.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57
+import Definitions.hex_e7.hex_c5.Def_Development_AbelianVarietyTheory_Definitions_Divisors_LineOppositeParabolicUnitaryLeviSectionEq
+import Definitions.hex_ac.hex_ce.Def_Development_AbelianVarietyTheory_Definitions_Foundations_IsSatVecUOfIsSphericalU
+import Definitions.hex_c3.hex_f9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__NotPairedId_4a8da4550ff712ff
+import Definitions.hex_e3.hex_83.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleModuleDetDiagUnitsPosIdele
+import Definitions.hex_9b.hex_92.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTwistCuspidalTrivialOnSplitCentreStatement
+import Definitions.hex_12.hex_40.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspRepPairedWithItselfStatement
+import Definitions.hex_a3.hex_8e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GelfandKazhdanDualOfHyps
+import Theorems.hex_b6.hex_5b.Thm_Formalism_HN_twist
+import Theorems.hex_1b.hex_d1.Thm_GlobalTheory_CuspBoundSiegel_cuspFormsBounded_of_rapidDecay
+import Theorems.hex_f4.hex_67.Thm_GlobalTheory_CuspRep_CG_IsCsd_twist
+import Theorems.hex_c1.hex_66.Thm_GlobalTheory_CuspRep_CG_twist_mul
+import Theorems.hex_51.hex_a4.Thm_GlobalTheory_CuspRep_CuspSub_twist_mul
+import Theorems.hex_33.hex_a8.Thm_GlobalTheory_Published_InvTransposeModel_rank_zero
+import Theorems.hex_71.hex_02.Thm_GlobalTheory_Published_InvTransposeModel_twist
+import Theorems.hex_47.hex_a9.Thm_GlobalTheory_RowPar_LocWIndep_at
+import Theorems.hex_20.hex_56.Thm_GlobalTheory_T_cusp_rep_paired_with_itself
+import Theorems.hex_c4.hex_25.Thm_GlobalTheory_T_exists_twist_cuspidal_trivial_on_splitCentre
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.L2.Host GlobalTheory.CuspRep GlobalTheory.ContraPair
+open GlobalTheory GlobalTheory.GelfandKazhdanTop
+namespace GlobalTheory.GelfandKazhdanTop
+theorem _root_.solution : GlobalTheory.Published.JacquetShalika → GlobalTheory.Published.AutomorphicFormsFiniteGL →
+    GlobalTheory.Published.CuspRapidDecaySiegelGL → GlobalTheory.Published.GelfandKazhdanDual := by
+  intro hJS hAF hRD E _ _ _ n π
+  rcases Nat.eq_zero_or_pos n with rfl | hn
+  · exact GlobalTheory.Published.InvTransposeModel.rank_zero π
+  · obtain ⟨χ, hχ⟩ := GlobalTheory.T.exists_twist_cuspidal_trivial_on_splitCentre E n hn π
+    have hp := GlobalTheory.T.cusp_rep_paired_with_itself hJS.1 (GlobalTheory.CuspBoundSiegel.cuspFormsBounded_of_rapidDecay hRD) hAF E n hn (π.twist χ) hχ
+    have h := GlobalTheory.Published.InvTransposeModel.twist hp χ⁻¹
+    rwa [← CuspSub.twist_mul, mul_inv_cancel, CuspSub.twist_one] at h
+end GlobalTheory.GelfandKazhdanTop

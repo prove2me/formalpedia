@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_89.Thm_GlobalTheory_FactorSplit_eq_one_of_idem_rank
 -- name    : GlobalTheory.FactorSplit.eq_one_of_idem_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:14:24.222076+00:00
 -- url     : https://prove2.me/theorems/72898663-cb85-58b0-826c-846725aa65f8

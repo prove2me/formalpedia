@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d1.Thm_GlobalTheory_ShFam_Descent_exists_values
 -- name    : GlobalTheory.ShFam.Descent.exists_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:49:46.278673+00:00
 -- url     : https://prove2.me/theorems/48d1e8ab-9e3e-5bca-9692-aa6de9c57fb3

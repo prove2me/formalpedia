@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_20.Thm_GlobalTheory_BirigidLift_exists_dual_pair
 -- name    : GlobalTheory.BirigidLift.exists_dual_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:53:51.607304+00:00
 -- url     : https://prove2.me/theorems/a120cf38-8c67-52e1-b107-88880a7936cd

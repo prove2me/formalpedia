@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_4b.Thm_GlobalTheory_T_hasSum_dualNumber_coords_of_adicSum
 -- name    : GlobalTheory.T.hasSum_dualNumber_coords_of_adicSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:27:00.57211+00:00
 -- url     : https://prove2.me/theorems/6b4b46e1-2baf-5169-9ca9-7af1d06c0684

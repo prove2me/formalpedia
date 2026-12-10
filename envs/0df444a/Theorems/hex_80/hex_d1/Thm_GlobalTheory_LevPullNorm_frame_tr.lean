@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d1.Thm_GlobalTheory_LevPullNorm_frame_tr
 -- name    : GlobalTheory.LevPullNorm.frame_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:12:59.848868+00:00
 -- url     : https://prove2.me/theorems/80d1b379-f159-5471-832c-646c36580218

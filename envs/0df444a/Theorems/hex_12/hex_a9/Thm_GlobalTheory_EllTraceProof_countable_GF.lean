@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a9.Thm_GlobalTheory_EllTraceProof_countable_GF
 -- name    : GlobalTheory.EllTraceProof.countable_GF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:11:00.405518+00:00
 -- url     : https://prove2.me/theorems/12a9e389-9796-57d0-a6ae-6cbf63372d61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_0b.Thm_PositivityTheory_Rg_BcB_E2_fData_holds
 -- name    : PositivityTheory.Rg.BcB.E2.fData_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:35:54.404961+00:00
 -- url     : https://prove2.me/theorems/c20bd596-ba87-5317-834c-08c96111e999

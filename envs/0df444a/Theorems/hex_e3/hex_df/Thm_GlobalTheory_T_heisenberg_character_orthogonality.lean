@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_df.Thm_GlobalTheory_T_heisenberg_character_orthogonality
 -- name    : GlobalTheory.T.heisenberg_character_orthogonality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:22:34.940586+00:00
 -- url     : https://prove2.me/theorems/e3dfb6f0-9300-5116-8952-eb634d42059d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_cf.Thm_GlobalTheory_T_cubeValueTimesThetaFrames_chartGauge
 -- name    : GlobalTheory.T.cubeValueTimesThetaFrames_chartGauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:20:00.035501+00:00
 -- url     : https://prove2.me/theorems/94cfb2fb-4892-5bf2-8de6-053fefbbe29e

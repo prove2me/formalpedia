@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_69.Thm_GlobalTheory_SplitLin_JacGeom_absE_idl
 -- name    : GlobalTheory.SplitLin.JacGeom.absE_idl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:17:20.195535+00:00
 -- url     : https://prove2.me/theorems/41692ba1-c5fa-51e1-bfc1-af245722d22d

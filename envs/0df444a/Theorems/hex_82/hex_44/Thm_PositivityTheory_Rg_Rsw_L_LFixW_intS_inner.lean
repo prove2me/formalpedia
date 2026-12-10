@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_44.Thm_PositivityTheory_Rg_Rsw_L_LFixW_intS_inner
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.intS_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:42:13.121785+00:00
 -- url     : https://prove2.me/theorems/824432ad-bdc4-5541-bbc6-cff063cfe4c0

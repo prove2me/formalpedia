@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6b.Thm_GlobalTheory_CompanionTheory_SigL_map_left_unitary
 -- name    : GlobalTheory.CompanionTheory.SigL.map_left_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:08:48.459843+00:00
 -- url     : https://prove2.me/theorems/fd6b00fd-9907-57be-b43c-3a8d55c71b2b

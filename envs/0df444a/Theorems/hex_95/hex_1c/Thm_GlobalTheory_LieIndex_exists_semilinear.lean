@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_1c.Thm_GlobalTheory_LieIndex_exists_semilinear
 -- name    : GlobalTheory.LieIndex.exists_semilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:11:45.082658+00:00
 -- url     : https://prove2.me/theorems/951c4f08-6a43-5d8a-a280-6dc24b6d53da

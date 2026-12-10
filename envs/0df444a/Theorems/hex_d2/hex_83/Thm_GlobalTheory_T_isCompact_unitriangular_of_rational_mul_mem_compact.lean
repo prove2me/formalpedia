@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_83.Thm_GlobalTheory_T_isCompact_unitriangular_of_rational_mul_mem_compact
 -- name    : GlobalTheory.T.isCompact_unitriangular_of_rational_mul_mem_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:20:13.140669+00:00
 -- url     : https://prove2.me/theorems/d28338c8-4844-54c2-b925-d5bdde5d3d46

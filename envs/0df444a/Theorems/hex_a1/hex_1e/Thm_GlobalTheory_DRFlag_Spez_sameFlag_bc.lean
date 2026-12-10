@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_1e.Thm_GlobalTheory_DRFlag_Spez_sameFlag_bc
 -- name    : GlobalTheory.DRFlag.Spez.sameFlag_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:10:34.822314+00:00
 -- url     : https://prove2.me/theorems/a11e5616-879f-5f3a-9dc2-aa294ab08210

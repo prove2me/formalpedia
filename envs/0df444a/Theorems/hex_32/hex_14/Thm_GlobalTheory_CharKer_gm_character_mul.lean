@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_14.Thm_GlobalTheory_CharKer_gm_character_mul
 -- name    : GlobalTheory.CharKer.gm_character_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:47:42.334874+00:00
 -- url     : https://prove2.me/theorems/32140255-e286-52c5-ad06-85192d7179f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a2.Thm_GlobalTheory_ChowRigid_chow_rigidity
 -- name    : GlobalTheory.ChowRigid.chow_rigidity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:08:55.255428+00:00
 -- url     : https://prove2.me/theorems/45a2f125-14be-5e34-a0fd-df641f40beb7

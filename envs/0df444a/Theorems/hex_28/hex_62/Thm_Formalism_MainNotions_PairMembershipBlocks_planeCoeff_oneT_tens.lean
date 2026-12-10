@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_62.Thm_Formalism_MainNotions_PairMembershipBlocks_planeCoeff_oneT_tens
 -- name    : Formalism.MainNotions.PairMembershipBlocks.planeCoeff_oneT_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T04:51:15.019512+00:00
 -- url     : https://prove2.me/theorems/286290f8-9b84-5b3e-a13e-f123e6c21656

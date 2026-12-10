@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_cb.Thm_Kozyakin2026_example_unbounded
 -- name    : Kozyakin2026.example_unbounded
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:58:20.141601+00:00
 -- url     : https://prove2.me/theorems/32cb44ac-e404-5756-bd18-2392d0190c2b

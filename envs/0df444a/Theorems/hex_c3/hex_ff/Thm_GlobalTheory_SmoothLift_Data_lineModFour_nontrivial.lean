@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ff.Thm_GlobalTheory_SmoothLift_Data_lineModFour_nontrivial
 -- name    : GlobalTheory.SmoothLift.Data.lineModFour_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:44:14.682592+00:00
 -- url     : https://prove2.me/theorems/c3ffcfa4-b7f1-5854-b5f7-c4da6e11a707

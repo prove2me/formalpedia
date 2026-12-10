@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_31.Thm_GlobalTheory_DblPolArch_Dm_neg
 -- name    : GlobalTheory.DblPolArch.Dm_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:01:07.245217+00:00
 -- url     : https://prove2.me/theorems/f831d5aa-f583-5230-993e-dc7e72e15d42

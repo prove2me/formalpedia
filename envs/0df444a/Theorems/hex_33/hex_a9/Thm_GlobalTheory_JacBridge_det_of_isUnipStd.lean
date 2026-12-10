@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a9.Thm_GlobalTheory_JacBridge_det_of_isUnipStd
 -- name    : GlobalTheory.JacBridge.det_of_isUnipStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:41:21.401771+00:00
 -- url     : https://prove2.me/theorems/33a9c582-fd40-5898-90ca-41ff9067c71c

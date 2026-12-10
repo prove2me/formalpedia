@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a7.Thm_GlobalTheory_CompanionTheory_SiegelHt_exists_gl_col
 -- name    : GlobalTheory.CompanionTheory.SiegelHt.exists_gl_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:41:02.029898+00:00
 -- url     : https://prove2.me/theorems/b7a743dc-a96e-558d-9d54-ad8d2d973795

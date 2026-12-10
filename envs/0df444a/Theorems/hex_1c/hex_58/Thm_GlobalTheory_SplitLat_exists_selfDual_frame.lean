@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_58.Thm_GlobalTheory_SplitLat_exists_selfDual_frame
 -- name    : GlobalTheory.SplitLat.exists_selfDual_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:10:27.50049+00:00
 -- url     : https://prove2.me/theorems/1c580c2a-a4ee-5533-a8e7-15894b981786

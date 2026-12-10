@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_cd.Thm_GlobalTheory_BigOn_splitPartFace_baseLevel_jw_eq
 -- name    : GlobalTheory.BigOn.splitPartFace_baseLevel_jw_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:41:56.689934+00:00
 -- url     : https://prove2.me/theorems/4fcd6958-94dc-5db5-a911-cf4408fd5e98

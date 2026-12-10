@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_89.Thm_GlobalTheory_AdTh_PhaseMap_io_eq_phase_smul_ofFive
 -- name    : GlobalTheory.AdTh.PhaseMap.io_eq_phase_smul_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:56:16.826017+00:00
 -- url     : https://prove2.me/theorems/5489d67f-e6aa-507f-b889-dfd453c3fe47

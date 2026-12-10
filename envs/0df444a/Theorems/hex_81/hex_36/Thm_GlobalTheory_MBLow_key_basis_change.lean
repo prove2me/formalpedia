@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_36.Thm_GlobalTheory_MBLow_key_basis_change
 -- name    : GlobalTheory.MBLow.key_basis_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:27:53.63003+00:00
 -- url     : https://prove2.me/theorems/813646b2-d14f-55c8-95a9-a95ed992c724

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f6.Thm_GlobalTheory_BigOn_Exp_twPl
 -- name    : GlobalTheory.BigOn.Exp.twPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:54:03.598498+00:00
 -- url     : https://prove2.me/theorems/56f62599-c0c4-5faf-8232-0583339e80f5

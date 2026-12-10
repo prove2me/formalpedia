@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_45.Thm_GlobalTheory_T_pulledBackSection_integralValue_dualPoint
 -- name    : GlobalTheory.T.pulledBackSection_integralValue_dualPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:14:41.659356+00:00
 -- url     : https://prove2.me/theorems/70452cfa-44e8-5af7-8908-f10fa10bc412

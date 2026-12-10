@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c9.Thm_GlobalTheory_FinPl_allBijective_all
 -- name    : GlobalTheory.FinPl.allBijective_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:09:14.414663+00:00
 -- url     : https://prove2.me/theorems/77c92283-c4fb-5042-a9e0-d9408c9814d2

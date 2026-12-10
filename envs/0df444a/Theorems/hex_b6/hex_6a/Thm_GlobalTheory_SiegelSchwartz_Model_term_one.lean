@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_6a.Thm_GlobalTheory_SiegelSchwartz_Model_term_one
 -- name    : GlobalTheory.SiegelSchwartz.Model.term_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:43:49.353816+00:00
 -- url     : https://prove2.me/theorems/b66a053b-8ba7-5380-989f-03645702b18b

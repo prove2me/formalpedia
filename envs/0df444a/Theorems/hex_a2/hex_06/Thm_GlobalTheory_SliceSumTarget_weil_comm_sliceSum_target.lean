@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_06.Thm_GlobalTheory_SliceSumTarget_weil_comm_sliceSum_target
 -- name    : GlobalTheory.SliceSumTarget.weil_comm_sliceSum_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T07:02:43.505971+00:00
 -- url     : https://prove2.me/theorems/a20610a7-e8c7-545b-8f90-7615e205647f

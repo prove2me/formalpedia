@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ec.Thm_Formalism_MainNotions_ColumnSystems_Pf_tg_odd_ne_end
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.tg_odd_ne_end
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:13:20.125659+00:00
 -- url     : https://prove2.me/theorems/abec1088-943f-5791-a9a6-aa9b49c501d2

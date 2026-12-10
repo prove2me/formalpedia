@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_88.Thm_GlobalTheory_LiftSys_exists_unique_formExt
 -- name    : GlobalTheory.LiftSys.exists_unique_formExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:49:56.167334+00:00
 -- url     : https://prove2.me/theorems/1f88df00-cded-5849-a7e7-a8a9e122f83c

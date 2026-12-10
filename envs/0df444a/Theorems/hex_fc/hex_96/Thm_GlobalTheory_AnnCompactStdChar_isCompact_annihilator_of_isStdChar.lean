@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_96.Thm_GlobalTheory_AnnCompactStdChar_isCompact_annihilator_of_isStdChar
 -- name    : GlobalTheory.AnnCompactStdChar.isCompact_annihilator_of_isStdChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:54:47.057187+00:00
 -- url     : https://prove2.me/theorems/fc96b51a-a7c8-5ad9-9551-e9dd69607bb5

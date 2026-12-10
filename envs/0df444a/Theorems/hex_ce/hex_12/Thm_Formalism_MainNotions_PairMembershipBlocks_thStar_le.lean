@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_12.Thm_Formalism_MainNotions_PairMembershipBlocks_thStar_le
 -- name    : Formalism.MainNotions.PairMembershipBlocks.thStar_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:34:58.253333+00:00
 -- url     : https://prove2.me/theorems/ce126683-92ab-5d6e-9f0a-c6f71f64b2f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c5.Thm_GlobalTheory_DualCon_rep_unique
 -- name    : GlobalTheory.DualCon.rep_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:49:56.21708+00:00
 -- url     : https://prove2.me/theorems/bec5a634-2e45-5b0e-948e-923bdb4c7870

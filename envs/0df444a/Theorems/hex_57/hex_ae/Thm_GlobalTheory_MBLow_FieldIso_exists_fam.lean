@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ae.Thm_GlobalTheory_MBLow_FieldIso_exists_fam
 -- name    : GlobalTheory.MBLow.FieldIso.exists_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:11:37.501782+00:00
 -- url     : https://prove2.me/theorems/57ae294a-969c-575b-8ebe-8effb0d78ae1

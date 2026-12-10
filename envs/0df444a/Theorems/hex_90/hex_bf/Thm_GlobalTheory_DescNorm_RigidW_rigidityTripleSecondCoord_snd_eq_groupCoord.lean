@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_bf.Thm_GlobalTheory_DescNorm_RigidW_rigidityTripleSecondCoord_snd_eq_groupCoord
 -- name    : GlobalTheory.DescNorm.RigidW.rigidityTripleSecondCoord_snd_eq_groupCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:15:46.730437+00:00
 -- url     : https://prove2.me/theorems/90bf4b88-1989-5af9-bf2a-c9a584438ce6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2d.Thm_P2M_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_segG_pos__ccb8136f590d
 -- name    : P2M_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_segG_pos__ccb8136f590d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:35:19.932871+00:00
 -- url     : https://prove2.me/theorems/f32de328-edc6-53ad-bfb1-3d5a800a8ea1

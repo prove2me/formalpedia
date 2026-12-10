@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_43.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_no_mul
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.no_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:10:36.253493+00:00
 -- url     : https://prove2.me/theorems/fa43643c-0549-5acf-b22a-5c03349d6a15

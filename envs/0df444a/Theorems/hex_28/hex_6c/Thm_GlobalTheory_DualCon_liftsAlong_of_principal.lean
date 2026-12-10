@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_6c.Thm_GlobalTheory_DualCon_liftsAlong_of_principal
 -- name    : GlobalTheory.DualCon.liftsAlong_of_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:12:29.321548+00:00
 -- url     : https://prove2.me/theorems/286c31e9-b77e-50f8-93bf-d20f010f2bfb

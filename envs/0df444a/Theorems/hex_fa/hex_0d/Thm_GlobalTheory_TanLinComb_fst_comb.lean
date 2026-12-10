@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0d.Thm_GlobalTheory_TanLinComb_fst_comb
 -- name    : GlobalTheory.TanLinComb.fst_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:04:51.466288+00:00
 -- url     : https://prove2.me/theorems/fa0d4a38-c6d9-5fb8-a03a-3f22c90c7a3c

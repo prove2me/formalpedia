@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_72.Thm_Formalism_L2_Col_DetChrL_muDetOfLoc_of_leaves
 -- name    : Formalism.L2.Col.DetChrL.muDetOfLoc_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:22:01.30681+00:00
 -- url     : https://prove2.me/theorems/e672a0ab-73d2-5a09-8a8c-a69187115ddf

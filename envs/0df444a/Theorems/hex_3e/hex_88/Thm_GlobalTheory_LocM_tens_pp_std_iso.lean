@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_88.Thm_GlobalTheory_LocM_tens_pp_std_iso
 -- name    : GlobalTheory.LocM.tens.pp_std_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:44:42.34881+00:00
 -- url     : https://prove2.me/theorems/3e88d7c6-79b7-54c8-befa-a04dfd5ce4f1

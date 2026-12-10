@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_a0.Thm_Formalism_L2_Col_tfPiChar
 -- name    : Formalism.L2.Col.tfPiChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:11:38.188527+00:00
 -- url     : https://prove2.me/theorems/bea008e7-6385-556f-a97d-092989d93a1e

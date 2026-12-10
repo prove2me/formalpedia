@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f1.Thm_Formalism_L2_GlobalTheoryTheory_LemB_duCount_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.duCount_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:42:06.986315+00:00
 -- url     : https://prove2.me/theorems/8ef13798-77eb-587f-afd5-bd815b98c022

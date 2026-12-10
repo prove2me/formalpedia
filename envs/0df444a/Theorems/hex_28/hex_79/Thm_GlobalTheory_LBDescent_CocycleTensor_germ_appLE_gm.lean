@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_79.Thm_GlobalTheory_LBDescent_CocycleTensor_germ_appLE_gm
 -- name    : GlobalTheory.LBDescent.CocycleTensor.germ_appLE_gm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:55:56.047296+00:00
 -- url     : https://prove2.me/theorems/28794c14-ac5b-5190-b48b-e1760caa4c7b

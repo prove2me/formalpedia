@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a4.Thm_GlobalTheory_EllTraceProof_charpoly_eq_of_isConj
 -- name    : GlobalTheory.EllTraceProof.charpoly_eq_of_isConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:11:26.880514+00:00
 -- url     : https://prove2.me/theorems/fea42c27-30af-50bb-b6e1-6d06b11022d4

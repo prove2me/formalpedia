@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c7.Thm_GlobalTheory_ClsCoreFromMix_main
 -- name    : GlobalTheory.ClsCoreFromMix.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:58:58.635877+00:00
 -- url     : https://prove2.me/theorems/cdc7ba3d-6ed3-51ad-80da-bf1d68911865

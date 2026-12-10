@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_90.Thm_GlobalTheory_DualApprox_locallyOfFiniteType_stage
 -- name    : GlobalTheory.DualApprox.locallyOfFiniteType_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:35:40.707656+00:00
 -- url     : https://prove2.me/theorems/059067ce-6d3c-5aa3-9dd7-6a91575376f8

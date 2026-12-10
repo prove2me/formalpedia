@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_06.Thm_GlobalTheory_Unf_SigConv_mt_jX_eq
 -- name    : GlobalTheory.Unf.SigConv.mt_jX_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:42:07.983907+00:00
 -- url     : https://prove2.me/theorems/1b06da4e-3b25-5f00-b958-9bfe2871617e

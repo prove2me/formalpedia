@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_fc.Thm_GlobalTheory_T_exists_invariant_logarithm
 -- name    : GlobalTheory.T.exists_invariant_logarithm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:34:17.954058+00:00
 -- url     : https://prove2.me/theorems/1afc303b-7172-5ef7-a6fe-6ea83f0b9484

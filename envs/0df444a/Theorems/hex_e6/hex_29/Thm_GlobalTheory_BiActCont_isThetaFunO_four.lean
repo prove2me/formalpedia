@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_29.Thm_GlobalTheory_BiActCont_isThetaFunO_four
 -- name    : GlobalTheory.BiActCont.isThetaFunO_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:45:07.179371+00:00
 -- url     : https://prove2.me/theorems/e62966d0-7805-590d-b8a0-226729b11be1

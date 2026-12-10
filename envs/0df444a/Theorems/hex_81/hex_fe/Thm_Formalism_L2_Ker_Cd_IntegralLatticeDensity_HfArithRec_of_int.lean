@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_fe.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_HfArithRec_of_int
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.HfArithRec_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:00:05.203817+00:00
 -- url     : https://prove2.me/theorems/81fe355f-af71-58e9-8132-c1215edef5c2

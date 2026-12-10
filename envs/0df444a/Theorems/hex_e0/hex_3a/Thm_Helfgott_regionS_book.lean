@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3a.Thm_Helfgott_regionS_book
 -- name    : Helfgott.regionS_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T11:11:03.739167+00:00
 -- url     : https://prove2.me/theorems/e03a5e57-9d92-5404-9ab5-1b01ff3eea97

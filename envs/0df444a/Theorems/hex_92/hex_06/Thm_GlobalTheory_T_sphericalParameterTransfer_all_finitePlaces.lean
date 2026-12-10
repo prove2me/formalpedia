@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_06.Thm_GlobalTheory_T_sphericalParameterTransfer_all_finitePlaces
 -- name    : GlobalTheory.T.sphericalParameterTransfer_all_finitePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:10:48.551501+00:00
 -- url     : https://prove2.me/theorems/92060fb5-551a-501a-b052-f0c578b7f5f4

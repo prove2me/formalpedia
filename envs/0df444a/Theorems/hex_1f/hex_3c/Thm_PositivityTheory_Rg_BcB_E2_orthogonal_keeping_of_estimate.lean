@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3c.Thm_PositivityTheory_Rg_BcB_E2_orthogonal_keeping_of_estimate
 -- name    : PositivityTheory.Rg.BcB.E2.orthogonal_keeping_of_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:40:07.964578+00:00
 -- url     : https://prove2.me/theorems/1f3c5898-748c-5c88-a4ea-86b4ce6f6dfd

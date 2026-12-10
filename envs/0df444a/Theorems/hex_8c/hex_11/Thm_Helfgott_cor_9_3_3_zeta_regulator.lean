@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_11.Thm_Helfgott_cor_9_3_3_zeta_regulator
 -- name    : Helfgott.cor_9_3_3_zeta_regulator
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-09T08:18:54.263076+00:00
 -- url     : https://prove2.me/theorems/8c1151a4-6465-54ce-be10-9a2571fc5836

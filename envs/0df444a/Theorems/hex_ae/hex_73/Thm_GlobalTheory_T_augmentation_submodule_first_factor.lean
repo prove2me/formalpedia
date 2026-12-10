@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_73.Thm_GlobalTheory_T_augmentation_submodule_first_factor
 -- name    : GlobalTheory.T.augmentation_submodule_first_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:55:15.409452+00:00
 -- url     : https://prove2.me/theorems/ae73d567-e142-5790-8cbe-92b8b48a1d07

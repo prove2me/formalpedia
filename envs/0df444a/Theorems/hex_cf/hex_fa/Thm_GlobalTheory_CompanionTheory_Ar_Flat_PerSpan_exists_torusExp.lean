@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_fa.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PerSpan_exists_torusExp
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.exists_torusExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:19:48.568289+00:00
 -- url     : https://prove2.me/theorems/cffa8864-fedb-5eb1-a52c-b71e805c72e7

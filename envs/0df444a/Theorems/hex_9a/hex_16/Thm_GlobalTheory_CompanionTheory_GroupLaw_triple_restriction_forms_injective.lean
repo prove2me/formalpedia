@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_16.Thm_GlobalTheory_CompanionTheory_GroupLaw_triple_restriction_forms_injective
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.triple_restriction_forms_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:09:50.113646+00:00
 -- url     : https://prove2.me/theorems/9a164722-af39-5a83-b864-f1cf727169f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f7.Thm_GlobalTheory_DescNormU_germ_gen
 -- name    : GlobalTheory.DescNormU.germ_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:39:19.926623+00:00
 -- url     : https://prove2.me/theorems/e3f7a3cd-a2f9-536b-ab34-d5f072acfeca

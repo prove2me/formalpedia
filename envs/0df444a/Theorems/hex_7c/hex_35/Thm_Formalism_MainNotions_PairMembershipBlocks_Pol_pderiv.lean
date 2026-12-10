@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_35.Thm_Formalism_MainNotions_PairMembershipBlocks_Pol_pderiv
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Pol_pderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:33:58.53849+00:00
 -- url     : https://prove2.me/theorems/7c3585e2-f508-5376-b1a3-33a0390232c4

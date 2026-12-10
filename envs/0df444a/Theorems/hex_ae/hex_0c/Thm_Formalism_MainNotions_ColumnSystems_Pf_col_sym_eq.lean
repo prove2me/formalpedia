@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_0c.Thm_Formalism_MainNotions_ColumnSystems_Pf_col_sym_eq
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.col_sym_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:53:51.353315+00:00
 -- url     : https://prove2.me/theorems/ae0cb2ed-2fe9-5a24-a618-29ef1952c000

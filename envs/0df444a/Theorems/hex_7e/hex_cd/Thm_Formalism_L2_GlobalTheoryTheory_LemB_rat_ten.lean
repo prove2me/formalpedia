@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_cd.Thm_Formalism_L2_GlobalTheoryTheory_LemB_rat_ten
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.rat_ten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:10:14.871614+00:00
 -- url     : https://prove2.me/theorems/7ecd727c-478b-5f20-9a94-11e4575f2384

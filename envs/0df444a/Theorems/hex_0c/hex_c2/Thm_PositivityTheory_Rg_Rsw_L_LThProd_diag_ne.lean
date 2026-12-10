@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c2.Thm_PositivityTheory_Rg_Rsw_L_LThProd_diag_ne
 -- name    : PositivityTheory.Rg.Rsw.L.LThProd.diag_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:17:01.669257+00:00
 -- url     : https://prove2.me/theorems/0cc283e6-5f4a-5fc2-b9f3-77443fc8e3c8

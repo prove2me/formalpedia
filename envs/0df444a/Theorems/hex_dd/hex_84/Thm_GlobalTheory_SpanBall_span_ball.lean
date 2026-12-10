@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_84.Thm_GlobalTheory_SpanBall_span_ball
 -- name    : GlobalTheory.SpanBall.span_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:34:55.756318+00:00
 -- url     : https://prove2.me/theorems/dd847970-038b-5b69-95db-ae00dea3d67d

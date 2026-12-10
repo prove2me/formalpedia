@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_6e.Thm_Formalism_MainNotions_LetterSubstitution_XXg_sum
 -- name    : Formalism.MainNotions.LetterSubstitution.XXg_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:50:53.350901+00:00
 -- url     : https://prove2.me/theorems/466eed1e-882d-5318-bf1d-33ab960539fb

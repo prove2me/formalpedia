@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_05.Thm_GlobalTheory_LocM_tens_relAmple
 -- name    : GlobalTheory.LocM.tens.relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:40:36.471674+00:00
 -- url     : https://prove2.me/theorems/6a05c7ef-582a-5ffb-adaa-f0d8bb3624f1

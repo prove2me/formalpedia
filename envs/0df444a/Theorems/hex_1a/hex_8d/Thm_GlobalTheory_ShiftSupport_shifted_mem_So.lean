@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_8d.Thm_GlobalTheory_ShiftSupport_shifted_mem_So
 -- name    : GlobalTheory.ShiftSupport.shifted_mem_So
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:32:26.875816+00:00
 -- url     : https://prove2.me/theorems/1a8d7c7c-ef13-555c-9c24-c4ced0a09f4b

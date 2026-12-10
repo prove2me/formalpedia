@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_5a.Thm_GlobalTheory_T_isSchwartzBruhat_doubledPairSchrodingerFunction
 -- name    : GlobalTheory.T.isSchwartzBruhat_doubledPairSchrodingerFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:38:17.980458+00:00
 -- url     : https://prove2.me/theorems/625ad8c4-1337-5e6c-bc2f-980f72614e38

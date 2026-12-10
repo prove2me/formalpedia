@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_7f.Thm_GlobalTheory_CompanionTheory_PairMult_CenScal_center_UD_le
 -- name    : GlobalTheory.CompanionTheory.PairMult.CenScal.center_UD_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:49:15.710175+00:00
 -- url     : https://prove2.me/theorems/f17f6270-3c74-553a-bca1-aaa4930c53f0

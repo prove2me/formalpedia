@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b2.Thm_Kozyakin2026_example_bounded
 -- name    : Kozyakin2026.example_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:58:07.582804+00:00
 -- url     : https://prove2.me/theorems/d5b28a07-7301-5728-b6a7-b258ce4abd3e

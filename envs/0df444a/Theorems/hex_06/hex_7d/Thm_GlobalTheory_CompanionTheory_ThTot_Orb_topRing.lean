@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_7d.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_topRing
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.topRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:12:59.474409+00:00
 -- url     : https://prove2.me/theorems/067d7a76-dd1b-5705-aaac-463544677e83

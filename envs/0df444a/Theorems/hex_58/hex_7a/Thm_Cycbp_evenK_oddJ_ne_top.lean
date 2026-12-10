@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_7a.Thm_Cycbp_evenK_oddJ_ne_top
 -- name    : Cycbp.evenK_oddJ_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-10T07:26:09.849774+00:00
 -- url     : https://prove2.me/theorems/587a2c6e-ca43-538e-b7b8-e86dc8c69ea9

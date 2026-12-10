@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_28.Thm_GlobalTheory_Unf_EvalInv_ev_theta
 -- name    : GlobalTheory.Unf.EvalInv.ev_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:16:34.95566+00:00
 -- url     : https://prove2.me/theorems/8d28b374-9979-5ee5-826b-36736aaeffd6

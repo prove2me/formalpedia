@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a8.Thm_GlobalTheory_T_exists_affine_eigenframe_flag
 -- name    : GlobalTheory.T.exists_affine_eigenframe_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:43:49.628434+00:00
 -- url     : https://prove2.me/theorems/b7a87e21-8ea9-5955-94a4-cdd4e63d8dcc

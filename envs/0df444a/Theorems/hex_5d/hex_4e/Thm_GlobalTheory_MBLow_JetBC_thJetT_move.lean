@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_4e.Thm_GlobalTheory_MBLow_JetBC_thJetT_move
 -- name    : GlobalTheory.MBLow.JetBC.thJetT_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:21:17.320757+00:00
 -- url     : https://prove2.me/theorems/5d4ef829-7860-546a-92ea-3da4dab4d39b

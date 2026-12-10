@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_7c.Thm_GlobalTheory_T_familySection_span_pullbacks_unitBall
 -- name    : GlobalTheory.T.familySection_span_pullbacks_unitBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:11:36.699935+00:00
 -- url     : https://prove2.me/theorems/237c1915-ac28-5c9b-9e0a-4600166d64e0

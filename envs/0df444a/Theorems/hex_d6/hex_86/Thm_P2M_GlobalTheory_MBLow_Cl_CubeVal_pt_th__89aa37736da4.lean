@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_86.Thm_P2M_GlobalTheory_MBLow_Cl_CubeVal_pt_th__89aa37736da4
 -- name    : P2M_GlobalTheory_MBLow_Cl_CubeVal_pt_th__89aa37736da4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:37:35.472242+00:00
 -- url     : https://prove2.me/theorems/d686a915-2b0d-5d37-94a9-d9750f7343b6

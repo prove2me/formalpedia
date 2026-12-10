@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_42.Thm_GlobalTheory_CharKer_exists_pullTop_snd
 -- name    : GlobalTheory.CharKer.exists_pullTop_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:12:55.987222+00:00
 -- url     : https://prove2.me/theorems/7042b267-75ba-5f69-b0a7-0ad7c1d3f9db

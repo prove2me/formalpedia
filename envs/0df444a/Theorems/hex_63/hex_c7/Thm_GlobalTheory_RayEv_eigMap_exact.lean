@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c7.Thm_GlobalTheory_RayEv_eigMap_exact
 -- name    : GlobalTheory.RayEv.eigMap_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:20:23.468964+00:00
 -- url     : https://prove2.me/theorems/63c7ff0c-785c-5551-a5ca-d827849eadb0

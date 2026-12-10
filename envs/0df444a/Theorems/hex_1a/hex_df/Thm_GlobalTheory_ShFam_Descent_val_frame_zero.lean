@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_df.Thm_GlobalTheory_ShFam_Descent_val_frame_zero
 -- name    : GlobalTheory.ShFam.Descent.val_frame_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:29:32.162484+00:00
 -- url     : https://prove2.me/theorems/1adffd8e-d4c8-509a-a8d5-9105abc7a613

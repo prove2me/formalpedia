@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_6e.Thm_GlobalTheory_Mem_R3_prtW_le_hPart
 -- name    : GlobalTheory.Mem.R3.prtW_le_hPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:04:44.484476+00:00
 -- url     : https://prove2.me/theorems/036ee339-528d-55cd-a36e-7ae09118bebd

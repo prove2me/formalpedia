@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_da.Thm_GlobalTheory_Asc_FlatBaseL_fl_base_eq_contract
 -- name    : GlobalTheory.Asc.FlatBaseL.fl_base_eq_contract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:00:16.642497+00:00
 -- url     : https://prove2.me/theorems/19dab942-cd25-5636-b0f5-c14d9f85abd4

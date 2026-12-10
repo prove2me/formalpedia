@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_5a.Thm_GlobalTheory_T_augmentation_submodule_second_factor
 -- name    : GlobalTheory.T.augmentation_submodule_second_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:12:07.058398+00:00
 -- url     : https://prove2.me/theorems/155a266d-9041-5901-8c5a-e05a0f429657

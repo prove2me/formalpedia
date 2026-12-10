@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e9.Thm_GlobalTheory_ShFam_exists_srcFam
 -- name    : GlobalTheory.ShFam.exists_srcFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:09:54.474362+00:00
 -- url     : https://prove2.me/theorems/2ce9ad79-53be-59d6-8b2a-782592ceef9e

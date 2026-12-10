@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_83.Thm_GlobalTheory_CompanionTheory_Ar_Rec_ReadEx_exists_strictHenselian_absolutely_closed_local_ring
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.ReadEx.exists_strictHenselian_absolutely_closed_local_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:12:15.344845+00:00
 -- url     : https://prove2.me/theorems/8a836334-84a5-5d28-af11-5c8e7d7e2575

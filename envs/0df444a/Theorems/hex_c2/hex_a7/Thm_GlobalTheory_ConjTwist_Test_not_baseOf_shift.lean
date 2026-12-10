@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a7.Thm_GlobalTheory_ConjTwist_Test_not_baseOf_shift
 -- name    : GlobalTheory.ConjTwist.Test.not_baseOf_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:45:02.957275+00:00
 -- url     : https://prove2.me/theorems/c2a76593-173e-59ea-b051-85cfcfbb60d2

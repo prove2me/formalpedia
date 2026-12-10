@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_96.Thm_GlobalTheory_AdSpan_mem_span_thetaSet_of_holUpTo
 -- name    : GlobalTheory.AdSpan.mem_span_thetaSet_of_holUpTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:15:50.026745+00:00
 -- url     : https://prove2.me/theorems/73965d5e-35b9-5ced-a76b-64d1bf3744eb

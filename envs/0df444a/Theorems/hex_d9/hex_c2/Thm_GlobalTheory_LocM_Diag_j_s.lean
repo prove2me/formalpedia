@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c2.Thm_GlobalTheory_LocM_Diag_j_s
 -- name    : GlobalTheory.LocM.Diag.j_s
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:11:01.691782+00:00
 -- url     : https://prove2.me/theorems/d9c2aff6-0217-545b-b113-6d1214e58047

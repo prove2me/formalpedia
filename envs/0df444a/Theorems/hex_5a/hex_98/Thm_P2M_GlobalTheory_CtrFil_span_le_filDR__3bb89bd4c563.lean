@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_98.Thm_P2M_GlobalTheory_CtrFil_span_le_filDR__3bb89bd4c563
 -- name    : P2M_GlobalTheory_CtrFil_span_le_filDR__3bb89bd4c563
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:12:36.301547+00:00
 -- url     : https://prove2.me/theorems/5a987475-b247-548e-9027-5e69bda2db62

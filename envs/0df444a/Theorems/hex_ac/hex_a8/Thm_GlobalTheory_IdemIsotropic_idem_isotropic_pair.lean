@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a8.Thm_GlobalTheory_IdemIsotropic_idem_isotropic_pair
 -- name    : GlobalTheory.IdemIsotropic.idem_isotropic_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:00:48.649672+00:00
 -- url     : https://prove2.me/theorems/aca84521-353a-5f17-b143-ebfdc8967b3c

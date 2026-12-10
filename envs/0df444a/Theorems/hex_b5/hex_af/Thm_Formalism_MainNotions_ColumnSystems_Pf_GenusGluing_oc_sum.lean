@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_af.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_oc_sum
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.oc_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T04:51:21.70475+00:00
 -- url     : https://prove2.me/theorems/b5aff4b6-c6aa-5376-bfad-e26d16235a7d

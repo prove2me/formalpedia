@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_20.Thm_GlobalTheory_ConjTwist_BaseInhab_chrEq_pow
 -- name    : GlobalTheory.ConjTwist.BaseInhab.chrEq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:40:24.715089+00:00
 -- url     : https://prove2.me/theorems/1e2065cf-dec1-5f6a-89f9-26c398cab724

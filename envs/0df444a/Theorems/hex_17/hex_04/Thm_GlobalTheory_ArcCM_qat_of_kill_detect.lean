@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_04.Thm_GlobalTheory_ArcCM_qat_of_kill_detect
 -- name    : GlobalTheory.ArcCM.qat_of_kill_detect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:47:57.349365+00:00
 -- url     : https://prove2.me/theorems/17048abb-c374-5069-a530-73b9af2b2b02

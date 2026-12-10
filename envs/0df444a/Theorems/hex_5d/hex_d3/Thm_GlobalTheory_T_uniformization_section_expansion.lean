@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d3.Thm_GlobalTheory_T_uniformization_section_expansion
 -- name    : GlobalTheory.T.uniformization_section_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:35:15.560918+00:00
 -- url     : https://prove2.me/theorems/5dd38771-341c-5309-bfb9-fc775549737a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_db.Thm_GlobalTheory_T_exists_framed_chart_from_adelic_dictionary
 -- name    : GlobalTheory.T.exists_framed_chart_from_adelic_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:34:49.378877+00:00
 -- url     : https://prove2.me/theorems/a0db4e97-de40-55d1-8f11-b79a27abd634

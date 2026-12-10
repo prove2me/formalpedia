@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_01.Thm_GlobalTheory_T_tangent_linear_combination_isTangent
 -- name    : GlobalTheory.T.tangent_linear_combination_isTangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:10:19.8435+00:00
 -- url     : https://prove2.me/theorems/ab01ea2e-7a09-5198-a629-1289eba12d0c

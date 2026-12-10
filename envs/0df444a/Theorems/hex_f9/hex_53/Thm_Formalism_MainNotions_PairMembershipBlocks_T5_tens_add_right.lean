@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_53.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_tens_add_right
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.tens_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:32:59.012375+00:00
 -- url     : https://prove2.me/theorems/f9535234-b014-5c48-8b2f-34e2e5af46d1

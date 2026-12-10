@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_cc.Thm_GlobalTheory_T_continuousMean_vanishing_on_strips_at_one
 -- name    : GlobalTheory.T.continuousMean_vanishing_on_strips_at_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:04:44.79475+00:00
 -- url     : https://prove2.me/theorems/55cc5238-f039-522d-8922-9863a5f5042a

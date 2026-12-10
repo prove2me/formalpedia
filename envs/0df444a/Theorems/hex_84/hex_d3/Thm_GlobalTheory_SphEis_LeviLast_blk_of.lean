@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d3.Thm_GlobalTheory_SphEis_LeviLast_blk_of
 -- name    : GlobalTheory.SphEis.LeviLast.blk_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:12:44.420313+00:00
 -- url     : https://prove2.me/theorems/84d30fc5-308d-520b-b1a4-69eed1816d84

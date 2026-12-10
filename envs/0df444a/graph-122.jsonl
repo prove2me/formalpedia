@@ -660,9 +660,9 @@
 {"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsSeparatedOfIsQProjOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "ReciprocityTheory_DualLattices_LinPairStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "ReciprocityTheory_DualLattices_SubMemOfCompat", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
+{"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "ReciprocityTheory_DualLattices_TowerZeroSurjective", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsHodgeTateDatumFormalGroupCharactersStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_UniversalCharts_LePreimageOfNil", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "ReciprocityTheory_DualLattices_ExistsPrimitiveRoot", "via": ["solution", "statement"]}
@@ -674,7 +674,7 @@
 {"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_HopfPointMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_IsEigBasisIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_HodgeTateDatumHypothesesPeriodTower", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["statement"]}
+{"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartFH", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.exists_htd_characters_base", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RosVal", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BlockCasimirEqRealCasimirStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BlockCasimirEqRealCasimir", "via": ["statement"]}
@@ -5176,10 +5176,10 @@
 {"parent": "GlobalTheory.T.columnNormParameters_eq_natStepGap", "child": "Formalism_LocalToGlobal_Divisibility_NumbersLemmas", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Survey.CoverPinCounterexample.exists_trivial", "child": "Formalism_LocalToGlobal_IndefiniteReal_OneMapT", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Survey.CoverPinCounterexample.exists_trivial", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_FullIffBijective", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Survey.CoverPinCounterexample.exists_trivial", "child": "GlobalTheory.FrameBiextId.hA", "via": ["statement"]}
+{"parent": "GlobalTheory.Survey.CoverPinCounterexample.exists_trivial", "child": "GlobalTheory.FrameBiextId.hA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Survey.CoverPinCounterexample.exists_trivial", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_AdmissibleSmulIffOfCoprime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Survey.CoverPinCounterexample.exists_trivial", "child": "Development_AbelianVarietyTheory_Counterexamples_DegenerateExamples_ExistsCovPinIff", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Survey.CoverPinCounterexample.exists_trivial", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["statement"]}
+{"parent": "GlobalTheory.Survey.CoverPinCounterexample.exists_trivial", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Survey.CoverPinCounterexample.exists_trivial", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModuliSchemePolarizedAbelianLevelStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Survey.CoverPinCounterexample.exists_trivial", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDeltaDatumHigherLevel", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.colFam3_typesSep3_restrict_iff", "child": "Formalism_LocalToGlobal_Divisibility_HeckeCSDICommTrRep", "via": ["solution", "statement"]}
@@ -13432,7 +13432,7 @@
 {"parent": "GlobalTheory.RefPins.exists_pins_ref", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDiscreteSeriesExists_0140fb83f6ff0c4c", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RefPins.exists_pins_ref", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsHarmonicCoefficientMapAtWeights", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RefPins.exists_pins_ref", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelActionFramedPointsIsAction", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RefPins.exists_pins_ref", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
+{"parent": "GlobalTheory.RefPins.exists_pins_ref", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RefPins.exists_pins_ref", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAdelicSideOfModels", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RefPins.exists_pins_ref", "child": "Formalism_LocalToGlobal_UnitaryNorms_CharTied", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RefPins.exists_pins_ref", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsNumberFieldHeckeCharacterSqrtNormValues", "via": ["solution", "statement"]}

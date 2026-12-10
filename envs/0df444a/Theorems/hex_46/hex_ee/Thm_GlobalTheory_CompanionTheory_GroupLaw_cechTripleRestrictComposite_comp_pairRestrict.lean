@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ee.Thm_GlobalTheory_CompanionTheory_GroupLaw_cechTripleRestrictComposite_comp_pairRestrict
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.cechTripleRestrictComposite_comp_pairRestrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:12:49.543359+00:00
 -- url     : https://prove2.me/theorems/46ee00ec-717f-5de0-aab3-1b5f0154859b

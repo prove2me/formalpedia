@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_8b.Thm_GlobalTheory_NonFieldType_ratEmb_mem_GQ
 -- name    : GlobalTheory.NonFieldType.ratEmb_mem_GQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:12:06.713103+00:00
 -- url     : https://prove2.me/theorems/ea8be356-9e64-53eb-a96d-a8b41db1b4b6

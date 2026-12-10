@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_9e.Thm_GlobalTheory_T_thetaLifts_all_charts_eq_classSum
 -- name    : GlobalTheory.T.thetaLifts_all_charts_eq_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:46:17.993496+00:00
 -- url     : https://prove2.me/theorems/729ec5aa-23d6-5eee-a3d8-c77cef6de746

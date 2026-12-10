@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_32.Thm_GlobalTheory_LocM_rankOne_base_weight_eq_cmTheta
 -- name    : GlobalTheory.LocM.rankOne_base_weight_eq_cmTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:41:18.446543+00:00
 -- url     : https://prove2.me/theorems/24325563-dba5-51f4-ad68-a83bd42a2c1f

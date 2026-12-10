@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_19.Thm_GlobalTheory_ShFam_Descent_Val_unique
 -- name    : GlobalTheory.ShFam.Descent.Val.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:50:44.778737+00:00
 -- url     : https://prove2.me/theorems/c6198204-6c9c-5214-9dcf-bd800c1bd327

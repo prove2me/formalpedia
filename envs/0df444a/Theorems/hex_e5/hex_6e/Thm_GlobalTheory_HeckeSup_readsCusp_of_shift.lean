@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_6e.Thm_GlobalTheory_HeckeSup_readsCusp_of_shift
 -- name    : GlobalTheory.HeckeSup.readsCusp_of_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:03:57.980677+00:00
 -- url     : https://prove2.me/theorems/e56e240e-e582-5c04-b749-e295f57675ab

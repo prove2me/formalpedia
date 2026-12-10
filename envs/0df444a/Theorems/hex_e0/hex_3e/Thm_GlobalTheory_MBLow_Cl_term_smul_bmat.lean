@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3e.Thm_GlobalTheory_MBLow_Cl_term_smul_bmat
 -- name    : GlobalTheory.MBLow.Cl.term_smul_bmat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:07:39.548355+00:00
 -- url     : https://prove2.me/theorems/e03e97f3-f059-5d54-8131-a2304dcfe0b0

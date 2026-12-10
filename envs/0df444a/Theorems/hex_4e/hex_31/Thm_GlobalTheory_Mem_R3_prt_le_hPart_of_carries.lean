@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_31.Thm_GlobalTheory_Mem_R3_prt_le_hPart_of_carries
 -- name    : GlobalTheory.Mem.R3.prt_le_hPart_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:07:59.894616+00:00
 -- url     : https://prove2.me/theorems/4e3123b0-062f-524b-a450-6835acc70595

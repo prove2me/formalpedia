@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_47.Thm_Formalism_L2_GlobalTheoryTheory_ConcN_irr_of_tied_sizes
 -- name    : Formalism.L2.GlobalTheoryTheory.ConcN.irr_of_tied_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:20:27.621171+00:00
 -- url     : https://prove2.me/theorems/3647f87c-ddca-5894-a1b1-0093cc13fcfe

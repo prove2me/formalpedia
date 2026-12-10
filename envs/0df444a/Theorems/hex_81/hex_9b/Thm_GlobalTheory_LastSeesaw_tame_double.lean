@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_9b.Thm_GlobalTheory_LastSeesaw_tame_double
 -- name    : GlobalTheory.LastSeesaw.tame_double
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:15:48.464179+00:00
 -- url     : https://prove2.me/theorems/819b23c5-49e2-5e65-818e-9e7926a134d1

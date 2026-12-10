@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_09.Thm_GlobalTheory_FinPl_ExtAllPf_comb_eq_sum
 -- name    : GlobalTheory.FinPl.ExtAllPf.comb_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:18:59.674556+00:00
 -- url     : https://prove2.me/theorems/760961eb-e83d-5831-a66c-ac172c1faf66

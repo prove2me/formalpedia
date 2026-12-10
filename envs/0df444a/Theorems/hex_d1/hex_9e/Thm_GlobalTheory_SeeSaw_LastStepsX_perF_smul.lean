@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_9e.Thm_GlobalTheory_SeeSaw_LastStepsX_perF_smul
 -- name    : GlobalTheory.SeeSaw.LastStepsX.perF_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:14:24.796118+00:00
 -- url     : https://prove2.me/theorems/d19e0484-b63d-5797-bc3b-85a306035380

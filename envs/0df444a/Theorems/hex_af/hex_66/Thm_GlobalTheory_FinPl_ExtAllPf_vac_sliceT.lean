@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_66.Thm_GlobalTheory_FinPl_ExtAllPf_vac_sliceT
 -- name    : GlobalTheory.FinPl.ExtAllPf.vac_sliceT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:49:07.380804+00:00
 -- url     : https://prove2.me/theorems/af66594f-8ee6-591c-aea9-850dd96c8cef

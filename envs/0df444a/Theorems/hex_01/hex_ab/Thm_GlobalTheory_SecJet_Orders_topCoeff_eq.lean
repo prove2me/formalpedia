@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ab.Thm_GlobalTheory_SecJet_Orders_topCoeff_eq
 -- name    : GlobalTheory.SecJet.Orders.topCoeff_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:23:48.229432+00:00
 -- url     : https://prove2.me/theorems/01ab5312-a5c7-5b6c-afb3-cf33cda6178c

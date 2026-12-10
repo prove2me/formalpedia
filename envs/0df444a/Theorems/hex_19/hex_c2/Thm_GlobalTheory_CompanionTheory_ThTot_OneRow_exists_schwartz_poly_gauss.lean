@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c2.Thm_GlobalTheory_CompanionTheory_ThTot_OneRow_exists_schwartz_poly_gauss
 -- name    : GlobalTheory.CompanionTheory.ThTot.OneRow.exists_schwartz_poly_gauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:14:59.430849+00:00
 -- url     : https://prove2.me/theorems/19c2cdb7-9782-5813-b508-81b2fc5bcf12

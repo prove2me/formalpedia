@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_29.Thm_GlobalTheory_HTLat_Point_omegaCmp_apply
 -- name    : GlobalTheory.HTLat.Point.omegaCmp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:14:11.552299+00:00
 -- url     : https://prove2.me/theorems/bb29f6e4-5356-592e-b97b-53e47e826387

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_03.Thm_GlobalTheory_UnifTransfer_isMonHom_of_isGrpPullback
 -- name    : GlobalTheory.UnifTransfer.isMonHom_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:40:22.602963+00:00
 -- url     : https://prove2.me/theorems/0d030467-d3dd-51eb-9406-77c76b45402e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d2.Thm_GlobalTheory_Mem_Col2_HAt_Dil_diamond_on_hermitian_side
 -- name    : GlobalTheory.Mem.Col2.HAt.Dil.diamond_on_hermitian_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:09:43.917882+00:00
 -- url     : https://prove2.me/theorems/5dd21613-fee1-582f-94e5-497d2b695906

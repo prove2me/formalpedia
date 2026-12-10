@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_53.Thm_GlobalTheory_PDivGroup_finrank_rigExt
 -- name    : GlobalTheory.PDivGroup.finrank_rigExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:14:29.514324+00:00
 -- url     : https://prove2.me/theorems/49530272-57cc-53d8-8eef-241b71e90aba

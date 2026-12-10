@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_1f.Thm_GlobalTheory_DualOpen_isPushout_app_of_isPullback
 -- name    : GlobalTheory.DualOpen.isPushout_app_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:36:41.765741+00:00
 -- url     : https://prove2.me/theorems/5f1f6ae5-3e46-5ded-9429-58dd4423ed77

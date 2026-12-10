@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d2.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_compAt_mm
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.compAt_mm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:44:25.452008+00:00
 -- url     : https://prove2.me/theorems/87d28a2f-d718-566f-86c6-2b4ef06f442f

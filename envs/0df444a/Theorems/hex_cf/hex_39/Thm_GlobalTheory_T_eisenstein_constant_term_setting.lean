@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_39.Thm_GlobalTheory_T_eisenstein_constant_term_setting
 -- name    : GlobalTheory.T.eisenstein_constant_term_setting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:12:14.783244+00:00
 -- url     : https://prove2.me/theorems/cf39ae9f-c736-55f5-a1d5-788a704ed904

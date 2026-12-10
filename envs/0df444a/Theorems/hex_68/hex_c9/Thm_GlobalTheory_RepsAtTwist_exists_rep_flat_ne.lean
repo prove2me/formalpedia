@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c9.Thm_GlobalTheory_RepsAtTwist_exists_rep_flat_ne
 -- name    : GlobalTheory.RepsAtTwist.exists_rep_flat_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:24:00.124639+00:00
 -- url     : https://prove2.me/theorems/68c93241-3fca-55b5-8139-b660fe4f5a7a

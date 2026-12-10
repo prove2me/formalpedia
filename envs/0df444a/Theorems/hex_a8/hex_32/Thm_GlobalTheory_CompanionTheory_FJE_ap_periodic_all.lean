@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_32.Thm_GlobalTheory_CompanionTheory_FJE_ap_periodic_all
 -- name    : GlobalTheory.CompanionTheory.FJE.ap_periodic_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:05:05.624556+00:00
 -- url     : https://prove2.me/theorems/a832de36-39df-5905-bc06-75ff0411eadd

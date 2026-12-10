@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7a.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_reix_pow
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.reix_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:33:03.933237+00:00
 -- url     : https://prove2.me/theorems/847aeafe-2314-543c-bdf8-e3bbb2794d6d

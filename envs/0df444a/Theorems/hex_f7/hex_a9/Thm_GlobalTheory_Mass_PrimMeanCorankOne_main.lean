@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a9.Thm_GlobalTheory_Mass_PrimMeanCorankOne_main
 -- name    : GlobalTheory.Mass.PrimMeanCorankOne.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:09:13.125062+00:00
 -- url     : https://prove2.me/theorems/f7a976a2-aaf4-5b99-a388-d17b7be90399

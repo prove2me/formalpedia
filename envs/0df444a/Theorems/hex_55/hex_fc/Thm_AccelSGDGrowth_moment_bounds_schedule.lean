@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_fc.Thm_AccelSGDGrowth_moment_bounds_schedule
 -- name    : AccelSGDGrowth.moment_bounds_schedule
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T02:34:05.48474+00:00
 -- url     : https://prove2.me/theorems/55fcf749-387f-4654-beda-918ad3bf7a0c

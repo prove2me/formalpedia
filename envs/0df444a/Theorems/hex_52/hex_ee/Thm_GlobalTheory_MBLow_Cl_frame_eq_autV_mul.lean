@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ee.Thm_GlobalTheory_MBLow_Cl_frame_eq_autV_mul
 -- name    : GlobalTheory.MBLow.Cl.frame_eq_autV_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:10:33.679045+00:00
 -- url     : https://prove2.me/theorems/52eeac4f-f362-57c4-8bd3-5cab925be0af

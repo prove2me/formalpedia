@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c6.Thm_GlobalTheory_Obs_homLift
 -- name    : GlobalTheory.Obs.homLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:17:21.965616+00:00
 -- url     : https://prove2.me/theorems/2ac64bb8-4bde-50ce-b836-65b4d95bad38

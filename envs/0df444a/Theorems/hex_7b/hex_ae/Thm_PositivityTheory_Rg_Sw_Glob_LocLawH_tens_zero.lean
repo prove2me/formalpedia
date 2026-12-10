@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ae.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_tens_zero
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.tens_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:15:31.912694+00:00
 -- url     : https://prove2.me/theorems/7bae1141-fb41-52f8-997a-08bea22946f2

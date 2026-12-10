@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_cb.Thm_Formalism_L2_Ker_Cd_cardTau
 -- name    : Formalism.L2.Ker.Cd.cardTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:50:16.143675+00:00
 -- url     : https://prove2.me/theorems/91cbd9ca-9810-5c44-97e8-525b383c0b96

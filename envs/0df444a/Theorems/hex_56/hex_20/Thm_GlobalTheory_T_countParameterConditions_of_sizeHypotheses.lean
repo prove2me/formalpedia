@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_20.Thm_GlobalTheory_T_countParameterConditions_of_sizeHypotheses
 -- name    : GlobalTheory.T.countParameterConditions_of_sizeHypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:17:42.653073+00:00
 -- url     : https://prove2.me/theorems/56206a19-e4ea-5ec6-a449-7f0aad41a4cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ca.Thm_GlobalTheory_DualMult_mult_vE
 -- name    : GlobalTheory.DualMult.mult_vE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:08:54.684593+00:00
 -- url     : https://prove2.me/theorems/29caef83-0776-58b0-9c95-1a40ec0851b2

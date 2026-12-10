@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e2.Thm_GlobalTheory_CompanionTheory_Conc_translate_sq_mean_close
 -- name    : GlobalTheory.CompanionTheory.Conc.translate_sq_mean_close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:06:25.691125+00:00
 -- url     : https://prove2.me/theorems/d1e2217f-4eb7-5dcb-9f53-a769ef5f6cc4

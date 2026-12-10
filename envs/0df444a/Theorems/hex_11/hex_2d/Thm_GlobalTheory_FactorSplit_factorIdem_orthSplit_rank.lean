@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_2d.Thm_GlobalTheory_FactorSplit_factorIdem_orthSplit_rank
 -- name    : GlobalTheory.FactorSplit.factorIdem_orthSplit_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:14:41.136652+00:00
 -- url     : https://prove2.me/theorems/112d884c-f170-59ba-8659-01f8061dda54

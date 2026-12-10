@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_cf.Thm_GlobalTheory_LocM_idlAlong_eq_idealAlong
 -- name    : GlobalTheory.LocM.idlAlong_eq_idealAlong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:12:44.383268+00:00
 -- url     : https://prove2.me/theorems/81cf3b66-6cf7-5c04-aec1-d852a90d48fe

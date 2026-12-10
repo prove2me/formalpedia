@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d6.Thm_P2M_GlobalTheory_Unf_mt_mem_GQ_rat__012d62405fd0
 -- name    : P2M_GlobalTheory_Unf_mt_mem_GQ_rat__012d62405fd0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:41:52.580393+00:00
 -- url     : https://prove2.me/theorems/39d69e2c-2db5-592b-bca2-4e80d99f2008

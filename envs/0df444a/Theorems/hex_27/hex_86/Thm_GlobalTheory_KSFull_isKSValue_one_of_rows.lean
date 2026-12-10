@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_86.Thm_GlobalTheory_KSFull_isKSValue_one_of_rows
 -- name    : GlobalTheory.KSFull.isKSValue_one_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:05:58.360645+00:00
 -- url     : https://prove2.me/theorems/27864411-6606-5e9d-b9f9-28ab98b1ff97

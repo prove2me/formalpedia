@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a6.Thm_GlobalTheory_GLOneVol_cR_add
 -- name    : GlobalTheory.GLOneVol.cR_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:34:07.72464+00:00
 -- url     : https://prove2.me/theorems/67a613bc-e464-5de9-af11-418315d9dc06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d1.Thm_GlobalTheory_ShFam_PerLim_continuous_perFr
 -- name    : GlobalTheory.ShFam.PerLim.continuous_perFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:17:47.747477+00:00
 -- url     : https://prove2.me/theorems/4dd14533-a5a4-57f2-b205-dbf13a51cbe9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_59.Thm_GlobalTheory_Mem_Col2_HAt_Dil_move_mid
 -- name    : GlobalTheory.Mem.Col2.HAt.Dil.move_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:08:06.12017+00:00
 -- url     : https://prove2.me/theorems/6459c973-d401-52fa-ae6d-a033092e26fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_bb.Thm_GlobalTheory_SepRows_SepProof_topSep_of_classicalTheorems
 -- name    : GlobalTheory.SepRows.SepProof.topSep_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:08:12.134803+00:00
 -- url     : https://prove2.me/theorems/febb8350-64e4-542e-82bd-e9c4429b29b0

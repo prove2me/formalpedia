@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_39.Thm_GlobalTheory_FrameDescent_isUnit_of_comb
 -- name    : GlobalTheory.FrameDescent.isUnit_of_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:14:32.795543+00:00
 -- url     : https://prove2.me/theorems/9f3904c0-31b6-56bf-80cf-4849b4703b05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_34.Thm_GlobalTheory_SmoothLift_pairRes2_id_injective
 -- name    : GlobalTheory.SmoothLift.pairRes2_id_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:15:15.715625+00:00
 -- url     : https://prove2.me/theorems/2534c33c-5ea8-5b8d-8c76-6dd94e3882df

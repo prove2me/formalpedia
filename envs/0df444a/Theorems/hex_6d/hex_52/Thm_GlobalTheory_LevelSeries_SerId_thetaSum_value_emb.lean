@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_52.Thm_GlobalTheory_LevelSeries_SerId_thetaSum_value_emb
 -- name    : GlobalTheory.LevelSeries.SerId.thetaSum_value_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:28:46.522991+00:00
 -- url     : https://prove2.me/theorems/6d529800-9547-5a5d-bbd7-c7bd8ab68234

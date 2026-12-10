@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_90.Thm_GlobalTheory_GramAt_homT_one
 -- name    : GlobalTheory.GramAt.homT_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:08:30.501662+00:00
 -- url     : https://prove2.me/theorems/fc90c6e7-1120-505d-a1cc-4bdb5c2aee79

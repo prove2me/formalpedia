@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b9.Thm_GlobalTheory_Mem_SuppOffPlace_suppAt_of_trivial_off
 -- name    : GlobalTheory.Mem.SuppOffPlace.suppAt_of_trivial_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:31:14.901631+00:00
 -- url     : https://prove2.me/theorems/f7b9c522-0cfe-5dce-a0d4-6cb53c2b3509

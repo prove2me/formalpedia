@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_7a.Thm_PositivityTheory_PfSWUS_SwMatch_infFam_spec
 -- name    : PositivityTheory.PfSWUS.SwMatch.infFam_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:34:12.790035+00:00
 -- url     : https://prove2.me/theorems/c67ae480-3f84-54b1-b199-55754cbe95fe

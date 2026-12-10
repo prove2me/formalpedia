@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4d.Thm_GlobalTheory_divTied3_read
 -- name    : GlobalTheory.divTied3_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:41:39.433721+00:00
 -- url     : https://prove2.me/theorems/fd4d6587-4713-51c4-8a02-bdaa1680267e

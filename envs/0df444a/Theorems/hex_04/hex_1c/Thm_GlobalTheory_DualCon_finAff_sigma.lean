@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_1c.Thm_GlobalTheory_DualCon_finAff_sigma
 -- name    : GlobalTheory.DualCon.finAff_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:35:24.555185+00:00
 -- url     : https://prove2.me/theorems/041cc2fe-b30a-5adc-b18d-e9e39529fe11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3e.Thm_GlobalTheory_BdryUnitVal_unit_at_integral
 -- name    : GlobalTheory.BdryUnitVal.unit_at_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:11:28.39895+00:00
 -- url     : https://prove2.me/theorems/ad3e5f9d-5005-5177-aa30-04c0476341d0

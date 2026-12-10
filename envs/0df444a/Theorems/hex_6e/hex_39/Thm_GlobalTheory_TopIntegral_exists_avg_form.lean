@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_39.Thm_GlobalTheory_TopIntegral_exists_avg_form
 -- name    : GlobalTheory.TopIntegral.exists_avg_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:22:47.673636+00:00
 -- url     : https://prove2.me/theorems/6e392f5e-ce74-511e-8c16-1c48f7e4335f

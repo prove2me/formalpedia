@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0a.Thm_PositivityTheory_Rg_Sw_Glob_derivOne
 -- name    : PositivityTheory.Rg.Sw.Glob.derivOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:27:10.03332+00:00
 -- url     : https://prove2.me/theorems/c80a65fa-f03c-5d5a-b6e1-dd600764b936

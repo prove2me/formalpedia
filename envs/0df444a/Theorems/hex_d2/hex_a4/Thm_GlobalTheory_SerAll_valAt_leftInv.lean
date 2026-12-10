@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_a4.Thm_GlobalTheory_SerAll_valAt_leftInv
 -- name    : GlobalTheory.SerAll.valAt_leftInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:19:43.065029+00:00
 -- url     : https://prove2.me/theorems/d2a4aad2-b047-562d-b08b-23339fa683e7

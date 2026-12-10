@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f4.Thm_GlobalTheory_Mem_EigCarry_carries_of_hasEig
 -- name    : GlobalTheory.Mem.EigCarry.carries_of_hasEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:48:19.482709+00:00
 -- url     : https://prove2.me/theorems/e6f467b3-9746-5b2b-b945-6f88ba25447b

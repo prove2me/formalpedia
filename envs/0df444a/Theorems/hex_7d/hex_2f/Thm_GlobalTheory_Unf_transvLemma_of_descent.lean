@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_2f.Thm_GlobalTheory_Unf_transvLemma_of_descent
 -- name    : GlobalTheory.Unf.transvLemma_of_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:24:52.058395+00:00
 -- url     : https://prove2.me/theorems/7d2ff607-0cc8-515a-89cf-8c28e19da387

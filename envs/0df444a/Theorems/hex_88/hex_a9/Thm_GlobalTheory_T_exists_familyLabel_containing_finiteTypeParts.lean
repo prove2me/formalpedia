@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a9.Thm_GlobalTheory_T_exists_familyLabel_containing_finiteTypeParts
 -- name    : GlobalTheory.T.exists_familyLabel_containing_finiteTypeParts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T16:02:43.367993+00:00
 -- url     : https://prove2.me/theorems/88a9890d-20d4-584a-86d6-7a007c740c92

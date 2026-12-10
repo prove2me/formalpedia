@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_74.Thm_PositivityTheory_Rg_Rsw_L_LFixW_block_matrix_apply_inl_inl_alt
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.block_matrix_apply_inl_inl_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:46:20.498299+00:00
 -- url     : https://prove2.me/theorems/f374d17d-3baf-5de2-8753-583d926af6d1

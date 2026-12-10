@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e4.Thm_UpperTheory_Lit_Rallis_SWFinSpan_swSec_mem_finiteDimensional
 -- name    : UpperTheory.Lit.Rallis.SWFinSpan.swSec_mem_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:35:03.383555+00:00
 -- url     : https://prove2.me/theorems/05e4457d-57b8-5757-9723-46d1daeb6a59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8d.Thm_GlobalTheory_GtBasis_isTangent_scale
 -- name    : GlobalTheory.GtBasis.isTangent_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:37:02.222854+00:00
 -- url     : https://prove2.me/theorems/5b8d0744-d83b-50ac-971e-c7cdaf03de4e

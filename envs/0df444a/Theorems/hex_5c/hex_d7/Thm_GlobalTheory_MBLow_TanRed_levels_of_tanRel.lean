@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d7.Thm_GlobalTheory_MBLow_TanRed_levels_of_tanRel
 -- name    : GlobalTheory.MBLow.TanRed.levels_of_tanRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:04:27.365025+00:00
 -- url     : https://prove2.me/theorems/5cd7864f-59c9-579f-8b67-ce883e82b542

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_41.Thm_GlobalTheory_RayEv_coe_eigMap
 -- name    : GlobalTheory.RayEv.coe_eigMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:40:34.900169+00:00
 -- url     : https://prove2.me/theorems/84412f3b-6c2b-5c75-83de-c61f6fce044b

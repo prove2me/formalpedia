@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_2f.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_pull_smul
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.pull_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:07:47.160815+00:00
 -- url     : https://prove2.me/theorems/502f780f-3e64-567b-a9b0-c5aafc35ef30

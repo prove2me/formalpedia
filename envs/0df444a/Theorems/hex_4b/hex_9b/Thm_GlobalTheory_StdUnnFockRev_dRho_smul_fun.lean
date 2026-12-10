@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_9b.Thm_GlobalTheory_StdUnnFockRev_dRho_smul_fun
 -- name    : GlobalTheory.StdUnnFockRev.dRho_smul_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:16:17.618766+00:00
 -- url     : https://prove2.me/theorems/4b9bd761-0487-59f8-909b-09752271b173

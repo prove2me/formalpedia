@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_be.Thm_Formalism_MainNotions_ColumnSystems_Pf_tg_eval_odd
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.tg_eval_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:34:04.107489+00:00
 -- url     : https://prove2.me/theorems/13be663c-b501-5d2f-8f51-3094ede090b5

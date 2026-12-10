@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_30.Thm_Formalism_MainNotions_PairMembershipBlocks_oneT_oneT
 -- name    : Formalism.MainNotions.PairMembershipBlocks.oneT_oneT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:10:11.120627+00:00
 -- url     : https://prove2.me/theorems/2f30dcfd-28f3-52c9-ad70-dc1cb7ddef34

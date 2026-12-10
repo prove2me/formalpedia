@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_42.Thm_GlobalTheory_VanStalk_van_eq_top
 -- name    : GlobalTheory.VanStalk.van_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:53:08.317003+00:00
 -- url     : https://prove2.me/theorems/00427270-5ac4-5a00-8580-0be3e47c1c92

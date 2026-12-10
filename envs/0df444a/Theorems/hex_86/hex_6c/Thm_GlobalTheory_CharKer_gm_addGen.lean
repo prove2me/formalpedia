@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_6c.Thm_GlobalTheory_CharKer_gm_addGen
 -- name    : GlobalTheory.CharKer.gm_addGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:45:18.041392+00:00
 -- url     : https://prove2.me/theorems/866c87b2-62fe-5956-b9eb-ab04d26385d9

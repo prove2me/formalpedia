@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_77.Thm_GlobalTheory_MixTargetProof_mixedTarget
 -- name    : GlobalTheory.MixTargetProof.mixedTarget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:46:35.195757+00:00
 -- url     : https://prove2.me/theorems/fd7782da-8a79-504d-92f3-dd13cbed7a29

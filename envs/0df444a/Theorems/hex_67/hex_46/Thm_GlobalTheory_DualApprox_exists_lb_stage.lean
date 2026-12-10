@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_46.Thm_GlobalTheory_DualApprox_exists_lb_stage
 -- name    : GlobalTheory.DualApprox.exists_lb_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:36:25.309026+00:00
 -- url     : https://prove2.me/theorems/67465009-c8aa-575d-8cbf-a287b13b1c08

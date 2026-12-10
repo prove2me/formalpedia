@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_00.Thm_GlobalTheory_SeeSawStep_trc_smul
 -- name    : GlobalTheory.SeeSawStep.trc_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:20:09.068608+00:00
 -- url     : https://prove2.me/theorems/720067e6-4afe-55fa-9236-2102d1c8566f

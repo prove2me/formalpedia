@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c0.Thm_GlobalTheory_VanStalk_eq_of_forall_prime
 -- name    : GlobalTheory.VanStalk.eq_of_forall_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:17:57.709729+00:00
 -- url     : https://prove2.me/theorems/88c0d871-4c2b-5368-adc7-d2d52a67ee6d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f7.Thm_GlobalTheory_SecJet_Orders_vh_sec_ne_zero
 -- name    : GlobalTheory.SecJet.Orders.vh_sec_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:23:26.389912+00:00
 -- url     : https://prove2.me/theorems/02f7c3b6-9bfd-55f7-8421-71eabf62625a

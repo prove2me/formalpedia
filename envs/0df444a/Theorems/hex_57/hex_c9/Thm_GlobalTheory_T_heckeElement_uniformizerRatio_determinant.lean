@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c9.Thm_GlobalTheory_T_heckeElement_uniformizerRatio_determinant
 -- name    : GlobalTheory.T.heckeElement_uniformizerRatio_determinant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:41:27.424868+00:00
 -- url     : https://prove2.me/theorems/57c98768-534c-5f9c-9517-9f5c33631ac0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_61.Thm_GlobalTheory_SecJet_Orders_mem_idealOfVars_sq
 -- name    : GlobalTheory.SecJet.Orders.mem_idealOfVars_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:22:24.248878+00:00
 -- url     : https://prove2.me/theorems/6a610483-97ae-58b3-8525-8c4fff53f0ef

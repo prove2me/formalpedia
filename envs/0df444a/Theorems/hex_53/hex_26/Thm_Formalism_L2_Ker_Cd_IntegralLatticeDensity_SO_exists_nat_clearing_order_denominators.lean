@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_26.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_exists_nat_clearing_order_denominators
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.exists_nat_clearing_order_denominators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:31:03.865405+00:00
 -- url     : https://prove2.me/theorems/532625bc-6ad3-550a-93fe-c61ad7662c34

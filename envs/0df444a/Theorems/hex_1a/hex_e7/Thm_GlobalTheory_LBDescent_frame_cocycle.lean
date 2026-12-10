@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e7.Thm_GlobalTheory_LBDescent_frame_cocycle
 -- name    : GlobalTheory.LBDescent.frame_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:47:05.985216+00:00
 -- url     : https://prove2.me/theorems/1ae7a49e-dc13-5b11-9d50-bd83ae0c31b1

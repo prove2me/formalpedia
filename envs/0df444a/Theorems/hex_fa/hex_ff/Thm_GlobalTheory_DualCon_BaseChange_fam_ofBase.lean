@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ff.Thm_GlobalTheory_DualCon_BaseChange_fam_ofBase
 -- name    : GlobalTheory.DualCon.BaseChange.fam_ofBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:15:54.811484+00:00
 -- url     : https://prove2.me/theorems/faff4fb2-2548-515b-a3c3-3b348cc831bd

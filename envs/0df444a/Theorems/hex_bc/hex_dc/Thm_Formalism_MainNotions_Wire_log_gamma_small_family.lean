@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_dc.Thm_Formalism_MainNotions_Wire_log_gamma_small_family
 -- name    : Formalism.MainNotions.Wire.log_gamma_small_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:40:10.906744+00:00
 -- url     : https://prove2.me/theorems/bcdc991f-51cc-52ed-ab67-088d99624068

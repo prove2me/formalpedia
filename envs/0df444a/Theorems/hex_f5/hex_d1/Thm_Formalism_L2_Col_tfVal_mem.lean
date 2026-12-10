@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d1.Thm_Formalism_L2_Col_tfVal_mem
 -- name    : Formalism.L2.Col.tfVal_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:13:02.203173+00:00
 -- url     : https://prove2.me/theorems/f5d10c7e-9f13-57fb-a5ee-d5de8986d7c5

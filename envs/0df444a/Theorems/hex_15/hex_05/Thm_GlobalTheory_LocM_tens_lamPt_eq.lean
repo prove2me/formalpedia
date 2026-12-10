@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_05.Thm_GlobalTheory_LocM_tens_lamPt_eq
 -- name    : GlobalTheory.LocM.tens.lamPt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:42:02.708219+00:00
 -- url     : https://prove2.me/theorems/1505ef19-352a-583a-9f9d-b0f5447eb2c5

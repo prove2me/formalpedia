@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0d.Thm_GlobalTheory_PtNorm_norm_le_of_isInt
 -- name    : GlobalTheory.PtNorm.norm_le_of_isInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:08:12.962568+00:00
 -- url     : https://prove2.me/theorems/d00d495d-4d54-5d4f-b64c-a3c7e58f6ceb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_1f.Thm_PositivityTheory_Rg_Rsw_L_LFixW_one_ll
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.one_ll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:39:06.643549+00:00
 -- url     : https://prove2.me/theorems/b51f4f77-ebef-5cd7-bc6d-dbce11ea46d9

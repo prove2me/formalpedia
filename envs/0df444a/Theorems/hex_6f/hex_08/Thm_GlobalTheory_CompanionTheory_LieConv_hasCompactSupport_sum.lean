@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_08.Thm_GlobalTheory_CompanionTheory_LieConv_hasCompactSupport_sum
 -- name    : GlobalTheory.CompanionTheory.LieConv.hasCompactSupport_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:39:44.789772+00:00
 -- url     : https://prove2.me/theorems/6f08ab28-10e3-5df2-aa27-bb157293dc54

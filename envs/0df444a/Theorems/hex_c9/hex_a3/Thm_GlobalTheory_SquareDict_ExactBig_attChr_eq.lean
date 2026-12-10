@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a3.Thm_GlobalTheory_SquareDict_ExactBig_attChr_eq
 -- name    : GlobalTheory.SquareDict.ExactBig.attChr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:14:55.176138+00:00
 -- url     : https://prove2.me/theorems/c9a3399a-249a-530c-afe6-0d62a53c207e

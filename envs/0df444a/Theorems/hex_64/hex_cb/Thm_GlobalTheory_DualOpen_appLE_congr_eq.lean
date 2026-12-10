@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_cb.Thm_GlobalTheory_DualOpen_appLE_congr_eq
 -- name    : GlobalTheory.DualOpen.appLE_congr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:41:28.15968+00:00
 -- url     : https://prove2.me/theorems/64cbb641-7e7c-5696-8792-b0ba3eb6ca6a

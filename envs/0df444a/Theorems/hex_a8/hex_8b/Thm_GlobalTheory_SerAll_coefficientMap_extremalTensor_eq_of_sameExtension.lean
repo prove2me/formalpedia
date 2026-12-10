@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8b.Thm_GlobalTheory_SerAll_coefficientMap_extremalTensor_eq_of_sameExtension
 -- name    : GlobalTheory.SerAll.coefficientMap_extremalTensor_eq_of_sameExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:19:29.085396+00:00
 -- url     : https://prove2.me/theorems/a88bcf86-3211-5f8a-bc2e-fc4ff0ef08c3

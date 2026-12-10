@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_24.Thm_GlobalTheory_WeilContF_adeleJoin_zero_zero
 -- name    : GlobalTheory.WeilContF.adeleJoin_zero_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:13:02.227245+00:00
 -- url     : https://prove2.me/theorems/7424b4e2-171d-5c1a-9c8b-491ff4a9bc03

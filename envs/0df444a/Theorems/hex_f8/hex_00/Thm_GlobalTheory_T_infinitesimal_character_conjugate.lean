@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_00.Thm_GlobalTheory_T_infinitesimal_character_conjugate
 -- name    : GlobalTheory.T.infinitesimal_character_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:03:41.960166+00:00
 -- url     : https://prove2.me/theorems/f800ee61-453e-50da-8efb-1de8066d3232

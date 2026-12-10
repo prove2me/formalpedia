@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_47.Thm_Formalism_MainNotions_PairMembershipBlocks_liftE_apply
 -- name    : Formalism.MainNotions.PairMembershipBlocks.liftE_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:35:47.157972+00:00
 -- url     : https://prove2.me/theorems/2347fa51-a789-5662-bf4d-b9903b170392

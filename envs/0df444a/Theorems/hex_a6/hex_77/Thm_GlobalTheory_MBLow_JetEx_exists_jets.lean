@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_77.Thm_GlobalTheory_MBLow_JetEx_exists_jets
 -- name    : GlobalTheory.MBLow.JetEx.exists_jets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:12:47.852238+00:00
 -- url     : https://prove2.me/theorems/a6777d97-b686-5477-b2a5-25dca843a105

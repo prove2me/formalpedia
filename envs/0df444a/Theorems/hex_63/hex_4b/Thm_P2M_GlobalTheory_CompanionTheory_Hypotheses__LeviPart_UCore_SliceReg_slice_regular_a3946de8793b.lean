@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_4b.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_SliceReg_slice_regular_a3946de8793b
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_SliceReg_slice_regular_a3946de8793b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:39:26.606059+00:00
 -- url     : https://prove2.me/theorems/634ba301-95fb-57b2-a2bb-8e9e04567c0a

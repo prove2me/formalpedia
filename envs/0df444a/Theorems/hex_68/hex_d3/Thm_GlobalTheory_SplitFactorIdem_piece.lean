@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d3.Thm_GlobalTheory_SplitFactorIdem_piece
 -- name    : GlobalTheory.SplitFactorIdem.piece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:14:12.560334+00:00
 -- url     : https://prove2.me/theorems/68d3976d-2f22-51ad-ad17-233dd62f060a

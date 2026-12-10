@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b3.Thm_GlobalTheory_Obs_restrictO_bijective_of_basis
 -- name    : GlobalTheory.Obs.restrictO_bijective_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:14:14.524614+00:00
 -- url     : https://prove2.me/theorems/68b30e44-4da5-5dc3-a2d1-7958d6238b97

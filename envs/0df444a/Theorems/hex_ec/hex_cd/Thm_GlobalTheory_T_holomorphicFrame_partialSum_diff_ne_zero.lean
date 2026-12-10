@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_cd.Thm_GlobalTheory_T_holomorphicFrame_partialSum_diff_ne_zero
 -- name    : GlobalTheory.T.holomorphicFrame_partialSum_diff_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:19:54.078222+00:00
 -- url     : https://prove2.me/theorems/eccdf68a-49e1-55b5-bf5f-cf597b8329f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c9.Thm_GlobalTheory_T_finiteDimensional_slowlyIncreasing_killed_capelliPolynomials
 -- name    : GlobalTheory.T.finiteDimensional_slowlyIncreasing_killed_capelliPolynomials
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:17:06.758653+00:00
 -- url     : https://prove2.me/theorems/34c9c369-48b9-5dce-8006-6fc32dc63a13

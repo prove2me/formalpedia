@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_5e.Thm_GlobalTheory_DiagThetaRule_absA_conj
 -- name    : GlobalTheory.DiagThetaRule.absA_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:11:47.531887+00:00
 -- url     : https://prove2.me/theorems/4c5e2652-861f-5579-8041-31ae428d0a99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a4.Thm_GlobalTheory_ContrKernel_continuous_kappa
 -- name    : GlobalTheory.ContrKernel.continuous_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:51:23.245202+00:00
 -- url     : https://prove2.me/theorems/69a480c1-a9d5-5ed6-8894-5b6ebb4c2fe9

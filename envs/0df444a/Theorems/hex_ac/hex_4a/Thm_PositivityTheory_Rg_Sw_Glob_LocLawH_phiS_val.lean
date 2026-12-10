@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_4a.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_phiS_val
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.phiS_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:16:47.146233+00:00
 -- url     : https://prove2.me/theorems/ac4a8f3d-2679-5693-a536-1aa16aca59d3

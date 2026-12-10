@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_42.Thm_GlobalTheory_T_ikedaMap_schrodinger_partialIntegral
 -- name    : GlobalTheory.T.ikedaMap_schrodinger_partialIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T07:08:33.788688+00:00
 -- url     : https://prove2.me/theorems/0f42b914-b243-5675-bc93-588161561d39

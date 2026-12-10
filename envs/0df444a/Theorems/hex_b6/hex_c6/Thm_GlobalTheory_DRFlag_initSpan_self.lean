@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c6.Thm_GlobalTheory_DRFlag_initSpan_self
 -- name    : GlobalTheory.DRFlag.initSpan_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:43:55.211423+00:00
 -- url     : https://prove2.me/theorems/b6c6178e-d952-56c8-807f-6bde5c2c36f4

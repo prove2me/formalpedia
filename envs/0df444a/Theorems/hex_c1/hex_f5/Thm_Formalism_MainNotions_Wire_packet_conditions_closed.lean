@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_f5.Thm_Formalism_MainNotions_Wire_packet_conditions_closed
 -- name    : Formalism.MainNotions.Wire.packet_conditions_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:43:55.994324+00:00
 -- url     : https://prove2.me/theorems/c1f50a7b-c6fa-5d63-b2a8-fd34447e2bc8

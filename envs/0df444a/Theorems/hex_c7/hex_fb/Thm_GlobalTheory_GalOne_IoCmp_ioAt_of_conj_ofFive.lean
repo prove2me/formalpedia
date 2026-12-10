@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_fb.Thm_GlobalTheory_GalOne_IoCmp_ioAt_of_conj_ofFive
 -- name    : GlobalTheory.GalOne.IoCmp.ioAt_of_conj_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:30:16.686285+00:00
 -- url     : https://prove2.me/theorems/c7fb32e2-291d-53ed-9b3f-8131cb35184e

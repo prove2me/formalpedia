@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_6b.Thm_GlobalTheory_LiftUnfold_thF_eq_classSum_ofFive
 -- name    : GlobalTheory.LiftUnfold.thF_eq_classSum_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:08:44.896781+00:00
 -- url     : https://prove2.me/theorems/8a6b454c-334d-5265-94c7-6688c516c13a

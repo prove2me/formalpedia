@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_30.Thm_Formalism_L2_Ker_Cd_emb_on_K
 -- name    : Formalism.L2.Ker.Cd.emb_on_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:51:54.166924+00:00
 -- url     : https://prove2.me/theorems/6630bd9e-6c6c-5e28-9779-21e1df7ec118

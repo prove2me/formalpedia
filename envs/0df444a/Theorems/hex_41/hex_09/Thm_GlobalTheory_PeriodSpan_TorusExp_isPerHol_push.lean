@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_09.Thm_GlobalTheory_PeriodSpan_TorusExp_isPerHol_push
 -- name    : GlobalTheory.PeriodSpan.TorusExp.isPerHol_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:37:36.93561+00:00
 -- url     : https://prove2.me/theorems/4109fdc7-7984-586f-a3fa-a6ce49abadec

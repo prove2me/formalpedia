@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ad.Thm_Formalism_L2_Col_til_tmv_rec
 -- name    : Formalism.L2.Col.til_tmv_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:09:09.377274+00:00
 -- url     : https://prove2.me/theorems/a0ad7867-7ab4-598c-bf43-239d85f025e8

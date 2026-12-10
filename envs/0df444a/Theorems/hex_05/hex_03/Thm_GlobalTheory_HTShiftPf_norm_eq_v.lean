@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_03.Thm_GlobalTheory_HTShiftPf_norm_eq_v
 -- name    : GlobalTheory.HTShiftPf.norm_eq_v
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:17:47.678866+00:00
 -- url     : https://prove2.me/theorems/0503fcff-a60c-5a34-adaa-5c9f9b664a57

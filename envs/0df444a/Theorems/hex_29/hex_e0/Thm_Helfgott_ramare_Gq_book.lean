@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e0.Thm_Helfgott_ramare_Gq_book
 -- name    : Helfgott.ramare_Gq_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T16:00:51.592071+00:00
 -- url     : https://prove2.me/theorems/29e00e1b-377c-5948-9cb0-d2cdcf3ea9e9

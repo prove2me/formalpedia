@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_da.Thm_Formalism_MainNotions_PairMembershipBlocks_oneT_monomial
 -- name    : Formalism.MainNotions.PairMembershipBlocks.oneT_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:09:36.356663+00:00
 -- url     : https://prove2.me/theorems/99daca54-c263-536b-aaee-73c2aac8f417

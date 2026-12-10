@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_9c.Thm_GlobalTheory_AutGrowth_tame_of_autForm
 -- name    : GlobalTheory.AutGrowth.tame_of_autForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:03:09.707338+00:00
 -- url     : https://prove2.me/theorems/949c46fb-7c27-56f9-bd90-459e5108d608

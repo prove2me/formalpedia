@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_99.Thm_GlobalTheory_AscFlatEquiFB_bx_cs
 -- name    : GlobalTheory.AscFlatEquiFB.bx_cs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:11:02.348954+00:00
 -- url     : https://prove2.me/theorems/099961f3-4441-52ab-a7c9-de01cc829600

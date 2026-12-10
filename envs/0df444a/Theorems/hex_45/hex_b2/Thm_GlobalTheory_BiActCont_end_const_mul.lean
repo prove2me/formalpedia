@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b2.Thm_GlobalTheory_BiActCont_end_const_mul
 -- name    : GlobalTheory.BiActCont.end_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:35:40.066156+00:00
 -- url     : https://prove2.me/theorems/45b27843-24d9-59cb-b873-378a52f65015

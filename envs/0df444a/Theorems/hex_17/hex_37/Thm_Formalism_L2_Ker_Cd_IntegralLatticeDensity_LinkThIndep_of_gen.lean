@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_37.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_LinkThIndep_of_gen
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.LinkThIndep_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T05:43:46.282724+00:00
 -- url     : https://prove2.me/theorems/17374615-3f25-552c-8144-f657033eb6b6

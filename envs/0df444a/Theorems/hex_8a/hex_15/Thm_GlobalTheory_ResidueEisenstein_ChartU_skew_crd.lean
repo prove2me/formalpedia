@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_15.Thm_GlobalTheory_ResidueEisenstein_ChartU_skew_crd
 -- name    : GlobalTheory.ResidueEisenstein.ChartU.skew_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:17:28.582715+00:00
 -- url     : https://prove2.me/theorems/8a15dabd-368a-596a-8349-250ea4afe832

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f2.Thm_UpperTheory_ConvolutionTheory_R_Ac2_sum_bd
 -- name    : UpperTheory.ConvolutionTheory.R.Ac2.sum_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:40:13.819864+00:00
 -- url     : https://prove2.me/theorems/17f2bb1a-6b96-540c-aa8f-5ac01a29ad2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_68.Thm_Formalism_L2_Ker_Cd_tensPow_mem
 -- name    : Formalism.L2.Ker.Cd.tensPow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:50:00.278518+00:00
 -- url     : https://prove2.me/theorems/c86853d9-ad0d-5154-9655-6a6fae9d99c6

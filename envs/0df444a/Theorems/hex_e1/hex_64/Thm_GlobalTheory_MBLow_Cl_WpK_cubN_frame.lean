@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_64.Thm_GlobalTheory_MBLow_Cl_WpK_cubN_frame
 -- name    : GlobalTheory.MBLow.Cl.WpK.cubN_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:09:06.423593+00:00
 -- url     : https://prove2.me/theorems/e164e770-6a3e-5c11-a4c5-9ddb2199466c

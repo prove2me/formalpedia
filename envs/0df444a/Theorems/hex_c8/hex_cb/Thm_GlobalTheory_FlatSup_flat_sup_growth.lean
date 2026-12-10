@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_cb.Thm_GlobalTheory_FlatSup_flat_sup_growth
 -- name    : GlobalTheory.FlatSup.flat_sup_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:51:31.448577+00:00
 -- url     : https://prove2.me/theorems/c8cb0e2a-c2cc-55b3-b79e-d4d013962feb

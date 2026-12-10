@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_28.Thm_Formalism_L2_DIV_BridgeRowsK_toT
 -- name    : Formalism.L2.DIV.BridgeRowsK.toT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:11:00.73774+00:00
 -- url     : https://prove2.me/theorems/8528f031-f3ba-5a67-8c7a-83c9ee914809

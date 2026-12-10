@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_2b.Thm_PositivityTheory_Rg_BcB_E2_conv_eq_ker
 -- name    : PositivityTheory.Rg.BcB.E2.conv_eq_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:34:41.623278+00:00
 -- url     : https://prove2.me/theorems/3a2b8915-273a-5825-a4de-a7553adeaf37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_7d.Thm_GlobalTheory_Core_Rk_ResKill_dblInt_smul_left
 -- name    : GlobalTheory.Core.Rk.ResKill.dblInt_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:38:42.111811+00:00
 -- url     : https://prove2.me/theorems/c27d84b8-dbf4-5827-8853-a08200b56cd1

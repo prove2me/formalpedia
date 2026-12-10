@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_82.Thm_Formalism_MainNotions_ColumnSystems_Pf_identity_lift_normal_homog
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.identity_lift_normal_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:41:31.970779+00:00
 -- url     : https://prove2.me/theorems/948277ef-cf65-54f6-8509-444db5304548

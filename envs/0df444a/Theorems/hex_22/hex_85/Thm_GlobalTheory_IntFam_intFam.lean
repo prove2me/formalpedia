@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_85.Thm_GlobalTheory_IntFam_intFam
 -- name    : GlobalTheory.IntFam.intFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:17:49.961276+00:00
 -- url     : https://prove2.me/theorems/22853bc0-722b-5d1c-8853-1e24705784fa

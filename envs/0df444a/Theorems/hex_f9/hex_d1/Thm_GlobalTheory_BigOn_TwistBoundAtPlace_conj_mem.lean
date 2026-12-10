@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d1.Thm_GlobalTheory_BigOn_TwistBoundAtPlace_conj_mem
 -- name    : GlobalTheory.BigOn.TwistBoundAtPlace.conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:42:31.778378+00:00
 -- url     : https://prove2.me/theorems/f9d1277f-b8b9-5969-a903-8db14f9fd78a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b3.Thm_Formalism_L2_Ker_Cd_Base_isomOK
 -- name    : Formalism.L2.Ker.Cd.Base.isomOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:03:45.884234+00:00
 -- url     : https://prove2.me/theorems/1bb3e959-443d-5daf-a32c-f057283f7f75

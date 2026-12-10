@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_bc.Thm_GlobalTheory_T_place_shift_of_dieudonne
 -- name    : GlobalTheory.T.place_shift_of_dieudonne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:38:42.361543+00:00
 -- url     : https://prove2.me/theorems/3abc346f-33d1-579a-8081-bbccac33857f

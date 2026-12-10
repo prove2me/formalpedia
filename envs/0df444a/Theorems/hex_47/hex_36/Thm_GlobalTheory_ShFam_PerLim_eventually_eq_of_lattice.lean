@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_36.Thm_GlobalTheory_ShFam_PerLim_eventually_eq_of_lattice
 -- name    : GlobalTheory.ShFam.PerLim.eventually_eq_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:16:51.195379+00:00
 -- url     : https://prove2.me/theorems/473643cc-47c8-5302-9880-e0ca04759f8b

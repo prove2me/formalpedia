@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b4.Thm_CrystallinePoints_Pd_eq_top_of_residue
 -- name    : CrystallinePoints.Pd.eq_top_of_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:20:10.715793+00:00
 -- url     : https://prove2.me/theorems/b2b48df8-ce11-5ef8-b190-d969aa713f02

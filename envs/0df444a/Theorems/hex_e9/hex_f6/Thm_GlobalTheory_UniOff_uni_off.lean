@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f6.Thm_GlobalTheory_UniOff_uni_off
 -- name    : GlobalTheory.UniOff.uni_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T07:15:40.42343+00:00
 -- url     : https://prove2.me/theorems/e9f6f616-15fe-5635-8ebe-9cd28cb24ae3

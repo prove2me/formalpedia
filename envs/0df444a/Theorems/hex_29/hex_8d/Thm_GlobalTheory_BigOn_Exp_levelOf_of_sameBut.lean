@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_8d.Thm_GlobalTheory_BigOn_Exp_levelOf_of_sameBut
 -- name    : GlobalTheory.BigOn.Exp.levelOf_of_sameBut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:51:37.533405+00:00
 -- url     : https://prove2.me/theorems/298d24dc-8015-5bed-bb27-e87285edfd9c

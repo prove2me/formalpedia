@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_2e.Thm_GlobalTheory_SecJet_Orders_fst_comp_alg
 -- name    : GlobalTheory.SecJet.Orders.fst_comp_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:42:40.842264+00:00
 -- url     : https://prove2.me/theorems/ff2edd4f-0b05-592c-843f-0fd0067ed7ca

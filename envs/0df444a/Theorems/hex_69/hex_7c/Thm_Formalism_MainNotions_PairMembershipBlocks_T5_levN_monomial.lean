@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_7c.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_levN_monomial
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.levN_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:32:31.207594+00:00
 -- url     : https://prove2.me/theorems/697cf498-b056-5fde-a086-13f883d60141

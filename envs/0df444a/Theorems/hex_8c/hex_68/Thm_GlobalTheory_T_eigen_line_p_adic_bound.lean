@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_68.Thm_GlobalTheory_T_eigen_line_p_adic_bound
 -- name    : GlobalTheory.T.eigen_line_p_adic_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:36:02.733768+00:00
 -- url     : https://prove2.me/theorems/8c68ccba-d1ab-5c10-ba89-464f3c40dee6

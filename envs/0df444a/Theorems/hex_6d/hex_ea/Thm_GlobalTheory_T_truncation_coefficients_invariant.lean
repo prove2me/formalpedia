@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ea.Thm_GlobalTheory_T_truncation_coefficients_invariant
 -- name    : GlobalTheory.T.truncation_coefficients_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:37:43.733006+00:00
 -- url     : https://prove2.me/theorems/6dea0857-3d40-5c1e-af41-c57cc56c9c7e

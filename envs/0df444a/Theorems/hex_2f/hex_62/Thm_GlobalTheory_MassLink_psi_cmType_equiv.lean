@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_62.Thm_GlobalTheory_MassLink_psi_cmType_equiv
 -- name    : GlobalTheory.MassLink.psi_cmType_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:26:57.594702+00:00
 -- url     : https://prove2.me/theorems/2f6271a1-699c-5a06-9b03-17beeb09189d

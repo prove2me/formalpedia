@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_58.Thm_PositivityTheory_Rg_Sw_Glob_WEq_perm_exists
 -- name    : PositivityTheory.Rg.Sw.Glob.WEq.perm_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:46:16.561021+00:00
 -- url     : https://prove2.me/theorems/71585cdf-7351-56b7-aae1-e818bdce8489

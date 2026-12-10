@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_72.Thm_Formalism_L2_GlobalTheoryTheory_LemB_rat_diag
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.rat_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:34:40.939782+00:00
 -- url     : https://prove2.me/theorems/59721ee1-7f04-5535-8484-70c58e4c2ed8

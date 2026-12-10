@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_96.Thm_GlobalTheory_Mem_R3_LiftBrg_EtaSupp_finE_prV_eq_one
 -- name    : GlobalTheory.Mem.R3.LiftBrg.EtaSupp.finE_prV_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:13:51.219109+00:00
 -- url     : https://prove2.me/theorems/b496ca27-e81e-583c-84cf-a7b6c3ac6018

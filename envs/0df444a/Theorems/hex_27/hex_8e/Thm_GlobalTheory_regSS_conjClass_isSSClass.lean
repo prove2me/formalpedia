@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_8e.Thm_GlobalTheory_regSS_conjClass_isSSClass
 -- name    : GlobalTheory.regSS_conjClass_isSSClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:42:57.272181+00:00
 -- url     : https://prove2.me/theorems/278ea165-60a3-5b4f-ab34-f54a9c58b634

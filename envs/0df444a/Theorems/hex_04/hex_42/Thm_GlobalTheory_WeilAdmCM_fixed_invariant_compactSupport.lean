@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_42.Thm_GlobalTheory_WeilAdmCM_fixed_invariant_compactSupport
 -- name    : GlobalTheory.WeilAdmCM.fixed_invariant_compactSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:36:13.204503+00:00
 -- url     : https://prove2.me/theorems/0442c9ed-c588-5ba0-81e9-50c24c4514e6

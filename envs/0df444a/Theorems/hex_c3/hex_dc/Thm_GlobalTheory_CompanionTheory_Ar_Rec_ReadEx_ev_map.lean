@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_dc.Thm_GlobalTheory_CompanionTheory_Ar_Rec_ReadEx_ev_map
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.ReadEx.ev_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:37:16.305739+00:00
 -- url     : https://prove2.me/theorems/c3dcad74-acf2-5380-999d-84ecb9dba9c0

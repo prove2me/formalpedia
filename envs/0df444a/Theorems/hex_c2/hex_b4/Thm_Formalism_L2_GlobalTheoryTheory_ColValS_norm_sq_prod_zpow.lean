@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b4.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_norm_sq_prod_zpow
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.norm_sq_prod_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:30:32.635572+00:00
 -- url     : https://prove2.me/theorems/c2b41d66-bb21-597b-9227-ad4bf64dd715

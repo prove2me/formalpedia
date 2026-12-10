@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_70.Thm_GlobalTheory_UnipKill_killsScaled
 -- name    : GlobalTheory.UnipKill.killsScaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:35:40.333381+00:00
 -- url     : https://prove2.me/theorems/a470470d-a70d-5322-87ab-6c7d4cf25e19

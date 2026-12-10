@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_0d.Thm_GlobalTheory_T_deformation_retracts_of_kodaira_spencer_zero
 -- name    : GlobalTheory.T.deformation_retracts_of_kodaira_spencer_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:15:10.281074+00:00
 -- url     : https://prove2.me/theorems/520d8265-4781-5214-9516-955e27db49ea

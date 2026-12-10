@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_2f.Thm_GlobalTheory_T_exists_maximalCompact_reduction_standardFrame
 -- name    : GlobalTheory.T.exists_maximalCompact_reduction_standardFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:11:41.888741+00:00
 -- url     : https://prove2.me/theorems/da2f9c82-0721-538d-b11a-58591d1f4461

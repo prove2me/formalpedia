@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d6.Thm_LeeHildebrand2026_ex2_pure_missed
 -- name    : LeeHildebrand2026.ex2_pure_missed
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:28:38.508721+00:00
 -- url     : https://prove2.me/theorems/aad67bf7-ff07-5d92-9a63-4bf2ce053c60

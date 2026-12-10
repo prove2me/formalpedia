@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_3e.Thm_GlobalTheory_DualCon_SameLocal_injective_app_of_section
 -- name    : GlobalTheory.DualCon.SameLocal.injective_app_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:49:47.000564+00:00
 -- url     : https://prove2.me/theorems/9b3e2d5f-199b-51ed-8c4a-4c0d55cc5047

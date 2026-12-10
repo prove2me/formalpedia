@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_2d.Thm_GlobalTheory_T_adelicFixator_eq_unipotentRadical_mul_commonFixator
 -- name    : GlobalTheory.T.adelicFixator_eq_unipotentRadical_mul_commonFixator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:04:10.0541+00:00
 -- url     : https://prove2.me/theorems/262d1842-a2cb-53f0-8c10-cdcb24f3569b

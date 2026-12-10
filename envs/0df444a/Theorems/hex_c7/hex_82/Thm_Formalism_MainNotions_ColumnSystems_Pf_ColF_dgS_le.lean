@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_82.Thm_Formalism_MainNotions_ColumnSystems_Pf_ColF_dgS_le
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ColF.dgS_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:32:48.005171+00:00
 -- url     : https://prove2.me/theorems/c7822d50-35b5-5246-ad9c-913b05cb8dea

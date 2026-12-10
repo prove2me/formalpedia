@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_65.Thm_GlobalTheory_CrysLift_eq_of_isPull2
 -- name    : GlobalTheory.CrysLift.eq_of_isPull2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:45:49.041417+00:00
 -- url     : https://prove2.me/theorems/d9659c6d-3fa9-5520-af55-83ec80333b89

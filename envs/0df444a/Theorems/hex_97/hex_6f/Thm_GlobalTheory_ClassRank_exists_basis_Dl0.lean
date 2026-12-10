@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_6f.Thm_GlobalTheory_ClassRank_exists_basis_Dl0
 -- name    : GlobalTheory.ClassRank.exists_basis_Dl0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:51:35.210916+00:00
 -- url     : https://prove2.me/theorems/976f395c-1afe-5b4d-826e-1d22397085ca

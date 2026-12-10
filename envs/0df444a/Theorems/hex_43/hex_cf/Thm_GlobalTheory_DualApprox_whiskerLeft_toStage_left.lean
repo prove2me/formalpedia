@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_cf.Thm_GlobalTheory_DualApprox_whiskerLeft_toStage_left
 -- name    : GlobalTheory.DualApprox.whiskerLeft_toStage_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:16:18.009104+00:00
 -- url     : https://prove2.me/theorems/43cf7160-f3a3-5957-9e79-017aeedbcad6

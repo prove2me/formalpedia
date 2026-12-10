@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f9.Thm_GlobalTheory_HeckeSup_heckeOn_actW_cl
 -- name    : GlobalTheory.HeckeSup.heckeOn_actW_cl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:50:22.37348+00:00
 -- url     : https://prove2.me/theorems/27f9d38b-1ab7-59c4-85ee-f7e02a355416

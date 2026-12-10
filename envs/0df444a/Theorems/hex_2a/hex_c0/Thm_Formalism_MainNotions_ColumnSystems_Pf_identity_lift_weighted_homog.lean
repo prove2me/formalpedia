@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c0.Thm_Formalism_MainNotions_ColumnSystems_Pf_identity_lift_weighted_homog
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.identity_lift_weighted_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:01:15.99643+00:00
 -- url     : https://prove2.me/theorems/2ac0a670-df3c-5e40-9a16-508f5104eeb8

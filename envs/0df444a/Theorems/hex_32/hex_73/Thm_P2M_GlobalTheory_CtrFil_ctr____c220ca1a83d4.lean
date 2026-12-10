@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_73.Thm_P2M_GlobalTheory_CtrFil_ctr____c220ca1a83d4
 -- name    : P2M_GlobalTheory_CtrFil_ctr____c220ca1a83d4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:17:38.498537+00:00
 -- url     : https://prove2.me/theorems/3273068b-7153-5f1c-ab8c-b11df6c6f01e

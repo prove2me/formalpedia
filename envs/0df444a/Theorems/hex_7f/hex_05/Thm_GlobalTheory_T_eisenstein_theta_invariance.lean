@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_05.Thm_GlobalTheory_T_eisenstein_theta_invariance
 -- name    : GlobalTheory.T.eisenstein_theta_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:52:14.120042+00:00
 -- url     : https://prove2.me/theorems/7f056a50-173c-59e0-ace6-f9ce486b62de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_0b.Thm_GlobalTheory_Unf_EvalInv_fund_lt_top
 -- name    : GlobalTheory.Unf.EvalInv.fund_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:18:54.728141+00:00
 -- url     : https://prove2.me/theorems/ae0b53c5-5592-5d58-a8b1-b078b2650c1d

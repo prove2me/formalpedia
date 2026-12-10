@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e0.Thm_GlobalTheory_ShearLift_exists_lift_shear
 -- name    : GlobalTheory.ShearLift.exists_lift_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:18:29.405793+00:00
 -- url     : https://prove2.me/theorems/aae04250-6454-5bc0-80bc-bab48bff583d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_70.Thm_Formalism_MainNotions_PairMembershipBlocks_thDrop_of
 -- name    : Formalism.MainNotions.PairMembershipBlocks.thDrop_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:09:36.438818+00:00
 -- url     : https://prove2.me/theorems/af703133-9518-5716-a9fe-127494a6786b

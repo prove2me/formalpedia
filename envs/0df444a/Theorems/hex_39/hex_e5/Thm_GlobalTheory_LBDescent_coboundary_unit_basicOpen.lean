@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e5.Thm_GlobalTheory_LBDescent_coboundary_unit_basicOpen
 -- name    : GlobalTheory.LBDescent.coboundary_unit_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:47:02.973615+00:00
 -- url     : https://prove2.me/theorems/39e54a51-e54e-56ff-9c72-0c107e945d98

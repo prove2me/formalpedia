@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c3.Thm_P2M_GlobalTheory_FlatProdValue_mixT_smul__d35fac518282
 -- name    : P2M_GlobalTheory_FlatProdValue_mixT_smul__d35fac518282
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:36:42.639892+00:00
 -- url     : https://prove2.me/theorems/c7c38dbc-31fe-5627-8ec5-2e37ba5dbc3e

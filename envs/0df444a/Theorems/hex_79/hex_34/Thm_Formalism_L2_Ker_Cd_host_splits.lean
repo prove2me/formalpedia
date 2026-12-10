@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_34.Thm_Formalism_L2_Ker_Cd_host_splits
 -- name    : Formalism.L2.Ker.Cd.host_splits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:50:13.393408+00:00
 -- url     : https://prove2.me/theorems/79346028-3143-5da2-a890-611d822dff23

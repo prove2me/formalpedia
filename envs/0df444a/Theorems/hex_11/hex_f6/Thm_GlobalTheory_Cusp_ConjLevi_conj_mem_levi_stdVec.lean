@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f6.Thm_GlobalTheory_Cusp_ConjLevi_conj_mem_levi_stdVec
 -- name    : GlobalTheory.Cusp.ConjLevi.conj_mem_levi_stdVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:02:15.236908+00:00
 -- url     : https://prove2.me/theorems/11f69652-71bd-5196-a9b6-390910d8ba50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d5.Thm_GlobalTheory_CodimOne_mem_preimage_sup_of_ringKrullDim_stalk_le_one
 -- name    : GlobalTheory.CodimOne.mem_preimage_sup_of_ringKrullDim_stalk_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:37:11.461157+00:00
 -- url     : https://prove2.me/theorems/a7d5a836-6e19-5065-a7f3-bd6f577154c9

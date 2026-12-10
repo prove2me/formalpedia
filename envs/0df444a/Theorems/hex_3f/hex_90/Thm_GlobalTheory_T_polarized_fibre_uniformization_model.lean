@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_90.Thm_GlobalTheory_T_polarized_fibre_uniformization_model
 -- name    : GlobalTheory.T.polarized_fibre_uniformization_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:08:21.523972+00:00
 -- url     : https://prove2.me/theorems/3f90ce0a-7e03-59ff-bbe5-eabd02287186

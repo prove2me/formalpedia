@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_0f.Thm_Formalism_MainNotions_PairMembershipBlocks_max_three_le_add
 -- name    : Formalism.MainNotions.PairMembershipBlocks.max_three_le_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:39:16.383043+00:00
 -- url     : https://prove2.me/theorems/5a0f9833-6c68-5741-b482-0613cf137ae7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b4.Thm_GlobalTheory_CentralLevelMove_exists_const_n
 -- name    : GlobalTheory.CentralLevelMove.exists_const_n
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:03:10.648277+00:00
 -- url     : https://prove2.me/theorems/fab4e358-8892-5fd6-9a43-ff0ce919968b

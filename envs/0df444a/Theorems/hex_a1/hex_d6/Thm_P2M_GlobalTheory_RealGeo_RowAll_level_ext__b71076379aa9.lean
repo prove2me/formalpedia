@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d6.Thm_P2M_GlobalTheory_RealGeo_RowAll_level_ext__b71076379aa9
 -- name    : P2M_GlobalTheory_RealGeo_RowAll_level_ext__b71076379aa9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:40:12.423774+00:00
 -- url     : https://prove2.me/theorems/a1d68418-eab8-5808-9355-0a75e4e89771

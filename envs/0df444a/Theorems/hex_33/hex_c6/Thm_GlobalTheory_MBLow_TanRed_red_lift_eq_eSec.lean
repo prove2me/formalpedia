@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c6.Thm_GlobalTheory_MBLow_TanRed_red_lift_eq_eSec
 -- name    : GlobalTheory.MBLow.TanRed.red_lift_eq_eSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:11:59.59575+00:00
 -- url     : https://prove2.me/theorems/33c68fde-29f2-571b-bce7-af9191c74dc1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ef.Thm_GlobalTheory_LocM_At_isFlagCl_flagCl
 -- name    : GlobalTheory.LocM.At.isFlagCl_flagCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:11:46.366405+00:00
 -- url     : https://prove2.me/theorems/0aef0cc0-ce0e-5ba7-954f-8e0b69a5478c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_37.Thm_GlobalTheory_SquareAlg_qA_cart_frSum
 -- name    : GlobalTheory.SquareAlg.qA_cart_frSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:16:25.00949+00:00
 -- url     : https://prove2.me/theorems/d537def3-ff8d-53a1-afcf-ad84a583636d

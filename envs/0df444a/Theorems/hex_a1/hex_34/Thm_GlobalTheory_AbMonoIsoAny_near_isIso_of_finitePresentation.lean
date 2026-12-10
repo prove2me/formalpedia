@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_34.Thm_GlobalTheory_AbMonoIsoAny_near_isIso_of_finitePresentation
 -- name    : GlobalTheory.AbMonoIsoAny.near_isIso_of_finitePresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:12:36.219736+00:00
 -- url     : https://prove2.me/theorems/a1349932-8777-5ee1-ae03-b2f62c03f08b

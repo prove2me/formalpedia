@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_12.Thm_GlobalTheory_T_exists_lieEigenBasis_of_integralFramedPoint
 -- name    : GlobalTheory.T.exists_lieEigenBasis_of_integralFramedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:08:08.267464+00:00
 -- url     : https://prove2.me/theorems/4212debe-aec8-5881-baae-95a1fea363bd

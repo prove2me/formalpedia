@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_da.Thm_GlobalTheory_FinPl_DatumBack_datumBack
 -- name    : GlobalTheory.FinPl.DatumBack.datumBack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:05:17.388095+00:00
 -- url     : https://prove2.me/theorems/23da8dea-6abd-5bf2-8fb5-27f5eaa017bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_63.Thm_GlobalTheory_T_kodairaSpencerUniqueValue_abelianScheme_commRing
 -- name    : GlobalTheory.T.kodairaSpencerUniqueValue_abelianScheme_commRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:36:14.676709+00:00
 -- url     : https://prove2.me/theorems/71633826-09cd-591c-ba4e-bf9629fb3732

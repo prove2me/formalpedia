@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_dd.Thm_P2M_GlobalTheory_SphEis_LeviLast_adMat_one__833b8f3d9132
 -- name    : P2M_GlobalTheory_SphEis_LeviLast_adMat_one__833b8f3d9132
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:11:04.76649+00:00
 -- url     : https://prove2.me/theorems/8ddd48ad-3e60-522f-8183-6f9d844b9278

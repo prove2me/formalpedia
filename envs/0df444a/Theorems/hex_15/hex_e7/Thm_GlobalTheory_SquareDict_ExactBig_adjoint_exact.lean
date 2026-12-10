@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e7.Thm_GlobalTheory_SquareDict_ExactBig_adjoint_exact
 -- name    : GlobalTheory.SquareDict.ExactBig.adjoint_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:12:22.393298+00:00
 -- url     : https://prove2.me/theorems/15e7f311-3fae-5e86-8d2a-ae7529f07827
