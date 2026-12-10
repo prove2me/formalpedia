@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e6.Thm_GlobalTheory_GramAt_exists_patT_equiv
 -- name    : GlobalTheory.GramAt.exists_patT_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:16:42.529907+00:00
 -- url     : https://prove2.me/theorems/bfe6d8d3-8760-5061-be3e-9e9b31f10daf

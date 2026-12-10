@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d4.Thm_GlobalTheory_NabBC_span_image_span
 -- name    : GlobalTheory.NabBC.span_image_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:40:15.768045+00:00
 -- url     : https://prove2.me/theorems/72d485ea-d616-5fad-a65a-702cfaf48232

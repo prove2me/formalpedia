@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_7a.Thm_GlobalTheory_T_cech_hyper_cohomology_affine_lattice_cover
 -- name    : GlobalTheory.T.cech_hyper_cohomology_affine_lattice_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:58:55.401379+00:00
 -- url     : https://prove2.me/theorems/937a45a1-94d0-54f0-87a3-f7ecb4cebdbe

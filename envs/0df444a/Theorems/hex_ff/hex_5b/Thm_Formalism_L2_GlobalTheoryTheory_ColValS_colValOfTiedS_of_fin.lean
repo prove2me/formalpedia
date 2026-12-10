@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_5b.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_colValOfTiedS_of_fin
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.colValOfTiedS_of_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:18:52.108871+00:00
 -- url     : https://prove2.me/theorems/ff5bfe2d-7dcb-54ed-8d35-443e928c33ac

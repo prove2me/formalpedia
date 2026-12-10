@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_65.Thm_GlobalTheory_FockVecSum_fockVec_eq_sum_alt
 -- name    : GlobalTheory.FockVecSum.fockVec_eq_sum_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:12:25.447185+00:00
 -- url     : https://prove2.me/theorems/c46563e7-f5e3-5870-9cf4-ab6a2d3474e7

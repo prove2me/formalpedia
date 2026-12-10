@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_78.Thm_GlobalTheory_PolFan_pullR_mem_psdCone
 -- name    : GlobalTheory.PolFan.pullR_mem_psdCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:46:29.627776+00:00
 -- url     : https://prove2.me/theorems/7b786bca-a538-57b7-ab9b-8be181d0c4c3

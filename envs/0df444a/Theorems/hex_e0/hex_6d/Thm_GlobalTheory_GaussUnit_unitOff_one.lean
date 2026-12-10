@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_6d.Thm_GlobalTheory_GaussUnit_unitOff_one
 -- name    : GlobalTheory.GaussUnit.unitOff_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:12:21.194154+00:00
 -- url     : https://prove2.me/theorems/e06da3d8-6d52-5964-a674-3f9c94c807e9

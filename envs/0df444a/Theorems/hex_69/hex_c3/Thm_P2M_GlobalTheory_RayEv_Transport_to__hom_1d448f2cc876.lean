@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c3.Thm_P2M_GlobalTheory_RayEv_Transport_to__hom_1d448f2cc876
 -- name    : P2M_GlobalTheory_RayEv_Transport_to__hom_1d448f2cc876
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:59:21.76947+00:00
 -- url     : https://prove2.me/theorems/69c396db-3c58-5e80-bfc1-1f051154adac

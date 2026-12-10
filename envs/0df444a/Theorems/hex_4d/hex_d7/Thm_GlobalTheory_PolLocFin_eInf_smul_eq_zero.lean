@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d7.Thm_GlobalTheory_PolLocFin_eInf_smul_eq_zero
 -- name    : GlobalTheory.PolLocFin.eInf_smul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:02:14.633527+00:00
 -- url     : https://prove2.me/theorems/4dd748b4-6388-5f94-b1ad-e5bf40f28190

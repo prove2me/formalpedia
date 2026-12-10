@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_84.Thm_GlobalTheory_Vanishing_ProdNe_eq_zero_of_germ_eq_zero
 -- name    : GlobalTheory.Vanishing.ProdNe.eq_zero_of_germ_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:58:26.345676+00:00
 -- url     : https://prove2.me/theorems/c284c67c-d5b4-5402-9193-2a1f2c552a58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_90.Thm_GlobalTheory_TopLevelP_mem_multT_withP
 -- name    : GlobalTheory.TopLevelP.mem_multT_withP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:01:00.386079+00:00
 -- url     : https://prove2.me/theorems/a8901a76-4c90-5e5a-847b-0a67381e26b7

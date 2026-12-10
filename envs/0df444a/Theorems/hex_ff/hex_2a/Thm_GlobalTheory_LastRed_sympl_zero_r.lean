@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_2a.Thm_GlobalTheory_LastRed_sympl_zero_r
 -- name    : GlobalTheory.LastRed.sympl_zero_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:45:18.595309+00:00
 -- url     : https://prove2.me/theorems/ff2a1854-53d2-5409-abe8-bdabd2cb30bc

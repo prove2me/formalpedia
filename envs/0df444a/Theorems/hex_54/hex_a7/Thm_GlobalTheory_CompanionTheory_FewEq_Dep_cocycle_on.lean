@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a7.Thm_GlobalTheory_CompanionTheory_FewEq_Dep_cocycle_on
 -- name    : GlobalTheory.CompanionTheory.FewEq.Dep.cocycle_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:14:50.791217+00:00
 -- url     : https://prove2.me/theorems/54a797df-2bac-51d3-9ba4-1fb21389572b

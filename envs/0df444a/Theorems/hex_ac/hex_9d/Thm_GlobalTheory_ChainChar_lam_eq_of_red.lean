@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_9d.Thm_GlobalTheory_ChainChar_lam_eq_of_red
 -- name    : GlobalTheory.ChainChar.lam_eq_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:34:18.992362+00:00
 -- url     : https://prove2.me/theorems/ac9d21b7-2dd8-5c42-9cba-a70f9d2e1be2

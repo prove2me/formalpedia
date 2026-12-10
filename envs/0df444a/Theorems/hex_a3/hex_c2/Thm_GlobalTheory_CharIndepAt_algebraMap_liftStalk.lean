@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c2.Thm_GlobalTheory_CharIndepAt_algebraMap_liftStalk
 -- name    : GlobalTheory.CharIndepAt.algebraMap_liftStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:41:43.060189+00:00
 -- url     : https://prove2.me/theorems/a3c22581-417c-5806-a44d-ec43aca9254e

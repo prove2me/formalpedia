@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e6.Thm_Formalism_L2_Ker_kerHypOn_of_ok
 -- name    : Formalism.L2.Ker.kerHypOn_of_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:05:46.256037+00:00
 -- url     : https://prove2.me/theorems/78e68bd3-ad2d-5109-8a46-eb18eb09020c

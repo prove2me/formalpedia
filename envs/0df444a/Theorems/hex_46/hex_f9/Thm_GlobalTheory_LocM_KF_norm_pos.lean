@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f9.Thm_GlobalTheory_LocM_KF_norm_pos
 -- name    : GlobalTheory.LocM.KF.norm_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:09:49.355813+00:00
 -- url     : https://prove2.me/theorems/46f9e624-08db-5389-8080-6cb9440cf052

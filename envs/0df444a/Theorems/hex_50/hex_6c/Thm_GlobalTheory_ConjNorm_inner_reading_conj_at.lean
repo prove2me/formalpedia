@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_6c.Thm_GlobalTheory_ConjNorm_inner_reading_conj_at
 -- name    : GlobalTheory.ConjNorm.inner_reading_conj_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:47:22.289273+00:00
 -- url     : https://prove2.me/theorems/506c4908-6d39-555f-aaf5-1a11d8813a12

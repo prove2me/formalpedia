@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_93.Thm_GlobalTheory_Mem_Col2_FullDt_detPt_eq_u1Dt_of_level
 -- name    : GlobalTheory.Mem.Col2.FullDt.detPt_eq_u1Dt_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:13:16.800041+00:00
 -- url     : https://prove2.me/theorems/80938527-ad85-5afa-801f-c2636ceb492a

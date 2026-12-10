@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_2b.Thm_GlobalTheory_MorJac_isFreeGen_formMap
 -- name    : GlobalTheory.MorJac.isFreeGen_formMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:22:49.071266+00:00
 -- url     : https://prove2.me/theorems/a52b47cd-cc3b-5baa-82c4-64ed02a003a4

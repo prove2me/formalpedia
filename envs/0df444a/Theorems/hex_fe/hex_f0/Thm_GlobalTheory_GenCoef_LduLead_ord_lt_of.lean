@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f0.Thm_GlobalTheory_GenCoef_LduLead_ord_lt_of
 -- name    : GlobalTheory.GenCoef.LduLead.ord_lt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:01:35.05573+00:00
 -- url     : https://prove2.me/theorems/fef0fbb5-f207-5842-824d-a96c924ea0ae

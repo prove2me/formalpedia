@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_2e.Thm_GlobalTheory_IrrRowConcrete_irr_row_closed
 -- name    : GlobalTheory.IrrRowConcrete.irr_row_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:29:57.516685+00:00
 -- url     : https://prove2.me/theorems/ac2e9f67-65df-509f-9f4b-72fc2292964e

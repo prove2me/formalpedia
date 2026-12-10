@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_7f.Thm_GlobalTheory_ExpTie_Lift_c_le
 -- name    : GlobalTheory.ExpTie.Lift.c_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:40:57.057483+00:00
 -- url     : https://prove2.me/theorems/157fd549-bc03-5e76-aefd-180a946fbd5b

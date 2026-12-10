@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_52.Thm_GlobalTheory_BigOn_Exp_TwistConditions_imp
 -- name    : GlobalTheory.BigOn.Exp.TwistConditions.imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:19:10.842955+00:00
 -- url     : https://prove2.me/theorems/0552232c-3243-5594-a924-87066bd2fc37

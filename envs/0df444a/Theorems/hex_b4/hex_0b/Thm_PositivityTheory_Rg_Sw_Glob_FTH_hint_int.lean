@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_0b.Thm_PositivityTheory_Rg_Sw_Glob_FTH_hint_int
 -- name    : PositivityTheory.Rg.Sw.Glob.FTH.hint_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:14:34.960784+00:00
 -- url     : https://prove2.me/theorems/b40b004a-6deb-55e6-92eb-ea6374d484fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_27.Thm_GlobalTheory_ThK_UnifLevel_compAt_mul_awayU
 -- name    : GlobalTheory.ThK.UnifLevel.compAt_mul_awayU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:00:17.43227+00:00
 -- url     : https://prove2.me/theorems/40272c29-514a-5c3a-aaed-c1b688bcea60

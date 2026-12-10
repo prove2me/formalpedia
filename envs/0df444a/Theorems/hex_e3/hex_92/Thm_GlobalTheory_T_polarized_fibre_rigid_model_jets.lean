@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_92.Thm_GlobalTheory_T_polarized_fibre_rigid_model_jets
 -- name    : GlobalTheory.T.polarized_fibre_rigid_model_jets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:23:48.613347+00:00
 -- url     : https://prove2.me/theorems/e3929143-686f-5737-8108-4af11093cbbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a3.Thm_UpperTheory_ConvolutionTheory_Rs_ne_zero_one
 -- name    : UpperTheory.ConvolutionTheory.Rs.ne_zero_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:40:41.06703+00:00
 -- url     : https://prove2.me/theorems/37a39603-f890-5b61-9ad0-5bd0c84cc914

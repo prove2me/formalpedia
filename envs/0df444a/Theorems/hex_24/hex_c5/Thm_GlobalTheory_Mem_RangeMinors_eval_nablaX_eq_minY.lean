@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c5.Thm_GlobalTheory_Mem_RangeMinors_eval_nablaX_eq_minY
 -- name    : GlobalTheory.Mem.RangeMinors.eval_nablaX_eq_minY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:05:29.962687+00:00
 -- url     : https://prove2.me/theorems/24c5727b-a3b2-5aa9-82cd-f370785c11f3

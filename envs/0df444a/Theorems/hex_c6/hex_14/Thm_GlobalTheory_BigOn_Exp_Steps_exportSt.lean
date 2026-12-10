@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_14.Thm_GlobalTheory_BigOn_Exp_Steps_exportSt
 -- name    : GlobalTheory.BigOn.Exp.Steps.exportSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:24:47.490991+00:00
 -- url     : https://prove2.me/theorems/c6148b0d-d926-5d8c-bf59-b3e1a3e641dd

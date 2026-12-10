@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_27.Thm_GlobalTheory_CompHS_not_mem_openOn_openOff
 -- name    : GlobalTheory.CompHS.not_mem_openOn_openOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:58:34.748509+00:00
 -- url     : https://prove2.me/theorems/df27d59c-1e86-5c0b-9d4c-e5c6fa2a74e5

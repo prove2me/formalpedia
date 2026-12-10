@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_0c.Thm_Formalism_L2_GlobalTheoryTheory_LemB_ratGL_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.ratGL_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:35:42.871237+00:00
 -- url     : https://prove2.me/theorems/b90cc1c5-045d-5f1b-ad0e-2f7576b624f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_82.Thm_GlobalTheory_DualCon_rep_isDual
 -- name    : GlobalTheory.DualCon.rep_isDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:14:08.923216+00:00
 -- url     : https://prove2.me/theorems/ad821bf7-23f5-585a-82fb-a0f044dab250

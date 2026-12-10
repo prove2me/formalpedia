@@ -23831,7 +23831,7 @@
 {"parent": "UpperTheory.V.Lit.clozelConjC_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PublishedTheorems_GelfandKazhdanReal", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Lit.clozelConjC_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_ClozelConjCOf", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormGaloisCharacterPadicAlgClosureEqOne", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HasBlockOfOccurs", "via": ["statement"]}
-{"parent": "Mata2024.gamma_contraction", "child": "Mata2024_RegimeSwitching_Model", "via": ["statement"]}
+{"parent": "Mata2024.gamma_contraction", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TraceOrth.char_sum", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TraceOrth.char_sum", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TraceOrth.char_sum", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton", "via": ["solution", "statement"]}
@@ -43129,7 +43129,7 @@
 {"parent": "GlobalTheory.SepReal.LieWords.dR_eq_dAct", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_OneMemNbh", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SepReal.LieWords.dR_eq_dAct", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LowestKTypeLieWordNormBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SepReal.LieWords.dR_eq_dAct", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SmoothVectorsLieIff", "via": ["solution", "statement"]}
-{"parent": "Mata2024.remark4_5", "child": "Mata2024_RegimeSwitching_Model", "via": ["statement"]}
+{"parent": "Mata2024.remark4_5", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SectionBasis.basis_descends_record", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SectionBasis.basis_descends_record", "child": "Formalism_LocalToGlobal_ProjectiveLattices_SupNDataOfNonneg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SectionBasis.basis_descends_record", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_ExistsDvdOfAlgebraic", "via": ["solution", "statement"]}
@@ -44265,7 +44265,7 @@
 {"parent": "GlobalTheory.StepVec.isUnit_of_isRedMap", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LocalLevelDatumEqFunctionOfResidueReduction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StepVec.isUnit_of_isRedMap", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsRedMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StepVec.isUnit_of_isRedMap", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsIntOv", "via": ["solution", "statement"]}
-{"parent": "Mata2024.theorem3_1", "child": "Mata2024_RegimeSwitching_Model", "via": ["statement"]}
+{"parent": "Mata2024.theorem3_1", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.KFin.HermForm.sigR_inclR", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalFormHermitianPerfect", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.KFin.HermForm.sigR_inclR", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsHermRingRat", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GluedUnimodularLatticeIffLocalCompletionsStatement", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NGAnalytic", "via": ["statement"]}
@@ -50957,7 +50957,7 @@
 {"parent": "UpperTheory.V.Ws.Tw.quadFacts", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Ws.Tw.quadFacts", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_SelmerTransport_Places", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Ws.Tw.quadFacts", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PartsConj", "via": ["solution", "statement"]}
-{"parent": "Mata2024.theorem4_1", "child": "Mata2024_RegimeSwitching_Model", "via": ["statement"]}
+{"parent": "Mata2024.theorem4_1", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.inv_entry_smul_eigen_split", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelFormSesquilinearFiniteClass", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.inv_entry_smul_eigen_split", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_EhInvEntry", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.inv_entry_smul_eigen_split", "child": "Formalism_HermitianCurvature_StatementU", "via": ["solution", "statement"]}
@@ -54440,7 +54440,7 @@
 {"parent": "GlobalTheory.T.classPres_forms_finiteGroup_heckeOperators", "child": "Formalism.BasicNotions.DGamDef.one", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.classPres_forms_finiteGroup_heckeOperators", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ClassPresFormsFiniteGroupHeckeOperatorsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.classPres_forms_finiteGroup_heckeOperators", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ClassPresFormsFiniteGroupHeckeOperators", "via": ["solution", "statement"]}
-{"parent": "Mata2024.hat_properties", "child": "Mata2024_RegimeSwitching_Model", "via": ["statement"]}
+{"parent": "Mata2024.hat_properties", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_MetricProofs_HodgeCptFrameGenericRankStatement", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_HodgeCptFrameGenericRank", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_MetricProofs_HodgeCptFrameGenericRankStatement", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ColFlags", "via": ["statement"]}
 {"parent": "GlobalTheory.StdFrameCong.signAt_mem_Umax", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["solution", "statement"]}
@@ -59104,7 +59104,7 @@
 {"parent": "GlobalTheory.TypeAsm.HostArith.dI_star", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_BruhatCellsKronecker_FamilySeparationBoundOfNorms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TypeAsm.HostArith.dI_star", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnitaryHostFieldArithmeticConditionsProof", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TypeAsm.HostArith.dI_star", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_KappaEndpoints", "via": ["solution", "statement"]}
-{"parent": "Mata2024.barrier_comparison", "child": "Mata2024_RegimeSwitching_Model", "via": ["statement"]}
+{"parent": "Mata2024.barrier_comparison", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.ConvolutionTheory.K.g0", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_Imports", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.ConvolutionTheory.K.g0", "child": "Development_WeilBound_RepresentationTheoryGL_TwistedFactors_SelmerRankBounds_EllipticityFromProductFormula", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.ConvolutionTheory.K.g0", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_GalTwistExAlt", "via": ["solution", "statement"]}
@@ -59207,10 +59207,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesFifth", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ClassSumValuesUnitOfClassSumValues", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesFifth", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsLetterRowWeightDictionary", "via": ["statement"]}
 {"parent": "GlobalTheory.ThetaSumDescent.exists_sec_thetaSum", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsTestRingInjective", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaSumDescent.exists_sec_thetaSum", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaSumDescent.exists_sec_thetaSum", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSumDescent.exists_sec_thetaSum", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsSectionOneClassSeriesDescends", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaSumDescent.exists_sec_thetaSum", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaSumDescent.exists_sec_thetaSum", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaSumDescent.exists_sec_thetaSum", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaSumDescent.exists_sec_thetaSum", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSumDescent.exists_sec_thetaSum", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ChartIndependenceUnconditional", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSumDescent.exists_sec_thetaSum", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsSecOfMoveInv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSumDescent.exists_sec_thetaSum", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ShortThetaValueLinearInPolynomial", "via": ["solution", "statement"]}
@@ -60190,7 +60190,7 @@
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_BoundedComplexOfBoundedSimplicialComplex", "child": "GlobalTheory.Doubling.val_leviOf", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_BoundedComplexOfBoundedSimplicialComplex", "child": "GlobalTheory.WeilDeligne.WD.lpDim_lpSp", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EquivariantOfGeneratorOneParameterGroup", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsRealIntertwinerOfCompactGroupIntertwiner", "via": ["statement"]}
-{"parent": "Mata2024.reflection_exists", "child": "Mata2024_RegimeSwitching_Model", "via": ["statement"]}
+{"parent": "Mata2024.reflection_exists", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exactLocalConditions_topCore", "child": "Formalism_SharpRestriction_LevelLetterCocycles_InvariantsGenerators", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exactLocalConditions_topCore", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exactLocalConditions_topCore", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_JSmul", "via": ["solution", "statement"]}
@@ -91847,7 +91847,7 @@
 {"parent": "Formalism.MainNotions.G.CmpJ.chainMu_KL", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.CmpJ.chainMu_KL", "child": "Formalism_SharpRestriction_GrowthBounds_ChartComparison_ComparisonZeroWeightBase", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.CmpJ.chainMu_KL", "child": "Formalism_LocalToGlobal_GroupLattices_ComparisonMaps_SpanImageEq", "via": ["solution", "statement"]}
-{"parent": "Mata2024.reserve_comparison", "child": "Mata2024_RegimeSwitching_Model", "via": ["statement"]}
+{"parent": "Mata2024.reserve_comparison", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.leibnizCls_of_jSlice", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSELeib", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.leibnizCls_of_jSlice", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSEOuterLeib", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutSE.leibnizCls_of_jSlice", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSEPairAtDeriv", "via": ["solution", "statement"]}
@@ -98869,7 +98869,7 @@
 {"parent": "GlobalTheory.ConjInfExp.piInf_eq", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConjInfExp.piInf_eq", "child": "GlobalTheory.SmGL.IsSmoothChar.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConjInfExp.piInf_eq", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
-{"parent": "Mata2024.remark3_1", "child": "Mata2024_RegimeSwitching_Model", "via": ["statement"]}
+{"parent": "Mata2024.remark3_1", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.jumpWindows.MirrorMap.mirS_mul", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_SmoothVectorEstimates_WhittakerVanishingImpliesZero", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.jumpWindows.MirrorMap.mirS_mul", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_SmoothVectorEstimates_MirrorMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.unipotentLevel_moves_dualVector_upper", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LevelSubgroupCharacterUnitary", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_12.Thm_GlobalTheory_T_isHaarMeasure_map_emb0_of_rank_zero_decomposition
 -- name    : GlobalTheory.T.isHaarMeasure_map_emb0_of_rank_zero_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:43:19.660993+00:00
 -- url     : https://prove2.me/theorems/b51200cf-0b2e-53ff-bb26-50b331f0ac53

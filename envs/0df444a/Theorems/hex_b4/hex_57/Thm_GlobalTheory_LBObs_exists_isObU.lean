@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_57.Thm_GlobalTheory_LBObs_exists_isObU
 -- name    : GlobalTheory.LBObs.exists_isObU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:47:30.688185+00:00
 -- url     : https://prove2.me/theorems/b45743b2-12f9-52e8-9bc3-fc55e909369d

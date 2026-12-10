@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ab.Thm_GlobalTheory_T_summand_dualAnnihilator_reduction_projective
 -- name    : GlobalTheory.T.summand_dualAnnihilator_reduction_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:28:06.764507+00:00
 -- url     : https://prove2.me/theorems/b3abdf4d-22ed-58d4-bd10-82b8c5d93233

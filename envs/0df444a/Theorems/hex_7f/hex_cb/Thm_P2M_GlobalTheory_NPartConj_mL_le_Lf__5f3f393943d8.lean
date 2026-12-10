@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_cb.Thm_P2M_GlobalTheory_NPartConj_mL_le_Lf__5f3f393943d8
 -- name    : P2M_GlobalTheory_NPartConj_mL_le_Lf__5f3f393943d8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:08:07.092084+00:00
 -- url     : https://prove2.me/theorems/7fcbb50c-1b3f-5001-9706-e88c48eb7cf5

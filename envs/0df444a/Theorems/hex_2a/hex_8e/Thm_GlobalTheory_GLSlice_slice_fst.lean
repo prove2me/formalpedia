@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8e.Thm_GlobalTheory_GLSlice_slice_fst
 -- name    : GlobalTheory.GLSlice.slice_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:40:29.503339+00:00
 -- url     : https://prove2.me/theorems/2a8e858c-d502-5525-af02-f71d9c9d17db

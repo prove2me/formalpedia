@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_65.Thm_GlobalTheory_T_split_basis_witt_model_equivariant
 -- name    : GlobalTheory.T.split_basis_witt_model_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:17:40.727584+00:00
 -- url     : https://prove2.me/theorems/4e653905-60ab-51d7-b658-0d7ac8f74c3c

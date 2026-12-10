@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b5.Thm_GlobalTheory_CovTop_MeasRd_sgAt_mk_eq
 -- name    : GlobalTheory.CovTop.MeasRd.sgAt_mk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:23:02.180514+00:00
 -- url     : https://prove2.me/theorems/7db5f664-b849-545e-80cd-81b03e47d69e

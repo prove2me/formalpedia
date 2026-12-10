@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_95.Thm_P2M_GlobalTheory_ShareOn_Comparison__tied_dims_c897d1d38e42
 -- name    : P2M_GlobalTheory_ShareOn_Comparison__tied_dims_c897d1d38e42
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:12:14.605479+00:00
 -- url     : https://prove2.me/theorems/d9952ec6-cc8d-55fd-bffa-2d8efc730643

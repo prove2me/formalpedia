@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_7f.Thm_GlobalTheory_LocM_ngTrue_KF
 -- name    : GlobalTheory.LocM.ngTrue_KF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:06:15.174685+00:00
 -- url     : https://prove2.me/theorems/887f8bae-0033-50e7-9919-8de58613a024

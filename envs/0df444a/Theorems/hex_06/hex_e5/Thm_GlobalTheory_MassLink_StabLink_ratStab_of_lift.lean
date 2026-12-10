@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e5.Thm_GlobalTheory_MassLink_StabLink_ratStab_of_lift
 -- name    : GlobalTheory.MassLink.StabLink.ratStab_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:11:46.376351+00:00
 -- url     : https://prove2.me/theorems/06e5127d-cdb6-55fb-b27c-4bea4fdd1ab6

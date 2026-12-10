@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b7.Thm_GlobalTheory_LatApprox_two_nsmul_cancel
 -- name    : GlobalTheory.LatApprox.two_nsmul_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:18:10.468721+00:00
 -- url     : https://prove2.me/theorems/52b78243-7a77-5c62-914d-af2b91414bd5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e0.Thm_GlobalTheory_CovTop_RecTied_core_size_le
 -- name    : GlobalTheory.CovTop.RecTied.core_size_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:41:44.97261+00:00
 -- url     : https://prove2.me/theorems/14e02f48-040e-5632-99de-442cc8396a1e

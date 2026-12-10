@@ -19766,19 +19766,19 @@
 {"parent": "GlobalTheory.FinPl.ExtZeroLat.mxAt_mul", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_MemRangeOfOneTmulMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.ExtZeroLat.mxAt_mul", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_RealIdemMulOfReal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.ExtZeroLat.mxAt_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExtendByZeroMemCompletedLatticeSource", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFrameUniformisationPrescribedSpace", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsHTFrameCpAndNonempty", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HtValOnSubset", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThProps", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsLawsOfSignature", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_DetEqOneOfTrivialOnHalf", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ChartIndependenceUnconditional", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsSplitLatticeDatumEverySignature", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_FlatSecInhabited", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsAbelianGaloisHost", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDatumRankOne", "via": ["statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFrameUniformisationPrescribedSpace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsHTFrameCpAndNonempty", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HtValOnSubset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThProps", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsLawsOfSignature", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_DetEqOneOfTrivialOnHalf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ChartIndependenceUnconditional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsSplitLatticeDatumEverySignature", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_FlatSecInhabited", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsAbelianGaloisHost", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_cyclotomic", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDatumRankOne", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeftInvariantLaplacianEqCasimirDecomposition", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CasKOp", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeftInvariantLaplacianEqCasimirDecomposition", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfMemWeakIn", "via": ["statement"]}
 {"parent": "GlobalTheory.Asc.FBL.besselBasePointLevelNorm_ne_zero", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec", "via": ["solution", "statement"]}
@@ -33629,20 +33629,20 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.TBij.exists_symp", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.TBij.exists_symp", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.TBij.exists_symp", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_ThetaBijections_AlgInjective", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFrameUniformisationPrescribedSpace", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsHTFrameCpAndNonempty", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HtValOnSubset", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThProps", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsLawsOfSignature", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_DetEqOneOfTrivialOnHalf", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ChartIndependenceUnconditional", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsSplitLatticeDatumEverySignature", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_FlatSecInhabited", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsAbelianGaloisHost", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDatumRankOne", "via": ["statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFrameUniformisationPrescribedSpace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsHTFrameCpAndNonempty", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HtValOnSubset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThProps", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsLawsOfSignature", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_DetEqOneOfTrivialOnHalf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ChartIndependenceUnconditional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsSplitLatticeDatumEverySignature", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_FlatSecInhabited", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsAbelianGaloisHost", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.Model.exists_laws_record", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDatumRankOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocMod.Exist.dual_add", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsSelfDualCLatFrame", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocMod.Exist.dual_add", "child": "GlobalTheory.PlaceModel.infPart_half", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocMod.Exist.dual_add", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSplitSupportedUnitaryComponent", "via": ["solution", "statement"]}

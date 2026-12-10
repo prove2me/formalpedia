@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_1e.Thm_GlobalTheory_HomExact_shortExact_homMod
 -- name    : GlobalTheory.HomExact.shortExact_homMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:32:16.480886+00:00
 -- url     : https://prove2.me/theorems/8c1e1b2d-2894-56b5-b784-ad76afeb9dd2

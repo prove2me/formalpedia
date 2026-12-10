@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_94.Thm_GlobalTheory_MorJac_ger_jacLoc
 -- name    : GlobalTheory.MorJac.ger_jacLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:13:21.637959+00:00
 -- url     : https://prove2.me/theorems/a794af06-ea54-5eb3-a2d2-593230e00b5f

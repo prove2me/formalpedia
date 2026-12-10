@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e9.Thm_GlobalTheory_WeilL2Words_dS_mem
 -- name    : GlobalTheory.WeilL2Words.dS_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:13:03.631641+00:00
 -- url     : https://prove2.me/theorems/bce9aa7b-fa84-53b1-9baf-abf1bbbfec56

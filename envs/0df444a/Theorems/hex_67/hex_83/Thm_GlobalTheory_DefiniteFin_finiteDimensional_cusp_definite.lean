@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_83.Thm_GlobalTheory_DefiniteFin_finiteDimensional_cusp_definite
 -- name    : GlobalTheory.DefiniteFin.finiteDimensional_cusp_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:43:24.063986+00:00
 -- url     : https://prove2.me/theorems/678328cc-7eb9-5d25-b78c-f20760cd3f51

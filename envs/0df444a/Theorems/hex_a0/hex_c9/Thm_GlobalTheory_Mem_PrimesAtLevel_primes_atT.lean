@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c9.Thm_GlobalTheory_Mem_PrimesAtLevel_primes_atT
 -- name    : GlobalTheory.Mem.PrimesAtLevel.primes_atT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:02:56.890858+00:00
 -- url     : https://prove2.me/theorems/a0c92a20-34fd-5e54-a113-e78380976d36

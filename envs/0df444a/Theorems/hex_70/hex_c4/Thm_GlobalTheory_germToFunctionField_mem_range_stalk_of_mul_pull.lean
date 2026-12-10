@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c4.Thm_GlobalTheory_germToFunctionField_mem_range_stalk_of_mul_pull
 -- name    : GlobalTheory.germToFunctionField_mem_range_stalk_of_mul_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:38:40.285312+00:00
 -- url     : https://prove2.me/theorems/70c44a79-9356-563c-b27f-ceb548a266e5

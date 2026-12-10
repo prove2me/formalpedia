@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a7.Thm_GlobalTheory_NadelApp_qWeil_zero
 -- name    : GlobalTheory.NadelApp.qWeil_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:47:58.980051+00:00
 -- url     : https://prove2.me/theorems/54a7b843-b17d-56e8-8403-775016a8b58c

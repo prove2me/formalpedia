@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f6.Thm_GlobalTheory_T_affine_cover_separating_finite_closed_points
 -- name    : GlobalTheory.T.affine_cover_separating_finite_closed_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:03:34.188763+00:00
 -- url     : https://prove2.me/theorems/65f69a51-5ec7-5946-8ade-4818d659151b

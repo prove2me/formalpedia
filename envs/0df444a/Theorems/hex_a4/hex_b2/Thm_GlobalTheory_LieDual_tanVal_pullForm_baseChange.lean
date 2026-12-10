@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b2.Thm_GlobalTheory_LieDual_tanVal_pullForm_baseChange
 -- name    : GlobalTheory.LieDual.tanVal_pullForm_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:43:00.316149+00:00
 -- url     : https://prove2.me/theorems/a4b2f651-6534-567c-b25d-ac55ee47d018

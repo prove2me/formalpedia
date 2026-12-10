@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_be.Thm_GlobalTheory_T_closedImmersion_baseChange_ker_mem_map_affine
 -- name    : GlobalTheory.T.closedImmersion_baseChange_ker_mem_map_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:01:06.047358+00:00
 -- url     : https://prove2.me/theorems/bdbe82b1-908d-54f2-838c-cdfa12350c70

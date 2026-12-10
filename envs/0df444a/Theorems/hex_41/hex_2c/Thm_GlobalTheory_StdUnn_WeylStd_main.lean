@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_2c.Thm_GlobalTheory_StdUnn_WeylStd_main
 -- name    : GlobalTheory.StdUnn.WeylStd.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:45:14.882713+00:00
 -- url     : https://prove2.me/theorems/412c7104-cc35-501e-a0bd-0789e72624d3

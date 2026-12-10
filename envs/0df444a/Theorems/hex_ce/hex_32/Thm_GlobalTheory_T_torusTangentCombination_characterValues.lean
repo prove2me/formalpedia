@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_32.Thm_GlobalTheory_T_torusTangentCombination_characterValues
 -- name    : GlobalTheory.T.torusTangentCombination_characterValues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:17:37.138679+00:00
 -- url     : https://prove2.me/theorems/ce32ec7d-04b1-51ad-8fd0-8e33bf945dc3

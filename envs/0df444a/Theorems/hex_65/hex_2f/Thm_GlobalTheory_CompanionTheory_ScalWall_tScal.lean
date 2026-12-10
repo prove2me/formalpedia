@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_2f.Thm_GlobalTheory_CompanionTheory_ScalWall_tScal
 -- name    : GlobalTheory.CompanionTheory.ScalWall.tScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:54:50.374917+00:00
 -- url     : https://prove2.me/theorems/652f0502-66b1-5b0d-9077-0abd5456a6f9

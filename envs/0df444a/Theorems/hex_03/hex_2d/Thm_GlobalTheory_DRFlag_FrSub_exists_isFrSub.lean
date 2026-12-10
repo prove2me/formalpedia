@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2d.Thm_GlobalTheory_DRFlag_FrSub_exists_isFrSub
 -- name    : GlobalTheory.DRFlag.FrSub.exists_isFrSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:48:39.580332+00:00
 -- url     : https://prove2.me/theorems/032dad61-15f4-5551-8be0-2770f5a7d12d

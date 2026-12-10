@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_9a.Thm_Formalism_L2_Col_doubleCoset_of_leftR1
 -- name    : Formalism.L2.Col.doubleCoset_of_leftR1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:41:34.371647+00:00
 -- url     : https://prove2.me/theorems/179aca8f-f4bc-5508-945c-5a124ed3d3b6

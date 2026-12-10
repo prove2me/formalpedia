@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_20.Thm_GlobalTheory_FrameProdLoc_isLocEnv_of_mem
 -- name    : GlobalTheory.FrameProdLoc.isLocEnv_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:40:30.350287+00:00
 -- url     : https://prove2.me/theorems/4a20b212-ecdd-58a9-b1e6-c745d05b2e05

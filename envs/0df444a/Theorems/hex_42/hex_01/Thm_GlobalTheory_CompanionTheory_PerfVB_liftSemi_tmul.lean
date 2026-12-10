@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_01.Thm_GlobalTheory_CompanionTheory_PerfVB_liftSemi_tmul
 -- name    : GlobalTheory.CompanionTheory.PerfVB.liftSemi_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:32:52.18693+00:00
 -- url     : https://prove2.me/theorems/4201acd9-d7b9-5549-b079-ef8e43eb5dea

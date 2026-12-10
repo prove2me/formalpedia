@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5c.Thm_P2M_PositivityTheory_Rg_Sw_Glob_gIdil_of__bc714f008db6
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_gIdil_of__bc714f008db6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:22:05.202859+00:00
 -- url     : https://prove2.me/theorems/6e5cb51a-c072-5051-bbc0-998e452d48ea

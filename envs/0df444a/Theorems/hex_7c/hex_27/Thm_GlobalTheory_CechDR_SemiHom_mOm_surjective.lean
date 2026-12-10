@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_27.Thm_GlobalTheory_CechDR_SemiHom_mOm_surjective
 -- name    : GlobalTheory.CechDR.SemiHom.mOm_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:49:38.929877+00:00
 -- url     : https://prove2.me/theorems/7c27e431-127a-581c-8e4c-7b10facd0f38

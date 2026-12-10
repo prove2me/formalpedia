@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_57.Thm_GlobalTheory_T_open_embedding_of_level_one
 -- name    : GlobalTheory.T.open_embedding_of_level_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:38:11.28056+00:00
 -- url     : https://prove2.me/theorems/6057135c-e4b5-5b8d-b4c4-3b89a506fca3

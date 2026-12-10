@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_45.Thm_GlobalTheory_Mem_Top_ReW_allSetJ_subset
 -- name    : GlobalTheory.Mem.Top.ReW.allSetJ_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:44:31.450947+00:00
 -- url     : https://prove2.me/theorems/26457427-71cd-595a-bfba-4eab3a71913b

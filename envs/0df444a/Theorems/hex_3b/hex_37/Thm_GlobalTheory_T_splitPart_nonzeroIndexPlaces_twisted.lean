@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_37.Thm_GlobalTheory_T_splitPart_nonzeroIndexPlaces_twisted
 -- name    : GlobalTheory.T.splitPart_nonzeroIndexPlaces_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:24:30.718038+00:00
 -- url     : https://prove2.me/theorems/3b37dd11-afdc-56e1-bd50-488aa94c90b4

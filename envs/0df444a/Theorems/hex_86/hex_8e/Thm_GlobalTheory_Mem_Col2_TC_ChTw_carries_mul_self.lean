@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_8e.Thm_GlobalTheory_Mem_Col2_TC_ChTw_carries_mul_self
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.carries_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:51:42.88458+00:00
 -- url     : https://prove2.me/theorems/868e2f36-569a-54d1-83af-48e85670d080

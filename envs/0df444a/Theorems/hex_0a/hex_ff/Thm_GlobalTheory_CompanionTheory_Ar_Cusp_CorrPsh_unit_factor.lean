@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ff.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_CorrPsh_unit_factor
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.CorrPsh.unit_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:14:13.962309+00:00
 -- url     : https://prove2.me/theorems/0aff29b2-9df9-5720-8270-aac9b6b21ebb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d9.Thm_GlobalTheory_ShareOn_Reading_rdLin_apply
 -- name    : GlobalTheory.ShareOn.Reading.rdLin_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:18:17.0592+00:00
 -- url     : https://prove2.me/theorems/b6d95d5d-393f-5b37-a14d-bc207d0a50ef

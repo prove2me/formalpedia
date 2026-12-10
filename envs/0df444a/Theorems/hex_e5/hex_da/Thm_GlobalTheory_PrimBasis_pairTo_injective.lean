@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_da.Thm_GlobalTheory_PrimBasis_pairTo_injective
 -- name    : GlobalTheory.PrimBasis.pairTo_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:27:43.941721+00:00
 -- url     : https://prove2.me/theorems/e5da82f0-82ea-5a0d-9ea4-1aa17a465f94

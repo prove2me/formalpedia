@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_73.Thm_GlobalTheory_ConjRefTup_conj_sum_eq
 -- name    : GlobalTheory.ConjRefTup.conj_sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:23:17.55612+00:00
 -- url     : https://prove2.me/theorems/b873b7c3-3fec-58f1-bad6-44fe4a54afd8

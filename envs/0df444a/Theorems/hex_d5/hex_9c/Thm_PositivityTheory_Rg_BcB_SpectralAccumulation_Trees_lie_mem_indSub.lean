@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_9c.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_lie_mem_indSub
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Trees.lie_mem_indSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:19:33.314404+00:00
 -- url     : https://prove2.me/theorems/d59cd9b6-cbba-5cc0-9e53-05f4f49188de

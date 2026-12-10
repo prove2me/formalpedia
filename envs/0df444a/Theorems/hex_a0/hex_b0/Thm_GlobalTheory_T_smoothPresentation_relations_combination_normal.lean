@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b0.Thm_GlobalTheory_T_smoothPresentation_relations_combination_normal
 -- name    : GlobalTheory.T.smoothPresentation_relations_combination_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:24:16.705674+00:00
 -- url     : https://prove2.me/theorems/a0b0dd3d-7c43-5a8d-817c-acd3af65f74a

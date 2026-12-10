@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_92.Thm_GlobalTheory_CompanionTheory_Hodge_FirstCohomologyUpperBounds_h1Le
 -- name    : GlobalTheory.CompanionTheory.Hodge.FirstCohomologyUpperBounds.h1Le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:46:40.237031+00:00
 -- url     : https://prove2.me/theorems/6b92c687-60c6-52ad-81ab-35e79e026387

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8d.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_mem_smulLat
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.mem_smulLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:09:44.251656+00:00
 -- url     : https://prove2.me/theorems/ee8d482e-4c82-5d8d-81f5-40c1490b602e

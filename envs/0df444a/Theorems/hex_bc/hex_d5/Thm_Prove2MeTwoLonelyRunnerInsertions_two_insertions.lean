@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_d5.Thm_Prove2MeTwoLonelyRunnerInsertions_two_insertions
 -- name    : Prove2MeTwoLonelyRunnerInsertions.two_insertions
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:50:37.742497+00:00
 -- url     : https://prove2.me/theorems/bcd57932-f511-54a6-b675-75c4188aa865

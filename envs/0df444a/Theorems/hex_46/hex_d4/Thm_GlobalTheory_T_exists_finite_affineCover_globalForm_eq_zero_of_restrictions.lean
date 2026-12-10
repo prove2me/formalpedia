@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d4.Thm_GlobalTheory_T_exists_finite_affineCover_globalForm_eq_zero_of_restrictions
 -- name    : GlobalTheory.T.exists_finite_affineCover_globalForm_eq_zero_of_restrictions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:15:22.25035+00:00
 -- url     : https://prove2.me/theorems/46d4ab68-4237-514c-956a-28723eadc275

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_33.Thm_GlobalTheory_T_frameTransport_eta_supported_at_placeIdempotent
 -- name    : GlobalTheory.T.frameTransport_eta_supported_at_placeIdempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T04:50:41.026798+00:00
 -- url     : https://prove2.me/theorems/5033fec8-ed65-5263-bae6-7cbea74eb934

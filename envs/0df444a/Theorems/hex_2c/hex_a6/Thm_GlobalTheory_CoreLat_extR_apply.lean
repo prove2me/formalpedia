@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a6.Thm_GlobalTheory_CoreLat_extR_apply
 -- name    : GlobalTheory.CoreLat.extR_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:10:03.365911+00:00
 -- url     : https://prove2.me/theorems/2ca65fb6-402c-5a6a-8628-3863d2f55fc3

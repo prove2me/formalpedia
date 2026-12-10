@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f7.Thm_GlobalTheory_CompanionTheory_FlatHilbert90_lift_appTop_comp
 -- name    : GlobalTheory.CompanionTheory.FlatHilbert90.lift_appTop_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:26:36.70364+00:00
 -- url     : https://prove2.me/theorems/a6f70ed9-b756-5e7c-89a1-a4b9cfa9610f

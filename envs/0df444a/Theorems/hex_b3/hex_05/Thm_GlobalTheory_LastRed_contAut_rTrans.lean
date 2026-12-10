@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_05.Thm_GlobalTheory_LastRed_contAut_rTrans
 -- name    : GlobalTheory.LastRed.contAut_rTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:30:46.505179+00:00
 -- url     : https://prove2.me/theorems/b3059fc6-6807-50f0-8dfe-1fca1eb6acb5

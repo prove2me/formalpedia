@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_c2.Thm_GlobalTheory_RayEv_CocRatio_gam_injective
 -- name    : GlobalTheory.RayEv.CocRatio.gam_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:43:13.955559+00:00
 -- url     : https://prove2.me/theorems/f4c21027-68ff-5024-bf6a-aa3fbecb8f2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e9.Thm_GlobalTheory_T_chainThetaLiftUp_parameter_of_transfer
 -- name    : GlobalTheory.T.chainThetaLiftUp_parameter_of_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:16:20.0983+00:00
 -- url     : https://prove2.me/theorems/49e90bfd-49d2-52a6-bde7-2c1ae81a7dea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_aa.Thm_GlobalTheory_LevelCharExp_residue_char_pow
 -- name    : GlobalTheory.LevelCharExp.residue_char_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:47:55.817202+00:00
 -- url     : https://prove2.me/theorems/0eaa0cfe-a73f-5f70-8038-10b948c560ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_7a.Thm_GlobalTheory_Mem_Col2_TC_Chart0_stepZero_classes_bijective_decoratedLattice
 -- name    : GlobalTheory.Mem.Col2.TC.Chart0.stepZero_classes_bijective_decoratedLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:37:55.4236+00:00
 -- url     : https://prove2.me/theorems/837acb3f-8dc4-5932-b4a5-f33c29644ef0

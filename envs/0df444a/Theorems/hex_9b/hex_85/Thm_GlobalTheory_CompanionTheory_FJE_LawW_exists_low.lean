@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_85.Thm_GlobalTheory_CompanionTheory_FJE_LawW_exists_low
 -- name    : GlobalTheory.CompanionTheory.FJE.LawW.exists_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:47:38.331941+00:00
 -- url     : https://prove2.me/theorems/9b85970a-4f34-5f98-9fb8-d3369b7db04f

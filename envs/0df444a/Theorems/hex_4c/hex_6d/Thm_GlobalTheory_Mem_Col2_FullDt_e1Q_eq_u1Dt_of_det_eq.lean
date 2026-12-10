@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_6d.Thm_GlobalTheory_Mem_Col2_FullDt_e1Q_eq_u1Dt_of_det_eq
 -- name    : GlobalTheory.Mem.Col2.FullDt.e1Q_eq_u1Dt_of_det_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:08:52.452433+00:00
 -- url     : https://prove2.me/theorems/4c6d2c90-5287-5f09-ac99-57389a6ca1e6

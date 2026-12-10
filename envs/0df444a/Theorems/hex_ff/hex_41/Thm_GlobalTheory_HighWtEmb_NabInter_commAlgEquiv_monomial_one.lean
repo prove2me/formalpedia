@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_41.Thm_GlobalTheory_HighWtEmb_NabInter_commAlgEquiv_monomial_one
 -- name    : GlobalTheory.HighWtEmb.NabInter.commAlgEquiv_monomial_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:37:53.709484+00:00
 -- url     : https://prove2.me/theorems/ff417d66-aecc-573b-aebf-76a39209e03c

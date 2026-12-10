@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_11.Thm_GlobalTheory_ReadAtBase_intGL_apply
 -- name    : GlobalTheory.ReadAtBase.intGL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:53:43.53385+00:00
 -- url     : https://prove2.me/theorems/0311bd07-ea84-5968-b862-8283ba09e4f1

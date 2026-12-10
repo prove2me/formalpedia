@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_be.Thm_GlobalTheory_SplitMove_hat_intVec_iff
 -- name    : GlobalTheory.SplitMove.hat_intVec_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:13:28.880623+00:00
 -- url     : https://prove2.me/theorems/10beb771-7422-5046-b851-1fc02007c6c2

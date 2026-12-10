@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a2.Thm_GlobalTheory_FrameOf_classesAt
 -- name    : GlobalTheory.FrameOf.classesAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:34:20.861411+00:00
 -- url     : https://prove2.me/theorems/72a22b97-5b44-5592-b197-c79ac48181f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_18.Thm_GlobalTheory_LowMainTerm_logHook_congr
 -- name    : GlobalTheory.LowMainTerm.logHook_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:11:03.81071+00:00
 -- url     : https://prove2.me/theorems/5518a677-4c03-5b86-b2fc-bde382fdd599

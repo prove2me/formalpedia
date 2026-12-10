@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_49.Thm_GlobalTheory_LatPairMove_latFr_rfl
 -- name    : GlobalTheory.LatPairMove.latFr_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:37:59.451515+00:00
 -- url     : https://prove2.me/theorems/134911af-b111-5950-804b-08a7f769f5de

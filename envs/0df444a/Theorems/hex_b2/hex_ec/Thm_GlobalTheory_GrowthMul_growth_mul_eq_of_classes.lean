@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ec.Thm_GlobalTheory_GrowthMul_growth_mul_eq_of_classes
 -- name    : GlobalTheory.GrowthMul.growth_mul_eq_of_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:18:27.069021+00:00
 -- url     : https://prove2.me/theorems/b2ec7cd5-9835-5493-8908-6a6fd53ebb20

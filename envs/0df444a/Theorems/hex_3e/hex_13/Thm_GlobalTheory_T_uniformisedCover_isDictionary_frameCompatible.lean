@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_13.Thm_GlobalTheory_T_uniformisedCover_isDictionary_frameCompatible
 -- name    : GlobalTheory.T.uniformisedCover_isDictionary_frameCompatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:25:32.574198+00:00
 -- url     : https://prove2.me/theorems/3e131bf4-3299-50ba-88b3-c6320b89a2ff

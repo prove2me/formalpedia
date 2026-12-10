@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_8b.Thm_LevelTowerAlt_Val_per_small
 -- name    : LevelTowerAlt.Val.per_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:01:49.573129+00:00
 -- url     : https://prove2.me/theorems/ff8b8686-6a17-5572-a181-6a66e622f36b

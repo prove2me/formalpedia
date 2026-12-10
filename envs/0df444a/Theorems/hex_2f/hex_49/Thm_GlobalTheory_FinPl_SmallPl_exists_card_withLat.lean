@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_49.Thm_GlobalTheory_FinPl_SmallPl_exists_card_withLat
 -- name    : GlobalTheory.FinPl.SmallPl.exists_card_withLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:33:49.925575+00:00
 -- url     : https://prove2.me/theorems/2f4996f1-c612-5935-9c77-d295e43ba7f5

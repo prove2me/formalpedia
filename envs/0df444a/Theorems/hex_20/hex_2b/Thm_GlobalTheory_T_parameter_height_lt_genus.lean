@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2b.Thm_GlobalTheory_T_parameter_height_lt_genus
 -- name    : GlobalTheory.T.parameter_height_lt_genus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:07:34.971493+00:00
 -- url     : https://prove2.me/theorems/202b2b05-95c3-5412-a386-a812aaa43f60

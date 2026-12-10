@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_5e.Thm_GlobalTheory_Mem_Db_exists_isB_iff_coreB
 -- name    : GlobalTheory.Mem.Db.exists_isB_iff_coreB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:12:30.299854+00:00
 -- url     : https://prove2.me/theorems/b25e0c15-4e88-56ff-87ae-e331a54d2eb5

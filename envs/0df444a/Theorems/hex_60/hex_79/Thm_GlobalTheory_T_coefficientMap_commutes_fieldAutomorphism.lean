@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_79.Thm_GlobalTheory_T_coefficientMap_commutes_fieldAutomorphism
 -- name    : GlobalTheory.T.coefficientMap_commutes_fieldAutomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:26:13.356226+00:00
 -- url     : https://prove2.me/theorems/607924fb-e58c-546a-b5fe-e2c8610f9c69

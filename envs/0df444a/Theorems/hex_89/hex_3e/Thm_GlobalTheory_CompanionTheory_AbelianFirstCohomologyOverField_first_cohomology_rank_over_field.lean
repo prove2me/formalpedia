@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_3e.Thm_GlobalTheory_CompanionTheory_AbelianFirstCohomologyOverField_first_cohomology_rank_over_field
 -- name    : GlobalTheory.CompanionTheory.AbelianFirstCohomologyOverField.first_cohomology_rank_over_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:35:55.956568+00:00
 -- url     : https://prove2.me/theorems/893ecda8-49ff-55f7-a5bd-20ab95fb4c15

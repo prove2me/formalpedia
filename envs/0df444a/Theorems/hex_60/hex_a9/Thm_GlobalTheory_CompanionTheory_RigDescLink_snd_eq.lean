@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a9.Thm_GlobalTheory_CompanionTheory_RigDescLink_snd_eq
 -- name    : GlobalTheory.CompanionTheory.RigDescLink.snd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:14:46.512262+00:00
 -- url     : https://prove2.me/theorems/60a921f4-a4ba-5e6f-8370-9075c9e26da4

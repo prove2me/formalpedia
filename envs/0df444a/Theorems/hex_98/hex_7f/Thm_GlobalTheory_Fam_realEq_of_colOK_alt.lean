@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_7f.Thm_GlobalTheory_Fam_realEq_of_colOK_alt
 -- name    : GlobalTheory.Fam.realEq_of_colOK_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:08:30.348653+00:00
 -- url     : https://prove2.me/theorems/987ff3ee-3bca-510c-809e-aa840a148523

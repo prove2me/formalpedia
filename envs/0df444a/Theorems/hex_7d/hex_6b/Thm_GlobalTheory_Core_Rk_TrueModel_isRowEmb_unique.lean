@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_6b.Thm_GlobalTheory_Core_Rk_TrueModel_isRowEmb_unique
 -- name    : GlobalTheory.Core.Rk.TrueModel.isRowEmb_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:54:09.272634+00:00
 -- url     : https://prove2.me/theorems/7d6bd0dd-1dc0-588d-9475-006c2684b496

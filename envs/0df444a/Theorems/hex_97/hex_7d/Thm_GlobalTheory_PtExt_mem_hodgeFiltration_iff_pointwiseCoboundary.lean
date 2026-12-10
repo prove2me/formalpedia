@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7d.Thm_GlobalTheory_PtExt_mem_hodgeFiltration_iff_pointwiseCoboundary
 -- name    : GlobalTheory.PtExt.mem_hodgeFiltration_iff_pointwiseCoboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:53:42.663427+00:00
 -- url     : https://prove2.me/theorems/977d3984-aa48-535a-8a58-7aa51a0d0057

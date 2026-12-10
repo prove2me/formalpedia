@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_03.Thm_Formalism_L2_GlobalTheoryTheory_Br_conj_stepA
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.conj_stepA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:37:05.496202+00:00
 -- url     : https://prove2.me/theorems/fd03f6ed-4725-58a2-b4e1-351a030692c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_38.Thm_Formalism_L2_Col_tb_colDia_top
 -- name    : Formalism.L2.Col.tb_colDia_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:09:35.227299+00:00
 -- url     : https://prove2.me/theorems/9738969e-5f5f-508f-a9fb-5dcd59e1059d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_81.Thm_GlobalTheory_KerTieServed_blkInv_mul_blk
 -- name    : GlobalTheory.KerTieServed.blkInv_mul_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:32:13.937653+00:00
 -- url     : https://prove2.me/theorems/4b8103c5-2998-5771-9ac2-2320d47d91e3

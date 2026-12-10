@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d4.Thm_GlobalTheory_GenericGroupDet_det_delta_ne_zero
 -- name    : GlobalTheory.GenericGroupDet.det_delta_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:51:19.689489+00:00
 -- url     : https://prove2.me/theorems/69d4c699-821a-55f1-9220-5292fe1292c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_7f.Thm_Formalism_MainNotions_Proposition5Numerics_bigM_no
 -- name    : Formalism.MainNotions.Proposition5Numerics.bigM_no
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:40:04.305594+00:00
 -- url     : https://prove2.me/theorems/897f206e-d5a6-51b4-8d28-3e0f2837f4ce

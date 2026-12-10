@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_52.Thm_Formalism_L2_Col_xiTopTilQ_holds
 -- name    : Formalism.L2.Col.xiTopTilQ_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:36:48.470812+00:00
 -- url     : https://prove2.me/theorems/6b520bae-1a12-5db6-84f5-70389613e91a

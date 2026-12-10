@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f1.Thm_GlobalTheory_CompanionTheory_Ar_Rec_ReadEx_indep_of_basis
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.ReadEx.indep_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:14:42.553745+00:00
 -- url     : https://prove2.me/theorems/37f1945f-126e-52f1-9c8f-16271a798760

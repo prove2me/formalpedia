@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c4.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_ShiftP_det_shear
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.ShiftP.det_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:33:28.452392+00:00
 -- url     : https://prove2.me/theorems/3ac45cdb-5777-5c21-9aa2-b374b3d7557b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d3.Thm_P2M_GlobalTheory_SquareAgree_KerPCpt_pure_add__d76790f59dbb
 -- name    : P2M_GlobalTheory_SquareAgree_KerPCpt_pure_add__d76790f59dbb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:14:13.287781+00:00
 -- url     : https://prove2.me/theorems/fdd33801-b1c2-5a7d-afa7-3b366bfe4038

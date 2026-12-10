@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_61.Thm_P2M_Formalism_MainNotions_Proposition5Numerics_sizeStep__5ce1e12c332a
 -- name    : P2M_Formalism_MainNotions_Proposition5Numerics_sizeStep__5ce1e12c332a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:54:28.541995+00:00
 -- url     : https://prove2.me/theorems/f8615532-4f1c-5a7d-9188-93706e9458e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7e.Thm_GlobalTheory_DefiniteOpNorm_opNormLe_definite
 -- name    : GlobalTheory.DefiniteOpNorm.opNormLe_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:28:57.631053+00:00
 -- url     : https://prove2.me/theorems/927e11e0-4d9d-5f11-9124-a3de27381c3c

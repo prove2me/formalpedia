@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_28.Thm_GlobalTheory_BesselCoords_coordSum_flag
 -- name    : GlobalTheory.BesselCoords.coordSum_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:13:39.124238+00:00
 -- url     : https://prove2.me/theorems/bf28d919-a576-5ec6-90c9-e0fdf7742d9a

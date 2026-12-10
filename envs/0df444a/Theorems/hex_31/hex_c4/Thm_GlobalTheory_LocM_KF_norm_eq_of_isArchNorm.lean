@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c4.Thm_GlobalTheory_LocM_KF_norm_eq_of_isArchNorm
 -- name    : GlobalTheory.LocM.KF.norm_eq_of_isArchNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:11:14.555143+00:00
 -- url     : https://prove2.me/theorems/31c42ad3-bd90-5c2b-973b-113317c50d71

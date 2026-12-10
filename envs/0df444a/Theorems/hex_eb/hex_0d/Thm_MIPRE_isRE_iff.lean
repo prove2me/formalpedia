@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_0d.Thm_MIPRE_isRE_iff
 -- name    : MIPRE.isRE_iff
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T09:29:13.530451+00:00
 -- url     : https://prove2.me/theorems/eb0d1034-f517-566d-8b1a-7669de04f670

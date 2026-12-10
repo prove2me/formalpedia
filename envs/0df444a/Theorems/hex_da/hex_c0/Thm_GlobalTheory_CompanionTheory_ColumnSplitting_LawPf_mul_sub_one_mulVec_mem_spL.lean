@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c0.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_LawPf_mul_sub_one_mulVec_mem_spL
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.LawPf.mul_sub_one_mulVec_mem_spL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:55:18.563611+00:00
 -- url     : https://prove2.me/theorems/dac00986-6ee6-593d-9e26-43ba9f6b4d74

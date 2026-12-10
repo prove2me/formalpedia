@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_cc.Thm_GlobalTheory_PtExt_NatGlue_awayMap_comp
 -- name    : GlobalTheory.PtExt.NatGlue.awayMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:14:00.520627+00:00
 -- url     : https://prove2.me/theorems/27cc1b25-d23a-59aa-a9c9-3bb6451da801

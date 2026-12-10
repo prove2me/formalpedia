@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_18.Thm_GlobalTheory_UpperShift_quotT_far
 -- name    : GlobalTheory.UpperShift.quotT_far
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:06:16.098915+00:00
 -- url     : https://prove2.me/theorems/0a1830ff-8caa-532e-892e-2e86f596e520

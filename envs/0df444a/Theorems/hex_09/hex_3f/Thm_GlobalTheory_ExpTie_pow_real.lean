@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_3f.Thm_GlobalTheory_ExpTie_pow_real
 -- name    : GlobalTheory.ExpTie.pow_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:21:12.607901+00:00
 -- url     : https://prove2.me/theorems/093f8996-cf73-567b-b160-d3378ab70394

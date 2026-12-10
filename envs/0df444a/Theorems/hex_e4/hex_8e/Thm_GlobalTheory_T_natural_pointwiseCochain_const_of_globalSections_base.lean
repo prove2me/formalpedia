@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_8e.Thm_GlobalTheory_T_natural_pointwiseCochain_const_of_globalSections_base
 -- name    : GlobalTheory.T.natural_pointwiseCochain_const_of_globalSections_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:41:44.920982+00:00
 -- url     : https://prove2.me/theorems/e48ebfb7-29e1-5f02-a733-6eac48db9073

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_0a.Thm_GlobalTheory_TraitOrder_idlAlong_eq
 -- name    : GlobalTheory.TraitOrder.idlAlong_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:36:30.577988+00:00
 -- url     : https://prove2.me/theorems/930ab1d4-e6a8-5dfe-a500-4534c9f61210

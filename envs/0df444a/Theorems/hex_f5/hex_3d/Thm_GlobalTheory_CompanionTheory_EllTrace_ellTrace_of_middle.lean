@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_3d.Thm_GlobalTheory_CompanionTheory_EllTrace_ellTrace_of_middle
 -- name    : GlobalTheory.CompanionTheory.EllTrace.ellTrace_of_middle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:20:29.387578+00:00
 -- url     : https://prove2.me/theorems/f53d6913-f505-5745-b8ed-dc25e9a37a4a

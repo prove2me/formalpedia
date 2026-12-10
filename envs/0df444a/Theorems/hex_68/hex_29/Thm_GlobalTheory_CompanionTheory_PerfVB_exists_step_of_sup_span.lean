@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_29.Thm_GlobalTheory_CompanionTheory_PerfVB_exists_step_of_sup_span
 -- name    : GlobalTheory.CompanionTheory.PerfVB.exists_step_of_sup_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:23:33.958075+00:00
 -- url     : https://prove2.me/theorems/682900c7-8c24-5d86-bb1c-ff2e466b2600

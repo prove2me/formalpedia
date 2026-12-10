@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_c8.Thm_GlobalTheory_PtExt_CupA_epsMap_inr
 -- name    : GlobalTheory.PtExt.CupA.epsMap_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:44:44.234101+00:00
 -- url     : https://prove2.me/theorems/1cc894f6-142c-5fbf-9810-3d49a0c1a0d4

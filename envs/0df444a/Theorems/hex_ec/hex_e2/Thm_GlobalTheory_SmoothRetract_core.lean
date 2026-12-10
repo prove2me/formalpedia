@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e2.Thm_GlobalTheory_SmoothRetract_core
 -- name    : GlobalTheory.SmoothRetract.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:23:05.688783+00:00
 -- url     : https://prove2.me/theorems/ece27cf9-9459-5d97-adbc-769bd3ae8d6e

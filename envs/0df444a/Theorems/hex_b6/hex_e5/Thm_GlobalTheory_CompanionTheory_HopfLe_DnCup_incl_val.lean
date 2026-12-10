@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e5.Thm_GlobalTheory_CompanionTheory_HopfLe_DnCup_incl_val
 -- name    : GlobalTheory.CompanionTheory.HopfLe.DnCup.incl_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:06:17.479803+00:00
 -- url     : https://prove2.me/theorems/b6e53541-7a92-51bc-9a15-fede60300027

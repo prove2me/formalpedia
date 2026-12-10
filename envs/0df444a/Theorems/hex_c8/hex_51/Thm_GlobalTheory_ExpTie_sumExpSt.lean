@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_51.Thm_GlobalTheory_ExpTie_sumExpSt
 -- name    : GlobalTheory.ExpTie.sumExpSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:43:49.038428+00:00
 -- url     : https://prove2.me/theorems/c851c64d-a39b-552e-a42d-09e7e46ee75a

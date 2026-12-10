@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_17.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_colRest_of_fin
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.colRest_of_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:21:20.944614+00:00
 -- url     : https://prove2.me/theorems/7617a88a-af05-5916-9444-3ae521071805

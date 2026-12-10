@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_58.Thm_GlobalTheory_Pinch_isUnit_add_of_not_isUnit
 -- name    : GlobalTheory.Pinch.isUnit_add_of_not_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:56:37.241717+00:00
 -- url     : https://prove2.me/theorems/bc584504-2b34-5d2f-a3f2-c14fce2686ef

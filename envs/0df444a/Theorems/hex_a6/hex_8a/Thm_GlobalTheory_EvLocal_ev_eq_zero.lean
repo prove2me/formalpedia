@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8a.Thm_GlobalTheory_EvLocal_ev_eq_zero
 -- name    : GlobalTheory.EvLocal.ev_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:22:49.620739+00:00
 -- url     : https://prove2.me/theorems/a68a256e-c3cc-5890-a629-411f667102e3

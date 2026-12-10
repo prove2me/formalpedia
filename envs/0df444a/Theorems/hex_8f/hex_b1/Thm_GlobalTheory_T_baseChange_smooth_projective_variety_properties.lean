@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b1.Thm_GlobalTheory_T_baseChange_smooth_projective_variety_properties
 -- name    : GlobalTheory.T.baseChange_smooth_projective_variety_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:01:09.49269+00:00
 -- url     : https://prove2.me/theorems/8fb180fe-a8f0-5fba-9a19-5485bf3655a0

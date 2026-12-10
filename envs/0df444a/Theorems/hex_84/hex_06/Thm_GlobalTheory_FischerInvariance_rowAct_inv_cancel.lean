@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_06.Thm_GlobalTheory_FischerInvariance_rowAct_inv_cancel
 -- name    : GlobalTheory.FischerInvariance.rowAct_inv_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:32:51.759115+00:00
 -- url     : https://prove2.me/theorems/84069051-d36f-52fc-9550-2155cb39bc3b

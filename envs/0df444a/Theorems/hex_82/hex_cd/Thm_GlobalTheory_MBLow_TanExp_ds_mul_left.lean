@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_cd.Thm_GlobalTheory_MBLow_TanExp_ds_mul_left
 -- name    : GlobalTheory.MBLow.TanExp.ds_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:17:52.854308+00:00
 -- url     : https://prove2.me/theorems/82cdb0dc-9158-59e1-bf00-f3a29d640459

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_57.Thm_GlobalTheory_T_dilatedFlatDatum_isSBHalf_tameKernel
 -- name    : GlobalTheory.T.dilatedFlatDatum_isSBHalf_tameKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:34:06.305276+00:00
 -- url     : https://prove2.me/theorems/85576de3-8f32-5ff9-8ba0-d87758a8446b

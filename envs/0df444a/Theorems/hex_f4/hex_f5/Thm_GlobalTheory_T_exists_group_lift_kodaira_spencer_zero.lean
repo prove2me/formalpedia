@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f5.Thm_GlobalTheory_T_exists_group_lift_kodaira_spencer_zero
 -- name    : GlobalTheory.T.exists_group_lift_kodaira_spencer_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:22:10.077988+00:00
 -- url     : https://prove2.me/theorems/f4f5a9e1-3aa2-5325-8a48-14b8f010a877

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5c.Thm_GlobalTheory_T_linear_model_compact_intertwines
 -- name    : GlobalTheory.T.linear_model_compact_intertwines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:28:20.273436+00:00
 -- url     : https://prove2.me/theorems/015c0010-2d5f-5c9b-b643-ac7415b527bb

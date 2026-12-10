@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f1.Thm_GlobalTheory_GenCoef_LduLead_leadExp_apply
 -- name    : GlobalTheory.GenCoef.LduLead.leadExp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:49:42.254735+00:00
 -- url     : https://prove2.me/theorems/48f1f038-bd2c-573a-b859-6e29dcfcadb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b8.Thm_GlobalTheory_CompanionTheory_HopfLe_exists_dual_functionals_of_linearIndependent
 -- name    : GlobalTheory.CompanionTheory.HopfLe.exists_dual_functionals_of_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:16:36.180673+00:00
 -- url     : https://prove2.me/theorems/7db87bb6-998e-53d4-8b33-91763f0e32df

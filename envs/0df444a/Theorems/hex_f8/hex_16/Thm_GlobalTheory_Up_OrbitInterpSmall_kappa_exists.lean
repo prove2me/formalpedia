@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_16.Thm_GlobalTheory_Up_OrbitInterpSmall_kappa_exists
 -- name    : GlobalTheory.Up.OrbitInterpSmall.kappa_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:05:35.369138+00:00
 -- url     : https://prove2.me/theorems/f816d444-547a-5597-a071-dfc68f3fa7d0

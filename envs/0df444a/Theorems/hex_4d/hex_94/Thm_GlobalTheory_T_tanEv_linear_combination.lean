@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_94.Thm_GlobalTheory_T_tanEv_linear_combination
 -- name    : GlobalTheory.T.tanEv_linear_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:13:35.751994+00:00
 -- url     : https://prove2.me/theorems/4d94531d-7ccc-5d12-a35d-eee5ae8e0da9

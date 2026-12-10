@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e5.Thm_GlobalTheory_PDiv_exists_prim_pow_of_isAlgClosed
 -- name    : GlobalTheory.PDiv.exists_prim_pow_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:16:24.905649+00:00
 -- url     : https://prove2.me/theorems/bee56256-21c3-51a6-b4b9-b1092a62ab55

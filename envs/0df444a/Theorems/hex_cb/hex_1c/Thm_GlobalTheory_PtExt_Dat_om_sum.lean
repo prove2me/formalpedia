@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_1c.Thm_GlobalTheory_PtExt_Dat_om_sum
 -- name    : GlobalTheory.PtExt.Dat.om_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:23:41.619297+00:00
 -- url     : https://prove2.me/theorems/cb1c628c-cf7f-5a2d-9979-0fb1d4af69af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1a.Thm_GlobalTheory_PtExt_NatSec_fromSpecStalk_appLE
 -- name    : GlobalTheory.PtExt.NatSec.fromSpecStalk_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:55:55.060756+00:00
 -- url     : https://prove2.me/theorems/291a7cdd-5e26-5fa2-885a-daffe329edb1

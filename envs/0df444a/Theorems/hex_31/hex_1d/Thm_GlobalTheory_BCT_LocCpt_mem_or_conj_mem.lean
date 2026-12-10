@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_1d.Thm_GlobalTheory_BCT_LocCpt_mem_or_conj_mem
 -- name    : GlobalTheory.BCT.LocCpt.mem_or_conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:22:11.826854+00:00
 -- url     : https://prove2.me/theorems/311dee2e-5d7a-52b3-8766-bd69ff33278a

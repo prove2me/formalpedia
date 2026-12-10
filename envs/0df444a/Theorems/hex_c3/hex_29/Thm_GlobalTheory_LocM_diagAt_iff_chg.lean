@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_29.Thm_GlobalTheory_LocM_diagAt_iff_chg
 -- name    : GlobalTheory.LocM.diagAt_iff_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:41:54.556867+00:00
 -- url     : https://prove2.me/theorems/c329d07a-30ea-5cde-9700-06099762324c

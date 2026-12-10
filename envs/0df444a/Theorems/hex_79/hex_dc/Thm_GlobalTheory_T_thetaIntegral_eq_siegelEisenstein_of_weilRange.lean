@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_dc.Thm_GlobalTheory_T_thetaIntegral_eq_siegelEisenstein_of_weilRange
 -- name    : GlobalTheory.T.thetaIntegral_eq_siegelEisenstein_of_weilRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:41:39.059853+00:00
 -- url     : https://prove2.me/theorems/79dc6f5e-7392-55fe-bf2f-bf01304dc740

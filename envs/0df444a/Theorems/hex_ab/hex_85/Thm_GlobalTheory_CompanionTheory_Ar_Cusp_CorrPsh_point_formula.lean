@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_85.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_CorrPsh_point_formula
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.CorrPsh.point_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:14:07.7524+00:00
 -- url     : https://prove2.me/theorems/ab85035d-70e8-5b4b-b27c-c831688e6c1b

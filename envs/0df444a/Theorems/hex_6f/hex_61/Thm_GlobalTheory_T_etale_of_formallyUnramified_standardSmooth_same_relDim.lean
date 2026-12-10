@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_61.Thm_GlobalTheory_T_etale_of_formallyUnramified_standardSmooth_same_relDim
 -- name    : GlobalTheory.T.etale_of_formallyUnramified_standardSmooth_same_relDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:33:08.072975+00:00
 -- url     : https://prove2.me/theorems/6f61fdf2-8e76-5495-b4ba-50f9a7fa265e

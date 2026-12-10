@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f3.Thm_GlobalTheory_ConjClassSum_conjFun_congr
 -- name    : GlobalTheory.ConjClassSum.conjFun_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:26:24.464841+00:00
 -- url     : https://prove2.me/theorems/48f39a46-45f1-504b-ba13-4a4df0cd4f99

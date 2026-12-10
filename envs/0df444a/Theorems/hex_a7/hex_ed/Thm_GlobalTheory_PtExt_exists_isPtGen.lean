@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ed.Thm_GlobalTheory_PtExt_exists_isPtGen
 -- name    : GlobalTheory.PtExt.exists_isPtGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:15:48.853806+00:00
 -- url     : https://prove2.me/theorems/a7ed16c6-d0fe-5368-8e4e-2975c3ae533c

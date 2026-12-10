@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_7d.Thm_GlobalTheory_SlopeRec_one_le_facOf_g
 -- name    : GlobalTheory.SlopeRec.one_le_facOf_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:07:39.421694+00:00
 -- url     : https://prove2.me/theorems/ff7db3e6-39a7-5ab6-8763-25014a294e6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c9.Thm_GlobalTheory_WtCont_continuous_dual_dualWeylRep
 -- name    : GlobalTheory.WtCont.continuous_dual_dualWeylRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:10:34.183484+00:00
 -- url     : https://prove2.me/theorems/80c93620-d485-50dd-b1b1-9e34201d03c9

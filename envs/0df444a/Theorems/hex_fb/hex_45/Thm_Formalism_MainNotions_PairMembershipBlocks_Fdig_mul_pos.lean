@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_45.Thm_Formalism_MainNotions_PairMembershipBlocks_Fdig_mul_pos
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Fdig_mul_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:39:10.775528+00:00
 -- url     : https://prove2.me/theorems/fb45f726-f3e2-53c2-aa87-7745c1881f52

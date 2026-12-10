@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ee.Thm_GlobalTheory_AdForm_CongAtIdem_one_tmul_mem_rInt
 -- name    : GlobalTheory.AdForm.CongAtIdem.one_tmul_mem_rInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:45:41.293873+00:00
 -- url     : https://prove2.me/theorems/ffeed7a9-e7fc-5080-83da-a31b1ca4a33d

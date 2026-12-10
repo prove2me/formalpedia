@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_40.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exists_logPeriods_isRiem
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exists_logPeriods_isRiem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:00:47.467149+00:00
 -- url     : https://prove2.me/theorems/4340f031-198d-58de-9b47-83361366f281

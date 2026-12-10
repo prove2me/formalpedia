@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_21.Thm_GlobalTheory_CompanionTheory_PerfVB_rTensor_eq_zero_iff_mem_smul
 -- name    : GlobalTheory.CompanionTheory.PerfVB.rTensor_eq_zero_iff_mem_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:29:35.124628+00:00
 -- url     : https://prove2.me/theorems/4921d38f-59c3-5d0e-9216-1b9e2b5bc694

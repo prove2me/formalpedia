@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_9f.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_pull_core
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.pull_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:04:49.950824+00:00
 -- url     : https://prove2.me/theorems/039f82e6-6d10-5d59-b4aa-114a7d67442a

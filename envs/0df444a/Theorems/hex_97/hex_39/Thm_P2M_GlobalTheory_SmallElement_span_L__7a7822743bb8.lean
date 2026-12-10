@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_39.Thm_P2M_GlobalTheory_SmallElement_span_L__7a7822743bb8
 -- name    : P2M_GlobalTheory_SmallElement_span_L__7a7822743bb8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:09:45.860785+00:00
 -- url     : https://prove2.me/theorems/9739fa0e-b33c-5b85-92bb-919ad8090414

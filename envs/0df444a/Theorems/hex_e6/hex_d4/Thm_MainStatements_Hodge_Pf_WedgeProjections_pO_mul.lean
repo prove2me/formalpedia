@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d4.Thm_MainStatements_Hodge_Pf_WedgeProjections_pO_mul
 -- name    : MainStatements.Hodge.Pf.WedgeProjections.pO_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:58:05.937491+00:00
 -- url     : https://prove2.me/theorems/e6d474ef-ded5-54b3-804d-981630c27d8c

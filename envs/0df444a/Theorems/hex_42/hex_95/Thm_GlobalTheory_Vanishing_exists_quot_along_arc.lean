@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_95.Thm_GlobalTheory_Vanishing_exists_quot_along_arc
 -- name    : GlobalTheory.Vanishing.exists_quot_along_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:11:42.626218+00:00
 -- url     : https://prove2.me/theorems/42952c83-cd11-55f5-8bda-2ce96038b645

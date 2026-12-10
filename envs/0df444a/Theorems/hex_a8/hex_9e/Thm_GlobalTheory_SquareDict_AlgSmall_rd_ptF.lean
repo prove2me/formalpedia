@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_9e.Thm_GlobalTheory_SquareDict_AlgSmall_rd_ptF
 -- name    : GlobalTheory.SquareDict.AlgSmall.rd_ptF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:24:16.028482+00:00
 -- url     : https://prove2.me/theorems/a89e37b5-f3f6-56e8-9947-8bc9f918c745

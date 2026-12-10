@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e8.Thm_UpperTheory_Lit_Cusp_fibre_integral_eq_zero
 -- name    : UpperTheory.Lit.Cusp.fibre_integral_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:00:05.270895+00:00
 -- url     : https://prove2.me/theorems/84e81ea8-3d49-5a1e-93aa-9f9a6d34be4d

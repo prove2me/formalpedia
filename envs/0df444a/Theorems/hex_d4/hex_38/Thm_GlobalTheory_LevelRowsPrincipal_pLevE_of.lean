@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_38.Thm_GlobalTheory_LevelRowsPrincipal_pLevE_of
 -- name    : GlobalTheory.LevelRowsPrincipal.pLevE_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:25:23.137865+00:00
 -- url     : https://prove2.me/theorems/d438c26f-44c4-5809-aa2c-29ae3afa153f

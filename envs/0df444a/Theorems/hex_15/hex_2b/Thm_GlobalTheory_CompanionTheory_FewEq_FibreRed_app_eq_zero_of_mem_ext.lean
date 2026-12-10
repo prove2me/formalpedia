@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_2b.Thm_GlobalTheory_CompanionTheory_FewEq_FibreRed_app_eq_zero_of_mem_ext
 -- name    : GlobalTheory.CompanionTheory.FewEq.FibreRed.app_eq_zero_of_mem_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:13:29.871939+00:00
 -- url     : https://prove2.me/theorems/152b40f0-caf8-5c10-a596-03f1a0b04649

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_0a.Thm_GlobalTheory_LastTarget_tensRow_eq_phiOne
 -- name    : GlobalTheory.LastTarget.tensRow_eq_phiOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:54:58.039631+00:00
 -- url     : https://prove2.me/theorems/180af47c-92c5-55ea-b9ab-70366a0e2140

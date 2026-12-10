@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3d.Thm_GlobalTheory_PDivGroup_mulBy_pow_zero_eq_id
 -- name    : GlobalTheory.PDivGroup.mulBy_pow_zero_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:55:52.768937+00:00
 -- url     : https://prove2.me/theorems/de3df025-306e-5afd-abeb-5a8d995184a3

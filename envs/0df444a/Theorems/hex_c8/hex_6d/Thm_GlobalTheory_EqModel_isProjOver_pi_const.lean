@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_6d.Thm_GlobalTheory_EqModel_isProjOver_pi_const
 -- name    : GlobalTheory.EqModel.isProjOver_pi_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:54:51.880426+00:00
 -- url     : https://prove2.me/theorems/c86dd0a9-d49f-590a-8cbf-274b1b63e6f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_59.Thm_GlobalTheory_Fam_PlaceSep_natCast_mem_of_under_eq
 -- name    : GlobalTheory.Fam.PlaceSep.natCast_mem_of_under_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:19:59.701022+00:00
 -- url     : https://prove2.me/theorems/f359f985-1b67-5098-934f-10a57d624390

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ee.Thm_GlobalTheory_ThK_UnifLevel_awayU_commute
 -- name    : GlobalTheory.ThK.UnifLevel.awayU_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:59:55.582506+00:00
 -- url     : https://prove2.me/theorems/74ee3dbe-99ad-5921-a830-16254df39a67

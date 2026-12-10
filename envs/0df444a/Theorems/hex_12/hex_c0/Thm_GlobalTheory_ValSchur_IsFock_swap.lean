@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c0.Thm_GlobalTheory_ValSchur_IsFock_swap
 -- name    : GlobalTheory.ValSchur.IsFock.swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:49:53.374317+00:00
 -- url     : https://prove2.me/theorems/12c00325-e395-5477-b7da-d799a5c78d44

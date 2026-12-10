@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ef.Thm_GlobalTheory_CompanionTheory_StdChart_sub_unitary
 -- name    : GlobalTheory.CompanionTheory.StdChart.sub_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:50:23.05356+00:00
 -- url     : https://prove2.me/theorems/05ef35e4-628e-5aa1-989f-e2847f6e3644

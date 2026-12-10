@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f8.Thm_GlobalTheory_etale_of_formallyUnramified_of_smoothOfRelativeDimension
 -- name    : GlobalTheory.etale_of_formallyUnramified_of_smoothOfRelativeDimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:37:59.983429+00:00
 -- url     : https://prove2.me/theorems/def871b0-4935-5035-9ea7-f1b8247832ae

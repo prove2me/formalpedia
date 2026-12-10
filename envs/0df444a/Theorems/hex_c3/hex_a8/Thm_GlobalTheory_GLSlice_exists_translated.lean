@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a8.Thm_GlobalTheory_GLSlice_exists_translated
 -- name    : GlobalTheory.GLSlice.exists_translated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:39:31.019327+00:00
 -- url     : https://prove2.me/theorems/c3a8de22-73a3-597b-b448-c59a142774a5

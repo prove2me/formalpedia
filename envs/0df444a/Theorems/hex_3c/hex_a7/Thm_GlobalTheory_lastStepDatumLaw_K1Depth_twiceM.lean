@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a7.Thm_GlobalTheory_lastStepDatumLaw_K1Depth_twiceM
 -- name    : GlobalTheory.lastStepDatumLaw_K1Depth_twiceM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:15:38.321788+00:00
 -- url     : https://prove2.me/theorems/3ca72753-36d5-547e-9b9a-96b10f7b3b45

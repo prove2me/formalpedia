@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_4a.Thm_GlobalTheory_AutGrowth_RankLocal_tame_of_autForm_rank
 -- name    : GlobalTheory.AutGrowth.RankLocal.tame_of_autForm_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:51:49.116472+00:00
 -- url     : https://prove2.me/theorems/484ab826-0960-574b-904e-666d1a5fab56

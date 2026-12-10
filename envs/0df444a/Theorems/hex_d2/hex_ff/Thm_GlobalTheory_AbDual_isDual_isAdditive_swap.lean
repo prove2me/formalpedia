@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ff.Thm_GlobalTheory_AbDual_isDual_isAdditive_swap
 -- name    : GlobalTheory.AbDual.isDual_isAdditive_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:41:00.417478+00:00
 -- url     : https://prove2.me/theorems/d2ffd7cc-ff3c-5a0d-af10-b1a0f84d6b5d

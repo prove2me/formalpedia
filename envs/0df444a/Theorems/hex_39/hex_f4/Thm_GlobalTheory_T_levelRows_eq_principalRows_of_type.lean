@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f4.Thm_GlobalTheory_T_levelRows_eq_principalRows_of_type
 -- name    : GlobalTheory.T.levelRows_eq_principalRows_of_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:00:01.119947+00:00
 -- url     : https://prove2.me/theorems/39f42cbb-0f58-5a0b-beee-7d670ab10d3d

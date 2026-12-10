@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_93.Thm_GlobalTheory_TraitGen_gm_powPull_g
 -- name    : GlobalTheory.TraitGen.gm_powPull_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:59:47.288206+00:00
 -- url     : https://prove2.me/theorems/d8935128-ad5d-5122-8319-0cfd74cefb16

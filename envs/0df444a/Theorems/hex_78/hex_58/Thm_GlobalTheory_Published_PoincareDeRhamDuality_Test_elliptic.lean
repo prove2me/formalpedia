@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_58.Thm_GlobalTheory_Published_PoincareDeRhamDuality_Test_elliptic
 -- name    : GlobalTheory.Published.PoincareDeRhamDuality.Test.elliptic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:19:10.554476+00:00
 -- url     : https://prove2.me/theorems/7858ae5e-9b86-5740-88a3-4bd1796ab18b

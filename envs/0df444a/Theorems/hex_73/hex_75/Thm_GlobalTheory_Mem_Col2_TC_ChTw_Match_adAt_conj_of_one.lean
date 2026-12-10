@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_75.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_adAt_conj_of_one
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.adAt_conj_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:53:27.403783+00:00
 -- url     : https://prove2.me/theorems/73757c30-8b88-503e-8cc0-ff379500b1eb

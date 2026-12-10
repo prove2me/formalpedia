@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_40.Thm_GlobalTheory_PtExt_fv_linear
 -- name    : GlobalTheory.PtExt.fv_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:04:42.375121+00:00
 -- url     : https://prove2.me/theorems/aa409445-17cd-54e2-a45f-ee7cd40a87da

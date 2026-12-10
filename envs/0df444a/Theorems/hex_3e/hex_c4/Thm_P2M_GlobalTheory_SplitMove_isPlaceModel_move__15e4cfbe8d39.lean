@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c4.Thm_P2M_GlobalTheory_SplitMove_isPlaceModel_move__15e4cfbe8d39
 -- name    : P2M_GlobalTheory_SplitMove_isPlaceModel_move__15e4cfbe8d39
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:12:44.098567+00:00
 -- url     : https://prove2.me/theorems/3ec485c5-2312-57ce-919e-36eec995a6be

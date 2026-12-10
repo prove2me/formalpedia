@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_51.Thm_GlobalTheory_Mem_Df_exists_iC_of_clC
 -- name    : GlobalTheory.Mem.Df.exists_iC_of_clC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:18:59.143761+00:00
 -- url     : https://prove2.me/theorems/c851b8c8-8c9c-5d05-a1d1-66e44140e14d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b3.Thm_GlobalTheory_T_abelianScheme_hodgeFiltration_functional_extends
 -- name    : GlobalTheory.T.abelianScheme_hodgeFiltration_functional_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:58:10.489597+00:00
 -- url     : https://prove2.me/theorems/f5b39874-f378-5384-a9cc-270aade22722

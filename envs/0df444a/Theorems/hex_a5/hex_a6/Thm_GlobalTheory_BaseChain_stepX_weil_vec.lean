@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a6.Thm_GlobalTheory_BaseChain_stepX_weil_vec
 -- name    : GlobalTheory.BaseChain.stepX_weil_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:45:32.534799+00:00
 -- url     : https://prove2.me/theorems/a5a62990-6c3b-5839-a957-1fe68168211f

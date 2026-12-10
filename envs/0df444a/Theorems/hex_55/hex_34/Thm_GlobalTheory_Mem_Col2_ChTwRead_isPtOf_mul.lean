@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_34.Thm_GlobalTheory_Mem_Col2_ChTwRead_isPtOf_mul
 -- name    : GlobalTheory.Mem.Col2.ChTwRead.isPtOf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:34:42.036393+00:00
 -- url     : https://prove2.me/theorems/55340cb4-b712-5212-89a8-22c35c9fa42c

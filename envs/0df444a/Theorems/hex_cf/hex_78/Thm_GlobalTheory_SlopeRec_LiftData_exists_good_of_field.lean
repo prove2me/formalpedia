@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_78.Thm_GlobalTheory_SlopeRec_LiftData_exists_good_of_field
 -- name    : GlobalTheory.SlopeRec.LiftData.exists_good_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:59:09.492008+00:00
 -- url     : https://prove2.me/theorems/cf7877f3-3a4f-5b54-8094-f40ccaab5643

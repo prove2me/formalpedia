@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7a.Thm_GlobalTheory_LevForms_levDatum_forms_alt
 -- name    : GlobalTheory.LevForms.levDatum_forms_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:21:21.794725+00:00
 -- url     : https://prove2.me/theorems/b47afad3-0524-54e6-8d8f-aab0d42d6121

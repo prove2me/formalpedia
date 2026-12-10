@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_65.Thm_GlobalTheory_NefStep_exOf_headWt
 -- name    : GlobalTheory.NefStep.exOf_headWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:57:28.467483+00:00
 -- url     : https://prove2.me/theorems/2d65c3d3-5983-50f6-8a33-b431aae0be59

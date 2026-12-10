@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c9.Thm_GlobalTheory_GoodFix_goodProjector_fixes_compositeThetaLift_of_fixed
 -- name    : GlobalTheory.GoodFix.goodProjector_fixes_compositeThetaLift_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:17:03.445907+00:00
 -- url     : https://prove2.me/theorems/fbc98da4-7dde-528f-a65a-94a0c4b43d5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_dd.Thm_GlobalTheory_CompanionTheory_Mass_Rank_euler_of_factor
 -- name    : GlobalTheory.CompanionTheory.Mass.Rank.euler_of_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:25:52.610006+00:00
 -- url     : https://prove2.me/theorems/08dd0fde-8bdf-513d-8cb2-3b102afffa84

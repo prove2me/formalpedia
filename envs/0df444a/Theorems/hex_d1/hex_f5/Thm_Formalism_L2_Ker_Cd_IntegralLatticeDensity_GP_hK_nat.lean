@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f5.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_GP_hK_nat
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.GP.hK_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:47:14.10404+00:00
 -- url     : https://prove2.me/theorems/d1f57019-954f-5ea9-82f4-ea1c5ce7406d

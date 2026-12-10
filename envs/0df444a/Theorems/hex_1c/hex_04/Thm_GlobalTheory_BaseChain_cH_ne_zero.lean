@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_04.Thm_GlobalTheory_BaseChain_cH_ne_zero
 -- name    : GlobalTheory.BaseChain.cH_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:32:45.475716+00:00
 -- url     : https://prove2.me/theorems/1c04b03f-f319-52b6-a49b-5be4da834c2d

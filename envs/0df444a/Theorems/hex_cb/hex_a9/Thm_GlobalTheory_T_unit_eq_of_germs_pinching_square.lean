@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a9.Thm_GlobalTheory_T_unit_eq_of_germs_pinching_square
 -- name    : GlobalTheory.T.unit_eq_of_germs_pinching_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:18:19.50179+00:00
 -- url     : https://prove2.me/theorems/cba95a14-85f0-521d-9706-52ee0dfee57f

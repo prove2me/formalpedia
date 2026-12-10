@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_8b.Thm_GlobalTheory_T_exists_coefficientPolynomial_GLFunction_ne_zero
 -- name    : GlobalTheory.T.exists_coefficientPolynomial_GLFunction_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:08:17.085624+00:00
 -- url     : https://prove2.me/theorems/508b554b-6f48-5454-a4d2-3be1915ae2bb

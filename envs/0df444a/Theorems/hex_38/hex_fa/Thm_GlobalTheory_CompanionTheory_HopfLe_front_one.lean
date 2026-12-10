@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fa.Thm_GlobalTheory_CompanionTheory_HopfLe_front_one
 -- name    : GlobalTheory.CompanionTheory.HopfLe.front_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:07:28.054943+00:00
 -- url     : https://prove2.me/theorems/38fa26d8-ca42-5e0e-a841-1abc6cb6287b

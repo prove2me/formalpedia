@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ed.Thm_GlobalTheory_T_elliptic_trace_from_model
 -- name    : GlobalTheory.T.elliptic_trace_from_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:39:17.404915+00:00
 -- url     : https://prove2.me/theorems/6ded148e-e6bd-5b35-ba11-f840c3ca130f

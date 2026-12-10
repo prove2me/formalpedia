@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ba.Thm_GlobalTheory_StripPlaces_exists_comb_trivial_off
 -- name    : GlobalTheory.StripPlaces.exists_comb_trivial_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:22:02.453502+00:00
 -- url     : https://prove2.me/theorems/79bad1d7-2c3b-5c1b-9f23-70b42c292002

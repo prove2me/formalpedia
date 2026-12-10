@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_37.Thm_PositivityTheory_Rg_BcB_E2_proper_base_change
 -- name    : PositivityTheory.Rg.BcB.E2.proper_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:36:49.482145+00:00
 -- url     : https://prove2.me/theorems/9837b16e-5c2b-5f0c-a637-9cbe103a77cd

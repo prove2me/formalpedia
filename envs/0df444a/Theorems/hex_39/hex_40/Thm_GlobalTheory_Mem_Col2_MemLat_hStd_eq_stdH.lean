@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_40.Thm_GlobalTheory_Mem_Col2_MemLat_hStd_eq_stdH
 -- name    : GlobalTheory.Mem.Col2.MemLat.hStd_eq_stdH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:08:04.35055+00:00
 -- url     : https://prove2.me/theorems/39406dcc-650f-5dc9-bb78-42250aaae9ed

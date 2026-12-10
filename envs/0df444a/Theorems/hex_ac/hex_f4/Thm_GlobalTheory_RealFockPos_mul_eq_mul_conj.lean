@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_f4.Thm_GlobalTheory_RealFockPos_mul_eq_mul_conj
 -- name    : GlobalTheory.RealFockPos.mul_eq_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:52:34.032177+00:00
 -- url     : https://prove2.me/theorems/acf43105-230f-51cb-93e4-79516aa294f6

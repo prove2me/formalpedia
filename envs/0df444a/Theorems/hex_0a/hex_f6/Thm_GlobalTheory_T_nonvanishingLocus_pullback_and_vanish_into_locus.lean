@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f6.Thm_GlobalTheory_T_nonvanishingLocus_pullback_and_vanish_into_locus
 -- name    : GlobalTheory.T.nonvanishingLocus_pullback_and_vanish_into_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:50:21.451941+00:00
 -- url     : https://prove2.me/theorems/0af600e4-ef7a-59ef-863e-26d236f68457

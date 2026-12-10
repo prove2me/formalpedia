@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a1.Thm_GlobalTheory_TranslateSurj_exists_translates_surjective
 -- name    : GlobalTheory.TranslateSurj.exists_translates_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:18:03.052145+00:00
 -- url     : https://prove2.me/theorems/06a192f3-0b9c-57d4-a89c-79f08097ba95

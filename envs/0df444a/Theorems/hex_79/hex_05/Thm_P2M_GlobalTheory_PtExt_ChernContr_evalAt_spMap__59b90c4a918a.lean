@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_05.Thm_P2M_GlobalTheory_PtExt_ChernContr_evalAt_spMap__59b90c4a918a
 -- name    : P2M_GlobalTheory_PtExt_ChernContr_evalAt_spMap__59b90c4a918a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:01:24.417348+00:00
 -- url     : https://prove2.me/theorems/79058310-22b3-555b-bcdd-176ea909950c

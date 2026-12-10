@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_2c.Thm_GlobalTheory_Pinch_exists_affine_basicOpen_standardSmooth
 -- name    : GlobalTheory.Pinch.exists_affine_basicOpen_standardSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:24:00.01682+00:00
 -- url     : https://prove2.me/theorems/ac2c0b66-9c5a-5e0b-ab76-9d9988f5faef

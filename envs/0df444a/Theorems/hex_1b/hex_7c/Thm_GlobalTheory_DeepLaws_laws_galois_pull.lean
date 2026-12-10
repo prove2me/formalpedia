@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_7c.Thm_GlobalTheory_DeepLaws_laws_galois_pull
 -- name    : GlobalTheory.DeepLaws.laws_galois_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:42:17.868974+00:00
 -- url     : https://prove2.me/theorems/1b7c5fd6-d290-5862-8d66-87136ef99814

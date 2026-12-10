@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c6.Thm_GlobalTheory_T_exists_conj_compatible_kaehler_forms
 -- name    : GlobalTheory.T.exists_conj_compatible_kaehler_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:12:56.053829+00:00
 -- url     : https://prove2.me/theorems/d8c6136c-1ab6-506b-8fc0-15b153b577d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_62.Thm_GlobalTheory_FrameProdLoc_mem_locGrp_of_isLocEnv
 -- name    : GlobalTheory.FrameProdLoc.mem_locGrp_of_isLocEnv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:29:50.324481+00:00
 -- url     : https://prove2.me/theorems/9562a27f-dfdd-5bc6-93c9-9141d72ff45c

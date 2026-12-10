@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_03.Thm_GlobalTheory_EvExtend_norm_le_one_iff
 -- name    : GlobalTheory.EvExtend.norm_le_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:28:56.454982+00:00
 -- url     : https://prove2.me/theorems/73037f18-6b05-547b-8e13-7a05ab89bedf

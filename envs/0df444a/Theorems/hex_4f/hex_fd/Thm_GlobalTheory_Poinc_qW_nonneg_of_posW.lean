@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_fd.Thm_GlobalTheory_Poinc_qW_nonneg_of_posW
 -- name    : GlobalTheory.Poinc.qW_nonneg_of_posW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:05:43.856868+00:00
 -- url     : https://prove2.me/theorems/4ffdd75b-5d64-568a-8291-a85946408992

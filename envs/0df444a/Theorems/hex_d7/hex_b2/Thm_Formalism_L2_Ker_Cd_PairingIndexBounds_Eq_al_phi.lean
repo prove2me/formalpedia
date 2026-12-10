@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b2.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_al_phi
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.al_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:10:56.695716+00:00
 -- url     : https://prove2.me/theorems/d7b26414-3a30-5467-bbab-ce8849d9d91a

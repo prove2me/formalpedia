@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_01.Thm_MainStatements_Hodge_Free_Chapters_h1Le
 -- name    : MainStatements.Hodge.Free.Chapters.h1Le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:01:18.077664+00:00
 -- url     : https://prove2.me/theorems/0701f195-4c6a-53cd-bd0c-ffaf7b0e6013

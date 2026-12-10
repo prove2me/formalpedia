@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_88.Thm_GlobalTheory_Mem_Db_CoreB_isB_lay
 -- name    : GlobalTheory.Mem.Db.CoreB.isB_lay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:09:15.576906+00:00
 -- url     : https://prove2.me/theorems/c1889e1f-af1a-5257-9ce6-732df00ef795

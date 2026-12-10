@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_d9.Thm_GlobalTheory_CompanionTheory_GroupLaw_PH_one
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.PH_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T04:56:41.404212+00:00
 -- url     : https://prove2.me/theorems/00d965bc-dda0-5389-97a9-5cfef70c9243

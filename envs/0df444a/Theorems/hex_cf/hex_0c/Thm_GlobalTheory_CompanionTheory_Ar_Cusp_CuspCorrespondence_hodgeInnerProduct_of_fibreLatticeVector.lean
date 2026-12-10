@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_0c.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_CuspCorrespondence_hodgeInnerProduct_of_fibreLatticeVector
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.CuspCorrespondence.hodgeInnerProduct_of_fibreLatticeVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:43:14.723212+00:00
 -- url     : https://prove2.me/theorems/cf0c1710-63e5-52ef-9880-4b30ef16e689

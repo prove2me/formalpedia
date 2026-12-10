@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d3.Thm_GlobalTheory_CovTop_meas_fd_ne_zero
 -- name    : GlobalTheory.CovTop.meas_fd_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:40:34.781489+00:00
 -- url     : https://prove2.me/theorems/d9d30149-0e24-5618-8a4f-7030296a6b30

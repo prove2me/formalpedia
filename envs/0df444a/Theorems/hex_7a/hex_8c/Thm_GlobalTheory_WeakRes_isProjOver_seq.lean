@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_8c.Thm_GlobalTheory_WeakRes_isProjOver_seq
 -- name    : GlobalTheory.WeakRes.isProjOver_seq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:57:54.672646+00:00
 -- url     : https://prove2.me/theorems/7a8c756f-8488-5f0b-bae5-356b93419d56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c2.Thm_GlobalTheory_T_cohomology_restrict_basis_extended_bijective
 -- name    : GlobalTheory.T.cohomology_restrict_basis_extended_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:19:01.376487+00:00
 -- url     : https://prove2.me/theorems/33c2e3e5-09d5-5487-83ea-3956c08fbb6e

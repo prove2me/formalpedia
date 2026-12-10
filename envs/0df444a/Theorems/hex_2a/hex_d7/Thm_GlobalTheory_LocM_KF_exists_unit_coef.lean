@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d7.Thm_GlobalTheory_LocM_KF_exists_unit_coef
 -- name    : GlobalTheory.LocM.KF.exists_unit_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:04:55.972539+00:00
 -- url     : https://prove2.me/theorems/2ad79cb2-6207-59ad-989c-be3c556baa8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_3b.Thm_GlobalTheory_OneMeasDim_abs_factor_le
 -- name    : GlobalTheory.OneMeasDim.abs_factor_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:22:03.571581+00:00
 -- url     : https://prove2.me/theorems/7b3bab19-1b8a-5f45-81f1-b2c3f4c59c4d

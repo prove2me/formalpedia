@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_be.Thm_GlobalTheory_T_unit_above_dense_open_eq_global_mul_pullback
 -- name    : GlobalTheory.T.unit_above_dense_open_eq_global_mul_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:27:22.480008+00:00
 -- url     : https://prove2.me/theorems/81bea03b-2e51-5848-abe8-712b17a452fc

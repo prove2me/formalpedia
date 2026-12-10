@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_13.Thm_GlobalTheory_PicGlue_eq_zero_of_pull_eq_zero
 -- name    : GlobalTheory.PicGlue.eq_zero_of_pull_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:16:37.845771+00:00
 -- url     : https://prove2.me/theorems/601330ec-7d11-574d-96e0-4a9eebfc39dd

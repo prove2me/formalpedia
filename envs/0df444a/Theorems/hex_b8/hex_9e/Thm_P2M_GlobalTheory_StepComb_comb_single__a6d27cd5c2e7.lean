@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_9e.Thm_P2M_GlobalTheory_StepComb_comb_single__a6d27cd5c2e7
 -- name    : P2M_GlobalTheory_StepComb_comb_single__a6d27cd5c2e7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:12:13.854719+00:00
 -- url     : https://prove2.me/theorems/b89e2a47-edb1-52ed-9a90-71b0f8550714

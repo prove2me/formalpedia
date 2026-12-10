@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_79.Thm_GlobalTheory_T_liftForms_frames_majorantNorm_eq_petersson
 -- name    : GlobalTheory.T.liftForms_frames_majorantNorm_eq_petersson
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:32:14.157806+00:00
 -- url     : https://prove2.me/theorems/2e79246b-c6f5-5a23-993e-e8d1812b9350

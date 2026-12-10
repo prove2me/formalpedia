@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_33.Thm_P2M_GlobalTheory_CompanionTheory_WzHeis_block_mul__ec538b77b005
 -- name    : P2M_GlobalTheory_CompanionTheory_WzHeis_block_mul__ec538b77b005
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:37:58.443868+00:00
 -- url     : https://prove2.me/theorems/7a336a72-85a6-5adb-a4a4-816663f200c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_2b.Thm_Formalism_MainNotions_Proposition5Numerics_support_of_map
 -- name    : Formalism.MainNotions.Proposition5Numerics.support_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:40:53.970069+00:00
 -- url     : https://prove2.me/theorems/022ba18d-e6ae-5957-80b1-55116951bd7b

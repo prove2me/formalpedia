@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_1b.Thm_GlobalTheory_DilKer_val_cpt_eToEAf
 -- name    : GlobalTheory.DilKer.val_cpt_eToEAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:21:04.147032+00:00
 -- url     : https://prove2.me/theorems/661b34f3-aa9d-5ef0-9b93-b97336a804c2

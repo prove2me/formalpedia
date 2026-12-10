@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_2d.Thm_GlobalTheory_T_standardParabolicLeviNormOne_lastColumn_prodEquiv
 -- name    : GlobalTheory.T.standardParabolicLeviNormOne_lastColumn_prodEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:21:54.031634+00:00
 -- url     : https://prove2.me/theorems/d72d13d7-8dfe-520f-8543-6ce6fbce315c

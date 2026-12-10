@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_60.Thm_GlobalTheory_KerIK_mk_LL_le
 -- name    : GlobalTheory.KerIK.mk_LL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:26:26.208116+00:00
 -- url     : https://prove2.me/theorems/d8600823-83ad-55f4-bbbe-0a3de6ae0c82

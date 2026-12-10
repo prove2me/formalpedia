@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_55.Thm_GlobalTheory_TateGeneric_exists_tateIso_generic
 -- name    : GlobalTheory.TateGeneric.exists_tateIso_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:13:16.786984+00:00
 -- url     : https://prove2.me/theorems/9b55c99a-db2d-5da8-b777-f338239a14b9

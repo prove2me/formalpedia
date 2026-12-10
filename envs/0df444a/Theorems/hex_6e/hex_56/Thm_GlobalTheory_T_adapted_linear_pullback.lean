@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_56.Thm_GlobalTheory_T_adapted_linear_pullback
 -- name    : GlobalTheory.T.adapted_linear_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:28:40.798769+00:00
 -- url     : https://prove2.me/theorems/6e56b0bd-5b6a-5951-9809-62bedf6d54b8

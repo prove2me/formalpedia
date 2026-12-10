@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ee.Thm_GlobalTheory_HSApp_petAt_eq_zero
 -- name    : GlobalTheory.HSApp.petAt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:47:27.574052+00:00
 -- url     : https://prove2.me/theorems/12ee6d2a-99d6-5cbc-b92b-84f5d90d4707

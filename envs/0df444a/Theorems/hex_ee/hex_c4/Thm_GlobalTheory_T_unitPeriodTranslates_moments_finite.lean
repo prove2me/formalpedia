@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c4.Thm_GlobalTheory_T_unitPeriodTranslates_moments_finite
 -- name    : GlobalTheory.T.unitPeriodTranslates_moments_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:20:51.337798+00:00
 -- url     : https://prove2.me/theorems/eec46a08-d7aa-5431-9e1a-7d0a885f8571

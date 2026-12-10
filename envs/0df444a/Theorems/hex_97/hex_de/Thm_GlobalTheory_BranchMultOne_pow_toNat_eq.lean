@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_de.Thm_GlobalTheory_BranchMultOne_pow_toNat_eq
 -- name    : GlobalTheory.BranchMultOne.pow_toNat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:47:24.852921+00:00
 -- url     : https://prove2.me/theorems/97de4c69-066c-5414-9579-f982be88fc0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ce.Thm_GlobalTheory_AdForm_HalfPairing_smul_mem_locP
 -- name    : GlobalTheory.AdForm.HalfPairing.smul_mem_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:30:05.729809+00:00
 -- url     : https://prove2.me/theorems/e6ce3a2c-2a47-5104-a431-031369e065da

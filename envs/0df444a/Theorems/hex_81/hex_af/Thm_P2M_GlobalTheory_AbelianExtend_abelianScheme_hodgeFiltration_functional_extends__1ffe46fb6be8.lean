@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_af.Thm_P2M_GlobalTheory_AbelianExtend_abelianScheme_hodgeFiltration_functional_extends__1ffe46fb6be8
 -- name    : P2M_GlobalTheory_AbelianExtend_abelianScheme_hodgeFiltration_functional_extends__1ffe46fb6be8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:25:48.680482+00:00
 -- url     : https://prove2.me/theorems/81aff0a1-ae3a-56d4-919b-e1332ef0841a

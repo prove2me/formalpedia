@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b9.Thm_GlobalTheory_T_exists_augmentation_tensor_sigma_map
 -- name    : GlobalTheory.T.exists_augmentation_tensor_sigma_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:25:34.930893+00:00
 -- url     : https://prove2.me/theorems/ebb99f2a-9d2a-5ef7-b848-e3fe2193410d

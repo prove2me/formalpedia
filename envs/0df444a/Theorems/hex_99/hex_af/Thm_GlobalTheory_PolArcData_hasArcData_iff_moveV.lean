@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_af.Thm_GlobalTheory_PolArcData_hasArcData_iff_moveV
 -- name    : GlobalTheory.PolArcData.hasArcData_iff_moveV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:12:01.629569+00:00
 -- url     : https://prove2.me/theorems/99af9a74-f0ce-59ca-a400-4415444b6f03

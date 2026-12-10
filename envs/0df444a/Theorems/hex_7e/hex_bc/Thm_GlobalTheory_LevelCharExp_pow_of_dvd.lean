@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_bc.Thm_GlobalTheory_LevelCharExp_pow_of_dvd
 -- name    : GlobalTheory.LevelCharExp.pow_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:49:07.875618+00:00
 -- url     : https://prove2.me/theorems/7ebc4615-0e7b-5ce2-87eb-767cfc75e96f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_7e.Thm_GlobalTheory_T_cuspForms_uniformly_small_outside_compact_band
 -- name    : GlobalTheory.T.cuspForms_uniformly_small_outside_compact_band
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:17:35.044992+00:00
 -- url     : https://prove2.me/theorems/f47ef1ce-f18f-554c-b58c-0218fb7754a1

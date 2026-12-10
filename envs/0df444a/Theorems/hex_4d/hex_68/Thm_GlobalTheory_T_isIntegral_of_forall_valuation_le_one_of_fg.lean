@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_68.Thm_GlobalTheory_T_isIntegral_of_forall_valuation_le_one_of_fg
 -- name    : GlobalTheory.T.isIntegral_of_forall_valuation_le_one_of_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:59:31.780671+00:00
 -- url     : https://prove2.me/theorems/4d684255-bbf3-502b-8d44-8fd4b23fb289

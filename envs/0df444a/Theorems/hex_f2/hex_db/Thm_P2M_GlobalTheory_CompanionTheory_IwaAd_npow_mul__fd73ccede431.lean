@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_db.Thm_P2M_GlobalTheory_CompanionTheory_IwaAd_npow_mul__fd73ccede431
 -- name    : P2M_GlobalTheory_CompanionTheory_IwaAd_npow_mul__fd73ccede431
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:10:07.707512+00:00
 -- url     : https://prove2.me/theorems/f2dbcf6b-9f14-5f62-be3e-d77726e40efb

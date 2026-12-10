@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3f.Thm_GlobalTheory_ClassSumLevel_existsUnique_class
 -- name    : GlobalTheory.ClassSumLevel.existsUnique_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:33:56.969792+00:00
 -- url     : https://prove2.me/theorems/253f67af-24e9-54c9-9272-2e354ab83cd4

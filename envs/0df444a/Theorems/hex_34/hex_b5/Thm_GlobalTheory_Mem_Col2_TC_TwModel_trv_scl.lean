@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b5.Thm_GlobalTheory_Mem_Col2_TC_TwModel_trv_scl
 -- name    : GlobalTheory.Mem.Col2.TC.TwModel.trv_scl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:36:03.024316+00:00
 -- url     : https://prove2.me/theorems/34b5ac01-0342-5e37-b40b-925e0028a14b

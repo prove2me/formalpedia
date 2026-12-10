@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_bc.Thm_GlobalTheory_Obs_PrimitivePullback_isPullO2_add
 -- name    : GlobalTheory.Obs.PrimitivePullback.isPullO2_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:23:46.954012+00:00
 -- url     : https://prove2.me/theorems/90bcf14d-d9b7-5f8d-bcdc-f612cf5cd4aa

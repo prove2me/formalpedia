@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_57.Thm_GlobalTheory_CompanionTheory_HopfLe_cst_apply
 -- name    : GlobalTheory.CompanionTheory.HopfLe.cst_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:17:55.907301+00:00
 -- url     : https://prove2.me/theorems/1557d451-4778-52f1-b56e-d48adf222ee2

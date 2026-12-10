@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_61.Thm_GlobalTheory_Core_Rk_TrueModel_ambIsTrue_of_ambTrue
 -- name    : GlobalTheory.Core.Rk.TrueModel.ambIsTrue_of_ambTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:49:02.3096+00:00
 -- url     : https://prove2.me/theorems/b6619975-c440-50f1-b3a1-86f23e9a1a79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d8.Thm_P2M_GlobalTheory_WtSplit_isSemisimple_of_iSup_eigenspace__591ac9c73ee6
 -- name    : P2M_GlobalTheory_WtSplit_isSemisimple_of_iSup_eigenspace__591ac9c73ee6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:58:18.650013+00:00
 -- url     : https://prove2.me/theorems/5dd81efe-5871-5ada-9fa1-f7ea385f8129

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_10.Thm_GlobalTheory_UnfKer_flatBF_eq
 -- name    : GlobalTheory.UnfKer.flatBF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:59:43.548404+00:00
 -- url     : https://prove2.me/theorems/40106772-8763-5849-a25a-3507c8997058

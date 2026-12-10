@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_2f.Thm_GlobalTheory_Mem_R3_TwistedPlaceExtensions_mem_conjPl_iff
 -- name    : GlobalTheory.Mem.R3.TwistedPlaceExtensions.mem_conjPl_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:55:35.807359+00:00
 -- url     : https://prove2.me/theorems/112f5734-3197-5ea4-afe9-78fb0289a9e6

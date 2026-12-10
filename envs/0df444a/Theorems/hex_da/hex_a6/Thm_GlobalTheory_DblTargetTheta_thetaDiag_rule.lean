@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a6.Thm_GlobalTheory_DblTargetTheta_thetaDiag_rule
 -- name    : GlobalTheory.DblTargetTheta.thetaDiag_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:18:03.657244+00:00
 -- url     : https://prove2.me/theorems/daa6793c-4e70-5465-921b-f2082c872c20

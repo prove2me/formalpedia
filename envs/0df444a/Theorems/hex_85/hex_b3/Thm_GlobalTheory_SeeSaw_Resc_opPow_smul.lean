@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b3.Thm_GlobalTheory_SeeSaw_Resc_opPow_smul
 -- name    : GlobalTheory.SeeSaw.Resc.opPow_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:04:48.981523+00:00
 -- url     : https://prove2.me/theorems/85b3c29c-2dae-50c7-af6c-20e6adb578dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_be.Thm_GlobalTheory_T_exists_cechPicard_glue_finite_disjoint_cover
 -- name    : GlobalTheory.T.exists_cechPicard_glue_finite_disjoint_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:18:09.82669+00:00
 -- url     : https://prove2.me/theorems/48be9093-9df6-5399-a796-25660a2a80d6

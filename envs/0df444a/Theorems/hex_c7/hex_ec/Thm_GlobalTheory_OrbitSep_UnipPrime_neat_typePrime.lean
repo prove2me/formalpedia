@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ec.Thm_GlobalTheory_OrbitSep_UnipPrime_neat_typePrime
 -- name    : GlobalTheory.OrbitSep.UnipPrime.neat_typePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:52:15.838294+00:00
 -- url     : https://prove2.me/theorems/c7ecf6c6-29a1-506b-bb31-98b36862b12f

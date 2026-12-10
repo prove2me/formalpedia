@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_0a.Thm_GlobalTheory_T_mem_liftSystemFiltration_sup_iff_hodgeFiltration
 -- name    : GlobalTheory.T.mem_liftSystemFiltration_sup_iff_hodgeFiltration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:25:45.110214+00:00
 -- url     : https://prove2.me/theorems/e60a772e-5c52-51ef-b3bf-cf51bec424e0

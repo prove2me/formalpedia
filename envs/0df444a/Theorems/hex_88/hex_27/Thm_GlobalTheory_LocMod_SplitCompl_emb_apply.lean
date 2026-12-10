@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_27.Thm_GlobalTheory_LocMod_SplitCompl_emb_apply
 -- name    : GlobalTheory.LocMod.SplitCompl.emb_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:17:58.719636+00:00
 -- url     : https://prove2.me/theorems/8827be84-3f6d-5a48-b237-4ff6e10dac5c

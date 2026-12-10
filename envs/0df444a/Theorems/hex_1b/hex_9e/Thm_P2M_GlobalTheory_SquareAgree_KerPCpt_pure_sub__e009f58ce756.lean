@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_9e.Thm_P2M_GlobalTheory_SquareAgree_KerPCpt_pure_sub__e009f58ce756
 -- name    : P2M_GlobalTheory_SquareAgree_KerPCpt_pure_sub__e009f58ce756
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:09:55.068099+00:00
 -- url     : https://prove2.me/theorems/1b9ea3a0-3e59-5e29-ae84-63b8c06f7a46

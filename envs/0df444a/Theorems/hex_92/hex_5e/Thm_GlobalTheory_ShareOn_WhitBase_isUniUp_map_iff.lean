@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_5e.Thm_GlobalTheory_ShareOn_WhitBase_isUniUp_map_iff
 -- name    : GlobalTheory.ShareOn.WhitBase.isUniUp_map_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:55:23.812238+00:00
 -- url     : https://prove2.me/theorems/925e64cf-78bb-55e9-81e8-021c5e992fb8

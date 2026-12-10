@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_51.Thm_GlobalTheory_DualCon_hasRep_baseChange_iff
 -- name    : GlobalTheory.DualCon.hasRep_baseChange_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:17:48.66316+00:00
 -- url     : https://prove2.me/theorems/d8511c22-65cf-5d15-86c3-32773c5879a9

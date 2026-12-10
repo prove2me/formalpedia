@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ac.Thm_GlobalTheory_CompLevelStab_x_move
 -- name    : GlobalTheory.CompLevelStab.x_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:49:46.937592+00:00
 -- url     : https://prove2.me/theorems/7cac1a75-68ed-5dc1-bf89-9053337d38b6

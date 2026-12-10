@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_82.Thm_GlobalTheory_AscFlatEquiFB_evalAt_eq
 -- name    : GlobalTheory.AscFlatEquiFB.evalAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:13:59.966561+00:00
 -- url     : https://prove2.me/theorems/a382f9bb-a8fc-5982-b3ac-b8c4660693ea

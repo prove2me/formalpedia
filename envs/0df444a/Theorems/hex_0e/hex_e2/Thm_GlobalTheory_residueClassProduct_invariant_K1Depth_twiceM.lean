@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e2.Thm_GlobalTheory_residueClassProduct_invariant_K1Depth_twiceM
 -- name    : GlobalTheory.residueClassProduct_invariant_K1Depth_twiceM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:11:15.038822+00:00
 -- url     : https://prove2.me/theorems/0ee2ba1d-4b53-5deb-a183-4bef5ad684ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_81.Thm_GlobalTheory_PtExt_parCoc_isCoc
 -- name    : GlobalTheory.PtExt.parCoc_isCoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:08:36.975392+00:00
 -- url     : https://prove2.me/theorems/0081729b-e11c-5fdd-9aec-850a48f55526

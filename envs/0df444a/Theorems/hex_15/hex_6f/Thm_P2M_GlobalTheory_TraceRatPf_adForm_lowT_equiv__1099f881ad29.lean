@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6f.Thm_P2M_GlobalTheory_TraceRatPf_adForm_lowT_equiv__1099f881ad29
 -- name    : P2M_GlobalTheory_TraceRatPf_adForm_lowT_equiv__1099f881ad29
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:01:47.3103+00:00
 -- url     : https://prove2.me/theorems/156f31a3-bed9-576c-9be9-b54aebcbba78

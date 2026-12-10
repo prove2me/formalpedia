@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b9.Thm_GenSort_claim_3_10
 -- name    : GenSort.claim_3_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T03:37:30.929943+00:00
 -- url     : https://prove2.me/theorems/beb9ae5e-3665-4003-b3c6-4dfe47142a9f

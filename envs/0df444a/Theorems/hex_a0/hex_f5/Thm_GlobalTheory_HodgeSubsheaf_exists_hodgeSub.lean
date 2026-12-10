@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f5.Thm_GlobalTheory_HodgeSubsheaf_exists_hodgeSub
 -- name    : GlobalTheory.HodgeSubsheaf.exists_hodgeSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:56:16.063376+00:00
 -- url     : https://prove2.me/theorems/a0f59219-c2f7-58a3-8308-76d1702bd19d

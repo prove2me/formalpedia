@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_91.Thm_GlobalTheory_LocBasisChange_norm_natCast_of_not_dvd
 -- name    : GlobalTheory.LocBasisChange.norm_natCast_of_not_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:55:13.233834+00:00
 -- url     : https://prove2.me/theorems/379140a0-cfba-5fba-8a6b-21a6d6f04518

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e0.Thm_GlobalTheory_T_integrable_thetaKernel_weilRange
 -- name    : GlobalTheory.T.integrable_thetaKernel_weilRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:22:06.143101+00:00
 -- url     : https://prove2.me/theorems/f6e04708-9e37-5b67-8519-ad9cedc9420f

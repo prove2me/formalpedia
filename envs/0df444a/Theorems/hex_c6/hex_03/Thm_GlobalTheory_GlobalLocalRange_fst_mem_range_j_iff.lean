@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_03.Thm_GlobalTheory_GlobalLocalRange_fst_mem_range_j_iff
 -- name    : GlobalTheory.GlobalLocalRange.fst_mem_range_j_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:04:00.534076+00:00
 -- url     : https://prove2.me/theorems/c6035344-43e0-5fc2-9d2f-27453e47eb38

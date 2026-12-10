@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_7d.Thm_GlobalTheory_T_exists_kodaira_spencer_flag_tangent
 -- name    : GlobalTheory.T.exists_kodaira_spencer_flag_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:26:05.892783+00:00
 -- url     : https://prove2.me/theorems/b87d600a-2d4a-52d4-b21a-ad7cd9248c8e

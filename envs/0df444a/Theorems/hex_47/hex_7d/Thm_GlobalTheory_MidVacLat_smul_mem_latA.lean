@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_7d.Thm_GlobalTheory_MidVacLat_smul_mem_latA
 -- name    : GlobalTheory.MidVacLat.smul_mem_latA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:24:34.793496+00:00
 -- url     : https://prove2.me/theorems/477dfb7f-222a-5469-89b3-7990461aea5a

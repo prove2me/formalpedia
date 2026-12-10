@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_24.Thm_P2M_GlobalTheory_SquareAgree_KerPCpt_pure_smul__a3076073046a
 -- name    : P2M_GlobalTheory_SquareAgree_KerPCpt_pure_smul__a3076073046a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:15:18.77412+00:00
 -- url     : https://prove2.me/theorems/64242b83-6917-5140-82da-8e601595e809

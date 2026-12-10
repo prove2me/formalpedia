@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_3a.Thm_GlobalTheory_PolFan_isPolFan_zero
 -- name    : GlobalTheory.PolFan.isPolFan_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:41:05.210489+00:00
 -- url     : https://prove2.me/theorems/e23a9a50-01f3-50b3-a183-befbbb0d18fb

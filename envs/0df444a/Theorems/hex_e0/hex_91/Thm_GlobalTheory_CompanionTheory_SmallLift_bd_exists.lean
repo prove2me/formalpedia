@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_91.Thm_GlobalTheory_CompanionTheory_SmallLift_bd_exists
 -- name    : GlobalTheory.CompanionTheory.SmallLift.bd_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:16:36.213839+00:00
 -- url     : https://prove2.me/theorems/e091b418-9a3f-5ef3-9741-408b06997c94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3c.Thm_GlobalTheory_T_exists_lattice_for_matched_frames
 -- name    : GlobalTheory.T.exists_lattice_for_matched_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:23:01.987388+00:00
 -- url     : https://prove2.me/theorems/b13c0d01-1b0f-59bb-9d37-60353865bd15

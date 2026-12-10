@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_4d.Thm_GlobalTheory_JetBasic_ker_trunc_sq
 -- name    : GlobalTheory.JetBasic.ker_trunc_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:34:56.482739+00:00
 -- url     : https://prove2.me/theorems/ab4dca3d-14c9-5530-b88b-762fbade4dbe

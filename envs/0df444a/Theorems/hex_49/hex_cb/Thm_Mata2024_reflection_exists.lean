@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_cb.Thm_Mata2024_reflection_exists
 -- name    : Mata2024.reflection_exists
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T12:51:34.417561+00:00
 -- url     : https://prove2.me/theorems/49cbd2ee-4700-5d59-aca3-c06746cba196

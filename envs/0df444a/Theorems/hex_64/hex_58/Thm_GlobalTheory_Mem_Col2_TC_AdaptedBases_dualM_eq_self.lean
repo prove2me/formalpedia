@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_58.Thm_GlobalTheory_Mem_Col2_TC_AdaptedBases_dualM_eq_self
 -- name    : GlobalTheory.Mem.Col2.TC.AdaptedBases.dualM_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:45:38.918275+00:00
 -- url     : https://prove2.me/theorems/64586f71-3317-5e2d-a1a8-779ca7bb9174

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_1e.Thm_P2M_GlobalTheory_StepComb_comb_smul__f37fd2b32395
 -- name    : P2M_GlobalTheory_StepComb_comb_smul__f37fd2b32395
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:20:13.731531+00:00
 -- url     : https://prove2.me/theorems/ac1e9c41-3d50-5d54-8a8b-8221ba7b9fb9

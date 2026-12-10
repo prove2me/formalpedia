@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_68.Thm_GlobalTheory_MiTop_BotTwo_contAut_add
 -- name    : GlobalTheory.MiTop.BotTwo.contAut_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:51:03.984497+00:00
 -- url     : https://prove2.me/theorems/1868f738-aca1-5981-b281-6040f92b086d

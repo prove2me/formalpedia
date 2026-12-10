@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_52.Thm_GlobalTheory_RowsSum3_partsE
 -- name    : GlobalTheory.RowsSum3.partsE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:26:55.033592+00:00
 -- url     : https://prove2.me/theorems/e952034a-9779-540d-8d17-428cf125ed3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9c.Thm_GlobalTheory_ShareSection_card_mul_le_nd
 -- name    : GlobalTheory.ShareSection.card_mul_le_nd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:03:46.601724+00:00
 -- url     : https://prove2.me/theorems/389c164b-3ca6-5e7c-a63e-3e1ca3e48c35

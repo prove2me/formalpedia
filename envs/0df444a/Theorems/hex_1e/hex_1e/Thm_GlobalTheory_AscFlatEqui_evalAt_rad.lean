@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_1e.Thm_GlobalTheory_AscFlatEqui_evalAt_rad
 -- name    : GlobalTheory.AscFlatEqui.evalAt_rad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:49:19.970088+00:00
 -- url     : https://prove2.me/theorems/1e1e986d-5c4f-58c0-90af-c815381e1b96

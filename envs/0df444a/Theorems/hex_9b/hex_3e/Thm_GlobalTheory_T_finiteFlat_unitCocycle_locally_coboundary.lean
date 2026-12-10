@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_3e.Thm_GlobalTheory_T_finiteFlat_unitCocycle_locally_coboundary
 -- name    : GlobalTheory.T.finiteFlat_unitCocycle_locally_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:09:09.014317+00:00
 -- url     : https://prove2.me/theorems/9b3e93de-0941-58a4-a70c-be06095c90ec

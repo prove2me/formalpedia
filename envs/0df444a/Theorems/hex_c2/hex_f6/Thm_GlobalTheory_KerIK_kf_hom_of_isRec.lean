@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f6.Thm_GlobalTheory_KerIK_kf_hom_of_isRec
 -- name    : GlobalTheory.KerIK.kf_hom_of_isRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:31:33.3285+00:00
 -- url     : https://prove2.me/theorems/c2f6ab41-e309-5c15-8dac-5aa740f43ab6

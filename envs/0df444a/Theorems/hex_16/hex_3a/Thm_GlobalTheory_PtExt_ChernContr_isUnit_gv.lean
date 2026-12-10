@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_3a.Thm_GlobalTheory_PtExt_ChernContr_isUnit_gv
 -- name    : GlobalTheory.PtExt.ChernContr.isUnit_gv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:52:43.468078+00:00
 -- url     : https://prove2.me/theorems/163ab002-bba6-5f99-baf1-7715dee29128

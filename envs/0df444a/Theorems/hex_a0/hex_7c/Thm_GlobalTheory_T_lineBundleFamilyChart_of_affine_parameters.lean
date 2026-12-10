@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_7c.Thm_GlobalTheory_T_lineBundleFamilyChart_of_affine_parameters
 -- name    : GlobalTheory.T.lineBundleFamilyChart_of_affine_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:08:08.069673+00:00
 -- url     : https://prove2.me/theorems/a07c8106-05a2-53cb-b715-e3e23714f71a

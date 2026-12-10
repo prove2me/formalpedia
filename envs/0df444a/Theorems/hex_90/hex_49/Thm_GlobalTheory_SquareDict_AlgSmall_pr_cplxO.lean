@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_49.Thm_GlobalTheory_SquareDict_AlgSmall_pr_cplxO
 -- name    : GlobalTheory.SquareDict.AlgSmall.pr_cplxO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:27:23.946719+00:00
 -- url     : https://prove2.me/theorems/90497bb3-2a4e-5c0d-9b18-4864e457b6dd

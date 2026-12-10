@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_06.Thm_GlobalTheory_ExpTie_lIncl_sumExp
 -- name    : GlobalTheory.ExpTie.lIncl_sumExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:25:55.875396+00:00
 -- url     : https://prove2.me/theorems/b8066401-06a8-5ffa-af35-0649c23d1732

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_22.Thm_Formalism_MainNotions_Proposition5Numerics_sizeAt_of
 -- name    : Formalism.MainNotions.Proposition5Numerics.sizeAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:50:37.894793+00:00
 -- url     : https://prove2.me/theorems/422285f9-747f-5513-8d70-5f94c7a69030

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_18.Thm_GlobalTheory_T_weilTensorRule_scalar_eq_one
 -- name    : GlobalTheory.T.weilTensorRule_scalar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:22:40.572083+00:00
 -- url     : https://prove2.me/theorems/18180a1c-04d0-5950-81b5-509f38e3884b

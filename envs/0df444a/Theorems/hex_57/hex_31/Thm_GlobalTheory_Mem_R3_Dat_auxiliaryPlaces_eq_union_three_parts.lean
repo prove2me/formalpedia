@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_31.Thm_GlobalTheory_Mem_R3_Dat_auxiliaryPlaces_eq_union_three_parts
 -- name    : GlobalTheory.Mem.R3.Dat.auxiliaryPlaces_eq_union_three_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:54:09.583367+00:00
 -- url     : https://prove2.me/theorems/57316189-48ca-59dd-8229-6f329ab77c28

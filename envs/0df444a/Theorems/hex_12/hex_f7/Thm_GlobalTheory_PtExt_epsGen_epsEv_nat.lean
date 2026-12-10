@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f7.Thm_GlobalTheory_PtExt_epsGen_epsEv_nat
 -- name    : GlobalTheory.PtExt.epsGen_epsEv_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:18:09.938551+00:00
 -- url     : https://prove2.me/theorems/12f76f95-8ad9-5538-855d-0e03716d908a

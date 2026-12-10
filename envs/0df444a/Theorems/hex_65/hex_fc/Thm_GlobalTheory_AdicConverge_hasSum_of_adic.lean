@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_fc.Thm_GlobalTheory_AdicConverge_hasSum_of_adic
 -- name    : GlobalTheory.AdicConverge.hasSum_of_adic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:50:16.837548+00:00
 -- url     : https://prove2.me/theorems/65fcff59-99c6-519f-a9ca-06f1d60a6a5f

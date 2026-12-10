@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_04.Thm_GlobalTheory_AdForm_HeisRead_embH_toHom_apply
 -- name    : GlobalTheory.AdForm.HeisRead.embH_toHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:36:15.406932+00:00
 -- url     : https://prove2.me/theorems/2404ef6f-a620-5973-aed5-fdacf0e40bb1

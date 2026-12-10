@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_41.Thm_PositivityTheory_Rg_Rsw_Kplug_continuation_pole_order
 -- name    : PositivityTheory.Rg.Rsw.Kplug.continuation_pole_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:13:48.661912+00:00
 -- url     : https://prove2.me/theorems/71418d66-ad0a-584f-9e77-578cdad3ad05

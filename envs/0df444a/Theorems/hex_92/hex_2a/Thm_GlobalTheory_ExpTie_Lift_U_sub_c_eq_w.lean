@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_2a.Thm_GlobalTheory_ExpTie_Lift_U_sub_c_eq_w
 -- name    : GlobalTheory.ExpTie.Lift.U_sub_c_eq_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:32:20.012058+00:00
 -- url     : https://prove2.me/theorems/922a24bb-fa3c-5581-8175-5043cdcadce4

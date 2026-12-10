@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_1e.Thm_GlobalTheory_BaseChain_Q_base_empty
 -- name    : GlobalTheory.BaseChain.Q_base_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:28:55.231659+00:00
 -- url     : https://prove2.me/theorems/e41e09db-a3b8-50ee-9af5-d6b0ed4ca376

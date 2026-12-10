@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_87.Thm_P2M_GlobalTheory_SplitMove_halfInd_comp__37cc692c5b0a
 -- name    : P2M_GlobalTheory_SplitMove_halfInd_comp__37cc692c5b0a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:14:31.310012+00:00
 -- url     : https://prove2.me/theorems/8c873572-3e1a-5cf6-a62c-5fbb5b077526

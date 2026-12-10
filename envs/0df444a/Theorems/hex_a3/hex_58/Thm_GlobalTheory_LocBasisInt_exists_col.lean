@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_58.Thm_GlobalTheory_LocBasisInt_exists_col
 -- name    : GlobalTheory.LocBasisInt.exists_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:24:43.058488+00:00
 -- url     : https://prove2.me/theorems/a35869bf-9009-5b1f-bb45-140611e72280

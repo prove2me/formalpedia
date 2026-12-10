@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_b3.Thm_Formalism_MainNotions_ColumnSystems_Pf_LvDat_stdPoly_mono
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.LvDat.stdPoly_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:35:33.907271+00:00
 -- url     : https://prove2.me/theorems/38b39b5c-bda1-5a36-b80d-824083acd3ad

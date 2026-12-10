@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d8.Thm_GlobalTheory_UpperStab_upper_isUStab
 -- name    : GlobalTheory.UpperStab.upper_isUStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:39:58.391584+00:00
 -- url     : https://prove2.me/theorems/70d8db99-711a-5593-b9d1-e5df01bb9ddc

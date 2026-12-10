@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9d.Thm_CrystallinePoints_Pd_additive_eps
 -- name    : CrystallinePoints.Pd.additive_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:42:27.506691+00:00
 -- url     : https://prove2.me/theorems/419d6779-26c5-5544-b908-40eca15811da

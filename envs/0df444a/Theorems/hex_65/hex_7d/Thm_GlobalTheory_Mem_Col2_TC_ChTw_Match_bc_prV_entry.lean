@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7d.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_bc_prV_entry
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.bc_prV_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:00:46.543216+00:00
 -- url     : https://prove2.me/theorems/657d06ed-16f3-537d-966b-f52fba53cd1b

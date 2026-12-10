@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e9.Thm_Formalism_L2_Col_adTied
 -- name    : Formalism.L2.Col.adTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:29:55.985854+00:00
 -- url     : https://prove2.me/theorems/d7e9e37c-6b1c-579a-a91f-a3513a9b04d2

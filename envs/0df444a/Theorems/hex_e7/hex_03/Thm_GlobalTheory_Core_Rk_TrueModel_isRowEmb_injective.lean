@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_03.Thm_GlobalTheory_Core_Rk_TrueModel_isRowEmb_injective
 -- name    : GlobalTheory.Core.Rk.TrueModel.isRowEmb_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:59:06.226061+00:00
 -- url     : https://prove2.me/theorems/e703c913-e8cf-5858-ba0b-5d28e9a4a311

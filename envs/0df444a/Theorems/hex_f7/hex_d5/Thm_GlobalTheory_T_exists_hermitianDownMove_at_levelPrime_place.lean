@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d5.Thm_GlobalTheory_T_exists_hermitianDownMove_at_levelPrime_place
 -- name    : GlobalTheory.T.exists_hermitianDownMove_at_levelPrime_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:17:24.022252+00:00
 -- url     : https://prove2.me/theorems/f7d52384-cfe0-520e-b0e8-8240dea4b659

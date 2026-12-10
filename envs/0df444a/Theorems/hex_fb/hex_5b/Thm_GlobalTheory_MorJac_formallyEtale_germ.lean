@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5b.Thm_GlobalTheory_MorJac_formallyEtale_germ
 -- name    : GlobalTheory.MorJac.formallyEtale_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:13:02.863747+00:00
 -- url     : https://prove2.me/theorems/fb5b5dfa-3794-5d3f-93f8-c9303a246170

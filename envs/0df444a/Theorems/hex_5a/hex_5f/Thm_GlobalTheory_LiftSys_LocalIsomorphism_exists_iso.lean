@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5f.Thm_GlobalTheory_LiftSys_LocalIsomorphism_exists_iso
 -- name    : GlobalTheory.LiftSys.LocalIsomorphism.exists_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:57:57.305065+00:00
 -- url     : https://prove2.me/theorems/5a5ff111-1474-5efa-bc47-9317a8e9084c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_46.Thm_Mata2024_reserve_comparison
 -- name    : Mata2024.reserve_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:15:33.877144+00:00
 -- url     : https://prove2.me/theorems/b2465e6b-da79-57c8-8f5e-9b9a919cfa4c

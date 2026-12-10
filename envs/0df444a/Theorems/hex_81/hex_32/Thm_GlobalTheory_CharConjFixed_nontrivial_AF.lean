@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_32.Thm_GlobalTheory_CharConjFixed_nontrivial_AF
 -- name    : GlobalTheory.CharConjFixed.nontrivial_AF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:45:21.242507+00:00
 -- url     : https://prove2.me/theorems/8132dec4-d476-5974-a878-2b633e4f5574

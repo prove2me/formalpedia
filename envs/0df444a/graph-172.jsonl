@@ -18689,14 +18689,14 @@
 {"parent": "GlobalTheory.WrongSignPair.sum_rank_one", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_OneVectorCcOfSiegelWeil", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WrongSignPair.sum_rank_one", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ProductFormulaHaar_TrSumOf", "via": ["solution", "statement"]}
 {"parent": "ManyPts.count_p13_g2", "child": "ManyPts_Hyper", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BasisRowRowsMemEigensystemTypePartStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BasisRowMemDefiniteFamilyTypePart", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BasisRowRowsMemEigensystemTypePartStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.RowType.row_type", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BasisRowMemDefiniteFamilyTypePart", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.AStep.avgHol", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_AdelicDilations_AvgHolPf", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.AStep.avgHol", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.AStep.avgHol", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_AdelicDilations_SectionEqThetaZero", "via": ["solution", "statement"]}

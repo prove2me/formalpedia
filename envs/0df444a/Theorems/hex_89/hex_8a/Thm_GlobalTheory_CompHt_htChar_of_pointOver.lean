@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_8a.Thm_GlobalTheory_CompHt_htChar_of_pointOver
 -- name    : GlobalTheory.CompHt.htChar_of_pointOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:51:45.437547+00:00
 -- url     : https://prove2.me/theorems/898a04ee-2164-59d8-a4f4-44179af0f438

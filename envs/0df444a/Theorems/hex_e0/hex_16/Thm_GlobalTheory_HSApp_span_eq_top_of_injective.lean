@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_16.Thm_GlobalTheory_HSApp_span_eq_top_of_injective
 -- name    : GlobalTheory.HSApp.span_eq_top_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:48:08.25069+00:00
 -- url     : https://prove2.me/theorems/e016b302-9e29-5306-8abc-363fee788efd

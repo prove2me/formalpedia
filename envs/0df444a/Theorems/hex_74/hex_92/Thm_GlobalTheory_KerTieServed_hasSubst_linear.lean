@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_92.Thm_GlobalTheory_KerTieServed_hasSubst_linear
 -- name    : GlobalTheory.KerTieServed.hasSubst_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:25:58.401478+00:00
 -- url     : https://prove2.me/theorems/74926a5a-6d83-508a-a03e-eadbca6c2d2a

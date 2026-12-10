@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_15.Thm_GlobalTheory_Mem_Top_Bl_LayerTwoModel_hP_assemble_eq
 -- name    : GlobalTheory.Mem.Top.Bl.LayerTwoModel.hP_assemble_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:57:09.718298+00:00
 -- url     : https://prove2.me/theorems/7115605d-e504-5c92-9d5d-b27e008d02f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_0c.Thm_GlobalTheory_PDForm_LiftRes_smoothLift_degreeTwoRes_of_deRhamCochain
 -- name    : GlobalTheory.PDForm.LiftRes.smoothLift_degreeTwoRes_of_deRhamCochain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:59:11.305922+00:00
 -- url     : https://prove2.me/theorems/fd0cc66a-2aa1-522d-b6b6-3c4b4d8f8370

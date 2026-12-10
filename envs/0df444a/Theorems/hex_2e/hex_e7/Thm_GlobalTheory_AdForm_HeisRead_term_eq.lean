@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e7.Thm_GlobalTheory_AdForm_HeisRead_term_eq
 -- name    : GlobalTheory.AdForm.HeisRead.term_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:43:00.555979+00:00
 -- url     : https://prove2.me/theorems/2ee7e807-ebb0-5d48-82f0-9cbea8ea1824

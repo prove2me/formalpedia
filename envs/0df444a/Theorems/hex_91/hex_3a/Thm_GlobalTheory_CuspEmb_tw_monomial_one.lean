@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_3a.Thm_GlobalTheory_CuspEmb_tw_monomial_one
 -- name    : GlobalTheory.CuspEmb.tw_monomial_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:33:14.048486+00:00
 -- url     : https://prove2.me/theorems/913a6d8c-71bb-5513-afbc-42142f971672

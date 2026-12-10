@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_19.Thm_GlobalTheory_IntegralityCompare_weight_arith_step
 -- name    : GlobalTheory.IntegralityCompare.weight_arith_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:52:54.650766+00:00
 -- url     : https://prove2.me/theorems/9f19e516-5ad3-5826-b4a6-db1938e64c4c

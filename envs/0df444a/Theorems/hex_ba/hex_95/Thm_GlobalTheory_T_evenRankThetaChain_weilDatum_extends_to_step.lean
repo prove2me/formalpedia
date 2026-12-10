@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_95.Thm_GlobalTheory_T_evenRankThetaChain_weilDatum_extends_to_step
 -- name    : GlobalTheory.T.evenRankThetaChain_weilDatum_extends_to_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:51:56.863396+00:00
 -- url     : https://prove2.me/theorems/ba952905-99ff-5195-8f33-9b072b5887a9

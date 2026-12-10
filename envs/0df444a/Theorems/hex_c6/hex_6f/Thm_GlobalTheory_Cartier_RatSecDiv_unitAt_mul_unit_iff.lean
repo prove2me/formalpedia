@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6f.Thm_GlobalTheory_Cartier_RatSecDiv_unitAt_mul_unit_iff
 -- name    : GlobalTheory.Cartier.RatSecDiv.unitAt_mul_unit_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:54:40.979211+00:00
 -- url     : https://prove2.me/theorems/c66f8f57-4ebc-5d43-b53c-a556eb478768

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_13.Thm_P2M_GlobalTheory_EqModel_isQProjOver_of_isProjOver__917321081d62
 -- name    : P2M_GlobalTheory_EqModel_isQProjOver_of_isProjOver__917321081d62
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:06:17.996845+00:00
 -- url     : https://prove2.me/theorems/a413262a-c4c6-5dd2-9770-82974c020f2f

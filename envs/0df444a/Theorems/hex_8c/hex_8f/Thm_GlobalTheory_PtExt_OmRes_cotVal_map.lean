@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_8f.Thm_GlobalTheory_PtExt_OmRes_cotVal_map
 -- name    : GlobalTheory.PtExt.OmRes.cotVal_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:16:21.66249+00:00
 -- url     : https://prove2.me/theorems/8c8f628a-e62f-5289-b624-a1edf191e8ac

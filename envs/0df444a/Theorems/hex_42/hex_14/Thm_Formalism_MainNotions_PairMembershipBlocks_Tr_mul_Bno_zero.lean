@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_14.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_mul_Bno_zero
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.mul_Bno_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:38:53.172122+00:00
 -- url     : https://prove2.me/theorems/4214064d-13eb-571c-b99b-b7d06a3a5dcd

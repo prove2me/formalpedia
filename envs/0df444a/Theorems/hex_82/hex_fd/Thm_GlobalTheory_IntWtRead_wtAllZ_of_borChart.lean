@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_fd.Thm_GlobalTheory_IntWtRead_wtAllZ_of_borChart
 -- name    : GlobalTheory.IntWtRead.wtAllZ_of_borChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:51:50.486549+00:00
 -- url     : https://prove2.me/theorems/82fd573a-f3de-5f85-bb76-bf1232653547

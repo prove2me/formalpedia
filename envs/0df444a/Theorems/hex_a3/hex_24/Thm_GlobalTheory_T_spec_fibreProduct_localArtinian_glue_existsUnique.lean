@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_24.Thm_GlobalTheory_T_spec_fibreProduct_localArtinian_glue_existsUnique
 -- name    : GlobalTheory.T.spec_fibreProduct_localArtinian_glue_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:26:03.905765+00:00
 -- url     : https://prove2.me/theorems/a3240ec7-4edc-5085-9888-0779f4b9ceb0

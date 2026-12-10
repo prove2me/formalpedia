@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_93.Thm_GlobalTheory_ConjSeq_ConjSub_pull_frobDR
 -- name    : GlobalTheory.ConjSeq.ConjSub.pull_frobDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:39:07.154356+00:00
 -- url     : https://prove2.me/theorems/5b93eb25-abf4-57e4-94ec-24ee30e189aa

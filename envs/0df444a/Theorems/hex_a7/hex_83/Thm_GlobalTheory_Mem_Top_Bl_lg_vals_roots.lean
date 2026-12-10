@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_83.Thm_GlobalTheory_Mem_Top_Bl_lg_vals_roots
 -- name    : GlobalTheory.Mem.Top.Bl.lg_vals_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:20:20.371146+00:00
 -- url     : https://prove2.me/theorems/a783afc3-60aa-527e-9f59-b5137c16380a

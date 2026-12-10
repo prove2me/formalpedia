@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_26.Thm_GlobalTheory_HSApp_gap_kap_le
 -- name    : GlobalTheory.HSApp.gap_kap_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:46:23.439322+00:00
 -- url     : https://prove2.me/theorems/e026595a-282a-5c34-a572-9156dce88c15

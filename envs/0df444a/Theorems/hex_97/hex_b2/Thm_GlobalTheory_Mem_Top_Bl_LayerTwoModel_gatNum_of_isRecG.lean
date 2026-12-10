@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b2.Thm_GlobalTheory_Mem_Top_Bl_LayerTwoModel_gatNum_of_isRecG
 -- name    : GlobalTheory.Mem.Top.Bl.LayerTwoModel.gatNum_of_isRecG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:49:35.265486+00:00
 -- url     : https://prove2.me/theorems/97b2c071-475b-5806-b18c-15f1f818a3bd

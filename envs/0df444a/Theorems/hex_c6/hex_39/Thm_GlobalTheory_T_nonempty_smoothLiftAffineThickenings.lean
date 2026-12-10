@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_39.Thm_GlobalTheory_T_nonempty_smoothLiftAffineThickenings
 -- name    : GlobalTheory.T.nonempty_smoothLiftAffineThickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:05:42.270793+00:00
 -- url     : https://prove2.me/theorems/c639e38b-5227-5c5b-866c-8435c6990037

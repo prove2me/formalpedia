@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_6c.Thm_GlobalTheory_ProdGlue_mul_glue
 -- name    : GlobalTheory.ProdGlue.mul_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:15:30.235072+00:00
 -- url     : https://prove2.me/theorems/1a6caf7f-bf31-55ee-8d2c-6e1131e82ed8

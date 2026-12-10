@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_32.Thm_GlobalTheory_T_dense_open_eq_univ_of_smooth_relDim_zero
 -- name    : GlobalTheory.T.dense_open_eq_univ_of_smooth_relDim_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:49:06.757408+00:00
 -- url     : https://prove2.me/theorems/bf32bcdb-46a9-521d-8f92-d5f00e8908db

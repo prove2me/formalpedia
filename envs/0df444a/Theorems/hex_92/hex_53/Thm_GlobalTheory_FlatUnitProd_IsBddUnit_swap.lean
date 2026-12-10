@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_53.Thm_GlobalTheory_FlatUnitProd_IsBddUnit_swap
 -- name    : GlobalTheory.FlatUnitProd.IsBddUnit.swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:46:19.815481+00:00
 -- url     : https://prove2.me/theorems/92530366-4dcd-5f45-b42f-fb792bf46e30

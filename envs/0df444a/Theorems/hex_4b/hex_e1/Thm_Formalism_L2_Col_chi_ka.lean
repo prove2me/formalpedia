@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e1.Thm_Formalism_L2_Col_chi_ka
 -- name    : Formalism.L2.Col.chi_ka
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:08:15.117566+00:00
 -- url     : https://prove2.me/theorems/4be17247-4711-5add-9d2a-21b013aa88d2

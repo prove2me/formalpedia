@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_0b.Thm_GlobalTheory_AdForm_VacRead_key_sum
 -- name    : GlobalTheory.AdForm.VacRead.key_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:13:43.539628+00:00
 -- url     : https://prove2.me/theorems/4e0bb65a-207a-5682-a08f-10327e0ac5ef

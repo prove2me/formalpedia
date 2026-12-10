@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_75.Thm_GlobalTheory_Mem_R3_Reads_mjRead_realization_equal
 -- name    : GlobalTheory.Mem.R3.Reads.mjRead_realization_equal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:26:35.978455+00:00
 -- url     : https://prove2.me/theorems/927567bc-4806-5900-b02a-c8597953344d

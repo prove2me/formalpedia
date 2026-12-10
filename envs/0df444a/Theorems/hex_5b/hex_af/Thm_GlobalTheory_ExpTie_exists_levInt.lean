@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_af.Thm_GlobalTheory_ExpTie_exists_levInt
 -- name    : GlobalTheory.ExpTie.exists_levInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:22:22.58315+00:00
 -- url     : https://prove2.me/theorems/5bafcdc5-24b4-54a6-a4e5-5e326d4485b1

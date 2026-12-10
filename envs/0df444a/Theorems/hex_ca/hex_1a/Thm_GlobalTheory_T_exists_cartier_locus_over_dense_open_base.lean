@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_1a.Thm_GlobalTheory_T_exists_cartier_locus_over_dense_open_base
 -- name    : GlobalTheory.T.exists_cartier_locus_over_dense_open_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:14:21.035871+00:00
 -- url     : https://prove2.me/theorems/ca1adb4b-190c-5959-a30f-24e82ce7204c

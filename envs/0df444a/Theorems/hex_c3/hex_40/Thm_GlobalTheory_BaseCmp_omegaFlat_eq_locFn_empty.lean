@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_40.Thm_GlobalTheory_BaseCmp_omegaFlat_eq_locFn_empty
 -- name    : GlobalTheory.BaseCmp.omegaFlat_eq_locFn_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:53:43.791756+00:00
 -- url     : https://prove2.me/theorems/c340a0df-561b-507b-8c2d-932ad5ff1d19

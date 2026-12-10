@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_52.Thm_GlobalTheory_AdForm_StdSteps_scale_eq
 -- name    : GlobalTheory.AdForm.StdSteps.scale_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:30:51.442359+00:00
 -- url     : https://prove2.me/theorems/45521615-d59c-580a-a2c3-43c20a6df1c1

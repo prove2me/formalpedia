@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ba.Thm_GlobalTheory_LocM_NgC_exists_of_keyIn
 -- name    : GlobalTheory.LocM.NgC.exists_of_keyIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:08:41.821143+00:00
 -- url     : https://prove2.me/theorems/0fba3830-dc93-573b-b484-a77bcc4c33ca

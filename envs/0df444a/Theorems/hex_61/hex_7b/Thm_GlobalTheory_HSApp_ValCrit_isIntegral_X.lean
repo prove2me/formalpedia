@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_7b.Thm_GlobalTheory_HSApp_ValCrit_isIntegral_X
 -- name    : GlobalTheory.HSApp.ValCrit.isIntegral_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:47:04.426797+00:00
 -- url     : https://prove2.me/theorems/617b5a1b-37ab-5bef-b559-102937133210

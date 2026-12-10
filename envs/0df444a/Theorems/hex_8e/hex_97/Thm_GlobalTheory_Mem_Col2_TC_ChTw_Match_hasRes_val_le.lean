@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_97.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_hasRes_val_le
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.hasRes_val_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:40:08.628161+00:00
 -- url     : https://prove2.me/theorems/8e970149-7424-5fc8-951b-fc375754af20

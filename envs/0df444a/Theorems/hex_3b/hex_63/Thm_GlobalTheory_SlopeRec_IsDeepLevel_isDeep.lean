@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_63.Thm_GlobalTheory_SlopeRec_IsDeepLevel_isDeep
 -- name    : GlobalTheory.SlopeRec.IsDeepLevel.isDeep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:59:15.582316+00:00
 -- url     : https://prove2.me/theorems/3b63d20f-f836-5d6c-b0c9-ca2ca70ce006

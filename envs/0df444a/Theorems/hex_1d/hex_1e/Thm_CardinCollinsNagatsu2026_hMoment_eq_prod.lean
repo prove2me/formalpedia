@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_1e.Thm_CardinCollinsNagatsu2026_hMoment_eq_prod
 -- name    : CardinCollinsNagatsu2026.hMoment_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:25:05.808344+00:00
 -- url     : https://prove2.me/theorems/1d1e4873-ce54-545e-b898-c0fdb692fe9b

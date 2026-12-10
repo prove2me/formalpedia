@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_eb.Thm_GlobalTheory_HighWtEmb_NabInter_exists_proj
 -- name    : GlobalTheory.HighWtEmb.NabInter.exists_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:25:13.833648+00:00
 -- url     : https://prove2.me/theorems/09eb3b2f-3af7-50c6-9f60-866d9a6f9026

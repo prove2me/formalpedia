@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_2c.Thm_GlobalTheory_T_frobenius_pullback_basis
 -- name    : GlobalTheory.T.frobenius_pullback_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:21:46.060734+00:00
 -- url     : https://prove2.me/theorems/f52c8e06-9b0d-5b74-8ff6-f0ab64ec1f30

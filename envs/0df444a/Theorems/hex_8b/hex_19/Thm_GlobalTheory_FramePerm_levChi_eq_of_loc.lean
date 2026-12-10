@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_19.Thm_GlobalTheory_FramePerm_levChi_eq_of_loc
 -- name    : GlobalTheory.FramePerm.levChi_eq_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:36:22.90398+00:00
 -- url     : https://prove2.me/theorems/8b19b4f1-2585-5bea-8dab-3981e3daa41a

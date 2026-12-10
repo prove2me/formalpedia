@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_5b.Thm_GlobalTheory_HSApp_modif_generic_map
 -- name    : GlobalTheory.HSApp.modif_generic_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:48:44.488494+00:00
 -- url     : https://prove2.me/theorems/6d5b0c16-9aba-5bf3-a8ac-f5c3d8f03fb9

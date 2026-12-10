@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_da.Thm_GlobalTheory_Mem_Col2_Reside_int_of_maps
 -- name    : GlobalTheory.Mem.Col2.Reside.int_of_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:19:42.255557+00:00
 -- url     : https://prove2.me/theorems/0edae6a2-c9c0-551b-b20d-0c619dc3f305

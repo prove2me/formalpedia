@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_22.Thm_GlobalTheory_GenCoef_LduLead_key_lt_diag
 -- name    : GlobalTheory.GenCoef.LduLead.key_lt_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:48:36.371718+00:00
 -- url     : https://prove2.me/theorems/d1223207-b06b-5619-8e44-755a7399483a

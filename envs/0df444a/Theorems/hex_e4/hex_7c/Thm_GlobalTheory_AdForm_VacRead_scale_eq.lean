@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_7c.Thm_GlobalTheory_AdForm_VacRead_scale_eq
 -- name    : GlobalTheory.AdForm.VacRead.scale_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:09:57.381294+00:00
 -- url     : https://prove2.me/theorems/e47c0be1-1698-5705-b594-92842b34f9fb

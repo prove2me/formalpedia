@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4d.Thm_GlobalTheory_SeeSaw_Arith_of_local
 -- name    : GlobalTheory.SeeSaw.Arith.of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:53:24.772775+00:00
 -- url     : https://prove2.me/theorems/304d8c45-aef2-5fb2-9e8a-cfb6ecca8b8b

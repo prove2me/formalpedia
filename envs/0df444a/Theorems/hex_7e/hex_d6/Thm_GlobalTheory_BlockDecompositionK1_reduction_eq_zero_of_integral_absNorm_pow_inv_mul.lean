@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d6.Thm_GlobalTheory_BlockDecompositionK1_reduction_eq_zero_of_integral_absNorm_pow_inv_mul
 -- name    : GlobalTheory.BlockDecompositionK1.reduction_eq_zero_of_integral_absNorm_pow_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:29:10.199755+00:00
 -- url     : https://prove2.me/theorems/7ed6e4c7-ea75-55a3-8afd-1eb3c3f0bfbd

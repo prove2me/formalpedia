@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_26.Thm_GlobalTheory_T_cech_complex_trivial_line_bundle_not_acyclic
 -- name    : GlobalTheory.T.cech_complex_trivial_line_bundle_not_acyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:03:34.195713+00:00
 -- url     : https://prove2.me/theorems/26264f09-ed6c-5ad6-9ea9-d13173330922

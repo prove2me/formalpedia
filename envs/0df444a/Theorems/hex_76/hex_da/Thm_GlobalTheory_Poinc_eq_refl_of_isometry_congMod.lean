@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_da.Thm_GlobalTheory_Poinc_eq_refl_of_isometry_congMod
 -- name    : GlobalTheory.Poinc.eq_refl_of_isometry_congMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:59:40.04961+00:00
 -- url     : https://prove2.me/theorems/76da27d9-4586-5db6-ad90-ed9e50f89798

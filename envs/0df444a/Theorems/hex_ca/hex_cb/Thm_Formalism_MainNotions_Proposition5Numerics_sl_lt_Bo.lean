@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cb.Thm_Formalism_MainNotions_Proposition5Numerics_sl_lt_Bo
 -- name    : Formalism.MainNotions.Proposition5Numerics.sl_lt_Bo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:46:27.611118+00:00
 -- url     : https://prove2.me/theorems/cacba81e-81aa-50a6-a5af-f576f6bd0ff5

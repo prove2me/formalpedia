@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b3.Thm_GlobalTheory_LocM_KF_rule_injective
 -- name    : GlobalTheory.LocM.KF.rule_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:05:02.612194+00:00
 -- url     : https://prove2.me/theorems/33b39c08-6476-5fba-a4ec-7c619c689ace

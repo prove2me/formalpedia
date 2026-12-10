@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a7.Thm_GlobalTheory_PtExt_exists_crystallineCochain_coboundary_eq_chernCocycle
 -- name    : GlobalTheory.PtExt.exists_crystallineCochain_coboundary_eq_chernCocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:17:31.445144+00:00
 -- url     : https://prove2.me/theorems/e3a73e0c-95d2-5b2c-9fb4-0ed5e0a9ca4b

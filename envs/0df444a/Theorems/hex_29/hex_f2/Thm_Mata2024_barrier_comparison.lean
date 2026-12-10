@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f2.Thm_Mata2024_barrier_comparison
 -- name    : Mata2024.barrier_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:14:42.398139+00:00
 -- url     : https://prove2.me/theorems/29f2125e-4c68-562a-af33-e3265b6dac7f

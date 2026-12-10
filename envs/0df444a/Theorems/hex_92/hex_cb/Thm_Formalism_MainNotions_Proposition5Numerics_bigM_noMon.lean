@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_cb.Thm_Formalism_MainNotions_Proposition5Numerics_bigM_noMon
 -- name    : Formalism.MainNotions.Proposition5Numerics.bigM_noMon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:41:45.205427+00:00
 -- url     : https://prove2.me/theorems/92cb6fbd-99a5-5c2d-a465-44ecb4066820

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5d.Thm_GlobalTheory_HighWt_projA_idem
 -- name    : GlobalTheory.HighWt.projA_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:14:18.313085+00:00
 -- url     : https://prove2.me/theorems/f65d1bb8-e385-5a67-b479-20520a6320fd

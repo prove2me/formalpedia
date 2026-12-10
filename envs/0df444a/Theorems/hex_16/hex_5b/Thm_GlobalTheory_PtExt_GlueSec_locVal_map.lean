@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_5b.Thm_GlobalTheory_PtExt_GlueSec_locVal_map
 -- name    : GlobalTheory.PtExt.GlueSec.locVal_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:02:37.874939+00:00
 -- url     : https://prove2.me/theorems/165b4b36-10ca-5d3d-8345-4b1769bd60f3

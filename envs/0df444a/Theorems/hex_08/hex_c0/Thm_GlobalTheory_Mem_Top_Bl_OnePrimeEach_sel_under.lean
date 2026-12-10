@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c0.Thm_GlobalTheory_Mem_Top_Bl_OnePrimeEach_sel_under
 -- name    : GlobalTheory.Mem.Top.Bl.OnePrimeEach.sel_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:48:23.975617+00:00
 -- url     : https://prove2.me/theorems/08c0f9ae-c86b-5d05-b4c6-5aa8b10a6153

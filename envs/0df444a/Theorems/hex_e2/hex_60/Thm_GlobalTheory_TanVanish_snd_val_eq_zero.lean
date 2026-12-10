@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_60.Thm_GlobalTheory_TanVanish_snd_val_eq_zero
 -- name    : GlobalTheory.TanVanish.snd_val_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:22:41.494593+00:00
 -- url     : https://prove2.me/theorems/e260cef4-aae4-579d-9d3e-db25f28be0a6

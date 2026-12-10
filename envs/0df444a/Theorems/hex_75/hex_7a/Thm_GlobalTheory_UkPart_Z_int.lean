@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_7a.Thm_GlobalTheory_UkPart_Z_int
 -- name    : GlobalTheory.UkPart.Z_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:58:42.182108+00:00
 -- url     : https://prove2.me/theorems/757ac1b7-ffac-5af3-8fcd-bb7665e567ab

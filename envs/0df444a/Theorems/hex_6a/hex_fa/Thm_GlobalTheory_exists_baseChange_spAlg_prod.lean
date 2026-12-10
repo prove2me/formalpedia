@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_fa.Thm_GlobalTheory_exists_baseChange_spAlg_prod
 -- name    : GlobalTheory.exists_baseChange_spAlg_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:42:48.392577+00:00
 -- url     : https://prove2.me/theorems/6afaf649-07f4-5570-8099-9aed017f10b1

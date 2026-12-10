@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_66.Thm_GlobalTheory_BirigidLift_exists_lift_of_cupSquare
 -- name    : GlobalTheory.BirigidLift.exists_lift_of_cupSquare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:36:19.926488+00:00
 -- url     : https://prove2.me/theorems/e666a5c1-d71e-5fbe-b248-2ab3cf91bfe8

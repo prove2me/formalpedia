@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d1.Thm_GlobalTheory_StepComb_isSBHalf_stepDatumQ
 -- name    : GlobalTheory.StepComb.isSBHalf_stepDatumQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:42:02.010605+00:00
 -- url     : https://prove2.me/theorems/55d18760-ae0c-5fb6-949d-2f32e2392975

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d7.Thm_GlobalTheory_CompanionTheory_WzHeis_blockRowSubstitution_one
 -- name    : GlobalTheory.CompanionTheory.WzHeis.blockRowSubstitution_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:29:59.31554+00:00
 -- url     : https://prove2.me/theorems/05d71803-86fd-5f3d-a6c1-0ac38f40996c

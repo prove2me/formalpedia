@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_15.Thm_GlobalTheory_SymRes_exists_red_iff
 -- name    : GlobalTheory.SymRes.exists_red_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:02:26.201475+00:00
 -- url     : https://prove2.me/theorems/65156d85-7d24-5336-821d-e54214a0b28f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_5c.Thm_GlobalTheory_LevelKeeps_conj_mem
 -- name    : GlobalTheory.LevelKeeps.conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:20:12.215951+00:00
 -- url     : https://prove2.me/theorems/7a5cf717-0cd3-53ef-9420-f115179f66c5

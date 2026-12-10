@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_22.Thm_GlobalTheory_Mem_Col2_TC_StdKerEmpty_not_N1_bot
 -- name    : GlobalTheory.Mem.Col2.TC.StdKerEmpty.not_N1_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:25:01.133306+00:00
 -- url     : https://prove2.me/theorems/ef22d01e-be7f-5d3b-8b29-6bfb08da9ea6

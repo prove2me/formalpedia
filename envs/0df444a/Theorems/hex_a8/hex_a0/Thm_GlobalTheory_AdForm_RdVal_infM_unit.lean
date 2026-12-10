@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a0.Thm_GlobalTheory_AdForm_RdVal_infM_unit
 -- name    : GlobalTheory.AdForm.RdVal.infM_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:47:21.604656+00:00
 -- url     : https://prove2.me/theorems/a8a079c5-2d62-54dc-a6e0-19100d496987

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b4.Thm_GlobalTheory_BoxFibre_base
 -- name    : GlobalTheory.BoxFibre.base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:17:05.86253+00:00
 -- url     : https://prove2.me/theorems/48b451f1-4aaa-5ab5-9c6d-c2ece1261119

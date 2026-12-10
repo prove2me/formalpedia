@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_64.Thm_GlobalTheory_MorJac_formallyEtale_of_bijective
 -- name    : GlobalTheory.MorJac.formallyEtale_of_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:20:59.860056+00:00
 -- url     : https://prove2.me/theorems/e664e0bf-d614-5ce8-a92c-e3e72fb92878

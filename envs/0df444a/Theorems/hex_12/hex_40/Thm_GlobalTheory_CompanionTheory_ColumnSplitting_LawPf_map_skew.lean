@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_40.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_LawPf_map_skew
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.LawPf.map_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:51:32.512373+00:00
 -- url     : https://prove2.me/theorems/12407b20-c801-50cc-a719-9b75a2f8b852

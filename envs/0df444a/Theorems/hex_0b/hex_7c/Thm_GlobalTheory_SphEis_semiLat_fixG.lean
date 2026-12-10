@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_7c.Thm_GlobalTheory_SphEis_semiLat_fixG
 -- name    : GlobalTheory.SphEis.semiLat_fixG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:11:52.709069+00:00
 -- url     : https://prove2.me/theorems/0b7cfdf4-f5c0-58c1-9ed1-e673ba63d216

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e7.Thm_GlobalTheory_RayEv_Transport_exists_fn_of_formal
 -- name    : GlobalTheory.RayEv.Transport.exists_fn_of_formal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:53:17.840252+00:00
 -- url     : https://prove2.me/theorems/c6e7b3cf-720b-537f-a356-9be3d2d521e3

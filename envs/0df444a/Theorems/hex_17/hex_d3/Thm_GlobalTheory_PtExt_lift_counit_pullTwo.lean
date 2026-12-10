@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d3.Thm_GlobalTheory_PtExt_lift_counit_pullTwo
 -- name    : GlobalTheory.PtExt.lift_counit_pullTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:39:53.825368+00:00
 -- url     : https://prove2.me/theorems/17d31d4b-6743-54c7-a5ec-12a7e6057ced

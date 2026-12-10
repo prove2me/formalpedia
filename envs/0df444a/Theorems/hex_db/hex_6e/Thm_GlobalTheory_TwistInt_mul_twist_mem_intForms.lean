@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_6e.Thm_GlobalTheory_TwistInt_mul_twist_mem_intForms
 -- name    : GlobalTheory.TwistInt.mul_twist_mem_intForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:19:37.787543+00:00
 -- url     : https://prove2.me/theorems/db6ea45f-a4c4-595a-b27f-830ef13683bd

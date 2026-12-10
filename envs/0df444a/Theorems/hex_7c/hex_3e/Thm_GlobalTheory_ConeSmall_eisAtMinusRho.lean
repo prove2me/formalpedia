@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_3e.Thm_GlobalTheory_ConeSmall_eisAtMinusRho
 -- name    : GlobalTheory.ConeSmall.eisAtMinusRho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:10:51.09531+00:00
 -- url     : https://prove2.me/theorems/7c3e41c9-192a-57ca-99ee-1d46a3655b14

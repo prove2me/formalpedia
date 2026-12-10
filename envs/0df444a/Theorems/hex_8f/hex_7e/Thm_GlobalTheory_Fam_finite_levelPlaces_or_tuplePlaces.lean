@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_7e.Thm_GlobalTheory_Fam_finite_levelPlaces_or_tuplePlaces
 -- name    : GlobalTheory.Fam.finite_levelPlaces_or_tuplePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:30:03.045159+00:00
 -- url     : https://prove2.me/theorems/8f7e74f1-9f17-5725-96dd-ab682dedae0c

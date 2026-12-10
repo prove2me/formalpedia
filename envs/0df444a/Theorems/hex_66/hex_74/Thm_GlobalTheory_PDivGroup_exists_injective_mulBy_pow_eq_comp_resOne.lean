@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_74.Thm_GlobalTheory_PDivGroup_exists_injective_mulBy_pow_eq_comp_resOne
 -- name    : GlobalTheory.PDivGroup.exists_injective_mulBy_pow_eq_comp_resOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:00:34.103903+00:00
 -- url     : https://prove2.me/theorems/66743316-acc0-59b5-8a73-d02078196da7

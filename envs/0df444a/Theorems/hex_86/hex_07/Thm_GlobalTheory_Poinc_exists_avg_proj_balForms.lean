@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_07.Thm_GlobalTheory_Poinc_exists_avg_proj_balForms
 -- name    : GlobalTheory.Poinc.exists_avg_proj_balForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:53:26.160271+00:00
 -- url     : https://prove2.me/theorems/8607f6bc-d9ed-54d9-b44d-90868cb75369

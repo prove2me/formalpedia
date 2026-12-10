@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_24.Thm_GlobalTheory_MidVacLat_actO_smul_left
 -- name    : GlobalTheory.MidVacLat.actO_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:27:53.593259+00:00
 -- url     : https://prove2.me/theorems/18242e54-e5a8-5621-88e2-d09be16d7412

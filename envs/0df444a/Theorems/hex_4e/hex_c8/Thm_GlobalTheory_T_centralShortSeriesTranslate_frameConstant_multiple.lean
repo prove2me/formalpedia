@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c8.Thm_GlobalTheory_T_centralShortSeriesTranslate_frameConstant_multiple
 -- name    : GlobalTheory.T.centralShortSeriesTranslate_frameConstant_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:22:39.157511+00:00
 -- url     : https://prove2.me/theorems/4ec8b966-d022-5043-ae50-74971f060e2c

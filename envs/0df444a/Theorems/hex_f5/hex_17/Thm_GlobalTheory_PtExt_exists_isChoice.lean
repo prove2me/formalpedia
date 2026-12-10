@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_17.Thm_GlobalTheory_PtExt_exists_isChoice
 -- name    : GlobalTheory.PtExt.exists_isChoice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:06:32.308084+00:00
 -- url     : https://prove2.me/theorems/f517511b-0510-5e0b-980b-5837f44e68ff

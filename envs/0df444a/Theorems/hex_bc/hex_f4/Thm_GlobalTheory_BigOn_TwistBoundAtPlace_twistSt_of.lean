@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f4.Thm_GlobalTheory_BigOn_TwistBoundAtPlace_twistSt_of
 -- name    : GlobalTheory.BigOn.TwistBoundAtPlace.twistSt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:51:16.748657+00:00
 -- url     : https://prove2.me/theorems/bcf4d7a7-75fe-5908-a8c2-b23732c2d6a6

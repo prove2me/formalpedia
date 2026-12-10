@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_6e.Thm_P2M_GlobalTheory_Mem_Col2_TwLat_delStd_shW__79cf49b268b7
 -- name    : P2M_GlobalTheory_Mem_Col2_TwLat_delStd_shW__79cf49b268b7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:06:32.184907+00:00
 -- url     : https://prove2.me/theorems/576e461a-6fb5-547b-ae7d-d215196d0359

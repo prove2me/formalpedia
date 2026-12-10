@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_21.Thm_GlobalTheory_BranchMultOne_eval_blkPoly
 -- name    : GlobalTheory.BranchMultOne.eval_blkPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:47:24.224497+00:00
 -- url     : https://prove2.me/theorems/a92181b7-0677-559b-9312-0aa457418cb1

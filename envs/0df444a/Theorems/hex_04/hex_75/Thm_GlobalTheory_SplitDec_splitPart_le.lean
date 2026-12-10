@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_75.Thm_GlobalTheory_SplitDec_splitPart_le
 -- name    : GlobalTheory.SplitDec.splitPart_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:01:48.967779+00:00
 -- url     : https://prove2.me/theorems/04754e98-9772-5a0a-8f67-f8cbd739aed9

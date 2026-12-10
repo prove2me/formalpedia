@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d7.Thm_GlobalTheory_AffinePairingGlue_dualApp_toDual_affine
 -- name    : GlobalTheory.AffinePairingGlue.dualApp_toDual_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:20:34.91213+00:00
 -- url     : https://prove2.me/theorems/5fd79d9a-766b-591b-b25c-b2beaefc68d5

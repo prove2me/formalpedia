@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_cd.Thm_GlobalTheory_LocM_BaseMdl_exists_chart
 -- name    : GlobalTheory.LocM.BaseMdl.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:43:52.863269+00:00
 -- url     : https://prove2.me/theorems/c8cdeef7-e62e-55bf-aeee-2d3658ee8efc

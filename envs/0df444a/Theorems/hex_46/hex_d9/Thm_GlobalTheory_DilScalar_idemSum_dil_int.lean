@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d9.Thm_GlobalTheory_DilScalar_idemSum_dil_int
 -- name    : GlobalTheory.DilScalar.idemSum_dil_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:44:47.641141+00:00
 -- url     : https://prove2.me/theorems/46d97903-c3d5-5ea3-9fe5-87431afc2eaf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_bd.Thm_GlobalTheory_realZeta_integrable_mul_heightPow
 -- name    : GlobalTheory.realZeta_integrable_mul_heightPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:01:37.391314+00:00
 -- url     : https://prove2.me/theorems/56bd2074-0a62-5cc7-aaf6-8e7e4b85511b

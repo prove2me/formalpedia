@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_95.Thm_GlobalTheory_HighWtEmb_prodProj_mul_eq_zero
 -- name    : GlobalTheory.HighWtEmb.prodProj_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:25:15.557055+00:00
 -- url     : https://prove2.me/theorems/5795e6c1-d1fe-576e-ac61-f3c56ae8e74f

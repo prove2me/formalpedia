@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_6d.Thm_GlobalTheory_AbCoh_AxesForm_eq_zero_of_axes
 -- name    : GlobalTheory.AbCoh.AxesForm.eq_zero_of_axes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:08:05.387696+00:00
 -- url     : https://prove2.me/theorems/116df064-8d1c-5de5-b829-f8bf42b2cee4

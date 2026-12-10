@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_cf.Thm_GlobalTheory_BigOn_Exp_SerBase_ownUnit
 -- name    : GlobalTheory.BigOn.Exp.SerBase.ownUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:20:00.494612+00:00
 -- url     : https://prove2.me/theorems/0dcf73ba-dfd3-5958-9a7b-2c621b7501ec

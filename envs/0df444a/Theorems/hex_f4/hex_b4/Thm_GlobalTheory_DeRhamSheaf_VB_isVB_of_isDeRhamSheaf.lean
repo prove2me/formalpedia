@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b4.Thm_GlobalTheory_DeRhamSheaf_VB_isVB_of_isDeRhamSheaf
 -- name    : GlobalTheory.DeRhamSheaf.VB.isVB_of_isDeRhamSheaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:48:24.173809+00:00
 -- url     : https://prove2.me/theorems/f4b4c21d-1591-54a4-8da9-6e6137ed8fe2

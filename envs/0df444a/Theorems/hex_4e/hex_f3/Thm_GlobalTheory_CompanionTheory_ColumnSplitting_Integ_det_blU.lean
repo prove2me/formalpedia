@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f3.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_Integ_det_blU
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.Integ.det_blU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:38:32.146233+00:00
 -- url     : https://prove2.me/theorems/4ef3025a-4745-5d00-afe6-c3fefbaa91d4

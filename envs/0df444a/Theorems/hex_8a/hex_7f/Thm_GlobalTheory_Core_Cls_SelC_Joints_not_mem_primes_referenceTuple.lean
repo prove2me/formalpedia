@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_7f.Thm_GlobalTheory_Core_Cls_SelC_Joints_not_mem_primes_referenceTuple
 -- name    : GlobalTheory.Core.Cls.SelC.Joints.not_mem_primes_referenceTuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:53:44.128302+00:00
 -- url     : https://prove2.me/theorems/8a7fe315-91e8-5b90-b323-176c434173b9

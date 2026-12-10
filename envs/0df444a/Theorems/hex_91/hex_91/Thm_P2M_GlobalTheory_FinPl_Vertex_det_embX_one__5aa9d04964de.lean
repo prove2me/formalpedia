@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_91.Thm_P2M_GlobalTheory_FinPl_Vertex_det_embX_one__5aa9d04964de
 -- name    : P2M_GlobalTheory_FinPl_Vertex_det_embX_one__5aa9d04964de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:17:16.727537+00:00
 -- url     : https://prove2.me/theorems/9191657b-ff06-5bd5-9bfc-d698f1d0e284

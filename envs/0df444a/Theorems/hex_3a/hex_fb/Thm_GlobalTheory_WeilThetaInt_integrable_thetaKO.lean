@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_fb.Thm_GlobalTheory_WeilThetaInt_integrable_thetaKO
 -- name    : GlobalTheory.WeilThetaInt.integrable_thetaKO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:43:26.696212+00:00
 -- url     : https://prove2.me/theorems/3afb606b-c713-5052-8ab6-c781893e7560

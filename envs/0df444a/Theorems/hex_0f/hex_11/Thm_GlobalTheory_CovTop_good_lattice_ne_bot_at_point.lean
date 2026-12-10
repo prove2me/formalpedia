@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_11.Thm_GlobalTheory_CovTop_good_lattice_ne_bot_at_point
 -- name    : GlobalTheory.CovTop.good_lattice_ne_bot_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:30:14.417098+00:00
 -- url     : https://prove2.me/theorems/0f112970-12a7-559e-8012-75d81a537477

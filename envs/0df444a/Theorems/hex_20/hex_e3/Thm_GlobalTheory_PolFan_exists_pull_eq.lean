@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e3.Thm_GlobalTheory_PolFan_exists_pull_eq
 -- name    : GlobalTheory.PolFan.exists_pull_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:36:17.577487+00:00
 -- url     : https://prove2.me/theorems/20e3e7fd-9bba-5008-a292-c1eea93706ec

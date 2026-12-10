@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3d.Thm_GlobalTheory_CompanionTheory_SwUnf_BigCell_herm_of_rel
 -- name    : GlobalTheory.CompanionTheory.SwUnf.BigCell.herm_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:32:22.657768+00:00
 -- url     : https://prove2.me/theorems/d73d26dd-8364-5b04-ba9d-0a7045e5eab9

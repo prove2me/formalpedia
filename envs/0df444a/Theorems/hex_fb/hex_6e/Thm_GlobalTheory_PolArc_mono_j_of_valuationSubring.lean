@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_6e.Thm_GlobalTheory_PolArc_mono_j_of_valuationSubring
 -- name    : GlobalTheory.PolArc.mono_j_of_valuationSubring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:12:00.353393+00:00
 -- url     : https://prove2.me/theorems/fb6ee616-0ab3-5908-a182-cf21ae5784db

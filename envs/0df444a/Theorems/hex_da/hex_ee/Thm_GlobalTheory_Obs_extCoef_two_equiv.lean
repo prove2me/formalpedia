@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ee.Thm_GlobalTheory_Obs_extCoef_two_equiv
 -- name    : GlobalTheory.Obs.extCoef_two_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:08:43.855484+00:00
 -- url     : https://prove2.me/theorems/daeed607-37d2-5fa6-98dd-6f537eaa5693

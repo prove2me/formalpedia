@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_48.Thm_P2M_GlobalTheory_CompanionTheory_IwaAd_npow_zero__ad786deb3206
 -- name    : P2M_GlobalTheory_CompanionTheory_IwaAd_npow_zero__ad786deb3206
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:01:29.633537+00:00
 -- url     : https://prove2.me/theorems/0d48bda9-8062-5342-897e-b88454cc135d

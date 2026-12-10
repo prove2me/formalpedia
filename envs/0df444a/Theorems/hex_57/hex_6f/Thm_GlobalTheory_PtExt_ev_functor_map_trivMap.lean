@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_6f.Thm_GlobalTheory_PtExt_ev_functor_map_trivMap
 -- name    : GlobalTheory.PtExt.ev_functor_map_trivMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:56:55.609328+00:00
 -- url     : https://prove2.me/theorems/576fad98-5d77-53da-b95f-df60bdc1256a

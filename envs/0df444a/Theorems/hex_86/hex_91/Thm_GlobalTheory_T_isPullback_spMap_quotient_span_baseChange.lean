@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_91.Thm_GlobalTheory_T_isPullback_spMap_quotient_span_baseChange
 -- name    : GlobalTheory.T.isPullback_spMap_quotient_span_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:34:29.495545+00:00
 -- url     : https://prove2.me/theorems/86910874-3f80-5024-b4d1-fc8ffb8e6ed2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b8.Thm_GlobalTheory_Fam_FramesY_val_xi
 -- name    : GlobalTheory.Fam.FramesY.val_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:06:01.349965+00:00
 -- url     : https://prove2.me/theorems/c3b821ab-ecd9-5d6c-8275-e462ded91af0

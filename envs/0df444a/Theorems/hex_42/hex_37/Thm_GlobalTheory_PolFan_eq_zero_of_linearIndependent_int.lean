@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_37.Thm_GlobalTheory_PolFan_eq_zero_of_linearIndependent_int
 -- name    : GlobalTheory.PolFan.eq_zero_of_linearIndependent_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:00:51.159561+00:00
 -- url     : https://prove2.me/theorems/423736ca-fd5d-55ad-88f3-e392067bc1e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_47.Thm_Formalism_L2_Col_chF_ok_twIdxTop
 -- name    : Formalism.L2.Col.chF_ok_twIdxTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:10:53.404639+00:00
 -- url     : https://prove2.me/theorems/cb47df3e-268c-5498-9d8c-a59190c11ba4

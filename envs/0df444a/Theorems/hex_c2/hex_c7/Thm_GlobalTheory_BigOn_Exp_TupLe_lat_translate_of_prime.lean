@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c7.Thm_GlobalTheory_BigOn_Exp_TupLe_lat_translate_of_prime
 -- name    : GlobalTheory.BigOn.Exp.TupLe.lat_translate_of_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:16:49.178654+00:00
 -- url     : https://prove2.me/theorems/c2c7a0f2-c135-5e50-87f6-0d82ff280aef

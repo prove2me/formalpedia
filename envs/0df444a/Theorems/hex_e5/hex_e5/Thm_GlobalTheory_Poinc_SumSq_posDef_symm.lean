@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e5.Thm_GlobalTheory_Poinc_SumSq_posDef_symm
 -- name    : GlobalTheory.Poinc.SumSq.posDef_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:12:50.521228+00:00
 -- url     : https://prove2.me/theorems/e5e59299-b75e-5f72-b0c7-8f6d66165051

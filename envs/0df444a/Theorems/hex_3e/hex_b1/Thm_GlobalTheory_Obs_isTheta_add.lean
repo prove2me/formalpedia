@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b1.Thm_GlobalTheory_Obs_isTheta_add
 -- name    : GlobalTheory.Obs.isTheta_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:50:09.494997+00:00
 -- url     : https://prove2.me/theorems/3eb1cfda-e2b8-5dd5-88ac-cebc6cc2509b

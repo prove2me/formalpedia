@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_dd.Thm_GlobalTheory_PtExt_Descent_exists_square
 -- name    : GlobalTheory.PtExt.Descent.exists_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:02:34.184847+00:00
 -- url     : https://prove2.me/theorems/9ddd4a1b-4a87-5d14-a324-d93f20299b94

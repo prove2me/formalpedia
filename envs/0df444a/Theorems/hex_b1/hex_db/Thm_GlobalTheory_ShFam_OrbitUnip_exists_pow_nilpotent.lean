@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_db.Thm_GlobalTheory_ShFam_OrbitUnip_exists_pow_nilpotent
 -- name    : GlobalTheory.ShFam.OrbitUnip.exists_pow_nilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:14:06.095194+00:00
 -- url     : https://prove2.me/theorems/b1dbac9a-eae4-566c-a83d-57e02b594723

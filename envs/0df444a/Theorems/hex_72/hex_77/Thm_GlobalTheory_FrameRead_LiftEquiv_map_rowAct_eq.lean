@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_77.Thm_GlobalTheory_FrameRead_LiftEquiv_map_rowAct_eq
 -- name    : GlobalTheory.FrameRead.LiftEquiv.map_rowAct_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:35:54.526111+00:00
 -- url     : https://prove2.me/theorems/7277ff15-e80e-5611-848e-18bd7fb30f26

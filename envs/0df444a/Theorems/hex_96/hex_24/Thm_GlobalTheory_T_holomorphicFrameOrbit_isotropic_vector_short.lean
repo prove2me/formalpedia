@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_24.Thm_GlobalTheory_T_holomorphicFrameOrbit_isotropic_vector_short
 -- name    : GlobalTheory.T.holomorphicFrameOrbit_isotropic_vector_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:48:56.694002+00:00
 -- url     : https://prove2.me/theorems/962498c3-a348-52bf-b467-4464041ee235

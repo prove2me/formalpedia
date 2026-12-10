@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f9.Thm_Formalism_MainNotions_Proposition5Numerics_thL_arith
 -- name    : Formalism.MainNotions.Proposition5Numerics.thL_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:41:16.368366+00:00
 -- url     : https://prove2.me/theorems/9ef93ac5-2423-5e48-ac48-9246181d58fe

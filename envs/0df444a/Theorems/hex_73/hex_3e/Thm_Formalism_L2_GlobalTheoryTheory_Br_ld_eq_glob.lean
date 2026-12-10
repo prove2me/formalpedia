@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_3e.Thm_Formalism_L2_GlobalTheoryTheory_Br_ld_eq_glob
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.ld_eq_glob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:37:54.088189+00:00
 -- url     : https://prove2.me/theorems/733e719c-801a-5afb-afd4-10ea38288f22

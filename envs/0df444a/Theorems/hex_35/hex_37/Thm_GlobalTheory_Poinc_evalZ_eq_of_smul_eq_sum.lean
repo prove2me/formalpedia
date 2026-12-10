@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_37.Thm_GlobalTheory_Poinc_evalZ_eq_of_smul_eq_sum
 -- name    : GlobalTheory.Poinc.evalZ_eq_of_smul_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:53:26.10519+00:00
 -- url     : https://prove2.me/theorems/353761da-6fc9-51ea-9d87-5200d0a5bdf5

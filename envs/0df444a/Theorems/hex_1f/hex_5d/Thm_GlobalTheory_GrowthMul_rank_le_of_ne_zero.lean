@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5d.Thm_GlobalTheory_GrowthMul_rank_le_of_ne_zero
 -- name    : GlobalTheory.GrowthMul.rank_le_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:19:09.720692+00:00
 -- url     : https://prove2.me/theorems/1f5d2058-eb28-595b-92d2-32a8dc6a6b9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_0a.Thm_GlobalTheory_PtExt_exists_sub_tower
 -- name    : GlobalTheory.PtExt.exists_sub_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:05:16.839206+00:00
 -- url     : https://prove2.me/theorems/1c0a85c5-39c8-5177-afed-ed8870f0b257

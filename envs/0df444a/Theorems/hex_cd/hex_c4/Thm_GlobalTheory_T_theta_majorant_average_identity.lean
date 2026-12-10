@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c4.Thm_GlobalTheory_T_theta_majorant_average_identity
 -- name    : GlobalTheory.T.theta_majorant_average_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:26:06.92827+00:00
 -- url     : https://prove2.me/theorems/cdc4b691-e6bc-54c6-8c15-c17d7be7a6ce

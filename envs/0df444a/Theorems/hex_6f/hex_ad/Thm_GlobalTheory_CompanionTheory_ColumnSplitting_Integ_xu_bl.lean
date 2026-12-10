@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ad.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_Integ_xu_bl
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.Integ.xu_bl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:38:57.659997+00:00
 -- url     : https://prove2.me/theorems/6fad5a9f-da79-59ca-8984-b626f70492ae

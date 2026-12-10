@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_df.Thm_GlobalTheory_DiagRowSubst_weight_le
 -- name    : GlobalTheory.DiagRowSubst.weight_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:51:15.512302+00:00
 -- url     : https://prove2.me/theorems/4edf92e8-87ec-5a7a-826f-2e13ea396dff

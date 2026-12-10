@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a7.Thm_GlobalTheory_Fam_FramesY_val_nat
 -- name    : GlobalTheory.Fam.FramesY.val_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:28:17.039484+00:00
 -- url     : https://prove2.me/theorems/43a7b079-95b9-5f41-827c-df357258c465

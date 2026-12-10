@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_48.Thm_GlobalTheory_TwU_seamHom_apply
 -- name    : GlobalTheory.TwU.seamHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:27:47.7314+00:00
 -- url     : https://prove2.me/theorems/9848b7da-c66b-5210-8a68-e84d49a47aa6

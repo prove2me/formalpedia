@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_38.Thm_GlobalTheory_T_additiveFamily_reduction_lifts_lineBundle
 -- name    : GlobalTheory.T.additiveFamily_reduction_lifts_lineBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:10:19.430062+00:00
 -- url     : https://prove2.me/theorems/d338325b-dcbb-5fa9-9e72-210247a6d661

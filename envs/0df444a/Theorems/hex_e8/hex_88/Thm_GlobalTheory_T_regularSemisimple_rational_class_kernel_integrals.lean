@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_88.Thm_GlobalTheory_T_regularSemisimple_rational_class_kernel_integrals
 -- name    : GlobalTheory.T.regularSemisimple_rational_class_kernel_integrals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:53:15.26531+00:00
 -- url     : https://prove2.me/theorems/e8882c72-102a-5288-842c-968fbdb96b6a

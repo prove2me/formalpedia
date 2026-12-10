@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_78.Thm_GlobalTheory_CompanionTheory_StdChart_rx_bc
 -- name    : GlobalTheory.CompanionTheory.StdChart.rx_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:56:52.129045+00:00
 -- url     : https://prove2.me/theorems/b97809a5-fbd3-5653-8ae9-6adb89e97ea1

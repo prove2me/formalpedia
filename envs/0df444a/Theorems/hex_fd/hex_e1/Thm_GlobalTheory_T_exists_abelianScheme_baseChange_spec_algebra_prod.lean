@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e1.Thm_GlobalTheory_T_exists_abelianScheme_baseChange_spec_algebra_prod
 -- name    : GlobalTheory.T.exists_abelianScheme_baseChange_spec_algebra_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:45:16.672434+00:00
 -- url     : https://prove2.me/theorems/fde1cae8-c04a-5d96-a021-d33cc2d5403a

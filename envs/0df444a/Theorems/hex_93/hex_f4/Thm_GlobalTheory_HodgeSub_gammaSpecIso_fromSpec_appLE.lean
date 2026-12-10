@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f4.Thm_GlobalTheory_HodgeSub_gammaSpecIso_fromSpec_appLE
 -- name    : GlobalTheory.HodgeSub.gammaSpecIso_fromSpec_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:20:49.589208+00:00
 -- url     : https://prove2.me/theorems/93f493b9-2761-5660-ab1e-c627e1138b4c

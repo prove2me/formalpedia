@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_0c.Thm_GlobalTheory_CompanionTheory_FlatHilbert90_local_unit
 -- name    : GlobalTheory.CompanionTheory.FlatHilbert90.local_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:29:41.545678+00:00
 -- url     : https://prove2.me/theorems/a30ccdd4-79c6-557e-86dc-2e8c29eaace3

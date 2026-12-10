@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a9.Thm_GlobalTheory_AdForm_RatLat_finTens_mem_iff
 -- name    : GlobalTheory.AdForm.RatLat.finTens_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:26:53.762888+00:00
 -- url     : https://prove2.me/theorems/8ca9e918-43f7-5128-948f-1937dfc757ee

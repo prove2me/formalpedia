@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_31.Thm_GlobalTheory_T_generator_descent_unit_exists
 -- name    : GlobalTheory.T.generator_descent_unit_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:04:35.482733+00:00
 -- url     : https://prove2.me/theorems/5631bfef-857d-592c-b00d-03c1ca106fab

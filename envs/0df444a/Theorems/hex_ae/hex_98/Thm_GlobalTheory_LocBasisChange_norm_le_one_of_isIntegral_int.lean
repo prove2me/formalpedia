@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_98.Thm_GlobalTheory_LocBasisChange_norm_le_one_of_isIntegral_int
 -- name    : GlobalTheory.LocBasisChange.norm_le_one_of_isIntegral_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:46:42.717425+00:00
 -- url     : https://prove2.me/theorems/ae986adc-c702-51bd-bb1f-62b63d56aae0

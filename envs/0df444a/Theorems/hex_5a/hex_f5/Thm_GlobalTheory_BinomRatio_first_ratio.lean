@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f5.Thm_GlobalTheory_BinomRatio_first_ratio
 -- name    : GlobalTheory.BinomRatio.first_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:02:54.12183+00:00
 -- url     : https://prove2.me/theorems/5af5e2c5-5fae-58da-8ea7-5c795f57562c

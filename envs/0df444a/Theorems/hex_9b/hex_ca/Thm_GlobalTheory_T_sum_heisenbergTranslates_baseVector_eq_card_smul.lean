@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ca.Thm_GlobalTheory_T_sum_heisenbergTranslates_baseVector_eq_card_smul
 -- name    : GlobalTheory.T.sum_heisenbergTranslates_baseVector_eq_card_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:39:15.34473+00:00
 -- url     : https://prove2.me/theorems/9bcaa514-07b4-5b17-9cbf-e0cc33f589c2

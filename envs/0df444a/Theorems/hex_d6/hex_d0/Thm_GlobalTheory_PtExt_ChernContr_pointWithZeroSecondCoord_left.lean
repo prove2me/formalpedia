@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d0.Thm_GlobalTheory_PtExt_ChernContr_pointWithZeroSecondCoord_left
 -- name    : GlobalTheory.PtExt.ChernContr.pointWithZeroSecondCoord_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:52:43.797837+00:00
 -- url     : https://prove2.me/theorems/d6d0a2af-e385-5350-89df-9b02beadb37b

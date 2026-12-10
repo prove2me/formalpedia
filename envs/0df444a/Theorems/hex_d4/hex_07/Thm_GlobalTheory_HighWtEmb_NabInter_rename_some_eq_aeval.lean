@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_07.Thm_GlobalTheory_HighWtEmb_NabInter_rename_some_eq_aeval
 -- name    : GlobalTheory.HighWtEmb.NabInter.rename_some_eq_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:25:15.634172+00:00
 -- url     : https://prove2.me/theorems/d40747c6-f91b-57fe-82dc-4228948d4039

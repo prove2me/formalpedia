@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5f.Thm_GlobalTheory_PtExt_EpsGenCob_evU_cocycle
 -- name    : GlobalTheory.PtExt.EpsGenCob.evU_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:03:24.528987+00:00
 -- url     : https://prove2.me/theorems/ac5fd37e-dd90-50f5-aa6e-6472e80a96ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1e.Thm_GlobalTheory_T_algHom_lifts_sqZero_classified_by_differentials
 -- name    : GlobalTheory.T.algHom_lifts_sqZero_classified_by_differentials
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:16:35.523104+00:00
 -- url     : https://prove2.me/theorems/f31ee8de-f073-5918-8355-6bbb142c28c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b2.Thm_GlobalTheory_OrbitSep_functionFieldMap_germToFunctionField
 -- name    : GlobalTheory.OrbitSep.functionFieldMap_germToFunctionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:56:19.807988+00:00
 -- url     : https://prove2.me/theorems/b6b205cd-e3b3-5eef-bd08-03050084a1f3

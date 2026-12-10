@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_02.Thm_GlobalTheory_ClosureDim_ringKrullDim_quotient_eq_of_trdeg_residueField_eq_zero
 -- name    : GlobalTheory.ClosureDim.ringKrullDim_quotient_eq_of_trdeg_residueField_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:48:01.877231+00:00
 -- url     : https://prove2.me/theorems/1002e7de-125b-5b32-9979-1c57559e0e31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_aa.Thm_GlobalTheory_T_tupleChain_complexForms_eq_algebraicModularForms
 -- name    : GlobalTheory.T.tupleChain_complexForms_eq_algebraicModularForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:57:53.684894+00:00
 -- url     : https://prove2.me/theorems/f5aa4638-3742-58cd-9c61-4cdba4802c93

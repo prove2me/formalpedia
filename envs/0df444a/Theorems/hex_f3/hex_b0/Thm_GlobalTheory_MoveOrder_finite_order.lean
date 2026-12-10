@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b0.Thm_GlobalTheory_MoveOrder_finite_order
 -- name    : GlobalTheory.MoveOrder.finite_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:57:12.582635+00:00
 -- url     : https://prove2.me/theorems/f3b05441-5a07-5f5b-878b-922f031540d5

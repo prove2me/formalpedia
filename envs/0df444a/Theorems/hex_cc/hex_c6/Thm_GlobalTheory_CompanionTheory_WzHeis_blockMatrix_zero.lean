@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c6.Thm_GlobalTheory_CompanionTheory_WzHeis_blockMatrix_zero
 -- name    : GlobalTheory.CompanionTheory.WzHeis.blockMatrix_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:37:13.096562+00:00
 -- url     : https://prove2.me/theorems/ccc61600-df3e-5ba4-9379-af402aa033d4

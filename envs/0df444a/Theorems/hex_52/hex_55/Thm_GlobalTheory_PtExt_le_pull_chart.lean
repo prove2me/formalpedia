@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_55.Thm_GlobalTheory_PtExt_le_pull_chart
 -- name    : GlobalTheory.PtExt.le_pull_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:23:58.175+00:00
 -- url     : https://prove2.me/theorems/52556a38-daa4-5b7b-b5bd-9be8682c3b5c

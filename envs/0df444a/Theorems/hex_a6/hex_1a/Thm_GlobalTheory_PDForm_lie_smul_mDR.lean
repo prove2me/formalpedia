@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1a.Thm_GlobalTheory_PDForm_lie_smul_mDR
 -- name    : GlobalTheory.PDForm.lie_smul_mDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:09:40.28205+00:00
 -- url     : https://prove2.me/theorems/a61a18c9-e734-50d0-a2b7-59d6651dff6c

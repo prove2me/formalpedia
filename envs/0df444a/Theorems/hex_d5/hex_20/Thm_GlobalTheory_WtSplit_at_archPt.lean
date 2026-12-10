@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_20.Thm_GlobalTheory_WtSplit_at_archPt
 -- name    : GlobalTheory.WtSplit.at_archPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:00:35.20842+00:00
 -- url     : https://prove2.me/theorems/d520ef39-db0a-5d3f-ba03-a28c2d95c148

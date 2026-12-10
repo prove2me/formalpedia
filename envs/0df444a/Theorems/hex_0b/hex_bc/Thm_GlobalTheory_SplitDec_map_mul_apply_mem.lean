@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_bc.Thm_GlobalTheory_SplitDec_map_mul_apply_mem
 -- name    : GlobalTheory.SplitDec.map_mul_apply_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:01:38.521357+00:00
 -- url     : https://prove2.me/theorems/0bbcee2c-c2e6-5416-b9c4-8c307a9fda64

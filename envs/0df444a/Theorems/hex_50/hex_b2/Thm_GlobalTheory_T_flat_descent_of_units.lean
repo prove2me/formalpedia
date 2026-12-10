@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_b2.Thm_GlobalTheory_T_flat_descent_of_units
 -- name    : GlobalTheory.T.flat_descent_of_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:42:30.791855+00:00
 -- url     : https://prove2.me/theorems/50b29b0f-3f47-5393-a78f-adf0cbcdda22

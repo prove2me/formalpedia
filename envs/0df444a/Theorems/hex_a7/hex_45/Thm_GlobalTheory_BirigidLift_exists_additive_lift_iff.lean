@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_45.Thm_GlobalTheory_BirigidLift_exists_additive_lift_iff
 -- name    : GlobalTheory.BirigidLift.exists_additive_lift_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:36:13.955642+00:00
 -- url     : https://prove2.me/theorems/a745a511-9f61-5bf1-b201-8cb022a879fb

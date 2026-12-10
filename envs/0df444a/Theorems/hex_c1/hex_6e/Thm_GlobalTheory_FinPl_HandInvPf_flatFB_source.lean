@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_6e.Thm_GlobalTheory_FinPl_HandInvPf_flatFB_source
 -- name    : GlobalTheory.FinPl.HandInvPf.flatFB_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:41:51.920178+00:00
 -- url     : https://prove2.me/theorems/c16e0fa3-10bb-52d2-a401-0ede2b7ace3d

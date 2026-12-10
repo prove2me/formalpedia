@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_8a.Thm_GlobalTheory_BlockDecompositionK1_coarse_two
 -- name    : GlobalTheory.BlockDecompositionK1.coarse_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:40:45.623767+00:00
 -- url     : https://prove2.me/theorems/578acf8d-87de-50e5-8900-38cccbe00b93

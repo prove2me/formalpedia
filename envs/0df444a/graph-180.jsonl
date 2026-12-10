@@ -89942,24 +89942,24 @@
 {"parent": "GlobalTheory.CompanionTheory.AdelicDenom.exists_denominator_of_isCompact", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LintegralSiegelConeInvModulusLtTopWeilStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.AdelicDenom.exists_denominator_of_isCompact", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CompactAdelicDenominator", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.AdelicDenom.exists_denominator_of_isCompact", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSiegelDomainReduction", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IoPOfIsIoWAt", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InnerStepsOfStepsOK", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ModelsWith", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DefiniteLastStepRealIntertwinerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HasInfExpOfOrder", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LastStepIntertwinerOneTupleAllTuplesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsThetaLiftMultiplicitySpacesOfPublishedStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PItYOfOne", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsMultiplicityLiftLastChainStepStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PostOnGaLMemGoodPart", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLowestKTypeFockMapThetaVectorsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsThetaLiftLinearMapCuspFormMultiplicityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksW", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PtYAndItYOfPair", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PostOnSumMemRange", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ChainStepsLevelCharacterConditionsHoldStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IoPOfIsIoWAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InnerStepsOfStepsOK", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ModelsWith", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DefiniteLastStepRealIntertwinerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HasInfExpOfOrder", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LastStepIntertwinerOneTupleAllTuplesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsThetaLiftMultiplicitySpacesOfPublishedStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PItYOfOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsMultiplicityLiftLastChainStepStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PostOnGaLMemGoodPart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLowestKTypeFockMapThetaVectorsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsThetaLiftLinearMapCuspFormMultiplicityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksW", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PtYAndItYOfPair", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PostOnSumMemRange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjExt.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ChainStepsLevelCharacterConditionsHoldStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftFourierCoefficientsStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftFourierCoefficients", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftFourierCoefficientsStatement", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k4504", "child": "GoldbachSieve", "via": ["solution", "statement"]}

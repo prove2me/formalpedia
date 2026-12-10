@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d3.Thm_GlobalTheory_JetIntegral_isIntegral_jetFun
 -- name    : GlobalTheory.JetIntegral.isIntegral_jetFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:14:54.27528+00:00
 -- url     : https://prove2.me/theorems/dfd31d30-2d6e-5787-b207-031f4f46857b

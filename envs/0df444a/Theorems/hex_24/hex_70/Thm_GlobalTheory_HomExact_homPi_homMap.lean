@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_70.Thm_GlobalTheory_HomExact_homPi_homMap
 -- name    : GlobalTheory.HomExact.homPi_homMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:52:30.096156+00:00
 -- url     : https://prove2.me/theorems/2470aa97-55bf-5b30-8477-e15807c087a7

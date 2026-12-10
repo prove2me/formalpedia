@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_c7.Thm_GlobalTheory_CompLevelStab_mem_iff_of_inv
 -- name    : GlobalTheory.CompLevelStab.mem_iff_of_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:49:05.923116+00:00
 -- url     : https://prove2.me/theorems/8bc7f886-5bf8-5e60-8e68-98ba579276ff

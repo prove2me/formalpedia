@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_60.Thm_GlobalTheory_CoverComp_forms_mul_comp
 -- name    : GlobalTheory.CoverComp.forms_mul_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:10:53.835767+00:00
 -- url     : https://prove2.me/theorems/5b60a88a-34e2-5050-a024-8133e511463a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_5f.Thm_GlobalTheory_LocM_IsKF_famUnit
 -- name    : GlobalTheory.LocM.IsKF.famUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:07:53.264541+00:00
 -- url     : https://prove2.me/theorems/d05ff578-5bd9-5220-b492-d93824bd5455

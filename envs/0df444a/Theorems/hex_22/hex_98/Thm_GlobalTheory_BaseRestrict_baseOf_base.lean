@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_98.Thm_GlobalTheory_BaseRestrict_baseOf_base
 -- name    : GlobalTheory.BaseRestrict.baseOf_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:08:39.512624+00:00
 -- url     : https://prove2.me/theorems/22983053-349b-5292-9374-a192c3a0212e

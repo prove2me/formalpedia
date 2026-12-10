@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_11.Thm_GlobalTheory_GenCxPt_mk_le_aleph0
 -- name    : GlobalTheory.GenCxPt.mk_le_aleph0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:32:53.940458+00:00
 -- url     : https://prove2.me/theorems/8e11fa55-fd4f-5781-acb5-eca6bc154d5d

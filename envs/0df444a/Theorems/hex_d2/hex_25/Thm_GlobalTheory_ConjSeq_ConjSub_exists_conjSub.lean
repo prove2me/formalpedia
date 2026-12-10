@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_25.Thm_GlobalTheory_ConjSeq_ConjSub_exists_conjSub
 -- name    : GlobalTheory.ConjSeq.ConjSub.exists_conjSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:29:06.853905+00:00
 -- url     : https://prove2.me/theorems/d225b9f0-8f97-575e-9ee2-8168b3f1dc23

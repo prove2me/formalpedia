@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_66.Thm_PositivityTheory_Xgp_c_bm_exists_period_hom_dual_const
 -- name    : PositivityTheory.Xgp.c_bm_exists_period.hom_dual_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:02:06.870983+00:00
 -- url     : https://prove2.me/theorems/74669261-263b-5575-a630-fda66d332b07

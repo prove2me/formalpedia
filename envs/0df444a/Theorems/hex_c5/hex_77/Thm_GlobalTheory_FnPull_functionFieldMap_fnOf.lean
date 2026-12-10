@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_77.Thm_GlobalTheory_FnPull_functionFieldMap_fnOf
 -- name    : GlobalTheory.FnPull.functionFieldMap_fnOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:23:17.297766+00:00
 -- url     : https://prove2.me/theorems/c57763b4-4f01-5cbc-90c0-dd1516e7730f

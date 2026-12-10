@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_51.Thm_GlobalTheory_Glue_glueLinear_res
 -- name    : GlobalTheory.Glue.glueLinear_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:28:14.297316+00:00
 -- url     : https://prove2.me/theorems/7c511d83-ca01-5a6d-a033-60c29a042af7

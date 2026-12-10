@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d7.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Resolution_conclusion_of_smooth_43aaa5381c44
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Resolution_conclusion_of_smooth_43aaa5381c44
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:08:01.885767+00:00
 -- url     : https://prove2.me/theorems/c4d75cfa-6dba-56b3-bf9c-a2b46b93d967

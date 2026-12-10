@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_71.Thm_GlobalTheory_T_fibrewise_acyclicity_base_change
 -- name    : GlobalTheory.T.fibrewise_acyclicity_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:05:24.359855+00:00
 -- url     : https://prove2.me/theorems/44715ead-74f8-5af8-926c-157978406932

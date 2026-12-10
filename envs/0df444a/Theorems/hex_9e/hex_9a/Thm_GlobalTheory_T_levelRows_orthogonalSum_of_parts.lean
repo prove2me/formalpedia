@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9a.Thm_GlobalTheory_T_levelRows_orthogonalSum_of_parts
 -- name    : GlobalTheory.T.levelRows_orthogonalSum_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:08:58.974108+00:00
 -- url     : https://prove2.me/theorems/9e9ab7a9-02f1-5a35-ba26-4c235a1b5666

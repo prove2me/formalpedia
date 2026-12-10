@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_81.Thm_GlobalTheory_CompanionTheory_JtUnif_summable_ht
 -- name    : GlobalTheory.CompanionTheory.JtUnif.summable_ht
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:26:05.734743+00:00
 -- url     : https://prove2.me/theorems/6a813e6b-db57-5d52-9eb4-d135752baf48

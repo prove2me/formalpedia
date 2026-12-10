@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c7.Thm_GlobalTheory_WtMatchArithBar_exists_dom_exponents_bar
 -- name    : GlobalTheory.WtMatchArithBar.exists_dom_exponents_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:09:58.968603+00:00
 -- url     : https://prove2.me/theorems/41c7c5d2-13b3-5e09-86d4-72ebd4a32632

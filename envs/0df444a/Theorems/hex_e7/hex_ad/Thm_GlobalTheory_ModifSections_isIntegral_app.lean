@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ad.Thm_GlobalTheory_ModifSections_isIntegral_app
 -- name    : GlobalTheory.ModifSections.isIntegral_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:52:02.445945+00:00
 -- url     : https://prove2.me/theorems/e7ad5e13-8e00-5d33-aeb4-80981ce1be65

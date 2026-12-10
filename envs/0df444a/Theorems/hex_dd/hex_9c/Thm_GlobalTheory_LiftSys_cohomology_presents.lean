@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_9c.Thm_GlobalTheory_LiftSys_cohomology_presents
 -- name    : GlobalTheory.LiftSys.cohomology_presents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:47:06.308586+00:00
 -- url     : https://prove2.me/theorems/dd9c31cb-4eec-588b-952d-000653dcba5e

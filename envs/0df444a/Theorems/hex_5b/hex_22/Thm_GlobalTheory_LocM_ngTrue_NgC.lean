@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_22.Thm_GlobalTheory_LocM_ngTrue_NgC
 -- name    : GlobalTheory.LocM.ngTrue_NgC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:11:17.582196+00:00
 -- url     : https://prove2.me/theorems/5b22d69a-71a5-5dc4-8c68-ba46a16bae56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_eb.Thm_GlobalTheory_T_exists_thetaConstantsJets_localDomain
 -- name    : GlobalTheory.T.exists_thetaConstantsJets_localDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:20:52.494692+00:00
 -- url     : https://prove2.me/theorems/62ebc8fd-2bb0-5154-a033-f5cae874a8e2

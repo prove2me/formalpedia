@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c9.Thm_GlobalTheory_Pinch_exists_lb_of_matching_gens
 -- name    : GlobalTheory.Pinch.exists_lb_of_matching_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:06:42.685127+00:00
 -- url     : https://prove2.me/theorems/bfc9b3cf-3b6a-579a-9856-16ec570b466e

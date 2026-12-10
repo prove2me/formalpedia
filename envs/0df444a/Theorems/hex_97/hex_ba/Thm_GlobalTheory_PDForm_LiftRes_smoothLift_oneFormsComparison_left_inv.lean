@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ba.Thm_GlobalTheory_PDForm_LiftRes_smoothLift_oneFormsComparison_left_inv
 -- name    : GlobalTheory.PDForm.LiftRes.smoothLift_oneFormsComparison_left_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:53:37.156283+00:00
 -- url     : https://prove2.me/theorems/97ba51a5-fc9b-5265-9297-043c8a3dca61

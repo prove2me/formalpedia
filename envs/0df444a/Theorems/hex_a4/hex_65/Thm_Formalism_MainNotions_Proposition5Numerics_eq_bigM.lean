@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_65.Thm_Formalism_MainNotions_Proposition5Numerics_eq_bigM
 -- name    : Formalism.MainNotions.Proposition5Numerics.eq_bigM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:40:48.537736+00:00
 -- url     : https://prove2.me/theorems/a465e710-bb59-59d2-bcb7-3506b8181cf8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_75.Thm_GlobalTheory_PtExt_diagSum_pullTwo
 -- name    : GlobalTheory.PtExt.diagSum_pullTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:55:57.55097+00:00
 -- url     : https://prove2.me/theorems/ec756354-bea4-57bb-ba45-1c09156efe76

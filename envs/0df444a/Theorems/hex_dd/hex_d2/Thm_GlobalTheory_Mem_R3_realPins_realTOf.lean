@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_d2.Thm_GlobalTheory_Mem_R3_realPins_realTOf
 -- name    : GlobalTheory.Mem.R3.realPins_realTOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:39:43.888256+00:00
 -- url     : https://prove2.me/theorems/ddd28531-4c6d-5808-b20f-b22d957a7e94

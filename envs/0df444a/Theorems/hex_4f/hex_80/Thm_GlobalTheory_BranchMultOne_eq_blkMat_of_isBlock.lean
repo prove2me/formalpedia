@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_80.Thm_GlobalTheory_BranchMultOne_eq_blkMat_of_isBlock
 -- name    : GlobalTheory.BranchMultOne.eq_blkMat_of_isBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:42:07.358992+00:00
 -- url     : https://prove2.me/theorems/4f809b83-ca48-5973-8877-4ac3a14afdd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a4.Thm_GlobalTheory_CovTop_ofLocal_chi_pow
 -- name    : GlobalTheory.CovTop.ofLocal_chi_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:13:53.406251+00:00
 -- url     : https://prove2.me/theorems/b0a492f5-e33f-5e5a-84ee-7f801f9dc32b

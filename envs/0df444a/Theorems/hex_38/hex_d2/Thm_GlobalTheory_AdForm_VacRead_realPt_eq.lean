@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d2.Thm_GlobalTheory_AdForm_VacRead_realPt_eq
 -- name    : GlobalTheory.AdForm.VacRead.realPt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:14:12.545781+00:00
 -- url     : https://prove2.me/theorems/38d289c2-049d-5bb5-91a7-0fb5d8b29d9e

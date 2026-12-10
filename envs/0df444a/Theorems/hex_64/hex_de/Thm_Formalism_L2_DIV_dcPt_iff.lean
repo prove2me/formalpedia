@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_de.Thm_Formalism_L2_DIV_dcPt_iff
 -- name    : Formalism.L2.DIV.dcPt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:59:07.84185+00:00
 -- url     : https://prove2.me/theorems/64de844f-2c8b-5e45-9c68-ea9db758ecc3

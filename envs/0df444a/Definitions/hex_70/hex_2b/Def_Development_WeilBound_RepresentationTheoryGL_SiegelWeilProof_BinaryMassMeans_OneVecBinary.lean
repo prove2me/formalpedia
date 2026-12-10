@@ -1,0 +1,40 @@
+-- Prove2me | Definitions.hex_70.hex_2b.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_BinaryMassMeans_OneVecBinary
+-- name    : Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_BinaryMassMeans_OneVecBinary
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-10T13:59:57.571963+00:00
+-- url     : https://prove2.me/theorems/702b0313-d84a-5479-b82b-cdc1ad779e80
+-- title:
+--   One Vec Binary
+-- statement:
+--   Definitions and structural lemmas for One Vec Binary, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/SiegelWeilProof/BinaryMassMeans/OneVecBinary.lean
+
+import Definitions.hex_1a.hex_c3.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_BinaryMassMeans_MeanVal
+import Definitions.hex_06.hex_e8.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_LowRankSiegelDensities_SiegelDensitiesLowAOf
+import Definitions.hex_53.hex_9f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EquidistributionStatement
+import Definitions.hex_21.hex_13.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormThetaMulStatement
+import Definitions.hex_65.hex_a6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MeanValueFormulaStatement
+import Definitions.hex_47.hex_52.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CocompactnessStatement
+import Definitions.hex_77.hex_b9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalMassFormulaStatement
+import Definitions.hex_71.hex_ed.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_VectorLengthFormulaOfPartsStatement
+import Definitions.hex_ff.hex_1c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SimilitudeInvarianceStatement
+import Definitions.hex_cb.hex_20.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HassePrincipleStatement
+import Definitions.hex_85.hex_ab.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TestFunctionExistsStatement
+import Definitions.hex_bd.hex_c0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeftSideFormulaStatement
+import Definitions.hex_cc.hex_26.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_BinaryMassMeans_SingleRowSide_Srside
+import Definitions.hex_99.hex_4e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CountingFormulaStatement
+import Definitions.hex_f3.hex_cf.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OneVectorFormulaOfPartsStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace PositivityTheory.Rg.Mass
+end PositivityTheory.Rg.Mass
+
+

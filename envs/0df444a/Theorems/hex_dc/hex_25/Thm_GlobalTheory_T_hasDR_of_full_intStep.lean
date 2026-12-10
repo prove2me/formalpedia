@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_25.Thm_GlobalTheory_T_hasDR_of_full_intStep
 -- name    : GlobalTheory.T.hasDR_of_full_intStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:15:25.844485+00:00
 -- url     : https://prove2.me/theorems/dc254f48-7107-52f9-b088-e7ea47f3b1ca

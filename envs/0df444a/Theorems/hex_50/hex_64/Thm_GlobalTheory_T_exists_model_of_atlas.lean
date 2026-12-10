@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_64.Thm_GlobalTheory_T_exists_model_of_atlas
 -- name    : GlobalTheory.T.exists_model_of_atlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:37:00.665606+00:00
 -- url     : https://prove2.me/theorems/5064b452-4443-57c7-b166-dbbe92f374ee

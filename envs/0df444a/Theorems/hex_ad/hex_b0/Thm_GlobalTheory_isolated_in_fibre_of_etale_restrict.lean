@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b0.Thm_GlobalTheory_isolated_in_fibre_of_etale_restrict
 -- name    : GlobalTheory.isolated_in_fibre_of_etale_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:06:30.131415+00:00
 -- url     : https://prove2.me/theorems/adb057ef-3e50-584e-9b4e-d8ab9d5cd69d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_89.Thm_GlobalTheory_UkPart_hA_fe
 -- name    : GlobalTheory.UkPart.hA_fe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:04:36.99666+00:00
 -- url     : https://prove2.me/theorems/b9892970-6231-5253-a271-333b844e6526

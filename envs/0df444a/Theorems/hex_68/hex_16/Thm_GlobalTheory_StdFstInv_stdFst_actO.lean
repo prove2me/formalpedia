@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_16.Thm_GlobalTheory_StdFstInv_stdFst_actO
 -- name    : GlobalTheory.StdFstInv.stdFst_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:37:22.78393+00:00
 -- url     : https://prove2.me/theorems/6816a2e7-8f35-5733-8eca-e70e20330921

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_dc.Thm_GlobalTheory_CuspEmb_pbA_comp
 -- name    : GlobalTheory.CuspEmb.pbA_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:20:11.071262+00:00
 -- url     : https://prove2.me/theorems/49dc117d-d34f-50ef-940f-511541206700

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_91.Thm_GlobalTheory_CompanionTheory_StalkIdeal_exists_stalk_ideal
 -- name    : GlobalTheory.CompanionTheory.StalkIdeal.exists_stalk_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:26:09.550038+00:00
 -- url     : https://prove2.me/theorems/9591f5d4-746e-5aac-a5c5-1e58bfb869c7

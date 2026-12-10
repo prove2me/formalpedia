@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_55.Thm_GlobalTheory_FlatLine_exists_eq_smul_idem_of_bdd
 -- name    : GlobalTheory.FlatLine.exists_eq_smul_idem_of_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:45:55.265211+00:00
 -- url     : https://prove2.me/theorems/be55d614-c48b-5799-9d7b-0ccb608a8cdb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_41.Thm_GlobalTheory_T_span_periodLattice_complexSemiAbelian_eq_top
 -- name    : GlobalTheory.T.span_periodLattice_complexSemiAbelian_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:46:01.55195+00:00
 -- url     : https://prove2.me/theorems/6c4184c0-411a-5152-8175-7a09363b53c6

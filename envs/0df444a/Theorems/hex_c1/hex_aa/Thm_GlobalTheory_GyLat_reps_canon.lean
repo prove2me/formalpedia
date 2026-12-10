@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_aa.Thm_GlobalTheory_GyLat_reps_canon
 -- name    : GlobalTheory.GyLat.reps_canon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:33:32.06682+00:00
 -- url     : https://prove2.me/theorems/c1aaa031-adca-5be5-9605-5f3555062e22

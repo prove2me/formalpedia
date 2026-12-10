@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_39.Thm_GlobalTheory_HighWtEmb_redT_tprod_prod_blockRed
 -- name    : GlobalTheory.HighWtEmb.redT_tprod_prod_blockRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:34:15.018549+00:00
 -- url     : https://prove2.me/theorems/a53977e4-7988-5ad9-8cb3-7c42ec5f223f

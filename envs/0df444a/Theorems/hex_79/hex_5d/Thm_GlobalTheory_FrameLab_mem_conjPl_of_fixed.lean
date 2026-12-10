@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5d.Thm_GlobalTheory_FrameLab_mem_conjPl_of_fixed
 -- name    : GlobalTheory.FrameLab.mem_conjPl_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:22:17.557056+00:00
 -- url     : https://prove2.me/theorems/795d4d3c-889c-5971-8b9e-40fa18b67086

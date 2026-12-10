@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_81.Thm_Formalism_MainNotions_Proposition5Numerics_dg_mem_LL
 -- name    : Formalism.MainNotions.Proposition5Numerics.dg_mem_LL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:43:21.627078+00:00
 -- url     : https://prove2.me/theorems/f9814b0b-03de-58bc-90e2-4242c42f234b

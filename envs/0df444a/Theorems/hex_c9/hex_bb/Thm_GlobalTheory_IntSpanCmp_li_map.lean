@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_bb.Thm_GlobalTheory_IntSpanCmp_li_map
 -- name    : GlobalTheory.IntSpanCmp.li_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:50:40.685002+00:00
 -- url     : https://prove2.me/theorems/c9bb3567-2aa6-579c-b216-2845ec8bd7e5

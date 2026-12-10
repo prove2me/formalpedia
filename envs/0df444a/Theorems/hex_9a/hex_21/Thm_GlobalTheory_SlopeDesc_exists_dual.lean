@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_21.Thm_GlobalTheory_SlopeDesc_exists_dual
 -- name    : GlobalTheory.SlopeDesc.exists_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:07:11.052606+00:00
 -- url     : https://prove2.me/theorems/9a214ba6-ba69-5a39-940f-05c1b15505a9

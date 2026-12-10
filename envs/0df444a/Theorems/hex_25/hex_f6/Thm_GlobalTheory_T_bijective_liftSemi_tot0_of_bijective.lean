@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f6.Thm_GlobalTheory_T_bijective_liftSemi_tot0_of_bijective
 -- name    : GlobalTheory.T.bijective_liftSemi_tot0_of_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:22:42.219314+00:00
 -- url     : https://prove2.me/theorems/25f6af9d-ccc3-518c-a216-8b8a4b43289f

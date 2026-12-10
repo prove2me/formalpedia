@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_19.Thm_GlobalTheory_CompanionTheory_WeilTheta_weilThetaConvergence_of_siegelSet
 -- name    : GlobalTheory.CompanionTheory.WeilTheta.weilThetaConvergence_of_siegelSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:06:36.511429+00:00
 -- url     : https://prove2.me/theorems/4419d181-e1a6-5789-a162-be1961a6392e

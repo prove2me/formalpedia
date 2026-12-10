@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_aa.Thm_GlobalTheory_CompanionTheory_HermSc_char_herm
 -- name    : GlobalTheory.CompanionTheory.HermSc.char_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:15:31.43321+00:00
 -- url     : https://prove2.me/theorems/6eaa3937-6af2-5e38-90c8-96839d2559bc

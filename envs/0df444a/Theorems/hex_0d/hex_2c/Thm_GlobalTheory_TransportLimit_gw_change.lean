@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_2c.Thm_GlobalTheory_TransportLimit_gw_change
 -- name    : GlobalTheory.TransportLimit.gw_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:01:07.283182+00:00
 -- url     : https://prove2.me/theorems/0d2c070a-b059-514e-af09-66c7077fe737

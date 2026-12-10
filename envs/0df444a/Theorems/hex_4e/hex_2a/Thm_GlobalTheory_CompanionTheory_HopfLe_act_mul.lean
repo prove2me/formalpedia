@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_2a.Thm_GlobalTheory_CompanionTheory_HopfLe_act_mul
 -- name    : GlobalTheory.CompanionTheory.HopfLe.act_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:34:04.919618+00:00
 -- url     : https://prove2.me/theorems/4e2a2bf5-9ce5-5e49-b032-83f770f3a014

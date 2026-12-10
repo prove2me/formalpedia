@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_30.Thm_GlobalTheory_TwU_AdTie_isChainTop
 -- name    : GlobalTheory.TwU.AdTie.isChainTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:26:26.45297+00:00
 -- url     : https://prove2.me/theorems/c230fbe9-7c9a-5457-ac90-0dcf2cb46d4f

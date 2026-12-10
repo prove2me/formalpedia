@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7c.Thm_GlobalTheory_BaseRestrict_ioExt_base
 -- name    : GlobalTheory.BaseRestrict.ioExt_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:10:21.658464+00:00
 -- url     : https://prove2.me/theorems/dc7cf77e-40fb-50e3-b125-c1c181e40e08

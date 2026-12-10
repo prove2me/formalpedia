@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_75.Thm_GlobalTheory_KJRealOnb_comp_eq_mul_inB
 -- name    : GlobalTheory.KJRealOnb.comp_eq_mul_inB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:09:40.621365+00:00
 -- url     : https://prove2.me/theorems/5b75c11f-e03f-595b-811e-13ff9432354d

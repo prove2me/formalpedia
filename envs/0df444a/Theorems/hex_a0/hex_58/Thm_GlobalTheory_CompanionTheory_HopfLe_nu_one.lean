@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_58.Thm_GlobalTheory_CompanionTheory_HopfLe_nu_one
 -- name    : GlobalTheory.CompanionTheory.HopfLe.nu_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:26:08.610355+00:00
 -- url     : https://prove2.me/theorems/a058e4b7-60d2-5f85-867d-c2d2d3fc9529

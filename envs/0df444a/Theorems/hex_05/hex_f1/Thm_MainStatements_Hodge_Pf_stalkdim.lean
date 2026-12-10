@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f1.Thm_MainStatements_Hodge_Pf_stalkdim
 -- name    : MainStatements.Hodge.Pf.stalkdim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:11:31.787836+00:00
 -- url     : https://prove2.me/theorems/05f1a8b3-d769-584c-b5b3-8a50a730beb8

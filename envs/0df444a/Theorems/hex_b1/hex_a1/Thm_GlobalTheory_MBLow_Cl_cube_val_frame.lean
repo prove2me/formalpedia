@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a1.Thm_GlobalTheory_MBLow_Cl_cube_val_frame
 -- name    : GlobalTheory.MBLow.Cl.cube_val_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:06:14.308846+00:00
 -- url     : https://prove2.me/theorems/b1a192b8-1ffb-557a-9dc3-0137fea40002

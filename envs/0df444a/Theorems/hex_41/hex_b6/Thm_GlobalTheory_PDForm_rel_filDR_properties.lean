@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b6.Thm_GlobalTheory_PDForm_rel_filDR_properties
 -- name    : GlobalTheory.PDForm.rel_filDR_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:07:19.199266+00:00
 -- url     : https://prove2.me/theorems/41b6c853-5507-5989-ab5a-1978d37b08c2

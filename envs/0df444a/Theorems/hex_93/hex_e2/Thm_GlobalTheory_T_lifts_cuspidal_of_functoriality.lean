@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e2.Thm_GlobalTheory_T_lifts_cuspidal_of_functoriality
 -- name    : GlobalTheory.T.lifts_cuspidal_of_functoriality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:06:45.734832+00:00
 -- url     : https://prove2.me/theorems/93e234a3-fcb9-51fe-8a28-69b417f059e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_91.Thm_GlobalTheory_FischerInvariance_pair_conj_self_ne_zero
 -- name    : GlobalTheory.FischerInvariance.pair_conj_self_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:30:24.041618+00:00
 -- url     : https://prove2.me/theorems/7a91d7c9-d930-51a2-8043-bb247feb6f61

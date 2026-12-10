@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c0.Thm_GlobalTheory_T_baseLevelW_forms_eq_principalForms
 -- name    : GlobalTheory.T.baseLevelW_forms_eq_principalForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:57:07.417827+00:00
 -- url     : https://prove2.me/theorems/d4c02ff0-ea6d-53ec-a38d-6c17945f5955

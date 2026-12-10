@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_24.Thm_GlobalTheory_AdForm_StdSteps_N_lt_succ
 -- name    : GlobalTheory.AdForm.StdSteps.N_lt_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:30:19.302396+00:00
 -- url     : https://prove2.me/theorems/3724ac6c-33e7-57d2-b32d-443c3f939df9

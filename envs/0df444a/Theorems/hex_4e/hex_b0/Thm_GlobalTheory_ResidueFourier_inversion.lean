@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b0.Thm_GlobalTheory_ResidueFourier_inversion
 -- name    : GlobalTheory.ResidueFourier.inversion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:19:41.415632+00:00
 -- url     : https://prove2.me/theorems/4eb052c0-e1c0-5d5d-a4f1-2aa2421d714c

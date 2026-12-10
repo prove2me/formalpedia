@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_01.Thm_GlobalTheory_TraceRatPf_adForm_sum
 -- name    : GlobalTheory.TraceRatPf.adForm_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:08:23.095242+00:00
 -- url     : https://prove2.me/theorems/4b017216-64a7-5cc3-a9ab-725a7e72eb47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_15.Thm_GlobalTheory_BigOn_Exp_TupLe_exists_rep
 -- name    : GlobalTheory.BigOn.Exp.TupLe.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:20:07.817491+00:00
 -- url     : https://prove2.me/theorems/4d15c4fa-8a72-57d9-a1ed-0f9be972fba2

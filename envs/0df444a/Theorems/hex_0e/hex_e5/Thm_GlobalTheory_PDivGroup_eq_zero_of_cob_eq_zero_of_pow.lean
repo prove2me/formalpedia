@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e5.Thm_GlobalTheory_PDivGroup_eq_zero_of_cob_eq_zero_of_pow
 -- name    : GlobalTheory.PDivGroup.eq_zero_of_cob_eq_zero_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:00:11.68852+00:00
 -- url     : https://prove2.me/theorems/0ee50f6a-f168-5487-a23f-a9221fa60cbf

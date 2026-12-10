@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_fd.Thm_GlobalTheory_CompanionTheory_FlatHilbert90_lift_congr
 -- name    : GlobalTheory.CompanionTheory.FlatHilbert90.lift_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:25:16.740534+00:00
 -- url     : https://prove2.me/theorems/49fdcea7-00e5-5517-b116-543a92f2cc82

@@ -5711,21 +5711,21 @@
 {"parent": "GlobalTheory.LocSW.isLagr_colY_blk", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecMapApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocSW.isLagr_colY_blk", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_MemKFinOfIsLocallyConstant", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocSW.isLagr_colY_blk", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GlobalUnitScalingHaarProductFormula", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_PublishedTheorems_BesselIntegrals_BesselXiIntegrable", "via": ["statement"]}
-{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_MarginArithClosing", "via": ["statement"]}
-{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CapelliParamMemIntAddHalf", "via": ["statement"]}
-{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_PointwiseBoundCapelliEigenfunctionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Statements_DiscreteSeriesShifts_ThmBpDS", "via": ["statement"]}
-{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_NumericalFamilyShapeGaps", "via": ["statement"]}
-{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DiscreteSeriesKFiniteCoeffCapelliEigenDecayStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Formalism_HermitianCurvature_HerGenC", "via": ["statement"]}
-{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SupWOfSup", "via": ["statement"]}
-{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DiscreteSeriesCoefficientExpansionBoundBallStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_NumOfStdHyp", "via": ["statement"]}
-{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_PointwiseBoundDiscreteSeriesCoefficients", "via": ["statement"]}
-{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_InterlaceHalf", "via": ["statement"]}
-{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_RegularityAtPlaceOfSubadditive", "via": ["statement"]}
-{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_HcParamSubIntegral", "via": ["statement"]}
+{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_PublishedTheorems_BesselIntegrals_BesselXiIntegrable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_MarginArithClosing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CapelliParamMemIntAddHalf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_PointwiseBoundCapelliEigenfunctionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Statements_DiscreteSeriesShifts_ThmBpDS", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_NumericalFamilyShapeGaps", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DiscreteSeriesKFiniteCoeffCapelliEigenDecayStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Formalism_HermitianCurvature_HerGenC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SupWOfSup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DiscreteSeriesCoefficientExpansionBoundBallStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_NumOfStdHyp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_PointwiseBoundDiscreteSeriesCoefficients", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_InterlaceHalf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_RegularityAtPlaceOfSubadditive", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_HcParamSubIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThLaws.tvN_apply", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThLaws.tvN_apply", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FourierBesselThetaIntegrandIsUnfoldingTheta", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThLaws.tvN_apply", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WittExtensionHomMulEmbeddedAnisotropic", "via": ["solution", "statement"]}

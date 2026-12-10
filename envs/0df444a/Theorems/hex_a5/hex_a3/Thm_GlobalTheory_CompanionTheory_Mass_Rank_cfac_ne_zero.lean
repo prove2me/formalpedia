@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a3.Thm_GlobalTheory_CompanionTheory_Mass_Rank_cfac_ne_zero
 -- name    : GlobalTheory.CompanionTheory.Mass.Rank.cfac_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:37:12.22924+00:00
 -- url     : https://prove2.me/theorems/a5a3ad7d-333d-5197-b059-5706c487bfcf

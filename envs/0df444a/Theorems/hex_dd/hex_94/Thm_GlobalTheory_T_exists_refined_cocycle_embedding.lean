@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_94.Thm_GlobalTheory_T_exists_refined_cocycle_embedding
 -- name    : GlobalTheory.T.exists_refined_cocycle_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:29:16.373346+00:00
 -- url     : https://prove2.me/theorems/dd94a87a-26ea-5690-a04e-df6c81ac06ac

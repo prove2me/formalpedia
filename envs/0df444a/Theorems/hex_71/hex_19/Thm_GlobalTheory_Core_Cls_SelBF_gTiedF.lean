@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_19.Thm_GlobalTheory_Core_Cls_SelBF_gTiedF
 -- name    : GlobalTheory.Core.Cls.SelBF.gTiedF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:53:41.548294+00:00
 -- url     : https://prove2.me/theorems/711949fd-f38b-5023-b32c-22ff97a04168

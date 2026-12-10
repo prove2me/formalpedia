@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_06.Thm_GlobalTheory_SlopeRec_exists_isDeep_of_field
 -- name    : GlobalTheory.SlopeRec.exists_isDeep_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:00:35.166392+00:00
 -- url     : https://prove2.me/theorems/0506cecf-f7df-53b4-8cde-b12d7231c733

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e9.Thm_GlobalTheory_HighWt_weight_rowW_eq_rowDeg
 -- name    : GlobalTheory.HighWt.weight_rowW_eq_rowDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:47:17.300757+00:00
 -- url     : https://prove2.me/theorems/d0e9697b-fa20-5f68-9240-afa55ed961a2

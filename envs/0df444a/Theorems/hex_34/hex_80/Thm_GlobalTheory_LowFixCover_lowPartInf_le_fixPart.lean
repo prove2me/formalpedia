@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_80.Thm_GlobalTheory_LowFixCover_lowPartInf_le_fixPart
 -- name    : GlobalTheory.LowFixCover.lowPartInf_le_fixPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:45:44.617241+00:00
 -- url     : https://prove2.me/theorems/348034cb-6141-592b-887a-849b53f5f4f7

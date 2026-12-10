@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_40.Thm_GlobalTheory_TwU_mem_ssRec
 -- name    : GlobalTheory.TwU.mem_ssRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:27:36.741591+00:00
 -- url     : https://prove2.me/theorems/8d409769-b07f-5183-b880-dd34aca900d7

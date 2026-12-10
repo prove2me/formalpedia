@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_10.Thm_GlobalTheory_T_torusExtensionTangent_characterValues_additive
 -- name    : GlobalTheory.T.torusExtensionTangent_characterValues_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:16:24.032572+00:00
 -- url     : https://prove2.me/theorems/811090f5-4672-598b-b83b-b942d49fd930

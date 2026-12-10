@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9e.Thm_GlobalTheory_FinPl_HandInvPf_star_psi_neg
 -- name    : GlobalTheory.FinPl.HandInvPf.star_psi_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:47:24.097017+00:00
 -- url     : https://prove2.me/theorems/519e1048-8b91-5e9b-a011-c49ffcb776fd

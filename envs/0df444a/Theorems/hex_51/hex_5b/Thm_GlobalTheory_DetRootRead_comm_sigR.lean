@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_5b.Thm_GlobalTheory_DetRootRead_comm_sigR
 -- name    : GlobalTheory.DetRootRead.comm_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:45:43.657312+00:00
 -- url     : https://prove2.me/theorems/515b079a-9658-5c52-8665-526d67b1c510

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_da.Thm_GlobalTheory_CoreLat_quad_smul_mat
 -- name    : GlobalTheory.CoreLat.quad_smul_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:17:14.275362+00:00
 -- url     : https://prove2.me/theorems/dddae8c1-d375-53e0-a348-755e9d2acef1

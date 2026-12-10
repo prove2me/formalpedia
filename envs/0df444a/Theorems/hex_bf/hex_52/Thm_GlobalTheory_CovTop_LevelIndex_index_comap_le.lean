@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_52.Thm_GlobalTheory_CovTop_LevelIndex_index_comap_le
 -- name    : GlobalTheory.CovTop.LevelIndex.index_comap_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:25:52.118166+00:00
 -- url     : https://prove2.me/theorems/bf52cd08-0102-583f-9609-60b51014ee04

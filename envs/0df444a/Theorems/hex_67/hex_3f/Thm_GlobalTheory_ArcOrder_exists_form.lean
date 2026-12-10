@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_3f.Thm_GlobalTheory_ArcOrder_exists_form
 -- name    : GlobalTheory.ArcOrder.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:40:35.268513+00:00
 -- url     : https://prove2.me/theorems/673f37c8-6dd7-5f51-8e08-8cfcdba4e567

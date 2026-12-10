@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_3a.Thm_GlobalTheory_SlopeRec_facOf_q_ne_zero_iff
 -- name    : GlobalTheory.SlopeRec.facOf_q_ne_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:01:00.575402+00:00
 -- url     : https://prove2.me/theorems/913a52e1-2359-519f-91be-d8055e93254c

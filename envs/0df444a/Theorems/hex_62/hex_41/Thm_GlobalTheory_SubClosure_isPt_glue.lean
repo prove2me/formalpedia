@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_41.Thm_GlobalTheory_SubClosure_isPt_glue
 -- name    : GlobalTheory.SubClosure.isPt_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:22:03.680013+00:00
 -- url     : https://prove2.me/theorems/6241da07-eeb4-5d81-9dec-089c4f8cda69

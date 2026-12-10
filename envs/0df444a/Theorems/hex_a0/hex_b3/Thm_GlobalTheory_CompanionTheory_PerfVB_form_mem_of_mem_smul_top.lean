@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b3.Thm_GlobalTheory_CompanionTheory_PerfVB_form_mem_of_mem_smul_top
 -- name    : GlobalTheory.CompanionTheory.PerfVB.form_mem_of_mem_smul_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:34:32.692207+00:00
 -- url     : https://prove2.me/theorems/a0b3a418-c302-5056-b271-c020bbe653a3

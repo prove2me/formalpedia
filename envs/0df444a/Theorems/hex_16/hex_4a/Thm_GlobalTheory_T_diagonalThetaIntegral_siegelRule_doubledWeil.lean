@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_4a.Thm_GlobalTheory_T_diagonalThetaIntegral_siegelRule_doubledWeil
 -- name    : GlobalTheory.T.diagonalThetaIntegral_siegelRule_doubledWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:26:38.964083+00:00
 -- url     : https://prove2.me/theorems/164a39a4-78ef-589d-935b-cdda401f28f4

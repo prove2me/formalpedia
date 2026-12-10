@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_fa.Thm_GlobalTheory_Unf_evalAt_xZero_yZero_levi
 -- name    : GlobalTheory.Unf.evalAt_xZero_yZero_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:35:03.234267+00:00
 -- url     : https://prove2.me/theorems/80fa092e-446c-58f5-bb9e-de808ec7cf26

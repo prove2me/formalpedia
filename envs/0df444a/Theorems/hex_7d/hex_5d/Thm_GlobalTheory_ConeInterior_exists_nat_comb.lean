@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5d.Thm_GlobalTheory_ConeInterior_exists_nat_comb
 -- name    : GlobalTheory.ConeInterior.exists_nat_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:06:05.42893+00:00
 -- url     : https://prove2.me/theorems/7d5d35cf-9cf7-5e52-aec0-c07109ffff23

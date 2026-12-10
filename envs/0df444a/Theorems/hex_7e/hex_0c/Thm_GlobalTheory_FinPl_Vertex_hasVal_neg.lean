@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_0c.Thm_GlobalTheory_FinPl_Vertex_hasVal_neg
 -- name    : GlobalTheory.FinPl.Vertex.hasVal_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:20:08.373168+00:00
 -- url     : https://prove2.me/theorems/7e0c02a5-1300-5778-b1b1-7c43765be045

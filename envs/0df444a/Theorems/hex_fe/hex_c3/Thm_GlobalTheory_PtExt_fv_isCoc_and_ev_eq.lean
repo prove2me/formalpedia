@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c3.Thm_GlobalTheory_PtExt_fv_isCoc_and_ev_eq
 -- name    : GlobalTheory.PtExt.fv_isCoc_and_ev_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:44:57.475385+00:00
 -- url     : https://prove2.me/theorems/fec3499e-6989-5f52-82e2-870fe902c060

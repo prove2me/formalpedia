@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_6f.Thm_UpperTheory_exists_injective_semilinear_nablaT_wtOp_equivariant
 -- name    : UpperTheory.exists_injective_semilinear_nablaT_wtOp_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:19:57.531026+00:00
 -- url     : https://prove2.me/theorems/5d6f1672-ec8e-502b-bbeb-160e3daab12d

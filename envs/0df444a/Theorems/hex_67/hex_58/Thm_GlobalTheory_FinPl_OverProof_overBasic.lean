@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_58.Thm_GlobalTheory_FinPl_OverProof_overBasic
 -- name    : GlobalTheory.FinPl.OverProof.overBasic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:12:51.869525+00:00
 -- url     : https://prove2.me/theorems/675897c0-c195-5e22-a729-f4f85147c5e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e0.Thm_GlobalTheory_T_moderate_growth_convolution_integral
 -- name    : GlobalTheory.T.moderate_growth_convolution_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:14:53.341468+00:00
 -- url     : https://prove2.me/theorems/14e02c6e-3cab-5b91-acb1-b20c1cf9dc00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_50.Thm_GlobalTheory_ArcExt_exists_ext_levelReps
 -- name    : GlobalTheory.ArcExt.exists_ext_levelReps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:46:11.559295+00:00
 -- url     : https://prove2.me/theorems/3d503515-e7d4-59e4-a5d5-ed7fbcd98f1f

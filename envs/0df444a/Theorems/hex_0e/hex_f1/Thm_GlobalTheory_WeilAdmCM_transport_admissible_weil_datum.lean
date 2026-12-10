@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f1.Thm_GlobalTheory_WeilAdmCM_transport_admissible_weil_datum
 -- name    : GlobalTheory.WeilAdmCM.transport_admissible_weil_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:43:33.764929+00:00
 -- url     : https://prove2.me/theorems/0ef19ae0-9d0c-50d3-b2a9-506febe8ee13

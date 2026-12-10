@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_2a.Thm_GlobalTheory_HeckeSup_hkSupAt_of_clauses
 -- name    : GlobalTheory.HeckeSup.hkSupAt_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:09:05.351709+00:00
 -- url     : https://prove2.me/theorems/fb2a9e5b-b5fe-5533-8506-0ba5239196ba

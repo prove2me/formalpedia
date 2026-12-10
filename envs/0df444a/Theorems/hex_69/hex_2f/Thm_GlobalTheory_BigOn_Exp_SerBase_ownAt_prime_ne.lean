@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_2f.Thm_GlobalTheory_BigOn_Exp_SerBase_ownAt_prime_ne
 -- name    : GlobalTheory.BigOn.Exp.SerBase.ownAt_prime_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:29:01.015653+00:00
 -- url     : https://prove2.me/theorems/692f34ba-7e89-5e5d-b195-386b99900426

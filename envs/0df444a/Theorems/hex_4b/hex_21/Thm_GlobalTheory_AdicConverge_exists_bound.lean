@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_21.Thm_GlobalTheory_AdicConverge_exists_bound
 -- name    : GlobalTheory.AdicConverge.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:34:21.409578+00:00
 -- url     : https://prove2.me/theorems/4b210446-34c2-59a3-8206-eac817af511a

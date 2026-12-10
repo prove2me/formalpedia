@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_67.Thm_GlobalTheory_NefFieldExt_isNef_baseChange
 -- name    : GlobalTheory.NefFieldExt.isNef_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:44:25.806796+00:00
 -- url     : https://prove2.me/theorems/ff67a036-a083-5980-beaa-30d79ccb48da

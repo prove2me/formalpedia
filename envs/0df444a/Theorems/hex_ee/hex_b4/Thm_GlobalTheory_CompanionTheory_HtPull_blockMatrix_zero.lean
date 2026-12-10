@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b4.Thm_GlobalTheory_CompanionTheory_HtPull_blockMatrix_zero
 -- name    : GlobalTheory.CompanionTheory.HtPull.blockMatrix_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:40:56.327595+00:00
 -- url     : https://prove2.me/theorems/eeb4195d-b3e9-556e-9f9a-8d7329475d76

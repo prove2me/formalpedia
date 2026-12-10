@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_85.Thm_GlobalTheory_LastRed_ker_inv
 -- name    : GlobalTheory.LastRed.ker_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:31:20.447522+00:00
 -- url     : https://prove2.me/theorems/65850700-a7ea-5caa-89d8-a1e7d72482cf

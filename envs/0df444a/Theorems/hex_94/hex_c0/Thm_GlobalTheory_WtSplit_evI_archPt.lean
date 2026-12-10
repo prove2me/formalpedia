@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c0.Thm_GlobalTheory_WtSplit_evI_archPt
 -- name    : GlobalTheory.WtSplit.evI_archPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:00:44.309648+00:00
 -- url     : https://prove2.me/theorems/94c01594-c58d-5829-8f40-96714a159784

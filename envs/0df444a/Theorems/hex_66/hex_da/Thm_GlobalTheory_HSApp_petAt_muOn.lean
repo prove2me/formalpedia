@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_da.Thm_GlobalTheory_HSApp_petAt_muOn
 -- name    : GlobalTheory.HSApp.petAt_muOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:41:54.166795+00:00
 -- url     : https://prove2.me/theorems/66da4245-f48d-52ed-ac53-7421a56aa63a

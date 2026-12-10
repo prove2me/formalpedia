@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_57.Thm_PositivityTheory_Rg_Rs_PrAut_isAutForm_act
 -- name    : PositivityTheory.Rg.Rs.PrAut.isAutForm_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:47:18.556075+00:00
 -- url     : https://prove2.me/theorems/18570e55-96a0-56d2-8a3d-d8ac4899c7bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_66.Thm_GlobalTheory_SlopeDesc_eq_zero_of_algClosed
 -- name    : GlobalTheory.SlopeDesc.eq_zero_of_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:06:11.298941+00:00
 -- url     : https://prove2.me/theorems/d7666305-020e-57b0-abc0-01ffc5d7b5d1

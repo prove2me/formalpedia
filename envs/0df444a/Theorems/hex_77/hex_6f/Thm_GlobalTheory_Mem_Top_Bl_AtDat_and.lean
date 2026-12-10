@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_6f.Thm_GlobalTheory_Mem_Top_Bl_AtDat_and
 -- name    : GlobalTheory.Mem.Top.Bl.AtDat.and
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:26:59.91491+00:00
 -- url     : https://prove2.me/theorems/776fe509-edc7-596e-9314-85e574ecf046

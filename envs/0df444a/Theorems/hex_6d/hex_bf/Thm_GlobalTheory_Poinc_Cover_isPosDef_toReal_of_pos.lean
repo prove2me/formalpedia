@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_bf.Thm_GlobalTheory_Poinc_Cover_isPosDef_toReal_of_pos
 -- name    : GlobalTheory.Poinc.Cover.isPosDef_toReal_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:04:10.395981+00:00
 -- url     : https://prove2.me/theorems/6dbf9b02-e76f-5745-ab52-4d5a9c37a6c2

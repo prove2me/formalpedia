@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_63.Thm_GlobalTheory_Mem_Col2_TC_unfIsAll_of_same
 -- name    : GlobalTheory.Mem.Col2.TC.unfIsAll_of_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:52:48.773209+00:00
 -- url     : https://prove2.me/theorems/d0634d49-4444-54b2-a8f0-050a98298584

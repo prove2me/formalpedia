@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_42.Thm_GlobalTheory_T_exists_normalised_multiplicationPullback_function
 -- name    : GlobalTheory.T.exists_normalised_multiplicationPullback_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:28:27.870462+00:00
 -- url     : https://prove2.me/theorems/ef4285d5-f07b-57cc-9654-6fe5f098ff6a

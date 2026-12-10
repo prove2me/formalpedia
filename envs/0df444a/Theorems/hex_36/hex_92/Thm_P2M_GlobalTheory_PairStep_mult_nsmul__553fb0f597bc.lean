@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_92.Thm_P2M_GlobalTheory_PairStep_mult_nsmul__553fb0f597bc
 -- name    : P2M_GlobalTheory_PairStep_mult_nsmul__553fb0f597bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:59:17.584773+00:00
 -- url     : https://prove2.me/theorems/3692b767-7796-5e77-8977-c4ec9978a949

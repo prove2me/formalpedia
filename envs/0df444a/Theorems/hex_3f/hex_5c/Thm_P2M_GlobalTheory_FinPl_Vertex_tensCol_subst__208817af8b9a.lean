@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_5c.Thm_P2M_GlobalTheory_FinPl_Vertex_tensCol_subst__208817af8b9a
 -- name    : P2M_GlobalTheory_FinPl_Vertex_tensCol_subst__208817af8b9a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:19:40.839558+00:00
 -- url     : https://prove2.me/theorems/3f5cb20c-88cc-5740-9015-0cd17f7fcaf4

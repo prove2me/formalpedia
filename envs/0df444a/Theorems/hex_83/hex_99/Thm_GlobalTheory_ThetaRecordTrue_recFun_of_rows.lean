@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_99.Thm_GlobalTheory_ThetaRecordTrue_recFun_of_rows
 -- name    : GlobalTheory.ThetaRecordTrue.recFun_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:37:33.452359+00:00
 -- url     : https://prove2.me/theorems/8399e2f3-a7ab-5b9a-9483-f33851c83198

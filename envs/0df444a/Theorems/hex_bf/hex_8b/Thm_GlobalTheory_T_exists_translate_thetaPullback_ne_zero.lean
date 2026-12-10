@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_8b.Thm_GlobalTheory_T_exists_translate_thetaPullback_ne_zero
 -- name    : GlobalTheory.T.exists_translate_thetaPullback_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:27:08.236318+00:00
 -- url     : https://prove2.me/theorems/bf8b27c8-5420-5ad8-8698-d8a1ae5e57ee

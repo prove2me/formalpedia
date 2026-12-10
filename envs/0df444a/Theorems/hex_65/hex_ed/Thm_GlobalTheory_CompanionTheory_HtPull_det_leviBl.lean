@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ed.Thm_GlobalTheory_CompanionTheory_HtPull_det_leviBl
 -- name    : GlobalTheory.CompanionTheory.HtPull.det_leviBl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:57:31.835404+00:00
 -- url     : https://prove2.me/theorems/65ed0924-15ac-5a42-bd39-01ced658bcad

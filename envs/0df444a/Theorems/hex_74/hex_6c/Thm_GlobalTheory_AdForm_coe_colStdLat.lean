@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6c.Thm_GlobalTheory_AdForm_coe_colStdLat
 -- name    : GlobalTheory.AdForm.coe_colStdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:34:10.827813+00:00
 -- url     : https://prove2.me/theorems/746c9c9b-f4a5-5c8e-be44-84d95822c362

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c1.Thm_GlobalTheory_BesselCoords_coordSum_one
 -- name    : GlobalTheory.BesselCoords.coordSum_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:22:31.346038+00:00
 -- url     : https://prove2.me/theorems/95c1d8ba-3b7d-5a50-b860-fba263535f16

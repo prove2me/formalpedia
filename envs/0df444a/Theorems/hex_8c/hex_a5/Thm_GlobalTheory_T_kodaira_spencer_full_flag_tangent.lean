@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a5.Thm_GlobalTheory_T_kodaira_spencer_full_flag_tangent
 -- name    : GlobalTheory.T.kodaira_spencer_full_flag_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:23:21.218919+00:00
 -- url     : https://prove2.me/theorems/8ca55f41-9472-59a5-bebb-ece0df42d881

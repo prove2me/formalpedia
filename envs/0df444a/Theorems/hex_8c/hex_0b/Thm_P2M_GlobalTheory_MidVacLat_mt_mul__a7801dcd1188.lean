@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_0b.Thm_P2M_GlobalTheory_MidVacLat_mt_mul__a7801dcd1188
 -- name    : P2M_GlobalTheory_MidVacLat_mt_mul__a7801dcd1188
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:25:58.442725+00:00
 -- url     : https://prove2.me/theorems/8c0b04e0-e7a3-5920-b610-4e9e7a2af9f5

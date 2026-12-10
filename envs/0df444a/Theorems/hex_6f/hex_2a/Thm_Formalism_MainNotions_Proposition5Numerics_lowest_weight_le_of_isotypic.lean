@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_2a.Thm_Formalism_MainNotions_Proposition5Numerics_lowest_weight_le_of_isotypic
 -- name    : Formalism.MainNotions.Proposition5Numerics.lowest_weight_le_of_isotypic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:38:52.578837+00:00
 -- url     : https://prove2.me/theorems/6f2ad3d6-34ea-5d0f-9521-83698b2d61f5

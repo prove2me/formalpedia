@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_76.Thm_Formalism_MainNotions_Proposition5Numerics_geQ_binomCombF
 -- name    : Formalism.MainNotions.Proposition5Numerics.geQ_binomCombF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:37:45.531234+00:00
 -- url     : https://prove2.me/theorems/1c76575d-f654-556a-b4da-8b1cacd40b65

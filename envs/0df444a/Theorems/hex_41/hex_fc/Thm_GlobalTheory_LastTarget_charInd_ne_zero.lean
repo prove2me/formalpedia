@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fc.Thm_GlobalTheory_LastTarget_charInd_ne_zero
 -- name    : GlobalTheory.LastTarget.charInd_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:52:36.458701+00:00
 -- url     : https://prove2.me/theorems/41fc7821-0c9d-5267-b3bc-8cadc1ab1804

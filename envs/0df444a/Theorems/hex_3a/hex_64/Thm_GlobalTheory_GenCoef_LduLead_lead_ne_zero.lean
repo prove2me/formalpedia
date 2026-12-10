@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_64.Thm_GlobalTheory_GenCoef_LduLead_lead_ne_zero
 -- name    : GlobalTheory.GenCoef.LduLead.lead_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:55:44.306335+00:00
 -- url     : https://prove2.me/theorems/3a643ff9-713d-55d0-9593-5c16a33aa63e

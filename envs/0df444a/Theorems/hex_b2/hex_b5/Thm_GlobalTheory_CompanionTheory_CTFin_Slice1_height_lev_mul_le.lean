@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b5.Thm_GlobalTheory_CompanionTheory_CTFin_Slice1_height_lev_mul_le
 -- name    : GlobalTheory.CompanionTheory.CTFin.Slice1.height_lev_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:38:49.454916+00:00
 -- url     : https://prove2.me/theorems/b2b54e76-eb2c-5012-9515-b1c53d83deea

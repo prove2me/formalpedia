@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_19.Thm_GlobalTheory_ConjLevi_exists_conj_mem_levi
 -- name    : GlobalTheory.ConjLevi.exists_conj_mem_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:47:30.93104+00:00
 -- url     : https://prove2.me/theorems/1c1971a4-9b0f-5e0d-af52-e19476a47fe1

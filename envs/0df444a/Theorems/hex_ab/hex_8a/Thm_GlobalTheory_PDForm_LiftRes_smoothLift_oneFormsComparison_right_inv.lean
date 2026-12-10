@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8a.Thm_GlobalTheory_PDForm_LiftRes_smoothLift_oneFormsComparison_right_inv
 -- name    : GlobalTheory.PDForm.LiftRes.smoothLift_oneFormsComparison_right_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:59:55.947009+00:00
 -- url     : https://prove2.me/theorems/ab8a154c-142e-5b18-bbaf-ae9ea7df9e35

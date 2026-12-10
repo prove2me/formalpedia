@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ec.Thm_GlobalTheory_ShareOn_Reading_castFrame_mem_GG
 -- name    : GlobalTheory.ShareOn.Reading.castFrame_mem_GG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:42:17.507668+00:00
 -- url     : https://prove2.me/theorems/e5ecf839-f6b7-539d-8ae1-7ee9de12ecfc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_59.Thm_GlobalTheory_ShFam_Descent_exists_rep_local
 -- name    : GlobalTheory.ShFam.Descent.exists_rep_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:38:23.979592+00:00
 -- url     : https://prove2.me/theorems/8c59e74b-0255-5e6c-9c33-1f4f4f6d73de

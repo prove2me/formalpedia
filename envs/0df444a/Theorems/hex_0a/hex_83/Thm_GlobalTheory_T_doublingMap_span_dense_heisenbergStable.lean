@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_83.Thm_GlobalTheory_T_doublingMap_span_dense_heisenbergStable
 -- name    : GlobalTheory.T.doublingMap_span_dense_heisenbergStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:22:38.634601+00:00
 -- url     : https://prove2.me/theorems/0a8388fe-4f67-5af0-a286-fa0e983d2847

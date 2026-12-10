@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_22.Thm_GlobalTheory_IdemSumIdeal_idemOf_toEAf
 -- name    : GlobalTheory.IdemSumIdeal.idemOf_toEAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:49:21.253346+00:00
 -- url     : https://prove2.me/theorems/6d22e0e5-02d9-5129-be14-e6cecaa0ae3c

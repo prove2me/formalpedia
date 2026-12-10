@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_03.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_phiL_isom
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.phiL_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:42:52.28186+00:00
 -- url     : https://prove2.me/theorems/44034e35-eaf0-5033-b4a9-b3a9c5c923b6

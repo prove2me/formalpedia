@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d8.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_pull_eq
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.pull_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:09:58.593934+00:00
 -- url     : https://prove2.me/theorems/fad89d92-d348-517b-a929-dab32dbf0b84

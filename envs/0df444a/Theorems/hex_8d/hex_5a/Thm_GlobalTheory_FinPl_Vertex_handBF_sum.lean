@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5a.Thm_GlobalTheory_FinPl_Vertex_handBF_sum
 -- name    : GlobalTheory.FinPl.Vertex.handBF_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:36:07.186077+00:00
 -- url     : https://prove2.me/theorems/8d5a82ff-8987-54f2-a387-63202eab97dc

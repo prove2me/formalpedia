@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_cd.Thm_GlobalTheory_DilFlat_isSBHalf_dilFlat
 -- name    : GlobalTheory.DilFlat.isSBHalf_dilFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:17:25.084345+00:00
 -- url     : https://prove2.me/theorems/c5cdf41b-020c-5a64-89db-7e416e3dc0ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_17.Thm_GlobalTheory_UnipKill_killsTransv
 -- name    : GlobalTheory.UnipKill.killsTransv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:38.324486+00:00
 -- url     : https://prove2.me/theorems/6917882d-2c0f-5865-8034-f856e1ae578f

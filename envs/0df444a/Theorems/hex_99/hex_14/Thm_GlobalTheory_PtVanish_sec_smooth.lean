@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_14.Thm_GlobalTheory_PtVanish_sec_smooth
 -- name    : GlobalTheory.PtVanish.sec_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:45:00.008598+00:00
 -- url     : https://prove2.me/theorems/99142f29-cfe2-5bb6-b075-54c7e43994eb

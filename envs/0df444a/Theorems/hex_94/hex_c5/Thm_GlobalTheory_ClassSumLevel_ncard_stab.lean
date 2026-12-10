@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c5.Thm_GlobalTheory_ClassSumLevel_ncard_stab
 -- name    : GlobalTheory.ClassSumLevel.ncard_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:33:58.716503+00:00
 -- url     : https://prove2.me/theorems/94c5cf5d-5401-5651-8f8a-044e1189108f

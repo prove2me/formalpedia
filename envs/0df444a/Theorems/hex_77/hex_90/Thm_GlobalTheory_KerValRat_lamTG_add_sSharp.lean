@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_90.Thm_GlobalTheory_KerValRat_lamTG_add_sSharp
 -- name    : GlobalTheory.KerValRat.lamTG_add_sSharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:24:47.043607+00:00
 -- url     : https://prove2.me/theorems/7790e8e5-ea20-547e-ad67-7b04c54a1c84

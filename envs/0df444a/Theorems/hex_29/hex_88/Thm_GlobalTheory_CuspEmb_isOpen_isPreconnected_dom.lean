@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_88.Thm_GlobalTheory_CuspEmb_isOpen_isPreconnected_dom
 -- name    : GlobalTheory.CuspEmb.isOpen_isPreconnected_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:28:54.571461+00:00
 -- url     : https://prove2.me/theorems/29889a1d-db59-54f2-b2d5-d3543197f37f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_80.Thm_GlobalTheory_ExpTie_Lift_block_centre
 -- name    : GlobalTheory.ExpTie.Lift.block_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:41:59.516653+00:00
 -- url     : https://prove2.me/theorems/8d80444a-687d-5535-9e90-1552f6911c8a

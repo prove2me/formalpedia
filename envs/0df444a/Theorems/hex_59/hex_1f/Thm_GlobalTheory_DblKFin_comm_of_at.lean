@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_1f.Thm_GlobalTheory_DblKFin_comm_of_at
 -- name    : GlobalTheory.DblKFin.comm_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:53:35.106853+00:00
 -- url     : https://prove2.me/theorems/591f4824-9782-5088-8f5a-3a690d7626db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_aa.Thm_GlobalTheory_Mem_Top_Bl_LayerTwoModel_pinned_iff
 -- name    : GlobalTheory.Mem.Top.Bl.LayerTwoModel.pinned_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:02:24.664894+00:00
 -- url     : https://prove2.me/theorems/cdaa69dc-e9a2-5f70-940d-da990126c45e

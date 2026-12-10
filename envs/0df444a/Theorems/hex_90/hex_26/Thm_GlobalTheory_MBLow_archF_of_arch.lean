@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_26.Thm_GlobalTheory_MBLow_archF_of_arch
 -- name    : GlobalTheory.MBLow.archF_of_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:18:44.502174+00:00
 -- url     : https://prove2.me/theorems/90267ae1-e177-526d-8d1a-a1725a5140ff

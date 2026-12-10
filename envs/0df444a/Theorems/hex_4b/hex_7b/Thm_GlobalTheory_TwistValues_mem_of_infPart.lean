@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_7b.Thm_GlobalTheory_TwistValues_mem_of_infPart
 -- name    : GlobalTheory.TwistValues.mem_of_infPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:27:50.969637+00:00
 -- url     : https://prove2.me/theorems/4b7b9ebb-a626-565f-af8b-f490f98fbab9

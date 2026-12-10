@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_06.Thm_P2M_GlobalTheory_PtExt_nonempty___of_isLB_49aca5eca1bc
 -- name    : P2M_GlobalTheory_PtExt_nonempty___of_isLB_49aca5eca1bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:01:59.453083+00:00
 -- url     : https://prove2.me/theorems/9a068046-e88a-5b9d-81b7-4cd8bfd4e786

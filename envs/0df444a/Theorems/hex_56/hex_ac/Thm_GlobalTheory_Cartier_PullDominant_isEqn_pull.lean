@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ac.Thm_GlobalTheory_Cartier_PullDominant_isEqn_pull
 -- name    : GlobalTheory.Cartier.PullDominant.isEqn_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:41:19.694895+00:00
 -- url     : https://prove2.me/theorems/56ac15f5-56c6-5fef-8db3-456ebd66e5aa

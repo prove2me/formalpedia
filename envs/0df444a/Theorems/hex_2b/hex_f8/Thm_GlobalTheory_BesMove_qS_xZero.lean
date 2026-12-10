@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f8.Thm_GlobalTheory_BesMove_qS_xZero
 -- name    : GlobalTheory.BesMove.qS_xZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:51:10.757667+00:00
 -- url     : https://prove2.me/theorems/2bf8816d-94bf-5073-af07-91d5d1dabd2d

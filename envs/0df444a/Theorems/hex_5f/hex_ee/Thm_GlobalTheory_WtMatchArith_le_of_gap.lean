@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ee.Thm_GlobalTheory_WtMatchArith_le_of_gap
 -- name    : GlobalTheory.WtMatchArith.le_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:51:54.479942+00:00
 -- url     : https://prove2.me/theorems/5fee45b8-6ef1-5dc9-b373-135e4cb234ec

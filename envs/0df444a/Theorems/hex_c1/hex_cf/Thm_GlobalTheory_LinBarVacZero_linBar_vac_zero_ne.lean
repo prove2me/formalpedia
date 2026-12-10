@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_cf.Thm_GlobalTheory_LinBarVacZero_linBar_vac_zero_ne
 -- name    : GlobalTheory.LinBarVacZero.linBar_vac_zero_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:48:07.001727+00:00
 -- url     : https://prove2.me/theorems/c1cf7c45-0c5f-58e5-9c97-c7f60efd27c6

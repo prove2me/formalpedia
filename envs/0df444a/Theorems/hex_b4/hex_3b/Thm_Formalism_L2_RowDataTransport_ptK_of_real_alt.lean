@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_3b.Thm_Formalism_L2_RowDataTransport_ptK_of_real_alt
 -- name    : Formalism.L2.RowDataTransport.ptK_of_real_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:13:11.703588+00:00
 -- url     : https://prove2.me/theorems/b43bcb57-2b61-5386-9abf-ae9cbbc07e36

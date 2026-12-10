@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_03.Thm_Formalism_MainNotions_PairMembershipBlocks_mulLev
 -- name    : Formalism.MainNotions.PairMembershipBlocks.mulLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:32:01.008849+00:00
 -- url     : https://prove2.me/theorems/9d032619-0706-52ea-8875-0fbee380af81

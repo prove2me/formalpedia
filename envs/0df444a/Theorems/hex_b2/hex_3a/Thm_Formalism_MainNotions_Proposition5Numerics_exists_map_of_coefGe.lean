@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_3a.Thm_Formalism_MainNotions_Proposition5Numerics_exists_map_of_coefGe
 -- name    : Formalism.MainNotions.Proposition5Numerics.exists_map_of_coefGe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:40:54.430488+00:00
 -- url     : https://prove2.me/theorems/b23ad025-a40e-5485-8f4d-51d4f2a04738

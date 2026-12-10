@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_81.Thm_GlobalTheory_PolFan_isCone_of_pull
 -- name    : GlobalTheory.PolFan.isCone_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:11:27.271105+00:00
 -- url     : https://prove2.me/theorems/05817b2c-3e41-5039-a959-d2a82aff7e1a

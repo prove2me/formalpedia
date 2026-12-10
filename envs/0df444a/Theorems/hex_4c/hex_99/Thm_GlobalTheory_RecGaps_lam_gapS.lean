@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_99.Thm_GlobalTheory_RecGaps_lam_gapS
 -- name    : GlobalTheory.RecGaps.lam_gapS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:14:20.46214+00:00
 -- url     : https://prove2.me/theorems/4c99756e-06a9-5bd7-a9f2-ee7db273acbe

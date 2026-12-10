@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f2.Thm_Formalism_L2_Ker_Cd_splitKSplits
 -- name    : Formalism.L2.Ker.Cd.splitKSplits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:50:09.463669+00:00
 -- url     : https://prove2.me/theorems/2ff2f937-72ea-5929-bd60-3dfc2d209bcb

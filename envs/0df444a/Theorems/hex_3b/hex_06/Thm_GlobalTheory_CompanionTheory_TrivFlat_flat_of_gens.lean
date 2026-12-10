@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_06.Thm_GlobalTheory_CompanionTheory_TrivFlat_flat_of_gens
 -- name    : GlobalTheory.CompanionTheory.TrivFlat.flat_of_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:08:06.984482+00:00
 -- url     : https://prove2.me/theorems/3b0659dc-3251-5069-a907-2b83abd20322

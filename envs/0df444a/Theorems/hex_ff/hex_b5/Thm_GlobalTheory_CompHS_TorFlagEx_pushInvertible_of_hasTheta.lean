@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b5.Thm_GlobalTheory_CompHS_TorFlagEx_pushInvertible_of_hasTheta
 -- name    : GlobalTheory.CompHS.TorFlagEx.pushInvertible_of_hasTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:47:33.817768+00:00
 -- url     : https://prove2.me/theorems/ffb53047-f5ef-5fb1-86de-e98f2ba208dd

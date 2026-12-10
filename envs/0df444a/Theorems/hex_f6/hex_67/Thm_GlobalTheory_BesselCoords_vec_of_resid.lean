@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_67.Thm_GlobalTheory_BesselCoords_vec_of_resid
 -- name    : GlobalTheory.BesselCoords.vec_of_resid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:21:52.076563+00:00
 -- url     : https://prove2.me/theorems/f6674265-97f8-5c34-9c0d-eb457cbe8a36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_92.Thm_GlobalTheory_CompanionTheory_PerfVB_comparison_degree_one_tensor_coboundary
 -- name    : GlobalTheory.CompanionTheory.PerfVB.comparison_degree_one_tensor_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:20:42.500004+00:00
 -- url     : https://prove2.me/theorems/63922667-7764-5d45-96c5-2c15ee4482a5

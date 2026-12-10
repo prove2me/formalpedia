@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5c.Thm_GlobalTheory_FieldPolyZ_exists_poly_div_det_of_natural
 -- name    : GlobalTheory.FieldPolyZ.exists_poly_div_det_of_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:41:21.724678+00:00
 -- url     : https://prove2.me/theorems/e45c164a-9211-563b-ac9c-8c6ad1601291

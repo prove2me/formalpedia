@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_49.Thm_GlobalTheory_CompanionTheory_BlowupIntegral_isIntegral_of_smooth_blowup
 -- name    : GlobalTheory.CompanionTheory.BlowupIntegral.isIntegral_of_smooth_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:59:26.968415+00:00
 -- url     : https://prove2.me/theorems/9849a749-394e-5c0b-95d6-4a690af842a8

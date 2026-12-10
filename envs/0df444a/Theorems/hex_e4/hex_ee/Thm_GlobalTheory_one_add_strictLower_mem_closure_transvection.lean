@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ee.Thm_GlobalTheory_one_add_strictLower_mem_closure_transvection
 -- name    : GlobalTheory.one_add_strictLower_mem_closure_transvection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:07:23.457505+00:00
 -- url     : https://prove2.me/theorems/e4ee3b38-0967-5be8-a0a6-9bc75377c135

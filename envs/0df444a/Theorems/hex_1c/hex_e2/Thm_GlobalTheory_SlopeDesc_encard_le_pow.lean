@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e2.Thm_GlobalTheory_SlopeDesc_encard_le_pow
 -- name    : GlobalTheory.SlopeDesc.encard_le_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:57:09.360376+00:00
 -- url     : https://prove2.me/theorems/1ce20834-daab-5a5d-828b-586ffb4601d5

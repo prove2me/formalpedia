@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0e.Thm_GlobalTheory_Core_Rk_TrueModel_exists_isRowEmb
 -- name    : GlobalTheory.Core.Rk.TrueModel.exists_isRowEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:53:41.401008+00:00
 -- url     : https://prove2.me/theorems/cc0e6951-a2e1-5fda-8a3c-753af670c848

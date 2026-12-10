@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_95.Thm_GlobalTheory_CharKer_pmap_eq_whiskerRight
 -- name    : GlobalTheory.CharKer.pmap_eq_whiskerRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:16:02.848763+00:00
 -- url     : https://prove2.me/theorems/4395a3f6-ff88-586d-bc5a-09e9f33aecec

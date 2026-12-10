@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_4c.Thm_Formalism_L2_Ker_kerHypOn_repOne
 -- name    : Formalism.L2.Ker.kerHypOn_repOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:04:28.833336+00:00
 -- url     : https://prove2.me/theorems/ab4cc970-caa9-5569-938f-d48b8692259b

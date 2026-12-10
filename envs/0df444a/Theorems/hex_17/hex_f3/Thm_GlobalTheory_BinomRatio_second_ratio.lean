@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f3.Thm_GlobalTheory_BinomRatio_second_ratio
 -- name    : GlobalTheory.BinomRatio.second_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:14:24.793487+00:00
 -- url     : https://prove2.me/theorems/17f35bce-216a-5338-9d35-aa36c003c5de

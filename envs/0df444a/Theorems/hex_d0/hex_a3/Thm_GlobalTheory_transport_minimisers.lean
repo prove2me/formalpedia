@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_a3.Thm_GlobalTheory_transport_minimisers
 -- name    : GlobalTheory.transport_minimisers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:00:37.487648+00:00
 -- url     : https://prove2.me/theorems/d0a3d22e-2c8f-5efa-a3f1-62fa7be94498

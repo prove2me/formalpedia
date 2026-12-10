@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_64.Thm_Formalism_MainNotions_Proposition5Numerics_gram_exponent_arithmetic
 -- name    : Formalism.MainNotions.Proposition5Numerics.gram_exponent_arithmetic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:34:42.810486+00:00
 -- url     : https://prove2.me/theorems/50648e49-5c44-5cd4-8654-84717b8db82e

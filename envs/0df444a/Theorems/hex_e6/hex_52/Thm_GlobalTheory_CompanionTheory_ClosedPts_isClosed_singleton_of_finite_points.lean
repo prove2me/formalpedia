@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_52.Thm_GlobalTheory_CompanionTheory_ClosedPts_isClosed_singleton_of_finite_points
 -- name    : GlobalTheory.CompanionTheory.ClosedPts.isClosed_singleton_of_finite_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:11:57.753071+00:00
 -- url     : https://prove2.me/theorems/e652dcff-50b2-5cf1-8244-156b2ee45915

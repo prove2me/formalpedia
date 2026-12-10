@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_8c.Thm_GlobalTheory_CtrFil_dDR_mem_filDR
 -- name    : GlobalTheory.CtrFil.dDR_mem_filDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:17:00.678161+00:00
 -- url     : https://prove2.me/theorems/098c5054-a175-546d-a05d-5738a693f281

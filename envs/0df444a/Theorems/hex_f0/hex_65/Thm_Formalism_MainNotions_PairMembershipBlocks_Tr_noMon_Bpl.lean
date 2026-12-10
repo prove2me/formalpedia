@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_65.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_noMon_Bpl
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.noMon_Bpl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:10:42.370478+00:00
 -- url     : https://prove2.me/theorems/f065a266-a39d-526b-99c7-85205b9367be

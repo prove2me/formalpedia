@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_49.Thm_GlobalTheory_T_schrodingerTheta_eq_schwartzBruhat
 -- name    : GlobalTheory.T.schrodingerTheta_eq_schwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:50:32.412261+00:00
 -- url     : https://prove2.me/theorems/40494d9e-df16-59ae-88cd-a9328cbfdc0e

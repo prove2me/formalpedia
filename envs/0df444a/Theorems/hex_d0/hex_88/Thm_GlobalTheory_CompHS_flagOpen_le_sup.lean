@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_88.Thm_GlobalTheory_CompHS_flagOpen_le_sup
 -- name    : GlobalTheory.CompHS.flagOpen_le_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:56:51.783175+00:00
 -- url     : https://prove2.me/theorems/d08840de-1b3c-5984-9e4c-aea64c4a7726

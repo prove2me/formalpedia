@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_7f.Thm_GlobalTheory_T_measure_fundamentalDomain_prod_lt_infty
 -- name    : GlobalTheory.T.measure_fundamentalDomain_prod_lt_infty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:14:36.444747+00:00
 -- url     : https://prove2.me/theorems/b87f0299-c40e-56c5-9634-94c8f9f7a67d

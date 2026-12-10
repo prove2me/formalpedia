@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_8c.Thm_GlobalTheory_KExpLine_sub_mem_span_derivs
 -- name    : GlobalTheory.KExpLine.sub_mem_span_derivs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:15:24.363921+00:00
 -- url     : https://prove2.me/theorems/b28c306a-371e-5496-badb-02f6bb699dc7

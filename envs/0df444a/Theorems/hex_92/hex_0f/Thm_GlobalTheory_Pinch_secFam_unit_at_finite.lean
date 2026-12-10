@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_0f.Thm_GlobalTheory_Pinch_secFam_unit_at_finite
 -- name    : GlobalTheory.Pinch.secFam_unit_at_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:57:01.37747+00:00
 -- url     : https://prove2.me/theorems/920f8f6f-0207-522b-a18b-1c6ff89469ab

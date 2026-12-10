@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1d.Thm_GlobalTheory_BigOn_Exp_TupLe_mem_of_integral
 -- name    : GlobalTheory.BigOn.Exp.TupLe.mem_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:08:03.610375+00:00
 -- url     : https://prove2.me/theorems/e71dc8aa-6914-50f2-a106-2e8c07934b7f

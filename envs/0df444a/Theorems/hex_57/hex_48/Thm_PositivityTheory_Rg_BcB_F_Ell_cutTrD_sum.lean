@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_48.Thm_PositivityTheory_Rg_BcB_F_Ell_cutTrD_sum
 -- name    : PositivityTheory.Rg.BcB.F.Ell.cutTrD_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:37:00.80798+00:00
 -- url     : https://prove2.me/theorems/57489274-f9ca-509b-b0c1-7db121aa177d

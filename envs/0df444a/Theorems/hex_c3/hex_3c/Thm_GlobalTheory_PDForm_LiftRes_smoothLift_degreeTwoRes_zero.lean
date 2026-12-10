@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_3c.Thm_GlobalTheory_PDForm_LiftRes_smoothLift_degreeTwoRes_zero
 -- name    : GlobalTheory.PDForm.LiftRes.smoothLift_degreeTwoRes_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:59:27.433971+00:00
 -- url     : https://prove2.me/theorems/c33c326e-a861-5ac6-85c2-e713f7e90aa6

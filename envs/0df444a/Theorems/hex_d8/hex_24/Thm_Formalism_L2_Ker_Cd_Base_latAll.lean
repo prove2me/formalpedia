@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_24.Thm_Formalism_L2_Ker_Cd_Base_latAll
 -- name    : Formalism.L2.Ker.Cd.Base.latAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T00:59:34.25116+00:00
 -- url     : https://prove2.me/theorems/d8244a97-2882-5ba3-a968-2aea76f7eb39

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_80.Thm_GlobalTheory_UkPart_natsmul_mL
 -- name    : GlobalTheory.UkPart.natsmul_mL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:00:58.719317+00:00
 -- url     : https://prove2.me/theorems/36805507-a9bb-5874-9afa-84e77422ed1f

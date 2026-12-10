@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0e.Thm_GlobalTheory_ChainOnto_upSpan_of
 -- name    : GlobalTheory.ChainOnto.upSpan_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:08:52.169158+00:00
 -- url     : https://prove2.me/theorems/6d0eaa6b-190e-5dba-88cd-a98328edc7bb

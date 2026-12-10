@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b3.Thm_GlobalTheory_SplitLin_DblSiegelScal_scalar_siegel
 -- name    : GlobalTheory.SplitLin.DblSiegelScal.scalar_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:21:24.394093+00:00
 -- url     : https://prove2.me/theorems/20b3e642-ff39-5d21-8614-9d19354b982d

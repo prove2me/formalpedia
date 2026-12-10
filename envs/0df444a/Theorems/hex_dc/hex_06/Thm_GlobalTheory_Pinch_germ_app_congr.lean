@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_06.Thm_GlobalTheory_Pinch_germ_app_congr
 -- name    : GlobalTheory.Pinch.germ_app_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:24:37.268591+00:00
 -- url     : https://prove2.me/theorems/dc06daa9-a915-5405-a490-91eb6f15c3c9

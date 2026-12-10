@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_2d.Thm_GlobalTheory_LocM_Cht_genEx_of
 -- name    : GlobalTheory.LocM.Cht.genEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:02:15.42101+00:00
 -- url     : https://prove2.me/theorems/902d65b4-ff4e-5b59-ba0d-e01aaab441aa

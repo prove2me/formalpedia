@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_c0.Thm_GlobalTheory_T_lowPart_finite_dimensional
 -- name    : GlobalTheory.T.lowPart_finite_dimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:07:48.063809+00:00
 -- url     : https://prove2.me/theorems/c1c0a333-34af-5781-aa02-6078e9ed0ea0

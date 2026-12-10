@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_10.Thm_GlobalTheory_BaseRestrict_twLev_base
 -- name    : GlobalTheory.BaseRestrict.twLev_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:12:29.969995+00:00
 -- url     : https://prove2.me/theorems/1210d619-1ca3-5381-bf80-174a5830301a

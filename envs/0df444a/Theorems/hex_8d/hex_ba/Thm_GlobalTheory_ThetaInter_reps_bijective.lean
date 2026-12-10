@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ba.Thm_GlobalTheory_ThetaInter_reps_bijective
 -- name    : GlobalTheory.ThetaInter.reps_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:01:41.835484+00:00
 -- url     : https://prove2.me/theorems/8dba1db1-1ef5-534e-b64e-3f6cbc00ac9b

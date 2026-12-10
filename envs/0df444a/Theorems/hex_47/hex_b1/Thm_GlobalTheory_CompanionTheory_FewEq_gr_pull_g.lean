@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b1.Thm_GlobalTheory_CompanionTheory_FewEq_gr_pull_g
 -- name    : GlobalTheory.CompanionTheory.FewEq.gr_pull_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:14:24.013826+00:00
 -- url     : https://prove2.me/theorems/47b1bf41-fa03-53d0-9fa0-8a8a5d04e7b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_32.Thm_GlobalTheory_TwistedRepresentationEmbedding_embV_li
 -- name    : GlobalTheory.TwistedRepresentationEmbedding.embV_li
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:45:31.910099+00:00
 -- url     : https://prove2.me/theorems/17329e66-b7f6-5b15-ad9c-25a50845d7ae

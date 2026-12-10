@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_83.Thm_Prove2MeHanSabagRationalTwoModeGap_exact_rational_gap
 -- name    : Prove2MeHanSabagRationalTwoModeGap.exact_rational_gap
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:40:31.546266+00:00
 -- url     : https://prove2.me/theorems/6f830f1c-33ed-5f35-b0c4-44a8adf1f0aa

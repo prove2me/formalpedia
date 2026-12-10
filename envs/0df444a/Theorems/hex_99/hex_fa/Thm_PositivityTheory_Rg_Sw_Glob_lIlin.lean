@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_fa.Thm_PositivityTheory_Rg_Sw_Glob_lIlin
 -- name    : PositivityTheory.Rg.Sw.Glob.lIlin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:17:28.408005+00:00
 -- url     : https://prove2.me/theorems/99fa59f6-1181-58e1-abe7-884ad7200034

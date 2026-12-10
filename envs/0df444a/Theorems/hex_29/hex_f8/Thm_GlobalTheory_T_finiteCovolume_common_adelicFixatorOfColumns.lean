@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f8.Thm_GlobalTheory_T_finiteCovolume_common_adelicFixatorOfColumns
 -- name    : GlobalTheory.T.finiteCovolume_common_adelicFixatorOfColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:10:54.230823+00:00
 -- url     : https://prove2.me/theorems/29f874e9-2baf-5ec9-83d0-5375558b8300

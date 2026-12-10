@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_17.Thm_GlobalTheory_T_doubled_weil_apply_boxFun_eq_boxFun_left
 -- name    : GlobalTheory.T.doubled_weil_apply_boxFun_eq_boxFun_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:23:41.984217+00:00
 -- url     : https://prove2.me/theorems/b717006f-be59-5d48-88e1-865712958a05

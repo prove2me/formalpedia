@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9b.Thm_GlobalTheory_T_cechPicard_eq_zero_of_trivial_on_disjoint_cover
 -- name    : GlobalTheory.T.cechPicard_eq_zero_of_trivial_on_disjoint_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:25:48.595691+00:00
 -- url     : https://prove2.me/theorems/bb9bdba0-000f-5c03-b6d6-c2f9aa7e860e

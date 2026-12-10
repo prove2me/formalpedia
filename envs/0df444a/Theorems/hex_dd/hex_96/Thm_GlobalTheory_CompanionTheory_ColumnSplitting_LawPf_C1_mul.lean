@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_96.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_LawPf_C1_mul
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.LawPf.C1_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:01:26.493377+00:00
 -- url     : https://prove2.me/theorems/dd9641c5-6517-58e8-9aac-0f742ffe8295

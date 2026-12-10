@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_13.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_hasRes_add
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.hasRes_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:56:09.341223+00:00
 -- url     : https://prove2.me/theorems/3d13c752-3e8a-5b66-8cc7-1655096553fc

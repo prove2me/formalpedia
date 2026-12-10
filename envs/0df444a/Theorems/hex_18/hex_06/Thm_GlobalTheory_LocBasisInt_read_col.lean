@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_06.Thm_GlobalTheory_LocBasisInt_read_col
 -- name    : GlobalTheory.LocBasisInt.read_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:37:19.174897+00:00
 -- url     : https://prove2.me/theorems/18065611-2522-558e-8a14-e425fdaf1141

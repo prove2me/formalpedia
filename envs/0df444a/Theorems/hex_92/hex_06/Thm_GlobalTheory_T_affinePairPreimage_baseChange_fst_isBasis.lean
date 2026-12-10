@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_06.Thm_GlobalTheory_T_affinePairPreimage_baseChange_fst_isBasis
 -- name    : GlobalTheory.T.affinePairPreimage_baseChange_fst_isBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:20:43.217575+00:00
 -- url     : https://prove2.me/theorems/92065503-3416-505f-96d8-07907be08e07

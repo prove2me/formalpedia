@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ff.Thm_GlobalTheory_T_baseChangeTensorSectionsHom_bijective
 -- name    : GlobalTheory.T.baseChangeTensorSectionsHom_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:13:50.236883+00:00
 -- url     : https://prove2.me/theorems/2efffbdc-ffb8-5c20-aad9-3f69bae4fd5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7b.Thm_GlobalTheory_IntSpanCmp_smul_map_mem
 -- name    : GlobalTheory.IntSpanCmp.smul_map_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:50:48.52965+00:00
 -- url     : https://prove2.me/theorems/7f7bd7c0-ad02-5b6a-8d27-ddec88731cd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_6c.Thm_GlobalTheory_MiTop_BotTwo_contAut_multT
 -- name    : GlobalTheory.MiTop.BotTwo.contAut_multT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:32:42.655609+00:00
 -- url     : https://prove2.me/theorems/d46cac8c-b5b6-55ea-bcad-6eab2e95602a

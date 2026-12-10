@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f6.Thm_GlobalTheory_PtExt_ChernContr_dl_epsHom
 -- name    : GlobalTheory.PtExt.ChernContr.dl_epsHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:24:58.59099+00:00
 -- url     : https://prove2.me/theorems/f9f67e3c-4da4-58c6-8a96-b3ba732c9d94

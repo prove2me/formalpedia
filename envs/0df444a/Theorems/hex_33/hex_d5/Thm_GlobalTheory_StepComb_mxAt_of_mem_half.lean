@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d5.Thm_GlobalTheory_StepComb_mxAt_of_mem_half
 -- name    : GlobalTheory.StepComb.mxAt_of_mem_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:43:11.811992+00:00
 -- url     : https://prove2.me/theorems/33d58633-4b7c-5e70-84f1-18672e8b0c00

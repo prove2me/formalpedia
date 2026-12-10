@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_19.Thm_GlobalTheory_ShareNumbers_params_bounds
 -- name    : GlobalTheory.ShareNumbers.params_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:02:14.620585+00:00
 -- url     : https://prove2.me/theorems/cc19b445-4abf-5c5d-92ad-81c1128b1482

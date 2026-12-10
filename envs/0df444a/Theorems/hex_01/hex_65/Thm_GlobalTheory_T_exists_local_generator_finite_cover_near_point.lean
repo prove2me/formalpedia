@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_65.Thm_GlobalTheory_T_exists_local_generator_finite_cover_near_point
 -- name    : GlobalTheory.T.exists_local_generator_finite_cover_near_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:01:35.847073+00:00
 -- url     : https://prove2.me/theorems/0165d1b3-d6db-5368-9b8c-11ef0ebefb3a

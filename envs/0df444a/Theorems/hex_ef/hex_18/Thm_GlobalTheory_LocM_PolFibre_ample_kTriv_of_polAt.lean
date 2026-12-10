@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_18.Thm_GlobalTheory_LocM_PolFibre_ample_kTriv_of_polAt
 -- name    : GlobalTheory.LocM.PolFibre.ample_kTriv_of_polAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:41:03.584214+00:00
 -- url     : https://prove2.me/theorems/ef184284-9734-55e1-b7a2-bfafccf0efe7

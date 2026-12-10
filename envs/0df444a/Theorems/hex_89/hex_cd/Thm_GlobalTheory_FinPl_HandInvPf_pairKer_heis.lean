@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_cd.Thm_GlobalTheory_FinPl_HandInvPf_pairKer_heis
 -- name    : GlobalTheory.FinPl.HandInvPf.pairKer_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:52:44.859736+00:00
 -- url     : https://prove2.me/theorems/89cdc74b-a39e-580c-ab49-2978b4d446c8

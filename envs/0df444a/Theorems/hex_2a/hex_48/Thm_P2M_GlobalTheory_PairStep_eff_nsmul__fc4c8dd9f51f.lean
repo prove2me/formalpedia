@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_48.Thm_P2M_GlobalTheory_PairStep_eff_nsmul__fc4c8dd9f51f
 -- name    : P2M_GlobalTheory_PairStep_eff_nsmul__fc4c8dd9f51f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:59:07.240398+00:00
 -- url     : https://prove2.me/theorems/2a488012-8d0d-5248-9e0a-d89a32d57c8f

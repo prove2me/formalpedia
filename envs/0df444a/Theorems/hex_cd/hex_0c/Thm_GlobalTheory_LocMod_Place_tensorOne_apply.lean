@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_0c.Thm_GlobalTheory_LocMod_Place_tensorOne_apply
 -- name    : GlobalTheory.LocMod.Place.tensorOne_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:09:14.534759+00:00
 -- url     : https://prove2.me/theorems/cd0c98ff-5a01-5cf3-8123-c62d946eda08

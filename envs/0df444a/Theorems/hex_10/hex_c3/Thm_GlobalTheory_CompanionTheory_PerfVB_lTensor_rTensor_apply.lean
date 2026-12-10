@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c3.Thm_GlobalTheory_CompanionTheory_PerfVB_lTensor_rTensor_apply
 -- name    : GlobalTheory.CompanionTheory.PerfVB.lTensor_rTensor_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:10:09.311265+00:00
 -- url     : https://prove2.me/theorems/10c325b6-4cd2-5a06-b24f-4e317ecee9b1

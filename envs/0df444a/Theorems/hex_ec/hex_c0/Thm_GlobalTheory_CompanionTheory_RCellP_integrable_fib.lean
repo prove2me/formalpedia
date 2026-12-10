@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c0.Thm_GlobalTheory_CompanionTheory_RCellP_integrable_fib
 -- name    : GlobalTheory.CompanionTheory.RCellP.integrable_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:52:57.00249+00:00
 -- url     : https://prove2.me/theorems/ecc00018-e7a8-5c90-aa70-b2b75a06a88e

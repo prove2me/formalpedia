@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_f6.Thm_GlobalTheory_T_canonical_projection
 -- name    : GlobalTheory.T.canonical_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:15:02.345022+00:00
 -- url     : https://prove2.me/theorems/5ef6024e-0b49-5972-95de-2555a7e76b9c

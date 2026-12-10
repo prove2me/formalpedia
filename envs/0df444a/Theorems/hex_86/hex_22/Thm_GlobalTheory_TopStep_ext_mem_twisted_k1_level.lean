@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_22.Thm_GlobalTheory_TopStep_ext_mem_twisted_k1_level
 -- name    : GlobalTheory.TopStep.ext_mem_twisted_k1_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:10:24.112402+00:00
 -- url     : https://prove2.me/theorems/8622c64b-0417-5127-a597-b384db2c6f32

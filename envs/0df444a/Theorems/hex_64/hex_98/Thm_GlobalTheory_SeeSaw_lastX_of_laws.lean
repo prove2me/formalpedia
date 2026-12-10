@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_98.Thm_GlobalTheory_SeeSaw_lastX_of_laws
 -- name    : GlobalTheory.SeeSaw.lastX_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:15:57.653145+00:00
 -- url     : https://prove2.me/theorems/649803e8-18c8-5cef-8c10-bbe9bdf8cc35

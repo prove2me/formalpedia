@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_41.Thm_Formalism_L2_Ker_Cd_gammaZeroExists
 -- name    : Formalism.L2.Ker.Cd.gammaZeroExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:50:50.624707+00:00
 -- url     : https://prove2.me/theorems/2541ae63-53a2-50df-aa0c-ddd245006dc2

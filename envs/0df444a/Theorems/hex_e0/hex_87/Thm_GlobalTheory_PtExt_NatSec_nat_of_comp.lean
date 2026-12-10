@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_87.Thm_GlobalTheory_PtExt_NatSec_nat_of_comp
 -- name    : GlobalTheory.PtExt.NatSec.nat_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:03:16.764589+00:00
 -- url     : https://prove2.me/theorems/e0875110-fae4-5886-989b-7c76c5c6df3c

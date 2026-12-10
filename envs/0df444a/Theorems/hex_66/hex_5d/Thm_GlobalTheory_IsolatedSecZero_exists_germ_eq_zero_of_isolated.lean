@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_5d.Thm_GlobalTheory_IsolatedSecZero_exists_germ_eq_zero_of_isolated
 -- name    : GlobalTheory.IsolatedSecZero.exists_germ_eq_zero_of_isolated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:22:05.383427+00:00
 -- url     : https://prove2.me/theorems/665db619-eff6-59d2-8ab9-830479b69efa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_8f.Thm_GlobalTheory_TwU_latCo_rat
 -- name    : GlobalTheory.TwU.latCo_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:36:25.600483+00:00
 -- url     : https://prove2.me/theorems/048f4a18-f638-590d-a1ff-9699728e39d3

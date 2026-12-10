@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e7.Thm_GlobalTheory_CompanionTheory_WzHeis_det_bl_lower
 -- name    : GlobalTheory.CompanionTheory.WzHeis.det_bl_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:53:27.405899+00:00
 -- url     : https://prove2.me/theorems/2ee72f4a-3681-5a15-84e3-841a4e1d3436

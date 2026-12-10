@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_53.Thm_GlobalTheory_PsCo_Plug_parabolicT
 -- name    : GlobalTheory.PsCo.Plug.parabolicT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:42:34.762535+00:00
 -- url     : https://prove2.me/theorems/1253ed06-1e4a-5402-8fa1-88df03e637c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_6e.Thm_GlobalTheory_BranchMultOne_det_ne_zero_of_unitary
 -- name    : GlobalTheory.BranchMultOne.det_ne_zero_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:42:09.785367+00:00
 -- url     : https://prove2.me/theorems/8e6e3cab-c2b3-5405-a835-30c01bc84cc5

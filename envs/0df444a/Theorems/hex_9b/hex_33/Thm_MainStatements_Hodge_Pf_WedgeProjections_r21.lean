@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_33.Thm_MainStatements_Hodge_Pf_WedgeProjections_r21
 -- name    : MainStatements.Hodge.Pf.WedgeProjections.r21
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:58:55.406196+00:00
 -- url     : https://prove2.me/theorems/9b33733e-dd21-5d39-958d-7479f85c4c3a

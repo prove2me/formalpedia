@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_17.Thm_GlobalTheory_ScalarReps_int_sum
 -- name    : GlobalTheory.ScalarReps.int_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:07:01.484266+00:00
 -- url     : https://prove2.me/theorems/d3172605-06f4-549f-8a98-c066dbfbe5f6

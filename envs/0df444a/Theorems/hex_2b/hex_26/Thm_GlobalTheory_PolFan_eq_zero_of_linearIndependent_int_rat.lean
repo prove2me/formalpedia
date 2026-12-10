@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_26.Thm_GlobalTheory_PolFan_eq_zero_of_linearIndependent_int_rat
 -- name    : GlobalTheory.PolFan.eq_zero_of_linearIndependent_int_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:00:34.543052+00:00
 -- url     : https://prove2.me/theorems/2b26ac3e-af55-51d4-8316-221e2847ca89

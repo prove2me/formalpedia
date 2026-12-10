@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_fd.Thm_GlobalTheory_PtExt_bcPull_coc_cob
 -- name    : GlobalTheory.PtExt.bcPull_coc_cob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:55:05.548776+00:00
 -- url     : https://prove2.me/theorems/5ffd79a7-c1af-5346-91cd-b044d9d58360

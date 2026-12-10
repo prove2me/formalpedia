@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_28.Thm_GlobalTheory_TwU_nearAt_rat_mul
 -- name    : GlobalTheory.TwU.nearAt_rat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:36:47.529398+00:00
 -- url     : https://prove2.me/theorems/5a28b575-694d-5d22-8592-de10637700d1

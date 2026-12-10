@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d1.Thm_GlobalTheory_T_firstJetTerms_gauge_unit_mul_baseChange
 -- name    : GlobalTheory.T.firstJetTerms_gauge_unit_mul_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:08:59.833485+00:00
 -- url     : https://prove2.me/theorems/c8d1cb72-b99b-527b-b772-d3004e519ddc

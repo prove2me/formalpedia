@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_df.Thm_GlobalTheory_Core_Rk_TrueModel_exists_isPerTrue
 -- name    : GlobalTheory.Core.Rk.TrueModel.exists_isPerTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:49:05.335585+00:00
 -- url     : https://prove2.me/theorems/64df5984-dc6a-59aa-897b-a7b463951677

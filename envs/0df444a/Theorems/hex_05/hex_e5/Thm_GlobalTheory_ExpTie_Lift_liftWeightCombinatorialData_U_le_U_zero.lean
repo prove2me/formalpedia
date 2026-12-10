@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e5.Thm_GlobalTheory_ExpTie_Lift_liftWeightCombinatorialData_U_le_U_zero
 -- name    : GlobalTheory.ExpTie.Lift.liftWeightCombinatorialData_U_le_U_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:16:35.20562+00:00
 -- url     : https://prove2.me/theorems/05e56a2a-500e-5c28-8a7a-29bc67a60575

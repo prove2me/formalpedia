@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_95.Thm_GlobalTheory_LowMainTerm_sigW_fst
 -- name    : GlobalTheory.LowMainTerm.sigW_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:05:40.579828+00:00
 -- url     : https://prove2.me/theorems/3995e7a9-8b61-577d-8a83-c69ea6c2ba22

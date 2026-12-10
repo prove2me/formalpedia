@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e8.Thm_GlobalTheory_Core_Rk_RowRead_rowEmb_linearIndependent
 -- name    : GlobalTheory.Core.Rk.RowRead.rowEmb_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:37:46.501875+00:00
 -- url     : https://prove2.me/theorems/48e88432-c3d7-55eb-8626-3b1ffd16503f

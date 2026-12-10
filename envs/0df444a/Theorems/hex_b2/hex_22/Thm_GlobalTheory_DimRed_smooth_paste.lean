@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_22.Thm_GlobalTheory_DimRed_smooth_paste
 -- name    : GlobalTheory.DimRed.smooth_paste
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:09:47.868+00:00
 -- url     : https://prove2.me/theorems/b2226595-3c91-5bb7-ac77-5df8beff5cad

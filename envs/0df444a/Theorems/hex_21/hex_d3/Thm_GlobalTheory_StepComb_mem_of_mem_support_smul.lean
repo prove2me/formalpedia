@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d3.Thm_GlobalTheory_StepComb_mem_of_mem_support_smul
 -- name    : GlobalTheory.StepComb.mem_of_mem_support_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:42:54.987516+00:00
 -- url     : https://prove2.me/theorems/21d320a5-15a6-5bee-a029-74cab01b254f

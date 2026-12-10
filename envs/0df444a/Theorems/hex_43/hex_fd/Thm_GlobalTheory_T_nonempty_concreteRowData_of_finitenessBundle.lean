@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_fd.Thm_GlobalTheory_T_nonempty_concreteRowData_of_finitenessBundle
 -- name    : GlobalTheory.T.nonempty_concreteRowData_of_finitenessBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:56:08.23749+00:00
 -- url     : https://prove2.me/theorems/43fdf139-7e30-5fa5-bda2-f759541ef09a

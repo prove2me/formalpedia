@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_85.Thm_GlobalTheory_LevCusp_mem_SS_of_isom
 -- name    : GlobalTheory.LevCusp.mem_SS_of_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:48:49.230128+00:00
 -- url     : https://prove2.me/theorems/4a851e7a-cf10-5bf6-9efc-e10982e465cd

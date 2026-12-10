@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_af.Thm_P2M_GlobalTheory_FinPl_Vertex_charInd_mem__b08c4d2e4ec9
 -- name    : P2M_GlobalTheory_FinPl_Vertex_charInd_mem__b08c4d2e4ec9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:24:23.561626+00:00
 -- url     : https://prove2.me/theorems/8eaf869c-5bc0-5ca5-971f-6cfd2791d788

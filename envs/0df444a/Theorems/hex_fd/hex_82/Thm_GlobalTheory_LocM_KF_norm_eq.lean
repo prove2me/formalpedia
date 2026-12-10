@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_82.Thm_GlobalTheory_LocM_KF_norm_eq
 -- name    : GlobalTheory.LocM.KF.norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:11:06.025702+00:00
 -- url     : https://prove2.me/theorems/fd8236bb-d838-5dca-8df2-4a57023a2a20

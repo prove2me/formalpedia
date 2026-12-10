@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_91.Thm_GlobalTheory_TwU_StepCharts_y_eq
 -- name    : GlobalTheory.TwU.StepCharts.y_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:36:32.407126+00:00
 -- url     : https://prove2.me/theorems/f3915375-ee09-5865-8df9-c16edc5aad2c

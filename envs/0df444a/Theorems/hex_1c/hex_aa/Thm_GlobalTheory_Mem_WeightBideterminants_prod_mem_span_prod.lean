@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_aa.Thm_GlobalTheory_Mem_WeightBideterminants_prod_mem_span_prod
 -- name    : GlobalTheory.Mem.WeightBideterminants.prod_mem_span_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:47:55.897498+00:00
 -- url     : https://prove2.me/theorems/1caa2f8a-fd32-5299-92f6-79b7773129e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ec.Thm_OrientedProductFreeDichotomy_cardFin_singleton
 -- name    : OrientedProductFreeDichotomy.cardFin_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:50:27.496154+00:00
 -- url     : https://prove2.me/theorems/11ec38ee-cf13-5540-ac7f-93d4f5819ef1

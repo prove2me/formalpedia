@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_cb.Thm_GlobalTheory_BigOn_Exp_TwistConditions_of_forall
 -- name    : GlobalTheory.BigOn.Exp.TwistConditions.of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:11:47.171484+00:00
 -- url     : https://prove2.me/theorems/02cb3ee8-9941-5ac7-9c5e-c5a7b9581ab8

@@ -7,7 +7,7 @@
 -- title:
 --   err.h, ERR_put_error — allocates only the thread's error state, when it has none
 -- statement:
---   `internalOkAll "ERR_put_error" (putErrorSpec (fr "ERR_put_error") repC)` (bundle `AeadNoLeaksBoringssl_Spec`): for every CPU, environment and hooks with `EnvOk`, `ERR_put_error(library, unused, reason, file, line)` (frame 4,256 bytes), ghost `o` (the blocks the library holds for the thread), entered with `libState repC env o` and the pool after the entry trace's log, returns with the library state holding some blocks `o'` and the pool after the new log, where (`libAfter … .create o [] []`):
+--   `internalOkAll "ERR_put_error" (putErrorSpec (fr "ERR_put_error") repC)` (bundle [`AeadNoLeaksBoringssl_Spec`](https://prove2.me/theorems/46115906-24b3-58aa-9aee-f3e952d429b2)): for every CPU, environment and hooks with `EnvOk`, `ERR_put_error(library, unused, reason, file, line)` (frame 4,256 bytes), ghost `o` (the blocks the library holds for the thread), entered with `libState repC env o` and the pool after the entry trace's log, returns with the library state holding some blocks `o'` and the pool after the new log, where (`libAfter … .create o [] []`):
 --   - `o'` keeps `o`'s blocks and may add the thread-local array and the error state (`o.Le o'`);
 --   - with a reliable threads interface and room for what creating the error state requests (`FitsSeq` of `o.missing`: 400 bytes, then 40 for an array if there is none), `o'` has an error state;
 --   - the trace has grown by allocator events that, replayed from `o`'s blocks, leave exactly `o'`'s blocks, each allocation fresh.

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_14.Thm_GlobalTheory_TraitGen_exists_gen_pairing
 -- name    : GlobalTheory.TraitGen.exists_gen_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:13:29.739425+00:00
 -- url     : https://prove2.me/theorems/8f140988-bb9c-507d-ae07-2c8614ad77d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_58.Thm_GlobalTheory_SplitMove_selfDual_int
 -- name    : GlobalTheory.SplitMove.selfDual_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:13:26.02455+00:00
 -- url     : https://prove2.me/theorems/d1587405-878d-5502-a44f-54168fae078b

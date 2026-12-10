@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f2.Thm_Formalism_MainNotions_ColumnSystems_Pf_gen_wh
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.gen_wh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:53:41.104918+00:00
 -- url     : https://prove2.me/theorems/56f22cf2-c904-5cc0-b453-55d23fef808f

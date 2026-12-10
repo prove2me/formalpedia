@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b5.Thm_GlobalTheory_UkPart_mL_le_Lf
 -- name    : GlobalTheory.UkPart.mL_le_Lf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:00:40.99888+00:00
 -- url     : https://prove2.me/theorems/2ab556ec-c818-5263-aadc-be52a4f4e420

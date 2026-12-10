@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c7.Thm_GlobalTheory_Mem_Col2_ChTwRead_exists_pt_of_agree
 -- name    : GlobalTheory.Mem.Col2.ChTwRead.exists_pt_of_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:49:37.546485+00:00
 -- url     : https://prove2.me/theorems/bbc76097-94ca-51bc-9093-1a7342a3429b

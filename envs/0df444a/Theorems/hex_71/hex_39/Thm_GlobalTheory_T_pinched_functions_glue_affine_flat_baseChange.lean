@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_39.Thm_GlobalTheory_T_pinched_functions_glue_affine_flat_baseChange
 -- name    : GlobalTheory.T.pinched_functions_glue_affine_flat_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:29:43.801634+00:00
 -- url     : https://prove2.me/theorems/7139179b-c7ea-5b36-80b2-b213a816df06

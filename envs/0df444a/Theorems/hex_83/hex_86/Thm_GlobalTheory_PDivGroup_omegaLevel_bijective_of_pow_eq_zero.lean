@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_86.Thm_GlobalTheory_PDivGroup_omegaLevel_bijective_of_pow_eq_zero
 -- name    : GlobalTheory.PDivGroup.omegaLevel_bijective_of_pow_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:30:46.215518+00:00
 -- url     : https://prove2.me/theorems/83862d30-26b6-5474-8e7b-ba19ed6cbc62

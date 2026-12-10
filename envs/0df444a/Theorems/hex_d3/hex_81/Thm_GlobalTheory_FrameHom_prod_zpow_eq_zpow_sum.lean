@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_81.Thm_GlobalTheory_FrameHom_prod_zpow_eq_zpow_sum
 -- name    : GlobalTheory.FrameHom.prod_zpow_eq_zpow_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:32:54.116065+00:00
 -- url     : https://prove2.me/theorems/d381810c-2061-5051-b6b3-867f27186c0a

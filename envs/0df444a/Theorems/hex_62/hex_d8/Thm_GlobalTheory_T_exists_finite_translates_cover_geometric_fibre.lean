@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d8.Thm_GlobalTheory_T_exists_finite_translates_cover_geometric_fibre
 -- name    : GlobalTheory.T.exists_finite_translates_cover_geometric_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:11:35.330241+00:00
 -- url     : https://prove2.me/theorems/62d85a5a-cb39-5f84-9b38-518aaf4fdd0b

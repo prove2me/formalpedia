@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e0.Thm_GlobalTheory_SlopeRec_facOf_NN_le
 -- name    : GlobalTheory.SlopeRec.facOf_NN_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:00:18.550631+00:00
 -- url     : https://prove2.me/theorems/e5e0d555-06a7-5fd1-add7-0e5ccb638f03

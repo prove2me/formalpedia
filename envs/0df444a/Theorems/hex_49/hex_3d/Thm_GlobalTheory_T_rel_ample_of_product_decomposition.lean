@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_3d.Thm_GlobalTheory_T_rel_ample_of_product_decomposition
 -- name    : GlobalTheory.T.rel_ample_of_product_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:17:57.621868+00:00
 -- url     : https://prove2.me/theorems/493d45b7-ffb9-520c-b1d1-e51a903dc49e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9b.Thm_Formalism_MainNotions_Proposition5Numerics_value_exact
 -- name    : Formalism.MainNotions.Proposition5Numerics.value_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:45:54.430997+00:00
 -- url     : https://prove2.me/theorems/109bb4de-0ba8-5a22-bdcc-68610538bc90

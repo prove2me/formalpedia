@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_12.Thm_GlobalTheory_AdTh_SerAll_exists_serOf_ofFive
 -- name    : GlobalTheory.AdTh.SerAll.exists_serOf_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:55:25.956201+00:00
 -- url     : https://prove2.me/theorems/0d12d107-4491-500d-ba9e-ff35c073658e

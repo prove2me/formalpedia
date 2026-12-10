@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_78.Thm_MIPRE_isRE_iff_partrec_dom
 -- name    : MIPRE.isRE_iff_partrec_dom
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T13:44:22.085687+00:00
 -- url     : https://prove2.me/theorems/54783d99-8c71-5669-94bd-020a4146a97e

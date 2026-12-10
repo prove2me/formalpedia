@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_82.Thm_Formalism_L2_SG_Pf_Coef_lattice_input_of_open_leaves
 -- name    : Formalism.L2.SG.Pf.Coef.lattice_input_of_open_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:40:42.787664+00:00
 -- url     : https://prove2.me/theorems/db82d7bf-1aa2-512a-a477-241fc48097dd

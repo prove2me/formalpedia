@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_62.Thm_GlobalTheory_Pinch_FlatSq_cond_of_flat
 -- name    : GlobalTheory.Pinch.FlatSq.cond_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:19:21.147591+00:00
 -- url     : https://prove2.me/theorems/02621043-cf5b-52b1-afbb-0f9cb9ff406e

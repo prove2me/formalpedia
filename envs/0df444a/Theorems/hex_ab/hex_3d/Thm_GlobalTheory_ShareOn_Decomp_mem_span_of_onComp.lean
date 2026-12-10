@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3d.Thm_GlobalTheory_ShareOn_Decomp_mem_span_of_onComp
 -- name    : GlobalTheory.ShareOn.Decomp.mem_span_of_onComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:54:49.439208+00:00
 -- url     : https://prove2.me/theorems/ab3d6edd-a704-513e-a69e-0faa185bbee6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f4.Thm_GlobalTheory_AdForm_TwDat_Is_lev_chi_eq_one
 -- name    : GlobalTheory.AdForm.TwDat.Is.lev_chi_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:39:21.703314+00:00
 -- url     : https://prove2.me/theorems/aff4aea8-b1e5-5ea9-9762-05153f363e0b

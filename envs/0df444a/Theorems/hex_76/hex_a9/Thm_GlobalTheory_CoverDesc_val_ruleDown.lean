@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a9.Thm_GlobalTheory_CoverDesc_val_ruleDown
 -- name    : GlobalTheory.CoverDesc.val_ruleDown
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:46:26.314485+00:00
 -- url     : https://prove2.me/theorems/76a9e112-b5a5-597f-998b-bf02845d2d83

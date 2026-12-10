@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_99.Thm_GlobalTheory_T_stalk_ideal_represents_closed_subscheme
 -- name    : GlobalTheory.T.stalk_ideal_represents_closed_subscheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:42:31.408956+00:00
 -- url     : https://prove2.me/theorems/1899f637-54a0-5d24-9183-68dca7dfdeae

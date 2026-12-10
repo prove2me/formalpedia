@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_bf.Thm_GlobalTheory_ExpTie_w_over_S_real
 -- name    : GlobalTheory.ExpTie.w_over_S_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:25:29.935716+00:00
 -- url     : https://prove2.me/theorems/c3bffa5b-c3fa-5a2a-81de-1802792a42fb

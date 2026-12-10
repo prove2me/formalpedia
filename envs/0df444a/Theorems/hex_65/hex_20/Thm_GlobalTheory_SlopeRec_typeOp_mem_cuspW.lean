@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_20.Thm_GlobalTheory_SlopeRec_typeOp_mem_cuspW
 -- name    : GlobalTheory.SlopeRec.typeOp_mem_cuspW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:01:17.552527+00:00
 -- url     : https://prove2.me/theorems/652087c5-4604-5e3f-81a3-2a2a704710a2

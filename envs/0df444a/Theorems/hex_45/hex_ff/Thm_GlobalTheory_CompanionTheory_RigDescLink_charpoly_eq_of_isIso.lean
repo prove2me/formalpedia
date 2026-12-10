@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ff.Thm_GlobalTheory_CompanionTheory_RigDescLink_charpoly_eq_of_isIso
 -- name    : GlobalTheory.CompanionTheory.RigDescLink.charpoly_eq_of_isIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:12:14.288272+00:00
 -- url     : https://prove2.me/theorems/45ff4248-1d38-540f-9f41-471dc4c7c50d

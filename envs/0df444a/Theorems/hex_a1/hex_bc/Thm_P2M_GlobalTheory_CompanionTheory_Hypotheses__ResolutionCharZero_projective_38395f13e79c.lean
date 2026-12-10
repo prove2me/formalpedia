@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_bc.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__ResolutionCharZero_projective_38395f13e79c
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__ResolutionCharZero_projective_38395f13e79c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:38:59.981619+00:00
 -- url     : https://prove2.me/theorems/a1bc33d5-2ee6-5925-9794-f07d8829e414

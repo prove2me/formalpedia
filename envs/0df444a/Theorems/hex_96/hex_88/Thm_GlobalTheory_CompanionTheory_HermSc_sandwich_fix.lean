@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_88.Thm_GlobalTheory_CompanionTheory_HermSc_sandwich_fix
 -- name    : GlobalTheory.CompanionTheory.HermSc.sandwich_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:57:15.279689+00:00
 -- url     : https://prove2.me/theorems/96889b4b-ed2c-5004-8ab7-19c2f58129e2

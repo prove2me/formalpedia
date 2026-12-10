@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_81.Thm_GlobalTheory_Poinc_Bdd_sq_le_of_forall_nonneg
 -- name    : GlobalTheory.Poinc.Bdd.sq_le_of_forall_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:56:17.756055+00:00
 -- url     : https://prove2.me/theorems/58814a80-4d94-51c6-888a-4d392812954a

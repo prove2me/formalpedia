@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_5f.Thm_GlobalTheory_TwU_AdPins_unmove_iff
 -- name    : GlobalTheory.TwU.AdPins.unmove_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:57:09.45962+00:00
 -- url     : https://prove2.me/theorems/bc5f5c3d-a45e-5980-ba69-e5f029677d18

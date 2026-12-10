@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_66.Thm_GlobalTheory_DeRhamSheaf_exists_isDeRhamSheaf
 -- name    : GlobalTheory.DeRhamSheaf.exists_isDeRhamSheaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:32:29.450987+00:00
 -- url     : https://prove2.me/theorems/b566f759-4805-5368-b4ea-f79a52739815

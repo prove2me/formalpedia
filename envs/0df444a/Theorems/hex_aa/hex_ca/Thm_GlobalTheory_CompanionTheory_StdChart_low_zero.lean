@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ca.Thm_GlobalTheory_CompanionTheory_StdChart_low_zero
 -- name    : GlobalTheory.CompanionTheory.StdChart.low_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:48:34.479708+00:00
 -- url     : https://prove2.me/theorems/aacad996-b822-5207-9d2e-562b85d44b61

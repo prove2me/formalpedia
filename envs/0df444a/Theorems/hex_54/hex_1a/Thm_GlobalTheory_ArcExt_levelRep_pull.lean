@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_1a.Thm_GlobalTheory_ArcExt_levelRep_pull
 -- name    : GlobalTheory.ArcExt.levelRep_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:47:05.173316+00:00
 -- url     : https://prove2.me/theorems/541a85c9-d113-5725-aa64-fceb011c4655

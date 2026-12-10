@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f0.Thm_Formalism_L2_DIV_tupAllUsed_of_TU
 -- name    : Formalism.L2.DIV.tupAllUsed_of_TU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:31:47.143543+00:00
 -- url     : https://prove2.me/theorems/37f0fcb3-c8df-513b-a574-d1e6e397cfd8

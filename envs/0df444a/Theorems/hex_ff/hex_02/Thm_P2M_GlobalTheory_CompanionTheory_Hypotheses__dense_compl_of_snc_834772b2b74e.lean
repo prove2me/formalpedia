@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_02.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__dense_compl_of_snc_834772b2b74e
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__dense_compl_of_snc_834772b2b74e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:15:33.869386+00:00
 -- url     : https://prove2.me/theorems/ff024272-021a-508c-9c08-3959cfa6ef1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_41.Thm_GlobalTheory_secClosed_closedPoint
 -- name    : GlobalTheory.secClosed_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:47:09.336561+00:00
 -- url     : https://prove2.me/theorems/e0412e17-7131-5d47-9ffc-5c9605c9699c

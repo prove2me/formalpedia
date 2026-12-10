@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_aa.Thm_GlobalTheory_PullBig_pull_top_injective
 -- name    : GlobalTheory.PullBig.pull_top_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:54:06.895831+00:00
 -- url     : https://prove2.me/theorems/d0aad96a-e667-5b37-9cf1-553d1f152639

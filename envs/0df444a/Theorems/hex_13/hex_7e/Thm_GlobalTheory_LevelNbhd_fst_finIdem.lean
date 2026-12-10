@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_7e.Thm_GlobalTheory_LevelNbhd_fst_finIdem
 -- name    : GlobalTheory.LevelNbhd.fst_finIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:51:30.753034+00:00
 -- url     : https://prove2.me/theorems/137e42c5-43f1-5574-8963-2553537e560d

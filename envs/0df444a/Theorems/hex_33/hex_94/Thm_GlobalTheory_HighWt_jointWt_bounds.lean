@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_94.Thm_GlobalTheory_HighWt_jointWt_bounds
 -- name    : GlobalTheory.HighWt.jointWt_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:53:30.888699+00:00
 -- url     : https://prove2.me/theorems/339444a2-658d-5fc0-94a0-15ad1de9be12

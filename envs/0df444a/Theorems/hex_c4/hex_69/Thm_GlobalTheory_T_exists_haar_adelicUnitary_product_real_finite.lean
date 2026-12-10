@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_69.Thm_GlobalTheory_T_exists_haar_adelicUnitary_product_real_finite
 -- name    : GlobalTheory.T.exists_haar_adelicUnitary_product_real_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:39:44.424615+00:00
 -- url     : https://prove2.me/theorems/c469234d-14a2-55bc-8b61-f7fd95c64935

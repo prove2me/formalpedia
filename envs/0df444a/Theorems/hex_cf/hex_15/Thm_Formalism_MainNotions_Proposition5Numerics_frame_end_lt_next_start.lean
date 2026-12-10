@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_15.Thm_Formalism_MainNotions_Proposition5Numerics_frame_end_lt_next_start
 -- name    : Formalism.MainNotions.Proposition5Numerics.frame_end_lt_next_start
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:43:04.957478+00:00
 -- url     : https://prove2.me/theorems/cf15794a-15a3-5764-9c89-01d4d282007a

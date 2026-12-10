@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_1b.Thm_GlobalTheory_CompanionTheory_JtUnif_ht_mul_le
 -- name    : GlobalTheory.CompanionTheory.JtUnif.ht_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:36:29.542526+00:00
 -- url     : https://prove2.me/theorems/d51b01c1-257c-5b3d-9fd8-b6efcd65d6ec

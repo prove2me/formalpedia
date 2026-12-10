@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ed.Thm_P2M_PositivityTheory_Rg_Sw_Glob_AW_c__cA_af736f0340b8
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_AW_c__cA_af736f0340b8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:07:28.755894+00:00
 -- url     : https://prove2.me/theorems/31ed0804-a356-549b-b29c-54699ca90f90

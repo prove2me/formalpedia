@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_39.Thm_GlobalTheory_SlopeDesc_logCard_pow
 -- name    : GlobalTheory.SlopeDesc.logCard_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:57:20.734896+00:00
 -- url     : https://prove2.me/theorems/b43902f2-03b6-5504-9bdc-fcf8f7fd8a32

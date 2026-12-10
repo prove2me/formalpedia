@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f7.Thm_PositivityTheory_RgUd_TP_Nil_Four_real_test_function_apply
 -- name    : PositivityTheory.RgUd.TP.Nil.Four.real_test_function_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:41:30.937008+00:00
 -- url     : https://prove2.me/theorems/a0f733da-d2b8-561e-b833-c90fa92e508a

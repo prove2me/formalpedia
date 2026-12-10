@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c5.Thm_GlobalTheory_nfac_inv_le_pow_of_isOrbit_of_perBound
 -- name    : GlobalTheory.nfac_inv_le_pow_of_isOrbit_of_perBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:34:21.469282+00:00
 -- url     : https://prove2.me/theorems/d1c50736-a087-5f99-a3d2-7695b38e09a0

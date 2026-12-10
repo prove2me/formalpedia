@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_79.Thm_Formalism_IndefR_LevelRealisationRankEquality_mu_of_heq
 -- name    : Formalism.IndefR.LevelRealisationRankEquality.mu_of_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:14:35.346418+00:00
 -- url     : https://prove2.me/theorems/9479f72e-acc7-58dd-872f-084e20bca5ff

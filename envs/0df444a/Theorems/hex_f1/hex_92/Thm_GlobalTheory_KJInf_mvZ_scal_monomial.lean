@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_92.Thm_GlobalTheory_KJInf_mvZ_scal_monomial
 -- name    : GlobalTheory.KJInf.mvZ_scal_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:49:57.70168+00:00
 -- url     : https://prove2.me/theorems/f1923546-b45d-58b3-ba38-36f895b9567a

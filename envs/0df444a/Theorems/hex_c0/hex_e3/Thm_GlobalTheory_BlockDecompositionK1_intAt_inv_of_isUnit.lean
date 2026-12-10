@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e3.Thm_GlobalTheory_BlockDecompositionK1_intAt_inv_of_isUnit
 -- name    : GlobalTheory.BlockDecompositionK1.intAt_inv_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:34:49.207513+00:00
 -- url     : https://prove2.me/theorems/c0e32f63-7faa-5132-b0af-7621852cedac

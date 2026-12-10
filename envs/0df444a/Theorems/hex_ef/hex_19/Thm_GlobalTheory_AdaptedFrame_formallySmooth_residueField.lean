@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_19.Thm_GlobalTheory_AdaptedFrame_formallySmooth_residueField
 -- name    : GlobalTheory.AdaptedFrame.formallySmooth_residueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:30:40.596246+00:00
 -- url     : https://prove2.me/theorems/ef195a5b-0493-55e7-bd51-0de40c3459dc

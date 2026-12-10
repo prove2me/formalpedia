@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_0d.Thm_GlobalTheory_CompanionTheory_FlatHilbert90_exists_descent
 -- name    : GlobalTheory.CompanionTheory.FlatHilbert90.exists_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:33:48.945861+00:00
 -- url     : https://prove2.me/theorems/990db261-43dc-55bd-b4f5-b90175bf1267

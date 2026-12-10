@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_79.Thm_GlobalTheory_Core_Mi_Fold_fold_quot
 -- name    : GlobalTheory.Core.Mi.Fold.fold_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:59:51.109487+00:00
 -- url     : https://prove2.me/theorems/6a797c10-a328-564d-9199-eacfe765c8cf

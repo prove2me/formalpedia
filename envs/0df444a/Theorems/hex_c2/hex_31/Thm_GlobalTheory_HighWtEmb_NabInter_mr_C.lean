@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_31.Thm_GlobalTheory_HighWtEmb_NabInter_mr_C
 -- name    : GlobalTheory.HighWtEmb.NabInter.mr_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:26:09.885527+00:00
 -- url     : https://prove2.me/theorems/c231d95e-0c41-5e48-a86e-d09b868e5914

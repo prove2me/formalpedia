@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_8c.Thm_GlobalTheory_LamT_TanRel_tangent_letter_model_relation
 -- name    : GlobalTheory.LamT.TanRel.tangent_letter_model_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:51:46.895414+00:00
 -- url     : https://prove2.me/theorems/b28c9fbe-7fef-5bc7-833c-9d7d5b714f30

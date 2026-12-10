@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_51.Thm_GlobalTheory_Cartier_PullPres_fnOf_app
 -- name    : GlobalTheory.Cartier.PullPres.fnOf_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:32:34.740053+00:00
 -- url     : https://prove2.me/theorems/d9517485-ebc4-5697-9227-0dcc8bb93d7b

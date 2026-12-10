@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_00.Thm_GlobalTheory_nfac_inv_le_pow_of_isOrbit
 -- name    : GlobalTheory.nfac_inv_le_pow_of_isOrbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:26:49.368183+00:00
 -- url     : https://prove2.me/theorems/760014f1-6a9d-59b7-84c1-af360fad979d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c2.Thm_GlobalTheory_T_automorphicForm_GL_uniform_moderate_growth
 -- name    : GlobalTheory.T.automorphicForm_GL_uniform_moderate_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:12:46.433845+00:00
 -- url     : https://prove2.me/theorems/a3c27f70-f743-5344-9976-135efd88cfab

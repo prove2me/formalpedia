@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6d.Thm_GlobalTheory_BigOn_Exp_TwistConditions_and
 -- name    : GlobalTheory.BigOn.Exp.TwistConditions.and
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:23:26.346296+00:00
 -- url     : https://prove2.me/theorems/c66d586d-4b4c-5e8d-ab44-8c68d74f9319

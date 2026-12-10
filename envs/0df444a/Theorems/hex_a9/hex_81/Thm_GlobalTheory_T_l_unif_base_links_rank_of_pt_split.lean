@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_81.Thm_GlobalTheory_T_l_unif_base_links_rank_of_pt_split
 -- name    : GlobalTheory.T.l_unif_base_links_rank_of_pt_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:29:25.516982+00:00
 -- url     : https://prove2.me/theorems/a981c4d6-1135-58f2-95ee-597ebc0913f7

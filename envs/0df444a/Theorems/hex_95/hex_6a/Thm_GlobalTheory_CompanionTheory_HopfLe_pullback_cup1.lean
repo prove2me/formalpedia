@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6a.Thm_GlobalTheory_CompanionTheory_HopfLe_pullback_cup1
 -- name    : GlobalTheory.CompanionTheory.HopfLe.pullback_cup1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:34:35.686956+00:00
 -- url     : https://prove2.me/theorems/956af687-0bd3-5b92-bf38-9cc69d62899a

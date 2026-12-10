@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e1.Thm_GlobalTheory_T_doubled_target_weil_transport_restrict_first_factor
 -- name    : GlobalTheory.T.doubled_target_weil_transport_restrict_first_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:29:04.804353+00:00
 -- url     : https://prove2.me/theorems/a5e11e09-cde8-58a9-b0ec-11706c380d29

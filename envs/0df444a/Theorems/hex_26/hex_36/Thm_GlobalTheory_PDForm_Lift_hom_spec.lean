@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_36.Thm_GlobalTheory_PDForm_Lift_hom_spec
 -- name    : GlobalTheory.PDForm.Lift.hom_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:04:35.391113+00:00
 -- url     : https://prove2.me/theorems/26366d91-2cc2-5ac7-bbc1-c0eda8798169

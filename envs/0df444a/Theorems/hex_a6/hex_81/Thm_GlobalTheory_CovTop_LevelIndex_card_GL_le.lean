@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_81.Thm_GlobalTheory_CovTop_LevelIndex_card_GL_le
 -- name    : GlobalTheory.CovTop.LevelIndex.card_GL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:34:12.99192+00:00
 -- url     : https://prove2.me/theorems/a681e65c-6b5a-5bba-9576-2318b080d224

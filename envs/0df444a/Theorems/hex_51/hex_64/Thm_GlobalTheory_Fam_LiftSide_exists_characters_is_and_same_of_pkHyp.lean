@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_64.Thm_GlobalTheory_Fam_LiftSide_exists_characters_is_and_same_of_pkHyp
 -- name    : GlobalTheory.Fam.LiftSide.exists_characters_is_and_same_of_pkHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:30:25.119343+00:00
 -- url     : https://prove2.me/theorems/5164d732-d313-59de-a4c5-1d97f0f1dc61

@@ -7777,17 +7777,17 @@
 {"parent": "Renaud2019.Parisian.Bridges.smoothCompactGeneratorIntegrable", "child": "AvramDividend.Classical.levyWeight_integrable", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.smoothCompactGeneratorIntegrable", "child": "Noba2018.Periodic.generator_integrand_negative_compact_envelope", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3958", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism_LocalToGlobal_IndefiniteReal_RationalEmbedding", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowLevelMatch", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.star", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__DiscreteSeriesClassificationIff_9075060b63dba916", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFiniteElementConjRowLevelCharacter", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism.FourierDecayAlt.P.DeterminantVectorSums.star", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFiniteElementConjRowLevelCharacterStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism_LocalToGlobal_IndefiniteReal_ZeroPartEigenvalueConvention", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism_LocalToGlobal_IndefiniteReal_EvalTieTOne", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism_LocalToGlobal_IndefiniteReal_RationalEmbedding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowLevelMatch", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.star", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__DiscreteSeriesClassificationIff_9075060b63dba916", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFiniteElementConjRowLevelCharacter", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism.FourierDecayAlt.P.DeterminantVectorSums.star", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFiniteElementConjRowLevelCharacterStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism_LocalToGlobal_IndefiniteReal_ZeroPartEigenvalueConvention", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finite_element_conj_rowLevel_character", "child": "Formalism_LocalToGlobal_IndefiniteReal_EvalTieTOne", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4447", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearBarLocalFunctionalScalar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfComponentTensorAdelicFunctionEqStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearBarLocalFunctionalScalar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplementaryAdelicSchwartzOfNonzeroLocalStatement", "via": ["statement"]}
@@ -14222,18 +14222,18 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k4620", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4115", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4052", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SymplecticPairingLatticeAwaySupportedAtPlaceEqZeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceBaseVacuumDatumExistsUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IndicatorHomSelfDualComponentsSchwartzBruhatStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNsmulMemHomLatticeOfIntegralFrameCoordsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNatMulSplitHalfLatticeCoordinatesIntegralStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SchwartzBruhatMatrixUniformlyLocallyConstantBounStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchrodingerIntertwinerSchwartzBruhatIsTheta", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsSelfDualCLatFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HomLatticeIndicatorOnSplitHalfEqHalfIndicatorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ThetaAtEqSumHeisOfFourierSum", "via": ["statement"]}
+{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SymplecticPairingLatticeAwaySupportedAtPlaceEqZeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceBaseVacuumDatumExistsUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IndicatorHomSelfDualComponentsSchwartzBruhatStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNsmulMemHomLatticeOfIntegralFrameCoordsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNatMulSplitHalfLatticeCoordinatesIntegralStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SchwartzBruhatMatrixUniformlyLocallyConstantBounStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchrodingerIntertwinerSchwartzBruhatIsTheta", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsSelfDualCLatFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HomLatticeIndicatorOnSplitHalfEqHalfIndicatorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.OverProof.overBasic", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ThetaAtEqSumHeisOfFourierSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.OverProof.extFun_latInd", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SymplecticPairingLatticeAwaySupportedAtPlaceEqZeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.OverProof.extFun_latInd", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceBaseVacuumDatumExistsUnique", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.OverProof.extFun_latInd", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IndicatorHomSelfDualComponentsSchwartzBruhatStatement", "via": ["solution", "statement"]}
@@ -18113,184 +18113,184 @@
 {"parent": "GlobalTheory.Mem.R3.LiftBrg.ActQ.exists_actTie", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LevelGroupReductionOntoFiniteGroupSurjectiveStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.LiftBrg.ActQ.exists_actTie", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StdDecoratedLatticeRightTranslateLevelQStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3685", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUnramifiedHeckeCharHalfExponentRestrictQua", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeilVacuumFiniteSelfDualLatticeSplittingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormGaloisEquivariance", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefMapNormEquivariantBasisOfFive", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicShapeIntegralWeightGoodEmbedding", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaVectorTorusAction", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ActLevAndActBC", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EtaCharacterUnramified", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrAtEmb", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism.HermitianLatticeCounting.P.GoodMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolShapeOfOverK", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ResFinEqOneOfAway", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtremalVectorsHolomorphicModelUniqueUpToPhaseStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationFifth", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_MarkAd", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DcOpCommOfCommute", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfConjOnFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_NotIsOfFinOrderUnitQuot", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesThirdStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAdjointScalarParts", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaAtOfIsEtaConj", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsEtaConjUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ConstantUniqueOfEqProduct", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasWeil", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingHomEqOnAdjoinSimple", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HeckeCharEqProdLocalComponentsApproximating", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IdelicCharacterEqProdUnramifiedValueZpowStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingsExistRow", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism_LocalToGlobal_UnitaryNorms_CharUniq", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignFirstStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelPointSmulIntegralOfFourierCoeffNeZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LatticeMarkingAdmissible", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormIntegrality", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormRationality", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaPairCharactersAtLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationSixth", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelExtensionFirst", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaVectorFockVacuum", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNumeratorIdealOfAntiInvariantDivisorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsUnramifiedAtPlaceIdempotentOfHeckeCharUnramifi", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWTie", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefMapNormEquivariantBasis", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SelfDualVectorPairsIntegralFrameColumns", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MulVecMemLatGHat", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesThird", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.DedekindExt.Agree.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IntValuationEqOfMem", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinPartConjMem", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoprimeScalarCentralElement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsUnramifiedEtaTildeOfOddExponentSum", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelCharactersUnramifiedOffLevelPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConjPrincipalFractionalIntegralIdempotentSum", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeilMaximalCompactFockSubstitutionCharacterStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPsiOfOverK", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaActionDeterminantRoot", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SplitOffBadOfSuppSplitOff", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.AutFin.Acts.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GramMapMulInv", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormNonvanishing", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ResEtaHasInfExpOfIsEtaConj", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_RelabelEmbeddingsGoodBijectiveConjCompat", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TensorMapDescent", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IdentityClassLatticeEqSelfDualFrameLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SignForWeilModelFamily", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SelfDualLatticePairingDual", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorEighth", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsSmoothVector", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FiniteAdelicLatticeTransportLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaLiftUniqueUpToUnit", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FnDefC", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_TransformIndicator", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorNinth", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilLatticeVacuumStabilizerSplittingCharacters", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorSixth", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignSecond", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_ZeroNotAdmissibleOfRankPos", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsThetaFunOOfIsVacO", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignFirst", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesFourth", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsFockVacAtOfIsThetaAt", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSelfDualCHLat", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_AbsNormSqOfMulConjEqDifferentIdeal", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteAdelicMatrixMemLatticeOfColumnsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_OfCore", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsFinitePlaceIdempotentBaseChangeAdeles", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FockPolynomialVectorMaximalCompactBasisSubstitut", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormPeriodRelation", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormSignExists", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenMapTranspose", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsReframeVStdOfPosDef", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharFiniteOrderOfTrivialAtInfinity", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelsWeightCompat", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtensionOfLowSmoothLines", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FgOfSmulLe", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CircleEqOneIffOfConj", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FibExtMarked", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SmulMemLatO", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientConjugateThetaForm", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InverseSelfDualFrameStandardSpaceIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneMapTypingsEquiv", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.MoveCalc.Carry.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_StdCharFinitePartRationalEqExpTrace", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsSelfDualCLatFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ActLevMemCuspA", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneSubIdempotentSmulMemLatticeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignSecondStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoprimeScalarForEmbedding", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinTensAlgebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorFirst", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.IsRigFrame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetReducedBlockEqResidueDet", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormSignIndependent", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormHeckeEigen", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ZM.TMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_FkPderivBlockEmbNe", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsBaseChangeFiniteAdeleRingEquiv", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSelfDualCoordLatticeOfSelfDualFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilActionLiftPairStepVectorInvLevelChar", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelPointSmulIntegralOfFourierCoeffNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoreDictionaryGoodAtGoodEmbedding", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PureTensorOInjective", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormScalarExtension", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SupportedSubgroupSplitCommutePrimeIdempotents", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaceIdempotentComponentsConjValuationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MarkingRootsDilationCoprimeLevelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemSpanDetSetIffAdelicLatticeValuationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGalConjEta", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterInfinityExponentGroupLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HeckeCharEqOneOfTrivialFinitePartOne", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationThird", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaPairCharactersAtLevelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IdempotentSumConjSumOrthogonalDvdStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ThetaFockVacuumProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsDualFamilySelfDualHermitianSpace", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationSecond", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsHalfOfBasePins", "via": ["statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUnramifiedHeckeCharHalfExponentRestrictQua", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeilVacuumFiniteSelfDualLatticeSplittingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormGaloisEquivariance", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefMapNormEquivariantBasisOfFive", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicShapeIntegralWeightGoodEmbedding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaVectorTorusAction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ActLevAndActBC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EtaCharacterUnramified", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrAtEmb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism.HermitianLatticeCounting.P.GoodMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolShapeOfOverK", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ResFinEqOneOfAway", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtremalVectorsHolomorphicModelUniqueUpToPhaseStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationFifth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_MarkAd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DcOpCommOfCommute", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfConjOnFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_NotIsOfFinOrderUnitQuot", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesThirdStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAdjointScalarParts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaAtOfIsEtaConj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsEtaConjUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ConstantUniqueOfEqProduct", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasWeil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingHomEqOnAdjoinSimple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HeckeCharEqProdLocalComponentsApproximating", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IdelicCharacterEqProdUnramifiedValueZpowStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingsExistRow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism_LocalToGlobal_UnitaryNorms_CharUniq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignFirstStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelPointSmulIntegralOfFourierCoeffNeZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LatticeMarkingAdmissible", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormIntegrality", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormRationality", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaPairCharactersAtLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationSixth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelExtensionFirst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaVectorFockVacuum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNumeratorIdealOfAntiInvariantDivisorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsUnramifiedAtPlaceIdempotentOfHeckeCharUnramifi", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWTie", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefMapNormEquivariantBasis", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SelfDualVectorPairsIntegralFrameColumns", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MulVecMemLatGHat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesThird", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.DedekindExt.Agree.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IntValuationEqOfMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinPartConjMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoprimeScalarCentralElement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsUnramifiedEtaTildeOfOddExponentSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelCharactersUnramifiedOffLevelPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConjPrincipalFractionalIntegralIdempotentSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeilMaximalCompactFockSubstitutionCharacterStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPsiOfOverK", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaActionDeterminantRoot", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SplitOffBadOfSuppSplitOff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.AutFin.Acts.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GramMapMulInv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormNonvanishing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ResEtaHasInfExpOfIsEtaConj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_RelabelEmbeddingsGoodBijectiveConjCompat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TensorMapDescent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IdentityClassLatticeEqSelfDualFrameLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SignForWeilModelFamily", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SelfDualLatticePairingDual", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorEighth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsSmoothVector", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FiniteAdelicLatticeTransportLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaLiftUniqueUpToUnit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FnDefC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_TransformIndicator", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorNinth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilLatticeVacuumStabilizerSplittingCharacters", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorSixth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignSecond", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_ZeroNotAdmissibleOfRankPos", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsThetaFunOOfIsVacO", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignFirst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesFourth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsFockVacAtOfIsThetaAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSelfDualCHLat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_AbsNormSqOfMulConjEqDifferentIdeal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteAdelicMatrixMemLatticeOfColumnsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_OfCore", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsFinitePlaceIdempotentBaseChangeAdeles", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FockPolynomialVectorMaximalCompactBasisSubstitut", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormPeriodRelation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormSignExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenMapTranspose", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsReframeVStdOfPosDef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharFiniteOrderOfTrivialAtInfinity", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelsWeightCompat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtensionOfLowSmoothLines", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FgOfSmulLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CircleEqOneIffOfConj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FibExtMarked", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SmulMemLatO", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientConjugateThetaForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InverseSelfDualFrameStandardSpaceIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneMapTypingsEquiv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.MoveCalc.Carry.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_StdCharFinitePartRationalEqExpTrace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsSelfDualCLatFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ActLevMemCuspA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneSubIdempotentSmulMemLatticeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignSecondStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoprimeScalarForEmbedding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinTensAlgebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorFirst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.IsRigFrame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetReducedBlockEqResidueDet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormSignIndependent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormHeckeEigen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_FkPderivBlockEmbNe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsBaseChangeFiniteAdeleRingEquiv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSelfDualCoordLatticeOfSelfDualFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilActionLiftPairStepVectorInvLevelChar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelPointSmulIntegralOfFourierCoeffNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoreDictionaryGoodAtGoodEmbedding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PureTensorOInjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormScalarExtension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SupportedSubgroupSplitCommutePrimeIdempotents", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaceIdempotentComponentsConjValuationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MarkingRootsDilationCoprimeLevelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemSpanDetSetIffAdelicLatticeValuationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGalConjEta", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterInfinityExponentGroupLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HeckeCharEqOneOfTrivialFinitePartOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationThird", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaPairCharactersAtLevelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IdempotentSumConjSumOrthogonalDvdStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ThetaFockVacuumProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsDualFamilySelfDualHermitianSpace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationSecond", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsHalfOfBasePins", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4343", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4518", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4392", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -23321,197 +23321,197 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4079", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3932", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3588", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUnramifiedHeckeCharHalfExponentRestrictQua", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeilVacuumFiniteSelfDualLatticeSplittingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormGaloisEquivariance", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefMapNormEquivariantBasisOfFive", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicShapeIntegralWeightGoodEmbedding", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaVectorTorusAction", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ActLevAndActBC", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EtaCharacterUnramified", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrAtEmb", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism.HermitianLatticeCounting.P.GoodMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.FockCompare.Chart.sm", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolShapeOfOverK", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ArcPull.IsFibreIso.fam", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.SqZero.IsAway.ext", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ResFinEqOneOfAway", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtremalVectorsHolomorphicModelUniqueUpToPhaseStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationFifth", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_MarkAd", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DcOpCommOfCommute", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfConjOnFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_NotIsOfFinOrderUnitQuot", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesThirdStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAdjointScalarParts", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaAtOfIsEtaConj", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsEtaConjUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ConstantUniqueOfEqProduct", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasWeil", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingHomEqOnAdjoinSimple", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HeckeCharEqProdLocalComponentsApproximating", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "ReciprocityTheory.L2DbarEstimates.C.ext", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IdelicCharacterEqProdUnramifiedValueZpowStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingsExistRow", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism_LocalToGlobal_UnitaryNorms_CharUniq", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignFirstStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelPointSmulIntegralOfFourierCoeffNeZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LatticeMarkingAdmissible", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormIntegrality", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormRationality", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaPairCharactersAtLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationSixth", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelExtensionFirst", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaVectorFockVacuum", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNumeratorIdealOfAntiInvariantDivisorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsUnramifiedAtPlaceIdempotentOfHeckeCharUnramifi", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.HeckeTate.IsUnimod.ext", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWTie", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefMapNormEquivariantBasis", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SelfDualVectorPairsIntegralFrameColumns", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MulVecMemLatGHat", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesThird", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.DedekindExt.Agree.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IntValuationEqOfMem", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinPartConjMem", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoprimeScalarCentralElement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsUnramifiedEtaTildeOfOddExponentSum", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelCharactersUnramifiedOffLevelPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConjPrincipalFractionalIntegralIdempotentSum", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeilMaximalCompactFockSubstitutionCharacterStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "ReciprocityTheory.L2DbarEstimates.ext", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPsiOfOverK", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaActionDeterminantRoot", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SplitOffBadOfSuppSplitOff", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.AutFin.Acts.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GramMapMulInv", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormNonvanishing", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ResEtaHasInfExpOfIsEtaConj", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_RelabelEmbeddingsGoodBijectiveConjCompat", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TensorMapDescent", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IdentityClassLatticeEqSelfDualFrameLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SignForWeilModelFamily", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SelfDualLatticePairingDual", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorEighth", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsSmoothVector", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.LevCover.RepTors.ext", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FiniteAdelicLatticeTransportLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaLiftUniqueUpToUnit", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FnDefC", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_TransformIndicator", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorNinth", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilLatticeVacuumStabilizerSplittingCharacters", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorSixth", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignSecond", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_ZeroNotAdmissibleOfRankPos", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "ReciprocityTheory.L2DbarEstimates.F.chi", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsThetaFunOOfIsVacO", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignFirst", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesFourth", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsFockVacAtOfIsThetaAt", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSelfDualCHLat", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_AbsNormSqOfMulConjEqDifferentIdeal", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteAdelicMatrixMemLatticeOfColumnsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_OfCore", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsFinitePlaceIdempotentBaseChangeAdeles", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FockPolynomialVectorMaximalCompactBasisSubstitut", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormPeriodRelation", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormSignExists", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenMapTranspose", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "ReciprocityTheory.ChartRestriction.G.DVR.tie", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsReframeVStdOfPosDef", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism.IndefR.FWT.IsChosenExtremalVector.io", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharFiniteOrderOfTrivialAtInfinity", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelsWeightCompat", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtensionOfLowSmoothLines", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FgOfSmulLe", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CircleEqOneIffOfConj", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FibExtMarked", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SmulMemLatO", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientConjugateThetaForm", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InverseSelfDualFrameStandardSpaceIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneMapTypingsEquiv", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.MoveCalc.Carry.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_StdCharFinitePartRationalEqExpTrace", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsSelfDualCLatFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ActLevMemCuspA", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneSubIdempotentSmulMemLatticeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignSecondStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoprimeScalarForEmbedding", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinTensAlgebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorFirst", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.RealWeil.Good.sm", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.IsRigFrame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetReducedBlockEqResidueDet", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormSignIndependent", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormHeckeEigen", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ZM.TMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_FkPderivBlockEmbNe", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsBaseChangeFiniteAdeleRingEquiv", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSelfDualCoordLatticeOfSelfDualFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilActionLiftPairStepVectorInvLevelChar", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelPointSmulIntegralOfFourierCoeffNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoreDictionaryGoodAtGoodEmbedding", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PureTensorOInjective", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormScalarExtension", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SupportedSubgroupSplitCommutePrimeIdempotents", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaceIdempotentComponentsConjValuationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MarkingRootsDilationCoprimeLevelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemSpanDetSetIffAdelicLatticeValuationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGalConjEta", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterInfinityExponentGroupLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HeckeCharEqOneOfTrivialFinitePartOne", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationThird", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaPairCharactersAtLevelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IdempotentSumConjSumOrthogonalDvdStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ThetaFockVacuumProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsDualFamilySelfDualHermitianSpace", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationSecond", "via": ["statement"]}
-{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsHalfOfBasePins", "via": ["statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUnramifiedHeckeCharHalfExponentRestrictQua", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeilVacuumFiniteSelfDualLatticeSplittingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormGaloisEquivariance", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefMapNormEquivariantBasisOfFive", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicShapeIntegralWeightGoodEmbedding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaVectorTorusAction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ActLevAndActBC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EtaCharacterUnramified", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrAtEmb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism.HermitianLatticeCounting.P.GoodMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.FockCompare.Chart.sm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolShapeOfOverK", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ArcPull.IsFibreIso.fam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.SqZero.IsAway.ext", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ResFinEqOneOfAway", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtremalVectorsHolomorphicModelUniqueUpToPhaseStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationFifth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_MarkAd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DcOpCommOfCommute", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfConjOnFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_NotIsOfFinOrderUnitQuot", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesThirdStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAdjointScalarParts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaAtOfIsEtaConj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsEtaConjUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ConstantUniqueOfEqProduct", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasWeil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingHomEqOnAdjoinSimple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HeckeCharEqProdLocalComponentsApproximating", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "ReciprocityTheory.L2DbarEstimates.C.ext", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IdelicCharacterEqProdUnramifiedValueZpowStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingsExistRow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism_LocalToGlobal_UnitaryNorms_CharUniq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignFirstStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelPointSmulIntegralOfFourierCoeffNeZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LatticeMarkingAdmissible", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormIntegrality", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormRationality", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaPairCharactersAtLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationSixth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelExtensionFirst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaVectorFockVacuum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNumeratorIdealOfAntiInvariantDivisorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsUnramifiedAtPlaceIdempotentOfHeckeCharUnramifi", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.HeckeTate.IsUnimod.ext", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWTie", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefMapNormEquivariantBasis", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SelfDualVectorPairsIntegralFrameColumns", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MulVecMemLatGHat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesThird", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.DedekindExt.Agree.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IntValuationEqOfMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinPartConjMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoprimeScalarCentralElement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsUnramifiedEtaTildeOfOddExponentSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelCharactersUnramifiedOffLevelPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConjPrincipalFractionalIntegralIdempotentSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeilMaximalCompactFockSubstitutionCharacterStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "ReciprocityTheory.L2DbarEstimates.ext", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPsiOfOverK", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaActionDeterminantRoot", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SplitOffBadOfSuppSplitOff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.AutFin.Acts.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GramMapMulInv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormNonvanishing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ResEtaHasInfExpOfIsEtaConj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_RelabelEmbeddingsGoodBijectiveConjCompat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TensorMapDescent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IdentityClassLatticeEqSelfDualFrameLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SignForWeilModelFamily", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SelfDualLatticePairingDual", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorEighth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsSmoothVector", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.LevCover.RepTors.ext", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FiniteAdelicLatticeTransportLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaLiftUniqueUpToUnit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FnDefC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_TransformIndicator", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorNinth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilLatticeVacuumStabilizerSplittingCharacters", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorSixth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignSecond", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_ZeroNotAdmissibleOfRankPos", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "ReciprocityTheory.L2DbarEstimates.F.chi", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsThetaFunOOfIsVacO", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignFirst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesFourth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsFockVacAtOfIsThetaAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSelfDualCHLat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_AbsNormSqOfMulConjEqDifferentIdeal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteAdelicMatrixMemLatticeOfColumnsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_OfCore", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsFinitePlaceIdempotentBaseChangeAdeles", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FockPolynomialVectorMaximalCompactBasisSubstitut", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormPeriodRelation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormSignExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenMapTranspose", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "ReciprocityTheory.ChartRestriction.G.DVR.tie", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsReframeVStdOfPosDef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism.IndefR.FWT.IsChosenExtremalVector.io", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharFiniteOrderOfTrivialAtInfinity", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelsWeightCompat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtensionOfLowSmoothLines", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FgOfSmulLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CircleEqOneIffOfConj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FibExtMarked", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SmulMemLatO", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientConjugateThetaForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InverseSelfDualFrameStandardSpaceIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneMapTypingsEquiv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.MoveCalc.Carry.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_StdCharFinitePartRationalEqExpTrace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsSelfDualCLatFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ActLevMemCuspA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneSubIdempotentSmulMemLatticeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignSecondStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoprimeScalarForEmbedding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinTensAlgebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingConjugateOscillatorFirst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.RealWeil.Good.sm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.IsRigFrame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetReducedBlockEqResidueDet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormSignIndependent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormHeckeEigen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_FkPderivBlockEmbNe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsBaseChangeFiniteAdeleRingEquiv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSelfDualCoordLatticeOfSelfDualFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilActionLiftPairStepVectorInvLevelChar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelPointSmulIntegralOfFourierCoeffNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoreDictionaryGoodAtGoodEmbedding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PureTensorOInjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaFormScalarExtension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SupportedSubgroupSplitCommutePrimeIdempotents", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaceIdempotentComponentsConjValuationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MarkingRootsDilationCoprimeLevelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemSpanDetSetIffAdelicLatticeValuationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGalConjEta", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterInfinityExponentGroupLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HeckeCharEqOneOfTrivialFinitePartOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationThird", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaPairCharactersAtLevelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IdempotentSumConjSumOrthogonalDvdStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ThetaFockVacuumProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsDualFamilySelfDualHermitianSpace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateWeilRepresentationSecond", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GalOne.oneMap_of_ext_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsHalfOfBasePins", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_1_6_2_p01", "child": "RamanujanLostNotebook_PartI_shared_eulerF", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_1_6_2_p01", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_1_6_2_p01", "child": "RamanujanLostNotebook_PartI_shared_thetaPhi", "via": ["solution", "statement"]}
@@ -28320,21 +28320,21 @@
 {"parent": "Renaud2019.Parisian.Bridges.correctedResidualGeneratorBound", "child": "AvramDividend.Classical.levyWeight_integrable", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.correctedResidualGeneratorBound", "child": "Renaud2019_Parisian_Model", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.correctedResidualGeneratorBound", "child": "AvramDividend.Classical.levy_large_negative_jump_unit_integrable", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AeZeroOfSmall", "via": ["statement"]}
-{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["statement"]}
-{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["statement"]}
-{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilRepOrthogonalSumEqUnitSmulProductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaFunctionalInvarianceProductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_AdjointIsotropicDecomposition", "via": ["statement"]}
-{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilTensorRuleScalarEqOne", "via": ["statement"]}
-{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["statement"]}
-{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam", "via": ["statement"]}
-{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSplitPlaceHalfHeisenbergInvariantForm", "via": ["statement"]}
-{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeisThetaLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryAdelicCharacterTrivialRatAndSplit", "via": ["statement"]}
-{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
-{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsDetInt", "via": ["statement"]}
-{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["statement"]}
+{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AeZeroOfSmall", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilRepOrthogonalSumEqUnitSmulProductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaFunctionalInvarianceProductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_AdjointIsotropicDecomposition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilTensorRuleScalarEqOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSplitPlaceHalfHeisenbergInvariantForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeisThetaLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryAdelicCharacterTrivialRatAndSplit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsDetInt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TensorScalarOne.tensor_scalar_one", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeSoB.ev_shift_vanish_off_rank", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeSoB.ev_shift_vanish_off_rank", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLinearBarModelTripleStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeSoB.ev_shift_vanish_off_rank", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigBEvaluationIntertwinesTheta", "via": ["solution", "statement"]}

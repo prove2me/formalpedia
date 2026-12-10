@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_53.Thm_GlobalTheory_PtExt_parCoc_spOver
 -- name    : GlobalTheory.PtExt.parCoc_spOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:54:06.380908+00:00
 -- url     : https://prove2.me/theorems/1453ccdf-deae-59de-965a-ac9f14e2a5c4

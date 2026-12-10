@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_30.Thm_GlobalTheory_Nef_centre_place
 -- name    : GlobalTheory.Nef.centre_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:48:29.602059+00:00
 -- url     : https://prove2.me/theorems/4430496e-b846-5a87-a72b-79506fda46a9

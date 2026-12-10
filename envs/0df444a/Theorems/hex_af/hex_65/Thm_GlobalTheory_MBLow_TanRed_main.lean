@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_65.Thm_GlobalTheory_MBLow_TanRed_main
 -- name    : GlobalTheory.MBLow.TanRed.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:07:36.283662+00:00
 -- url     : https://prove2.me/theorems/af65e2c5-34ae-5c4b-95ca-27f5dd0e4560

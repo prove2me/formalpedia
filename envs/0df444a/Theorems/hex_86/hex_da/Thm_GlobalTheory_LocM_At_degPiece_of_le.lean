@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_da.Thm_GlobalTheory_LocM_At_degPiece_of_le
 -- name    : GlobalTheory.LocM.At.degPiece_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:57:05.430379+00:00
 -- url     : https://prove2.me/theorems/86da2186-13ef-54ba-b272-ed88661a5a6c

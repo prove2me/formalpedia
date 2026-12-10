@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5a.Thm_GlobalTheory_UnifAtPlace_exists_unifData
 -- name    : GlobalTheory.UnifAtPlace.exists_unifData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:36:33.683344+00:00
 -- url     : https://prove2.me/theorems/955aca7a-496e-592b-b6f2-21f4c33d6582

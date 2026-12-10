@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_34.Thm_PositivityTheory_Xgp_c_bm_exists_period_chart_periods
 -- name    : PositivityTheory.Xgp.c_bm_exists_period.chart_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:18:45.597635+00:00
 -- url     : https://prove2.me/theorems/eb348eb5-ea20-5d9c-bab5-e6a47a6b6750

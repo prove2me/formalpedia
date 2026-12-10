@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_2f.Thm_GlobalTheory_VB_Lagr_evU_bijective
 -- name    : GlobalTheory.VB.Lagr.evU_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:07:30.983405+00:00
 -- url     : https://prove2.me/theorems/412f916a-4f0f-53bc-95f6-64fb225eeca2

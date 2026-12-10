@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_34.Thm_GlobalTheory_GenCoef_RowSubstSum_evY_genSub
 -- name    : GlobalTheory.GenCoef.RowSubstSum.evY_genSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:22:46.298541+00:00
 -- url     : https://prove2.me/theorems/3234f668-c62a-57ca-8dd5-ea8740fa0ced

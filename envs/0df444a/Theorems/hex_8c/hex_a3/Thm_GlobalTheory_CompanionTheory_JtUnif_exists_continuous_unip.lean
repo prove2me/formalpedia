@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a3.Thm_GlobalTheory_CompanionTheory_JtUnif_exists_continuous_unip
 -- name    : GlobalTheory.CompanionTheory.JtUnif.exists_continuous_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:36:03.431508+00:00
 -- url     : https://prove2.me/theorems/8ca3a25b-bd35-5832-be21-c6efd78541d2

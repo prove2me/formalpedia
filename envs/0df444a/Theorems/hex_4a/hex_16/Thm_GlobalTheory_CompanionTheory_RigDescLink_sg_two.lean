@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_16.Thm_GlobalTheory_CompanionTheory_RigDescLink_sg_two
 -- name    : GlobalTheory.CompanionTheory.RigDescLink.sg_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:08:53.506919+00:00
 -- url     : https://prove2.me/theorems/4a169aae-ca58-521c-8c44-c3076cf43a2a

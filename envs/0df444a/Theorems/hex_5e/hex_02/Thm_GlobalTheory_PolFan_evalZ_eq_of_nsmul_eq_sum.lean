@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_02.Thm_GlobalTheory_PolFan_evalZ_eq_of_nsmul_eq_sum
 -- name    : GlobalTheory.PolFan.evalZ_eq_of_nsmul_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:54:09.19256+00:00
 -- url     : https://prove2.me/theorems/5e02efec-7cb9-5e03-827f-e296cd7944bc

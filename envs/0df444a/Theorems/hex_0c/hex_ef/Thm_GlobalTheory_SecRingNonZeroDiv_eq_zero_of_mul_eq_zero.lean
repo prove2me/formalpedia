@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ef.Thm_GlobalTheory_SecRingNonZeroDiv_eq_zero_of_mul_eq_zero
 -- name    : GlobalTheory.SecRingNonZeroDiv.eq_zero_of_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:55:53.356068+00:00
 -- url     : https://prove2.me/theorems/0cefadfa-9fa0-5a48-8904-3e5dce322afa

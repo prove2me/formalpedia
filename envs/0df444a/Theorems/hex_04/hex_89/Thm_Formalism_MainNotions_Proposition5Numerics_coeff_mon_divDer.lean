@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_89.Thm_Formalism_MainNotions_Proposition5Numerics_coeff_mon_divDer
 -- name    : Formalism.MainNotions.Proposition5Numerics.coeff_mon_divDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:35:16.702727+00:00
 -- url     : https://prove2.me/theorems/04894cef-87eb-59ed-9994-0443335c45fa

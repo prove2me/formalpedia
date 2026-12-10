@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_a9.Thm_UpperTheory_Lit_Rallis_FockFinite_mem_rel_of_isKFinVec
 -- name    : UpperTheory.Lit.Rallis.FockFinite.mem_rel_of_isKFinVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:46:17.088901+00:00
 -- url     : https://prove2.me/theorems/c8a97102-70e9-5a23-a51f-5d3b15640f51

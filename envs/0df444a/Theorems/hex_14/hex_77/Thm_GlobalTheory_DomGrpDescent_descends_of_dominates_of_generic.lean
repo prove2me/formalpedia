@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_77.Thm_GlobalTheory_DomGrpDescent_descends_of_dominates_of_generic
 -- name    : GlobalTheory.DomGrpDescent.descends_of_dominates_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:35:09.484608+00:00
 -- url     : https://prove2.me/theorems/1477998b-991a-500a-83a4-22daf0793538

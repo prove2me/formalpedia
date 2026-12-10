@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e6.Thm_GlobalTheory_CovTop_geoUnitary_tied_alt
 -- name    : GlobalTheory.CovTop.geoUnitary_tied_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:54:11.638575+00:00
 -- url     : https://prove2.me/theorems/d0e6070f-fd43-5b59-b95a-18198341ec7b

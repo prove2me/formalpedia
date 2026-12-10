@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_9a.Thm_GlobalTheory_LBDescent_coboundary_locally_of_cocycle
 -- name    : GlobalTheory.LBDescent.coboundary_locally_of_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:23:15.846802+00:00
 -- url     : https://prove2.me/theorems/3c9a3657-0b2b-5619-90b2-ca9c21b991df

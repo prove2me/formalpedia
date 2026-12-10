@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_8f.Thm_Formalism_L2_DIV_rowGuarded_iff
 -- name    : Formalism.L2.DIV.rowGuarded_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:04:04.088789+00:00
 -- url     : https://prove2.me/theorems/e68f8dd3-40e4-53e1-af32-44e54b9a7f86

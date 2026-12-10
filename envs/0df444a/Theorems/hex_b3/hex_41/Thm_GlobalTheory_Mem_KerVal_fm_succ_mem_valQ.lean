@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_41.Thm_GlobalTheory_Mem_KerVal_fm_succ_mem_valQ
 -- name    : GlobalTheory.Mem.KerVal.fm_succ_mem_valQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:50:00.920623+00:00
 -- url     : https://prove2.me/theorems/b341353d-39f3-58e2-92cb-ac90b7629bd9

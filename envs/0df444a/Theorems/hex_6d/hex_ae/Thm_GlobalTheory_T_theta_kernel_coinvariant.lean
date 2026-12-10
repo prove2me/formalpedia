@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ae.Thm_GlobalTheory_T_theta_kernel_coinvariant
 -- name    : GlobalTheory.T.theta_kernel_coinvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:10:19.923507+00:00
 -- url     : https://prove2.me/theorems/6daeed06-30e4-5d5c-8630-e475a4a7887e

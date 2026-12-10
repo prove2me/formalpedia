@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a1.Thm_GlobalTheory_Pinch_rep_cmp
 -- name    : GlobalTheory.Pinch.rep_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:15:03.180342+00:00
 -- url     : https://prove2.me/theorems/73a1b4a3-0c1d-5cbb-8b80-2288e2655af3

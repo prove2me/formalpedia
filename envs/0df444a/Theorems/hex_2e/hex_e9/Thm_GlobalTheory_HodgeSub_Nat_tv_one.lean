@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e9.Thm_GlobalTheory_HodgeSub_Nat_tv_one
 -- name    : GlobalTheory.HodgeSub.Nat.tv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:44:46.432295+00:00
 -- url     : https://prove2.me/theorems/2ee94d49-b50c-50db-ad79-3afb5ab03ef8

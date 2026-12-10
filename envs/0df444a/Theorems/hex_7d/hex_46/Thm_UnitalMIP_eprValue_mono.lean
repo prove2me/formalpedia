@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_46.Thm_UnitalMIP_eprValue_mono
 -- name    : UnitalMIP.eprValue_mono
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T09:31:48.096921+00:00
 -- url     : https://prove2.me/theorems/7d469f08-5d0e-5993-a822-4b9f3c3e4fed

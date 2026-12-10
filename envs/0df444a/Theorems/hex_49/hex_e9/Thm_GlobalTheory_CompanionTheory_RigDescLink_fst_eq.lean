@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e9.Thm_GlobalTheory_CompanionTheory_RigDescLink_fst_eq
 -- name    : GlobalTheory.CompanionTheory.RigDescLink.fst_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:18:21.221245+00:00
 -- url     : https://prove2.me/theorems/49e95ab0-d8fe-5c12-b156-956e79785ab5

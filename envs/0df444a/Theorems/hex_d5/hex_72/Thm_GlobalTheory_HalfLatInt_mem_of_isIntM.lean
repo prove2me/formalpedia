@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_72.Thm_GlobalTheory_HalfLatInt_mem_of_isIntM
 -- name    : GlobalTheory.HalfLatInt.mem_of_isIntM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:50:59.592713+00:00
 -- url     : https://prove2.me/theorems/d57279d4-2355-50b3-bf87-d00d6e904a7a

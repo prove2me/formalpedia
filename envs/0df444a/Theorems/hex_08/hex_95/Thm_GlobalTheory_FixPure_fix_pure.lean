@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_95.Thm_GlobalTheory_FixPure_fix_pure
 -- name    : GlobalTheory.FixPure.fix_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:51:55.581518+00:00
 -- url     : https://prove2.me/theorems/08951236-b575-57b1-b133-3ab73e7e8b80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_93.Thm_GlobalTheory_T_exists_nowhereZero_section_near_of_flat_trivial
 -- name    : GlobalTheory.T.exists_nowhereZero_section_near_of_flat_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:13:48.284131+00:00
 -- url     : https://prove2.me/theorems/9693ee85-128b-5dc2-a1a5-b0c4e0d9cdf9

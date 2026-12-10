@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_fe.Thm_Formalism_L2_KerInert_KGLt_first_kernel_small_of_frame_twist
 -- name    : Formalism.L2.KerInert.KGLt.first_kernel_small_of_frame_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:42:47.685391+00:00
 -- url     : https://prove2.me/theorems/6ffefbec-d486-57d4-8863-31ef8bc0a59a

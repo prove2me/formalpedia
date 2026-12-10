@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_fc.Thm_GlobalTheory_T_intersectionNumber_curve_of_class_eq_smul_add
 -- name    : GlobalTheory.T.intersectionNumber_curve_of_class_eq_smul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:59:37.379187+00:00
 -- url     : https://prove2.me/theorems/07fcfd46-101e-5bfc-970c-b7627bd325a8

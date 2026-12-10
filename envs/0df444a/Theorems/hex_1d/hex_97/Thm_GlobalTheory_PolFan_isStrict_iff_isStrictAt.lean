@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_97.Thm_GlobalTheory_PolFan_isStrict_iff_isStrictAt
 -- name    : GlobalTheory.PolFan.isStrict_iff_isStrictAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:14:20.655946+00:00
 -- url     : https://prove2.me/theorems/1d973fe1-456f-5eb5-b5ed-d0484e6690a2

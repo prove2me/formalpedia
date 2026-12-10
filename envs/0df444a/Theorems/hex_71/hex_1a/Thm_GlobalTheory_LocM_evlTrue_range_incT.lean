@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1a.Thm_GlobalTheory_LocM_evlTrue_range_incT
 -- name    : GlobalTheory.LocM.evlTrue_range_incT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:16:07.612782+00:00
 -- url     : https://prove2.me/theorems/711a0113-7d53-5df7-b972-d8067f8d6826

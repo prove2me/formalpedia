@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_75.Thm_GlobalTheory_CompanionTheory_MM_sect_w
 -- name    : GlobalTheory.CompanionTheory.MM.sect_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:33:36.580091+00:00
 -- url     : https://prove2.me/theorems/50755d85-0fb8-5295-a1a3-dd4adab28d3e

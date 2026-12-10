@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_49.Thm_GlobalTheory_WeilChange_weilData_differ_by_splitFac
 -- name    : GlobalTheory.WeilChange.weilData_differ_by_splitFac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:28:44.116518+00:00
 -- url     : https://prove2.me/theorems/2c49aecd-e3d3-5a75-988b-25d453687319

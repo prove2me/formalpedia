@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ed.Thm_GlobalTheory_BaseChain_levFn_datY_noQ
 -- name    : GlobalTheory.BaseChain.levFn_datY_noQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:31:47.767039+00:00
 -- url     : https://prove2.me/theorems/e1ed3d89-8230-5cfb-b0c5-4b7302d22fc3

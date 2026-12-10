@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5f.Thm_GlobalTheory_ExpLink_glue_cj
 -- name    : GlobalTheory.ExpLink.glue_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:54:00.206033+00:00
 -- url     : https://prove2.me/theorems/955ff9ff-27d9-5138-8fc2-a6c57dfcfa92

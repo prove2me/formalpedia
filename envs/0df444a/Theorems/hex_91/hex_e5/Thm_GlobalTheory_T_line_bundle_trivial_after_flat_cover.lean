@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e5.Thm_GlobalTheory_T_line_bundle_trivial_after_flat_cover
 -- name    : GlobalTheory.T.line_bundle_trivial_after_flat_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:59:40.664389+00:00
 -- url     : https://prove2.me/theorems/91e5b083-faea-5668-9592-08e534762dff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_cf.Thm_GlobalTheory_OrbitSep_UnipPrime_isNilpotent_sub_one_of_unitri
 -- name    : GlobalTheory.OrbitSep.UnipPrime.isNilpotent_sub_one_of_unitri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:59:18.932227+00:00
 -- url     : https://prove2.me/theorems/43cf6d67-6e78-54dc-a02c-83eb2347c8d5

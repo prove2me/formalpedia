@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_aa.Thm_UpperTheory_Lit_Rallis_ThetaAbsGrowth_modGrowth_of_integrable
 -- name    : UpperTheory.Lit.Rallis.ThetaAbsGrowth.modGrowth_of_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:40:20.893616+00:00
 -- url     : https://prove2.me/theorems/ecaa4044-77a6-5936-97df-f9ee4cfc4326

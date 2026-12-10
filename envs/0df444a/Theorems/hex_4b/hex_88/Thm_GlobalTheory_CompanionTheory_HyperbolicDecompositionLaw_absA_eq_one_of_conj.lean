@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_88.Thm_GlobalTheory_CompanionTheory_HyperbolicDecompositionLaw_absA_eq_one_of_conj
 -- name    : GlobalTheory.CompanionTheory.HyperbolicDecompositionLaw.absA_eq_one_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:00:20.466671+00:00
 -- url     : https://prove2.me/theorems/4b888119-be53-507b-bcff-a4bb92d95060

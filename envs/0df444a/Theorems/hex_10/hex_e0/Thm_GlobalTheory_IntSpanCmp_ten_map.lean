@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e0.Thm_GlobalTheory_IntSpanCmp_ten_map
 -- name    : GlobalTheory.IntSpanCmp.ten_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:46:23.816749+00:00
 -- url     : https://prove2.me/theorems/10e0cfe0-fef5-53e2-a2d2-a258086253da

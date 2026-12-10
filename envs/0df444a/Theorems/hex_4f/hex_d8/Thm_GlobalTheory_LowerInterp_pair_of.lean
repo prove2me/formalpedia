@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d8.Thm_GlobalTheory_LowerInterp_pair_of
 -- name    : GlobalTheory.LowerInterp.pair_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:10:42.167727+00:00
 -- url     : https://prove2.me/theorems/4fd82ed8-002f-5614-90b9-5777f00d4671

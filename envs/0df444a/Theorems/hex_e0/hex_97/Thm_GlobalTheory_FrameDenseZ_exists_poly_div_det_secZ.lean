@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_97.Thm_GlobalTheory_FrameDenseZ_exists_poly_div_det_secZ
 -- name    : GlobalTheory.FrameDenseZ.exists_poly_div_det_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:29:06.231802+00:00
 -- url     : https://prove2.me/theorems/e0979d4a-7832-542a-85da-a285e33f96b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_68.Thm_GlobalTheory_Mem_Col2_MemLat_mem_N_iff
 -- name    : GlobalTheory.Mem.Col2.MemLat.mem_N_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:11:10.249468+00:00
 -- url     : https://prove2.me/theorems/7a686fa6-4330-5b13-bebe-dfa98504aa34

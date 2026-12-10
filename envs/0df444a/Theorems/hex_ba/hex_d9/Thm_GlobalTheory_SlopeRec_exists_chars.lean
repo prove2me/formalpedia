@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d9.Thm_GlobalTheory_SlopeRec_exists_chars
 -- name    : GlobalTheory.SlopeRec.exists_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:39:01.892483+00:00
 -- url     : https://prove2.me/theorems/bad9d897-64b6-5708-b5ce-fb3795c111fc

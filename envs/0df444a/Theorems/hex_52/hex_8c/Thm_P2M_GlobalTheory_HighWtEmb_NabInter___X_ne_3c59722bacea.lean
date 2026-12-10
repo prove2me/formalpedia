@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_8c.Thm_P2M_GlobalTheory_HighWtEmb_NabInter___X_ne_3c59722bacea
 -- name    : P2M_GlobalTheory_HighWtEmb_NabInter___X_ne_3c59722bacea
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:12:47.188746+00:00
 -- url     : https://prove2.me/theorems/528cb1fe-e4c3-559d-83c2-372ef2d257de

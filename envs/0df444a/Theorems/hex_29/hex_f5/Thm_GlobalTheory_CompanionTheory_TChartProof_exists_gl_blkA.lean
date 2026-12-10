@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f5.Thm_GlobalTheory_CompanionTheory_TChartProof_exists_gl_blkA
 -- name    : GlobalTheory.CompanionTheory.TChartProof.exists_gl_blkA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:58:49.025925+00:00
 -- url     : https://prove2.me/theorems/29f59433-d8c2-5408-8f95-0304192c4a03

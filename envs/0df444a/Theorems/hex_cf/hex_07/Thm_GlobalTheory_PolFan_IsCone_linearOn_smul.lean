@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_07.Thm_GlobalTheory_PolFan_IsCone_linearOn_smul
 -- name    : GlobalTheory.PolFan.IsCone.linearOn_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:41:41.052941+00:00
 -- url     : https://prove2.me/theorems/cf07ac64-1f6c-574f-aab1-b488b6628ce9

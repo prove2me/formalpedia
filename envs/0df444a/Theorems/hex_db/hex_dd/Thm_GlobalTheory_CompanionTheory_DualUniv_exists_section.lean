@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_dd.Thm_GlobalTheory_CompanionTheory_DualUniv_exists_section
 -- name    : GlobalTheory.CompanionTheory.DualUniv.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:07:48.934501+00:00
 -- url     : https://prove2.me/theorems/dbdd7cf7-1475-5b37-8193-b16add6ba3af

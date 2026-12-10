@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e2.Thm_GlobalTheory_LocM_evlTrue_incT_injective
 -- name    : GlobalTheory.LocM.evlTrue_incT_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:10:31.619507+00:00
 -- url     : https://prove2.me/theorems/82e21c89-3d41-5090-bdac-f9449bd7be0e

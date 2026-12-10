@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_aa.Thm_GlobalTheory_DetRootRead_exists_adele_equiv_fin
 -- name    : GlobalTheory.DetRootRead.exists_adele_equiv_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:28:18.890037+00:00
 -- url     : https://prove2.me/theorems/87aa5104-c091-59fb-8a8d-c04250349583

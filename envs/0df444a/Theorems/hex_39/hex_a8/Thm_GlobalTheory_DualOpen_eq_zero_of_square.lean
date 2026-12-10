@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_a8.Thm_GlobalTheory_DualOpen_eq_zero_of_square
 -- name    : GlobalTheory.DualOpen.eq_zero_of_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:15:33.090091+00:00
 -- url     : https://prove2.me/theorems/39a855c3-b7fb-50a7-8386-7ad5e216a1b9

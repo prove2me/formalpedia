@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_87.Thm_GlobalTheory_RepLattice_mem_iff_of_carries
 -- name    : GlobalTheory.RepLattice.mem_iff_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:52:14.963061+00:00
 -- url     : https://prove2.me/theorems/b587fbd4-5b5d-5de7-ace3-166f9941b5b7

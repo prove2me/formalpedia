@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ff.Thm_P2M_GlobalTheory_ExpUniqCh0_jetMap_mk__a3db076b5f40
 -- name    : P2M_GlobalTheory_ExpUniqCh0_jetMap_mk__a3db076b5f40
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:09:53.568658+00:00
 -- url     : https://prove2.me/theorems/62ffc140-2de5-5061-96dc-f91beeb983ea

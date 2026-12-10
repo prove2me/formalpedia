@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_55.Thm_GlobalTheory_PtExt_ev_triv_congr
 -- name    : GlobalTheory.PtExt.ev_triv_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:05:36.924183+00:00
 -- url     : https://prove2.me/theorems/44555dc1-37f0-51de-ba25-a0ea05a71c87

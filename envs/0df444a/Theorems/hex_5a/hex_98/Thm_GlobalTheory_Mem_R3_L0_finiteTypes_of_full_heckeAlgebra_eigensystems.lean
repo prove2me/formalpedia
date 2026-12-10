@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_98.Thm_GlobalTheory_Mem_R3_L0_finiteTypes_of_full_heckeAlgebra_eigensystems
 -- name    : GlobalTheory.Mem.R3.L0.finiteTypes_of_full_heckeAlgebra_eigensystems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:18:19.485183+00:00
 -- url     : https://prove2.me/theorems/5a9899d1-60ce-582a-9571-221e83650d29

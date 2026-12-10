@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_db.Thm_Helfgott_cor_9_3_3_char_book
 -- name    : Helfgott.cor_9_3_3_char_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-10T10:13:46.33496+00:00
 -- url     : https://prove2.me/theorems/f0db3474-976e-5ffb-a829-e706e1ec7367

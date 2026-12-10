@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6e.Thm_GlobalTheory_Mem_Col2_TC_isSel_of_heq
 -- name    : GlobalTheory.Mem.Col2.TC.isSel_of_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:50:58.867209+00:00
 -- url     : https://prove2.me/theorems/486eaa64-54b2-5d0d-9d85-572a2dc0ca31

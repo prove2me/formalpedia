@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e3.Thm_GlobalTheory_AscFlatEqui_evalAt_levi
 -- name    : GlobalTheory.AscFlatEqui.evalAt_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:43:35.139092+00:00
 -- url     : https://prove2.me/theorems/e0e3cd02-f540-58e3-88ca-ad1a63d0b7cb

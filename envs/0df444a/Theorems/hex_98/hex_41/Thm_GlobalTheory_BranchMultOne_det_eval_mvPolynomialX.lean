@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_41.Thm_GlobalTheory_BranchMultOne_det_eval_mvPolynomialX
 -- name    : GlobalTheory.BranchMultOne.det_eval_mvPolynomialX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:41:34.469988+00:00
 -- url     : https://prove2.me/theorems/98412fde-e738-5103-bee5-65fe7f56b550

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_34.Thm_GlobalTheory_T_exists_linear_sectionValue_abelianPower
 -- name    : GlobalTheory.T.exists_linear_sectionValue_abelianPower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:17:12.041595+00:00
 -- url     : https://prove2.me/theorems/7834d871-9d7e-53c3-9dd7-c130360cae15

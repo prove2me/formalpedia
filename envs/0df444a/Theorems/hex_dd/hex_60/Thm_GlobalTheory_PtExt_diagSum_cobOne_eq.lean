@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_60.Thm_GlobalTheory_PtExt_diagSum_cobOne_eq
 -- name    : GlobalTheory.PtExt.diagSum_cobOne_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:01:10.129246+00:00
 -- url     : https://prove2.me/theorems/dd602e4b-6694-5b6f-beb3-837c99c8b22c

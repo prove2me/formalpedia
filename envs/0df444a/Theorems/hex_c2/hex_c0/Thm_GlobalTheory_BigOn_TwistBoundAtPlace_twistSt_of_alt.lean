@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c0.Thm_GlobalTheory_BigOn_TwistBoundAtPlace_twistSt_of_alt
 -- name    : GlobalTheory.BigOn.TwistBoundAtPlace.twistSt_of_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:23:22.727987+00:00
 -- url     : https://prove2.me/theorems/c2c01a15-a332-5ae5-8138-7ce14881273f

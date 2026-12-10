@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_27.Thm_GlobalTheory_PerfPairField_eq_zero_of_mem_of_flip_ker
 -- name    : GlobalTheory.PerfPairField.eq_zero_of_mem_of_flip_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:05:00.593462+00:00
 -- url     : https://prove2.me/theorems/2927093f-86f0-555f-aceb-018f75d53029

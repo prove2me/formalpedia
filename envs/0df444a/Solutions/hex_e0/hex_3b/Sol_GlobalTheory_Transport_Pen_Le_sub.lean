@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for GlobalTheory.Transport.Pen.Le.sub
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-10T14:18:45.353324+00:00
+-- url     : https://prove2.me/submissions/d01245d7-bbc6-4251-a8d7-aafe84497d92
+
+import Mathlib
+import Definitions.hex_dd.hex_88.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_SplitPart
+import Definitions.hex_6a.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CongAt
+import Definitions.hex_37.hex_8e.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_MemPrinCongOfSm
+import Definitions.hex_1b.hex_07.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_LastTwoStepsGuarded
+import Definitions.hex_c1.hex_ba.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_SmulCompSmul
+import Definitions.hex_13.hex_82.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BaseFieldsPrimesOk
+import Definitions.hex_fd.hex_8a.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PsiAtTransport
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.Transport GlobalTheory.Transport.Pen
+open Matrix
+variable {k Γ : Type} [Field k] [LinearOrderedCommGroupWithZero Γ] (v : Valuation k Γ) {a b c : ℕ}
+variable {v}
+namespace GlobalTheory.Transport.Pen
+namespace Le
+theorem _root_.solution {A B : Matrix (Fin a) (Fin b) k} (h : Le v A) (h' : Le v B) : Le v (A - B) :=
+  fun i j => Valuation.map_sub_le _ (h i j) (h' i j)
+end Le
+end GlobalTheory.Transport.Pen

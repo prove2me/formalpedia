@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_65.Thm_GlobalTheory_FrameRead_norm_map_le_one_of_isIntegral_int
 -- name    : GlobalTheory.FrameRead.norm_map_le_one_of_isIntegral_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:41:06.919749+00:00
 -- url     : https://prove2.me/theorems/d465ab3f-ce1f-546a-bd3e-73862bd01ef3

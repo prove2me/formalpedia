@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_0d.Thm_Formalism_MainNotions_Proposition5Numerics_k_le_a
 -- name    : Formalism.MainNotions.Proposition5Numerics.k_le_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:49:47.09649+00:00
 -- url     : https://prove2.me/theorems/5b0d269a-73cc-52f0-a1df-ca9a05f21e2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_55.Thm_GlobalTheory_T_flagSpaceComponent_functionField_fg
 -- name    : GlobalTheory.T.flagSpaceComponent_functionField_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:10:27.292958+00:00
 -- url     : https://prove2.me/theorems/a65591dd-1930-56b5-9ef1-18522d4f6f1b

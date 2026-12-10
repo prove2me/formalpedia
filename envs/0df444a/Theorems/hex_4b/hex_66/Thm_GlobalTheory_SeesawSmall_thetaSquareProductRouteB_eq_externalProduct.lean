@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_66.Thm_GlobalTheory_SeesawSmall_thetaSquareProductRouteB_eq_externalProduct
 -- name    : GlobalTheory.SeesawSmall.thetaSquareProductRouteB_eq_externalProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:11:24.227221+00:00
 -- url     : https://prove2.me/theorems/4b665195-730c-5fec-92f4-f52682dcf2bd

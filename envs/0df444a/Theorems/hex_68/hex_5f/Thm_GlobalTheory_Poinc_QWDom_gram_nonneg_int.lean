@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_5f.Thm_GlobalTheory_Poinc_QWDom_gram_nonneg_int
 -- name    : GlobalTheory.Poinc.QWDom.gram_nonneg_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:57:41.855722+00:00
 -- url     : https://prove2.me/theorems/685f2153-ee8a-52b2-b625-ca7f99d8abbf

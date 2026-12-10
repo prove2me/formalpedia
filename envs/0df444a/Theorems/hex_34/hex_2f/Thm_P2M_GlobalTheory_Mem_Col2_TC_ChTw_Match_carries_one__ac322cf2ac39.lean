@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_2f.Thm_P2M_GlobalTheory_Mem_Col2_TC_ChTw_Match_carries_one__ac322cf2ac39
 -- name    : P2M_GlobalTheory_Mem_Col2_TC_ChTw_Match_carries_one__ac322cf2ac39
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:56:44.990148+00:00
 -- url     : https://prove2.me/theorems/342fef03-a600-5557-9e26-2bd304d672d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_36.Thm_GlobalTheory_LocM_KF_coef_frame
 -- name    : GlobalTheory.LocM.KF.coef_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:13:28.524891+00:00
 -- url     : https://prove2.me/theorems/823612f5-1646-54e1-a83e-8ea69f9a0a9e

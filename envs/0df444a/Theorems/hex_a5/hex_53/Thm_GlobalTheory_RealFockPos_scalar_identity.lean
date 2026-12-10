@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_53.Thm_GlobalTheory_RealFockPos_scalar_identity
 -- name    : GlobalTheory.RealFockPos.scalar_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:56:13.069281+00:00
 -- url     : https://prove2.me/theorems/a5530596-3a37-5c36-8a07-891710eb8161

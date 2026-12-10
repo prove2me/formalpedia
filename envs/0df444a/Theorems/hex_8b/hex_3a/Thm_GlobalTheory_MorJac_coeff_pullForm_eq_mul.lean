@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3a.Thm_GlobalTheory_MorJac_coeff_pullForm_eq_mul
 -- name    : GlobalTheory.MorJac.coeff_pullForm_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:20:50.081519+00:00
 -- url     : https://prove2.me/theorems/8b3a91dd-d4dc-5c85-b2b7-fac1ad098f0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_af.Thm_GlobalTheory_Obs_PrimitivePullback_axesPull_injective
 -- name    : GlobalTheory.Obs.PrimitivePullback.axesPull_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:11:16.682094+00:00
 -- url     : https://prove2.me/theorems/beaf84bd-fdb2-56f3-a339-677b3be17ac0

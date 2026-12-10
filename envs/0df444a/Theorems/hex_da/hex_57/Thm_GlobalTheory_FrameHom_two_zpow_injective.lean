@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_57.Thm_GlobalTheory_FrameHom_two_zpow_injective
 -- name    : GlobalTheory.FrameHom.two_zpow_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:54:06.807402+00:00
 -- url     : https://prove2.me/theorems/da574998-ea1e-586a-aa0d-f6e2d362bddc

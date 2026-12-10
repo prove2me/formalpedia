@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_cc.Thm_GlobalTheory_PDivGroup_range_relFrob_eq_span
 -- name    : GlobalTheory.PDivGroup.range_relFrob_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:05:52.903927+00:00
 -- url     : https://prove2.me/theorems/12cc9745-ddd0-57ae-9a76-2a52acf48395

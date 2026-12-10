@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_dd.Thm_GlobalTheory_CuspStabFin_isCuspForm_act
 -- name    : GlobalTheory.CuspStabFin.isCuspForm_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:10:49.46208+00:00
 -- url     : https://prove2.me/theorems/f2ddae74-03a1-50d1-ab4f-0578493e34fd

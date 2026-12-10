@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_73.Thm_GlobalTheory_LocM_evlTrue_kap
 -- name    : GlobalTheory.LocM.evlTrue_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:10:26.746324+00:00
 -- url     : https://prove2.me/theorems/72733c91-d312-5006-90aa-baae8c5725ca

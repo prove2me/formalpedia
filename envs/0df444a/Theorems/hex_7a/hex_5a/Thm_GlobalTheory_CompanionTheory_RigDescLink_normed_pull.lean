@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_5a.Thm_GlobalTheory_CompanionTheory_RigDescLink_normed_pull
 -- name    : GlobalTheory.CompanionTheory.RigDescLink.normed_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:09:21.542778+00:00
 -- url     : https://prove2.me/theorems/7a5a7a0d-5f30-576d-867f-10fcd817c829

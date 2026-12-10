@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_61.Thm_GlobalTheory_KapStep_kapStep
 -- name    : GlobalTheory.KapStep.kapStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:53:45.923588+00:00
 -- url     : https://prove2.me/theorems/256169c5-4d17-5b9f-bfa1-4a5cb81968fb

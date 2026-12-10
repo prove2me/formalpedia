@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0a.Thm_GlobalTheory_PolFan_IsCone_isPartOfBasis_level
 -- name    : GlobalTheory.PolFan.IsCone.isPartOfBasis_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:41:01.532468+00:00
 -- url     : https://prove2.me/theorems/040acb53-b045-575e-9b46-2f86ba160322

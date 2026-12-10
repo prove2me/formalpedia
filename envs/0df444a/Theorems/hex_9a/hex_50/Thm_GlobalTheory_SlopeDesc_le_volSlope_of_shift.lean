@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_50.Thm_GlobalTheory_SlopeDesc_le_volSlope_of_shift
 -- name    : GlobalTheory.SlopeDesc.le_volSlope_of_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:06:55.682732+00:00
 -- url     : https://prove2.me/theorems/9a5062c5-b303-5162-bb1b-dc0fd0653fef

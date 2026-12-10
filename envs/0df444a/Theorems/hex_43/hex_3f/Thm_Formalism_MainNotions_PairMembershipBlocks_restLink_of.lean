@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_3f.Thm_Formalism_MainNotions_PairMembershipBlocks_restLink_of
 -- name    : Formalism.MainNotions.PairMembershipBlocks.restLink_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:47:35.709229+00:00
 -- url     : https://prove2.me/theorems/433f56de-8fa6-5dbc-a866-60860291f687

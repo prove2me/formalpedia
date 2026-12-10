@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_cd.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_hasRes_zero
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.hasRes_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:29:13.600663+00:00
 -- url     : https://prove2.me/theorems/7acddee4-0947-5c0f-bfca-262ead291e4c

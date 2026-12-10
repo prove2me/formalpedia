@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_4c.Thm_GlobalTheory_PDivGroup_absFrob_rig_rigOfOmega
 -- name    : GlobalTheory.PDivGroup.absFrob_rig_rigOfOmega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:05:07.39494+00:00
 -- url     : https://prove2.me/theorems/414c01ef-5ced-5793-97a9-93816b04ee3d

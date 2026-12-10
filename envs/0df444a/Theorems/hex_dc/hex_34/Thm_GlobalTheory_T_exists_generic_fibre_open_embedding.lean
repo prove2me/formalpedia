@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_34.Thm_GlobalTheory_T_exists_generic_fibre_open_embedding
 -- name    : GlobalTheory.T.exists_generic_fibre_open_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:20:07.356111+00:00
 -- url     : https://prove2.me/theorems/dc341404-0287-5d41-a7dd-c8219279bb22

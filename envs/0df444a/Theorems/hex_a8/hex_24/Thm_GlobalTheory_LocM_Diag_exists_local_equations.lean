@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_24.Thm_GlobalTheory_LocM_Diag_exists_local_equations
 -- name    : GlobalTheory.LocM.Diag.exists_local_equations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:48:20.90193+00:00
 -- url     : https://prove2.me/theorems/a824c18b-5a0b-5ee8-80e3-4b615cea95fc

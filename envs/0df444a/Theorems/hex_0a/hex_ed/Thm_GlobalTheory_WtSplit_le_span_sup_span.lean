@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ed.Thm_GlobalTheory_WtSplit_le_span_sup_span
 -- name    : GlobalTheory.WtSplit.le_span_sup_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:37:22.738748+00:00
 -- url     : https://prove2.me/theorems/0aed43cc-256d-5ad8-a668-0a4e27bcf574

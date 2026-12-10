@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_53.Thm_GlobalTheory_ReadAtBase_map_mt_conj
 -- name    : GlobalTheory.ReadAtBase.map_mt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:54:01.789633+00:00
 -- url     : https://prove2.me/theorems/695309c1-62db-5167-855c-3dade4db3031

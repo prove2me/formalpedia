@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_13.Thm_GlobalTheory_T_smallExtension_dualNumber_fibreProduct_affineMilnorSquare
 -- name    : GlobalTheory.T.smallExtension_dualNumber_fibreProduct_affineMilnorSquare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:15:35.869614+00:00
 -- url     : https://prove2.me/theorems/60137d56-388a-5d34-9741-2656b37f78f9

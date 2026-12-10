@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_53.Thm_GlobalTheory_AdForm_StdSteps_even_N
 -- name    : GlobalTheory.AdForm.StdSteps.even_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:37:37.286205+00:00
 -- url     : https://prove2.me/theorems/90534eda-abf3-5b05-ad65-16c1cdf1a1af

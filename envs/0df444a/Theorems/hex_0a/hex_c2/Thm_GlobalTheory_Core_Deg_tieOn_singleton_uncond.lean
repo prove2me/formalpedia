@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c2.Thm_GlobalTheory_Core_Deg_tieOn_singleton_uncond
 -- name    : GlobalTheory.Core.Deg.tieOn_singleton_uncond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:16:48.318344+00:00
 -- url     : https://prove2.me/theorems/0ac24b00-48c1-5576-8c0e-ba8df9b01116

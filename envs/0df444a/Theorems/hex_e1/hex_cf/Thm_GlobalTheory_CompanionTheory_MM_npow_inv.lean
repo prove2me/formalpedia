@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_cf.Thm_GlobalTheory_CompanionTheory_MM_npow_inv
 -- name    : GlobalTheory.CompanionTheory.MM.npow_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:23:14.523793+00:00
 -- url     : https://prove2.me/theorems/e1cf0db2-875b-53eb-83fc-53ade1ddb135

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_11.Thm_GlobalTheory_ChangeVarPi_map_symm_eq_smul
 -- name    : GlobalTheory.ChangeVarPi.map_symm_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:12:01.431525+00:00
 -- url     : https://prove2.me/theorems/5a11d5a4-fec8-5ab8-a65a-c0827dc12d2f

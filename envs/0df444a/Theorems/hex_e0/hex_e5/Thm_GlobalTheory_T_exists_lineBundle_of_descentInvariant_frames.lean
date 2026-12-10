@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e5.Thm_GlobalTheory_T_exists_lineBundle_of_descentInvariant_frames
 -- name    : GlobalTheory.T.exists_lineBundle_of_descentInvariant_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:15:55.808734+00:00
 -- url     : https://prove2.me/theorems/e0e52d53-2ad7-50bd-8797-e1c71fe9ea55

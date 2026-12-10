@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_45.Thm_GlobalTheory_Fam_PlaceSep_not_two_primes_mem
 -- name    : GlobalTheory.Fam.PlaceSep.not_two_primes_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:11:25.25249+00:00
 -- url     : https://prove2.me/theorems/9645e2df-6714-5c79-98eb-13fb047355c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7b.Thm_GlobalTheory_ConjExt_exists_chain
 -- name    : GlobalTheory.ConjExt.exists_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:35:35.480718+00:00
 -- url     : https://prove2.me/theorems/007b52b1-521e-5444-b040-168691dca23f

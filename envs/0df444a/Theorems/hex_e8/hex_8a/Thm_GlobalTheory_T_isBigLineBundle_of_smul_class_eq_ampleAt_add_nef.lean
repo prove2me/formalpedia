@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8a.Thm_GlobalTheory_T_isBigLineBundle_of_smul_class_eq_ampleAt_add_nef
 -- name    : GlobalTheory.T.isBigLineBundle_of_smul_class_eq_ampleAt_add_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:40:08.26988+00:00
 -- url     : https://prove2.me/theorems/e88a36e7-c1b3-54ef-a565-977992bbf4f2

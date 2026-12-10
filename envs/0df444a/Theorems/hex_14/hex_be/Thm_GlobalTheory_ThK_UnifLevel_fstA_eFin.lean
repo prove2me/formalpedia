@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_be.Thm_GlobalTheory_ThK_UnifLevel_fstA_eFin
 -- name    : GlobalTheory.ThK.UnifLevel.fstA_eFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:59:30.568532+00:00
 -- url     : https://prove2.me/theorems/14be36e8-e93b-5d92-996f-fda94436fcc9

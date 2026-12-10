@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_d3.Thm_GlobalTheory_relabel_cong
 -- name    : GlobalTheory.relabel_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:59:38.342067+00:00
 -- url     : https://prove2.me/theorems/3fd3c9c0-eab4-5bcd-8915-5533a405595d

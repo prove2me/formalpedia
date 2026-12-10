@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_45.Thm_GlobalTheory_FrameTriv_intEmb_injective
 -- name    : GlobalTheory.FrameTriv.intEmb_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:40:53.004206+00:00
 -- url     : https://prove2.me/theorems/9a45bf22-0e31-5469-a1f1-0dcad2085bf4

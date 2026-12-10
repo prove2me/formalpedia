@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_5f.Thm_LevelTowerAlt_Val_torus_lift
 -- name    : LevelTowerAlt.Val.torus_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:11:50.16451+00:00
 -- url     : https://prove2.me/theorems/dd5f7657-5bb6-5afa-a839-6a90c9f8fecd

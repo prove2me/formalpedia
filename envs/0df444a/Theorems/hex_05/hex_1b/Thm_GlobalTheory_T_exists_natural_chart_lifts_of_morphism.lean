@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_1b.Thm_GlobalTheory_T_exists_natural_chart_lifts_of_morphism
 -- name    : GlobalTheory.T.exists_natural_chart_lifts_of_morphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:27:15.802932+00:00
 -- url     : https://prove2.me/theorems/051bca65-75c9-5df2-8cf7-4b5b00405677

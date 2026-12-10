@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_dd.Thm_GlobalTheory_AdForm_PinColT_vacT
 -- name    : GlobalTheory.AdForm.PinColT.vacT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:32:07.060282+00:00
 -- url     : https://prove2.me/theorems/53ddbef7-1635-59cb-8583-73eeeafdae9d

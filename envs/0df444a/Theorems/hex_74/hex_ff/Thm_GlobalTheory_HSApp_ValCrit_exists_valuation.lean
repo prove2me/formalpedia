@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ff.Thm_GlobalTheory_HSApp_ValCrit_exists_valuation
 -- name    : GlobalTheory.HSApp.ValCrit.exists_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:51:38.513613+00:00
 -- url     : https://prove2.me/theorems/74ff397b-5c9f-5ead-a4e4-14dba8e4b7fc

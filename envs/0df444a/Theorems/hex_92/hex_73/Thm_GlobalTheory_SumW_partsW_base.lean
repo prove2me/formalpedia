@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_73.Thm_GlobalTheory_SumW_partsW_base
 -- name    : GlobalTheory.SumW.partsW_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:25:06.1159+00:00
 -- url     : https://prove2.me/theorems/9273c8ab-da2b-52b5-87de-32cff3fef14d

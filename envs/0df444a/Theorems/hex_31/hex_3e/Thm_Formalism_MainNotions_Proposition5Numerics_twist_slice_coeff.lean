@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_3e.Thm_Formalism_MainNotions_Proposition5Numerics_twist_slice_coeff
 -- name    : Formalism.MainNotions.Proposition5Numerics.twist_slice_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:53:02.247559+00:00
 -- url     : https://prove2.me/theorems/313ece3e-1f4a-5899-951e-caa338d8c9e7

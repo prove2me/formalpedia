@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ce.Thm_GlobalTheory_LocM_PolFibre_polAt_of_map
 -- name    : GlobalTheory.LocM.PolFibre.polAt_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:46:58.979507+00:00
 -- url     : https://prove2.me/theorems/97cef080-11fb-56de-b38d-0703ff554b2b

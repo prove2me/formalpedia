@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_14.Thm_GlobalTheory_BesMove_om_rat_line
 -- name    : GlobalTheory.BesMove.om_rat_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:47:24.271486+00:00
 -- url     : https://prove2.me/theorems/e3141319-ca4b-5ce7-a957-3310357de7b2

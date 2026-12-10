@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_da.Thm_MindUpload_ReciprocalAudit_reciprocalCalibrationUniqueWithErasureAndError
 -- name    : MindUpload.ReciprocalAudit.reciprocalCalibrationUniqueWithErasureAndError
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-10T12:00:09.999649+00:00
 -- url     : https://prove2.me/theorems/01da1035-e988-5be5-ba63-666cb0c9b8b2

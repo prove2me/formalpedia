@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_af.Thm_GlobalTheory_Mem_Top_Bl_fvalP_eq_FK
 -- name    : GlobalTheory.Mem.Top.Bl.fvalP_eq_FK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:53:42.718482+00:00
 -- url     : https://prove2.me/theorems/78aff473-a72f-58c0-98c5-748ea87da500

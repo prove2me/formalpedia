@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_fd.Thm_GlobalTheory_FinPl_HandInvPf_handFB_smul_om
 -- name    : GlobalTheory.FinPl.HandInvPf.handFB_smul_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:47:28.069674+00:00
 -- url     : https://prove2.me/theorems/65fd55ca-4688-52a4-a19d-68c5928bc14d

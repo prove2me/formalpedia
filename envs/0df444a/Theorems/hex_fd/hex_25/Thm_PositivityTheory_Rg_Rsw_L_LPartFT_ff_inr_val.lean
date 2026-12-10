@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_25.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_ff_inr_val
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.ff_inr_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:56:46.290045+00:00
 -- url     : https://prove2.me/theorems/fd254586-6553-56a2-aa37-a1a8b4e5948f

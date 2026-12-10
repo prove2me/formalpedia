@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a5.Thm_GlobalTheory_T_abelianScheme_crystal_reduces_to_deRham_sqZero
 -- name    : GlobalTheory.T.abelianScheme_crystal_reduces_to_deRham_sqZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:20:32.436477+00:00
 -- url     : https://prove2.me/theorems/9fa5b035-ed6b-5e83-a21e-122781e7e11c

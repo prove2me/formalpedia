@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8b.Thm_GlobalTheory_T_crystalline_eq_deRham_of_smoothLift_comparison
 -- name    : GlobalTheory.T.crystalline_eq_deRham_of_smoothLift_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:14:59.326328+00:00
 -- url     : https://prove2.me/theorems/fd8bfcf7-7e17-50c9-80a1-1d6b44ed9679

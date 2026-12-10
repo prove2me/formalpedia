@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_82.Thm_GlobalTheory_T_definiteSideRealisations_coefMap_differ_rootOfUnity
 -- name    : GlobalTheory.T.definiteSideRealisations_coefMap_differ_rootOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:29:53.142647+00:00
 -- url     : https://prove2.me/theorems/92823c49-45e2-5728-9605-14349a184bf9

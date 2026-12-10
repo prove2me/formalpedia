@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_e5.Thm_GlobalTheory_Mem_Col2_FullDt_isOpen_ker_u1Dt
 -- name    : GlobalTheory.Mem.Col2.FullDt.isOpen_ker_u1Dt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:43:52.068733+00:00
 -- url     : https://prove2.me/theorems/b1e5e6c7-38d1-52e5-97bd-243ab6b89f63

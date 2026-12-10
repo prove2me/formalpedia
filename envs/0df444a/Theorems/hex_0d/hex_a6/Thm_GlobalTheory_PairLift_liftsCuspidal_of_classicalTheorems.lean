@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a6.Thm_GlobalTheory_PairLift_liftsCuspidal_of_classicalTheorems
 -- name    : GlobalTheory.PairLift.liftsCuspidal_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:42:25.341423+00:00
 -- url     : https://prove2.me/theorems/0da63b64-39ef-5804-abf7-cbb2a78e8a64

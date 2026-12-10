@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_71.Thm_GlobalTheory_AdForm_VacRead_eq_of_comp
 -- name    : GlobalTheory.AdForm.VacRead.eq_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:10:03.308211+00:00
 -- url     : https://prove2.me/theorems/2071ea0f-ddd4-5f0c-bdbb-9a99ae937852

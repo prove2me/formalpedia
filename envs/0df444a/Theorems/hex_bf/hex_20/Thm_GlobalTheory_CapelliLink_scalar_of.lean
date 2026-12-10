@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_20.Thm_GlobalTheory_CapelliLink_scalar_of
 -- name    : GlobalTheory.CapelliLink.scalar_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:08:26.303386+00:00
 -- url     : https://prove2.me/theorems/bf2074e9-0ae7-5260-9a50-c254d36c3bf3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_3f.Thm_GlobalTheory_UkPart_exists_mult
 -- name    : GlobalTheory.UkPart.exists_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:59:23.039058+00:00
 -- url     : https://prove2.me/theorems/793f55ed-5b3b-50aa-831d-582aa9c67727

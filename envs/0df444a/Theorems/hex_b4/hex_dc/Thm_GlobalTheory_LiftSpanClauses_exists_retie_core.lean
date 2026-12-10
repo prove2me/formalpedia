@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_dc.Thm_GlobalTheory_LiftSpanClauses_exists_retie_core
 -- name    : GlobalTheory.LiftSpanClauses.exists_retie_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:40:18.853865+00:00
 -- url     : https://prove2.me/theorems/b4dcb39e-788f-56c0-b989-eb8b779cc705

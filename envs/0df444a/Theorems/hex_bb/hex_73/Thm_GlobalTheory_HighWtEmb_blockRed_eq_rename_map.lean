@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_73.Thm_GlobalTheory_HighWtEmb_blockRed_eq_rename_map
 -- name    : GlobalTheory.HighWtEmb.blockRed_eq_rename_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:24:14.314264+00:00
 -- url     : https://prove2.me/theorems/bb73b36f-2ab5-5ffc-bb18-a0f8e16fe84e

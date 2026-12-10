@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_6b.Thm_GlobalTheory_ConjClassSum_conjFun_iff
 -- name    : GlobalTheory.ConjClassSum.conjFun_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:24:44.600001+00:00
 -- url     : https://prove2.me/theorems/376bbc8e-236d-5e51-a804-f205b610d853

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_fe.Thm_GlobalTheory_Fam_PlaceInj_under_injective
 -- name    : GlobalTheory.Fam.PlaceInj.under_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:30:57.618948+00:00
 -- url     : https://prove2.me/theorems/cdfee9d0-daaf-53ff-abde-fe50d1787831

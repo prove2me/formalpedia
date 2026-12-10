@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ef.Thm_GlobalTheory_LBObs_isObU_pull
 -- name    : GlobalTheory.LBObs.isObU_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:26:40.826647+00:00
 -- url     : https://prove2.me/theorems/56efabe3-34f2-5daa-b6e4-74e1e47f6076

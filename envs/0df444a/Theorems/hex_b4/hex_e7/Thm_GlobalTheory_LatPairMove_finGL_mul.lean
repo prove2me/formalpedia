@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e7.Thm_GlobalTheory_LatPairMove_finGL_mul
 -- name    : GlobalTheory.LatPairMove.finGL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:52:35.703176+00:00
 -- url     : https://prove2.me/theorems/b4e76d91-9535-59a6-973f-4c50b564cefa

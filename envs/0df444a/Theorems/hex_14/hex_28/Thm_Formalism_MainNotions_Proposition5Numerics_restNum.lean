@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_28.Thm_Formalism_MainNotions_Proposition5Numerics_restNum
 -- name    : Formalism.MainNotions.Proposition5Numerics.restNum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:04:28.66741+00:00
 -- url     : https://prove2.me/theorems/14283f5f-7d28-5e42-b9d1-d92ef5e0a2f8

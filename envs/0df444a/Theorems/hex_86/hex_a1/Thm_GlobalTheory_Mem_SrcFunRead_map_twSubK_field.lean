@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a1.Thm_GlobalTheory_Mem_SrcFunRead_map_twSubK_field
 -- name    : GlobalTheory.Mem.SrcFunRead.map_twSubK_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:50:58.590352+00:00
 -- url     : https://prove2.me/theorems/86a121cf-58bf-5e76-b450-77a289723dbf

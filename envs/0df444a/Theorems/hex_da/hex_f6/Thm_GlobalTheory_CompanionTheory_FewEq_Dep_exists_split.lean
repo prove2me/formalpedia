@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f6.Thm_GlobalTheory_CompanionTheory_FewEq_Dep_exists_split
 -- name    : GlobalTheory.CompanionTheory.FewEq.Dep.exists_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:13:04.431877+00:00
 -- url     : https://prove2.me/theorems/daf67ca9-55f5-545d-b385-2d9a5b73f423

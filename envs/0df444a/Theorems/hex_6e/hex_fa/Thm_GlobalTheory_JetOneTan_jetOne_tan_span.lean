@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_fa.Thm_GlobalTheory_JetOneTan_jetOne_tan_span
 -- name    : GlobalTheory.JetOneTan.jetOne_tan_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:58:24.642627+00:00
 -- url     : https://prove2.me/theorems/6efa50a1-3962-5bf7-a746-91fae677b451

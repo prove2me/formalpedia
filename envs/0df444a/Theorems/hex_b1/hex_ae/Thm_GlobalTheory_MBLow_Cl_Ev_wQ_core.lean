@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ae.Thm_GlobalTheory_MBLow_Cl_Ev_wQ_core
 -- name    : GlobalTheory.MBLow.Cl.Ev.wQ_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:13:15.7829+00:00
 -- url     : https://prove2.me/theorems/b1ae474f-4730-529c-bd09-3e6660ea44f7

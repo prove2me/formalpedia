@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_3d.Thm_GlobalTheory_PDiv_ker_le_range_of_residueField
 -- name    : GlobalTheory.PDiv.ker_le_range_of_residueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:46:58.33767+00:00
 -- url     : https://prove2.me/theorems/973dd429-b249-52e6-a567-f1d8232cf20a

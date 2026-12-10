@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_83.Thm_GlobalTheory_KSFam_ksFamily
 -- name    : GlobalTheory.KSFam.ksFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:05:30.719873+00:00
 -- url     : https://prove2.me/theorems/da83651f-f784-52bd-b10b-3d010db6e7a9

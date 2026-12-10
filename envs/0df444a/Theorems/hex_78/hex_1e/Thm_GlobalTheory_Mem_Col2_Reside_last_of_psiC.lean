@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_1e.Thm_GlobalTheory_Mem_Col2_Reside_last_of_psiC
 -- name    : GlobalTheory.Mem.Col2.Reside.last_of_psiC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:19:50.408852+00:00
 -- url     : https://prove2.me/theorems/781ef279-2808-57e0-aacf-2f86ea696670

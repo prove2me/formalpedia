@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_50.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_block_map
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.block_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:42:29.222815+00:00
 -- url     : https://prove2.me/theorems/4e504253-b68c-56b0-803e-605ef5ae4988

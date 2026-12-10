@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_71.Thm_GlobalTheory_PtExt_Descent_sig_nat
 -- name    : GlobalTheory.PtExt.Descent.sig_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:01:51.10162+00:00
 -- url     : https://prove2.me/theorems/db71430b-563c-5b6d-bb18-039c53ca258f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_5f.Thm_GlobalTheory_CharKer_mul_mul_inv_mul_inv_cancel
 -- name    : GlobalTheory.CharKer.mul_mul_inv_mul_inv_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:24:18.724243+00:00
 -- url     : https://prove2.me/theorems/475fe54f-f3e9-5d81-a727-354916548a85

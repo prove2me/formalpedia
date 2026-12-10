@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_75.Thm_GlobalTheory_TraitProper_isProper_of_lift_genericPoint
 -- name    : GlobalTheory.TraitProper.isProper_of_lift_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:11:21.276405+00:00
 -- url     : https://prove2.me/theorems/e975d55a-6ed4-5b5e-9d3d-dae4fb4de13c

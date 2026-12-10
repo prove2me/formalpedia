@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_39.Thm_GlobalTheory_T_exists_nhds_transportedAction_finite_openSubgroups
 -- name    : GlobalTheory.T.exists_nhds_transportedAction_finite_openSubgroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:26:59.152887+00:00
 -- url     : https://prove2.me/theorems/ea397c9f-bed5-5fe4-acfd-7aafda9bd3e9

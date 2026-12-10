@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_fb.Thm_GlobalTheory_PtExt_CupA_dualVal_eq
 -- name    : GlobalTheory.PtExt.CupA.dualVal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:35:45.205422+00:00
 -- url     : https://prove2.me/theorems/d4fbb779-7c9c-52f7-8242-2a12d26b091f

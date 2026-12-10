@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_3c.Thm_P2M_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Hf_eq__4199ced65ad3
 -- name    : P2M_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Hf_eq__4199ced65ad3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:09:23.298785+00:00
 -- url     : https://prove2.me/theorems/f43c250f-805a-5a1c-a0e2-736b0e74b4aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_25.Thm_GlobalTheory_RowDivMem_rowAct_transvection
 -- name    : GlobalTheory.RowDivMem.rowAct_transvection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:04:10.777567+00:00
 -- url     : https://prove2.me/theorems/fb2586ad-571b-5fea-af0b-55ea661c525b

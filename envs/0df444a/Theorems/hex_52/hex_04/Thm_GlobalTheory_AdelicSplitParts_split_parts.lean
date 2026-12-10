@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_04.Thm_GlobalTheory_AdelicSplitParts_split_parts
 -- name    : GlobalTheory.AdelicSplitParts.split_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:32:34.648156+00:00
 -- url     : https://prove2.me/theorems/52048269-4e5a-52b3-a3ef-b32ab6ae2856

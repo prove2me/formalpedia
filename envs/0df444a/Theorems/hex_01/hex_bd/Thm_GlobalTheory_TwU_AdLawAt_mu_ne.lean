@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_bd.Thm_GlobalTheory_TwU_AdLawAt_mu_ne
 -- name    : GlobalTheory.TwU.AdLawAt.mu_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:27:16.890249+00:00
 -- url     : https://prove2.me/theorems/01bd4a3c-b2ac-5515-a5aa-a505b1e77969

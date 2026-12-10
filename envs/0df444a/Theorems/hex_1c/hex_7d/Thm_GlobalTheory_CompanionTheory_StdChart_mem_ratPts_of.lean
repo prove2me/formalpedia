@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7d.Thm_GlobalTheory_CompanionTheory_StdChart_mem_ratPts_of
 -- name    : GlobalTheory.CompanionTheory.StdChart.mem_ratPts_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:48:42.00191+00:00
 -- url     : https://prove2.me/theorems/1c7d8565-b1fa-515d-9b46-66300eaaada3

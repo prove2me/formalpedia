@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_2a.Thm_GlobalTheory_CompanionTheory_BlockCapelliWords_rho_capWord
 -- name    : GlobalTheory.CompanionTheory.BlockCapelliWords.rho_capWord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:18:41.77653+00:00
 -- url     : https://prove2.me/theorems/c82a286d-d0e5-5b58-913c-39163a3b5bdc

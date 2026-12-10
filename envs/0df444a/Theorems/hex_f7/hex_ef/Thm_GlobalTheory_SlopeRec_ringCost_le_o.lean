@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ef.Thm_GlobalTheory_SlopeRec_ringCost_le_o
 -- name    : GlobalTheory.SlopeRec.ringCost_le_o
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:57:25.607741+00:00
 -- url     : https://prove2.me/theorems/f7efedce-214e-50c7-a109-647534bc871b

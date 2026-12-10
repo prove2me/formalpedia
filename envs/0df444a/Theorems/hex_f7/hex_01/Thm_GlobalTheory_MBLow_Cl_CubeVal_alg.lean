@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_01.Thm_GlobalTheory_MBLow_Cl_CubeVal_alg
 -- name    : GlobalTheory.MBLow.Cl.CubeVal.alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:08:00.623052+00:00
 -- url     : https://prove2.me/theorems/f701eb96-ad19-5787-ada7-e53b743fcba0

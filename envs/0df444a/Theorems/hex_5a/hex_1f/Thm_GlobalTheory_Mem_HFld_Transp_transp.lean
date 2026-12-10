@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_1f.Thm_GlobalTheory_Mem_HFld_Transp_transp
 -- name    : GlobalTheory.Mem.HFld.Transp.transp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:27:11.899676+00:00
 -- url     : https://prove2.me/theorems/5a1f28c2-9f64-500b-aeb6-3c62a2788de9

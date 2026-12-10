@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b7.Thm_GlobalTheory_LocM_Cht_evAt_fromSpecStalk
 -- name    : GlobalTheory.LocM.Cht.evAt_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:13:06.191168+00:00
 -- url     : https://prove2.me/theorems/93b70f8c-5995-5b0e-a399-555ff6bdd9f9

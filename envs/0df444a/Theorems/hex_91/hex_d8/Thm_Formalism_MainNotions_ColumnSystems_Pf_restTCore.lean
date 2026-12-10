@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d8.Thm_Formalism_MainNotions_ColumnSystems_Pf_restTCore
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.restTCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:20:46.128898+00:00
 -- url     : https://prove2.me/theorems/91d81699-00a3-5afe-ac3a-86ae24e13294

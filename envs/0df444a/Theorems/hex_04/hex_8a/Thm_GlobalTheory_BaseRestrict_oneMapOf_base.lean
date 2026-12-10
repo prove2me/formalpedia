@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_8a.Thm_GlobalTheory_BaseRestrict_oneMapOf_base
 -- name    : GlobalTheory.BaseRestrict.oneMapOf_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:19:43.941495+00:00
 -- url     : https://prove2.me/theorems/048ab2b4-1517-5ac5-ba9f-6006ce217093

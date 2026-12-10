@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_52.Thm_Formalism_L2_Ker_Cd_mmSelfDual
 -- name    : Formalism.L2.Ker.Cd.mmSelfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:50:29.592475+00:00
 -- url     : https://prove2.me/theorems/7c528dda-0fbb-52f1-a435-becda852a0a4

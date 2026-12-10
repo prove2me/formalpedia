@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_70.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_CorrPsh_affInv_self
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.CorrPsh.affInv_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:15:40.385487+00:00
 -- url     : https://prove2.me/theorems/7270d768-9559-5641-bad3-9abc9cee12ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_73.Thm_GlobalTheory_DRFlag_Spez_flagAt_specialise
 -- name    : GlobalTheory.DRFlag.Spez.flagAt_specialise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:35:17.914323+00:00
 -- url     : https://prove2.me/theorems/4a736d0c-5943-56a0-a9df-e4914cde0c9a

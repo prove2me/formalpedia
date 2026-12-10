@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_76.Thm_Formalism_MainNotions_ColumnSystems_Pf_ioD_Eplus
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ioD_Eplus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:40:42.353404+00:00
 -- url     : https://prove2.me/theorems/8d76f613-47a3-557e-b605-87f030eab3e7

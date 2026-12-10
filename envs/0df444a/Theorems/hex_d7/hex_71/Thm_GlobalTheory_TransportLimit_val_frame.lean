@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_71.Thm_GlobalTheory_TransportLimit_val_frame
 -- name    : GlobalTheory.TransportLimit.val_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:05:26.043679+00:00
 -- url     : https://prove2.me/theorems/d771a9e6-245f-5a1c-9737-d50d6d64cc2e

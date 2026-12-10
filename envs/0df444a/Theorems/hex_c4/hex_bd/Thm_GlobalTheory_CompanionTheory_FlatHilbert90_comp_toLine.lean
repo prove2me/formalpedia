@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_bd.Thm_GlobalTheory_CompanionTheory_FlatHilbert90_comp_toLine
 -- name    : GlobalTheory.CompanionTheory.FlatHilbert90.comp_toLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:32:48.425739+00:00
 -- url     : https://prove2.me/theorems/c4bd6b21-602d-513b-923a-6cda4f3e9b4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_39.Thm_GlobalTheory_PrincipalCongruenceLevelK1_intAt_shift
 -- name    : GlobalTheory.PrincipalCongruenceLevelK1.intAt_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:51:27.00158+00:00
 -- url     : https://prove2.me/theorems/0d396d43-df1e-559f-ad59-e16d533fcf7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_5b.Thm_GlobalTheory_AnisoCovol_compactSpace_cent
 -- name    : GlobalTheory.AnisoCovol.compactSpace_cent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:54:15.707571+00:00
 -- url     : https://prove2.me/theorems/a45b16b3-0790-5205-9a9f-aba4be97aa8b

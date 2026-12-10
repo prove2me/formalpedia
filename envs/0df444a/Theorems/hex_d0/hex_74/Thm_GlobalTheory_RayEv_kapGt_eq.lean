@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_74.Thm_GlobalTheory_RayEv_kapGt_eq
 -- name    : GlobalTheory.RayEv.kapGt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:07:26.894485+00:00
 -- url     : https://prove2.me/theorems/d074df47-f5d2-5088-b902-9b4f6e243a80

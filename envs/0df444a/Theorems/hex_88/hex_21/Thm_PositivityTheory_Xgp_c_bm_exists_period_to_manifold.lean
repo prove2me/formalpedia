@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_21.Thm_PositivityTheory_Xgp_c_bm_exists_period_to_manifold
 -- name    : PositivityTheory.Xgp.c_bm_exists_period.to_manifold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:18:36.340683+00:00
 -- url     : https://prove2.me/theorems/8821633b-cb7b-5362-86b4-a47a831cc645

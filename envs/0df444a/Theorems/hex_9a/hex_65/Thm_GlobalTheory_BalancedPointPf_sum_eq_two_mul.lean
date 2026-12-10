@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_65.Thm_GlobalTheory_BalancedPointPf_sum_eq_two_mul
 -- name    : GlobalTheory.BalancedPointPf.sum_eq_two_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:27:35.266437+00:00
 -- url     : https://prove2.me/theorems/9a655781-395f-5f66-b0bd-df8d66094bc1

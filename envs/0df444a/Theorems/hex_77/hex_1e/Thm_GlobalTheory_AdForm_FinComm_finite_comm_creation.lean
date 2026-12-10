@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_1e.Thm_GlobalTheory_AdForm_FinComm_finite_comm_creation
 -- name    : GlobalTheory.AdForm.FinComm.finite_comm_creation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:30:45.837515+00:00
 -- url     : https://prove2.me/theorems/771e3e48-faa6-58e0-a3af-19b5696bce9a

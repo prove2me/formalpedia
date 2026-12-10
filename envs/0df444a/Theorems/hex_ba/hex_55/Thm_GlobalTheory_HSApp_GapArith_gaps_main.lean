@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_55.Thm_GlobalTheory_HSApp_GapArith_gaps_main
 -- name    : GlobalTheory.HSApp.GapArith.gaps_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:56:52.532484+00:00
 -- url     : https://prove2.me/theorems/ba553d2d-f58c-53ef-86b7-4f64fa8d053b

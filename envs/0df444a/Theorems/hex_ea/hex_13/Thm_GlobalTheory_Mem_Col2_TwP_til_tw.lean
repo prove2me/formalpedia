@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_13.Thm_GlobalTheory_Mem_Col2_TwP_til_tw
 -- name    : GlobalTheory.Mem.Col2.TwP.til_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:08:59.600701+00:00
 -- url     : https://prove2.me/theorems/ea13cff3-4f0a-5f90-836d-c34bb79001e3

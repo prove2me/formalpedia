@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ee.Thm_GlobalTheory_FrameRead_LiftEquiv_scalar_eq
 -- name    : GlobalTheory.FrameRead.LiftEquiv.scalar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:08:29.361017+00:00
 -- url     : https://prove2.me/theorems/c6ee30b6-8c86-583e-b9bf-1be6b94cb187

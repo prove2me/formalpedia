@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_6a.Thm_GlobalTheory_RealSpan_span_rhoK_infU
 -- name    : GlobalTheory.RealSpan.span_rhoK_infU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:54:44.368753+00:00
 -- url     : https://prove2.me/theorems/816a1fc8-d624-53f1-b6fa-9c8636df29dc

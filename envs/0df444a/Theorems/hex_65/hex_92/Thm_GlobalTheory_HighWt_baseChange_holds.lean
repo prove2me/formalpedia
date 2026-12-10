@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_92.Thm_GlobalTheory_HighWt_baseChange_holds
 -- name    : GlobalTheory.HighWt.baseChange_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:47:38.085325+00:00
 -- url     : https://prove2.me/theorems/6592fed0-d71d-5d9d-8047-2d679a0a1a94

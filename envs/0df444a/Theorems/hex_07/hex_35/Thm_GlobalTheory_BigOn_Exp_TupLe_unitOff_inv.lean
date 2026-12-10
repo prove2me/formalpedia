@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_35.Thm_GlobalTheory_BigOn_Exp_TupLe_unitOff_inv
 -- name    : GlobalTheory.BigOn.Exp.TupLe.unitOff_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:18:04.373656+00:00
 -- url     : https://prove2.me/theorems/073538ff-d916-5862-99f0-97573cc405b5

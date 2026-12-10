@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b6.Thm_GlobalTheory_SeeSaw_coordHom_val
 -- name    : GlobalTheory.SeeSaw.coordHom_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:37:19.651247+00:00
 -- url     : https://prove2.me/theorems/0fb66866-da2b-53b1-b90c-9c5511670bf5

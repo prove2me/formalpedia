@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d9.Thm_GlobalTheory_CompanionTheory_TrivFlat_few_gens
 -- name    : GlobalTheory.CompanionTheory.TrivFlat.few_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:02:17.675596+00:00
 -- url     : https://prove2.me/theorems/a7d910e8-be6c-5a95-b20e-82143b061e79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f3.Thm_GlobalTheory_TanFibre_existsUnique_tanEv
 -- name    : GlobalTheory.TanFibre.existsUnique_tanEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:51:13.750602+00:00
 -- url     : https://prove2.me/theorems/a5f36d5a-89c9-5fa6-8896-066a89881d44

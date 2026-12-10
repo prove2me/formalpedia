@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ea.Thm_GlobalTheory_SlopeRec_htPrimes_eq_badPrimes
 -- name    : GlobalTheory.SlopeRec.htPrimes_eq_badPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:08:14.382673+00:00
 -- url     : https://prove2.me/theorems/bbea0ac7-06cf-5b98-b6b1-95a7681f67c3

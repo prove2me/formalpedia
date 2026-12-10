@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ce.Thm_GlobalTheory_T_columnDimension_window_three_of_columnCount
 -- name    : GlobalTheory.T.columnDimension_window_three_of_columnCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:04:00.010586+00:00
 -- url     : https://prove2.me/theorems/3dce1c9a-da3f-58c4-878f-3afba2437555

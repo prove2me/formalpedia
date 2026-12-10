@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_9c.Thm_GlobalTheory_Pinch_SemiLoc_exists_secFam_isUnit_germ
 -- name    : GlobalTheory.Pinch.SemiLoc.exists_secFam_isUnit_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:58:09.257694+00:00
 -- url     : https://prove2.me/theorems/ae9cc37a-01e6-5a3a-8d43-b112e193017f

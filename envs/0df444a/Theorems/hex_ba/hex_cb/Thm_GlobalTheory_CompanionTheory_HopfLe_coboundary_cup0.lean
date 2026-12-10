@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_cb.Thm_GlobalTheory_CompanionTheory_HopfLe_coboundary_cup0
 -- name    : GlobalTheory.CompanionTheory.HopfLe.coboundary_cup0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:14:34.386473+00:00
 -- url     : https://prove2.me/theorems/bacb6c1e-b7bf-5d30-8cc0-80838a79a3db

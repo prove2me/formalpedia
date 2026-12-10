@@ -7,7 +7,7 @@
 -- title:
 --   err.h, ERR_get_error and ERR_clear_error — allocate only the thread's error state; the load image holds no block
 -- statement:
---   Three conjuncts (bundle `AeadNoLeaksBoringssl_Spec`):
+--   Three conjuncts (bundle [`AeadNoLeaksBoringssl_Spec`](https://prove2.me/theorems/46115906-24b3-58aa-9aee-f3e952d429b2)):
 --   - `publicOkAll "ERR_get_error" (errQueueSpec …)` and `publicOkAll "ERR_clear_error" (errQueueSpec …)` (frames 4,240 and 4,224 bytes): each is an export and meets the contract of `ERR_put_error` (`putErrorSpec`): from `libState repC env o`, it returns with the library's blocks grown at most by the thread-local array and the error state, with an error state when the threads interface is reliable and there is room for creating it, and the trace grown by allocator events that, replayed from `o`'s blocks, leave exactly the blocks after; or the process ends for lack of memory, only when there is no room. Both look the error state up and create it on a thread that has none, so even `ERR_get_error` on a fresh thread allocates 440 bytes, kept until the thread exits.
 --   - `InitOk repC`: for every environment, the load image of the library's writable data objects (all zero) together with the C library's capacity for one more thread-specific data key entails `repC env .none`: a program starts with the library holding no block.
 -- source:

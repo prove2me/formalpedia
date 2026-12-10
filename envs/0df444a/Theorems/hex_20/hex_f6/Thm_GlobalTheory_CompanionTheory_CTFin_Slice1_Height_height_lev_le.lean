@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f6.Thm_GlobalTheory_CompanionTheory_CTFin_Slice1_Height_height_lev_le
 -- name    : GlobalTheory.CompanionTheory.CTFin.Slice1.Height.height_lev_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:38:27.074308+00:00
 -- url     : https://prove2.me/theorems/20f682db-03f6-542f-8222-c5ed24b9a67d

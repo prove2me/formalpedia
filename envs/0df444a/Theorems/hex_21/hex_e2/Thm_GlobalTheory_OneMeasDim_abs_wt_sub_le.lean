@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e2.Thm_GlobalTheory_OneMeasDim_abs_wt_sub_le
 -- name    : GlobalTheory.OneMeasDim.abs_wt_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:31:37.552832+00:00
 -- url     : https://prove2.me/theorems/21e24430-9672-5f81-b99d-cd922731ffff

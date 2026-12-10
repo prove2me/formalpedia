@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_bf.Thm_GlobalTheory_CompanionTheory_SigL_main
 -- name    : GlobalTheory.CompanionTheory.SigL.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:52:00.042836+00:00
 -- url     : https://prove2.me/theorems/22bf5780-e51b-56a9-9bc5-48626b653907

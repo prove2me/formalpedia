@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_6e.Thm_GlobalTheory_RefSum_HalfSplit_symm
 -- name    : GlobalTheory.RefSum.HalfSplit.symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:17:24.49762+00:00
 -- url     : https://prove2.me/theorems/c36e3ba9-1758-5404-bb73-a791025a4831

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c3.Thm_GlobalTheory_Poinc_exists_common
 -- name    : GlobalTheory.Poinc.exists_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:35:48.783945+00:00
 -- url     : https://prove2.me/theorems/d4c35a1a-355e-5348-9b85-a918c9cef218

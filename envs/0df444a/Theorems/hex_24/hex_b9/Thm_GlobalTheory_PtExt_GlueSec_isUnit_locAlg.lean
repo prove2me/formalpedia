@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b9.Thm_GlobalTheory_PtExt_GlueSec_isUnit_locAlg
 -- name    : GlobalTheory.PtExt.GlueSec.isUnit_locAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:26:31.081964+00:00
 -- url     : https://prove2.me/theorems/24b9d54b-6ba4-5c54-b834-0d6cd199122a

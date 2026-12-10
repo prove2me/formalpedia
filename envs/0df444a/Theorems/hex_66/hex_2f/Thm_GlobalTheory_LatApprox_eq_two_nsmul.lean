@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_2f.Thm_GlobalTheory_LatApprox_eq_two_nsmul
 -- name    : GlobalTheory.LatApprox.eq_two_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:15:48.879359+00:00
 -- url     : https://prove2.me/theorems/662fefe4-0033-5813-9c69-9a0c155f312e

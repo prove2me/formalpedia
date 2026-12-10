@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e0.Thm_GlobalTheory_TwU_latK_eq_map
 -- name    : GlobalTheory.TwU.latK_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:36:49.093384+00:00
 -- url     : https://prove2.me/theorems/3ce0e5ef-18f2-50c1-9ac6-a56925e0d818

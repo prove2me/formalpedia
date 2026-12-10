@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_23.Thm_GlobalTheory_HighWt_grpA_inv_mul
 -- name    : GlobalTheory.HighWt.grpA_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:54:05.494425+00:00
 -- url     : https://prove2.me/theorems/0d236fb4-5a8b-5381-ac1f-7fdd4580f63b

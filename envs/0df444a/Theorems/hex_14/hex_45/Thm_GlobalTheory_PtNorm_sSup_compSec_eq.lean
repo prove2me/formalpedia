@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_45.Thm_GlobalTheory_PtNorm_sSup_compSec_eq
 -- name    : GlobalTheory.PtNorm.sSup_compSec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:06:20.726106+00:00
 -- url     : https://prove2.me/theorems/1445e5f5-49d7-5767-90c1-9b609ecd437b

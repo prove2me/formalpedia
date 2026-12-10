@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c8.Thm_GlobalTheory_Mem_SrcFunRead_eq_of_eval_invertible
 -- name    : GlobalTheory.Mem.SrcFunRead.eq_of_eval_invertible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:55:50.321623+00:00
 -- url     : https://prove2.me/theorems/64c85a21-2853-577f-9a15-32f32f70fce2

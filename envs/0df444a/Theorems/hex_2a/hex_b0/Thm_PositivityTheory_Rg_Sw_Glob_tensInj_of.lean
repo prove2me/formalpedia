@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b0.Thm_PositivityTheory_Rg_Sw_Glob_tensInj_of
 -- name    : PositivityTheory.Rg.Sw.Glob.tensInj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:28:44.946527+00:00
 -- url     : https://prove2.me/theorems/2ab0f024-cc94-536c-b3a0-c2ae41f9092c

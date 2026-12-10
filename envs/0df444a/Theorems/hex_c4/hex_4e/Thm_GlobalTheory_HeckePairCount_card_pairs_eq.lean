@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4e.Thm_GlobalTheory_HeckePairCount_card_pairs_eq
 -- name    : GlobalTheory.HeckePairCount.card_pairs_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:21:40.342263+00:00
 -- url     : https://prove2.me/theorems/c44ef334-52ce-5aa6-8ff6-f3c7e52b7cfb

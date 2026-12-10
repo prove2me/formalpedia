@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_46.Thm_GlobalTheory_CompanionTheory_PerfVB_liftSemi_piS_bijective
 -- name    : GlobalTheory.CompanionTheory.PerfVB.liftSemi_piS_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:14:46.899549+00:00
 -- url     : https://prove2.me/theorems/28463d20-8eff-5711-9652-6eec8bcbfc4a

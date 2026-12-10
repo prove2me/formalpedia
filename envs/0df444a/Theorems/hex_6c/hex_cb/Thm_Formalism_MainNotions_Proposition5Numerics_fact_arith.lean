@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_cb.Thm_Formalism_MainNotions_Proposition5Numerics_fact_arith
 -- name    : Formalism.MainNotions.Proposition5Numerics.fact_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:36:27.668876+00:00
 -- url     : https://prove2.me/theorems/6ccb0a06-73a4-5941-a50c-f7e3510b84ce

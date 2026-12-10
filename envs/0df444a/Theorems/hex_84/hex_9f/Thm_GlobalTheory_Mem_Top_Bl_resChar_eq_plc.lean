@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_9f.Thm_GlobalTheory_Mem_Top_Bl_resChar_eq_plc
 -- name    : GlobalTheory.Mem.Top.Bl.resChar_eq_plc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:53:44.275784+00:00
 -- url     : https://prove2.me/theorems/849fe2a6-291d-5b70-a443-520dc6af5f34

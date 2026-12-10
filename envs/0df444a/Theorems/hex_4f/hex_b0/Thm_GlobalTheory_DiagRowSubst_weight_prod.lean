@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b0.Thm_GlobalTheory_DiagRowSubst_weight_prod
 -- name    : GlobalTheory.DiagRowSubst.weight_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:51:21.773075+00:00
 -- url     : https://prove2.me/theorems/4fb02377-532b-5fd4-ab94-cd2ecdb23135

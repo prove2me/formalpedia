@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_fa.Thm_GlobalTheory_ThK_DiffLevel_I_mul_of_fix
 -- name    : GlobalTheory.ThK.DiffLevel.I_mul_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:59:53.898524+00:00
 -- url     : https://prove2.me/theorems/06fa5307-603b-55d7-a7be-a9460bafce17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f9.Thm_GlobalTheory_T_iterates_span_consecutive_spaces
 -- name    : GlobalTheory.T.iterates_span_consecutive_spaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:56:10.195226+00:00
 -- url     : https://prove2.me/theorems/abf971f3-8e86-5f5f-b6de-2d4cf0bfd0fa

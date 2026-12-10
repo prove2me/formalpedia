@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_dc.Thm_GlobalTheory_HighWtEmb_NabInter_span_gen_empty
 -- name    : GlobalTheory.HighWtEmb.NabInter.span_gen_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:20:34.417078+00:00
 -- url     : https://prove2.me/theorems/abdc47b6-583c-5a16-9899-f3ff337b7ddf

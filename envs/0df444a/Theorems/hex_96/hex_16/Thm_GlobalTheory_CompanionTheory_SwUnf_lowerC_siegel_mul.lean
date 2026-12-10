@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_16.Thm_GlobalTheory_CompanionTheory_SwUnf_lowerC_siegel_mul
 -- name    : GlobalTheory.CompanionTheory.SwUnf.lowerC_siegel_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:08:42.612482+00:00
 -- url     : https://prove2.me/theorems/9616b6fa-c3c6-5d95-b02e-4c765129c662

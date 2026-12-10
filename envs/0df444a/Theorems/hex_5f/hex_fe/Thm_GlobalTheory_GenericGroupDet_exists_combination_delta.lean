@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_fe.Thm_GlobalTheory_GenericGroupDet_exists_combination_delta
 -- name    : GlobalTheory.GenericGroupDet.exists_combination_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:54:45.143518+00:00
 -- url     : https://prove2.me/theorems/5ffe286b-046c-52d0-b7c0-73ab7d608036

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_82.Thm_GlobalTheory_CompanionTheory_RigDescLink_exists_normed
 -- name    : GlobalTheory.CompanionTheory.RigDescLink.exists_normed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:08:23.663968+00:00
 -- url     : https://prove2.me/theorems/da82f03e-ceaa-5f9c-9fd3-e5ed006fd0b8

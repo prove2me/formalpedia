@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b0.Thm_GlobalTheory_FockIsotypic_totalDegree_fockSubst_le
 -- name    : GlobalTheory.FockIsotypic.totalDegree_fockSubst_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:06:35.09705+00:00
 -- url     : https://prove2.me/theorems/76b0c187-9805-5590-8c67-039e353256cf

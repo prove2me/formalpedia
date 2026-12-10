@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e4.Thm_GlobalTheory_T_offBaseGram_termSum_invariant_rationalFlagUnipotent
 -- name    : GlobalTheory.T.offBaseGram_termSum_invariant_rationalFlagUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:24:03.594659+00:00
 -- url     : https://prove2.me/theorems/5ce4508d-4638-5bd8-bea3-8669a746e15a

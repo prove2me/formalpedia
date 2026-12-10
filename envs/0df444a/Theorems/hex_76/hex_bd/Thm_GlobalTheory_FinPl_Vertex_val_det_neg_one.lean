@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_bd.Thm_GlobalTheory_FinPl_Vertex_val_det_neg_one
 -- name    : GlobalTheory.FinPl.Vertex.val_det_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:24:12.902961+00:00
 -- url     : https://prove2.me/theorems/76bda86d-0324-5253-8913-fd4f2016651c

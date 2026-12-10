@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_75.Thm_GlobalTheory_HSApp_cnorm_mulVec_eq
 -- name    : GlobalTheory.HSApp.cnorm_mulVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:49:20.64228+00:00
 -- url     : https://prove2.me/theorems/f47564e9-f6ce-54d6-be4a-ac224df2768d

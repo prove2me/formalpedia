@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1c.Thm_GlobalTheory_Core_Rk_RowRead_rowEmb_span
 -- name    : GlobalTheory.Core.Rk.RowRead.rowEmb_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:34:49.075238+00:00
 -- url     : https://prove2.me/theorems/e51cc030-3054-58f3-bfcc-a90e2d1a87d0

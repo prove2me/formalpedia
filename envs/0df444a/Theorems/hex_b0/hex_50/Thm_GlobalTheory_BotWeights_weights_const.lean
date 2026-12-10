@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_50.Thm_GlobalTheory_BotWeights_weights_const
 -- name    : GlobalTheory.BotWeights.weights_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:38:36.40369+00:00
 -- url     : https://prove2.me/theorems/b050a676-52e9-5ffa-9b94-38f74a9373ec

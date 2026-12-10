@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a5.Thm_GlobalTheory_VacScalar_psi_ne
 -- name    : GlobalTheory.VacScalar.psi_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:36:06.443611+00:00
 -- url     : https://prove2.me/theorems/77a52033-5922-591b-b60c-ffceee7e3ff8

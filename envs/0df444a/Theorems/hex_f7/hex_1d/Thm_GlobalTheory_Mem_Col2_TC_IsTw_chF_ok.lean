@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1d.Thm_GlobalTheory_Mem_Col2_TC_IsTw_chF_ok
 -- name    : GlobalTheory.Mem.Col2.TC.IsTw.chF_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:44:03.874035+00:00
 -- url     : https://prove2.me/theorems/f71d13e4-0659-5d68-a23b-374f3cfd6888

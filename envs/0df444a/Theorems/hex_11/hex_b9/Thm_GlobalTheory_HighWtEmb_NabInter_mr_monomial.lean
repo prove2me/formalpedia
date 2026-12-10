@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b9.Thm_GlobalTheory_HighWtEmb_NabInter_mr_monomial
 -- name    : GlobalTheory.HighWtEmb.NabInter.mr_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:25:17.419075+00:00
 -- url     : https://prove2.me/theorems/11b961f7-45ba-58d4-94ed-c846e901f70d

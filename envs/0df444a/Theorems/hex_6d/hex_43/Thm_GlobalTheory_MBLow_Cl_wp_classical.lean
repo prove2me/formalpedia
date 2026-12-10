@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_43.Thm_GlobalTheory_MBLow_Cl_wp_classical
 -- name    : GlobalTheory.MBLow.Cl.wp_classical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:08:45.560922+00:00
 -- url     : https://prove2.me/theorems/6d439665-9b33-593f-b4ec-87acb2daa24a

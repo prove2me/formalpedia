@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_5c.Thm_GlobalTheory_T_leaf_bound_alt
 -- name    : GlobalTheory.T.leaf_bound_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:11:02.38017+00:00
 -- url     : https://prove2.me/theorems/a35c961d-2790-53b5-aff8-bc47c3344a59

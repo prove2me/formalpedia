@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_24.Thm_GlobalTheory_CompanionTheory_KLFinite_kFinite
 -- name    : GlobalTheory.CompanionTheory.KLFinite.kFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:09:32.814397+00:00
 -- url     : https://prove2.me/theorems/b72414f9-9425-58cb-90c3-c828a4553ad3

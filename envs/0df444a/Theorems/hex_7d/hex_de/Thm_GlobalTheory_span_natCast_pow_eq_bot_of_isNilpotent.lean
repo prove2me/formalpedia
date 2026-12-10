@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_de.Thm_GlobalTheory_span_natCast_pow_eq_bot_of_isNilpotent
 -- name    : GlobalTheory.span_natCast_pow_eq_bot_of_isNilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:01:40.551361+00:00
 -- url     : https://prove2.me/theorems/7dde54e3-acc2-5604-bc59-f6060e0ee6f7

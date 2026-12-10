@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_6d.Thm_GlobalTheory_CompanionTheory_FJE_LawW_blkA_qm
 -- name    : GlobalTheory.CompanionTheory.FJE.LawW.blkA_qm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:56:59.216235+00:00
 -- url     : https://prove2.me/theorems/436d981c-115f-592f-b7da-601c679571eb

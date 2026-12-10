@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5b.Thm_GlobalTheory_NeatUnip_iter_comp
 -- name    : GlobalTheory.NeatUnip.iter_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:58:41.961463+00:00
 -- url     : https://prove2.me/theorems/ce5b0c9f-d74c-5793-80ed-d785f44c621e

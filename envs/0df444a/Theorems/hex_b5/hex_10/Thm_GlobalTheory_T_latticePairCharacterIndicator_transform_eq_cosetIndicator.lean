@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_10.Thm_GlobalTheory_T_latticePairCharacterIndicator_transform_eq_cosetIndicator
 -- name    : GlobalTheory.T.latticePairCharacterIndicator_transform_eq_cosetIndicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:23:34.298226+00:00
 -- url     : https://prove2.me/theorems/b5104b60-7240-55bc-ae3a-60bafce60d76

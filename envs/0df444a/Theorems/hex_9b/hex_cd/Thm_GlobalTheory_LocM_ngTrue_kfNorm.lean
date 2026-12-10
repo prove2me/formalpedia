@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_cd.Thm_GlobalTheory_LocM_ngTrue_kfNorm
 -- name    : GlobalTheory.LocM.ngTrue_kfNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:08:34.511486+00:00
 -- url     : https://prove2.me/theorems/9bcda7b4-46ae-52f2-a09d-a7540ce535db

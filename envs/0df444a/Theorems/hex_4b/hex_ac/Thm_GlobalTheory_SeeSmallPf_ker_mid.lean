@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ac.Thm_GlobalTheory_SeeSmallPf_ker_mid
 -- name    : GlobalTheory.SeeSmallPf.ker_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:36:31.756892+00:00
 -- url     : https://prove2.me/theorems/4bac1eff-6e49-5dc9-85e8-693ab576d23a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9a.Thm_GlobalTheory_Core_Cls_SelC_Joints_sig_piG_mem
 -- name    : GlobalTheory.Core.Cls.SelC.Joints.sig_piG_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:57:13.964472+00:00
 -- url     : https://prove2.me/theorems/c09a435e-879f-5f3e-9c3b-0051cad14057

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_46.Thm_GlobalTheory_levelHyp_totallySplit_unipotent
 -- name    : GlobalTheory.levelHyp_totallySplit_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:45:05.009847+00:00
 -- url     : https://prove2.me/theorems/d3467bbc-066e-5fc2-bc9e-131947ce0d3c

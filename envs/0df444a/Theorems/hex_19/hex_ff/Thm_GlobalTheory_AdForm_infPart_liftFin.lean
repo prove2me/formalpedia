@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ff.Thm_GlobalTheory_AdForm_infPart_liftFin
 -- name    : GlobalTheory.AdForm.infPart_liftFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:31:44.970728+00:00
 -- url     : https://prove2.me/theorems/19ff3833-65f7-550e-b89a-01ec4148ca12

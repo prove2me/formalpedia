@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a4.Thm_GlobalTheory_TraceLattice_clauses_of_onTie
 -- name    : GlobalTheory.TraceLattice.clauses_of_onTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:22:14.014395+00:00
 -- url     : https://prove2.me/theorems/a5a43505-c769-5fcc-a761-31d98fe488ab

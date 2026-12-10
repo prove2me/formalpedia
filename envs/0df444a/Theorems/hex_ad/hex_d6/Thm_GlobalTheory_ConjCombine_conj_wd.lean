@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d6.Thm_GlobalTheory_ConjCombine_conj_wd
 -- name    : GlobalTheory.ConjCombine.conj_wd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:22:59.668678+00:00
 -- url     : https://prove2.me/theorems/add6b830-45fe-5423-a325-18f5b48ac629

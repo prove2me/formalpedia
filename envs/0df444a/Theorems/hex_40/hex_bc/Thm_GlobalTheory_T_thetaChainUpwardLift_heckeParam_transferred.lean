@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_bc.Thm_GlobalTheory_T_thetaChainUpwardLift_heckeParam_transferred
 -- name    : GlobalTheory.T.thetaChainUpwardLift_heckeParam_transferred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:13:50.632913+00:00
 -- url     : https://prove2.me/theorems/40bc0a94-709a-58b0-a1aa-b73ab661f918

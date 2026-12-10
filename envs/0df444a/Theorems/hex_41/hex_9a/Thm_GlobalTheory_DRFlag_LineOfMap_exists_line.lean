@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9a.Thm_GlobalTheory_DRFlag_LineOfMap_exists_line
 -- name    : GlobalTheory.DRFlag.LineOfMap.exists_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:18:28.106697+00:00
 -- url     : https://prove2.me/theorems/419a6696-245e-5870-9cb4-a137be41dd34

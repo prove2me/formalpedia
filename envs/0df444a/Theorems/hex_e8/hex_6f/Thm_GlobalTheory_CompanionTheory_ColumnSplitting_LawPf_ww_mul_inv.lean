@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6f.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_LawPf_ww_mul_inv
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.LawPf.ww_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:48:00.055043+00:00
 -- url     : https://prove2.me/theorems/e86f93fa-1b96-50ff-9c6d-7a4d7e045dc1

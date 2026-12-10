@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_41.Thm_P2M_GlobalTheory_CompanionTheory_IwaAd_npow_inv__e38959c5af8d
 -- name    : P2M_GlobalTheory_CompanionTheory_IwaAd_npow_inv__e38959c5af8d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:02:24.431013+00:00
 -- url     : https://prove2.me/theorems/66415841-ff28-57d6-bb42-c3e9aa450ba8

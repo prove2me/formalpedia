@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_fa.Thm_GlobalTheory_DetRootRead_read_of_equiv
 -- name    : GlobalTheory.DetRootRead.read_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:36:36.67623+00:00
 -- url     : https://prove2.me/theorems/a9faf707-9564-5cfc-b47d-fa9875ae9b96

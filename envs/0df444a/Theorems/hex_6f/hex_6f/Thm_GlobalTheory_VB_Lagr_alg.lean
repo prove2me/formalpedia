@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_6f.Thm_GlobalTheory_VB_Lagr_alg
 -- name    : GlobalTheory.VB.Lagr.alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:07:09.461567+00:00
 -- url     : https://prove2.me/theorems/6f6f06f7-6e2c-5d66-987a-301cc303f8ad

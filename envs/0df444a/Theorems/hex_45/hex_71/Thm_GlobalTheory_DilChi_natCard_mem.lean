@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_71.Thm_GlobalTheory_DilChi_natCard_mem
 -- name    : GlobalTheory.DilChi.natCard_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:14:01.286968+00:00
 -- url     : https://prove2.me/theorems/457197d9-fd75-5864-a588-b3886f9e7035

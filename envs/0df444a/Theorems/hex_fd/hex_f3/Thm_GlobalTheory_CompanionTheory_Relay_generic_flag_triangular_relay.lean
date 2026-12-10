@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f3.Thm_GlobalTheory_CompanionTheory_Relay_generic_flag_triangular_relay
 -- name    : GlobalTheory.CompanionTheory.Relay.generic_flag_triangular_relay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:15:37.275765+00:00
 -- url     : https://prove2.me/theorems/fdf343dc-8550-57bd-9b99-96dd79b5dff9

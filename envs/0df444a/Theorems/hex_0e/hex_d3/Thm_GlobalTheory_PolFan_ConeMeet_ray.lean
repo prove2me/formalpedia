@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_d3.Thm_GlobalTheory_PolFan_ConeMeet_ray
 -- name    : GlobalTheory.PolFan.ConeMeet.ray
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:53:15.991175+00:00
 -- url     : https://prove2.me/theorems/0ed330a6-554c-5ff5-9228-fcf89ed2d1a0

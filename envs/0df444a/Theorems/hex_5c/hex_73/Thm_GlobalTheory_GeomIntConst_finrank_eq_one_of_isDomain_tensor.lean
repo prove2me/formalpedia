@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_73.Thm_GlobalTheory_GeomIntConst_finrank_eq_one_of_isDomain_tensor
 -- name    : GlobalTheory.GeomIntConst.finrank_eq_one_of_isDomain_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:53:06.38492+00:00
 -- url     : https://prove2.me/theorems/5c735920-6564-5c19-b694-0d7a94570ae3

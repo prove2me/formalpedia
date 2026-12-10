@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_66.Thm_GlobalTheory_T_k_trivial_of_product_decomposition
 -- name    : GlobalTheory.T.k_trivial_of_product_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:14:23.840244+00:00
 -- url     : https://prove2.me/theorems/7a66d476-d08e-54e3-bdb2-ea9fb5a560a5

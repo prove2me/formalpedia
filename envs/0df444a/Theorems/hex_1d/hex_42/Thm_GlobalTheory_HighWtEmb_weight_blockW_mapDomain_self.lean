@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_42.Thm_GlobalTheory_HighWtEmb_weight_blockW_mapDomain_self
 -- name    : GlobalTheory.HighWtEmb.weight_blockW_mapDomain_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:22:01.185476+00:00
 -- url     : https://prove2.me/theorems/1d426a62-3cf8-5ec3-92ad-b4a2caaec08d

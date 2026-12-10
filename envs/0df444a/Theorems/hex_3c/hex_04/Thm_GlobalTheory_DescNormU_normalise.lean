@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_04.Thm_GlobalTheory_DescNormU_normalise
 -- name    : GlobalTheory.DescNormU.normalise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:47:51.661486+00:00
 -- url     : https://prove2.me/theorems/3c04aaa9-a821-5b94-9ac1-c653b73f7829

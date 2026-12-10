@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_4a.Thm_GlobalTheory_T_baseLevelW_orthogonalSum_of_parts
 -- name    : GlobalTheory.T.baseLevelW_orthogonalSum_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:00:02.155025+00:00
 -- url     : https://prove2.me/theorems/dc4abbf8-facf-5f30-917a-372ef3738ea9

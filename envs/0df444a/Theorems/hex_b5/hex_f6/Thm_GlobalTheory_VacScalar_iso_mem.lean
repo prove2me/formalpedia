@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f6.Thm_GlobalTheory_VacScalar_iso_mem
 -- name    : GlobalTheory.VacScalar.iso_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:03:32.54992+00:00
 -- url     : https://prove2.me/theorems/b5f60c5e-87bb-5c9d-8502-225bec433c3e

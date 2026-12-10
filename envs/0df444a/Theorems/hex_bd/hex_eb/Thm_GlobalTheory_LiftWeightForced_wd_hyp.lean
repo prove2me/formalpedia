@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_eb.Thm_GlobalTheory_LiftWeightForced_wd_hyp
 -- name    : GlobalTheory.LiftWeightForced.wd_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:11:08.384065+00:00
 -- url     : https://prove2.me/theorems/bdebfff2-32d1-58ff-8642-df35afd81060

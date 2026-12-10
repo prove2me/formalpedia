@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_77.Thm_GlobalTheory_BalancedPointPf_conj_mem_iff
 -- name    : GlobalTheory.BalancedPointPf.conj_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:33:21.534428+00:00
 -- url     : https://prove2.me/theorems/107752fe-2f02-5435-9b58-d0fb9845fedc

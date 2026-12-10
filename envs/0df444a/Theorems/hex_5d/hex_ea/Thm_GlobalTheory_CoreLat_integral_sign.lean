@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ea.Thm_GlobalTheory_CoreLat_integral_sign
 -- name    : GlobalTheory.CoreLat.integral_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:28:44.820737+00:00
 -- url     : https://prove2.me/theorems/5dea189d-27a0-50c1-b3dc-a0971591750c

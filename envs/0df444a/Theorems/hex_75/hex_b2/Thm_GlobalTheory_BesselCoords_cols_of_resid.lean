@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b2.Thm_GlobalTheory_BesselCoords_cols_of_resid
 -- name    : GlobalTheory.BesselCoords.cols_of_resid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:23:06.969683+00:00
 -- url     : https://prove2.me/theorems/75b22fbd-2a5e-56a2-a437-a7f816615a3d

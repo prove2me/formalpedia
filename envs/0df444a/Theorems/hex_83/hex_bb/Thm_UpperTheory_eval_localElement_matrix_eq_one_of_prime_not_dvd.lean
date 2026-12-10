@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_bb.Thm_UpperTheory_eval_localElement_matrix_eq_one_of_prime_not_dvd
 -- name    : UpperTheory.eval_localElement_matrix_eq_one_of_prime_not_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:03:45.381075+00:00
 -- url     : https://prove2.me/theorems/83bb8c3b-9774-5b3a-b00a-1ff77d5c16a3

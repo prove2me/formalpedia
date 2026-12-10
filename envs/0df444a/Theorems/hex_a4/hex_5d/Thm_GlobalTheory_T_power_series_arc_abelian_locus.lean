@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_5d.Thm_GlobalTheory_T_power_series_arc_abelian_locus
 -- name    : GlobalTheory.T.power_series_arc_abelian_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:08:22.93555+00:00
 -- url     : https://prove2.me/theorems/a45d863d-783a-53c8-8a00-cc863dba4419

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_86.Thm_GlobalTheory_Mem_Top_KerGlob_colSpan_mul_le
 -- name    : GlobalTheory.Mem.Top.KerGlob.colSpan_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:37:14.787797+00:00
 -- url     : https://prove2.me/theorems/7686c1de-0586-5f5b-b2ca-b15e6ce2c92f

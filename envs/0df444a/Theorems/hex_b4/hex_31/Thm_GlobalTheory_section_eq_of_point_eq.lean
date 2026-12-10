@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_31.Thm_GlobalTheory_section_eq_of_point_eq
 -- name    : GlobalTheory.section_eq_of_point_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:47:09.798381+00:00
 -- url     : https://prove2.me/theorems/b4312f3d-c240-5b79-b687-cf80c238f7ae

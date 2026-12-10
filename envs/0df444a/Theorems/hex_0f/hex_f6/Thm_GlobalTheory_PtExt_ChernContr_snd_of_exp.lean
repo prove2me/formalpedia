@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f6.Thm_GlobalTheory_PtExt_ChernContr_snd_of_exp
 -- name    : GlobalTheory.PtExt.ChernContr.snd_of_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:54:01.720188+00:00
 -- url     : https://prove2.me/theorems/0ff6923d-0b52-5b04-be53-62c7643d91e9

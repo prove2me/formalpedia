@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_be.Thm_GlobalTheory_VacScalar_class_line
 -- name    : GlobalTheory.VacScalar.class_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:08:50.45888+00:00
 -- url     : https://prove2.me/theorems/c8be50c0-832d-59b4-b965-883bbddd6d0f

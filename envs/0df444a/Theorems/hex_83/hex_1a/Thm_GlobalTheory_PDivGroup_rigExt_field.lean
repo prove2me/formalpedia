@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_1a.Thm_GlobalTheory_PDivGroup_rigExt_field
 -- name    : GlobalTheory.PDivGroup.rigExt_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:10:34.711987+00:00
 -- url     : https://prove2.me/theorems/831ae74c-f066-5a40-afd1-108e8e221c09

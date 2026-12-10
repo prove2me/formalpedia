@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_23.Thm_GlobalTheory_AmitsurCohomologyH1_cocycle_is_coboundary
 -- name    : GlobalTheory.AmitsurCohomologyH1.cocycle_is_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:41:56.084481+00:00
 -- url     : https://prove2.me/theorems/1923ca26-2095-5545-b4bc-14f61d92b37b

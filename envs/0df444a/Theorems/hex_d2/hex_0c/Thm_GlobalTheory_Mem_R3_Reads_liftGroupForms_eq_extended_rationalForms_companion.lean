@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_0c.Thm_GlobalTheory_Mem_R3_Reads_liftGroupForms_eq_extended_rationalForms_companion
 -- name    : GlobalTheory.Mem.R3.Reads.liftGroupForms_eq_extended_rationalForms_companion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:08:14.767691+00:00
 -- url     : https://prove2.me/theorems/d20c159c-5688-5408-a171-1828c3aa1e16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_0f.Thm_GlobalTheory_PtExt_chi_eq_of_torsion
 -- name    : GlobalTheory.PtExt.chi_eq_of_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:13:01.037672+00:00
 -- url     : https://prove2.me/theorems/470f6b61-7588-561a-bf9b-82c93ad7505d

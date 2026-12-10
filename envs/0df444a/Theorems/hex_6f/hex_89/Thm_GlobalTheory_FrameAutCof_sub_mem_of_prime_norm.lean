@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_89.Thm_GlobalTheory_FrameAutCof_sub_mem_of_prime_norm
 -- name    : GlobalTheory.FrameAutCof.sub_mem_of_prime_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:33:12.389927+00:00
 -- url     : https://prove2.me/theorems/6f89b40c-734b-5245-8ca5-113a581dee9c

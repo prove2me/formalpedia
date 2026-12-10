@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d0.Thm_GlobalTheory_T_properSmoothGeomConnected_descend_finite_surjective
 -- name    : GlobalTheory.T.properSmoothGeomConnected_descend_finite_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:31:19.103944+00:00
 -- url     : https://prove2.me/theorems/2fd0dd0c-09dc-5a83-90cd-0086ba6d0364

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_36.Thm_GlobalTheory_T_graded_line_bundle_exists
 -- name    : GlobalTheory.T.graded_line_bundle_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:38:43.251984+00:00
 -- url     : https://prove2.me/theorems/6d364593-fd92-5d9b-ba37-270d264ea746

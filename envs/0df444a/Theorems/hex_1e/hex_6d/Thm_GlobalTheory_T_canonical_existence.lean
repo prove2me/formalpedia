@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_6d.Thm_GlobalTheory_T_canonical_existence
 -- name    : GlobalTheory.T.canonical_existence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:17:23.321371+00:00
 -- url     : https://prove2.me/theorems/1e6dba96-65db-5493-be96-eec3ff8b1596

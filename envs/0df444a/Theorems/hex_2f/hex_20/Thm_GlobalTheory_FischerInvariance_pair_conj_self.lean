@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_20.Thm_GlobalTheory_FischerInvariance_pair_conj_self
 -- name    : GlobalTheory.FischerInvariance.pair_conj_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:43:19.452236+00:00
 -- url     : https://prove2.me/theorems/2f203ea9-ea5c-503c-8b8c-6ad392b81a5f

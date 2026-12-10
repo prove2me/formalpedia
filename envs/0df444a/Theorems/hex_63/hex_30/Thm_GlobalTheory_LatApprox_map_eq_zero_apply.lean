@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_30.Thm_GlobalTheory_LatApprox_map_eq_zero_apply
 -- name    : GlobalTheory.LatApprox.map_eq_zero_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:18:08.076353+00:00
 -- url     : https://prove2.me/theorems/6330962f-47af-5ecf-9385-f78f709fe0b1

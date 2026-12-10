@@ -32683,17 +32683,17 @@
 {"parent": "Darpa018.RepresentationLifting.obstruction_zero_iff_lift", "child": "Darpa018.GroupExtension.liftingObstruction_zero_iff_lift", "via": ["solution"]}
 {"parent": "Darpa018.RepresentationLifting.obstruction_zero_iff_lift", "child": "DarpaH2Lifting_Solution", "via": ["solution", "statement"]}
 {"parent": "DartSuccessorPreservesFace", "child": "PlaneFaceData", "via": ["solution", "statement"]}
-{"parent": "DataDepProb.Discrete.corollary_4_11", "child": "DataDepProb_Discrete_Divergence", "via": ["statement"]}
-{"parent": "DataDepProb.Discrete.corollary_4_11", "child": "DataDepProb_Discrete_Simplex", "via": ["statement"]}
+{"parent": "DataDepProb.Discrete.corollary_4_11", "child": "DataDepProb_Discrete_Divergence", "via": ["solution", "statement"]}
+{"parent": "DataDepProb.Discrete.corollary_4_11", "child": "DataDepProb_Discrete_Simplex", "via": ["solution", "statement"]}
 {"parent": "DataDepProb.Discrete.eq_1", "child": "DataDepProb_Discrete_Simplex", "via": ["solution", "statement"]}
 {"parent": "DataDepProb.Discrete.fact_4_12", "child": "DataDepProb_Discrete_Divergence", "via": ["statement"]}
 {"parent": "DataDepProb.Discrete.fact_4_12", "child": "DataDepProb_Discrete_Machine", "via": ["statement"]}
 {"parent": "DataDepProb.Discrete.fact_4_12", "child": "DataDepProb_Discrete_Simplex", "via": ["statement"]}
 {"parent": "DataDepProb.Discrete.fact_4_4", "child": "DataDepProb_Discrete_Divergence", "via": ["solution", "statement"]}
 {"parent": "DataDepProb.Discrete.fact_4_7", "child": "DataDepProb_Discrete_Simplex", "via": ["solution", "statement"]}
-{"parent": "DataDepProb.Discrete.fact_4_9", "child": "DataDepProb_Discrete_Divergence", "via": ["statement"]}
-{"parent": "DataDepProb.Discrete.fact_4_9", "child": "DataDepProb_Discrete_MW", "via": ["statement"]}
-{"parent": "DataDepProb.Discrete.fact_4_9", "child": "DataDepProb_Discrete_Simplex", "via": ["statement"]}
+{"parent": "DataDepProb.Discrete.fact_4_9", "child": "DataDepProb_Discrete_Divergence", "via": ["solution", "statement"]}
+{"parent": "DataDepProb.Discrete.fact_4_9", "child": "DataDepProb_Discrete_MW", "via": ["solution", "statement"]}
+{"parent": "DataDepProb.Discrete.fact_4_9", "child": "DataDepProb_Discrete_Simplex", "via": ["solution", "statement"]}
 {"parent": "DataDepProb.Discrete.lemma_4_8", "child": "DataDepProb_Discrete_Amp", "via": ["statement"]}
 {"parent": "DataDepProb.Discrete.lemma_4_8", "child": "DataDepProb_Discrete_Divergence", "via": ["statement"]}
 {"parent": "DataDepProb.Discrete.lemma_4_8", "child": "DataDepProb_Discrete_Simplex", "via": ["statement"]}

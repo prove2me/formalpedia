@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_46.Thm_P2M_GlobalTheory_NadelApp_isIso_idealModule__of_forall_notMem_0ae5068a65fb
 -- name    : P2M_GlobalTheory_NadelApp_isIso_idealModule__of_forall_notMem_0ae5068a65fb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:58:56.41576+00:00
 -- url     : https://prove2.me/theorems/3546d582-c31f-5f52-bc0f-5555c248018f

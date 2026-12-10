@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_24.Thm_GlobalTheory_LawsDeep_laws_deep
 -- name    : GlobalTheory.LawsDeep.laws_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:42:11.929096+00:00
 -- url     : https://prove2.me/theorems/2d241d57-6f41-5745-be6c-67b3a428181d

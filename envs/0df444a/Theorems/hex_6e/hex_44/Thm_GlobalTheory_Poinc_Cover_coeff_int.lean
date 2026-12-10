@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_44.Thm_GlobalTheory_Poinc_Cover_coeff_int
 -- name    : GlobalTheory.Poinc.Cover.coeff_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:43:27.456185+00:00
 -- url     : https://prove2.me/theorems/6e44ae40-5902-521b-8c66-022be7186aea

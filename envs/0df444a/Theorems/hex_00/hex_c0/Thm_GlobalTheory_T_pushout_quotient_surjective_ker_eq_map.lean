@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c0.Thm_GlobalTheory_T_pushout_quotient_surjective_ker_eq_map
 -- name    : GlobalTheory.T.pushout_quotient_surjective_ker_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:00:42.525321+00:00
 -- url     : https://prove2.me/theorems/00c04384-c97c-5345-b06d-b765a7c651ed

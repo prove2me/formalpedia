@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_11.Thm_GlobalTheory_SplitDec_intM_one
 -- name    : GlobalTheory.SplitDec.intM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:34:53.751568+00:00
 -- url     : https://prove2.me/theorems/3811dcc7-4c19-53c5-9745-85088bc14b60

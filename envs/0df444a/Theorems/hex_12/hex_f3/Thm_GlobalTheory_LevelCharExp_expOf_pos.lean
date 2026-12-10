@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f3.Thm_GlobalTheory_LevelCharExp_expOf_pos
 -- name    : GlobalTheory.LevelCharExp.expOf_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:31:53.406554+00:00
 -- url     : https://prove2.me/theorems/12f3b0cf-1b70-5437-a521-e23c87a34c00

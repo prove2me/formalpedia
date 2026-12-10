@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_2b.Thm_GlobalTheory_LocM_Diag_existsUnique_rel
 -- name    : GlobalTheory.LocM.Diag.existsUnique_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:49:24.549485+00:00
 -- url     : https://prove2.me/theorems/f12b364c-5647-505b-9116-921b5059cd28

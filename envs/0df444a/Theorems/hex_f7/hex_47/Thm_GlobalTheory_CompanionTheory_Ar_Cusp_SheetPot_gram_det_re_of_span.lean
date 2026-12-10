@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_47.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_SheetPot_gram_det_re_of_span
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.SheetPot.gram_det_re_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:30:22.869898+00:00
 -- url     : https://prove2.me/theorems/f747d18b-1850-55a0-8e02-7687a10d06e5

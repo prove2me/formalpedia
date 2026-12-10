@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_28.Thm_GlobalTheory_LevPullModel_exists_pull_of_moveInv
 -- name    : GlobalTheory.LevPullModel.exists_pull_of_moveInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:43:41.13448+00:00
 -- url     : https://prove2.me/theorems/2028df74-70b3-50d1-923b-b92f62bd9564

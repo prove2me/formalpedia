@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_c9.Thm_GlobalTheory_Mem_Col2_MemLat_mem_dual_crd
 -- name    : GlobalTheory.Mem.Col2.MemLat.mem_dual_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:04:26.251748+00:00
 -- url     : https://prove2.me/theorems/e1c98a47-6569-5dda-85ce-ad7b2c02ade7

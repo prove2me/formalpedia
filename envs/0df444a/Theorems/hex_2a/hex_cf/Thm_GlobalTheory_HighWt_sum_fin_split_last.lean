@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_cf.Thm_GlobalTheory_HighWt_sum_fin_split_last
 -- name    : GlobalTheory.HighWt.sum_fin_split_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:56:35.522045+00:00
 -- url     : https://prove2.me/theorems/2acf7701-f1d0-5fea-8e9d-fcf92f314561

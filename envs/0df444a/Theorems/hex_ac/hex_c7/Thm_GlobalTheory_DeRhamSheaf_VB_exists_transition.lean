@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c7.Thm_GlobalTheory_DeRhamSheaf_VB_exists_transition
 -- name    : GlobalTheory.DeRhamSheaf.VB.exists_transition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:46:28.096715+00:00
 -- url     : https://prove2.me/theorems/acc75e8a-033e-5c3d-9217-c04cf329b12e

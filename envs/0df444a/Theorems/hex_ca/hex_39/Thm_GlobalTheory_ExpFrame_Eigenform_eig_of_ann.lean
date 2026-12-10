@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_39.Thm_GlobalTheory_ExpFrame_Eigenform_eig_of_ann
 -- name    : GlobalTheory.ExpFrame.Eigenform.eig_of_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:21:30.03093+00:00
 -- url     : https://prove2.me/theorems/ca3965f8-7f65-5ac0-a44f-0b2a651e9c3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_9c.Thm_GlobalTheory_T_adapted_next_step_type
 -- name    : GlobalTheory.T.adapted_next_step_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:23:49.709853+00:00
 -- url     : https://prove2.me/theorems/679c450b-cb30-599f-925f-ccf13e8118ef

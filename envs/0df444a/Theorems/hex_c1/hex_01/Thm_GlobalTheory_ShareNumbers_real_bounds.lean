@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_01.Thm_GlobalTheory_ShareNumbers_real_bounds
 -- name    : GlobalTheory.ShareNumbers.real_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:02:46.969977+00:00
 -- url     : https://prove2.me/theorems/c10183a1-78e6-5272-99ea-4323a78fa921

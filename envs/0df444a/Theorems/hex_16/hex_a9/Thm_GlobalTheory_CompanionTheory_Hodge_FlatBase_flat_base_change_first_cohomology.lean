@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_a9.Thm_GlobalTheory_CompanionTheory_Hodge_FlatBase_flat_base_change_first_cohomology
 -- name    : GlobalTheory.CompanionTheory.Hodge.FlatBase.flat_base_change_first_cohomology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:19:59.047126+00:00
 -- url     : https://prove2.me/theorems/16a9a2ad-989f-5a35-8023-c2bdaad04164

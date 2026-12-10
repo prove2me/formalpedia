@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_11.Thm_GlobalTheory_Mem_Top_Bl_LayerTwoModel_lamRec_stages
 -- name    : GlobalTheory.Mem.Top.Bl.LayerTwoModel.lamRec_stages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:03:19.618881+00:00
 -- url     : https://prove2.me/theorems/91110ba0-926a-596c-a9c3-c0c6638e744b

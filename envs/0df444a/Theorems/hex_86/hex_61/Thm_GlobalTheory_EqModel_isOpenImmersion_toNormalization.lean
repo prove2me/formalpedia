@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_61.Thm_GlobalTheory_EqModel_isOpenImmersion_toNormalization
 -- name    : GlobalTheory.EqModel.isOpenImmersion_toNormalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:52:52.203715+00:00
 -- url     : https://prove2.me/theorems/866116b2-814c-5f17-8c6b-2c9576c057fe

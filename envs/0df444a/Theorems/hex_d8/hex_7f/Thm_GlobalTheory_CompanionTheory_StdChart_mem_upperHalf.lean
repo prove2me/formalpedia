@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_7f.Thm_GlobalTheory_CompanionTheory_StdChart_mem_upperHalf
 -- name    : GlobalTheory.CompanionTheory.StdChart.mem_upperHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:31:51.342126+00:00
 -- url     : https://prove2.me/theorems/d87fdb7e-76ac-5725-8caa-240f258a7ccc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_9e.Thm_GlobalTheory_T_exists_closedPoint_specializes_in_open_of_finiteType
 -- name    : GlobalTheory.T.exists_closedPoint_specializes_in_open_of_finiteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:03:52.922479+00:00
 -- url     : https://prove2.me/theorems/4e9e2170-87ba-5494-8c11-353b89d84451

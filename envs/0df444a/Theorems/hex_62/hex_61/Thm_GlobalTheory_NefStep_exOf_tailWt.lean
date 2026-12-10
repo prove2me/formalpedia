@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_61.Thm_GlobalTheory_NefStep_exOf_tailWt
 -- name    : GlobalTheory.NefStep.exOf_tailWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:56:19.050537+00:00
 -- url     : https://prove2.me/theorems/626192ac-cac3-5396-abad-d06a95cf3753

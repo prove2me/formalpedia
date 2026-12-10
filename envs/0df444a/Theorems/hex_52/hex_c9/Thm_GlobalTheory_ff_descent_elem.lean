@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c9.Thm_GlobalTheory_ff_descent_elem
 -- name    : GlobalTheory.ff_descent_elem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:09:04.819121+00:00
 -- url     : https://prove2.me/theorems/52c9b3d8-8ba9-55ac-8d15-f92eb3853fd9

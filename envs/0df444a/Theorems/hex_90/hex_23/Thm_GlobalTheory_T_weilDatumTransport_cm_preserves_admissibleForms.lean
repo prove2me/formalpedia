@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_23.Thm_GlobalTheory_T_weilDatumTransport_cm_preserves_admissibleForms
 -- name    : GlobalTheory.T.weilDatumTransport_cm_preserves_admissibleForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:17:10.560738+00:00
 -- url     : https://prove2.me/theorems/9023d019-36e5-5f39-950a-3cd0dd9917a1

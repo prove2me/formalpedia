@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_2c.Thm_PositivityTheory_Rg_Sw_Glob_AW_finPart_cA
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.finPart_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:08:27.368539+00:00
 -- url     : https://prove2.me/theorems/832c1435-0f2d-5090-b45e-c5d0cd4a417e

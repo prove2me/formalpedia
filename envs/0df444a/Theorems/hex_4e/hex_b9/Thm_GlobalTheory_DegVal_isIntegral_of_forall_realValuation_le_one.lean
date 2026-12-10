@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b9.Thm_GlobalTheory_DegVal_isIntegral_of_forall_realValuation_le_one
 -- name    : GlobalTheory.DegVal.isIntegral_of_forall_realValuation_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:08:26.393867+00:00
 -- url     : https://prove2.me/theorems/4eb9ecda-35dc-523e-afd4-d7ce58c56837

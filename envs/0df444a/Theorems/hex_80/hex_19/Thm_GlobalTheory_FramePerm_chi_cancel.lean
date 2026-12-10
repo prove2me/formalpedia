@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_19.Thm_GlobalTheory_FramePerm_chi_cancel
 -- name    : GlobalTheory.FramePerm.chi_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:36:09.915267+00:00
 -- url     : https://prove2.me/theorems/80192c74-aae3-5b83-8f92-da1b87526f46

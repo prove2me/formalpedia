@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_29.Thm_GlobalTheory_HighWtEmb_coefHom_monomial
 -- name    : GlobalTheory.HighWtEmb.coefHom_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:20:55.211661+00:00
 -- url     : https://prove2.me/theorems/b1298e6d-8252-539d-b035-662ba7ec128b

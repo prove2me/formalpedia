@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_fa.Thm_Formalism_MainNotions_Proposition5Numerics_digQ
 -- name    : Formalism.MainNotions.Proposition5Numerics.digQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:50:35.167482+00:00
 -- url     : https://prove2.me/theorems/02fa853f-68f2-5262-90c1-f1f5395d9617

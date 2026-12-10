@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_92.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_base_exists_link
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.base_exists_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:17:38.898671+00:00
 -- url     : https://prove2.me/theorems/149283cb-974e-553f-a3f1-fb85514ac12b

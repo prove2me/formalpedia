@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_01.Thm_Formalism_MainNotions_Proposition5Numerics_bigM_pl
 -- name    : Formalism.MainNotions.Proposition5Numerics.bigM_pl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:40:25.455002+00:00
 -- url     : https://prove2.me/theorems/f9019846-6cf4-54b6-ae71-ce129b283141

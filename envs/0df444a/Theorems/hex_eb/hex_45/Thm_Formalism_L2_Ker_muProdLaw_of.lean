@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_45.Thm_Formalism_L2_Ker_muProdLaw_of
 -- name    : Formalism.L2.Ker.muProdLaw_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:46:08.202463+00:00
 -- url     : https://prove2.me/theorems/eb45a3f9-ef7b-5d5a-8032-0208adbdcbac

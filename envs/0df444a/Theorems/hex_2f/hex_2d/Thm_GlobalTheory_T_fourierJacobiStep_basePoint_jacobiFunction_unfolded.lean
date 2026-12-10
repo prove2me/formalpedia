@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_2d.Thm_GlobalTheory_T_fourierJacobiStep_basePoint_jacobiFunction_unfolded
 -- name    : GlobalTheory.T.fourierJacobiStep_basePoint_jacobiFunction_unfolded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:21:07.507209+00:00
 -- url     : https://prove2.me/theorems/2f2db2af-ffa3-5c79-9deb-71f3b5eaf7ca

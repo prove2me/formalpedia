@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b4.Thm_GlobalTheory_SlopeRec_levPh_mem_cuspW
 -- name    : GlobalTheory.SlopeRec.levPh_mem_cuspW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:28:37.059207+00:00
 -- url     : https://prove2.me/theorems/2db49374-5350-5113-8cc0-bbd0f5c66429

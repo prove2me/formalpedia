@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b3.Thm_GlobalTheory_BigOn_Exp_exists_smul_eq_sum_tmul_finBasis
 -- name    : GlobalTheory.BigOn.Exp.exists_smul_eq_sum_tmul_finBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:15:00.503901+00:00
 -- url     : https://prove2.me/theorems/1eb35597-9583-5acc-94a0-5a37a12e1b6e

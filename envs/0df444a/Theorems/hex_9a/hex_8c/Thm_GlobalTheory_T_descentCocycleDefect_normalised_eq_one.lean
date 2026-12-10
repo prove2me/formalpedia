@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_8c.Thm_GlobalTheory_T_descentCocycleDefect_normalised_eq_one
 -- name    : GlobalTheory.T.descentCocycleDefect_normalised_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:19:30.345299+00:00
 -- url     : https://prove2.me/theorems/9a8cd67e-7ef1-535d-a658-cd3220c65eae

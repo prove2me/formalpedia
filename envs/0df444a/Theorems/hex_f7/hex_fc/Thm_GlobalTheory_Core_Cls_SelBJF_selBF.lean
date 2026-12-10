@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_fc.Thm_GlobalTheory_Core_Cls_SelBJF_selBF
 -- name    : GlobalTheory.Core.Cls.SelBJF.selBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:52:05.907703+00:00
 -- url     : https://prove2.me/theorems/f7fc3b4e-b221-5b70-b3fa-8eb3439d3c2d

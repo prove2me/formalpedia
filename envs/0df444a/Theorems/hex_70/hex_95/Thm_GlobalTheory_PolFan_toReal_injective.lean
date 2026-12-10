@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_95.Thm_GlobalTheory_PolFan_toReal_injective
 -- name    : GlobalTheory.PolFan.toReal_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:15:23.527224+00:00
 -- url     : https://prove2.me/theorems/7095d07f-f1e2-58ee-b733-e149d365b22e

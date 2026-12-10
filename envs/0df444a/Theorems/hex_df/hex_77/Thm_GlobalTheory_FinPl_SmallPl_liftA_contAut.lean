@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_77.Thm_GlobalTheory_FinPl_SmallPl_liftA_contAut
 -- name    : GlobalTheory.FinPl.SmallPl.liftA_contAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:34:46.952577+00:00
 -- url     : https://prove2.me/theorems/df7771de-382d-5e1f-bc09-f995f9b9b708

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ce.Thm_GlobalTheory_PtExt_evU_dl_rules
 -- name    : GlobalTheory.PtExt.evU_dl_rules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:14:26.081513+00:00
 -- url     : https://prove2.me/theorems/42ce636e-da73-5363-a66b-cae7059a315c

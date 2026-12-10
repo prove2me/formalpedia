@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_09.Thm_GlobalTheory_TraitGen_val_tensGen
 -- name    : GlobalTheory.TraitGen.val_tensGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:00:04.360207+00:00
 -- url     : https://prove2.me/theorems/df0954aa-923c-59af-b30d-b0a1471d510c

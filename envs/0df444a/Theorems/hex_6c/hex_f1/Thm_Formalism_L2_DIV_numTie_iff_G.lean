@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f1.Thm_Formalism_L2_DIV_numTie_iff_G
 -- name    : Formalism.L2.DIV.numTie_iff_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:05:43.490042+00:00
 -- url     : https://prove2.me/theorems/6cf1a406-23ec-5946-9c5f-19bb5e457126

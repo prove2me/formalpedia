@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_1d.Thm_PositivityTheory_Xgp_c_bm_exists_period_gramFn_eq
 -- name    : PositivityTheory.Xgp.c_bm_exists_period.gramFn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:24:13.612484+00:00
 -- url     : https://prove2.me/theorems/881dbc07-62ff-56dc-8602-0b5ffa7040e0

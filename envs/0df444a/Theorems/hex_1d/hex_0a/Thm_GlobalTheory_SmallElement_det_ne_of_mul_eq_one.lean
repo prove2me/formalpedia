@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0a.Thm_GlobalTheory_SmallElement_det_ne_of_mul_eq_one
 -- name    : GlobalTheory.SmallElement.det_ne_of_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:56:56.83708+00:00
 -- url     : https://prove2.me/theorems/1d0a6f66-4d3d-5824-b034-56fe558bdc14

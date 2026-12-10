@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_83.Thm_GlobalTheory_T_exists_descentCocycleDefect_of_compatible
 -- name    : GlobalTheory.T.exists_descentCocycleDefect_of_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:45:22.092881+00:00
 -- url     : https://prove2.me/theorems/e18376ae-deae-5d61-babf-c3820ff05eb7

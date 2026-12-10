@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c9.Thm_GlobalTheory_T_fourier_jacobi_expansion_bounded
 -- name    : GlobalTheory.T.fourier_jacobi_expansion_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:18:55.54385+00:00
 -- url     : https://prove2.me/theorems/5ec9d309-b8fa-5ddb-958c-e5c8607f3934

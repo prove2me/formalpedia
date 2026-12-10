@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_9e.Thm_GlobalTheory_AdaptedFrame_exists_basis_dFun
 -- name    : GlobalTheory.AdaptedFrame.exists_basis_dFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:38:42.544487+00:00
 -- url     : https://prove2.me/theorems/339e0ccf-c0d0-582c-9ada-d9bf85978c15

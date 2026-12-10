@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_bc.Thm_GlobalTheory_Mem_RangeMinors_exists_dual_DeX_eq_minY
 -- name    : GlobalTheory.Mem.RangeMinors.exists_dual_DeX_eq_minY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:08:17.48266+00:00
 -- url     : https://prove2.me/theorems/79bc1d14-a322-501d-8244-36505136b210

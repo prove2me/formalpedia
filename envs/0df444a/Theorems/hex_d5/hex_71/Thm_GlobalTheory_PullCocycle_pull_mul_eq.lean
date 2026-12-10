@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_71.Thm_GlobalTheory_PullCocycle_pull_mul_eq
 -- name    : GlobalTheory.PullCocycle.pull_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:36:01.637165+00:00
 -- url     : https://prove2.me/theorems/d571e5c8-b7dd-5f0c-b545-c4a6315f485b

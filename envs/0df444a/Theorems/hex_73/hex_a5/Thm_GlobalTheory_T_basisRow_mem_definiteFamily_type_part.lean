@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a5.Thm_GlobalTheory_T_basisRow_mem_definiteFamily_type_part
 -- name    : GlobalTheory.T.basisRow_mem_definiteFamily_type_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:38:34.179629+00:00
 -- url     : https://prove2.me/theorems/73a55fa0-4382-534f-89f3-e017e5f82003

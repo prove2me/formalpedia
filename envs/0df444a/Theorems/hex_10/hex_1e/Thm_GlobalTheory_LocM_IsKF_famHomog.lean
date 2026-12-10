@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_1e.Thm_GlobalTheory_LocM_IsKF_famHomog
 -- name    : GlobalTheory.LocM.IsKF.famHomog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:05:49.27788+00:00
 -- url     : https://prove2.me/theorems/101eafac-999c-56bf-9b15-c494e6ead240

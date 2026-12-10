@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3c.Thm_GlobalTheory_T_character_trivial_on_integral_transvections
 -- name    : GlobalTheory.T.character_trivial_on_integral_transvections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:23:41.445899+00:00
 -- url     : https://prove2.me/theorems/f03c0ded-1ce5-56a9-912a-c6d556d57ff8

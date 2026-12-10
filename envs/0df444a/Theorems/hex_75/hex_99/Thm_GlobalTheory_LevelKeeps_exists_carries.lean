@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_99.Thm_GlobalTheory_LevelKeeps_exists_carries
 -- name    : GlobalTheory.LevelKeeps.exists_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:16:59.792053+00:00
 -- url     : https://prove2.me/theorems/7599ed40-b5f0-5f28-8d55-cdee159447bf

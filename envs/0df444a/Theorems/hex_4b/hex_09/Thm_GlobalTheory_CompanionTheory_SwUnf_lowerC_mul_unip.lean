@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_09.Thm_GlobalTheory_CompanionTheory_SwUnf_lowerC_mul_unip
 -- name    : GlobalTheory.CompanionTheory.SwUnf.lowerC_mul_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:07:55.758073+00:00
 -- url     : https://prove2.me/theorems/4b097d0d-0203-56c3-8e16-53ec749103b0

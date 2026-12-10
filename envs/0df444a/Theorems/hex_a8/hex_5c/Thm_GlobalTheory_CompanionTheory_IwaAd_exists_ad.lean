@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5c.Thm_GlobalTheory_CompanionTheory_IwaAd_exists_ad
 -- name    : GlobalTheory.CompanionTheory.IwaAd.exists_ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:25:33.175518+00:00
 -- url     : https://prove2.me/theorems/a85ccc9a-10ee-503b-a297-64d5478933c0

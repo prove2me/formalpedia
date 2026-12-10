@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_45.Thm_GlobalTheory_ShareSection_block_fst
 -- name    : GlobalTheory.ShareSection.block_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:55:22.725789+00:00
 -- url     : https://prove2.me/theorems/08457840-effc-5c36-ae77-e11ae885c3d1

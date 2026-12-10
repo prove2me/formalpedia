@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_0e.Thm_Formalism_MainNotions_Proposition5Numerics_sum_homComp
 -- name    : Formalism.MainNotions.Proposition5Numerics.sum_homComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:40:54.077587+00:00
 -- url     : https://prove2.me/theorems/020e3fa5-a694-5b9d-af35-98b0557e2fed

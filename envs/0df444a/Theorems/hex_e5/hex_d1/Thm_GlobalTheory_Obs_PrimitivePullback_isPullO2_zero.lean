@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d1.Thm_GlobalTheory_Obs_PrimitivePullback_isPullO2_zero
 -- name    : GlobalTheory.Obs.PrimitivePullback.isPullO2_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:33:24.9695+00:00
 -- url     : https://prove2.me/theorems/e5d14bae-da77-5984-9bee-7144cf8ba83f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e0.Thm_GlobalTheory_DRFlag_StepLift_locMaps_closure
 -- name    : GlobalTheory.DRFlag.StepLift.locMaps_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:36:29.685652+00:00
 -- url     : https://prove2.me/theorems/c8e02e8f-342d-5c73-a490-1baa6480ddfe

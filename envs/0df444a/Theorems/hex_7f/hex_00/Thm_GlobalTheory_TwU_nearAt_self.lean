@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_00.Thm_GlobalTheory_TwU_nearAt_self
 -- name    : GlobalTheory.TwU.nearAt_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:59:13.466708+00:00
 -- url     : https://prove2.me/theorems/7f001f2c-9afd-56dd-a0e5-2143562f6592

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_98.Thm_GlobalTheory_ReadAtBase_map_mt_inv
 -- name    : GlobalTheory.ReadAtBase.map_mt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:53:07.306595+00:00
 -- url     : https://prove2.me/theorems/419809d8-3ab1-5675-b927-3f6dc187172e

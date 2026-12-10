@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e7.Thm_GlobalTheory_TanVanish_tanVal_eq_zero_of_cmpForm_eq_zero
 -- name    : GlobalTheory.TanVanish.tanVal_eq_zero_of_cmpForm_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:52:54.141944+00:00
 -- url     : https://prove2.me/theorems/70e73231-fc50-5e61-b7ea-f7a3eed4dc13

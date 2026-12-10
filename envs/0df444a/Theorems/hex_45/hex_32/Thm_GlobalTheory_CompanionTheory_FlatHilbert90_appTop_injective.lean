@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_32.Thm_GlobalTheory_CompanionTheory_FlatHilbert90_appTop_injective
 -- name    : GlobalTheory.CompanionTheory.FlatHilbert90.appTop_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:35:24.93718+00:00
 -- url     : https://prove2.me/theorems/453222b9-cbfa-5f4a-a959-5bce22cc5eaa

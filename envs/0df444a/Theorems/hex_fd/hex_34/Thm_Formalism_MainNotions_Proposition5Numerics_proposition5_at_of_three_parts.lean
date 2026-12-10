@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_34.Thm_Formalism_MainNotions_Proposition5Numerics_proposition5_at_of_three_parts
 -- name    : Formalism.MainNotions.Proposition5Numerics.proposition5_at_of_three_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:09:54.906074+00:00
 -- url     : https://prove2.me/theorems/fd34db10-000b-50e3-a209-67b5b0103f40

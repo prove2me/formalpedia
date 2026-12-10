@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d7.Thm_GlobalTheory_T_prodMapPairTimesIdentity_flat_surjective_affine
 -- name    : GlobalTheory.T.prodMapPairTimesIdentity_flat_surjective_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:25:08.268907+00:00
 -- url     : https://prove2.me/theorems/cdd76387-b8f3-5a22-9224-17caf8b963bb

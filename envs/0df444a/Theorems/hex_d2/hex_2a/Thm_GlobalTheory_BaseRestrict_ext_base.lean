@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_2a.Thm_GlobalTheory_BaseRestrict_ext_base
 -- name    : GlobalTheory.BaseRestrict.ext_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:18:46.320409+00:00
 -- url     : https://prove2.me/theorems/d22afe61-6ac8-5290-8da9-c0fedaf0964d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_67.Thm_GlobalTheory_SmallElement_normSq_star
 -- name    : GlobalTheory.SmallElement.normSq_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:55:56.410126+00:00
 -- url     : https://prove2.me/theorems/1667151a-c4ff-5013-8438-8a9d8601d4fa

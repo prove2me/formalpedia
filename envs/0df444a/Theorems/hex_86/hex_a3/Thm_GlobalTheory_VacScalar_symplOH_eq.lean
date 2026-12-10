@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a3.Thm_GlobalTheory_VacScalar_symplOH_eq
 -- name    : GlobalTheory.VacScalar.symplOH_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:59:13.58361+00:00
 -- url     : https://prove2.me/theorems/86a3dae0-c8cf-5e50-930c-8168b8ae4746

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_65.Thm_GlobalTheory_LocM_Curve_exists_degOf_On
 -- name    : GlobalTheory.LocM.Curve.exists_degOf_On
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:14:19.368885+00:00
 -- url     : https://prove2.me/theorems/31653dc5-d1bf-530d-9136-cd3b02ba9323

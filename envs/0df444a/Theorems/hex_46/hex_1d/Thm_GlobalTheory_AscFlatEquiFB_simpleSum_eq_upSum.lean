@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1d.Thm_GlobalTheory_AscFlatEquiFB_simpleSum_eq_upSum
 -- name    : GlobalTheory.AscFlatEquiFB.simpleSum_eq_upSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:38:16.690117+00:00
 -- url     : https://prove2.me/theorems/461d0e08-f9f3-5fbf-bcc1-7e569fe601f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f5.Thm_PositivityTheory_Xgp_c_bm_exists_period_valAt_cst
 -- name    : PositivityTheory.Xgp.c_bm_exists_period.valAt_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:10:19.814484+00:00
 -- url     : https://prove2.me/theorems/d1f53073-33c1-5e0a-9733-3e7568029196

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_48.Thm_GlobalTheory_FlagZ_WeightDrop_isSelfInter_wtLine_zero
 -- name    : GlobalTheory.FlagZ.WeightDrop.isSelfInter_wtLine_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:19:32.481694+00:00
 -- url     : https://prove2.me/theorems/2248f69b-082b-5d6a-ab1c-3f147d448bc1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_34.Thm_GlobalTheory_FinPl_Vertex_inDual_vecMul
 -- name    : GlobalTheory.FinPl.Vertex.inDual_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:31:53.807225+00:00
 -- url     : https://prove2.me/theorems/ce3476c5-1ac5-5a78-8562-19b3d16b4e3e

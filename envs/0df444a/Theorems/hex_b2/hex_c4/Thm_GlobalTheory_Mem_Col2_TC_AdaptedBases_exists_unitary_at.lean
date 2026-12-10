@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c4.Thm_GlobalTheory_Mem_Col2_TC_AdaptedBases_exists_unitary_at
 -- name    : GlobalTheory.Mem.Col2.TC.AdaptedBases.exists_unitary_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:45:51.558998+00:00
 -- url     : https://prove2.me/theorems/b2c4d73d-f64e-5cbd-8665-1cee4ecef997

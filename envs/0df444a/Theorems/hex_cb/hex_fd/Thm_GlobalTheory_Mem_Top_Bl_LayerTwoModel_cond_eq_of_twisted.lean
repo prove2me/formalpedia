@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_fd.Thm_GlobalTheory_Mem_Top_Bl_LayerTwoModel_cond_eq_of_twisted
 -- name    : GlobalTheory.Mem.Top.Bl.LayerTwoModel.cond_eq_of_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:00:25.298025+00:00
 -- url     : https://prove2.me/theorems/cbfd0aa5-5c72-5ef2-824b-a36dc48d9c0c

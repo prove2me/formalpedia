@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_00.Thm_Formalism_MainNotions_LetterSubstitution_ph_monomial_mul
 -- name    : Formalism.MainNotions.LetterSubstitution.ph_monomial_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:47:29.498698+00:00
 -- url     : https://prove2.me/theorems/e700916c-64ce-534d-9ed0-541a51f9bcb3

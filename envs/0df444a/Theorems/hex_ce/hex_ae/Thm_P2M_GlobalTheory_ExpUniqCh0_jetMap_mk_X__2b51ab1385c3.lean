@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ae.Thm_P2M_GlobalTheory_ExpUniqCh0_jetMap_mk_X__2b51ab1385c3
 -- name    : P2M_GlobalTheory_ExpUniqCh0_jetMap_mk_X__2b51ab1385c3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:03:47.44386+00:00
 -- url     : https://prove2.me/theorems/ceae4fcc-2163-5dfe-b928-6ce19835b966

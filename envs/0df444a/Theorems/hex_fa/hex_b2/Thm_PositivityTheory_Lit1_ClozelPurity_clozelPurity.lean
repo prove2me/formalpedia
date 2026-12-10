@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b2.Thm_PositivityTheory_Lit1_ClozelPurity_clozelPurity
 -- name    : PositivityTheory.Lit1.ClozelPurity.clozelPurity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:22:25.313676+00:00
 -- url     : https://prove2.me/theorems/fab27c6d-9dfe-5a55-aca4-b94a8fde5e9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_2c.Thm_GlobalTheory_CompanionTheory_HeightNu_lower_row
 -- name    : GlobalTheory.CompanionTheory.HeightNu.lower_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:01:15.760203+00:00
 -- url     : https://prove2.me/theorems/742c0afb-496f-56fd-87f1-40a94afb470d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_93.Thm_GlobalTheory_LatPairMove_eq_lat_of_moves
 -- name    : GlobalTheory.LatPairMove.eq_lat_of_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:49:28.426678+00:00
 -- url     : https://prove2.me/theorems/87933c3a-7118-53f1-8c8f-1904b4bbe472

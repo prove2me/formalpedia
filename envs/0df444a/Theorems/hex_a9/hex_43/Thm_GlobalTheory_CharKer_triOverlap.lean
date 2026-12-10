@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_43.Thm_GlobalTheory_CharKer_triOverlap
 -- name    : GlobalTheory.CharKer.triOverlap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:42:34.73596+00:00
 -- url     : https://prove2.me/theorems/a943857c-5b76-5f48-bcb8-ae4c17cc13e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_97.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_block_neg
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.block_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:37:46.127338+00:00
 -- url     : https://prove2.me/theorems/8397c177-9036-52b6-8712-aac2ef1d417f

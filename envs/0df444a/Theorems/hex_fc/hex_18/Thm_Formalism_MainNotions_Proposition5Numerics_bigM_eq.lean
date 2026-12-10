@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_18.Thm_Formalism_MainNotions_Proposition5Numerics_bigM_eq
 -- name    : Formalism.MainNotions.Proposition5Numerics.bigM_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:39:35.064074+00:00
 -- url     : https://prove2.me/theorems/fc18d929-2d11-58d2-8bd6-65df993003d8

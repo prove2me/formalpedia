@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e6.Thm_GlobalTheory_BottomFinComb_isIntM_rightBlock
 -- name    : GlobalTheory.BottomFinComb.isIntM_rightBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:16:27.790399+00:00
 -- url     : https://prove2.me/theorems/5de61ae3-a277-5e0a-8e05-ec7cc4265841

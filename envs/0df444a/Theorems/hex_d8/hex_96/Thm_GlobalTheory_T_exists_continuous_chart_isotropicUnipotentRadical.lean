@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_96.Thm_GlobalTheory_T_exists_continuous_chart_isotropicUnipotentRadical
 -- name    : GlobalTheory.T.exists_continuous_chart_isotropicUnipotentRadical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:23:10.281348+00:00
 -- url     : https://prove2.me/theorems/d896513c-26c0-5fd9-a967-cee4ccfa9e33

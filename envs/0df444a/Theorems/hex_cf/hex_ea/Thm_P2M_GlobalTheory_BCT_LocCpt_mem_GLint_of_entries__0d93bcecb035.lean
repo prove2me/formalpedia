@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ea.Thm_P2M_GlobalTheory_BCT_LocCpt_mem_GLint_of_entries__0d93bcecb035
 -- name    : P2M_GlobalTheory_BCT_LocCpt_mem_GLint_of_entries__0d93bcecb035
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:38:54.688721+00:00
 -- url     : https://prove2.me/theorems/cfeac944-c33c-58c1-a1a3-d52a7b906121

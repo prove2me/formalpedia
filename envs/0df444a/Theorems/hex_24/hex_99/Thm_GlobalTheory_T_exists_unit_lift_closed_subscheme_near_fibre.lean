@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_99.Thm_GlobalTheory_T_exists_unit_lift_closed_subscheme_near_fibre
 -- name    : GlobalTheory.T.exists_unit_lift_closed_subscheme_near_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:01:54.826021+00:00
 -- url     : https://prove2.me/theorems/24999755-91c6-5e2e-9173-226276a392c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_58.Thm_GlobalTheory_BigOn_Exp_exists_algebraMap_eq_of_isIntegral
 -- name    : GlobalTheory.BigOn.Exp.exists_algebraMap_eq_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:18:13.864983+00:00
 -- url     : https://prove2.me/theorems/705890de-2a8f-5e86-b148-988dd226eb58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ad.Thm_GlobalTheory_CompanionTheory_MM_jtR_hermTo
 -- name    : GlobalTheory.CompanionTheory.MM.jtR_hermTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:21:09.448649+00:00
 -- url     : https://prove2.me/theorems/0aadb8c8-2ab6-5ed8-81d9-2468dccbedde

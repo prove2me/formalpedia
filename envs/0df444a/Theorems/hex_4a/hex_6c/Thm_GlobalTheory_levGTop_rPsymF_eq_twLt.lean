@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6c.Thm_GlobalTheory_levGTop_rPsymF_eq_twLt
 -- name    : GlobalTheory.levGTop_rPsymF_eq_twLt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:02:16.101199+00:00
 -- url     : https://prove2.me/theorems/4a6cad26-c2af-5a37-b0cb-c78090bf4600

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_89.Thm_GlobalTheory_TraitGen_powPull_isGen
 -- name    : GlobalTheory.TraitGen.powPull_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:58:25.936114+00:00
 -- url     : https://prove2.me/theorems/4e89e09a-cf86-57b7-b254-d025509856ed

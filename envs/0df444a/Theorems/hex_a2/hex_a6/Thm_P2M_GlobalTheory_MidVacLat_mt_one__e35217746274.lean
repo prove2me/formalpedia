@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a6.Thm_P2M_GlobalTheory_MidVacLat_mt_one__e35217746274
 -- name    : P2M_GlobalTheory_MidVacLat_mt_one__e35217746274
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:28:49.355981+00:00
 -- url     : https://prove2.me/theorems/a2a63fcd-67b3-50e3-b923-50a24d356821

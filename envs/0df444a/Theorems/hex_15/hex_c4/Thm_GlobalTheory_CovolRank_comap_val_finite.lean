@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c4.Thm_GlobalTheory_CovolRank_comap_val_finite
 -- name    : GlobalTheory.CovolRank.comap_val_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:18:19.440855+00:00
 -- url     : https://prove2.me/theorems/15c4098f-3f89-5e65-99b1-c2ea2cc84717

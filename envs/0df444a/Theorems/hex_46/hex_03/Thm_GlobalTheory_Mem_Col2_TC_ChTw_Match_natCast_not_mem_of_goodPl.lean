@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_03.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_natCast_not_mem_of_goodPl
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.natCast_not_mem_of_goodPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:01:06.967893+00:00
 -- url     : https://prove2.me/theorems/4603dd5f-8b72-51ad-a02f-907057830d7b

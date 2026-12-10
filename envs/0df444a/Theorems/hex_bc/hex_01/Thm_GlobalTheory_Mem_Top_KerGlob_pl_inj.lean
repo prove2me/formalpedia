@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_01.Thm_GlobalTheory_Mem_Top_KerGlob_pl_inj
 -- name    : GlobalTheory.Mem.Top.KerGlob.pl_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:45:11.997237+00:00
 -- url     : https://prove2.me/theorems/bc01bcd8-9dd1-5474-bee8-4c36fb48608d

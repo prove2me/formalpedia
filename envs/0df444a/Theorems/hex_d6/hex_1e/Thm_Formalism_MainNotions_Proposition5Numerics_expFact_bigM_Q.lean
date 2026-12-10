@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1e.Thm_Formalism_MainNotions_Proposition5Numerics_expFact_bigM_Q
 -- name    : Formalism.MainNotions.Proposition5Numerics.expFact_bigM_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:23:16.702485+00:00
 -- url     : https://prove2.me/theorems/d61e2232-5bf3-58a3-9d1a-7e6a83d801ad

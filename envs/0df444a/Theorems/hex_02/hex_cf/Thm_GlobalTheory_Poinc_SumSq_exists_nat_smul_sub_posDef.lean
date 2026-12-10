@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_cf.Thm_GlobalTheory_Poinc_SumSq_exists_nat_smul_sub_posDef
 -- name    : GlobalTheory.Poinc.SumSq.exists_nat_smul_sub_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:25:52.98179+00:00
 -- url     : https://prove2.me/theorems/02cfd83c-3519-58aa-939b-bd50fbe5cbd0

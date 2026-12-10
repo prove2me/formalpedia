@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d9.Thm_GlobalTheory_CompanionTheory_HopfLe_front_zero
 -- name    : GlobalTheory.CompanionTheory.HopfLe.front_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:17:47.504764+00:00
 -- url     : https://prove2.me/theorems/59d96244-6bb9-5778-ba67-857c2aa68ab1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_9e.Thm_GlobalTheory_FockIsotypic_om_ptP_fock
 -- name    : GlobalTheory.FockIsotypic.om_ptP_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:14:04.374393+00:00
 -- url     : https://prove2.me/theorems/139e4ef1-3205-5fef-86bb-e2be1ab2b625

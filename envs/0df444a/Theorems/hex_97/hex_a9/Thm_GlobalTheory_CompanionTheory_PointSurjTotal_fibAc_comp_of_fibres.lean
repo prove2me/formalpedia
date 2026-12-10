@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a9.Thm_GlobalTheory_CompanionTheory_PointSurjTotal_fibAc_comp_of_fibres
 -- name    : GlobalTheory.CompanionTheory.PointSurjTotal.fibAc_comp_of_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:53:33.306658+00:00
 -- url     : https://prove2.me/theorems/97a98bea-e997-51fd-86db-37fd8bbd1eaa

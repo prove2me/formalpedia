@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e1.Thm_GlobalTheory_AbCoh_StepPrim_main
 -- name    : GlobalTheory.AbCoh.StepPrim.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:20:56.198741+00:00
 -- url     : https://prove2.me/theorems/b4e11317-f780-5de7-b77f-7b4798703d14

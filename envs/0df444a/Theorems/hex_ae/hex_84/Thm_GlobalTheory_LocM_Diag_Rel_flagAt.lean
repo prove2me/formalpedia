@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_84.Thm_GlobalTheory_LocM_Diag_Rel_flagAt
 -- name    : GlobalTheory.LocM.Diag.Rel.flagAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:53:12.063103+00:00
 -- url     : https://prove2.me/theorems/ae84e8b7-e142-5d4d-ab1a-d54a63cefc68

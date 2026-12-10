@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f6.Thm_GlobalTheory_IdemSumIdeal_one_sub_mem_idS_prod
 -- name    : GlobalTheory.IdemSumIdeal.one_sub_mem_idS_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:49:30.441116+00:00
 -- url     : https://prove2.me/theorems/cff68451-9077-5d39-be18-084bc6bebd3b

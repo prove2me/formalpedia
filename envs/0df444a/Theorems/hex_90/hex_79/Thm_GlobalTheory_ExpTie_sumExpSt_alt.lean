@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_79.Thm_GlobalTheory_ExpTie_sumExpSt_alt
 -- name    : GlobalTheory.ExpTie.sumExpSt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:23:19.615637+00:00
 -- url     : https://prove2.me/theorems/9079106a-8070-5ce0-b3a4-0bfb7f1aeebc

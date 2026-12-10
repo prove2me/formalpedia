@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_39.Thm_GlobalTheory_HodgeLin_exOf_hodgeWt
 -- name    : GlobalTheory.HodgeLin.exOf_hodgeWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:39:21.170484+00:00
 -- url     : https://prove2.me/theorems/6839744d-41c3-5af0-be4b-3e6b586c4540

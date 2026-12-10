@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_8b.Thm_GlobalTheory_CovTop_LevelIndex_prod_absNorm_le
 -- name    : GlobalTheory.CovTop.LevelIndex.prod_absNorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:14:34.870481+00:00
 -- url     : https://prove2.me/theorems/888bec83-10e7-5cfb-a802-d6ace0ee5f7a

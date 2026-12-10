@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a1.Thm_GlobalTheory_T_surface_alteration_effective_cartier
 -- name    : GlobalTheory.T.surface_alteration_effective_cartier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:02:51.236896+00:00
 -- url     : https://prove2.me/theorems/58a11383-0032-5c82-9a0c-f28fd3b317e5

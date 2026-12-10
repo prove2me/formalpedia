@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a0.Thm_GlobalTheory_DimRed_smooth_zero_of_subsingleton
 -- name    : GlobalTheory.DimRed.smooth_zero_of_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:20:29.541218+00:00
 -- url     : https://prove2.me/theorems/6fa0279f-0948-521b-a10c-2d8e17773a86

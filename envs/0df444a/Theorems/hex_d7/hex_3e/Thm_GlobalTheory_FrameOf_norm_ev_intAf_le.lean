@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3e.Thm_GlobalTheory_FrameOf_norm_ev_intAf_le
 -- name    : GlobalTheory.FrameOf.norm_ev_intAf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:35:29.058+00:00
 -- url     : https://prove2.me/theorems/d73eb56e-580c-55b2-82fd-544c4e16d50e

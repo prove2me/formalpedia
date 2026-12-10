@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_55.Thm_GlobalTheory_BCT_LocCpt_continuous_mapLoc
 -- name    : GlobalTheory.BCT.LocCpt.continuous_mapLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:22:05.561487+00:00
 -- url     : https://prove2.me/theorems/5955f4db-92ff-5543-b8dc-f1f63f489104

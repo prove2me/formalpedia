@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_de.Thm_GlobalTheory_T_thetaTermSeries_summable_moderateGrowth_uniform
 -- name    : GlobalTheory.T.thetaTermSeries_summable_moderateGrowth_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:04:06.510646+00:00
 -- url     : https://prove2.me/theorems/cfdea647-52bc-58dc-9637-1eb5fb90725b

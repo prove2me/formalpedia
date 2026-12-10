@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_92.Thm_GlobalTheory_MBLow_Cl_cub_of_diff
 -- name    : GlobalTheory.MBLow.Cl.cub_of_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:46:23.510487+00:00
 -- url     : https://prove2.me/theorems/b5924273-dac1-527a-934b-f7deab8af8d2

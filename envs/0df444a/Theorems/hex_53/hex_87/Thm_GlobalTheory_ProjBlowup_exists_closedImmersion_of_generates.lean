@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_87.Thm_GlobalTheory_ProjBlowup_exists_closedImmersion_of_generates
 -- name    : GlobalTheory.ProjBlowup.exists_closedImmersion_of_generates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:15:16.681843+00:00
 -- url     : https://prove2.me/theorems/53871ecc-384a-5834-82e1-c26b907d0b18

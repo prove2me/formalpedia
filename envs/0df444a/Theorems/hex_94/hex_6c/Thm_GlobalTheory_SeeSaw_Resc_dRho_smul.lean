@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6c.Thm_GlobalTheory_SeeSaw_Resc_dRho_smul
 -- name    : GlobalTheory.SeeSaw.Resc.dRho_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:11:47.018887+00:00
 -- url     : https://prove2.me/theorems/946c6a37-48c1-5f77-8dee-11e944194bbc

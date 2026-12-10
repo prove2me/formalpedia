@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_0f.Thm_GlobalTheory_T_ampleModuloEffectiveAwayFromPoint_pull_affine
 -- name    : GlobalTheory.T.ampleModuloEffectiveAwayFromPoint_pull_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:37:16.9445+00:00
 -- url     : https://prove2.me/theorems/7e0f4035-4d33-5846-9fb1-d0b93e76c787

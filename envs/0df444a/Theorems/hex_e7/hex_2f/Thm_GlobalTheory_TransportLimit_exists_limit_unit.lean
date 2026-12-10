@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2f.Thm_GlobalTheory_TransportLimit_exists_limit_unit
 -- name    : GlobalTheory.TransportLimit.exists_limit_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:07:38.38979+00:00
 -- url     : https://prove2.me/theorems/e72ff650-68ec-5683-976a-73b6301b37f2

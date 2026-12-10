@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_fe.Thm_GlobalTheory_OrbitSep_unipAt_inv_liftLa
 -- name    : GlobalTheory.OrbitSep.unipAt_inv_liftLa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:55:46.323831+00:00
 -- url     : https://prove2.me/theorems/5ffec5a9-b4e8-5f40-bb50-d82f1cd1e8af

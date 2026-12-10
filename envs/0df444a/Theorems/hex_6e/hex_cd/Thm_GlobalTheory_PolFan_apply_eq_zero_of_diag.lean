@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_cd.Thm_GlobalTheory_PolFan_apply_eq_zero_of_diag
 -- name    : GlobalTheory.PolFan.apply_eq_zero_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:41:04.777679+00:00
 -- url     : https://prove2.me/theorems/6ecd2812-e19d-5b21-96b1-ff1f3910b632

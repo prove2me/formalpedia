@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_28.Thm_GlobalTheory_ExpCancel_isLocalRing_tsze
 -- name    : GlobalTheory.ExpCancel.isLocalRing_tsze
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:34:01.791337+00:00
 -- url     : https://prove2.me/theorems/a028eea0-8402-5856-8789-ab0e17605517

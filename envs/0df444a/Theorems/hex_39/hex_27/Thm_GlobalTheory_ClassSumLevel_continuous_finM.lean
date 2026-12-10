@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_27.Thm_GlobalTheory_ClassSumLevel_continuous_finM
 -- name    : GlobalTheory.ClassSumLevel.continuous_finM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:34:35.150692+00:00
 -- url     : https://prove2.me/theorems/392792bf-278d-54b9-9dc8-7b11e7ce633f

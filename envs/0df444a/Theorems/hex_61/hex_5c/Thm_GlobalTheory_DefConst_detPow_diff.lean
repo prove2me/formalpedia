@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_5c.Thm_GlobalTheory_DefConst_detPow_diff
 -- name    : GlobalTheory.DefConst.detPow_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:23:22.643966+00:00
 -- url     : https://prove2.me/theorems/615c3be4-014b-5787-a1e5-32ece25c2557

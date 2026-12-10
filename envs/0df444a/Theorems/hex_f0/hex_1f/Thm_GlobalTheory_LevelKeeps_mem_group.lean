@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_1f.Thm_GlobalTheory_LevelKeeps_mem_group
 -- name    : GlobalTheory.LevelKeeps.mem_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:20:43.630535+00:00
 -- url     : https://prove2.me/theorems/f01f3a28-9477-5347-be16-34cceced742c

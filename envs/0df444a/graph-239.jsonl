@@ -98380,16 +98380,16 @@
 {"parent": "GlobalTheory.Core.Mi.SepPer.rTrans_mem", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.SepPer.rTrans_mem", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.SepPer.rTrans_mem", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_KerJoinS", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_SerFixOne", "via": ["statement"]}
-{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Formalism.NormUnitaryCountingLemmas.NU.rep", "via": ["statement"]}
-{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RealisationLabelsNormalisedOfRowsTypesLevels", "via": ["statement"]}
-{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedVolumeStatements_LevelSubgroupProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LabelsFixedByTupleOperatorOfTypeSeriesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Formalism.FourierDecayAlt.P.Qx8.GoodOp.rep", "via": ["statement"]}
-{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Formalism.FourierDecayAlt.P.WittOrthonormalBasis.onb", "via": ["statement"]}
-{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ConcreteLevelAdelicSubset", "via": ["statement"]}
+{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_SerFixOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Formalism.NormUnitaryCountingLemmas.NU.rep", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RealisationLabelsNormalisedOfRowsTypesLevels", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedVolumeStatements_LevelSubgroupProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LabelsFixedByTupleOperatorOfTypeSeriesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Formalism.FourierDecayAlt.P.Qx8.GoodOp.rep", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Formalism.FourierDecayAlt.P.WittOrthonormalBasis.onb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LabPinAt.labTie_at", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ConcreteLevelAdelicSubset", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3782", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4206", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4072", "child": "GoldbachSieve", "via": ["solution", "statement"]}

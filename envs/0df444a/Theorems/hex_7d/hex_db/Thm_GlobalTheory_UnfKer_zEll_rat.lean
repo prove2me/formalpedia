@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_db.Thm_GlobalTheory_UnfKer_zEll_rat
 -- name    : GlobalTheory.UnfKer.zEll_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:41:20.379875+00:00
 -- url     : https://prove2.me/theorems/7ddb53c6-0e33-522c-9945-b4be390e0d97

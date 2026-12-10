@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_5e.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_CuspCorrespondence_isPsh_comp_affInv
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.CuspCorrespondence.isPsh_comp_affInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:31:03.458349+00:00
 -- url     : https://prove2.me/theorems/105ef940-6396-548f-9ddb-82d18a0283cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1f.Thm_Formalism_L2_GlobalTheoryTheory_Br_class_injective_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.class_injective_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:35:05.886213+00:00
 -- url     : https://prove2.me/theorems/401f098a-c9a8-542b-a11b-d1977fb65426

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_3c.Thm_GlobalTheory_GaussUnit_unitOff_normalised
 -- name    : GlobalTheory.GaussUnit.unitOff_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:19:20.802857+00:00
 -- url     : https://prove2.me/theorems/4c3c5d29-8375-5443-ada0-34e6d4ba13be

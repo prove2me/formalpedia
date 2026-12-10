@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c7.Thm_GlobalTheory_AdicConverge_jet_ext
 -- name    : GlobalTheory.AdicConverge.jet_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:38:17.410483+00:00
 -- url     : https://prove2.me/theorems/62c786f4-158a-54e8-a82d-3fba996786f5

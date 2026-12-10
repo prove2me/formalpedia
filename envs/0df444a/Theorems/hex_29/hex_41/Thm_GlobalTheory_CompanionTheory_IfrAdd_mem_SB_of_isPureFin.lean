@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_41.Thm_GlobalTheory_CompanionTheory_IfrAdd_mem_SB_of_isPureFin
 -- name    : GlobalTheory.CompanionTheory.IfrAdd.mem_SB_of_isPureFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:23:28.173176+00:00
 -- url     : https://prove2.me/theorems/29412dee-09f1-5e67-8bbb-e9eb30d3080b

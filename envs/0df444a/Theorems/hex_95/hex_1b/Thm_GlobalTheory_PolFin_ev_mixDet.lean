@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_1b.Thm_GlobalTheory_PolFin_ev_mixDet
 -- name    : GlobalTheory.PolFin.ev_mixDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:09:11.57119+00:00
 -- url     : https://prove2.me/theorems/951bf961-99e7-5d7b-b417-07feae1adc94

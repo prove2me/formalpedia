@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_28.Thm_GlobalTheory_BesselCoords_mat_eq_zero
 -- name    : GlobalTheory.BesselCoords.mat_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:13:39.506233+00:00
 -- url     : https://prove2.me/theorems/142868af-4be1-56a5-921a-a239dd393423

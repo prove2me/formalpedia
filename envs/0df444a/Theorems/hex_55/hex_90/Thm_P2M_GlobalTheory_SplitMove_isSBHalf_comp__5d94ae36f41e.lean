@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_90.Thm_P2M_GlobalTheory_SplitMove_isSBHalf_comp__5d94ae36f41e
 -- name    : P2M_GlobalTheory_SplitMove_isSBHalf_comp__5d94ae36f41e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:20:46.99406+00:00
 -- url     : https://prove2.me/theorems/5590bc48-77f8-5069-85d3-bb7e5856af3b

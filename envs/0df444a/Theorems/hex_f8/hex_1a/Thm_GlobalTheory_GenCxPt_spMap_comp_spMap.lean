@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_1a.Thm_GlobalTheory_GenCxPt_spMap_comp_spMap
 -- name    : GlobalTheory.GenCxPt.spMap_comp_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:52:16.636514+00:00
 -- url     : https://prove2.me/theorems/f81acd67-8d4a-505c-be17-3c10f1243b69

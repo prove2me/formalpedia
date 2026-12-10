@@ -1,0 +1,93 @@
+-- Prove2me | Definitions.hex_22.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DefiniteBottomLocalDoublingIntegralConverges
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_DefiniteBottomLocalDoublingIntegralConverges
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-12-10T16:14:02.594125+00:00
+-- url     : https://prove2.me/theorems/22e64247-a0dc-5437-a765-e8b4a38c6019
+-- title:
+--   Definite Bottom Local Doubling Integral Converges
+-- statement:
+--   Definitions and structural lemmas for Definite Bottom Local Doubling Integral Converges, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DefiniteBottomLocalDoublingIntegralConverges.lean
+
+import Mathlib
+import Definitions.hex_82.hex_5c.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_NormSmall
+import Definitions.hex_05.hex_20.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels
+import Definitions.hex_cf.hex_00.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique
+import Definitions.hex_4f.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_BottomExistsIntegrable
+import Definitions.hex_62.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_RatInOfUnit
+import Definitions.hex_1b.hex_df.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_IntegrandSZero
+import Definitions.hex_90.hex_16.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeFormAniso
+import Definitions.hex_fd.hex_bc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsBottomTriIs
+import Definitions.hex_03.hex_93.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemBottomPairFinitePlacesBelowOfMemExceptional
+import Definitions.hex_49.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBottomInfinityExponentsGapLargeGridsStatement
+import Definitions.hex_a4.hex_f3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHaarFundamentalDomainUnitaryQuotientVolume
+import Definitions.hex_60.hex_ba.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_ExistsIsParamFunOne
+import Definitions.hex_1e.hex_d7.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LevelPlacesIntegralNonzeroConstant
+import Definitions.hex_d4.hex_85.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeisenbergCombinationCommFockPolynomialVectors
+import Definitions.hex_91.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeisenbergFixAndKillThetaOffSupportMoveStatement
+import Definitions.hex_df.hex_06.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilMatrixCoefficientEqZeroOfHeisenbergRelationsStatement
+import Definitions.hex_85.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FinitePartMemLevelOfThetaDatumNeZero
+import Definitions.hex_97.hex_74.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SchrodingerIntertwinerInjectiveSchwartzBruhat
+import Definitions.hex_0c.hex_6a.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_CompAtMtOfMemGfC
+import Definitions.hex_4d.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemCompletedHomLatticeIffFrameStabiliserAction
+import Definitions.hex_cb.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilActionSchrodingerModelFiniteIdempotent
+import Definitions.hex_16.hex_8c.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FirstStandardPairMemberHasThetaFunction
+import Definitions.hex_5b.hex_01.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SignedUnitaryGroupCompat
+import Definitions.hex_e6.hex_60.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockPolynomialVectorInjectiveNonzeroVacuum
+import Definitions.hex_25.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_HasInfExpDiv
+import Definitions.hex_ba.hex_ca.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilActionNegPairPureTensorFock
+import Definitions.hex_a3.hex_43.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIntEqExponentAddHalfIndex
+import Definitions.hex_71.hex_f8.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilLatticeVacuumEqProdSplitPlaceFactors
+import Definitions.hex_05.hex_1b.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_LatNotSelfDual
+import Definitions.hex_f9.hex_79.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ConjPlEqCP
+import Definitions.hex_90.hex_2a.Def_Development_AutomorphicArithmetic_DivisorFrames_FiniteComponentMemStabilizerOfStandardSectionNeZ
+import Definitions.hex_fd.hex_87.Def_Development_AutomorphicArithmetic_DivisorFrames_StdFstActOOfMemStabilizer
+import Definitions.hex_5a.hex_ff.Def_Development_AutomorphicArithmetic_DivisorFrames_IsUnitDetProdDetIdlOfMemSt
+import Definitions.hex_73.hex_63.Def_Development_AutomorphicArithmetic_DivisorFrames_ExistsStdFstNeZeroOfRankLe
+import Theorems.hex_65.hex_67.Thm_Formalism_FourierDecayAlt_P_CapelliAbstractCharacter_IsPol_up
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_2c.hex_4f.Thm_Formalism_IndefR_CxPass_LevelOperators_Hyp_up
+import Theorems.hex_c3.hex_73.Thm_Formalism_InvariantFactorPaths_GelfandTsetlinBases_Pieri_up
+import Theorems.hex_59.hex_86.Thm_Formalism_L2_Forms_FormsTied_up
+import Theorems.hex_c6.hex_7e.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_SO_up
+import Theorems.hex_86.hex_b0.Thm_Formalism_MainNotions_Lnk_up
+import Theorems.hex_57.hex_5b.Thm_GlobalTheory_CommonField_HomOf_up
+import Theorems.hex_19.hex_2e.Thm_GlobalTheory_Ex_OneGen_ThG_up
+import Theorems.hex_fe.hex_fb.Thm_GlobalTheory_LocalQuad_HermClass_Congr_det
+import Theorems.hex_77.hex_62.Thm_GlobalTheory_Orb_IsRegClosed_of
+import Theorems.hex_1a.hex_16.Thm_GlobalTheory_TateIsoFieldExt_up
+import Theorems.hex_bc.hex_2a.Thm_P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links Formalism.L2.Theta IsDedekindDomain NumberField Finset MeasureTheory
+open GlobalTheory.ChiGrid GlobalTheory.FunObj GlobalTheory.FunObj.SqNum GlobalTheory.RowTest GlobalTheory.SqTop
+open GlobalTheory.IndefiniteRowSideFullHecke.UnitCharTriangle (Tri)
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open scoped ComplexConjugate Matrix NNReal
+open GlobalTheory.AutomorphicL2Unitary GlobalTheory.Cusp GlobalTheory.AdelicU GlobalTheory.Doubling GlobalTheory.Cont
+open GlobalTheory.IndefiniteRowSideFullHecke.SphericalVolumeLift (FinPl RealMat Lat IsFockVec IsSphOff HidaSetting volQ)
+open GlobalTheory.IndefiniteRowSideFullHecke.SphericalZero (sZero)
+open GlobalTheory.Mem.Th (CptF)
+open GlobalTheory.Core.Rk.IP (Pair Unram SphFun openOff integrand wcoef rcoef up)
+noncomputable section
+namespace GlobalTheory.BottomLoc
+open GlobalTheory.BottomIPData
+def topPol (D : D7) {a d : ℕ} (h : a ≤ d) (n : D.what₂.Tau → ℕ) : MvPolynomial (FVar D d a) ℂ :=
+  ∏ τ, (Matrix.of fun i i' : Fin a => (MvPolynomial.X (τ, Fin.castLE h i, i') : MvPolynomial (FVar D d a) ℂ)).det ^ n τ
+variable {D : D7} {T : Type} {L : LevCh D T} {sc : GlobalTheory.ChiGrid.Consts} {G : GridData L sc} {W : G.Weil}
+  {i j : Fin D.R.m} {A A' WW : HSp D} {X : Tri T A A' WW}
+end GlobalTheory.BottomLoc
+end
+
+

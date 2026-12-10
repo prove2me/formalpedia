@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_5d.Thm_GlobalTheory_isD_lieComb
 -- name    : GlobalTheory.isD_lieComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:40:47.961523+00:00
 -- url     : https://prove2.me/theorems/295debaa-d02a-5746-a7fd-145ae6c21b0c

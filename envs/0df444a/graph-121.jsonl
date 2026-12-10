@@ -7133,46 +7133,46 @@
 {"parent": "GlobalTheory.Mem.Th.X_posDef", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DiagSingleSingle", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Th.X_posDef", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsSubmoduleThetaFunctions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Th.X_posDef", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_IsFundamentalDomainOfHaar", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_DegenerationDataAtModelPointOfUniformisationStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsFramedPointBaseChangeAlgHom", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_FiniteExtensionRamificationEmbeddingStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LiesOverBaseChange", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DataAtPointN3", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllUniformizationLawsHold", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Development_AbelianVarietyTheory_Definitions_TorusSections_ExistsSecTie", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsOpenOfRangeGenericSubset", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_PhiCSmulPullStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ETPoint", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_CardMulPhiLeValuationProductFormStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_EtaProductRuleValueEqProductFormOfTestRing", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Development_AbelianVarietyTheory_Definitions_TorusSections_IsTorusOf", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_PhiCLeNormalizedValuationProductFormAlgebraic", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_ValuationFormPsiBalancedSymmetricPeriodFormStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_LogbNormUniformizerNormalisationStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_IntegralThetaSectionExistsAndBaseChangeStatement", "via": ["solution", "statement"]}

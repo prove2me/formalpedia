@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_75.Thm_GlobalTheory_OrbitSep_algebraMap_stalkCongr_of_eq
 -- name    : GlobalTheory.OrbitSep.algebraMap_stalkCongr_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:52:57.640581+00:00
 -- url     : https://prove2.me/theorems/5375e233-7dc6-5ff4-9392-fdb204e5916e

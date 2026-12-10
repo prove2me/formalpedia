@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_72.Thm_GlobalTheory_T_exists_idempotent_lift_formallySmooth_squareZero
 -- name    : GlobalTheory.T.exists_idempotent_lift_formallySmooth_squareZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:13:54.730624+00:00
 -- url     : https://prove2.me/theorems/3b72ec38-5269-5aec-8c02-02d4e03e1ea0

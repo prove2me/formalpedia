@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0c.Thm_GlobalTheory_CompanionTheory_MM_ifrB_eq_meanC
 -- name    : GlobalTheory.CompanionTheory.MM.ifrB_eq_meanC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:30:25.980046+00:00
 -- url     : https://prove2.me/theorems/530ce20d-7c71-51ea-b731-c8019c9c786a

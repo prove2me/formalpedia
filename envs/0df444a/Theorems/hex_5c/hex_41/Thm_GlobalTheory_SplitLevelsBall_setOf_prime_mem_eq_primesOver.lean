@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_41.Thm_GlobalTheory_SplitLevelsBall_setOf_prime_mem_eq_primesOver
 -- name    : GlobalTheory.SplitLevelsBall.setOf_prime_mem_eq_primesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:57:53.149025+00:00
 -- url     : https://prove2.me/theorems/5c41dfd1-269d-576f-90a9-076e069a5dc1

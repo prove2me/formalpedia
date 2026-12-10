@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b7.Thm_GlobalTheory_AdForm_RatLat_genMap_mulVec
 -- name    : GlobalTheory.AdForm.RatLat.genMap_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:38:59.279149+00:00
 -- url     : https://prove2.me/theorems/8db7d70c-70d8-5263-a2be-b96bacaf186f

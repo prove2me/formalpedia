@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_bd.Thm_GlobalTheory_CompanionTheory_PerfVB_rankAtStalk_eq_of_finrank_fibres
 -- name    : GlobalTheory.CompanionTheory.PerfVB.rankAtStalk_eq_of_finrank_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:25:07.561317+00:00
 -- url     : https://prove2.me/theorems/32bd2caf-3e18-5006-a380-cca994144952

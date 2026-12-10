@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_88.Thm_GlobalTheory_JetBasic_jet_const_add_nil
 -- name    : GlobalTheory.JetBasic.jet_const_add_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:24:37.289526+00:00
 -- url     : https://prove2.me/theorems/ff88fc5f-9d53-5897-887b-2c5807cac151

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ab.Thm_GlobalTheory_AscFlatEqui_flBF_levi
 -- name    : GlobalTheory.AscFlatEqui.flBF_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:47:19.61954+00:00
 -- url     : https://prove2.me/theorems/34ab6358-aead-5902-82a4-4e3489866ddd

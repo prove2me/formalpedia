@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f1.Thm_GlobalTheory_ScalarReps_unitOff_sqrt_of_dvd
 -- name    : GlobalTheory.ScalarReps.unitOff_sqrt_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:14:28.522916+00:00
 -- url     : https://prove2.me/theorems/e0f15301-39cc-555c-a5a1-653eee69dda9

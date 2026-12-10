@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_80.Thm_GlobalTheory_EigenDescent_unit_descends
 -- name    : GlobalTheory.EigenDescent.unit_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:53:18.924881+00:00
 -- url     : https://prove2.me/theorems/7380ab11-77c8-5e2d-97ed-210c95e69524

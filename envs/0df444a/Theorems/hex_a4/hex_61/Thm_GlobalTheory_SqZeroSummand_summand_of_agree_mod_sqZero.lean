@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_61.Thm_GlobalTheory_SqZeroSummand_summand_of_agree_mod_sqZero
 -- name    : GlobalTheory.SqZeroSummand.summand_of_agree_mod_sqZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:25:03.480785+00:00
 -- url     : https://prove2.me/theorems/a461c9ac-3c2f-5e66-a8b6-f285e783231e

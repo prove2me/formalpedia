@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_a5.Thm_GlobalTheory_CompanionTheory_WzHeis_bl_add
 -- name    : GlobalTheory.CompanionTheory.WzHeis.bl_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:32:07.229865+00:00
 -- url     : https://prove2.me/theorems/eca5865c-4202-57f5-ac2b-85adb51858dd

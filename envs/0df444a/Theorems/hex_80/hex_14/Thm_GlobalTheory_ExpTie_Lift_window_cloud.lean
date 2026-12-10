@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_14.Thm_GlobalTheory_ExpTie_Lift_window_cloud
 -- name    : GlobalTheory.ExpTie.Lift.window_cloud
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:09:28.665764+00:00
 -- url     : https://prove2.me/theorems/80147d3d-8a8e-58d5-b08f-a1a1919cdae9

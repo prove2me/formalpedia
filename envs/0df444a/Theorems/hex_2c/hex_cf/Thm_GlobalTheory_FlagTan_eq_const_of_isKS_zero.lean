@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_cf.Thm_GlobalTheory_FlagTan_eq_const_of_isKS_zero
 -- name    : GlobalTheory.FlagTan.eq_const_of_isKS_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:42:20.368788+00:00
 -- url     : https://prove2.me/theorems/2ccfc95a-9864-5f83-9cd4-e8e1e1267686

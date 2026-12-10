@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_32.Thm_GlobalTheory_CentralLattice_centLat
 -- name    : GlobalTheory.CentralLattice.centLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:56:33.155637+00:00
 -- url     : https://prove2.me/theorems/2a32a371-9533-50b1-87be-e80e93718dfb

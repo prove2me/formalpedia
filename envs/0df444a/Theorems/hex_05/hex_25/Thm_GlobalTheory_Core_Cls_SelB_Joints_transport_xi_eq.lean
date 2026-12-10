@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_25.Thm_GlobalTheory_Core_Cls_SelB_Joints_transport_xi_eq
 -- name    : GlobalTheory.Core.Cls.SelB.Joints.transport_xi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:59:03.788833+00:00
 -- url     : https://prove2.me/theorems/0525d8ca-ca4d-5a9b-a17c-3e323efc1b8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_63.Thm_GlobalTheory_AdicConverge_norm_le_of_mem_pow
 -- name    : GlobalTheory.AdicConverge.norm_le_of_mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:46:08.100361+00:00
 -- url     : https://prove2.me/theorems/3c638b6b-4097-59c2-82df-f76a5a26c1ff

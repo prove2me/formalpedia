@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d8.Thm_GlobalTheory_NestedStab_eq_conj_of_conj_eq
 -- name    : GlobalTheory.NestedStab.eq_conj_of_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:50:28.790165+00:00
 -- url     : https://prove2.me/theorems/17d8651f-bd9c-5d73-9ea9-fa22fe47e9d5

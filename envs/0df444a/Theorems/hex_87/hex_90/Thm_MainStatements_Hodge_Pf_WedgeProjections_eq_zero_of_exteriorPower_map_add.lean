@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_90.Thm_MainStatements_Hodge_Pf_WedgeProjections_eq_zero_of_exteriorPower_map_add
 -- name    : MainStatements.Hodge.Pf.WedgeProjections.eq_zero_of_exteriorPower_map_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:38:03.176575+00:00
 -- url     : https://prove2.me/theorems/8790e576-1ba2-5556-a3f9-1f00261334c5

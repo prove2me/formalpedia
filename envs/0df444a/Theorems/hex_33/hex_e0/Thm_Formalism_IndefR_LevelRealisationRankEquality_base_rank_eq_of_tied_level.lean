@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e0.Thm_Formalism_IndefR_LevelRealisationRankEquality_base_rank_eq_of_tied_level
 -- name    : Formalism.IndefR.LevelRealisationRankEquality.base_rank_eq_of_tied_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:13:53.478335+00:00
 -- url     : https://prove2.me/theorems/33e0745d-eef9-5af3-bafd-bb1214fcf831

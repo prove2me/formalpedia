@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_29.Thm_GlobalTheory_Cartier_CommonEqnOpen_unitAt_pow
 -- name    : GlobalTheory.Cartier.CommonEqnOpen.unitAt_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:48:19.07271+00:00
 -- url     : https://prove2.me/theorems/f6292b96-4d09-56d1-9ad4-b184cbdd2e06

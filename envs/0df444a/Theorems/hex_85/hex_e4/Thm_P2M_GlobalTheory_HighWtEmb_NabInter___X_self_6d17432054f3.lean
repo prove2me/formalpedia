@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e4.Thm_P2M_GlobalTheory_HighWtEmb_NabInter___X_self_6d17432054f3
 -- name    : P2M_GlobalTheory_HighWtEmb_NabInter___X_self_6d17432054f3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:13:06.875092+00:00
 -- url     : https://prove2.me/theorems/85e46e22-60d0-5d9a-a394-ebc44807303d

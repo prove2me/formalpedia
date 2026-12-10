@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a3.Thm_GlobalTheory_LocBasisInt_norm_natCast_eq_one
 -- name    : GlobalTheory.LocBasisInt.norm_natCast_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:37:05.884268+00:00
 -- url     : https://prove2.me/theorems/f9a3a870-3ad4-59da-996e-e45b1f0bc00f

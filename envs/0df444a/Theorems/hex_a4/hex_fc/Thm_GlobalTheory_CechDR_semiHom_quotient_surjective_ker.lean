@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_fc.Thm_GlobalTheory_CechDR_semiHom_quotient_surjective_ker
 -- name    : GlobalTheory.CechDR.semiHom_quotient_surjective_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:52:16.303822+00:00
 -- url     : https://prove2.me/theorems/a4fcd42f-b2a8-528e-8c48-821265086581

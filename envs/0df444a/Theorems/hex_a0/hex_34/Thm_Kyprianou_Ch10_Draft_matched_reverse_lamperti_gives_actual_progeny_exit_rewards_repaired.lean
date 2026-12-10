@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_34.Thm_Kyprianou_Ch10_Draft_matched_reverse_lamperti_gives_actual_progeny_exit_rewards_repaired
 -- name    : Kyprianou.Ch10.Draft.matched_reverse_lamperti_gives_actual_progeny_exit_rewards_repaired
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T02:36:31.786467+00:00
 -- url     : https://prove2.me/theorems/a034c68c-fa78-5927-b108-3062bcb428ba

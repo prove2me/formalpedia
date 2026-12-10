@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_86.Thm_GlobalTheory_ConjSeq_frobPull_incl_comp_linFrob_eq_zero
 -- name    : GlobalTheory.ConjSeq.frobPull_incl_comp_linFrob_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:41:34.869136+00:00
 -- url     : https://prove2.me/theorems/b386db1d-678b-5206-84b0-4ea7860db2aa

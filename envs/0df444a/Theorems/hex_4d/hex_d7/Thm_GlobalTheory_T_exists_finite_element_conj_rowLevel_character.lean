@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d7.Thm_GlobalTheory_T_exists_finite_element_conj_rowLevel_character
 -- name    : GlobalTheory.T.exists_finite_element_conj_rowLevel_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:33:06.641776+00:00
 -- url     : https://prove2.me/theorems/4dd738ce-77bf-5000-8508-642c56731e87

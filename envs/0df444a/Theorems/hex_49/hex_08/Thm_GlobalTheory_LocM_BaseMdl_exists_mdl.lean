@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_08.Thm_GlobalTheory_LocM_BaseMdl_exists_mdl
 -- name    : GlobalTheory.LocM.BaseMdl.exists_mdl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T17:48:22.741146+00:00
 -- url     : https://prove2.me/theorems/49084dad-a6a4-5eb7-96c9-ad237cebac6e

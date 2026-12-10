@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_98.Thm_GlobalTheory_RealZetaSmoothHi_exists_smooth_highestUnit
 -- name    : GlobalTheory.RealZetaSmoothHi.exists_smooth_highestUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:01:05.470835+00:00
 -- url     : https://prove2.me/theorems/9698bbdc-eb1e-509c-9538-6ca56cd0b31b

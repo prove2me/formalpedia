@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_db.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_exists_restricted_frame_11391f20ef10
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_exists_restricted_frame_11391f20ef10
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:35:30.981631+00:00
 -- url     : https://prove2.me/theorems/95db27bf-2904-5cfe-ad2d-4d5b20edb5cf

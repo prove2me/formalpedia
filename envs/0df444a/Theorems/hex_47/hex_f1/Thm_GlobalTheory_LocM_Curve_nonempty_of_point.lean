@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f1.Thm_GlobalTheory_LocM_Curve_nonempty_of_point
 -- name    : GlobalTheory.LocM.Curve.nonempty_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:47:52.5956+00:00
 -- url     : https://prove2.me/theorems/47f18b21-28d9-5631-a193-ab504b375bfb

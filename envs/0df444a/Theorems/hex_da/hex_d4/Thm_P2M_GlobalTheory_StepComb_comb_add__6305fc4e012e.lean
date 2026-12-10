@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d4.Thm_P2M_GlobalTheory_StepComb_comb_add__6305fc4e012e
 -- name    : P2M_GlobalTheory_StepComb_comb_add__6305fc4e012e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:21:18.341575+00:00
 -- url     : https://prove2.me/theorems/dad40014-25b0-5d06-9a9e-77868c981cc2

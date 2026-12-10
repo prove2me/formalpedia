@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e4.Thm_GlobalTheory_SplitMove_coe_intSub
 -- name    : GlobalTheory.SplitMove.coe_intSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:12:44.474381+00:00
 -- url     : https://prove2.me/theorems/42e4747a-9952-5425-99b9-d903affc1104

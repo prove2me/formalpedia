@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_00.Thm_GlobalTheory_ClassRank_pack_d_eq
 -- name    : GlobalTheory.ClassRank.pack_d_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:04:49.19191+00:00
 -- url     : https://prove2.me/theorems/5c004950-a67e-5da5-a1e9-828a6c1b3b64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_dc.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_embV_conj
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.embV_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:05:53.146933+00:00
 -- url     : https://prove2.me/theorems/dedce332-f3ab-551d-84ff-f36b919838f7

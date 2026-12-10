@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_84.Thm_GlobalTheory_BaseCmp_flatTwoStep_holds
 -- name    : GlobalTheory.BaseCmp.flatTwoStep_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:46:37.789482+00:00
 -- url     : https://prove2.me/theorems/758473fd-1fd8-54f2-8a2c-f3bf10c14a35

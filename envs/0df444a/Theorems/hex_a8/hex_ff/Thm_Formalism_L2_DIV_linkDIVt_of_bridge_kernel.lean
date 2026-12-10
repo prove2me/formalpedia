@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ff.Thm_Formalism_L2_DIV_linkDIVt_of_bridge_kernel
 -- name    : Formalism.L2.DIV.linkDIVt_of_bridge_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:25:20.393245+00:00
 -- url     : https://prove2.me/theorems/a8ff4acb-97b8-5b58-9eb1-2ccef4e0c48a

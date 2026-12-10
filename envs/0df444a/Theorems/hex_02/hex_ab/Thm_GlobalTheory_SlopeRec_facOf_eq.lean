@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ab.Thm_GlobalTheory_SlopeRec_facOf_eq
 -- name    : GlobalTheory.SlopeRec.facOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:59:37.147889+00:00
 -- url     : https://prove2.me/theorems/02ab4758-c705-559a-9e27-6d940317db07

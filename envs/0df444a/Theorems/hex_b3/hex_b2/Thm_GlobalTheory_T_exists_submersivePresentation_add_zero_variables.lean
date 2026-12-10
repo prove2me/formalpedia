@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b2.Thm_GlobalTheory_T_exists_submersivePresentation_add_zero_variables
 -- name    : GlobalTheory.T.exists_submersivePresentation_add_zero_variables
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:02:47.741778+00:00
 -- url     : https://prove2.me/theorems/b3b2b230-10cd-524b-a3d3-77e9bbbf7f59

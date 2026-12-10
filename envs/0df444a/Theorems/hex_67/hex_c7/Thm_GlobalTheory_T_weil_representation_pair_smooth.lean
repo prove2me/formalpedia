@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c7.Thm_GlobalTheory_T_weil_representation_pair_smooth
 -- name    : GlobalTheory.T.weil_representation_pair_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:20:39.371246+00:00
 -- url     : https://prove2.me/theorems/67c71ccf-302f-5862-89b0-91dccb007810

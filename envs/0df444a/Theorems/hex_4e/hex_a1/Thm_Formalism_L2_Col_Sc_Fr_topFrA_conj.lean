@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a1.Thm_Formalism_L2_Col_Sc_Fr_topFrA_conj
 -- name    : Formalism.L2.Col.Sc.Fr.topFrA_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:34:32.471129+00:00
 -- url     : https://prove2.me/theorems/4ea15cae-28f1-558a-93a3-f460c05c9c78

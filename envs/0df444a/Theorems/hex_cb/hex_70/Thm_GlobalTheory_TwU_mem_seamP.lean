@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_70.Thm_GlobalTheory_TwU_mem_seamP
 -- name    : GlobalTheory.TwU.mem_seamP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:31:21.866279+00:00
 -- url     : https://prove2.me/theorems/cb70b2a8-5011-5713-96ba-a6e5aed94f72

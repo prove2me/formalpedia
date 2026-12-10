@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e5.Thm_GlobalTheory_ShareOn_nonempty_place
 -- name    : GlobalTheory.ShareOn.nonempty_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:42:04.647726+00:00
 -- url     : https://prove2.me/theorems/20e551e7-25d0-5a92-9910-6f34f182275a

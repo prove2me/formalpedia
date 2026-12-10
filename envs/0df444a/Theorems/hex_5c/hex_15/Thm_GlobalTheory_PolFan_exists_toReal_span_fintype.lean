@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_15.Thm_GlobalTheory_PolFan_exists_toReal_span_fintype
 -- name    : GlobalTheory.PolFan.exists_toReal_span_fintype
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:58:15.723125+00:00
 -- url     : https://prove2.me/theorems/5c1594e1-5a7c-588a-ad33-8a8ae4692723

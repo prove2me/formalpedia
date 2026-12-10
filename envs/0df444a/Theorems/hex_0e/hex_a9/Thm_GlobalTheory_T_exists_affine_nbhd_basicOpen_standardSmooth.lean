@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a9.Thm_GlobalTheory_T_exists_affine_nbhd_basicOpen_standardSmooth
 -- name    : GlobalTheory.T.exists_affine_nbhd_basicOpen_standardSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:18:35.792263+00:00
 -- url     : https://prove2.me/theorems/0ea93dbc-1657-5976-828f-1b264d3e6d96

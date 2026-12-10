@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_78.Thm_P2M_GlobalTheory_NPartConj_K_sub_mL__c75a0a29fb36
 -- name    : P2M_GlobalTheory_NPartConj_K_sub_mL__c75a0a29fb36
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:11:47.97752+00:00
 -- url     : https://prove2.me/theorems/0e785bfa-be70-5ae7-b459-917a22ce9a69

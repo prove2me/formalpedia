@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f7.Thm_GlobalTheory_CompanionTheory_SwUnf_SmallCell_exists_scalar
 -- name    : GlobalTheory.CompanionTheory.SwUnf.SmallCell.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:49:12.07806+00:00
 -- url     : https://prove2.me/theorems/41f7c2d5-f5de-5b52-92e0-d1ced6d084e0

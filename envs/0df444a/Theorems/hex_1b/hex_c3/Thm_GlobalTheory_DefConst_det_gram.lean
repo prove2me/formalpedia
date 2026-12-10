@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c3.Thm_GlobalTheory_DefConst_det_gram
 -- name    : GlobalTheory.DefConst.det_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:25:56.243912+00:00
 -- url     : https://prove2.me/theorems/1bc3464a-830d-5c30-8401-cc537ce50f9c

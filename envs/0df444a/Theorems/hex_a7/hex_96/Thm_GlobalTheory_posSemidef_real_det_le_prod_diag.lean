@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_96.Thm_GlobalTheory_posSemidef_real_det_le_prod_diag
 -- name    : GlobalTheory.posSemidef_real_det_le_prod_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:59:12.963018+00:00
 -- url     : https://prove2.me/theorems/a7961b81-f8b3-5476-a4bc-4019bed905e9

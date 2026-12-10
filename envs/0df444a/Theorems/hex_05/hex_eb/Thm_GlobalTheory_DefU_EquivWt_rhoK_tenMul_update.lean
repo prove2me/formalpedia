@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_eb.Thm_GlobalTheory_DefU_EquivWt_rhoK_tenMul_update
 -- name    : GlobalTheory.DefU.EquivWt.rhoK_tenMul_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:25:42.775592+00:00
 -- url     : https://prove2.me/theorems/05eb51ff-caef-539e-946b-566a1cef6a2f

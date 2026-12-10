@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_39.Thm_GlobalTheory_LocM_KF_coef_homog
 -- name    : GlobalTheory.LocM.KF.coef_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:11:27.851488+00:00
 -- url     : https://prove2.me/theorems/46391c17-0d39-5814-9c97-15adc752c165

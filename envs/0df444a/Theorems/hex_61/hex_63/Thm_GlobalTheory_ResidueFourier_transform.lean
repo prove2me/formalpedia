@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_63.Thm_GlobalTheory_ResidueFourier_transform
 -- name    : GlobalTheory.ResidueFourier.transform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:13:15.194413+00:00
 -- url     : https://prove2.me/theorems/6163649a-cb01-5ea9-9274-0bd5bc797612

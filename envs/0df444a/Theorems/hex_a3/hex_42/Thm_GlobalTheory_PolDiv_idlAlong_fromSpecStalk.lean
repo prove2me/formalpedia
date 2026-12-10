@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_42.Thm_GlobalTheory_PolDiv_idlAlong_fromSpecStalk
 -- name    : GlobalTheory.PolDiv.idlAlong_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:13:02.062532+00:00
 -- url     : https://prove2.me/theorems/a342fd45-dd37-5ea4-84f0-7a4c47e9b5d6

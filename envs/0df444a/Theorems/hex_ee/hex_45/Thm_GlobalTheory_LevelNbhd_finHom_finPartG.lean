@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_45.Thm_GlobalTheory_LevelNbhd_finHom_finPartG
 -- name    : GlobalTheory.LevelNbhd.finHom_finPartG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:31:05.349849+00:00
 -- url     : https://prove2.me/theorems/ee450357-0ebe-585d-98bb-94464e860a5d

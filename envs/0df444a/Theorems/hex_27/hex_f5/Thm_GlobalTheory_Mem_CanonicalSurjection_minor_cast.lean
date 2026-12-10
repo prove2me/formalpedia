@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f5.Thm_GlobalTheory_Mem_CanonicalSurjection_minor_cast
 -- name    : GlobalTheory.Mem.CanonicalSurjection.minor_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:44:19.925614+00:00
 -- url     : https://prove2.me/theorems/27f5422d-7f61-5870-848f-ba86e90acd9e

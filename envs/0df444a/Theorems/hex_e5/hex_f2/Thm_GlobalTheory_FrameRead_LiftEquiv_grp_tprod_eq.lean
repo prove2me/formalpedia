@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f2.Thm_GlobalTheory_FrameRead_LiftEquiv_grp_tprod_eq
 -- name    : GlobalTheory.FrameRead.LiftEquiv.grp_tprod_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:22:23.401291+00:00
 -- url     : https://prove2.me/theorems/e5f2abab-a755-524b-9295-acd52a6f93b9

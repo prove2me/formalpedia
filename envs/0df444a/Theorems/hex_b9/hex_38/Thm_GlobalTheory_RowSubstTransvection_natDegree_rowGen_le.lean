@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_38.Thm_GlobalTheory_RowSubstTransvection_natDegree_rowGen_le
 -- name    : GlobalTheory.RowSubstTransvection.natDegree_rowGen_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:01:45.506175+00:00
 -- url     : https://prove2.me/theorems/b9384446-e1e9-530d-bb04-72ab8e52b0ef

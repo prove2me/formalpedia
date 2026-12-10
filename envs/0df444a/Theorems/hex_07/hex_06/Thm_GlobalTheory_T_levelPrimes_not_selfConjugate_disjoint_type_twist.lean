@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_06.Thm_GlobalTheory_T_levelPrimes_not_selfConjugate_disjoint_type_twist
 -- name    : GlobalTheory.T.levelPrimes_not_selfConjugate_disjoint_type_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:07:23.198979+00:00
 -- url     : https://prove2.me/theorems/0706ed63-22d6-59ff-8a8e-62d68695747b

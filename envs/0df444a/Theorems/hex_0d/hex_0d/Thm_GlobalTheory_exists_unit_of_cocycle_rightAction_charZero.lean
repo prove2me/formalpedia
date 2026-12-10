@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0d.Thm_GlobalTheory_exists_unit_of_cocycle_rightAction_charZero
 -- name    : GlobalTheory.exists_unit_of_cocycle_rightAction_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:47:17.877577+00:00
 -- url     : https://prove2.me/theorems/0d0d7d74-1ae0-5e94-a425-11cdc7eec68d

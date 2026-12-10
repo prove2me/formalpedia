@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_37.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_LawPf_first_columns_join_eq
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.LawPf.first_columns_join_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:51:23.561953+00:00
 -- url     : https://prove2.me/theorems/a43780dd-e52d-55b6-9e66-c8ca65356569

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_73.Thm_GlobalTheory_CompanionTheory_RigCover_exists_flat_cover_triv
 -- name    : GlobalTheory.CompanionTheory.RigCover.exists_flat_cover_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:04:56.266614+00:00
 -- url     : https://prove2.me/theorems/39739e25-26b7-55e4-95f4-ceee39fdbc09

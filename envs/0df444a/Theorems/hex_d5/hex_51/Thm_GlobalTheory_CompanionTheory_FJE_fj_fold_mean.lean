@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_51.Thm_GlobalTheory_CompanionTheory_FJE_fj_fold_mean
 -- name    : GlobalTheory.CompanionTheory.FJE.fj_fold_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:11:40.402928+00:00
 -- url     : https://prove2.me/theorems/d55112b0-2e25-5d69-9cfe-9ef2e47d294d

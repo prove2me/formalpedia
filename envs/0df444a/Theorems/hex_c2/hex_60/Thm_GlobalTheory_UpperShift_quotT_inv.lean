@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_60.Thm_GlobalTheory_UpperShift_quotT_inv
 -- name    : GlobalTheory.UpperShift.quotT_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:01:35.718525+00:00
 -- url     : https://prove2.me/theorems/c260516c-fae5-57a8-94a5-00b8155f06b7

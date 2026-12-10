@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_30.Thm_GlobalTheory_Proof_abelianDeRhamFree_of_hodge
 -- name    : GlobalTheory.Proof.abelianDeRhamFree_of_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:12:20.792792+00:00
 -- url     : https://prove2.me/theorems/b530fcce-0c7a-50c6-98bb-91b86650725d

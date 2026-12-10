@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_1c.Thm_GlobalTheory_PolFan_ConeMeet_apply_sum_nsmul
 -- name    : GlobalTheory.PolFan.ConeMeet.apply_sum_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:52:44.388529+00:00
 -- url     : https://prove2.me/theorems/a71c573a-5802-521d-a205-0756ae0721a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_27.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_theta_operator_isometry
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.theta_operator_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:43:36.596341+00:00
 -- url     : https://prove2.me/theorems/5b27c7db-1954-5968-a396-dfc4e3ddbd4a

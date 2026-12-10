@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_cb.Thm_GlobalTheory_ValNe_evalPt_eq_stalkClosedPointTo
 -- name    : GlobalTheory.ValNe.evalPt_eq_stalkClosedPointTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:08:55.974273+00:00
 -- url     : https://prove2.me/theorems/cccb535d-aca9-5050-9772-8181d7e80507

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ce.Thm_GlobalTheory_LiftSys_theta_classify
 -- name    : GlobalTheory.LiftSys.theta_classify
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:54:44.332469+00:00
 -- url     : https://prove2.me/theorems/b6ce93ef-e73d-5b12-ad31-0d09a7324e08

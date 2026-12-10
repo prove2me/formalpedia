@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_98.Thm_GlobalTheory_mixExp_interNumRed
 -- name    : GlobalTheory.mixExp_interNumRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:42:44.000858+00:00
 -- url     : https://prove2.me/theorems/3d982aa4-a705-513d-ac9d-26a04ec616c8

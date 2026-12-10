@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_90.Thm_AdaptiveRefresh_Main_amplified_refresh_event
 -- name    : AdaptiveRefresh.Main.amplified_refresh_event
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-10T00:49:10.012636+00:00
 -- url     : https://prove2.me/theorems/a6904b16-a3cd-58a7-91c6-d63ff24b3a8a

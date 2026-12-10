@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c5.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_G0_iso0
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.G0.iso0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:28:22.204521+00:00
 -- url     : https://prove2.me/theorems/00c5b3e5-f686-59f7-b8e5-2ff0671acaab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_cb.Thm_GlobalTheory_LiftSys_mem_map_algebraMap_of_algHom
 -- name    : GlobalTheory.LiftSys.mem_map_algebraMap_of_algHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:30:22.105072+00:00
 -- url     : https://prove2.me/theorems/d6cbb1f5-6115-5d8b-804b-d7e8385d5c7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_7d.Thm_UpperTheory_theta_invariant_under_open_subgroup
 -- name    : UpperTheory.theta_invariant_under_open_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:19:29.381015+00:00
 -- url     : https://prove2.me/theorems/557d33d1-94cd-5993-8eea-2b2cf2ba068a

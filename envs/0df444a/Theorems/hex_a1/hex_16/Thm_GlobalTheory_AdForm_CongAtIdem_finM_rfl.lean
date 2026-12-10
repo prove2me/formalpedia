@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_16.Thm_GlobalTheory_AdForm_CongAtIdem_finM_rfl
 -- name    : GlobalTheory.AdForm.CongAtIdem.finM_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:33:40.14979+00:00
 -- url     : https://prove2.me/theorems/a116ad71-966c-5211-93df-00fbae358602

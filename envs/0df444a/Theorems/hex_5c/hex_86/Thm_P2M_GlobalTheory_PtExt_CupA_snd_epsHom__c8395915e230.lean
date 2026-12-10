@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_86.Thm_P2M_GlobalTheory_PtExt_CupA_snd_epsHom__c8395915e230
 -- name    : P2M_GlobalTheory_PtExt_CupA_snd_epsHom__c8395915e230
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:17:43.750503+00:00
 -- url     : https://prove2.me/theorems/5c867a3c-bf57-50d9-add9-12896e9524bd

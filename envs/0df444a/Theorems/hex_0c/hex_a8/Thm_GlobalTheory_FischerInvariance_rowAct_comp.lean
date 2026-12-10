@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a8.Thm_GlobalTheory_FischerInvariance_rowAct_comp
 -- name    : GlobalTheory.FischerInvariance.rowAct_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:39:31.216706+00:00
 -- url     : https://prove2.me/theorems/0ca8c734-bf8e-5054-87dd-49e9a24529c6

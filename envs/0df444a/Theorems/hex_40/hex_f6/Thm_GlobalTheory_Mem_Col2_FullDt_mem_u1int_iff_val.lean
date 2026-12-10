@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f6.Thm_GlobalTheory_Mem_Col2_FullDt_mem_u1int_iff_val
 -- name    : GlobalTheory.Mem.Col2.FullDt.mem_u1int_iff_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:45:45.492014+00:00
 -- url     : https://prove2.me/theorems/40f640ac-de7f-5261-b744-51bc8f7f8643

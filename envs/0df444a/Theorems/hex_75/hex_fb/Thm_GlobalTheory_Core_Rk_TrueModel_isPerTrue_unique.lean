@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_fb.Thm_GlobalTheory_Core_Rk_TrueModel_isPerTrue_unique
 -- name    : GlobalTheory.Core.Rk.TrueModel.isPerTrue_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:57:32.780041+00:00
 -- url     : https://prove2.me/theorems/75fbdbb1-3e38-5a4a-b837-e64f639e0d8c

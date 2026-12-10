@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b7.Thm_GlobalTheory_AdForm_CongAtIdem_read_rel
 -- name    : GlobalTheory.AdForm.CongAtIdem.read_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:44:09.67147+00:00
 -- url     : https://prove2.me/theorems/88b78ce8-8827-58c6-8c48-8fa54a8d533f

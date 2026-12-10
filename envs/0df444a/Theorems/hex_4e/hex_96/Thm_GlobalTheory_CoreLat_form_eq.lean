@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_96.Thm_GlobalTheory_CoreLat_form_eq
 -- name    : GlobalTheory.CoreLat.form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:19:41.717566+00:00
 -- url     : https://prove2.me/theorems/4e969f59-298c-5d6c-b137-0b81db0341bd

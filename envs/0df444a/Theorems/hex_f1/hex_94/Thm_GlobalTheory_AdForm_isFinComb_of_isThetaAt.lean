@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_94.Thm_GlobalTheory_AdForm_isFinComb_of_isThetaAt
 -- name    : GlobalTheory.AdForm.isFinComb_of_isThetaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:24:32.140487+00:00
 -- url     : https://prove2.me/theorems/f194e665-0db0-57aa-bc23-c402b647b674

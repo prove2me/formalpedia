@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d2.Thm_GlobalTheory_T_crystallineCocycleOnTrivialThickenings_additive_linear
 -- name    : GlobalTheory.T.crystallineCocycleOnTrivialThickenings_additive_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:07:38.427768+00:00
 -- url     : https://prove2.me/theorems/c2d24dd9-5455-5b10-84cb-7af07183293d

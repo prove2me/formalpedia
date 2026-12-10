@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a2.Thm_GlobalTheory_CompanionTheory_FJE_LawW_det_low
 -- name    : GlobalTheory.CompanionTheory.FJE.LawW.det_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:47:46.632798+00:00
 -- url     : https://prove2.me/theorems/05a22e73-f79c-56de-861b-0a1ff80fcc17

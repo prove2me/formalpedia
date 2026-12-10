@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_0b.Thm_GlobalTheory_HighWtEmb_NabInter_mr_C_mul_map
 -- name    : GlobalTheory.HighWtEmb.NabInter.mr_C_mul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:36:57.304498+00:00
 -- url     : https://prove2.me/theorems/470b6638-dc94-50ec-80d3-8a064977bef1

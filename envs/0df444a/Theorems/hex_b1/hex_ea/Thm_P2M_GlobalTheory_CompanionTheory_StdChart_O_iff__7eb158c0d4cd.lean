@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ea.Thm_P2M_GlobalTheory_CompanionTheory_StdChart_O_iff__7eb158c0d4cd
 -- name    : P2M_GlobalTheory_CompanionTheory_StdChart_O_iff__7eb158c0d4cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:03:26.165683+00:00
 -- url     : https://prove2.me/theorems/b1ea0c27-6284-5c51-947e-9eeadc1579be

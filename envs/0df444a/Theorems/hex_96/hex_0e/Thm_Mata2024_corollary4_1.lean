@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_0e.Thm_Mata2024_corollary4_1
 -- name    : Mata2024.corollary4_1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:23:08.050313+00:00
 -- url     : https://prove2.me/theorems/960eff41-d4d7-5bfc-a4db-08cefd198819

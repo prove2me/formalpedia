@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_fd.Thm_GlobalTheory_GenCoef_LduLead_lduHom_X
 -- name    : GlobalTheory.GenCoef.LduLead.lduHom_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:01:26.01011+00:00
 -- url     : https://prove2.me/theorems/ddfd6fe4-d6bd-5645-9e60-acf36b94fd1f

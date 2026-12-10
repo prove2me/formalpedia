@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_64.Thm_GlobalTheory_T_exponent_datum_le_of_primePowerLatticeInclusion
 -- name    : GlobalTheory.T.exponent_datum_le_of_primePowerLatticeInclusion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:30:50.466889+00:00
 -- url     : https://prove2.me/theorems/a6643993-dfd9-5b97-a039-13500847d489

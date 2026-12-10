@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c5.Thm_GlobalTheory_Mem_Col2_TC_StdKerEmpty_seam_lat_bot
 -- name    : GlobalTheory.Mem.Col2.TC.StdKerEmpty.seam_lat_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:24:20.924636+00:00
 -- url     : https://prove2.me/theorems/17c5e764-fc71-528f-9c31-cfb44782ef76

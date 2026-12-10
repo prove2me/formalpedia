@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_79.Thm_GlobalTheory_CompanionTheory_BlockCapelliWords_invLev_kpWord
 -- name    : GlobalTheory.CompanionTheory.BlockCapelliWords.invLev_kpWord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:21:57.329807+00:00
 -- url     : https://prove2.me/theorems/3e793ec0-f47e-51f3-a43c-59ac759a7553

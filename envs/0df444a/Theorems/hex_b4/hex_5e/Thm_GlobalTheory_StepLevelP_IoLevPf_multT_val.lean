@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_5e.Thm_GlobalTheory_StepLevelP_IoLevPf_multT_val
 -- name    : GlobalTheory.StepLevelP.IoLevPf.multT_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:24:48.922797+00:00
 -- url     : https://prove2.me/theorems/b45e81f8-5295-52b3-be41-eec4cb69ddf6

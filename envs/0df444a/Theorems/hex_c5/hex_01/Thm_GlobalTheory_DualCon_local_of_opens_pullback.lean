@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_01.Thm_GlobalTheory_DualCon_local_of_opens_pullback
 -- name    : GlobalTheory.DualCon.local_of_opens_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:38:03.346486+00:00
 -- url     : https://prove2.me/theorems/c50198c7-b79e-5400-bcc6-321030e2f0ab

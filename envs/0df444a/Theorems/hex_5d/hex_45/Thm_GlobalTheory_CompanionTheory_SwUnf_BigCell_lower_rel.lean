@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_45.Thm_GlobalTheory_CompanionTheory_SwUnf_BigCell_lower_rel
 -- name    : GlobalTheory.CompanionTheory.SwUnf.BigCell.lower_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:34:23.283384+00:00
 -- url     : https://prove2.me/theorems/5d452126-cea4-5a12-9390-774e0902aae9

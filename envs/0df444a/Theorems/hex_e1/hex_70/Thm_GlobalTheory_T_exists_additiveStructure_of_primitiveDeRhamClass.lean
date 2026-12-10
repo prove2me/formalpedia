@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_70.Thm_GlobalTheory_T_exists_additiveStructure_of_primitiveDeRhamClass
 -- name    : GlobalTheory.T.exists_additiveStructure_of_primitiveDeRhamClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:24:29.034063+00:00
 -- url     : https://prove2.me/theorems/e170b9f1-3410-5328-b768-659fc573efc6

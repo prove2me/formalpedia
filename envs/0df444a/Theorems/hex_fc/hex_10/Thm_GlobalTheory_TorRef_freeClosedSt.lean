@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_10.Thm_GlobalTheory_TorRef_freeClosedSt
 -- name    : GlobalTheory.TorRef.freeClosedSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:40:32.552476+00:00
 -- url     : https://prove2.me/theorems/fc10dd39-8312-50f7-b054-618dd9c279ac

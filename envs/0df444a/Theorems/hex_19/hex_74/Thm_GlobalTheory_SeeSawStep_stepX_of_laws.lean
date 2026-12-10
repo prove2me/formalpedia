@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_74.Thm_GlobalTheory_SeeSawStep_stepX_of_laws
 -- name    : GlobalTheory.SeeSawStep.stepX_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:19:37.407478+00:00
 -- url     : https://prove2.me/theorems/1974f66f-79c7-5540-b421-efe93f8e1d41

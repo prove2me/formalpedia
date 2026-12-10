@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_fb.Thm_GlobalTheory_FlatEval_exchange
 -- name    : GlobalTheory.FlatEval.exchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:12:55.425966+00:00
 -- url     : https://prove2.me/theorems/c5fbbc86-1c3c-5410-a428-8f8d745a1488

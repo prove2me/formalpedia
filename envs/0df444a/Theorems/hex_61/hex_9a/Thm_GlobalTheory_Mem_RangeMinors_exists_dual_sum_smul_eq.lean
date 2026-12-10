@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9a.Thm_GlobalTheory_Mem_RangeMinors_exists_dual_sum_smul_eq
 -- name    : GlobalTheory.Mem.RangeMinors.exists_dual_sum_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:10:34.793705+00:00
 -- url     : https://prove2.me/theorems/619a80a5-bead-5c22-975b-aa2c82aa0303

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1e.Thm_GlobalTheory_CompanionTheory_StableMod_exists_stable
 -- name    : GlobalTheory.CompanionTheory.StableMod.exists_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:58:11.487163+00:00
 -- url     : https://prove2.me/theorems/f31e3c60-2178-5138-b764-1344deadbeba

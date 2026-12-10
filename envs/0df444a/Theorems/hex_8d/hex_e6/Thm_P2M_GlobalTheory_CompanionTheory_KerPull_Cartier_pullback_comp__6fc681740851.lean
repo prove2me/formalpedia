@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e6.Thm_P2M_GlobalTheory_CompanionTheory_KerPull_Cartier_pullback_comp__6fc681740851
 -- name    : P2M_GlobalTheory_CompanionTheory_KerPull_Cartier_pullback_comp__6fc681740851
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:53:05.212002+00:00
 -- url     : https://prove2.me/theorems/8de6d98b-3f86-5e22-ab03-2e30ed5b74fb

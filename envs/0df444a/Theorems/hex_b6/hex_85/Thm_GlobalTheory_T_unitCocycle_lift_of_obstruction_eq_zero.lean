@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_85.Thm_GlobalTheory_T_unitCocycle_lift_of_obstruction_eq_zero
 -- name    : GlobalTheory.T.unitCocycle_lift_of_obstruction_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:20:36.405637+00:00
 -- url     : https://prove2.me/theorems/b685fde9-9d9b-5e27-aab5-caf27fba0f95

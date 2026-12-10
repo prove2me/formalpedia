@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_96.Thm_GlobalTheory_HighWtEmb_exists_prodProj
 -- name    : GlobalTheory.HighWtEmb.exists_prodProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:32:28.470796+00:00
 -- url     : https://prove2.me/theorems/d596391d-a1c9-5805-9d14-d9c926727f28

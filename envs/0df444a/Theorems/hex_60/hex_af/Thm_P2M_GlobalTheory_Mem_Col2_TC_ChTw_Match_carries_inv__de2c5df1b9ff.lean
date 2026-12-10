@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_af.Thm_P2M_GlobalTheory_Mem_Col2_TC_ChTw_Match_carries_inv__de2c5df1b9ff
 -- name    : P2M_GlobalTheory_Mem_Col2_TC_ChTw_Match_carries_inv__de2c5df1b9ff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:56:29.280794+00:00
 -- url     : https://prove2.me/theorems/60af4155-0d55-5950-8187-91c8640fb20f

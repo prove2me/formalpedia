@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a4.Thm_GlobalTheory_LogKSDiv_topPair_dForm
 -- name    : GlobalTheory.LogKSDiv.topPair_dForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:56:22.116699+00:00
 -- url     : https://prove2.me/theorems/76a41cae-4608-548f-990a-f3a35d1cc497

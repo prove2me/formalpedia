@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_02.Thm_GlobalTheory_T_gramPoincareHilbertSchmidtDeviation_le_split
 -- name    : GlobalTheory.T.gramPoincareHilbertSchmidtDeviation_le_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:57:23.84959+00:00
 -- url     : https://prove2.me/theorems/0502f056-d6c9-5211-ba26-a4fd5668aa0e

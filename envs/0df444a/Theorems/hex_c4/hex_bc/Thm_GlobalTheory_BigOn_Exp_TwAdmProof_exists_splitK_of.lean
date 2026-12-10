@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_bc.Thm_GlobalTheory_BigOn_Exp_TwAdmProof_exists_splitK_of
 -- name    : GlobalTheory.BigOn.Exp.TwAdmProof.exists_splitK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:16:54.876137+00:00
 -- url     : https://prove2.me/theorems/c4bcb8b0-4426-5bc6-9645-a6af739c6044

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_17.Thm_GlobalTheory_T_exists_finite_algebraic_set_heckeFields_split
 -- name    : GlobalTheory.T.exists_finite_algebraic_set_heckeFields_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:08:06.505653+00:00
 -- url     : https://prove2.me/theorems/1b17d149-9e4a-56e6-8f24-334d873437c4

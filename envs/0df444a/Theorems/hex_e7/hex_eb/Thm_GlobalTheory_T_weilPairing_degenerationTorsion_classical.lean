@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_eb.Thm_GlobalTheory_T_weilPairing_degenerationTorsion_classical
 -- name    : GlobalTheory.T.weilPairing_degenerationTorsion_classical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:23:16.285197+00:00
 -- url     : https://prove2.me/theorems/e7ebb417-f481-51d3-96e7-84c796d93bf6

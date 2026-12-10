@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a8.Thm_GlobalTheory_BCT_LocCpt_entry_mem_of_mem_KGL
 -- name    : GlobalTheory.BCT.LocCpt.entry_mem_of_mem_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:08:20.712642+00:00
 -- url     : https://prove2.me/theorems/82a876a6-8a87-50f3-9940-56941d5c90f0

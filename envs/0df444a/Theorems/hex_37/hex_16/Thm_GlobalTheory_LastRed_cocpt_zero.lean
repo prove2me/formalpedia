@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_16.Thm_GlobalTheory_LastRed_cocpt_zero
 -- name    : GlobalTheory.LastRed.cocpt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:30:37.482878+00:00
 -- url     : https://prove2.me/theorems/3716fd25-0529-5619-b677-54b904876daf

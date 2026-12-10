@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_da.Thm_GlobalTheory_SqZeroAdd_homAt_id
 -- name    : GlobalTheory.SqZeroAdd.homAt_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:29:18.888019+00:00
 -- url     : https://prove2.me/theorems/a7dad65e-2cba-578f-b55c-e4f1c9bf6fe8

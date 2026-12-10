@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_dd.Thm_GlobalTheory_NonFieldType_localClause
 -- name    : GlobalTheory.NonFieldType.localClause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:12:28.134551+00:00
 -- url     : https://prove2.me/theorems/48ddccc8-ba01-585d-a189-a849dccb1335

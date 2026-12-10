@@ -54515,7 +54515,7 @@
 {"parent": "GlobalTheory.IntegralChartCover.cover", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsRestBis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IntegralChartCover.cover", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieUpFBrFin", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IntegralChartCover.cover", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsFormalGroupJetsChart", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.IntegralChartCover.cover", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.IntegralChartCover.cover", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IntegralChartCover.cover", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsFiniteExtPelUnif", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k2767", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.periodRingCore_crystalline_deRham_invariants", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsStratHom", "via": ["solution", "statement"]}
@@ -86079,29 +86079,29 @@
 {"parent": "GlobalTheory.RowExNF.locIn_fin", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeckeCharUniformiserValueIsAlgebraicStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowExNF.locIn_fin", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsNumberFieldValuesInEtaCharHalfTwistStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowExNF.locIn_fin", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "Development_AbelianVarietyTheory_Definitions_PlaceAdaptation_AdaptStd", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsUniformisedChartAfterValuationRingExt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsUniformisedChartAfterValuationRingExtStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k1352", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_OffPlacePartFixesStandardVacuum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HighestWeightBelow", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_OffPlacePartFixesStandardVacuum", "child": "Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_LawStep", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_84.Thm_GlobalTheory_AdForm_RatLat_eq_of_parts
 -- name    : GlobalTheory.AdForm.RatLat.eq_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:33:12.285952+00:00
 -- url     : https://prove2.me/theorems/2d841af0-0623-5036-94dc-f9f800049947

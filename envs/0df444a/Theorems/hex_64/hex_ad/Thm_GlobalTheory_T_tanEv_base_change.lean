@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ad.Thm_GlobalTheory_T_tanEv_base_change
 -- name    : GlobalTheory.T.tanEv_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:23:19.118263+00:00
 -- url     : https://prove2.me/theorems/64ad2f62-31a5-5bc2-90a5-8e71f006d14f

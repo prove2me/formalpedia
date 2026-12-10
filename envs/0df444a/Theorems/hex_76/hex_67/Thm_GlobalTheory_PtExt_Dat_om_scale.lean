@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_67.Thm_GlobalTheory_PtExt_Dat_om_scale
 -- name    : GlobalTheory.PtExt.Dat.om_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:23:08.03239+00:00
 -- url     : https://prove2.me/theorems/766737fa-50b2-5a7c-9794-bd4aa2db8c50

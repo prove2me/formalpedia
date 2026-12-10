@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ac.Thm_GlobalTheory_Pinch_exists_ratio_unit
 -- name    : GlobalTheory.Pinch.exists_ratio_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:06:30.174191+00:00
 -- url     : https://prove2.me/theorems/c7ac2075-4320-5f50-a214-98eddb2ed575

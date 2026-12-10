@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_77.Thm_GlobalTheory_T_pullback_model_arc_comparison
 -- name    : GlobalTheory.T.pullback_model_arc_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:33:07.116897+00:00
 -- url     : https://prove2.me/theorems/fb778522-1f80-510a-b722-165166934632

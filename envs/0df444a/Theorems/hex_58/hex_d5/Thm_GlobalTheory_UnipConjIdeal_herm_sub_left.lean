@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d5.Thm_GlobalTheory_UnipConjIdeal_herm_sub_left
 -- name    : GlobalTheory.UnipConjIdeal.herm_sub_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:40:06.666717+00:00
 -- url     : https://prove2.me/theorems/58d54a49-e338-56c2-9150-ae8c32f181a9

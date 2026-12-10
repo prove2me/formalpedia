@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_14.Thm_GlobalTheory_CharKer_exists_app_eq_of_invariant
 -- name    : GlobalTheory.CharKer.exists_app_eq_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:47:28.249191+00:00
 -- url     : https://prove2.me/theorems/f914a0de-f5dd-5b88-b53f-17ab7a908250

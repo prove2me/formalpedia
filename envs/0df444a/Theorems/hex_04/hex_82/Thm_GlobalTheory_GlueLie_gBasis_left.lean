@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_82.Thm_GlobalTheory_GlueLie_gBasis_left
 -- name    : GlobalTheory.GlueLie.gBasis_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:41:46.182117+00:00
 -- url     : https://prove2.me/theorems/04820534-ea5e-55b3-9d94-063dbdb07e46

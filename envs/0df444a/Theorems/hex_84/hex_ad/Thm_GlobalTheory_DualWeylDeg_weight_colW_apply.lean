@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ad.Thm_GlobalTheory_DualWeylDeg_weight_colW_apply
 -- name    : GlobalTheory.DualWeylDeg.weight_colW_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:52:59.923696+00:00
 -- url     : https://prove2.me/theorems/84ad1acd-1dfd-56ee-9336-ca39dcf2f032

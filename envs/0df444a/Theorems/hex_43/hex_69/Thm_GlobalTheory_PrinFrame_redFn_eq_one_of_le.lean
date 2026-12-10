@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_69.Thm_GlobalTheory_PrinFrame_redFn_eq_one_of_le
 -- name    : GlobalTheory.PrinFrame.redFn_eq_one_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:23:27.126475+00:00
 -- url     : https://prove2.me/theorems/4369bff2-b3a0-5533-b91c-2c7d8eabdbce

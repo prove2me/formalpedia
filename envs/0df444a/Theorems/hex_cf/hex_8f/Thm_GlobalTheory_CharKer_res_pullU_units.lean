@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8f.Thm_GlobalTheory_CharKer_res_pullU_units
 -- name    : GlobalTheory.CharKer.res_pullU_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:25:41.994487+00:00
 -- url     : https://prove2.me/theorems/cf8fc970-ef94-5216-b7b1-9bc5fe1026ae

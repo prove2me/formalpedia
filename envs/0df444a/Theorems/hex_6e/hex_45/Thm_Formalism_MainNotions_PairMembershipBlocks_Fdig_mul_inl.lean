@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_45.Thm_Formalism_MainNotions_PairMembershipBlocks_Fdig_mul_inl
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Fdig_mul_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:45:23.586235+00:00
 -- url     : https://prove2.me/theorems/6e4535e5-45fe-5c71-ab12-11c4a59db5b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_90.Thm_GlobalTheory_T_levelCover_forms_mul_componentFunction
 -- name    : GlobalTheory.T.levelCover_forms_mul_componentFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:23:22.11637+00:00
 -- url     : https://prove2.me/theorems/ca90b981-a836-5eb6-bec8-c90ca3f5e979

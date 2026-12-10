@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_3e.Thm_GlobalTheory_CompanionTheory_SmallLift_lift_of_trivial
 -- name    : GlobalTheory.CompanionTheory.SmallLift.lift_of_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:16:51.832267+00:00
 -- url     : https://prove2.me/theorems/7a3e7d37-f705-5ebc-9b61-3ad7994738a5

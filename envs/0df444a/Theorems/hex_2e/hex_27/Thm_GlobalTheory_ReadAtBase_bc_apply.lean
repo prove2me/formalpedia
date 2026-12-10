@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_27.Thm_GlobalTheory_ReadAtBase_bc_apply
 -- name    : GlobalTheory.ReadAtBase.bc_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:57:59.425546+00:00
 -- url     : https://prove2.me/theorems/2e27aa11-7112-58cc-aba8-18b14c5196c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_97.Thm_PositivityTheory_Rg_Sw_Glob_lIkact
 -- name    : PositivityTheory.Rg.Sw.Glob.lIkact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:23:21.029665+00:00
 -- url     : https://prove2.me/theorems/b7977411-67dc-5616-afdf-46cba3a01859

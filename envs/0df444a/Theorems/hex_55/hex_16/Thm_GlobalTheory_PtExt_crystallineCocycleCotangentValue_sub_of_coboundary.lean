@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_16.Thm_GlobalTheory_PtExt_crystallineCocycleCotangentValue_sub_of_coboundary
 -- name    : GlobalTheory.PtExt.crystallineCocycleCotangentValue_sub_of_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:08:39.68203+00:00
 -- url     : https://prove2.me/theorems/55164c3e-5528-5e71-9730-3200d0361959

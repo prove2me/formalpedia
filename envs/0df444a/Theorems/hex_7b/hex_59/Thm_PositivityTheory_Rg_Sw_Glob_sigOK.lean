@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_59.Thm_PositivityTheory_Rg_Sw_Glob_sigOK
 -- name    : PositivityTheory.Rg.Sw.Glob.sigOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:39:52.644033+00:00
 -- url     : https://prove2.me/theorems/7b597275-0757-5392-8fc3-45fddf79558d

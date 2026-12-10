@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_29.Thm_GlobalTheory_LocM_KF_rule_unique
 -- name    : GlobalTheory.LocM.KF.rule_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:05:22.162326+00:00
 -- url     : https://prove2.me/theorems/362966fa-b5ad-5d7d-a9c7-b837427a2816

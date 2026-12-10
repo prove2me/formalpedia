@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_95.Thm_GlobalTheory_ReadAtBase_mat_read
 -- name    : GlobalTheory.ReadAtBase.mat_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:00:44.944115+00:00
 -- url     : https://prove2.me/theorems/5595a1c3-c7a6-56a8-963a-ad2c36f7a6dc

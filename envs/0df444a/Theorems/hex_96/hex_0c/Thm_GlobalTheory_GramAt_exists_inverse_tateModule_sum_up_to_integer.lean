@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_0c.Thm_GlobalTheory_GramAt_exists_inverse_tateModule_sum_up_to_integer
 -- name    : GlobalTheory.GramAt.exists_inverse_tateModule_sum_up_to_integer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:14:02.336729+00:00
 -- url     : https://prove2.me/theorems/960c1ee4-1d79-5d27-b1c5-9ce414be1890

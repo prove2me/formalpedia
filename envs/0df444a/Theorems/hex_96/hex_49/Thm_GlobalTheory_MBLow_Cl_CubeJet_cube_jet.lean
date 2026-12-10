@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_49.Thm_GlobalTheory_MBLow_Cl_CubeJet_cube_jet
 -- name    : GlobalTheory.MBLow.Cl.CubeJet.cube_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:15:18.007248+00:00
 -- url     : https://prove2.me/theorems/9649e957-1c88-5e87-9001-1bb1a3a438b2

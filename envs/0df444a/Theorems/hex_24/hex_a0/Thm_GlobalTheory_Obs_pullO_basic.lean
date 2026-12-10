@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a0.Thm_GlobalTheory_Obs_pullO_basic
 -- name    : GlobalTheory.Obs.pullO_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:53:19.045274+00:00
 -- url     : https://prove2.me/theorems/24a0de9e-562c-5f44-90ca-f5b43a638440

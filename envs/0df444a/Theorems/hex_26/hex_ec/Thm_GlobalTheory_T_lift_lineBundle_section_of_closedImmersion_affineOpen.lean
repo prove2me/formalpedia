@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ec.Thm_GlobalTheory_T_lift_lineBundle_section_of_closedImmersion_affineOpen
 -- name    : GlobalTheory.T.lift_lineBundle_section_of_closedImmersion_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:17:57.974217+00:00
 -- url     : https://prove2.me/theorems/26ec5ef8-0f20-540e-90f9-45d85c4e5812

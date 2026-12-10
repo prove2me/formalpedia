@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_85.Thm_GlobalTheory_ExpTie_Lift_valsAt_of_isLamPrime
 -- name    : GlobalTheory.ExpTie.Lift.valsAt_of_isLamPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:32:55.820328+00:00
 -- url     : https://prove2.me/theorems/a185e8f3-2ca4-5af0-8672-7088de4ab70e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_f4.Thm_GlobalTheory_ConstDescent_appLE_comp_algX
 -- name    : GlobalTheory.ConstDescent.appLE_comp_algX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:53:31.763612+00:00
 -- url     : https://prove2.me/theorems/75f40d6a-e553-50a3-a524-7f25019ff842

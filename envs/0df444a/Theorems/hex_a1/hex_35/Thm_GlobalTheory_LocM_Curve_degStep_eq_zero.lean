@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_35.Thm_GlobalTheory_LocM_Curve_degStep_eq_zero
 -- name    : GlobalTheory.LocM.Curve.degStep_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:01:09.059259+00:00
 -- url     : https://prove2.me/theorems/a1356990-d6b4-58d8-8098-91e3a9a4534d

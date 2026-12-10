@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_47.Thm_GlobalTheory_UkPart_intsmul_Lf
 -- name    : GlobalTheory.UkPart.intsmul_Lf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:05:54.712757+00:00
 -- url     : https://prove2.me/theorems/db474ba7-9b13-5a63-a4c7-0408c459ef32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_cf.Thm_GlobalTheory_LinExactAt_linExact
 -- name    : GlobalTheory.LinExactAt.linExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:05:08.486688+00:00
 -- url     : https://prove2.me/theorems/46cffaa5-7328-5206-ac63-ea91b6b87efd

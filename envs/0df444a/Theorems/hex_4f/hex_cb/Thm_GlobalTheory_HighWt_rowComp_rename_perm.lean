@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_cb.Thm_GlobalTheory_HighWt_rowComp_rename_perm
 -- name    : GlobalTheory.HighWt.rowComp_rename_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:47:47.223234+00:00
 -- url     : https://prove2.me/theorems/4fcba898-1aa2-5df8-9f51-6cfac4e576a8

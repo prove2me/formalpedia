@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e4.Thm_GlobalTheory_CompanionTheory_LbCocycle_gm_comp_val
 -- name    : GlobalTheory.CompanionTheory.LbCocycle.gm_comp_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:45:26.196281+00:00
 -- url     : https://prove2.me/theorems/57e484bd-55a4-5b1c-84c1-0c29c2e95917

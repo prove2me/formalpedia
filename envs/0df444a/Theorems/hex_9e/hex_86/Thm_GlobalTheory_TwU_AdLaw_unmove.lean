@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_86.Thm_GlobalTheory_TwU_AdLaw_unmove
 -- name    : GlobalTheory.TwU.AdLaw.unmove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:53:42.34062+00:00
 -- url     : https://prove2.me/theorems/9e8667e2-ce0a-5b89-8d8b-c6b0def3b84f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_40.Thm_GlobalTheory_PDivGroup_rigExtMap_hom_bijective
 -- name    : GlobalTheory.PDivGroup.rigExtMap_hom_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:56:11.015557+00:00
 -- url     : https://prove2.me/theorems/6740eabb-69c6-52e1-bc29-c1af2f7246e8

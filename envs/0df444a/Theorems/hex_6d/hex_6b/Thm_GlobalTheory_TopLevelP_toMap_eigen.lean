@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6b.Thm_GlobalTheory_TopLevelP_toMap_eigen
 -- name    : GlobalTheory.TopLevelP.toMap_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:01:18.878672+00:00
 -- url     : https://prove2.me/theorems/6d6b7a76-8e44-5100-8bda-6ea71fa4942e

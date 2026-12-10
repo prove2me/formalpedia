@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_52.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_plMon_Bpl
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.plMon_Bpl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:10:35.90372+00:00
 -- url     : https://prove2.me/theorems/db528654-d81a-5a1c-82ee-ae03c8d4b206

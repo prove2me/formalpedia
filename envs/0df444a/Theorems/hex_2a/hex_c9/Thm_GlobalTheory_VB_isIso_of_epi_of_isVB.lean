@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c9.Thm_GlobalTheory_VB_isIso_of_epi_of_isVB
 -- name    : GlobalTheory.VB.isIso_of_epi_of_isVB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:34:26.549487+00:00
 -- url     : https://prove2.me/theorems/2ac9a2db-be98-5a1b-b83b-473d3738b532

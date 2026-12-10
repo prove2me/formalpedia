@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_9c.Thm_GlobalTheory_T_exists_idempotents_abelianScheme_constant_dimension
 -- name    : GlobalTheory.T.exists_idempotents_abelianScheme_constant_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:30:58.153657+00:00
 -- url     : https://prove2.me/theorems/169cb506-81ee-5326-83cd-4482c3ff8c6d

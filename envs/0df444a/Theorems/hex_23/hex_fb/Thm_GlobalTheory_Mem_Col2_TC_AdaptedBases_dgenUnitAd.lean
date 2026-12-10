@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_fb.Thm_GlobalTheory_Mem_Col2_TC_AdaptedBases_dgenUnitAd
 -- name    : GlobalTheory.Mem.Col2.TC.AdaptedBases.dgenUnitAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:39:51.555036+00:00
 -- url     : https://prove2.me/theorems/23fb9a46-15a6-57c1-ae15-3ead5161ee1f

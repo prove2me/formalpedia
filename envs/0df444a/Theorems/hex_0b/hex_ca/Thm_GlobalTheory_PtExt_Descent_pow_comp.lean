@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ca.Thm_GlobalTheory_PtExt_Descent_pow_comp
 -- name    : GlobalTheory.PtExt.Descent.pow_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:03:30.977318+00:00
 -- url     : https://prove2.me/theorems/0bcaa23c-8a72-5ea3-86d8-4b057fff8ad4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_20.Thm_GlobalTheory_GlueLie_tanPull_gBasis
 -- name    : GlobalTheory.GlueLie.tanPull_gBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:13:02.804995+00:00
 -- url     : https://prove2.me/theorems/7a20f5df-bd1d-5ba0-8b8b-b3c70a344eb4

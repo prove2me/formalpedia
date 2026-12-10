@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_cc.Thm_Formalism_L2_DIV_DivRows3G_toRows
 -- name    : Formalism.L2.DIV.DivRows3G.toRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:30:09.363481+00:00
 -- url     : https://prove2.me/theorems/6fcc7245-dd87-5f8b-bdb6-5da002a028f4

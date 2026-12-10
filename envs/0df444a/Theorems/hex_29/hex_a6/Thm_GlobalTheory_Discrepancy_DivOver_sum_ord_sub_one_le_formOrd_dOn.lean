@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a6.Thm_GlobalTheory_Discrepancy_DivOver_sum_ord_sub_one_le_formOrd_dOn
 -- name    : GlobalTheory.Discrepancy.DivOver.sum_ord_sub_one_le_formOrd_dOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:22:24.357248+00:00
 -- url     : https://prove2.me/theorems/29a6e750-9e7d-5aa4-a8cc-06f62c75d48d

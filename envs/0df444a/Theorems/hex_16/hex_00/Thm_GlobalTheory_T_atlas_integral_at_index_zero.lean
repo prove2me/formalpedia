@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_00.Thm_GlobalTheory_T_atlas_integral_at_index_zero
 -- name    : GlobalTheory.T.atlas_integral_at_index_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:29:58.198903+00:00
 -- url     : https://prove2.me/theorems/1600d379-cc3e-513b-8773-0250d61c729a

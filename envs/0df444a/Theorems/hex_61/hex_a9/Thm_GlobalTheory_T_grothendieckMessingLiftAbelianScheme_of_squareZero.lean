@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a9.Thm_GlobalTheory_T_grothendieckMessingLiftAbelianScheme_of_squareZero
 -- name    : GlobalTheory.T.grothendieckMessingLiftAbelianScheme_of_squareZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:11:57.631231+00:00
 -- url     : https://prove2.me/theorems/61a93e94-2362-5de4-a9ff-66ae98f05e5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ff.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_unitAt_val
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.unitAt_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:17:11.452172+00:00
 -- url     : https://prove2.me/theorems/4eff342b-b4bc-5b06-8d6e-47b3c6a7f526

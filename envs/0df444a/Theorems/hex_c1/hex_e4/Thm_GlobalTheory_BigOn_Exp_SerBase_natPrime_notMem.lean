@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e4.Thm_GlobalTheory_BigOn_Exp_SerBase_natPrime_notMem
 -- name    : GlobalTheory.BigOn.Exp.SerBase.natPrime_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:27:40.44965+00:00
 -- url     : https://prove2.me/theorems/c1e44a5f-f7e3-5621-8ec4-26e7a0b2f4d4

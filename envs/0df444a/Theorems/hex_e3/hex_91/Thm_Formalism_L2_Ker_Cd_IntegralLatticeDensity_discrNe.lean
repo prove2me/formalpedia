@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_91.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_discrNe
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.discrNe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:27:37.041886+00:00
 -- url     : https://prove2.me/theorems/e3915a05-75f1-5410-b0d6-24ef30ae791c

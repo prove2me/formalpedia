@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_2c.Thm_GlobalTheory_T_exists_dvr_arc_outside_abelian_locus
 -- name    : GlobalTheory.T.exists_dvr_arc_outside_abelian_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:05:38.367544+00:00
 -- url     : https://prove2.me/theorems/052ceba6-541c-512e-a856-f1f958b9fa18

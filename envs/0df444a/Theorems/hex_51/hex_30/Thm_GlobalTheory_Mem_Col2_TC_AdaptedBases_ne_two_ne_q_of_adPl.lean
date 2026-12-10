@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_30.Thm_GlobalTheory_Mem_Col2_TC_AdaptedBases_ne_two_ne_q_of_adPl
 -- name    : GlobalTheory.Mem.Col2.TC.AdaptedBases.ne_two_ne_q_of_adPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:46:53.921907+00:00
 -- url     : https://prove2.me/theorems/5130ad58-71a0-5a70-98b8-be7ac8c23a0d

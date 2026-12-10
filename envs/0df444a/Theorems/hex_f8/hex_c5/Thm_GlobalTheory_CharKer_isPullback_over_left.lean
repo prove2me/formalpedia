@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c5.Thm_GlobalTheory_CharKer_isPullback_over_left
 -- name    : GlobalTheory.CharKer.isPullback_over_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:26:27.021346+00:00
 -- url     : https://prove2.me/theorems/f8c50548-c799-5b29-bc23-cd68b62b99f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_94.Thm_GlobalTheory_exists_mem_fiber_isAlgebraic_residueField
 -- name    : GlobalTheory.exists_mem_fiber_isAlgebraic_residueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:08:14.787091+00:00
 -- url     : https://prove2.me/theorems/b894ebf4-fe86-5754-ae3c-3d662382c9a7

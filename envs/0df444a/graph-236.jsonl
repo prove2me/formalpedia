@@ -84255,7 +84255,7 @@
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.TCls.mul", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_MultidegAdd", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.TCls.mul", "child": "Formalism.MainNotions.ColumnSystems.Pf.IsFac.mul", "via": ["statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.TCls.mul", "child": "Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_RestRawTail1Of", "via": ["solution", "statement"]}
-{"parent": "Prove2MeHanSabagRationalTwoModeGap.exact_rational_gap", "child": "Prove2MeHanSabagRationalTwoModeGap", "via": ["statement"]}
+{"parent": "Prove2MeHanSabagRationalTwoModeGap.exact_rational_gap", "child": "Prove2MeHanSabagRationalTwoModeGap", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3007", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Prove2MeEightSpeedSpectrum.exact_value_spectrum", "child": "Prove2MeEightSpeedSpectrum", "via": ["statement"]}
 {"parent": "AntiSymCheap.theorem_15", "child": "AntiSymCheap_CliffordT", "via": ["statement"]}

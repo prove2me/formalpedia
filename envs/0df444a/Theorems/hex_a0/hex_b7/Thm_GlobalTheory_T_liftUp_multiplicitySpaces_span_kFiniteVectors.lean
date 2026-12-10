@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b7.Thm_GlobalTheory_T_liftUp_multiplicitySpaces_span_kFiniteVectors
 -- name    : GlobalTheory.T.liftUp_multiplicitySpaces_span_kFiniteVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:39:05.222117+00:00
 -- url     : https://prove2.me/theorems/a0b7def7-fb01-5007-8fb0-aba3129fde52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a4.Thm_GlobalTheory_CompanionTheory_FewEq_not_le_hyperplane
 -- name    : GlobalTheory.CompanionTheory.FewEq.not_le_hyperplane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:22:50.348811+00:00
 -- url     : https://prove2.me/theorems/58a41137-7804-5a8d-9b4b-6e329b9b211f

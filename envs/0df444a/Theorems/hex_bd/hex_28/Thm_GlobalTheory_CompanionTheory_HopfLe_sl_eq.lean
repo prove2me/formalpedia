@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_28.Thm_GlobalTheory_CompanionTheory_HopfLe_sl_eq
 -- name    : GlobalTheory.CompanionTheory.HopfLe.sl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:18:02.760559+00:00
 -- url     : https://prove2.me/theorems/bd28fd3b-42b0-5be8-84bc-cf1a449aac96

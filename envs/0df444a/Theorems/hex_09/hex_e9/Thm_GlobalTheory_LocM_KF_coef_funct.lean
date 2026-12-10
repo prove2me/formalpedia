@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e9.Thm_GlobalTheory_LocM_KF_coef_funct
 -- name    : GlobalTheory.LocM.KF.coef_funct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:06:01.017222+00:00
 -- url     : https://prove2.me/theorems/09e9f581-54f8-5d20-b59b-271ccd566b2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_75.Thm_GlobalTheory_AdForm_HalfPairing_toMatrix_mem_latRat
 -- name    : GlobalTheory.AdForm.HalfPairing.toMatrix_mem_latRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:23:48.896364+00:00
 -- url     : https://prove2.me/theorems/d2758de3-1d6e-55e4-b865-5d4d51014c90

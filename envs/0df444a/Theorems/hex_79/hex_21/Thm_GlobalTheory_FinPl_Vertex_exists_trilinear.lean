@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_21.Thm_GlobalTheory_FinPl_Vertex_exists_trilinear
 -- name    : GlobalTheory.FinPl.Vertex.exists_trilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:17:38.887119+00:00
 -- url     : https://prove2.me/theorems/7921c254-4c6b-511f-8437-e72fb28b6196

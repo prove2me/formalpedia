@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_15.Thm_DataDepProb_Discrete_corollary_4_11
 -- name    : DataDepProb.Discrete.corollary_4_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:10:34.000736+00:00
 -- url     : https://prove2.me/theorems/ce15cdf7-3a20-41ac-a1fa-aeadf1da3176

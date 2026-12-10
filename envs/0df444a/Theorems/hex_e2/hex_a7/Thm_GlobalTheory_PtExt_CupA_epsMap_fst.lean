@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_a7.Thm_GlobalTheory_PtExt_CupA_epsMap_fst
 -- name    : GlobalTheory.PtExt.CupA.epsMap_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:36:11.948526+00:00
 -- url     : https://prove2.me/theorems/e2a7443b-cc52-513e-98e9-ef8340987ea4

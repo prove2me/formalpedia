@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ab.Thm_GlobalTheory_AdForm_StdSteps_realPlace_cmTrace_zero_element_eq_I_mul_abs
 -- name    : GlobalTheory.AdForm.StdSteps.realPlace_cmTrace_zero_element_eq_I_mul_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:37:36.36038+00:00
 -- url     : https://prove2.me/theorems/2cabbcac-932d-5661-9d4d-1beb7f90f167

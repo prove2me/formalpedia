@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_40.Thm_GlobalTheory_ReadAtBase_red_of_isLoc
 -- name    : GlobalTheory.ReadAtBase.red_of_isLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:54:21.2078+00:00
 -- url     : https://prove2.me/theorems/d540afcb-d308-5809-9146-93510937a7c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ff.Thm_GlobalTheory_CovTop_Inhab_exists_good_match
 -- name    : GlobalTheory.CovTop.Inhab.exists_good_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:42:00.675388+00:00
 -- url     : https://prove2.me/theorems/cbff9a52-eb1e-5a3c-9604-a30e84591591

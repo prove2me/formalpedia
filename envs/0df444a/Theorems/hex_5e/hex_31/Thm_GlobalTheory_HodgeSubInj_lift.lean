@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_31.Thm_GlobalTheory_HodgeSubInj_lift
 -- name    : GlobalTheory.HodgeSubInj.lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:19:29.227144+00:00
 -- url     : https://prove2.me/theorems/5e31a822-0ca4-52d3-8d5d-f8a2e01f9df6

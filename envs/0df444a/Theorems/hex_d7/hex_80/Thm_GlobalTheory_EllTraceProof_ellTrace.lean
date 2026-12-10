@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_80.Thm_GlobalTheory_EllTraceProof_ellTrace
 -- name    : GlobalTheory.EllTraceProof.ellTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:43:49.497469+00:00
 -- url     : https://prove2.me/theorems/d780e138-20b2-56e2-a5dc-6ac113acc4a0

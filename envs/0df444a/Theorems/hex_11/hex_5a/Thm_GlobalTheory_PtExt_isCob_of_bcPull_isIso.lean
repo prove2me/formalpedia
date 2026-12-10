@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5a.Thm_GlobalTheory_PtExt_isCob_of_bcPull_isIso
 -- name    : GlobalTheory.PtExt.isCob_of_bcPull_isIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:00:59.744011+00:00
 -- url     : https://prove2.me/theorems/115a3dd9-fb57-5547-a6e3-56ee493f836a

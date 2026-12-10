@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f3.Thm_GlobalTheory_AdForm_TwDat_Is_norm_chi
 -- name    : GlobalTheory.AdForm.TwDat.Is.norm_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:38:38.098123+00:00
 -- url     : https://prove2.me/theorems/b9f3d0ac-4c40-5c8d-abd0-c224363f80b2

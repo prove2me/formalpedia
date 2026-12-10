@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_13.Thm_P2M_GlobalTheory_AdForm_CongAtIdem_mt_one__1bb170fbc6f0
 -- name    : P2M_GlobalTheory_AdForm_CongAtIdem_mt_one__1bb170fbc6f0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:41:29.018367+00:00
 -- url     : https://prove2.me/theorems/eb1363f0-0e4c-55d0-a103-c6026fe73ffe

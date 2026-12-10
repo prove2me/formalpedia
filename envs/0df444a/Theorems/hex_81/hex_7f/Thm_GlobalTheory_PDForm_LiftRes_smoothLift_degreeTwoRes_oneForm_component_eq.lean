@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_7f.Thm_GlobalTheory_PDForm_LiftRes_smoothLift_degreeTwoRes_oneForm_component_eq
 -- name    : GlobalTheory.PDForm.LiftRes.smoothLift_degreeTwoRes_oneForm_component_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:26:14.320502+00:00
 -- url     : https://prove2.me/theorems/817f8be8-3cb7-5a20-a9ad-c553f65d326e

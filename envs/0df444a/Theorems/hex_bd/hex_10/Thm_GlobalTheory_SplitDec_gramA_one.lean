@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_10.Thm_GlobalTheory_SplitDec_gramA_one
 -- name    : GlobalTheory.SplitDec.gramA_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:34:39.597371+00:00
 -- url     : https://prove2.me/theorems/bd10b07b-d729-5748-9591-6e3dc99b21be

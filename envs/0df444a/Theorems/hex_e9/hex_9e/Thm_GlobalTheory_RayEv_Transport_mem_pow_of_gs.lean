@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9e.Thm_GlobalTheory_RayEv_Transport_mem_pow_of_gs
 -- name    : GlobalTheory.RayEv.Transport.mem_pow_of_gs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:58:40.358416+00:00
 -- url     : https://prove2.me/theorems/e99ece4e-01bb-5c08-b984-36d5cd239434

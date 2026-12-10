@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a7.Thm_GlobalTheory_TwistedRepresentationEmbedding_embV_span
 -- name    : GlobalTheory.TwistedRepresentationEmbedding.embV_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:48:01.351281+00:00
 -- url     : https://prove2.me/theorems/aea7c376-43ee-579c-9153-2b7943d5315e

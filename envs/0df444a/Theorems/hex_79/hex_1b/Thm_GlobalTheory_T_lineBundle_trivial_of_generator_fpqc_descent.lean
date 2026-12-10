@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1b.Thm_GlobalTheory_T_lineBundle_trivial_of_generator_fpqc_descent
 -- name    : GlobalTheory.T.lineBundle_trivial_of_generator_fpqc_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:13.663939+00:00
 -- url     : https://prove2.me/theorems/791bfbc8-d3d8-5f08-9859-6f4aad97e42c

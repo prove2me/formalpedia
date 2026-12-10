@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_64.Thm_GlobalTheory_AdicConverge_bound_pow
 -- name    : GlobalTheory.AdicConverge.bound_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:38:35.461909+00:00
 -- url     : https://prove2.me/theorems/fa648e20-3e42-56d2-8fc7-49f50e3e8259

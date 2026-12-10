@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_4e.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_homL_conj
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.homL_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:09:58.75226+00:00
 -- url     : https://prove2.me/theorems/4a4e9ab3-8638-53b4-bd1c-46e17df1802a

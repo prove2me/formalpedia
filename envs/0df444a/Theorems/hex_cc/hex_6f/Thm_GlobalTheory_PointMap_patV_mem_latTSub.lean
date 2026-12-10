@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_6f.Thm_GlobalTheory_PointMap_patV_mem_latTSub
 -- name    : GlobalTheory.PointMap.patV_mem_latTSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:28:03.498751+00:00
 -- url     : https://prove2.me/theorems/cc6fa6ab-9fe1-5329-acc1-57fa551c9fbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_01.Thm_GlobalTheory_CompanionTheory_FewEq_exists_fin_span_eq_of_unit_coeff
 -- name    : GlobalTheory.CompanionTheory.FewEq.exists_fin_span_eq_of_unit_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:41:00.928479+00:00
 -- url     : https://prove2.me/theorems/0f01c295-dd28-5a23-a04d-38b97a7e82c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_43.Thm_GlobalTheory_T_properSmoothGeomConnected_sigmaDesc_disjoint_cover
 -- name    : GlobalTheory.T.properSmoothGeomConnected_sigmaDesc_disjoint_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:31:32.074275+00:00
 -- url     : https://prove2.me/theorems/22430b43-3215-5252-bd55-7431051363f7

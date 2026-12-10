@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_24.Thm_GlobalTheory_T_linear_combination_generator_section_exists
 -- name    : GlobalTheory.T.linear_combination_generator_section_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:41:06.274363+00:00
 -- url     : https://prove2.me/theorems/2c2462e6-734f-57de-b101-b6a2143f52b7

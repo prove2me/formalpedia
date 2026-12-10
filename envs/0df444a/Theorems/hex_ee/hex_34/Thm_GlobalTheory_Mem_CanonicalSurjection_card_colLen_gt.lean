@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_34.Thm_GlobalTheory_Mem_CanonicalSurjection_card_colLen_gt
 -- name    : GlobalTheory.Mem.CanonicalSurjection.card_colLen_gt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:43:58.849579+00:00
 -- url     : https://prove2.me/theorems/ee348796-403d-56fb-b264-377d70b75ac2

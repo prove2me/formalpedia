@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_6a.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_block_Bpl
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.block_Bpl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:34:19.244199+00:00
 -- url     : https://prove2.me/theorems/756a4575-130f-5c6d-ad9f-1e809ccbdf93

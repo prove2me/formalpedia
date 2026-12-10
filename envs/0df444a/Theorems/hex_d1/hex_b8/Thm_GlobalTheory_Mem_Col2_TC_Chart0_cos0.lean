@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_b8.Thm_GlobalTheory_Mem_Col2_TC_Chart0_cos0
 -- name    : GlobalTheory.Mem.Col2.TC.Chart0.cos0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:26:28.756936+00:00
 -- url     : https://prove2.me/theorems/d1b85ef8-c251-576e-9d55-653ce69c654d

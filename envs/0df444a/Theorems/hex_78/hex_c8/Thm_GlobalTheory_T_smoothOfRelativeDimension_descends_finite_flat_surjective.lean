@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c8.Thm_GlobalTheory_T_smoothOfRelativeDimension_descends_finite_flat_surjective
 -- name    : GlobalTheory.T.smoothOfRelativeDimension_descends_finite_flat_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:30:44.736054+00:00
 -- url     : https://prove2.me/theorems/78c861e8-922b-53fa-a72b-238fb45d77c3

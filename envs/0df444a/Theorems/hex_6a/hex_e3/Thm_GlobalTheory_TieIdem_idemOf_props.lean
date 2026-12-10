@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e3.Thm_GlobalTheory_TieIdem_idemOf_props
 -- name    : GlobalTheory.TieIdem.idemOf_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:48:32.71271+00:00
 -- url     : https://prove2.me/theorems/6ae35c83-a1ce-5d59-a34e-71bc5660665f

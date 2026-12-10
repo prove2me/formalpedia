@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_03.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_transpose_base_matrix_infinity
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.transpose_base_matrix_infinity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:36:31.886054+00:00
 -- url     : https://prove2.me/theorems/af036398-0009-5d6e-a065-ec4bf1091309

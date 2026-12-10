@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c8.Thm_GlobalTheory_SplitMove_sum_swap_one
 -- name    : GlobalTheory.SplitMove.sum_swap_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:18:19.735425+00:00
 -- url     : https://prove2.me/theorems/1ec8ec4f-549f-5ccd-b61a-d30581da8f7a

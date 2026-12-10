@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_38.Thm_GlobalTheory_T_nonempty_squareZeroSmoothLiftSystem_of_isFun
 -- name    : GlobalTheory.T.nonempty_squareZeroSmoothLiftSystem_of_isFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:22:01.402534+00:00
 -- url     : https://prove2.me/theorems/a8380080-d9a4-5b17-95e0-740ba5743cee

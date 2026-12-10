@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_15.Thm_GlobalTheory_HCF_Tail_tails
 -- name    : GlobalTheory.HCF.Tail.tails
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:04:30.527146+00:00
 -- url     : https://prove2.me/theorems/ea159823-9712-5b6c-a7e5-0d4efcde066c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_36.Thm_GlobalTheory_FrameAut_norm_sq_firstValA
 -- name    : GlobalTheory.FrameAut.norm_sq_firstValA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:27:12.565867+00:00
 -- url     : https://prove2.me/theorems/be36ff44-9e54-5ddc-ba7f-e7773204e428

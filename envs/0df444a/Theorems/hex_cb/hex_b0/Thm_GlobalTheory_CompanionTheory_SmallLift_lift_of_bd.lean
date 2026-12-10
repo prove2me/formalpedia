@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b0.Thm_GlobalTheory_CompanionTheory_SmallLift_lift_of_bd
 -- name    : GlobalTheory.CompanionTheory.SmallLift.lift_of_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:16:54.20193+00:00
 -- url     : https://prove2.me/theorems/cbb0bacc-6230-5a92-9867-6dc16b9b98f5

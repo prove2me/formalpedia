@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_4b.Thm_GlobalTheory_CoreLat_quad_mul
 -- name    : GlobalTheory.CoreLat.quad_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:16:16.430867+00:00
 -- url     : https://prove2.me/theorems/054b8fbf-571c-570f-bff3-2693e76b95e1

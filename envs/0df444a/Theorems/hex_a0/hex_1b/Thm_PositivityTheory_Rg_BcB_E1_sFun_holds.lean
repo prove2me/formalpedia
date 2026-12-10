@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_1b.Thm_PositivityTheory_Rg_BcB_E1_sFun_holds
 -- name    : PositivityTheory.Rg.BcB.E1.sFun_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:05:06.41769+00:00
 -- url     : https://prove2.me/theorems/a01b603a-7e17-5b49-91de-b180ed53720e

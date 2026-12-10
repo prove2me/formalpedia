@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_dc.Thm_Formalism_L2_Ker_Cd_Base_thZeroMem
 -- name    : Formalism.L2.Ker.Cd.Base.thZeroMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:00:05.022917+00:00
 -- url     : https://prove2.me/theorems/47dcc424-9890-5b75-a44c-2f3965c2011d

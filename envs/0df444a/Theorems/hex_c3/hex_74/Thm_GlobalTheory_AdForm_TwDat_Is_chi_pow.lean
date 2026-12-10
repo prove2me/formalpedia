@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_74.Thm_GlobalTheory_AdForm_TwDat_Is_chi_pow
 -- name    : GlobalTheory.AdForm.TwDat.Is.chi_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:38:30.976197+00:00
 -- url     : https://prove2.me/theorems/c3740d17-9c1d-5ad3-b390-d81024be21c1

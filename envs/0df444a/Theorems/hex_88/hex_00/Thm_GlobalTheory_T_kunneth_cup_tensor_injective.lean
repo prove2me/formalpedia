@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_00.Thm_GlobalTheory_T_kunneth_cup_tensor_injective
 -- name    : GlobalTheory.T.kunneth_cup_tensor_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:22:53.08106+00:00
 -- url     : https://prove2.me/theorems/88006afd-7c68-5c2c-8122-2d0181a95ed9

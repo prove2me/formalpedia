@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_7d.Thm_GlobalTheory_SeeSmallPf_ker_sum
 -- name    : GlobalTheory.SeeSmallPf.ker_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:56:03.042377+00:00
 -- url     : https://prove2.me/theorems/a47d27fc-d702-5557-9cf6-b8ab95e59990

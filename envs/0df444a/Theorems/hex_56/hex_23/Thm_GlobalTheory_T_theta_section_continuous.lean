@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_23.Thm_GlobalTheory_T_theta_section_continuous
 -- name    : GlobalTheory.T.theta_section_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:23:40.610085+00:00
 -- url     : https://prove2.me/theorems/56234616-7559-5362-863f-9ed5cdea26dd

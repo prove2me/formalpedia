@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_dc.Thm_GlobalTheory_T_log_tensorIdeleAbs_det_expScalarCentre_eq_mul
 -- name    : GlobalTheory.T.log_tensorIdeleAbs_det_expScalarCentre_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:06:51.316846+00:00
 -- url     : https://prove2.me/theorems/53dc1452-0d27-584f-b86e-fba26ebfc2df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_bc.Thm_GlobalTheory_Core_Rk_TrueModel_ambTrue_ex
 -- name    : GlobalTheory.Core.Rk.TrueModel.ambTrue_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:48:47.883339+00:00
 -- url     : https://prove2.me/theorems/45bc70bd-ced5-59d5-9a66-30b21807c5f6

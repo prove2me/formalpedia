@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_de.Thm_GlobalTheory_Pinch_gm_basicUnit_val
 -- name    : GlobalTheory.Pinch.gm_basicUnit_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:16:04.985919+00:00
 -- url     : https://prove2.me/theorems/3ede3502-d82f-55e5-b228-cad33292f88e

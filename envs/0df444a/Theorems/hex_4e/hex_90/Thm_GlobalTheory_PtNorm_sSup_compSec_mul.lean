@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_90.Thm_GlobalTheory_PtNorm_sSup_compSec_mul
 -- name    : GlobalTheory.PtNorm.sSup_compSec_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:11:16.742517+00:00
 -- url     : https://prove2.me/theorems/4e9071ad-b348-5849-9f4e-54c034bc46bd

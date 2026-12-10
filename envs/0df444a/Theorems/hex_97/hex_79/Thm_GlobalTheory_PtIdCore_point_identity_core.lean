@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_79.Thm_GlobalTheory_PtIdCore_point_identity_core
 -- name    : GlobalTheory.PtIdCore.point_identity_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:08:46.882689+00:00
 -- url     : https://prove2.me/theorems/97791779-158d-5ecb-a027-0a2865aafc0f

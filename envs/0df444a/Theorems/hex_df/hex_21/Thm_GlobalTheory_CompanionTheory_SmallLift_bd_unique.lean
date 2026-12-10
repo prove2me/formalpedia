@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_21.Thm_GlobalTheory_CompanionTheory_SmallLift_bd_unique
 -- name    : GlobalTheory.CompanionTheory.SmallLift.bd_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:15:38.778622+00:00
 -- url     : https://prove2.me/theorems/df2151e4-ffe2-569e-8fb8-d986c25c657b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_9e.Thm_GlobalTheory_StepLevelP_const_eq
 -- name    : GlobalTheory.StepLevelP.const_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:40:18.238805+00:00
 -- url     : https://prove2.me/theorems/f99e9451-30ad-56bf-a81d-61da5702541d

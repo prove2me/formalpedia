@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_78.Thm_GlobalTheory_T_lTensor_liftBaseChange_globalOneForms_affinePreimage_bijective
 -- name    : GlobalTheory.T.lTensor_liftBaseChange_globalOneForms_affinePreimage_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:24:52.421365+00:00
 -- url     : https://prove2.me/theorems/7d78a171-fbf7-5cbf-9be3-41b2ddd03400

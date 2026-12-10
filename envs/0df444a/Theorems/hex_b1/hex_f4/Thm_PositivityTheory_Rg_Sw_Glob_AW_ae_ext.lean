@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f4.Thm_PositivityTheory_Rg_Sw_Glob_AW_ae_ext
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.ae_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:46:59.801471+00:00
 -- url     : https://prove2.me/theorems/b1f47382-31a2-5341-9e81-6f392a4384e0

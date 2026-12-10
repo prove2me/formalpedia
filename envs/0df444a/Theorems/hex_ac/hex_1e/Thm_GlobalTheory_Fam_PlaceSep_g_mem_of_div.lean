@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_1e.Thm_GlobalTheory_Fam_PlaceSep_g_mem_of_div
 -- name    : GlobalTheory.Fam.PlaceSep.g_mem_of_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:17:46.473972+00:00
 -- url     : https://prove2.me/theorems/ac1eb01a-ebcb-52df-a358-f21fdfb46d74

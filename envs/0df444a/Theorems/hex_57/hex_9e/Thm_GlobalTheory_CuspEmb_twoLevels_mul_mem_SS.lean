@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_9e.Thm_GlobalTheory_CuspEmb_twoLevels_mul_mem_SS
 -- name    : GlobalTheory.CuspEmb.twoLevels_mul_mem_SS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:30:50.570156+00:00
 -- url     : https://prove2.me/theorems/579e6c9b-9526-5609-ae0e-0d8e1e00a59f

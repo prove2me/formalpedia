@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f5.Thm_GlobalTheory_Mem_CanonicalSurjection_exists_equiv_of_counts
 -- name    : GlobalTheory.Mem.CanonicalSurjection.exists_equiv_of_counts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:45:13.878526+00:00
 -- url     : https://prove2.me/theorems/eef5580d-3642-58a4-aa76-2bf57d25b3f6

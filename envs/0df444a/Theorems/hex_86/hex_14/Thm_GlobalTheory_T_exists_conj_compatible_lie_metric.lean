@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_14.Thm_GlobalTheory_T_exists_conj_compatible_lie_metric
 -- name    : GlobalTheory.T.exists_conj_compatible_lie_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:13:08.793583+00:00
 -- url     : https://prove2.me/theorems/86144791-3363-5735-a60f-f2d257be72fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_03.Thm_GlobalTheory_isIntegral_of_nonempty_modif
 -- name    : GlobalTheory.isIntegral_of_nonempty_modif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:48:38.430937+00:00
 -- url     : https://prove2.me/theorems/3603f014-5029-5b2d-b4bd-e89fba0223d8

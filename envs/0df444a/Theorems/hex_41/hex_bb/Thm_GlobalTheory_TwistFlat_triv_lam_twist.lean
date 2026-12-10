@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_bb.Thm_GlobalTheory_TwistFlat_triv_lam_twist
 -- name    : GlobalTheory.TwistFlat.triv_lam_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:16:38.481231+00:00
 -- url     : https://prove2.me/theorems/41bb4e39-1f86-5fac-becb-ee37d6d0311c

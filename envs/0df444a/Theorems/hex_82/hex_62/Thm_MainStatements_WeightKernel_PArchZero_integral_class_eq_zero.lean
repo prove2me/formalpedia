@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_62.Thm_MainStatements_WeightKernel_PArchZero_integral_class_eq_zero
 -- name    : MainStatements.WeightKernel.PArchZero.integral_class_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:14:52.861008+00:00
 -- url     : https://prove2.me/theorems/82628f1b-39d8-5db5-857c-a7f8bf9e2dfb

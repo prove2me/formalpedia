@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_fe.Thm_GlobalTheory_Mem_Top_Bl_LayerTwoModel_omTied_stages
 -- name    : GlobalTheory.Mem.Top.Bl.LayerTwoModel.omTied_stages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:57:28.48232+00:00
 -- url     : https://prove2.me/theorems/8afe7173-8d0b-547e-8321-326a59c42b82

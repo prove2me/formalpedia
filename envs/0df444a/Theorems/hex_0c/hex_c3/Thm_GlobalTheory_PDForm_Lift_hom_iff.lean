@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c3.Thm_GlobalTheory_PDForm_Lift_hom_iff
 -- name    : GlobalTheory.PDForm.Lift.hom_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:06:57.464382+00:00
 -- url     : https://prove2.me/theorems/0cc3d6d1-0f2e-5288-a81e-be924714bb88

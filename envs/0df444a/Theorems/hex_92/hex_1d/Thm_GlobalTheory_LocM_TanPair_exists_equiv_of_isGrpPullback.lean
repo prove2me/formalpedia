@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_1d.Thm_GlobalTheory_LocM_TanPair_exists_equiv_of_isGrpPullback
 -- name    : GlobalTheory.LocM.TanPair.exists_equiv_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:52:53.794084+00:00
 -- url     : https://prove2.me/theorems/921dbce6-a934-535a-a203-446795502ccf

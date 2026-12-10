@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c0.Thm_Formalism_L2_Col_hermForm_lastVector_apply
 -- name    : Formalism.L2.Col.hermForm_lastVector_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:12:40.664356+00:00
 -- url     : https://prove2.me/theorems/47c05972-f867-5666-bfee-b8c7a40992e6

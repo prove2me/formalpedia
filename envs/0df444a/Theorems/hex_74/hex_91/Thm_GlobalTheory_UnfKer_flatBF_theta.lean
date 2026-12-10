@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_91.Thm_GlobalTheory_UnfKer_flatBF_theta
 -- name    : GlobalTheory.UnfKer.flatBF_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:58:06.258608+00:00
 -- url     : https://prove2.me/theorems/74914c30-57ec-55a8-b055-1f5a4038c1a6

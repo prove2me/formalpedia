@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_bd.Thm_GlobalTheory_CompanionTheory_CIFlatPf_exists_localization_fibre
 -- name    : GlobalTheory.CompanionTheory.CIFlatPf.exists_localization_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:04:16.27621+00:00
 -- url     : https://prove2.me/theorems/7abde8a1-ba25-5de3-809d-23c0b3c78229

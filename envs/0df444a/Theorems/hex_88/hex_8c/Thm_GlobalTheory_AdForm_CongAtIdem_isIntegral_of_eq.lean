@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_8c.Thm_GlobalTheory_AdForm_CongAtIdem_isIntegral_of_eq
 -- name    : GlobalTheory.AdForm.CongAtIdem.isIntegral_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:43:21.24563+00:00
 -- url     : https://prove2.me/theorems/888c1769-9aac-5cd6-86b7-5ac6fe3c67b6

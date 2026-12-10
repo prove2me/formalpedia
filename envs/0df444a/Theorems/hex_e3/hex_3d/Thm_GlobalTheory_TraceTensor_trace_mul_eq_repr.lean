@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3d.Thm_GlobalTheory_TraceTensor_trace_mul_eq_repr
 -- name    : GlobalTheory.TraceTensor.trace_mul_eq_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:09:38.922485+00:00
 -- url     : https://prove2.me/theorems/e33d2771-45b8-58d7-bf73-b688a95a7d0f

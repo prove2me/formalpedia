@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b2.Thm_GlobalTheory_DualCon_isPullback_prod_kernel
 -- name    : GlobalTheory.DualCon.isPullback_prod_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:10:22.447034+00:00
 -- url     : https://prove2.me/theorems/48b25a67-25a4-5f3e-ac88-af7bbc54aec7

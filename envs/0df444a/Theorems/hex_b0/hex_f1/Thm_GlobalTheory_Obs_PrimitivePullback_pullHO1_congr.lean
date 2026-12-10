@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f1.Thm_GlobalTheory_Obs_PrimitivePullback_pullHO1_congr
 -- name    : GlobalTheory.Obs.PrimitivePullback.pullHO1_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:21:59.006046+00:00
 -- url     : https://prove2.me/theorems/b0f150f4-b2d4-5e4a-8688-b03362344320

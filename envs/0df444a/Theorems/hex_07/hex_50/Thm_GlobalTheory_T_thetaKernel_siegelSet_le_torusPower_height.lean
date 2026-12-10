@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_50.Thm_GlobalTheory_T_thetaKernel_siegelSet_le_torusPower_height
 -- name    : GlobalTheory.T.thetaKernel_siegelSet_le_torusPower_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:29:06.255351+00:00
 -- url     : https://prove2.me/theorems/0750757e-b2a9-5ac2-af47-d9e9226bf277

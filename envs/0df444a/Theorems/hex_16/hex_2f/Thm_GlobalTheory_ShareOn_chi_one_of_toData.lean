@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_2f.Thm_GlobalTheory_ShareOn_chi_one_of_toData
 -- name    : GlobalTheory.ShareOn.chi_one_of_toData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:44:00.316147+00:00
 -- url     : https://prove2.me/theorems/162f57a3-e581-531b-8d8b-4c1e3ef35970

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d8.Thm_GlobalTheory_PsCo_Plug_ellipticT
 -- name    : GlobalTheory.PsCo.Plug.ellipticT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:42:43.826271+00:00
 -- url     : https://prove2.me/theorems/01d8f970-77e2-5cad-a1aa-207bbf122f98

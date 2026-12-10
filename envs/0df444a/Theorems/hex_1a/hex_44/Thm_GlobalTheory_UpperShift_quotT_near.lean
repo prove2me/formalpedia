@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_44.Thm_GlobalTheory_UpperShift_quotT_near
 -- name    : GlobalTheory.UpperShift.quotT_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:59:21.5845+00:00
 -- url     : https://prove2.me/theorems/1a44d1eb-0e4e-5b44-9bb5-40fa48139cd1

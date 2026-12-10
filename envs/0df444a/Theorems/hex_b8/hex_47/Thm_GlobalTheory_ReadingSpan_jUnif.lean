@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_47.Thm_GlobalTheory_ReadingSpan_jUnif
 -- name    : GlobalTheory.ReadingSpan.jUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T08:59:12.326356+00:00
 -- url     : https://prove2.me/theorems/b8477869-638e-5167-8ccf-0d29466ce6bd

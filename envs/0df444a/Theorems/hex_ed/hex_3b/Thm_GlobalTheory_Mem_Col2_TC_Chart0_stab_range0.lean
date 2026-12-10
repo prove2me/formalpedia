@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_3b.Thm_GlobalTheory_Mem_Col2_TC_Chart0_stab_range0
 -- name    : GlobalTheory.Mem.Col2.TC.Chart0.stab_range0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:30:10.500791+00:00
 -- url     : https://prove2.me/theorems/ed3bc124-4aa2-5879-8427-9688439f286e

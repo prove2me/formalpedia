@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_24.Thm_GlobalTheory_LevelCharExp_card_units_pos
 -- name    : GlobalTheory.LevelCharExp.card_units_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:54:09.388396+00:00
 -- url     : https://prove2.me/theorems/2c249039-9b9b-5539-8e28-774669b93ee1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_5e.Thm_GlobalTheory_AdForm_PinColN_w_ne
 -- name    : GlobalTheory.AdForm.PinColN.w_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:36:40.997977+00:00
 -- url     : https://prove2.me/theorems/0d5edf69-493c-50a9-b0c0-278ddfd649c2

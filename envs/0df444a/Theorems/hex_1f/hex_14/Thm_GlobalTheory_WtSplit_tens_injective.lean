@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_14.Thm_GlobalTheory_WtSplit_tens_injective
 -- name    : GlobalTheory.WtSplit.tens_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:06:22.515768+00:00
 -- url     : https://prove2.me/theorems/1f14e58f-5814-580d-8ddd-e056a3dcea9f

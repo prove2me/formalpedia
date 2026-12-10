@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_dc.Thm_GlobalTheory_ConjNorm_not_good_conj
 -- name    : GlobalTheory.ConjNorm.not_good_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:47:33.901924+00:00
 -- url     : https://prove2.me/theorems/73dc3db1-484b-5833-a0bf-dc6a5ca5ee03

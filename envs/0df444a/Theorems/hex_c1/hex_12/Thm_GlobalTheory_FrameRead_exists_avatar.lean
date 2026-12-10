@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_12.Thm_GlobalTheory_FrameRead_exists_avatar
 -- name    : GlobalTheory.FrameRead.exists_avatar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:26:10.521309+00:00
 -- url     : https://prove2.me/theorems/c1122941-9ad0-5131-8d7c-a7d6f94b361b

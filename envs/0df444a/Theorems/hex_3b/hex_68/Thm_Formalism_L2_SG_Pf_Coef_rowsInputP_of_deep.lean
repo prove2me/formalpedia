@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_68.Thm_Formalism_L2_SG_Pf_Coef_rowsInputP_of_deep
 -- name    : Formalism.L2.SG.Pf.Coef.rowsInputP_of_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:51:29.882857+00:00
 -- url     : https://prove2.me/theorems/3b68c74c-12d2-5588-93c1-583a2d815bb9

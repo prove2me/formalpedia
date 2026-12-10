@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c1.Thm_GlobalTheory_StdUnn_exists_transport_std
 -- name    : GlobalTheory.StdUnn.exists_transport_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:44:11.332149+00:00
 -- url     : https://prove2.me/theorems/75c1f0f3-159d-5bd5-a053-c6d81facdde0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_51.Thm_GlobalTheory_T_smooth_sections_mono_reduction_affine_inf
 -- name    : GlobalTheory.T.smooth_sections_mono_reduction_affine_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:27:55.287034+00:00
 -- url     : https://prove2.me/theorems/ed517141-63bb-59bd-bc5c-1adcf7fb9a28

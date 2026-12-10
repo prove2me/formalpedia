@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_00.Thm_GlobalTheory_SlopeDesc_rank_eq_of_coord
 -- name    : GlobalTheory.SlopeDesc.rank_eq_of_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:57:29.578858+00:00
 -- url     : https://prove2.me/theorems/1f002ad9-f6f4-55ee-a68a-c0213cc9d596

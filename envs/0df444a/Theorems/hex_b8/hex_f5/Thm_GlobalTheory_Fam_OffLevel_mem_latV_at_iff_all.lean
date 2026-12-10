@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f5.Thm_GlobalTheory_Fam_OffLevel_mem_latV_at_iff_all
 -- name    : GlobalTheory.Fam.OffLevel.mem_latV_at_iff_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:44:49.589978+00:00
 -- url     : https://prove2.me/theorems/b8f5a544-f016-52ca-a4d2-44399ad95f4e

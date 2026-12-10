@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_3f.Thm_GlobalTheory_Chain_ExIoY_ex_ioY_holds
 -- name    : GlobalTheory.Chain.ExIoY.ex_ioY_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T23:46:47.582866+00:00
 -- url     : https://prove2.me/theorems/073f7f94-75cb-5837-a900-4e91ae0f23de

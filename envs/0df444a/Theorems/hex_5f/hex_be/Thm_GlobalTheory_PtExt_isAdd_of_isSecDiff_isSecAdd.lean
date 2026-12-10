@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_be.Thm_GlobalTheory_PtExt_isAdd_of_isSecDiff_isSecAdd
 -- name    : GlobalTheory.PtExt.isAdd_of_isSecDiff_isSecAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:02:16.389667+00:00
 -- url     : https://prove2.me/theorems/5fbe0c49-bad5-5c51-905c-a13c6114279b

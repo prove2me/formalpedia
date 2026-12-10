@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_0f.Thm_Formalism_L2_Col_mhs_exists_reps
 -- name    : Formalism.L2.Col.mhs_exists_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:42:20.614555+00:00
 -- url     : https://prove2.me/theorems/0e0f9653-73e4-5d73-820e-7032f4ba7e6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_07.Thm_GlobalTheory_CompanionTheory_TrivPull_isPullback_whisker
 -- name    : GlobalTheory.CompanionTheory.TrivPull.isPullback_whisker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:53:27.420744+00:00
 -- url     : https://prove2.me/theorems/d5072456-5b40-52a2-8204-e4f2f52223e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_22.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_permutation_matrix_transpose
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.permutation_matrix_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:31:10.064506+00:00
 -- url     : https://prove2.me/theorems/262212d4-f1a2-585f-b85a-a75bc9045698

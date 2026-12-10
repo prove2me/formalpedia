@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e3.Thm_GlobalTheory_LocM_At_expo_indWt_eq_zero
 -- name    : GlobalTheory.LocM.At.expo_indWt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:53:08.221195+00:00
 -- url     : https://prove2.me/theorems/9fe3adbd-5160-5aa5-9ee9-bfc2362e2ba9

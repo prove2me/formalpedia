@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f9.Thm_Formalism_MainNotions_Proposition5Numerics_valSlice
 -- name    : Formalism.MainNotions.Proposition5Numerics.valSlice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T04:54:15.793524+00:00
 -- url     : https://prove2.me/theorems/26f9fae0-fcd4-58ed-afbb-64e48a45c1c3

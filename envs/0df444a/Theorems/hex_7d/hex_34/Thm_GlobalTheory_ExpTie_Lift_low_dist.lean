@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_34.Thm_GlobalTheory_ExpTie_Lift_low_dist
 -- name    : GlobalTheory.ExpTie.Lift.low_dist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:32:37.61927+00:00
 -- url     : https://prove2.me/theorems/7d34d4f4-506c-538d-b357-bd94f9308eb2

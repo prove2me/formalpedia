@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f9.Thm_GlobalTheory_T_height_power_summable_rational_hermitian
 -- name    : GlobalTheory.T.height_power_summable_rational_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:21:22.1483+00:00
 -- url     : https://prove2.me/theorems/d9f9ec99-17cb-5b5d-92b1-394045b86fe2

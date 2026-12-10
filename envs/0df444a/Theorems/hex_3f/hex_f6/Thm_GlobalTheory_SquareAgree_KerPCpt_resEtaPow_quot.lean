@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f6.Thm_GlobalTheory_SquareAgree_KerPCpt_resEtaPow_quot
 -- name    : GlobalTheory.SquareAgree.KerPCpt.resEtaPow_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:06:51.371749+00:00
 -- url     : https://prove2.me/theorems/3ff6f1cf-621f-5c56-8347-97f36dd8ddef

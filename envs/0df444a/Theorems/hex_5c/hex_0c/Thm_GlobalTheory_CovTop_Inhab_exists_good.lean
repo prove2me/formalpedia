@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0c.Thm_GlobalTheory_CovTop_Inhab_exists_good
 -- name    : GlobalTheory.CovTop.Inhab.exists_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:24:32.295021+00:00
 -- url     : https://prove2.me/theorems/5c0cfd06-c317-5b35-aa8c-e722154c0602

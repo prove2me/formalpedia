@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_03.Thm_GlobalTheory_MBLow_Cl_bounded_of_per
 -- name    : GlobalTheory.MBLow.Cl.bounded_of_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:53:05.626482+00:00
 -- url     : https://prove2.me/theorems/df0338d3-ac18-5542-8e7a-788e194c4239

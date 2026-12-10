@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a4.Thm_GlobalTheory_HighWtEmb_NabInter_mr_map_mul
 -- name    : GlobalTheory.HighWtEmb.NabInter.mr_map_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:28:39.16477+00:00
 -- url     : https://prove2.me/theorems/38a43edf-a818-5cf0-83bc-c8b25e5205e5

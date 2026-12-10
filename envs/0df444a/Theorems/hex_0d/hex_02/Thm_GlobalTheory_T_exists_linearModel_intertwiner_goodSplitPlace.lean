@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_02.Thm_GlobalTheory_T_exists_linearModel_intertwiner_goodSplitPlace
 -- name    : GlobalTheory.T.exists_linearModel_intertwiner_goodSplitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:23:03.894063+00:00
 -- url     : https://prove2.me/theorems/0d021693-54a9-51be-b5b4-3d662511132f

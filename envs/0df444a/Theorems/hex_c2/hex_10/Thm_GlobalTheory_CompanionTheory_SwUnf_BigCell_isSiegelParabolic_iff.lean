@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_10.Thm_GlobalTheory_CompanionTheory_SwUnf_BigCell_isSiegelParabolic_iff
 -- name    : GlobalTheory.CompanionTheory.SwUnf.BigCell.isSiegelParabolic_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:26:38.06934+00:00
 -- url     : https://prove2.me/theorems/c210cdc0-681e-5a0a-84f0-d173c57b25e2

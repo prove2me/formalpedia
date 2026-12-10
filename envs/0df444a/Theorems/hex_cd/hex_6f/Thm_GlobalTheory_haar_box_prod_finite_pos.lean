@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_6f.Thm_GlobalTheory_haar_box_prod_finite_pos
 -- name    : GlobalTheory.haar_box_prod_finite_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:04:42.103485+00:00
 -- url     : https://prove2.me/theorems/cd6f0430-f964-53e7-8907-9fcdef6dd492

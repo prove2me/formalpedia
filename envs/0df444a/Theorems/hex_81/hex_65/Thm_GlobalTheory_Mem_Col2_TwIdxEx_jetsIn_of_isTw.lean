@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_65.Thm_GlobalTheory_Mem_Col2_TwIdxEx_jetsIn_of_isTw
 -- name    : GlobalTheory.Mem.Col2.TwIdxEx.jetsIn_of_isTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:36:15.62178+00:00
 -- url     : https://prove2.me/theorems/81656baa-bc4f-53a5-a000-d26e947d6374

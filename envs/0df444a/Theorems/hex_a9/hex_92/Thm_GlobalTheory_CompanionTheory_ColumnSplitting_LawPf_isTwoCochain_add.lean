@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_92.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_LawPf_isTwoCochain_add
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.LawPf.isTwoCochain_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:46:28.489486+00:00
 -- url     : https://prove2.me/theorems/a992281d-58ad-5e30-a24b-29221c01e556

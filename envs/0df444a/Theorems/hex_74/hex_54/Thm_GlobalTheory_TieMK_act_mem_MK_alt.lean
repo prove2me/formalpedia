@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_54.Thm_GlobalTheory_TieMK_act_mem_MK_alt
 -- name    : GlobalTheory.TieMK.act_mem_MK_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:39:56.594898+00:00
 -- url     : https://prove2.me/theorems/7454a897-2d6c-50d1-810b-f9d489dbe2f8

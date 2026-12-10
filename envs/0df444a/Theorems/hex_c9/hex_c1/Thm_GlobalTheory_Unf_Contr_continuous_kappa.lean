@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c1.Thm_GlobalTheory_Unf_Contr_continuous_kappa
 -- name    : GlobalTheory.Unf.Contr.continuous_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:09:22.454103+00:00
 -- url     : https://prove2.me/theorems/c9c1863e-2577-520a-a86b-e48276ca896f

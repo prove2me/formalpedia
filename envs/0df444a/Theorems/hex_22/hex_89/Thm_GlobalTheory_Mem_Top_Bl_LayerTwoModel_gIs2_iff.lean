@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_89.Thm_GlobalTheory_Mem_Top_Bl_LayerTwoModel_gIs2_iff
 -- name    : GlobalTheory.Mem.Top.Bl.LayerTwoModel.gIs2_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:50:49.139564+00:00
 -- url     : https://prove2.me/theorems/2289cb34-0dda-553d-956c-0db802faf2a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ea.Thm_GlobalTheory_TopLocData_intIn_reN
 -- name    : GlobalTheory.TopLocData.intIn_reN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:00:06.279574+00:00
 -- url     : https://prove2.me/theorems/bfeadff0-6e25-5afa-a466-5396c3667114

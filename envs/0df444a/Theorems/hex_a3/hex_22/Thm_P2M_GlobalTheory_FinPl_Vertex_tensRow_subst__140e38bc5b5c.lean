@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_22.Thm_P2M_GlobalTheory_FinPl_Vertex_tensRow_subst__140e38bc5b5c
 -- name    : P2M_GlobalTheory_FinPl_Vertex_tensRow_subst__140e38bc5b5c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:10:21.089297+00:00
 -- url     : https://prove2.me/theorems/a322adaf-de85-5b98-ac23-e20f1926d7ac

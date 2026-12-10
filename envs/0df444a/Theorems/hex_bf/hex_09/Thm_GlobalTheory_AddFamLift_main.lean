@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_09.Thm_GlobalTheory_AddFamLift_main
 -- name    : GlobalTheory.AddFamLift.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:24:04.005635+00:00
 -- url     : https://prove2.me/theorems/bf09dab0-cc5b-5d1d-88ac-69e470d17ffc

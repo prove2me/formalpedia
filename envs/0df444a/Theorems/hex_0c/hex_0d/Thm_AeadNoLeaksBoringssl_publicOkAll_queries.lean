@@ -7,7 +7,7 @@
 -- title:
 --   aead.h, the queries — allocate nothing, except get_iv and tag_len creating the error state
 -- statement:
---   For each AEAD $k$ (`Kind.chacha`, `Kind.xchacha`), eight contracts under `publicOkAll` (bundle `AeadNoLeaksBoringssl_Spec`), each an export at any address:
+--   For each AEAD $k$ (`Kind.chacha`, `Kind.xchacha`), eight contracts under `publicOkAll` (bundle [`AeadNoLeaksBoringssl_Spec`](https://prove2.me/theorems/46115906-24b3-58aa-9aee-f3e952d429b2)), each an export at any address:
 --   - $k$'s getter, `EVP_aead_chacha20_poly1305` or `EVP_aead_xchacha20_poly1305` (`getAeadSpec`): returns $k$'s method table, the trace unchanged.
 --   - `EVP_AEAD_key_length`, `EVP_AEAD_nonce_length`, `EVP_AEAD_max_overhead`, `EVP_AEAD_max_tag_len` on $k$'s table (`aeadQuerySpec`): the trace unchanged.
 --   - `EVP_AEAD_CTX_aead` (`ctxAeadSpec`): reads the 576 bytes of a context (owned or read-only) and gives them back, the trace unchanged.

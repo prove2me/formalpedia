@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_81.Thm_GlobalTheory_Core_Rk_IP_frameLat_isSelfDualC
 -- name    : GlobalTheory.Core.Rk.IP.frameLat_isSelfDualC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:20:50.116152+00:00
 -- url     : https://prove2.me/theorems/1d81597d-dacf-5922-97e4-4edb33ac6a5c

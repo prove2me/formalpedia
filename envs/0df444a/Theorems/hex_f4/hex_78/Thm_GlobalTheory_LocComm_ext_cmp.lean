@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_78.Thm_GlobalTheory_LocComm_ext_cmp
 -- name    : GlobalTheory.LocComm.ext_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:43:57.658438+00:00
 -- url     : https://prove2.me/theorems/f4785787-08e5-5823-8d3b-48e381355ec7

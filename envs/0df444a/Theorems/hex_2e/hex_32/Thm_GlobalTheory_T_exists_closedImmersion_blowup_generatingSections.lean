@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_32.Thm_GlobalTheory_T_exists_closedImmersion_blowup_generatingSections
 -- name    : GlobalTheory.T.exists_closedImmersion_blowup_generatingSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:40:53.479407+00:00
 -- url     : https://prove2.me/theorems/2e3291ee-7bf8-5691-8f1a-c86664a2c33e

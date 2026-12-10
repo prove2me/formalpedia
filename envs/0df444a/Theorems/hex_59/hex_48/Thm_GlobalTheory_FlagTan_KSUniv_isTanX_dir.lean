@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_48.Thm_GlobalTheory_FlagTan_KSUniv_isTanX_dir
 -- name    : GlobalTheory.FlagTan.KSUniv.isTanX_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:44:24.769218+00:00
 -- url     : https://prove2.me/theorems/5948b5bf-b134-5edf-b518-15022e708acf

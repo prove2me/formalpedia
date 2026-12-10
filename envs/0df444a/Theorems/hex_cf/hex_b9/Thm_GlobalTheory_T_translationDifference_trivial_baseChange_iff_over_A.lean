@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b9.Thm_GlobalTheory_T_translationDifference_trivial_baseChange_iff_over_A
 -- name    : GlobalTheory.T.translationDifference_trivial_baseChange_iff_over_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:10:22.721917+00:00
 -- url     : https://prove2.me/theorems/cfb9a641-4c37-5a89-8c14-58d7234da6e9

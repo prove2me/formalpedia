@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_7f.Thm_GlobalTheory_T_weilRep_apply_eq_smul_of_halfIndicator_base
 -- name    : GlobalTheory.T.weilRep_apply_eq_smul_of_halfIndicator_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:44:54.481265+00:00
 -- url     : https://prove2.me/theorems/137f4888-c5bc-5faa-b14e-ba8964cd8643

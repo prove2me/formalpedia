@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_69.Thm_GlobalTheory_AdForm_HeisRead_realPt_eq_iota
 -- name    : GlobalTheory.AdForm.HeisRead.realPt_eq_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:44:10.286377+00:00
 -- url     : https://prove2.me/theorems/7669a51c-aad6-5e38-b209-85c9b3150ae6

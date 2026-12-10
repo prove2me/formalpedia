@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_3f.Thm_GlobalTheory_Cartier_PullDominant_regAt_map
 -- name    : GlobalTheory.Cartier.PullDominant.regAt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:32:02.550737+00:00
 -- url     : https://prove2.me/theorems/db3f81ee-63d0-556e-affc-d4e9c496fefc

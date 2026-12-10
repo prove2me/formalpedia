@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_6f.Thm_GlobalTheory_CompanionTheory_MM_continuous_pull
 -- name    : GlobalTheory.CompanionTheory.MM.continuous_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:20:25.395559+00:00
 -- url     : https://prove2.me/theorems/f36f0dd0-10b5-5eff-9d43-aa5f7dd40cd0

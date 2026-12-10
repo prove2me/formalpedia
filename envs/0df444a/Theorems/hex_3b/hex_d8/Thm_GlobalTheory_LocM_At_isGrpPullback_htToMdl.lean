@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_d8.Thm_GlobalTheory_LocM_At_isGrpPullback_htToMdl
 -- name    : GlobalTheory.LocM.At.isGrpPullback_htToMdl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:47:22.414247+00:00
 -- url     : https://prove2.me/theorems/3bd8c246-9523-5cbf-9a80-26dcf29d4825

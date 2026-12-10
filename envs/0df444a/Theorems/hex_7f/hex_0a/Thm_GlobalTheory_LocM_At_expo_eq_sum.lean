@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_0a.Thm_GlobalTheory_LocM_At_expo_eq_sum
 -- name    : GlobalTheory.LocM.At.expo_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:52:49.551851+00:00
 -- url     : https://prove2.me/theorems/7f0af22f-e2f5-5da9-ab50-dd7cf507602c

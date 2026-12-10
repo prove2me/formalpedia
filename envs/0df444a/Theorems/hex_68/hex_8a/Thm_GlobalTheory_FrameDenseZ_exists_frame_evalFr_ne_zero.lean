@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_8a.Thm_GlobalTheory_FrameDenseZ_exists_frame_evalFr_ne_zero
 -- name    : GlobalTheory.FrameDenseZ.exists_frame_evalFr_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:37:07.480744+00:00
 -- url     : https://prove2.me/theorems/688aa5f7-5408-5ef0-8c04-8bcefffe8263

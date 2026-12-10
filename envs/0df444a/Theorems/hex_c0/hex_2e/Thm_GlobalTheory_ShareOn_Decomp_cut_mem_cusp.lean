@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_2e.Thm_GlobalTheory_ShareOn_Decomp_cut_mem_cusp
 -- name    : GlobalTheory.ShareOn.Decomp.cut_mem_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:59:24.510333+00:00
 -- url     : https://prove2.me/theorems/c02e5d28-86eb-56b2-bd8e-28fe3b1c1387

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f2.Thm_GlobalTheory_BlockDecompositionK1_det_last
 -- name    : GlobalTheory.BlockDecompositionK1.det_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:47:38.162801+00:00
 -- url     : https://prove2.me/theorems/caf209d6-4d19-57f5-80b0-a013e8cf7a9e

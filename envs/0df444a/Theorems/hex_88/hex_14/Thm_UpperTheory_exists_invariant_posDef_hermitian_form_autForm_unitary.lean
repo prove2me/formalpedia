@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_14.Thm_UpperTheory_exists_invariant_posDef_hermitian_form_autForm_unitary
 -- name    : UpperTheory.exists_invariant_posDef_hermitian_form_autForm_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:46:47.386474+00:00
 -- url     : https://prove2.me/theorems/88141435-adeb-5dbd-b459-a7813860533d

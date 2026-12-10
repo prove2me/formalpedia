@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_3d.Thm_GlobalTheory_Pinch_isPushout_localization_baseChange
 -- name    : GlobalTheory.Pinch.isPushout_localization_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:15:38.705569+00:00
 -- url     : https://prove2.me/theorems/733d6bdf-5a37-5fe7-8163-2660f6de0375

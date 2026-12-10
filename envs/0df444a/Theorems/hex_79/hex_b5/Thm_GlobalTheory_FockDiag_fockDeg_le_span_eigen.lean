@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b5.Thm_GlobalTheory_FockDiag_fockDeg_le_span_eigen
 -- name    : GlobalTheory.FockDiag.fockDeg_le_span_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:42:55.176563+00:00
 -- url     : https://prove2.me/theorems/79b5f108-eca9-5588-859b-169ab96bcaf7

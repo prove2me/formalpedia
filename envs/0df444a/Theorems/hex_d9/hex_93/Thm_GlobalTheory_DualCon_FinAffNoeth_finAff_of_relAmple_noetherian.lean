@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_93.Thm_GlobalTheory_DualCon_FinAffNoeth_finAff_of_relAmple_noetherian
 -- name    : GlobalTheory.DualCon.FinAffNoeth.finAff_of_relAmple_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:48:20.401186+00:00
 -- url     : https://prove2.me/theorems/d993085a-2066-5a55-83fa-00326e8c1208

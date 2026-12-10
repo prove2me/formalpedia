@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_12.Thm_GlobalTheory_Mem_Col2_TC_AdaptedBases_conj_eq_complexConj
 -- name    : GlobalTheory.Mem.Col2.TC.AdaptedBases.conj_eq_complexConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:45:38.149271+00:00
 -- url     : https://prove2.me/theorems/ca122585-ca5c-52fc-98cf-6b019a3189f6

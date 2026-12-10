@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_05.Thm_GlobalTheory_BadNumOnto_badShare_numbers_onto
 -- name    : GlobalTheory.BadNumOnto.badShare_numbers_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:00:24.84372+00:00
 -- url     : https://prove2.me/theorems/2d059be8-af4d-5141-9100-bee79e61d61d

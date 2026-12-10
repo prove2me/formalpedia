@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_57.Thm_GlobalTheory_CompanionTheory_Ar_Flat_norm_bounds_of_gram
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.norm_bounds_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:01:56.292612+00:00
 -- url     : https://prove2.me/theorems/fb57e50a-228a-5097-81e3-8cd9b83c3a56

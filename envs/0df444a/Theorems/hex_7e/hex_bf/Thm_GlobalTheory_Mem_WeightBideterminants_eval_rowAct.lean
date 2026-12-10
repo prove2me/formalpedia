@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_bf.Thm_GlobalTheory_Mem_WeightBideterminants_eval_rowAct
 -- name    : GlobalTheory.Mem.WeightBideterminants.eval_rowAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:34:40.393304+00:00
 -- url     : https://prove2.me/theorems/7ebf7f39-efc3-5c9f-b181-be12f421f04e

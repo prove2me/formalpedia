@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_13.Thm_GlobalTheory_WedgeDiag_eq_zero_of_diag_additive
 -- name    : GlobalTheory.WedgeDiag.eq_zero_of_diag_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:23:49.538252+00:00
 -- url     : https://prove2.me/theorems/b1137ed2-e19c-5718-ac00-99fbd1562099

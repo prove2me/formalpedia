@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_78.Thm_GlobalTheory_ThetaLineStd_thetaSpace_std_eq_line
 -- name    : GlobalTheory.ThetaLineStd.thetaSpace_std_eq_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:04:17.641707+00:00
 -- url     : https://prove2.me/theorems/e678b394-1213-519c-b389-526509391462

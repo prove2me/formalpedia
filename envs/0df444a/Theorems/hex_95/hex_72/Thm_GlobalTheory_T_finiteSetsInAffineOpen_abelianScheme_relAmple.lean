@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_72.Thm_GlobalTheory_T_finiteSetsInAffineOpen_abelianScheme_relAmple
 -- name    : GlobalTheory.T.finiteSetsInAffineOpen_abelianScheme_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:19:12.104551+00:00
 -- url     : https://prove2.me/theorems/95727bc9-941e-55f5-983c-cdd4ba280f56

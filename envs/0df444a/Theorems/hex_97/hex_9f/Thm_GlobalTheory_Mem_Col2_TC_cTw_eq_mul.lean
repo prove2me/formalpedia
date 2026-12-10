@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9f.Thm_GlobalTheory_Mem_Col2_TC_cTw_eq_mul
 -- name    : GlobalTheory.Mem.Col2.TC.cTw_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:34:09.950838+00:00
 -- url     : https://prove2.me/theorems/979f270d-2f4e-54b6-8e6e-4f5f68152be2

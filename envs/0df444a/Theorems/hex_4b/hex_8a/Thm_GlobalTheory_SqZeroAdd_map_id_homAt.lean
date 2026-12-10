@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_8a.Thm_GlobalTheory_SqZeroAdd_map_id_homAt
 -- name    : GlobalTheory.SqZeroAdd.map_id_homAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:06:48.090526+00:00
 -- url     : https://prove2.me/theorems/4b8aa1a8-66d6-5353-b2e6-1c74921bd9aa

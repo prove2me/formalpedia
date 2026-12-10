@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_27.Thm_GlobalTheory_Fam_PlaceSep_twist_prime
 -- name    : GlobalTheory.Fam.PlaceSep.twist_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:11:51.238003+00:00
 -- url     : https://prove2.me/theorems/2c27c87d-a26c-57f6-9590-ab5930188bb3

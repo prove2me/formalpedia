@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e5.Thm_GlobalTheory_DRFlag_AdaptedOfStep_trans_mulVec
 -- name    : GlobalTheory.DRFlag.AdaptedOfStep.trans_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:45:33.644526+00:00
 -- url     : https://prove2.me/theorems/7de507e2-3ddf-57b0-ad14-9d9c51222c46

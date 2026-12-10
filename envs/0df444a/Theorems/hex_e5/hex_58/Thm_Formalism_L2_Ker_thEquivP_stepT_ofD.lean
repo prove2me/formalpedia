@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_58.Thm_Formalism_L2_Ker_thEquivP_stepT_ofD
 -- name    : Formalism.L2.Ker.thEquivP_stepT_ofD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:03:23.215864+00:00
 -- url     : https://prove2.me/theorems/e55870f4-e947-57ae-8a25-7ceb02cd5590

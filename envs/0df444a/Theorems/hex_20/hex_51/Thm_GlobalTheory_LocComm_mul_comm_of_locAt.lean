@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_51.Thm_GlobalTheory_LocComm_mul_comm_of_locAt
 -- name    : GlobalTheory.LocComm.mul_comm_of_locAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:51:47.99875+00:00
 -- url     : https://prove2.me/theorems/20517b21-5064-5b56-ae68-67372a646027

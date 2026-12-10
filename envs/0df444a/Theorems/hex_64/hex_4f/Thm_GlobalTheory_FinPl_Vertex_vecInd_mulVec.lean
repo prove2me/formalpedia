@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_4f.Thm_GlobalTheory_FinPl_Vertex_vecInd_mulVec
 -- name    : GlobalTheory.FinPl.Vertex.vecInd_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:24:44.712579+00:00
 -- url     : https://prove2.me/theorems/644f5a17-3b98-56a3-8386-b0468743558f

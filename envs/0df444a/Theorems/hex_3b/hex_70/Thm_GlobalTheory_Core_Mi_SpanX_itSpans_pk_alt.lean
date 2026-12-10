@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_70.Thm_GlobalTheory_Core_Mi_SpanX_itSpans_pk_alt
 -- name    : GlobalTheory.Core.Mi.SpanX.itSpans_pk_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:28:01.243835+00:00
 -- url     : https://prove2.me/theorems/3b7087d8-aa42-56e5-b91a-f1f544307f2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ba.Thm_GlobalTheory_PtExt_ChernContr_pointWithZeroSecondCoord_mem_chart_of_restricted
 -- name    : GlobalTheory.PtExt.ChernContr.pointWithZeroSecondCoord_mem_chart_of_restricted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:25:17.879114+00:00
 -- url     : https://prove2.me/theorems/47badf5a-2ce1-5ff2-a9c5-a17ad7fc7889

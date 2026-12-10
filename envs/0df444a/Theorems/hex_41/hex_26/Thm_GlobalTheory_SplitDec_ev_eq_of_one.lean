@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_26.Thm_GlobalTheory_SplitDec_ev_eq_of_one
 -- name    : GlobalTheory.SplitDec.ev_eq_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:43:13.049205+00:00
 -- url     : https://prove2.me/theorems/4126184a-54f4-53e1-9b8e-e54ee8ee542d

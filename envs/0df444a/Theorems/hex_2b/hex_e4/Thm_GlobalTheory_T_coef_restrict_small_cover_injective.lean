@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_e4.Thm_GlobalTheory_T_coef_restrict_small_cover_injective
 -- name    : GlobalTheory.T.coef_restrict_small_cover_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:17:54.159031+00:00
 -- url     : https://prove2.me/theorems/2be4025a-a346-5b47-b6e2-86365b07d659

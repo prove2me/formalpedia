@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_0b.Thm_GlobalTheory_HighWtEmb_extHom_monomial
 -- name    : GlobalTheory.HighWtEmb.extHom_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:33:50.595563+00:00
 -- url     : https://prove2.me/theorems/580b4baa-3733-5b2f-8dd4-90882830352d

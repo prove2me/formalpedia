@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_81.Thm_GlobalTheory_T_locally_trivial_unit_cocycle_scheme
 -- name    : GlobalTheory.T.locally_trivial_unit_cocycle_scheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:31:38.823637+00:00
 -- url     : https://prove2.me/theorems/2581e75f-e831-5c76-818c-92fae659cbb1

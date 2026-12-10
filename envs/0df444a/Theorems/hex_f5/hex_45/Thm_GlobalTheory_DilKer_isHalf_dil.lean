@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_45.Thm_GlobalTheory_DilKer_isHalf_dil
 -- name    : GlobalTheory.DilKer.isHalf_dil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:16:47.090562+00:00
 -- url     : https://prove2.me/theorems/f545fcc6-e9d0-545c-ae7f-ad04b1a81f65

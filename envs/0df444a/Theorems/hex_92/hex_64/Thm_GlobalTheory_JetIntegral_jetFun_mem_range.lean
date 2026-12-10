@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_64.Thm_GlobalTheory_JetIntegral_jetFun_mem_range
 -- name    : GlobalTheory.JetIntegral.jetFun_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:17:28.703369+00:00
 -- url     : https://prove2.me/theorems/9264abf1-1b7d-5731-baee-2c20a1eba89a

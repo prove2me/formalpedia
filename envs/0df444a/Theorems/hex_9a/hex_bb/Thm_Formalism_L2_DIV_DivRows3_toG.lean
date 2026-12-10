@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_bb.Thm_Formalism_L2_DIV_DivRows3_toG
 -- name    : Formalism.L2.DIV.DivRows3.toG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:36:26.961135+00:00
 -- url     : https://prove2.me/theorems/9abb4517-8651-5992-b9b3-9c4f194e9689

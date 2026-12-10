@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_6c.Thm_GlobalTheory_GenCxPt_transcendental_complex
 -- name    : GlobalTheory.GenCxPt.transcendental_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:46:20.956268+00:00
 -- url     : https://prove2.me/theorems/a16c02d7-dffd-58bb-940c-0c8054d566a8

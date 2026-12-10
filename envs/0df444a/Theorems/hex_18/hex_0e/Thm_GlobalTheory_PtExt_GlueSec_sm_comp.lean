@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_0e.Thm_GlobalTheory_PtExt_GlueSec_sm_comp
 -- name    : GlobalTheory.PtExt.GlueSec.sm_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:26:47.848709+00:00
 -- url     : https://prove2.me/theorems/180e3225-d965-52f8-ac4e-9768cfce12d5

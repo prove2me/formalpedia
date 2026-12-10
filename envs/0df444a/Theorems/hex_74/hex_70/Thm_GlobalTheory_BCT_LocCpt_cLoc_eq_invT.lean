@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_70.Thm_GlobalTheory_BCT_LocCpt_cLoc_eq_invT
 -- name    : GlobalTheory.BCT.LocCpt.cLoc_eq_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:23:00.338829+00:00
 -- url     : https://prove2.me/theorems/74704da2-3cc9-5a8e-b1b1-ec783c26c5b8

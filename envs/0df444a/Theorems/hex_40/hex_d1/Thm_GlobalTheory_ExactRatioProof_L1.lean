@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d1.Thm_GlobalTheory_ExactRatioProof_L1
 -- name    : GlobalTheory.ExactRatioProof.L1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:41:14.70717+00:00
 -- url     : https://prove2.me/theorems/40d13d9f-112e-51c6-aa15-aa2ba014275e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e2.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_noMon_A
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.noMon_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:35:53.647312+00:00
 -- url     : https://prove2.me/theorems/fae22e76-8ebb-5fdb-b681-52a424e3bd43

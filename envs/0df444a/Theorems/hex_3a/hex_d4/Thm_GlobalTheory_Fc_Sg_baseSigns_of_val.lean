@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d4.Thm_GlobalTheory_Fc_Sg_baseSigns_of_val
 -- name    : GlobalTheory.Fc.Sg.baseSigns_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:31:00.142759+00:00
 -- url     : https://prove2.me/theorems/3ad4b537-8104-5864-b1b7-b2b2746219d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ed.Thm_GlobalTheory_LocM_NgC_thetaSq_pos
 -- name    : GlobalTheory.LocM.NgC.thetaSq_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:04:50.948192+00:00
 -- url     : https://prove2.me/theorems/b2ed2a60-0042-5415-bfaa-2d41a285e058

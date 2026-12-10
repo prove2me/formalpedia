@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8f.Thm_P2M_GlobalTheory_PtExt_ChernContr_evalAt_res__f007a6639a30
 -- name    : P2M_GlobalTheory_PtExt_ChernContr_evalAt_res__f007a6639a30
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:06:24.955564+00:00
 -- url     : https://prove2.me/theorems/f98f22fa-305a-5c31-bbfc-a2d82d937e38

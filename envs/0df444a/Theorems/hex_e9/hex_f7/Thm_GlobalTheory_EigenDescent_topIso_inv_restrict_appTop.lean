@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f7.Thm_GlobalTheory_EigenDescent_topIso_inv_restrict_appTop
 -- name    : GlobalTheory.EigenDescent.topIso_inv_restrict_appTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:49:40.404396+00:00
 -- url     : https://prove2.me/theorems/e9f7435a-0415-51e8-93ec-8b3475fb1c6f

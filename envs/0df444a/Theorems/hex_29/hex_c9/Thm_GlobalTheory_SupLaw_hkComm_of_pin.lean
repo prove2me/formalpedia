@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c9.Thm_GlobalTheory_SupLaw_hkComm_of_pin
 -- name    : GlobalTheory.SupLaw.hkComm_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:39:37.321946+00:00
 -- url     : https://prove2.me/theorems/29c91ec9-0c04-5bc5-bdcb-08677e32dbb5

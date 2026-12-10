@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_bb.Thm_GlobalTheory_exact_ranks_along_tied_family
 -- name    : GlobalTheory.exact_ranks_along_tied_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:27:45.74626+00:00
 -- url     : https://prove2.me/theorems/cebb2917-4537-59d3-a038-5ecad64c6af9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_95.Thm_GlobalTheory_ShareSection_spread_of_gaps
 -- name    : GlobalTheory.ShareSection.spread_of_gaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:06:19.482708+00:00
 -- url     : https://prove2.me/theorems/05956c01-8d2d-5327-b904-92eb40726129

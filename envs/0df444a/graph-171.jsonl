@@ -61790,14 +61790,14 @@
 {"parent": "GlobalTheory.Mem.Col2.LvProj.proj_surj", "child": "Formalism_LocalToGlobal_Columns_BtExistsSmulLeOfFg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.LvProj.proj_surj", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ReductionModPrimeLevelPrimeSmulEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.LvProj.proj_surj", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TrueColumnSpacesStandardInFrameCoords", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
-{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BasisRowMemDefiniteFamilyTypePartStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["statement"]}
-{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["statement"]}
-{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BasisRowMemDefiniteFamilyTypePart", "via": ["statement"]}
+{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BasisRowMemDefiniteFamilyTypePartStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.basisRow_mem_definiteFamily_type_part", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BasisRowMemDefiniteFamilyTypePart", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.ProdEP2Uni.isClosed_intLowSet", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_IsCompactIntLowSet", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.ProdEP2Uni.isClosed_intLowSet", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_IdxRatioConjOfUnimod", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.ProdEP2Uni.isClosed_intLowSet", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_CommonDenom", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_51.Thm_Formalism_L2_SG_Pf_CarrierXAll_ac_le
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.ac_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:07:28.443571+00:00
 -- url     : https://prove2.me/theorems/b651e196-eedb-5779-928c-b2d24ded89be

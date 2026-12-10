@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_21.Thm_GlobalTheory_BaseCmp_levLamRoot
 -- name    : GlobalTheory.BaseCmp.levLamRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:53:13.980486+00:00
 -- url     : https://prove2.me/theorems/5f21e40e-eec1-53f9-b3c4-8acc7c08eda7

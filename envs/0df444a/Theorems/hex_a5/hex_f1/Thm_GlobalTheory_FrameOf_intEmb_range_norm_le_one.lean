@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f1.Thm_GlobalTheory_FrameOf_intEmb_range_norm_le_one
 -- name    : GlobalTheory.FrameOf.intEmb_range_norm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:21:57.165782+00:00
 -- url     : https://prove2.me/theorems/a5f1b2a4-30f3-5c0b-aee8-8b078a91a2ab

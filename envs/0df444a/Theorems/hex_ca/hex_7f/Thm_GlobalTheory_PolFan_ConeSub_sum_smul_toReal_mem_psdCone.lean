@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_7f.Thm_GlobalTheory_PolFan_ConeSub_sum_smul_toReal_mem_psdCone
 -- name    : GlobalTheory.PolFan.ConeSub.sum_smul_toReal_mem_psdCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:50:04.987485+00:00
 -- url     : https://prove2.me/theorems/ca7f1ea2-efe0-58dd-b63a-e24e91d4f942

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_8b.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_noMon_Bno
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.noMon_Bno
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:09:51.293685+00:00
 -- url     : https://prove2.me/theorems/0b8bf932-4e88-5b2c-ab23-bd8cbb5c116e

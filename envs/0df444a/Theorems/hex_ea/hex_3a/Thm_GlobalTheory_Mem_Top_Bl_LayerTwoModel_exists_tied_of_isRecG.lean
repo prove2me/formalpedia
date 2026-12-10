@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_3a.Thm_GlobalTheory_Mem_Top_Bl_LayerTwoModel_exists_tied_of_isRecG
 -- name    : GlobalTheory.Mem.Top.Bl.LayerTwoModel.exists_tied_of_isRecG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:04:59.53128+00:00
 -- url     : https://prove2.me/theorems/ea3a9469-20b0-557a-b5da-23788dcd90f0

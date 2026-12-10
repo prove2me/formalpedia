@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_99.Thm_GlobalTheory_TorRef_polSuppSt
 -- name    : GlobalTheory.TorRef.polSuppSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:25:24.851634+00:00
 -- url     : https://prove2.me/theorems/75997132-f9ef-51b9-a145-58a7ad1290d2

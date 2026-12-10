@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_90.Thm_GlobalTheory_CompanionTheory_FewEq_app_eq_zero_of_mem_ext
 -- name    : GlobalTheory.CompanionTheory.FewEq.app_eq_zero_of_mem_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:14:06.894697+00:00
 -- url     : https://prove2.me/theorems/3190de9d-dbbe-5591-89f5-daf2359396b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a3.Thm_GlobalTheory_T_row_inner_product_invariant
 -- name    : GlobalTheory.T.row_inner_product_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:07:09.815418+00:00
 -- url     : https://prove2.me/theorems/e6a397d6-9d79-5856-9591-800c8f81f3ec

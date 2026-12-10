@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_7f.Thm_Formalism_MainNotions_Proposition5Numerics_dg_segZ_range
 -- name    : Formalism.MainNotions.Proposition5Numerics.dg_segZ_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:42:53.409514+00:00
 -- url     : https://prove2.me/theorems/7d7fd288-7cd6-5e77-bd70-4b2d696fd419

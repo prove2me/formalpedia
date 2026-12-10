@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_81.Thm_GlobalTheory_MassLink_StabLink_ratStab_mem
 -- name    : GlobalTheory.MassLink.StabLink.ratStab_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:11:13.747+00:00
 -- url     : https://prove2.me/theorems/2981ac7c-e38e-5646-b08f-053bcfac14c8

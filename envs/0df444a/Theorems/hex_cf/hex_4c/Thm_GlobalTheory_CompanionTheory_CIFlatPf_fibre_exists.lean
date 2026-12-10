@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_4c.Thm_GlobalTheory_CompanionTheory_CIFlatPf_fibre_exists
 -- name    : GlobalTheory.CompanionTheory.CIFlatPf.fibre_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:00:47.110884+00:00
 -- url     : https://prove2.me/theorems/cf4c8f6b-a83a-5726-9a59-f20cc393e253

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_77.Thm_GlobalTheory_CubeDual_isAdditive_lam
 -- name    : GlobalTheory.CubeDual.isAdditive_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:43:44.550544+00:00
 -- url     : https://prove2.me/theorems/a4779080-7aab-5fc8-a658-73981dd3ffec

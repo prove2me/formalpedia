@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_15.Thm_GlobalTheory_T_additivityDefect_generator_invariant_same_image
 -- name    : GlobalTheory.T.additivityDefect_generator_invariant_same_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:23:44.401725+00:00
 -- url     : https://prove2.me/theorems/a1150810-2556-5deb-b723-2582f998607d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_49.Thm_GlobalTheory_SlopeRec_exists_deepLevel
 -- name    : GlobalTheory.SlopeRec.exists_deepLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:13:22.613524+00:00
 -- url     : https://prove2.me/theorems/1449b25e-4b41-540b-898c-1c5ecf95a06a

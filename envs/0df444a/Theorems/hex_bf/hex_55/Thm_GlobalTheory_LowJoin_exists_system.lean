@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_55.Thm_GlobalTheory_LowJoin_exists_system
 -- name    : GlobalTheory.LowJoin.exists_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:42:29.285663+00:00
 -- url     : https://prove2.me/theorems/bf55e57f-1a2d-57f5-901e-847361e8cc45

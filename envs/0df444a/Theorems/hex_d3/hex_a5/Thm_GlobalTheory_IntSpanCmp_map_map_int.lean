@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a5.Thm_GlobalTheory_IntSpanCmp_map_map_int
 -- name    : GlobalTheory.IntSpanCmp.map_map_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:51:41.61058+00:00
 -- url     : https://prove2.me/theorems/d3a5647c-66da-5825-b842-71cdde54c589

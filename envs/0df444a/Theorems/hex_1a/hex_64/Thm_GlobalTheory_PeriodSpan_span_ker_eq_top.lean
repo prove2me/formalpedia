@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_64.Thm_GlobalTheory_PeriodSpan_span_ker_eq_top
 -- name    : GlobalTheory.PeriodSpan.span_ker_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:30:24.993952+00:00
 -- url     : https://prove2.me/theorems/1a64917b-e6f1-57c6-9447-a6dcf127b8af

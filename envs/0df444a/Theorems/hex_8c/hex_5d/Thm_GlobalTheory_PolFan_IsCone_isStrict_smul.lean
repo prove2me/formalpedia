@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_5d.Thm_GlobalTheory_PolFan_IsCone_isStrict_smul
 -- name    : GlobalTheory.PolFan.IsCone.isStrict_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:11:59.90951+00:00
 -- url     : https://prove2.me/theorems/8c5daa58-8aee-5239-a225-44f2d4aadd20

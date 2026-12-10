@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a9.Thm_GlobalTheory_DescNorm_RigidW_gm_rhoW_eq_gm_id_of_abelian
 -- name    : GlobalTheory.DescNorm.RigidW.gm_rhoW_eq_gm_id_of_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:45:45.342898+00:00
 -- url     : https://prove2.me/theorems/fda9d122-ed5f-52ee-bbfb-c2735cede31f

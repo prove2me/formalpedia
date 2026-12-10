@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_70.Thm_GlobalTheory_CompanionTheory_SwUnf_SmallCell_mat_inv
 -- name    : GlobalTheory.CompanionTheory.SwUnf.SmallCell.mat_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:48:46.071562+00:00
 -- url     : https://prove2.me/theorems/db70b4b8-dbab-5c25-a0e5-a89c203720df

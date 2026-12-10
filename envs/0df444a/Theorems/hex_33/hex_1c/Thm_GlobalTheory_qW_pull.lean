@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_1c.Thm_GlobalTheory_qW_pull
 -- name    : GlobalTheory.qW_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:59:15.580484+00:00
 -- url     : https://prove2.me/theorems/331cbe03-e736-59f7-9a6b-289df7431073

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_72.Thm_GlobalTheory_HeartFrame_central_short_series_frame
 -- name    : GlobalTheory.HeartFrame.central_short_series_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:42:13.116591+00:00
 -- url     : https://prove2.me/theorems/7572004e-ad33-582c-898d-9e68fca87b81

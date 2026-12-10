@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_31.Thm_GlobalTheory_Fam_FramesY_tau_norm
 -- name    : GlobalTheory.Fam.FramesY.tau_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:19:08.109514+00:00
 -- url     : https://prove2.me/theorems/1931aa96-28d6-5a61-b2ea-f49b47e3eb90

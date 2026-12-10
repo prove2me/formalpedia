@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_95.Thm_GlobalTheory_CompanionTheory_ThetaAutoPf_sobO_om_tendsto
 -- name    : GlobalTheory.CompanionTheory.ThetaAutoPf.sobO_om_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:46:35.226476+00:00
 -- url     : https://prove2.me/theorems/4f952e72-8ea3-570e-87e0-97dcf1a97d05

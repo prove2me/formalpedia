@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_fd.Thm_Mata2024_remark3_1
 -- name    : Mata2024.remark3_1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:19:18.016132+00:00
 -- url     : https://prove2.me/theorems/94fd094b-b6d6-59ab-9457-1dd707321be6

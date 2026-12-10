@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_af.Thm_GlobalTheory_T_crystallineCocycle_firstOrder_taylor_sqZero
 -- name    : GlobalTheory.T.crystallineCocycle_firstOrder_taylor_sqZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:23:36.590879+00:00
 -- url     : https://prove2.me/theorems/d4af375f-1fd4-554f-b441-3a40126511f0

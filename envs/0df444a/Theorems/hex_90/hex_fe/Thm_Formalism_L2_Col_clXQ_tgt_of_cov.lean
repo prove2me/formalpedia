@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_fe.Thm_Formalism_L2_Col_clXQ_tgt_of_cov
 -- name    : Formalism.L2.Col.clXQ_tgt_of_cov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:44:49.700226+00:00
 -- url     : https://prove2.me/theorems/90febd7a-7f37-5a98-8da4-a474fbc7f3fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_17.Thm_GlobalTheory_T_unitCocycleLiftObstruction_unique
 -- name    : GlobalTheory.T.unitCocycleLiftObstruction_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:30:03.752526+00:00
 -- url     : https://prove2.me/theorems/6e17e222-7376-5766-a257-1028997327fc

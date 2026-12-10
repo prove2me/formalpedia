@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_b9.Thm_GlobalTheory_OrbitSep_UnipPrime_exists_index
 -- name    : GlobalTheory.OrbitSep.UnipPrime.exists_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:52:08.677601+00:00
 -- url     : https://prove2.me/theorems/a9b94c7f-1034-59e6-aa79-9e382a3107ea

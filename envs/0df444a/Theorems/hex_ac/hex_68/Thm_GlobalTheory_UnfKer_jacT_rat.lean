@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_68.Thm_GlobalTheory_UnfKer_jacT_rat
 -- name    : GlobalTheory.UnfKer.jacT_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:33:40.515027+00:00
 -- url     : https://prove2.me/theorems/ac68210a-1880-550a-85de-c3dceb4b8e27

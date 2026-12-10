@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_e5.Thm_GlobalTheory_ShareSection_gaps_G
 -- name    : GlobalTheory.ShareSection.gaps_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:03:33.789052+00:00
 -- url     : https://prove2.me/theorems/f3e53696-daa4-540b-8041-c549caef795d

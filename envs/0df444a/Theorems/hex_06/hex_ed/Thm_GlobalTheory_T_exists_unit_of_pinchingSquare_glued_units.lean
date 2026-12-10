@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ed.Thm_GlobalTheory_T_exists_unit_of_pinchingSquare_glued_units
 -- name    : GlobalTheory.T.exists_unit_of_pinchingSquare_glued_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:07:07.99092+00:00
 -- url     : https://prove2.me/theorems/06ed4066-a687-53f0-9fd7-f22e627f2071

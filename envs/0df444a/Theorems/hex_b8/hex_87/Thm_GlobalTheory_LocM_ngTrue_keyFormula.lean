@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_87.Thm_GlobalTheory_LocM_ngTrue_keyFormula
 -- name    : GlobalTheory.LocM.ngTrue_keyFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:06:28.141803+00:00
 -- url     : https://prove2.me/theorems/b887869f-ba61-500c-b5b2-0e3bc392834c

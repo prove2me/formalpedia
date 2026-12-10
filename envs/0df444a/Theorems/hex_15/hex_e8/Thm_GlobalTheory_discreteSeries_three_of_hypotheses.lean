@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e8.Thm_GlobalTheory_discreteSeries_three_of_hypotheses
 -- name    : GlobalTheory.discreteSeries_three_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:36:23.445544+00:00
 -- url     : https://prove2.me/theorems/15e82deb-cef7-5106-9c15-da14710273a4

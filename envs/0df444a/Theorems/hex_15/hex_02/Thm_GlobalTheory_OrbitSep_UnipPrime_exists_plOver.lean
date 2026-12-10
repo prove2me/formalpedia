@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_02.Thm_GlobalTheory_OrbitSep_UnipPrime_exists_plOver
 -- name    : GlobalTheory.OrbitSep.UnipPrime.exists_plOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:51:46.264092+00:00
 -- url     : https://prove2.me/theorems/1502d60e-540a-5158-be2b-6e830df69682

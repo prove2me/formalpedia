@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e5.Thm_GlobalTheory_CompanionTheory_FewEq_corrected_compat
 -- name    : GlobalTheory.CompanionTheory.FewEq.corrected_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:22:11.400481+00:00
 -- url     : https://prove2.me/theorems/8ee5460c-dba1-5254-aae6-20082e7dec59

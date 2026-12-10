@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b5.Thm_GlobalTheory_GalOne_oneMap_of_ext_ofFive
 -- name    : GlobalTheory.GalOne.oneMap_of_ext_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:32:35.515534+00:00
 -- url     : https://prove2.me/theorems/c3b5a33e-066b-57a1-ae3f-957a8e694324

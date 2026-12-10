@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_06.Thm_GlobalTheory_KollarApp_isolatedNonKlt_smooth
 -- name    : GlobalTheory.KollarApp.isolatedNonKlt_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:42:40.795189+00:00
 -- url     : https://prove2.me/theorems/e9068c75-aaa2-5c36-a9d4-6c944444c337

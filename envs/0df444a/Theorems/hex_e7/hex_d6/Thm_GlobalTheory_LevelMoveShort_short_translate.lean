@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d6.Thm_GlobalTheory_LevelMoveShort_short_translate
 -- name    : GlobalTheory.LevelMoveShort.short_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:02:53.547491+00:00
 -- url     : https://prove2.me/theorems/e7d6a066-8db9-562a-b502-86c8a0084d51

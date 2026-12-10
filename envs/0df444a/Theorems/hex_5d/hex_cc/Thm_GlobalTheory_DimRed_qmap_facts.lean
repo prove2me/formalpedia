@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_cc.Thm_GlobalTheory_DimRed_qmap_facts
 -- name    : GlobalTheory.DimRed.qmap_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:19:44.208158+00:00
 -- url     : https://prove2.me/theorems/5dcca2f5-b44a-529b-bf06-df350ea3af52

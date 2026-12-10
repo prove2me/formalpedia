@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_bc.Thm_GlobalTheory_HighWt_pot_lt_swap
 -- name    : GlobalTheory.HighWt.pot_lt_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:47:30.543225+00:00
 -- url     : https://prove2.me/theorems/d2bca577-a796-5c31-aa69-ebf5d3b59013

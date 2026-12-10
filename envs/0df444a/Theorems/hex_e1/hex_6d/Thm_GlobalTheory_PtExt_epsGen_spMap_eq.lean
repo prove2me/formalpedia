@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_6d.Thm_GlobalTheory_PtExt_epsGen_spMap_eq
 -- name    : GlobalTheory.PtExt.epsGen_spMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:13:14.675456+00:00
 -- url     : https://prove2.me/theorems/e16dc0f8-3daa-5fab-a2cf-3b99fc6c1915

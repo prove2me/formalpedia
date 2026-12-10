@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4b.Thm_GlobalTheory_IntSpanCmp_polFun_smul_ten
 -- name    : GlobalTheory.IntSpanCmp.polFun_smul_ten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:49:25.530491+00:00
 -- url     : https://prove2.me/theorems/cb4ba373-2cb5-5312-b774-e71490c962c5

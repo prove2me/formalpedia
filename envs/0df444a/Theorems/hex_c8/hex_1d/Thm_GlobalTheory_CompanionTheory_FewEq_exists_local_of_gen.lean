@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_1d.Thm_GlobalTheory_CompanionTheory_FewEq_exists_local_of_gen
 -- name    : GlobalTheory.CompanionTheory.FewEq.exists_local_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:20:42.560832+00:00
 -- url     : https://prove2.me/theorems/c81de6f8-83bc-54bc-8b0d-138a3189a60e

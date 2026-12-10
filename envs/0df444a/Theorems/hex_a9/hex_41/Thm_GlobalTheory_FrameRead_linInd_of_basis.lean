@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_41.Thm_GlobalTheory_FrameRead_linInd_of_basis
 -- name    : GlobalTheory.FrameRead.linInd_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:28:45.379599+00:00
 -- url     : https://prove2.me/theorems/a941c404-960b-5477-8220-6deda65f4b89

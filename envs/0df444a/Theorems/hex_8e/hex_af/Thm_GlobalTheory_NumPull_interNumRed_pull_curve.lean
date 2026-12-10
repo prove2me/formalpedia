@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_af.Thm_GlobalTheory_NumPull_interNumRed_pull_curve
 -- name    : GlobalTheory.NumPull.interNumRed_pull_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:45:29.767279+00:00
 -- url     : https://prove2.me/theorems/8eafa95e-0fdc-586a-a6f3-0110c2d169c8

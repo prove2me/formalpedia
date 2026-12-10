@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a9.Thm_GlobalTheory_UpperShift_no_pos_maxT
 -- name    : GlobalTheory.UpperShift.no_pos_maxT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:07:52.931499+00:00
 -- url     : https://prove2.me/theorems/07a910e4-e607-5b8d-8415-4aea2c667571

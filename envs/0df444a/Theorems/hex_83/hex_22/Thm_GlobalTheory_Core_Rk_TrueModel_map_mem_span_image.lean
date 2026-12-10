@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_22.Thm_GlobalTheory_Core_Rk_TrueModel_map_mem_span_image
 -- name    : GlobalTheory.Core.Rk.TrueModel.map_mem_span_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:49:13.539425+00:00
 -- url     : https://prove2.me/theorems/83229e9b-6ce4-5d8a-b3b1-a45645d5c940

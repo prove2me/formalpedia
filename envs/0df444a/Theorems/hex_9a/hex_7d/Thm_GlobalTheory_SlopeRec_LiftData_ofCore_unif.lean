@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7d.Thm_GlobalTheory_SlopeRec_LiftData_ofCore_unif
 -- name    : GlobalTheory.SlopeRec.LiftData.ofCore_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:04:38.300393+00:00
 -- url     : https://prove2.me/theorems/9a7d20e3-04c9-5b1c-83bf-0611306f5353

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_1d.Thm_GlobalTheory_WeilCont_exists_local_finite_parts
 -- name    : GlobalTheory.WeilCont.exists_local_finite_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:24:54.717059+00:00
 -- url     : https://prove2.me/theorems/971df524-a9f2-568b-9e20-2c3c690a33f4

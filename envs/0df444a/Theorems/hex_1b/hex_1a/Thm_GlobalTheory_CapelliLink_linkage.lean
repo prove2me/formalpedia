@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1a.Thm_GlobalTheory_CapelliLink_linkage
 -- name    : GlobalTheory.CapelliLink.linkage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:11:55.964438+00:00
 -- url     : https://prove2.me/theorems/1b1a5d20-3dac-56ab-a5ea-19e631302e18

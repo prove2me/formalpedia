@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f4.Thm_GlobalTheory_CompanionTheory_ThetaAutoPf_l2_word_tendsto
 -- name    : GlobalTheory.CompanionTheory.ThetaAutoPf.l2_word_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:44:42.56527+00:00
 -- url     : https://prove2.me/theorems/36f46834-5871-57d9-abec-e217750f311b

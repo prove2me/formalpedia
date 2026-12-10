@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_bd.Thm_GlobalTheory_Mem_Db_HasB_forVol_isB
 -- name    : GlobalTheory.Mem.Db.HasB.forVol_isB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:09:31.759536+00:00
 -- url     : https://prove2.me/theorems/01bd7104-7372-50c6-bed8-782a33e5eda4

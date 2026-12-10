@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_3d.Thm_P2M_GlobalTheory_RepLattice_finM_mul__2e53e97b286c
 -- name    : P2M_GlobalTheory_RepLattice_finM_mul__2e53e97b286c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:28:51.913829+00:00
 -- url     : https://prove2.me/theorems/0f3deb06-dab2-5a69-a8f5-bf645711952e

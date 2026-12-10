@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_54.Thm_GlobalTheory_BottomFinComb_rightBlock_shift
 -- name    : GlobalTheory.BottomFinComb.rightBlock_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:24:09.484706+00:00
 -- url     : https://prove2.me/theorems/82546daa-d035-572d-8555-f79ccb72f848

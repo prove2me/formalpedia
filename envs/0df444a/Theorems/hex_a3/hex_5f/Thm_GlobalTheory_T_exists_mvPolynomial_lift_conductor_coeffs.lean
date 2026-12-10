@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_5f.Thm_GlobalTheory_T_exists_mvPolynomial_lift_conductor_coeffs
 -- name    : GlobalTheory.T.exists_mvPolynomial_lift_conductor_coeffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:26:29.832625+00:00
 -- url     : https://prove2.me/theorems/a35f2f6a-4408-5554-b71b-135a6f4ed2f4

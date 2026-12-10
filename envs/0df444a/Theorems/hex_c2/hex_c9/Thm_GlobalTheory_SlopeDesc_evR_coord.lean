@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c9.Thm_GlobalTheory_SlopeDesc_evR_coord
 -- name    : GlobalTheory.SlopeDesc.evR_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:39:36.340928+00:00
 -- url     : https://prove2.me/theorems/c2c94952-c904-5600-82b8-fc1a3bbd802e

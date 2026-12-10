@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e3.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_finPart_atT_map
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.finPart_atT_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:15:15.96711+00:00
 -- url     : https://prove2.me/theorems/b7e374f6-6910-57ed-8a2c-517f1cf79df6

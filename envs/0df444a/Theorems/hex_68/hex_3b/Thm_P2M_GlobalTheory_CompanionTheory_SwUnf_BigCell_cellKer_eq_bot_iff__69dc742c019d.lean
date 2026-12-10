@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3b.Thm_P2M_GlobalTheory_CompanionTheory_SwUnf_BigCell_cellKer_eq_bot_iff__69dc742c019d
 -- name    : P2M_GlobalTheory_CompanionTheory_SwUnf_BigCell_cellKer_eq_bot_iff__69dc742c019d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:02:47.387487+00:00
 -- url     : https://prove2.me/theorems/683baf67-1658-5ec1-a1c7-4ee3b4ab2f1a

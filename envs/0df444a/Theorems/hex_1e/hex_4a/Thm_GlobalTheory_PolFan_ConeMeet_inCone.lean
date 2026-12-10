@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_4a.Thm_GlobalTheory_PolFan_ConeMeet_inCone
 -- name    : GlobalTheory.PolFan.ConeMeet.inCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:00:24.987415+00:00
 -- url     : https://prove2.me/theorems/1e4a138a-75a2-5618-b9ef-f9ea31edf723

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b4.Thm_GlobalTheory_T_seeSaw_lastTwoSteps_transport_linear_relations
 -- name    : GlobalTheory.T.seeSaw_lastTwoSteps_transport_linear_relations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:20:02.266487+00:00
 -- url     : https://prove2.me/theorems/26b4b3d8-a90a-5116-b523-825434aa0941

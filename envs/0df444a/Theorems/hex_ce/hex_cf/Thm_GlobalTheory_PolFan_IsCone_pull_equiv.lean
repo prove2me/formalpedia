@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_cf.Thm_GlobalTheory_PolFan_IsCone_pull_equiv
 -- name    : GlobalTheory.PolFan.IsCone.pull_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:49:04.172151+00:00
 -- url     : https://prove2.me/theorems/cecfcf7c-2222-5a67-af88-f5da6244a8b2

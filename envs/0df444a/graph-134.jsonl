@@ -27347,14 +27347,14 @@
 {"parent": "GlobalTheory.BesselChar.conj_vec", "child": "Development_AbelianVarietyTheory_Counterexamples_HeightSurvey_EmbRelExistsUnique", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BesselChar.conj_vec", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_AdelicDataRowMeasureScaleTrivialTuple", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BesselChar.conj_vec", "child": "Formalism_LocalToGlobal_IndefiniteReal_DatumVec", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CharMinor.colength_bound", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.CharMinor.colength_bound", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharMinor.colength_bound", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieLab", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharMinor.colength_bound", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CmTypeDirectionsEigenbasisValuedIntegers", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharMinor.colength_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_BiextChangeSecondFactor", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharMinor.colength_bound", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_StarRingExtOfStar", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharMinor.colength_bound", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_IdempotentEmbeddingsCard", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharMinor.colength_bound", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ValuationIntegersPadicComplete", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CharMinor.colength_bound", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["statement"]}
+{"parent": "GlobalTheory.CharMinor.colength_bound", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharMinor.colength_bound", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsCmTypeEmbeddingsIntoValuationRing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharMinor.colength_bound", "child": "Development_AbelianVarietyTheory_Definitions_Jets_IsSelfOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharMinor.colength_bound", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_NonemptyUniformisedFormalChartAlgebraicPoint", "via": ["solution", "statement"]}
@@ -84890,7 +84890,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.IntTors.integral_torsVal", "child": "GroundTheory_HeightsAndTheta_Heights_KernelsLattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.IntTors.integral_torsVal", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsAdaptedBasisAtTraitVsGenericBasis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.IntTors.integral_torsVal", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsThetaMeanSquareNorm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.IntTors.integral_torsVal", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.IntTors.integral_torsVal", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.IntTors.integral_torsVal", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_UtestGeomNonempty", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.IntTors.integral_torsVal", "child": "GroundTheory_HeightsAndTheta_Heights_LatticeLemmas_StatementsBundles", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.IntTors.integral_torsVal", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsIsUUOver", "via": ["solution", "statement"]}

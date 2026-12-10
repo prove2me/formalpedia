@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_bf.Thm_GlobalTheory_SmoothLift_LiftEx_nonempty_lift
 -- name    : GlobalTheory.SmoothLift.LiftEx.nonempty_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:19:51.076411+00:00
 -- url     : https://prove2.me/theorems/25bf8b40-726c-5fc3-9b13-3aaafc38e371

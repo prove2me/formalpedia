@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_da.Thm_GlobalTheory_SplitMove_dual_intVec
 -- name    : GlobalTheory.SplitMove.dual_intVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:18:05.061158+00:00
 -- url     : https://prove2.me/theorems/92daf6d9-537b-5c84-ba9b-cef3a244474b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_bf.Thm_GlobalTheory_InvSpan_span_eq_top_of_tanRep
 -- name    : GlobalTheory.InvSpan.span_eq_top_of_tanRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:52:57.987838+00:00
 -- url     : https://prove2.me/theorems/53bf48d6-3034-57c6-b7af-937b0662ca5d

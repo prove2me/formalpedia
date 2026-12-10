@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_9e.Thm_GlobalTheory_SectionsFieldChange_resTo_secPull
 -- name    : GlobalTheory.SectionsFieldChange.resTo_secPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:00:35.678514+00:00
 -- url     : https://prove2.me/theorems/f79e77b0-4244-5e80-abd1-21ede2b0a5b9

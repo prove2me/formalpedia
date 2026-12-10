@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_49.Thm_P2M_GlobalTheory_RepLattice_finM_one__40b75ded71a0
 -- name    : P2M_GlobalTheory_RepLattice_finM_one__40b75ded71a0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:06:04.052018+00:00
 -- url     : https://prove2.me/theorems/e9491698-6bd6-5b8b-bbd8-5a681516a70b

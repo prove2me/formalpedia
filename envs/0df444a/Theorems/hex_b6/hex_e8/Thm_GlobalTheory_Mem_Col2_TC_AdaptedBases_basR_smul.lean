@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e8.Thm_GlobalTheory_Mem_Col2_TC_AdaptedBases_basR_smul
 -- name    : GlobalTheory.Mem.Col2.TC.AdaptedBases.basR_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:51:07.430686+00:00
 -- url     : https://prove2.me/theorems/b6e80b8a-c004-5f97-89ef-33c3b892e5f8

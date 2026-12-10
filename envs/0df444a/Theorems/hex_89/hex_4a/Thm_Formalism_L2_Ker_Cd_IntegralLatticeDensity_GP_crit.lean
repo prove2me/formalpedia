@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_4a.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_GP_crit
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.GP.crit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:47:19.22505+00:00
 -- url     : https://prove2.me/theorems/894ad056-b9a5-529c-8013-405e5c8454be

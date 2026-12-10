@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_18.Thm_GlobalTheory_BlockDecompositionK1_mulVec_mem_stdAt
 -- name    : GlobalTheory.BlockDecompositionK1.mulVec_mem_stdAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:47:00.385455+00:00
 -- url     : https://prove2.me/theorems/3f18bef0-102a-5eff-a310-626e6a08baee

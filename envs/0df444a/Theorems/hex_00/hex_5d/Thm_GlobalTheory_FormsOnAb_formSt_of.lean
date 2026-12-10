@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_5d.Thm_GlobalTheory_FormsOnAb_formSt_of
 -- name    : GlobalTheory.FormsOnAb.formSt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:16:53.637977+00:00
 -- url     : https://prove2.me/theorems/005d279a-dfce-5936-b9b0-f639199d79ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_0b.Thm_GlobalTheory_TraitGen_exists_basis_extends
 -- name    : GlobalTheory.TraitGen.exists_basis_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:14:57.234671+00:00
 -- url     : https://prove2.me/theorems/220be31c-9895-5d30-b13a-9e2c2a100f20

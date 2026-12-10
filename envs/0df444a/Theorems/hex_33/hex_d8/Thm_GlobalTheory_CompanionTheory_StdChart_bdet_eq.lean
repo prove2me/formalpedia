@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d8.Thm_GlobalTheory_CompanionTheory_StdChart_bdet_eq
 -- name    : GlobalTheory.CompanionTheory.StdChart.bdet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:54:32.325645+00:00
 -- url     : https://prove2.me/theorems/33d851c3-e395-55ee-bfb5-66d463a7a59e

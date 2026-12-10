@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_e7.Thm_GlobalTheory_LocM_NgC_etaSq_pos
 -- name    : GlobalTheory.LocM.NgC.etaSq_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:06:07.774489+00:00
 -- url     : https://prove2.me/theorems/83e7d414-15ae-5434-92e5-c2405023a2c2

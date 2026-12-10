@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_15.Thm_GlobalTheory_GenCoef_rowSubst_mul_comp
 -- name    : GlobalTheory.GenCoef.rowSubst_mul_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:26:08.735494+00:00
 -- url     : https://prove2.me/theorems/3015b649-4cda-58c1-851c-a4acc78d273a

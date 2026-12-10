@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0c.Thm_GlobalTheory_Pinch_pullU_injective
 -- name    : GlobalTheory.Pinch.pullU_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:35:30.057351+00:00
 -- url     : https://prove2.me/theorems/170c1835-96f0-511b-b049-2154b801341e

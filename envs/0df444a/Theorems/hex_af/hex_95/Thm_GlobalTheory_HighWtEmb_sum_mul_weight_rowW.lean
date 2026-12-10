@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_95.Thm_GlobalTheory_HighWtEmb_sum_mul_weight_rowW
 -- name    : GlobalTheory.HighWtEmb.sum_mul_weight_rowW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:22:23.940112+00:00
 -- url     : https://prove2.me/theorems/af953073-3dd8-56f9-8051-cf402bceb497

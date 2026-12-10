@@ -20632,11 +20632,11 @@
 {"parent": "GlobalTheory.T.integral_fundamentalDomain_eq_iterated_rationalSplitting", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.integral_fundamentalDomain_eq_iterated_rationalSplitting", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IntegralFundamentalDomainEqIteratedRationalSplit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharDepth.hodgeTate_inclusion_intChart", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_HodgeTateInclusionIntegralChart", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CharDepth.hodgeTate_inclusion_intChart", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.CharDepth.hodgeTate_inclusion_intChart", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharDepth.hodgeTate_inclusion_intChart", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_NonemptyUniformisedFormalChartAlgebraicPointStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharDepth.hodgeTate_inclusion_intChart", "child": "Development_AbelianVarietyTheory_Definitions_Jets_TwoPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharDepth.hodgeTate_inclusion_intChart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_ConnectionKillsSeries", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CharDepth.hodgeTate_inclusion_intChart", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.CharDepth.hodgeTate_inclusion_intChart", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeilLevel.annih_basis", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwoMulInvOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeilLevel.annih_basis", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_CtxExists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeilLevel.annih_basis", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicSchwartzFixedBySchroedingerOpenFiniteSubgr", "via": ["solution", "statement"]}

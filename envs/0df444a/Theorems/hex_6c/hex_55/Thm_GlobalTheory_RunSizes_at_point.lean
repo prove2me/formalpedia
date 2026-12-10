@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_55.Thm_GlobalTheory_RunSizes_at_point
 -- name    : GlobalTheory.RunSizes.at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:54:54.148316+00:00
 -- url     : https://prove2.me/theorems/6c551149-0575-53df-9615-e47fd881ae67

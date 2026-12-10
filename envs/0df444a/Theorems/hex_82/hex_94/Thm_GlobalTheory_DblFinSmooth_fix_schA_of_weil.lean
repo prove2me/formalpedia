@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_94.Thm_GlobalTheory_DblFinSmooth_fix_schA_of_weil
 -- name    : GlobalTheory.DblFinSmooth.fix_schA_of_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:39:47.689719+00:00
 -- url     : https://prove2.me/theorems/82941ae3-4c5d-52cf-b2dd-0a48c5d3a3a1

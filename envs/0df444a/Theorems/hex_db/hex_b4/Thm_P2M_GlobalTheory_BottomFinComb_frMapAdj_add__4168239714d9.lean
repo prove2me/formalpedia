@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b4.Thm_P2M_GlobalTheory_BottomFinComb_frMapAdj_add__4168239714d9
 -- name    : P2M_GlobalTheory_BottomFinComb_frMapAdj_add__4168239714d9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:07:22.283782+00:00
 -- url     : https://prove2.me/theorems/dbb4a14d-578c-501b-a374-8fb4b5817787

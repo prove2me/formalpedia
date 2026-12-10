@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_8e.Thm_GlobalTheory_LiftSys_r_eq_neg_defect
 -- name    : GlobalTheory.LiftSys.r_eq_neg_defect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:08:28.085124+00:00
 -- url     : https://prove2.me/theorems/a58e05b6-632b-5506-af41-5a30762d172b

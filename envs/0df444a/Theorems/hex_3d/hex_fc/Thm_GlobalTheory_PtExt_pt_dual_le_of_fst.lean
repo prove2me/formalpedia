@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_fc.Thm_GlobalTheory_PtExt_pt_dual_le_of_fst
 -- name    : GlobalTheory.PtExt.pt_dual_le_of_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:14:45.211493+00:00
 -- url     : https://prove2.me/theorems/3dfcbc50-fd0c-5e77-a2fb-e18ed11e46cb

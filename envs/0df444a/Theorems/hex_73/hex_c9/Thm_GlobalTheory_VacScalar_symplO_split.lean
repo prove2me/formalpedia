@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c9.Thm_GlobalTheory_VacScalar_symplO_split
 -- name    : GlobalTheory.VacScalar.symplO_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:56:29.593781+00:00
 -- url     : https://prove2.me/theorems/73c948ef-f830-57ec-90d4-3d7e45380cc1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_74.Thm_GlobalTheory_ShFam_Descent_exists_rep_normal
 -- name    : GlobalTheory.ShFam.Descent.exists_rep_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:27:51.597755+00:00
 -- url     : https://prove2.me/theorems/4a741953-8f2a-5e7a-9a02-09811df173e0

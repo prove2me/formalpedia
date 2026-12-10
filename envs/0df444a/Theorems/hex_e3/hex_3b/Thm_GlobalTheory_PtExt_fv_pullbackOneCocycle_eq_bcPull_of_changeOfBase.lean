@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3b.Thm_GlobalTheory_PtExt_fv_pullbackOneCocycle_eq_bcPull_of_changeOfBase
 -- name    : GlobalTheory.PtExt.fv_pullbackOneCocycle_eq_bcPull_of_changeOfBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:16:12.987981+00:00
 -- url     : https://prove2.me/theorems/e33b04b7-a220-5a9e-bc11-2eb63bf893d5

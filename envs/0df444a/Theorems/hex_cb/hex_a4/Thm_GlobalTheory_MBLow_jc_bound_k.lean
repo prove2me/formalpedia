@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a4.Thm_GlobalTheory_MBLow_jc_bound_k
 -- name    : GlobalTheory.MBLow.jc_bound_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:46:27.736586+00:00
 -- url     : https://prove2.me/theorems/cba4ea3a-3dac-56e6-ac8d-64aeae629d12

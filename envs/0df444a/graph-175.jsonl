@@ -96919,11 +96919,11 @@
 {"parent": "GlobalTheory.CompanionTheory.KFin.cx_H_subsingleton", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ChartIsGoodStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.KFin.cx_H_subsingleton", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k4387", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.thetaChainUpwardLift_heckeParam_transferred", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaChainUpwardLift_heckeParam_transferred", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainUpwardLiftHeckeParamTransferred", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaChainUpwardLift_heckeParam_transferred", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaChainUpwardLift_heckeParam_transferred", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsPairingSingleNe", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaChainUpwardLift_heckeParam_transferred", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainUpwardLiftHeckeParamTransferredStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.thetaChainUpwardLift_heckeParam_transferred", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaChainUpwardLift_heckeParam_transferred", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainUpwardLiftHeckeParamTransferred", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaChainUpwardLift_heckeParam_transferred", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaChainUpwardLift_heckeParam_transferred", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsPairingSingleNe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaChainUpwardLift_heckeParam_transferred", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainUpwardLiftHeckeParamTransferredStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GalRef.exists_root_galRul_isSum", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ConjugateSectionValuesSemilinear", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GalRef.exists_root_galRul_isSum", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_MarkedIsometryHalf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GalRef.exists_root_galRul_isSum", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFramedPointBaseChangeAlgebraMap", "via": ["solution", "statement"]}

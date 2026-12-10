@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_64.Thm_GlobalTheory_WeilAdmCM_transport_adm
 -- name    : GlobalTheory.WeilAdmCM.transport_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:35:04.554437+00:00
 -- url     : https://prove2.me/theorems/93640535-effc-5057-a975-272d722acc10

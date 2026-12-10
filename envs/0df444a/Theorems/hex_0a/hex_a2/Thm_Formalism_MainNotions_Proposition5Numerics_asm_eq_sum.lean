@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a2.Thm_Formalism_MainNotions_Proposition5Numerics_asm_eq_sum
 -- name    : Formalism.MainNotions.Proposition5Numerics.asm_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:29:01.114303+00:00
 -- url     : https://prove2.me/theorems/0aa2aa40-d24e-558b-a215-c2b5cdecb937

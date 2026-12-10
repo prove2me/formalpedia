@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7d.Thm_GlobalTheory_GrowthMul_growth_mul_le
 -- name    : GlobalTheory.GrowthMul.growth_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:19:36.999514+00:00
 -- url     : https://prove2.me/theorems/d97d3a1c-4ad4-5b62-9f3d-ac6379318dac

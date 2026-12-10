@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_cf.Thm_GlobalTheory_HodgeSubInj_pullbackSections_fromSpec_injective
 -- name    : GlobalTheory.HodgeSubInj.pullbackSections_fromSpec_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:27:43.165033+00:00
 -- url     : https://prove2.me/theorems/facfaf13-0631-582b-b24a-1698f65c0e81

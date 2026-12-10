@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_85.Thm_GlobalTheory_Mem_Col2_TC_form_of_rat_values
 -- name    : GlobalTheory.Mem.Col2.TC.form_of_rat_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:47:53.988661+00:00
 -- url     : https://prove2.me/theorems/e9856e83-a905-5fe7-a065-cd17e99bab81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2d.Thm_GlobalTheory_T_isPushout_localized_presentation_baseChange
 -- name    : GlobalTheory.T.isPushout_localized_presentation_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:58:58.660873+00:00
 -- url     : https://prove2.me/theorems/9b2d12a7-8634-575f-84c5-2797a17ef07b

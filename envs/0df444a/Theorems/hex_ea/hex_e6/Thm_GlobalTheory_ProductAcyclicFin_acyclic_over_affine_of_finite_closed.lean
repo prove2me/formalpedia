@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e6.Thm_GlobalTheory_ProductAcyclicFin_acyclic_over_affine_of_finite_closed
 -- name    : GlobalTheory.ProductAcyclicFin.acyclic_over_affine_of_finite_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:19:46.784739+00:00
 -- url     : https://prove2.me/theorems/eae6a7c9-9dc4-50ba-a1ef-926a5129d3ee

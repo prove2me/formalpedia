@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_0b.Thm_GlobalTheory_T_pinched_chart_off_closed_part_from_base
 -- name    : GlobalTheory.T.pinched_chart_off_closed_part_from_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:10:13.775972+00:00
 -- url     : https://prove2.me/theorems/a50b5c92-e451-5df6-95c0-d5ed6bc31894

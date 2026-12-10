@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_78.Thm_P2M_PositivityTheory_Rg_Rsw_L_LPartFT__e_ff_inl_3bfcf60da88c
 -- name    : P2M_PositivityTheory_Rg_Rsw_L_LPartFT__e_ff_inl_3bfcf60da88c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:38:04.191661+00:00
 -- url     : https://prove2.me/theorems/1878d08d-7bef-544c-acd0-4f95c828d6e9

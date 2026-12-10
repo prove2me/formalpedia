@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_17.Thm_GlobalTheory_HSApp_modif_residueFieldMap_germ
 -- name    : GlobalTheory.HSApp.modif_residueFieldMap_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:58:34.405483+00:00
 -- url     : https://prove2.me/theorems/b0177b5d-859f-5de5-9935-47c2a90838f9

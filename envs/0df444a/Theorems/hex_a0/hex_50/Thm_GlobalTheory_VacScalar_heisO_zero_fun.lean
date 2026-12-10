@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_50.Thm_GlobalTheory_VacScalar_heisO_zero_fun
 -- name    : GlobalTheory.VacScalar.heisO_zero_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:37:09.835495+00:00
 -- url     : https://prove2.me/theorems/a050c344-ed1b-557e-8a2e-b40b70b415bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_4f.Thm_GlobalTheory_KerTieServed_isUnit_det_rhoMat
 -- name    : GlobalTheory.KerTieServed.isUnit_det_rhoMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:21:28.231075+00:00
 -- url     : https://prove2.me/theorems/794fde94-293d-5826-944e-f6b7e417e1b9

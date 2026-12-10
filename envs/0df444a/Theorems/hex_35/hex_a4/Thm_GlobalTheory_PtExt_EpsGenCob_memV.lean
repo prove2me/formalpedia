@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a4.Thm_GlobalTheory_PtExt_EpsGenCob_memV
 -- name    : GlobalTheory.PtExt.EpsGenCob.memV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:43:01.263201+00:00
 -- url     : https://prove2.me/theorems/35a4f861-846b-5ad5-8732-05de0cb4763b

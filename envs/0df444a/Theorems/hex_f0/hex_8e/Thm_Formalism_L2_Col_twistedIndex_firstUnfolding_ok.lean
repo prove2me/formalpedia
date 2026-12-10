@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_8e.Thm_Formalism_L2_Col_twistedIndex_firstUnfolding_ok
 -- name    : Formalism.L2.Col.twistedIndex_firstUnfolding_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:47:16.209846+00:00
 -- url     : https://prove2.me/theorems/f08e2185-7998-5c26-b8d6-906c366cffd2

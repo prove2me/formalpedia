@@ -7,7 +7,7 @@
 -- title:
 --   mem.h, OPENSSL_malloc and OPENSSL_free — the block handed to the caller and freed again
 -- statement:
---   `internalOkAllV2 "OPENSSL_malloc" (opensslMallocSpec (fr "OPENSSL_malloc") repC)` and `internalOkAllV2 "OPENSSL_free" (opensslFreeSpec (fr "OPENSSL_free") repC)` (bundle `AeadNoLeaksBoringssl_SpecV2`, contracts of bundle `AeadNoLeaksBoringssl_Spec`): for every CPU, environment and hooks with `EnvOkV2` (`EnvOk`, and no GOT access to an undefined weak reference relaxed), from every entry state meeting the precondition, at any address, each returns with its postcondition, the stack pointer and callee-saved registers restored and the frame untouched. The library state is the concrete thread-local layer `repC` with the blocks `o` the library holds for the thread.
+--   `internalOkAllV2 "OPENSSL_malloc" (opensslMallocSpec (fr "OPENSSL_malloc") repC)` and `internalOkAllV2 "OPENSSL_free" (opensslFreeSpec (fr "OPENSSL_free") repC)` (bundle [`AeadNoLeaksBoringssl_SpecV2`](https://prove2.me/theorems/010cabc0-d9b3-5aab-9ed5-5f006aa8f683), contracts of bundle [`AeadNoLeaksBoringssl_Spec`](https://prove2.me/theorems/46115906-24b3-58aa-9aee-f3e952d429b2)): for every CPU, environment and hooks with `EnvOkV2` (`EnvOk`, and no GOT access to an undefined weak reference relaxed), from every entry state meeting the precondition, at any address, each returns with its postcondition, the stack pointer and callee-saved registers restored and the frame untouched. The library state is the concrete thread-local layer `repC` with the blocks `o` the library holds for the thread.
 --
 --   `OPENSSL_malloc(n)` (frame 4,288 bytes), ghost `o`:
 --   - **Before:** `libState repC env o` with the pool after the entry trace's log.

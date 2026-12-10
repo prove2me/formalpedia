@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b9.Thm_GlobalTheory_DilKer_frMapO_half
 -- name    : GlobalTheory.DilKer.frMapO_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:17:46.064564+00:00
 -- url     : https://prove2.me/theorems/8ab9c0fd-39c5-532a-ab5b-3e2b0f759723

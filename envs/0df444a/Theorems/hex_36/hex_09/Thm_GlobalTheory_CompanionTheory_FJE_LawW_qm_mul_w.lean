@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_09.Thm_GlobalTheory_CompanionTheory_FJE_LawW_qm_mul_w
 -- name    : GlobalTheory.CompanionTheory.FJE.LawW.qm_mul_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:56:07.434062+00:00
 -- url     : https://prove2.me/theorems/360913d1-a8a2-5da9-a9e1-6b6b85bbb78e

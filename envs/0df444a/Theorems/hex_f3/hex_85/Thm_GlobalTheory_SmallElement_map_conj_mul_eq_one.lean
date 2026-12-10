@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_85.Thm_GlobalTheory_SmallElement_map_conj_mul_eq_one
 -- name    : GlobalTheory.SmallElement.map_conj_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:57:16.353115+00:00
 -- url     : https://prove2.me/theorems/f38597bc-8767-55fd-9bee-7da3a1ae4c48

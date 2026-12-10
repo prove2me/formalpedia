@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_5e.Thm_GlobalTheory_exact_ranks_along_tied_family_alt
 -- name    : GlobalTheory.exact_ranks_along_tied_family_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:26:08.886657+00:00
 -- url     : https://prove2.me/theorems/bc5e4d5e-9cba-5548-bd32-dffb087e5097

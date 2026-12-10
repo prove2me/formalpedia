@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c1.Thm_GlobalTheory_StdUnn_transport_levi
 -- name    : GlobalTheory.StdUnn.transport_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:43:05.893777+00:00
 -- url     : https://prove2.me/theorems/edc1e7c5-e16c-568f-b92e-7688d6c570d6

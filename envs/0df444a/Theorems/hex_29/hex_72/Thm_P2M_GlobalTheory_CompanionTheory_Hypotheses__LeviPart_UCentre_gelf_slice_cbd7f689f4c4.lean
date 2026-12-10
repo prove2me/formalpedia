@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_72.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_gelf_slice_cbd7f689f4c4
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_gelf_slice_cbd7f689f4c4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:39:41.594669+00:00
 -- url     : https://prove2.me/theorems/2972bdc8-a095-521b-89f3-63c3f1990079

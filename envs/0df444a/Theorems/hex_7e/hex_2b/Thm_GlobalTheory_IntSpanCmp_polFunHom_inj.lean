@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2b.Thm_GlobalTheory_IntSpanCmp_polFunHom_inj
 -- name    : GlobalTheory.IntSpanCmp.polFunHom_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:51:53.585283+00:00
 -- url     : https://prove2.me/theorems/7e2b13a4-503b-52b8-b39d-90560038135c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b8.Thm_P2M_GlobalTheory_CompLevelStab_j__s__c15c371ec219
 -- name    : P2M_GlobalTheory_CompLevelStab_j__s__c15c371ec219
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:37:47.018824+00:00
 -- url     : https://prove2.me/theorems/e6b83e21-85cd-5e09-ad09-9d568f2f93d5

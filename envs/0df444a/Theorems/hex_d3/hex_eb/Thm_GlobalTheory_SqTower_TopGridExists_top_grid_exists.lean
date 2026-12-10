@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_eb.Thm_GlobalTheory_SqTower_TopGridExists_top_grid_exists
 -- name    : GlobalTheory.SqTower.TopGridExists.top_grid_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:15:41.536029+00:00
 -- url     : https://prove2.me/theorems/d3ebc140-cf23-5d80-b210-0cd76776c8f7

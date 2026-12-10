@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_00.Thm_GlobalTheory_T_liftWeightRho_lows_distance_bounds
 -- name    : GlobalTheory.T.liftWeightRho_lows_distance_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:17:31.588395+00:00
 -- url     : https://prove2.me/theorems/2800179b-57c9-5f35-8119-5291ea95db10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_a7.Thm_GlobalTheory_CoreLat_extL_apply
 -- name    : GlobalTheory.CoreLat.extL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:16:38.987925+00:00
 -- url     : https://prove2.me/theorems/bea75446-f13b-51c6-b79d-e5ff2bc048f6

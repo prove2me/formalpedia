@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_01.Thm_GlobalTheory_T_grothendieckMessingLiftHomomorphism_of_squareZero
 -- name    : GlobalTheory.T.grothendieckMessingLiftHomomorphism_of_squareZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:34:20.120986+00:00
 -- url     : https://prove2.me/theorems/6e01f2dc-6f87-5a3a-a732-9138b57cf3cb

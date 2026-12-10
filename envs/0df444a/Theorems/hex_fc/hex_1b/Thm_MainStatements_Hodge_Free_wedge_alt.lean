@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_1b.Thm_MainStatements_Hodge_Free_wedge_alt
 -- name    : MainStatements.Hodge.Free.wedge_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:02:58.04999+00:00
 -- url     : https://prove2.me/theorems/fc1b167d-db3d-581c-bcc1-d35dcc448965

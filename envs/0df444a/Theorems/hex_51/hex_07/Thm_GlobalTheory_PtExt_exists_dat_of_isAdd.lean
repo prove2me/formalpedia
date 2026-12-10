@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_07.Thm_GlobalTheory_PtExt_exists_dat_of_isAdd
 -- name    : GlobalTheory.PtExt.exists_dat_of_isAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:06:16.77495+00:00
 -- url     : https://prove2.me/theorems/51078feb-bba2-55fd-b3c4-5d093f552284

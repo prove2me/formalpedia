@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_1e.Thm_GlobalTheory_AdForm_CongAtIdem_exists_den_stdHom
 -- name    : GlobalTheory.AdForm.CongAtIdem.exists_den_stdHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:39:09.614135+00:00
 -- url     : https://prove2.me/theorems/b51edbb5-a001-565a-97db-9f7f04ecb529

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_bf.Thm_GlobalTheory_FieldDescent_exists_sec_tens_of_baseChange
 -- name    : GlobalTheory.FieldDescent.exists_sec_tens_of_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:48:18.9486+00:00
 -- url     : https://prove2.me/theorems/b0bff938-9e89-58de-a4a5-b36396fb2ee6

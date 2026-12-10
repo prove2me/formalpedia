@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_23.Thm_GlobalTheory_PtExt_isCoc_of_isSecDiff
 -- name    : GlobalTheory.PtExt.isCoc_of_isSecDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:14:09.29323+00:00
 -- url     : https://prove2.me/theorems/75230b2e-ad28-5427-adff-fd0deccf6a66

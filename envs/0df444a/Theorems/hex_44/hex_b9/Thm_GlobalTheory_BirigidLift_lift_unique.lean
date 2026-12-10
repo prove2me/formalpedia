@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b9.Thm_GlobalTheory_BirigidLift_lift_unique
 -- name    : GlobalTheory.BirigidLift.lift_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:11:32.06985+00:00
 -- url     : https://prove2.me/theorems/44b91195-3819-562f-8509-7dde527e6502

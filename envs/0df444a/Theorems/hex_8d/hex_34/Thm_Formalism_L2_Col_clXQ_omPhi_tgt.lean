@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_34.Thm_Formalism_L2_Col_clXQ_omPhi_tgt
 -- name    : Formalism.L2.Col.clXQ_omPhi_tgt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:45:05.541982+00:00
 -- url     : https://prove2.me/theorems/8d34cbb4-cbf2-5a56-a4cd-ba71fe5c74ad

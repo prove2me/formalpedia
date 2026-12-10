@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_77.Thm_GlobalTheory_SeeSmallPf_ker_left
 -- name    : GlobalTheory.SeeSmallPf.ker_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:54:13.914774+00:00
 -- url     : https://prove2.me/theorems/9a77f45c-bf3a-50e1-8088-82a63dd2544f

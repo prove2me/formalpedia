@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a3.Thm_PositivityTheory_Rg_Sw_Glob_AW_compAt_eq
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.compAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:32:33.792812+00:00
 -- url     : https://prove2.me/theorems/e3a36822-aaaa-5fd8-ab4d-f8d1e6cc5580

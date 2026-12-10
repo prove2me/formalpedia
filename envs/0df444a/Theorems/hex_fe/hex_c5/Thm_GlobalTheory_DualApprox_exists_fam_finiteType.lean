@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c5.Thm_GlobalTheory_DualApprox_exists_fam_finiteType
 -- name    : GlobalTheory.DualApprox.exists_fam_finiteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:12:51.200097+00:00
 -- url     : https://prove2.me/theorems/fec57519-d5f5-55b0-b908-7a0064110e1a

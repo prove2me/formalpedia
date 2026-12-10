@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e4.Thm_GlobalTheory_CuspEmb_pull_mem_SS
 -- name    : GlobalTheory.CuspEmb.pull_mem_SS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:32:03.260972+00:00
 -- url     : https://prove2.me/theorems/13e4e9a0-3aef-5879-ae10-bb4e1ada1088

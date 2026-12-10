@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a0.Thm_GlobalTheory_FinPl_VLast_KernPf_wittDecomposition_rankZero_ext_restriction
 -- name    : GlobalTheory.FinPl.VLast.KernPf.wittDecomposition_rankZero_ext_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:59:32.309749+00:00
 -- url     : https://prove2.me/theorems/1ea031b3-ee14-5668-b247-a27714e9971a

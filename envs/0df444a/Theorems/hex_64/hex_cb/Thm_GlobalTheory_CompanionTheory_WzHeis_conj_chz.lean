@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_cb.Thm_GlobalTheory_CompanionTheory_WzHeis_conj_chz
 -- name    : GlobalTheory.CompanionTheory.WzHeis.conj_chz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:54:18.085563+00:00
 -- url     : https://prove2.me/theorems/64cb8c33-0571-5d08-9846-6dad8788116f

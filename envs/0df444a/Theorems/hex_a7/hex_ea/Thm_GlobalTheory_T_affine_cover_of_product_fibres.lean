@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ea.Thm_GlobalTheory_T_affine_cover_of_product_fibres
 -- name    : GlobalTheory.T.affine_cover_of_product_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:03:42.368066+00:00
 -- url     : https://prove2.me/theorems/a7ea2fd1-9fe3-5e85-9371-f1b4ba4895dd

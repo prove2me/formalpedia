@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_7d.Thm_GlobalTheory_Mem_Col2_TC_hermitian_data_at_level_prime
 -- name    : GlobalTheory.Mem.Col2.TC.hermitian_data_at_level_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:49:58.603481+00:00
 -- url     : https://prove2.me/theorems/a87db895-4687-5d29-b46a-05dca48dbb22

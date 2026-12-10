@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_9f.Thm_GlobalTheory_RowDivMem_rowW_le_total
 -- name    : GlobalTheory.RowDivMem.rowW_le_total
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:01:43.026482+00:00
 -- url     : https://prove2.me/theorems/c19f9c8d-94c9-52c9-9ead-0438b1d0fa01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_24.Thm_GlobalTheory_CompanionTheory_MM_jt_pull
 -- name    : GlobalTheory.CompanionTheory.MM.jt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:22:16.421967+00:00
 -- url     : https://prove2.me/theorems/6a241aae-206b-532b-b521-551d9f837720

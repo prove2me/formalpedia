@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e5.Thm_GlobalTheory_LocM_Cht_exists_isTrans
 -- name    : GlobalTheory.LocM.Cht.exists_isTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:03:27.346853+00:00
 -- url     : https://prove2.me/theorems/2ee5921f-0e45-58bd-ac83-f0a6b3ada64f

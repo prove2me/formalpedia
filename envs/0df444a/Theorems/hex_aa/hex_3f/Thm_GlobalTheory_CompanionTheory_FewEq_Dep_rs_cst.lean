@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_3f.Thm_GlobalTheory_CompanionTheory_FewEq_Dep_rs_cst
 -- name    : GlobalTheory.CompanionTheory.FewEq.Dep.rs_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:13:25.258115+00:00
 -- url     : https://prove2.me/theorems/aa3f4f0f-ba70-5647-a62c-2a0146fda473

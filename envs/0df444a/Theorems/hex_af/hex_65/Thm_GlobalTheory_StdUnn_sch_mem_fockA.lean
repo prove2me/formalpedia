@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_65.Thm_GlobalTheory_StdUnn_sch_mem_fockA
 -- name    : GlobalTheory.StdUnn.sch_mem_fockA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:13:00.964568+00:00
 -- url     : https://prove2.me/theorems/af65a6a1-82a3-5128-a3f1-74a64d080cf7

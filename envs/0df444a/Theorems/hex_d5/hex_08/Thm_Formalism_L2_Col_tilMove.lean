@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_08.Thm_Formalism_L2_Col_tilMove
 -- name    : Formalism.L2.Col.tilMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:02:59.486068+00:00
 -- url     : https://prove2.me/theorems/d5085e65-d4fe-58d0-8400-03db18c049e7

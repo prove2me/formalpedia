@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_09.Thm_Formalism_L2_Ker_Cd_Base_thZero_ne_zero
 -- name    : Formalism.L2.Ker.Cd.Base.thZero_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:05:42.073763+00:00
 -- url     : https://prove2.me/theorems/f40997d9-60ad-5368-80d1-403740c7fe97

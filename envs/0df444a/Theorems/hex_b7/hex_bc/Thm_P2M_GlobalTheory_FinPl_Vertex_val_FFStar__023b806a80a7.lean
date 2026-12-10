@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bc.Thm_P2M_GlobalTheory_FinPl_Vertex_val_FFStar__023b806a80a7
 -- name    : P2M_GlobalTheory_FinPl_Vertex_val_FFStar__023b806a80a7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:10:45.491684+00:00
 -- url     : https://prove2.me/theorems/b7bc2a78-3fef-5c71-94c0-2e148b865a61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_20.Thm_GlobalTheory_CompanionTheory_HyperbolicDecompositionLaw_mul_cols_block
 -- name    : GlobalTheory.CompanionTheory.HyperbolicDecompositionLaw.mul_cols_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:54:04.068259+00:00
 -- url     : https://prove2.me/theorems/f6202487-b3a0-509f-8d65-b055cb9b1962

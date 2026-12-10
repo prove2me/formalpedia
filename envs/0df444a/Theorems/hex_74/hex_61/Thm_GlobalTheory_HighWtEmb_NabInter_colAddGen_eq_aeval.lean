@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_61.Thm_GlobalTheory_HighWtEmb_NabInter_colAddGen_eq_aeval
 -- name    : GlobalTheory.HighWtEmb.NabInter.colAddGen_eq_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:36:21.276854+00:00
 -- url     : https://prove2.me/theorems/74618eb5-f1d7-5592-bef5-64c08cbc2702

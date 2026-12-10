@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c7.Thm_GlobalTheory_SphEis_LeviLast_leviOne_last_prod
 -- name    : GlobalTheory.SphEis.LeviLast.leviOne_last_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:11:05.961657+00:00
 -- url     : https://prove2.me/theorems/ffc76f13-f882-5a15-af01-f132ca44904e

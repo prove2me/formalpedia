@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_05.Thm_GlobalTheory_T_adelicLift_eq_factor_mul_geometricClassSum
 -- name    : GlobalTheory.T.adelicLift_eq_factor_mul_geometricClassSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:25:58.94614+00:00
 -- url     : https://prove2.me/theorems/0f05a2a7-b9bb-5061-948b-9e68ed38743a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b3.Thm_GlobalTheory_ShareSection_size_le
 -- name    : GlobalTheory.ShareSection.size_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:57:24.344486+00:00
 -- url     : https://prove2.me/theorems/d3b3093a-6753-5c7a-9073-5b5c9295ad75

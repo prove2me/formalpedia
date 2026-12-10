@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d9.Thm_GlobalTheory_StepLevelP_io_levChi
 -- name    : GlobalTheory.StepLevelP.io_levChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:04:22.950638+00:00
 -- url     : https://prove2.me/theorems/fbd93f44-7336-563d-b4e5-0996ed24387d

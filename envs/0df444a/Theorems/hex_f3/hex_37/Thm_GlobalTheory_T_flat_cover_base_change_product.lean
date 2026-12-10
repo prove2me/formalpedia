@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_37.Thm_GlobalTheory_T_flat_cover_base_change_product
 -- name    : GlobalTheory.T.flat_cover_base_change_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:41:36.734255+00:00
 -- url     : https://prove2.me/theorems/f337dfb5-fd9a-5068-acd9-addcbc6ae428

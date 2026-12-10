@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b1.Thm_GlobalTheory_HighWt_map_bidet
 -- name    : GlobalTheory.HighWt.map_bidet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:53:58.740612+00:00
 -- url     : https://prove2.me/theorems/7cb183a6-a43e-56fd-b8bf-45ef3b044c26

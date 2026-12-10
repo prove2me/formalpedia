@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_00.Thm_P2M_GlobalTheory_StepComb_comb_zero__7c0a1cdfd4c4
 -- name    : P2M_GlobalTheory_StepComb_comb_zero__7c0a1cdfd4c4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:11:57.684658+00:00
 -- url     : https://prove2.me/theorems/460004c0-b2b6-5906-9a78-e2fb268f0099

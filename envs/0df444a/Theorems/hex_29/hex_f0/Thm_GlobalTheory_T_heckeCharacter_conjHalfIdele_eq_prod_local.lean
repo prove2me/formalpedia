@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f0.Thm_GlobalTheory_T_heckeCharacter_conjHalfIdele_eq_prod_local
 -- name    : GlobalTheory.T.heckeCharacter_conjHalfIdele_eq_prod_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:35:36.677681+00:00
 -- url     : https://prove2.me/theorems/29f069a7-2e61-58e5-939b-f588ed20854b

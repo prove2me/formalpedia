@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ef.Thm_P2M_GlobalTheory_CompanionTheory_PointSurjectivity_cechComplex_sliceFst_singleton_acyclic_of_trunc__2015bded8159
 -- name    : P2M_GlobalTheory_CompanionTheory_PointSurjectivity_cechComplex_sliceFst_singleton_acyclic_of_trunc__2015bded8159
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:07:34.246644+00:00
 -- url     : https://prove2.me/theorems/e1efb536-8d98-51e1-8894-59ee073b972b

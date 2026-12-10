@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_4e.Thm_GlobalTheory_SmallElement_map_conj_mulVec
 -- name    : GlobalTheory.SmallElement.map_conj_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:04:40.144485+00:00
 -- url     : https://prove2.me/theorems/b44e00a7-a4a2-5e9c-bf65-04c2b5737ad7

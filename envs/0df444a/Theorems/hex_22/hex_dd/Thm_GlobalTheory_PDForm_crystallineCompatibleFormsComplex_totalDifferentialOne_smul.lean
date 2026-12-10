@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_dd.Thm_GlobalTheory_PDForm_crystallineCompatibleFormsComplex_totalDifferentialOne_smul
 -- name    : GlobalTheory.PDForm.crystallineCompatibleFormsComplex_totalDifferentialOne_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:51:33.839487+00:00
 -- url     : https://prove2.me/theorems/22dd1877-8297-5ac4-9bdf-a916d9d27c69

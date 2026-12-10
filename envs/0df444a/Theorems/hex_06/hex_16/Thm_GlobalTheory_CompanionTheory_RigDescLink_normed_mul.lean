@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_16.Thm_GlobalTheory_CompanionTheory_RigDescLink_normed_mul
 -- name    : GlobalTheory.CompanionTheory.RigDescLink.normed_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:07:14.175462+00:00
 -- url     : https://prove2.me/theorems/0616b443-6898-5d6e-b077-27a3682f8877

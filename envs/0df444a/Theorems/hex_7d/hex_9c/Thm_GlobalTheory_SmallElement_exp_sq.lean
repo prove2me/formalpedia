@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_9c.Thm_GlobalTheory_SmallElement_exp_sq
 -- name    : GlobalTheory.SmallElement.exp_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:03:03.431171+00:00
 -- url     : https://prove2.me/theorems/7d9cab49-507f-5916-9781-5e0944f16c38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a5.Thm_GlobalTheory_HSApp_PhiAt_nonneg
 -- name    : GlobalTheory.HSApp.PhiAt.nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:29:03.617863+00:00
 -- url     : https://prove2.me/theorems/0ba59844-f93b-5167-a411-c2ef093a1f9f

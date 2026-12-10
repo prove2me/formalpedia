@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c4.Thm_Formalism_L2_Col_ufGL_tilMv
 -- name    : Formalism.L2.Col.ufGL_tilMv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:03:09.434875+00:00
 -- url     : https://prove2.me/theorems/4ec4b5e3-f618-5fd1-ad83-279ee3bc3b88

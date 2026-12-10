@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_bf.Thm_GlobalTheory_GalOne_Equivar_eqAt_of_frAtEmb_ofFive
 -- name    : GlobalTheory.GalOne.Equivar.eqAt_of_frAtEmb_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:39:12.521266+00:00
 -- url     : https://prove2.me/theorems/9bbfab27-f24e-50cc-bce1-baffe8d9648c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ab.Thm_GlobalTheory_DilChi_units_mul_relation_rearrange_commRing
 -- name    : GlobalTheory.DilChi.units_mul_relation_rearrange_commRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:23:33.204376+00:00
 -- url     : https://prove2.me/theorems/59ab59eb-04bb-50b3-8b61-9c2444d2ff1f

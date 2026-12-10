@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_cb.Thm_GlobalTheory_HeightCounting_NchAt_tie_of_true_alt
 -- name    : GlobalTheory.HeightCounting.NchAt.tie_of_true_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:50:34.97541+00:00
 -- url     : https://prove2.me/theorems/6dcbbdc1-b5f4-51e1-8553-0c389449d1bc

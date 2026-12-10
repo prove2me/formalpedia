@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_39.Thm_GlobalTheory_GenSubDeg_genSub_coeff_le
 -- name    : GlobalTheory.GenSubDeg.genSub_coeff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:19:41.351949+00:00
 -- url     : https://prove2.me/theorems/21396876-b0c7-59a2-a680-5eeca4bc5c98

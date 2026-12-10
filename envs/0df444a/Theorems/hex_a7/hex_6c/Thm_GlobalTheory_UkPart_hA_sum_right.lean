@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_6c.Thm_GlobalTheory_UkPart_hA_sum_right
 -- name    : GlobalTheory.UkPart.hA_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:07:38.486649+00:00
 -- url     : https://prove2.me/theorems/a76c48de-6bec-58a9-b154-3e58b6821d66

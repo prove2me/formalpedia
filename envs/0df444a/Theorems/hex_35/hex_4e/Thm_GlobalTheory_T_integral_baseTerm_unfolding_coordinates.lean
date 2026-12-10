@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_4e.Thm_GlobalTheory_T_integral_baseTerm_unfolding_coordinates
 -- name    : GlobalTheory.T.integral_baseTerm_unfolding_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:24:24.421076+00:00
 -- url     : https://prove2.me/theorems/354ed2d9-ab20-5873-889a-7c7f0339b466

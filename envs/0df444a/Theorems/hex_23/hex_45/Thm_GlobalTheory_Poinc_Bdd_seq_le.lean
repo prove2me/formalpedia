@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_45.Thm_GlobalTheory_Poinc_Bdd_seq_le
 -- name    : GlobalTheory.Poinc.Bdd.seq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:56:35.604034+00:00
 -- url     : https://prove2.me/theorems/2345cf4f-19cb-5af1-849b-f61e4efca26c

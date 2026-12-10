@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2a.Thm_GlobalTheory_LocW_primeW_ne_bot
 -- name    : GlobalTheory.LocW.primeW_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:49:27.864674+00:00
 -- url     : https://prove2.me/theorems/282a7948-43b0-528a-89df-ab29e0250e17

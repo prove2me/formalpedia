@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_79.Thm_GlobalTheory_MBLow_Cl_JetFam_fderiv_eq
 -- name    : GlobalTheory.MBLow.Cl.JetFam.fderiv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:12:45.627028+00:00
 -- url     : https://prove2.me/theorems/6879fe82-1184-5b6c-a8d9-3eb7eb1bee95

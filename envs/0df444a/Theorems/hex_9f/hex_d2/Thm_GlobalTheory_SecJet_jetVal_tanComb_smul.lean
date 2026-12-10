@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d2.Thm_GlobalTheory_SecJet_jetVal_tanComb_smul
 -- name    : GlobalTheory.SecJet.jetVal_tanComb_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:33:18.149364+00:00
 -- url     : https://prove2.me/theorems/9fd2ad43-0ab3-502d-98b6-f6ea8a22e74c

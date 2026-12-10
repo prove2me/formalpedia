@@ -1,0 +1,47 @@
+-- Prove2me | Definitions.hex_39.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmallPlacePrimeLocal
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmallPlacePrimeLocal
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-10T16:00:06.257121+00:00
+-- url     : https://prove2.me/theorems/39d3fb18-dea1-5bb5-ace7-f1ecb0ba8a2c
+-- title:
+--   Small Place Prime Local
+-- statement:
+--   Definitions and structural lemmas for Small Place Prime Local, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SmallPlacePrimeLocal.lean
+
+import Mathlib
+import Definitions.hex_d7.hex_33.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSystemOf
+import Definitions.hex_a3.hex_37.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUnitaryTransferPosDef
+import Definitions.hex_0f.hex_20.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_StableComplementSecondPolynomial
+import Definitions.hex_30.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaIntegrandIntegrable
+import Definitions.hex_68.hex_92.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftLevelsGoodPrimesProperties
+import Definitions.hex_1a.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_SphericalHeckeConjPlaceEqDualLabel
+import Definitions.hex_b2.hex_f5.Def_Formalism_LocalToGlobal_IndefiniteReal_IsThPKernelSigBase
+import Definitions.hex_f1.hex_57.Def_Development_AutomorphicArithmetic_DivisorFrames_ExistsInvariantPosDefHermitianFormAutFormUnitary
+import Definitions.hex_ea.hex_da.Def_Development_AutomorphicArithmetic_DivisorFrames_ExistsNonzeroVectorValuedEigenformUnitary
+import Definitions.hex_44.hex_51.Def_Development_AutomorphicArithmetic_DivisorFrames_VectorValuedAutFormEquivariantInfiniteComponent
+import Definitions.hex_e6.hex_bc.Def_Development_AutomorphicArithmetic_DivisorFrames_ExistsUnitaryAutomorphicFormOfWeightVectorValued
+import Definitions.hex_86.hex_bc.Def_Development_AutomorphicArithmetic_DivisorFrames_LevChiEqOneOfGoodPlace
+import Definitions.hex_23.hex_dc.Def_Development_AutomorphicArithmetic_DivisorFrames_ExistsSphericalHeckeRepSplitLabelOfOffLevelPlace
+import Definitions.hex_7a.hex_bc.Def_Development_AutomorphicArithmetic_DivisorFrames_GoodPlaceOfTwistPlaceDividing
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain TensorProduct
+open Formalism.BasicNotions Formalism.MainNotions Formalism.L2.DIV Formalism.L2.Indef Formalism.IndefR Formalism.IndefR.Links Formalism.L2.Pj GlobalTheory.BigTop GlobalTheory.BigOn
+open Formalism.CohomologicalDescent.LogSmallConstantBounds (Par)
+open Formalism.CohomologicalDescent.ShortWeightBounds (Wts)
+open GlobalTheory.ExpFrame GlobalTheory.ExpTie GlobalTheory.UnitaryBC GlobalTheory.CuspRep GlobalTheory.SmGL GlobalTheory.FrameAut
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+
+

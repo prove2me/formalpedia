@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_79.Thm_GlobalTheory_Mem_Col2_TwP_ptEmb_iff_rat
 -- name    : GlobalTheory.Mem.Col2.TwP.ptEmb_iff_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:02:16.879564+00:00
 -- url     : https://prove2.me/theorems/bf798a75-99d0-50af-be56-1cfbcc8dff13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_36.Thm_GlobalTheory_DiagRowSubst_diag_var
 -- name    : GlobalTheory.DiagRowSubst.diag_var
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:49:22.17148+00:00
 -- url     : https://prove2.me/theorems/19361500-391a-51cd-b1c2-ee87ddb486b3

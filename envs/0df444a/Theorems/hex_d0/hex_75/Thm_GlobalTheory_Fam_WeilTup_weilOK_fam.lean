@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_75.Thm_GlobalTheory_Fam_WeilTup_weilOK_fam
 -- name    : GlobalTheory.Fam.WeilTup.weilOK_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:47:07.84069+00:00
 -- url     : https://prove2.me/theorems/d075a19d-55d6-50bb-8bbd-66c5a819fd75

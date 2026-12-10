@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b0.Thm_GlobalTheory_UnfKer_incAdj_rat
 -- name    : GlobalTheory.UnfKer.incAdj_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:58:44.468986+00:00
 -- url     : https://prove2.me/theorems/96b0104b-dc01-592e-8a15-0fa7cee03777

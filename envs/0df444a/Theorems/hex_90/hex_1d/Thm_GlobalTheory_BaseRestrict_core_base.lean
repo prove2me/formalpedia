@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1d.Thm_GlobalTheory_BaseRestrict_core_base
 -- name    : GlobalTheory.BaseRestrict.core_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:21:41.672737+00:00
 -- url     : https://prove2.me/theorems/901d7c6a-cc44-572f-94e3-8d647c43a8bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_63.Thm_PositivityTheory_JacquetShalikaLocal_jacquetShalikaBound
 -- name    : PositivityTheory.JacquetShalikaLocal.jacquetShalikaBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:43:25.652646+00:00
 -- url     : https://prove2.me/theorems/bb63665a-597d-5ec3-822b-29fe1e2f4572

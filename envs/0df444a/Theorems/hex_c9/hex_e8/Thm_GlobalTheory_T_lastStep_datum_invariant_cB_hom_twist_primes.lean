@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e8.Thm_GlobalTheory_T_lastStep_datum_invariant_cB_hom_twist_primes
 -- name    : GlobalTheory.T.lastStep_datum_invariant_cB_hom_twist_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:10:11.95874+00:00
 -- url     : https://prove2.me/theorems/c9e8a9e5-0b5e-5ad5-b19f-1b9355a9f973

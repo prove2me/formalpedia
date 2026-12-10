@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_0a.Thm_GlobalTheory_CompanionTheory_RigDescLink_pr_sg
 -- name    : GlobalTheory.CompanionTheory.RigDescLink.pr_sg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:09:41.744396+00:00
 -- url     : https://prove2.me/theorems/780a45e2-34a3-5e87-9f07-a1c428bb4b1e

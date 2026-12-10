@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f2.Thm_GlobalTheory_DilChi_conjO_mem_conjPl
 -- name    : GlobalTheory.DilChi.conjO_mem_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:07:21.218897+00:00
 -- url     : https://prove2.me/theorems/a0f25a34-de2b-5bfb-adc8-db641cd9bfc5

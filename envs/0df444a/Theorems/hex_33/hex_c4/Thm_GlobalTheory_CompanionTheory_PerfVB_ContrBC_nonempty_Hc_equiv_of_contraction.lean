@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c4.Thm_GlobalTheory_CompanionTheory_PerfVB_ContrBC_nonempty_Hc_equiv_of_contraction
 -- name    : GlobalTheory.CompanionTheory.PerfVB.ContrBC.nonempty_Hc_equiv_of_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:19:40.898339+00:00
 -- url     : https://prove2.me/theorems/33c41d45-61b8-50ff-ace7-39f44d098195

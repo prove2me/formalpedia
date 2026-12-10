@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_0e.Thm_Formalism_MainNotions_PairMembershipBlocks_Fdig_der_eq
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Fdig_der_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:40:02.94498+00:00
 -- url     : https://prove2.me/theorems/670ee182-8425-56f9-a628-5b1c53bc8d84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c4.Thm_GlobalTheory_HighWt_sum_box
 -- name    : GlobalTheory.HighWt.sum_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:14:18.365042+00:00
 -- url     : https://prove2.me/theorems/a3c45e18-f0d8-5f49-b6fa-32ee4c9810e9

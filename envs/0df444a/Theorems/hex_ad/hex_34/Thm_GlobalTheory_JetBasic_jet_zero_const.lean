@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_34.Thm_GlobalTheory_JetBasic_jet_zero_const
 -- name    : GlobalTheory.JetBasic.jet_zero_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:32:28.324189+00:00
 -- url     : https://prove2.me/theorems/ad34daa5-128c-50f6-80c4-0a3ca6e7e626

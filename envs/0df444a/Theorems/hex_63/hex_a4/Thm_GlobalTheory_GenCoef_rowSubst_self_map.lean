@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a4.Thm_GlobalTheory_GenCoef_rowSubst_self_map
 -- name    : GlobalTheory.GenCoef.rowSubst_self_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:27:23.830115+00:00
 -- url     : https://prove2.me/theorems/63a49ca6-160c-50fd-9327-b2b3f09bc2d5

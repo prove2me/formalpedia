@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_38.Thm_GlobalTheory_ConjClassSum_psi_smul
 -- name    : GlobalTheory.ConjClassSum.psi_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:21:45.743079+00:00
 -- url     : https://prove2.me/theorems/0638f813-19c6-570b-8d45-328d0a9c8159

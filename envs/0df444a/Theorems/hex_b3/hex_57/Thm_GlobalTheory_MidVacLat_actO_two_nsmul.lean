@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_57.Thm_GlobalTheory_MidVacLat_actO_two_nsmul
 -- name    : GlobalTheory.MidVacLat.actO_two_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:22:22.767635+00:00
 -- url     : https://prove2.me/theorems/b357b8ff-a9f1-54c3-90bb-812ed88a8399

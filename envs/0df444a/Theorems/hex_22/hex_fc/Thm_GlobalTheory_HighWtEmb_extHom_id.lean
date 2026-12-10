@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_fc.Thm_GlobalTheory_HighWtEmb_extHom_id
 -- name    : GlobalTheory.HighWtEmb.extHom_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:23:13.121256+00:00
 -- url     : https://prove2.me/theorems/22fc1e5d-ce07-5a8e-a4d6-b6d6f540fb87

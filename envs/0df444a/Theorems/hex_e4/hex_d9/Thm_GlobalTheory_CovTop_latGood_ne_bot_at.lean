@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d9.Thm_GlobalTheory_CovTop_latGood_ne_bot_at
 -- name    : GlobalTheory.CovTop.latGood_ne_bot_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:54:03.104634+00:00
 -- url     : https://prove2.me/theorems/e4d9cad3-d6c4-5a4b-9346-9b5eafbae1fe

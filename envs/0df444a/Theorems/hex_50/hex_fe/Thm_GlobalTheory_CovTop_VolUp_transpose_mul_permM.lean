@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_fe.Thm_GlobalTheory_CovTop_VolUp_transpose_mul_permM
 -- name    : GlobalTheory.CovTop.VolUp.transpose_mul_permM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:16:13.232623+00:00
 -- url     : https://prove2.me/theorems/50fededb-d810-5b95-9220-481333482419

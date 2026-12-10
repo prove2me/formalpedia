@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_97.Thm_GlobalTheory_BigOn_Exp_TupLe_unitOff_mul
 -- name    : GlobalTheory.BigOn.Exp.TupLe.unitOff_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:19:16.587211+00:00
 -- url     : https://prove2.me/theorems/a4976adc-7d43-5c42-8d82-71fd066d6281

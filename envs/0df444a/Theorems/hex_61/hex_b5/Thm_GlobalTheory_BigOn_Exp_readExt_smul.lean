@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b5.Thm_GlobalTheory_BigOn_Exp_readExt_smul
 -- name    : GlobalTheory.BigOn.Exp.readExt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:38:22.320272+00:00
 -- url     : https://prove2.me/theorems/61b53d06-a702-5f74-87de-8edbdfc0662f

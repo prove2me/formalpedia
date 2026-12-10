@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_cd.Thm_GlobalTheory_RigDesc_triv_of_triv_zero_of_fpqc
 -- name    : GlobalTheory.RigDesc.triv_of_triv_zero_of_fpqc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:12:50.284524+00:00
 -- url     : https://prove2.me/theorems/02cdda8c-cc91-5235-8fe8-82c4eebfb4b1

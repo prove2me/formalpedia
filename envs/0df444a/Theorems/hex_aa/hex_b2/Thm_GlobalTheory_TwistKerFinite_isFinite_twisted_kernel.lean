@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b2.Thm_GlobalTheory_TwistKerFinite_isFinite_twisted_kernel
 -- name    : GlobalTheory.TwistKerFinite.isFinite_twisted_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:27:08.57726+00:00
 -- url     : https://prove2.me/theorems/aab29813-995e-503e-932c-6ac48da442f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_7d.Thm_GlobalTheory_PDForm_LiftRes_d0e
 -- name    : GlobalTheory.PDForm.LiftRes.d0e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:24:21.421798+00:00
 -- url     : https://prove2.me/theorems/567d4835-7e2b-59a4-9bcc-640e3b57738e

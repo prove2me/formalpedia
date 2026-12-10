@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_56.Thm_GlobalTheory_DualCon_GlueKernel_exists_kernel_of_affine
 -- name    : GlobalTheory.DualCon.GlueKernel.exists_kernel_of_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:11:21.297949+00:00
 -- url     : https://prove2.me/theorems/7b56e7e4-4268-5d55-9d08-49c1d68598ae

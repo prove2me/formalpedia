@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_73.Thm_GlobalTheory_LocM_NgC_exists_frame
 -- name    : GlobalTheory.LocM.NgC.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:11:55.606405+00:00
 -- url     : https://prove2.me/theorems/4e735321-84cc-5383-94c7-d5a4af89da5e

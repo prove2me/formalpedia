@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c3.Thm_GlobalTheory_PolDiv_dvd_of_traits
 -- name    : GlobalTheory.PolDiv.dvd_of_traits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:03:16.754478+00:00
 -- url     : https://prove2.me/theorems/ffc39b9f-cb6b-5431-aaf1-a2baa020324f

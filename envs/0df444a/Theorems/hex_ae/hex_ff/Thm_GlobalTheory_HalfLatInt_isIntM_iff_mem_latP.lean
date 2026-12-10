@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ff.Thm_GlobalTheory_HalfLatInt_isIntM_iff_mem_latP
 -- name    : GlobalTheory.HalfLatInt.isIntM_iff_mem_latP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:37:58.176578+00:00
 -- url     : https://prove2.me/theorems/aeff7cab-cc69-5b0a-9553-59c284358c12

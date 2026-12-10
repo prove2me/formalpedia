@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a7.Thm_GlobalTheory_CharExists_exists_character_ne_one
 -- name    : GlobalTheory.CharExists.exists_character_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:48:28.853083+00:00
 -- url     : https://prove2.me/theorems/7ca7e6ef-38b2-5946-9cd0-0e2b6824ce0f

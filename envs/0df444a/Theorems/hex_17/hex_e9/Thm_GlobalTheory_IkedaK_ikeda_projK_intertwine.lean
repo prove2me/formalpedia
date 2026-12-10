@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e9.Thm_GlobalTheory_IkedaK_ikeda_projK_intertwine
 -- name    : GlobalTheory.IkedaK.ikeda_projK_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:01:00.770338+00:00
 -- url     : https://prove2.me/theorems/17e9dabf-1a73-5a47-ae9f-0c047782ddd7

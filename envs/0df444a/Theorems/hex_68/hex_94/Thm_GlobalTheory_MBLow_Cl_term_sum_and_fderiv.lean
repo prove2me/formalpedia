@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_94.Thm_GlobalTheory_MBLow_Cl_term_sum_and_fderiv
 -- name    : GlobalTheory.MBLow.Cl.term_sum_and_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:54:29.093522+00:00
 -- url     : https://prove2.me/theorems/68948318-a445-5263-9145-a69ba1ead35d

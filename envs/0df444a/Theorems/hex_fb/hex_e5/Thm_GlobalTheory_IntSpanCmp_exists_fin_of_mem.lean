@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_e5.Thm_GlobalTheory_IntSpanCmp_exists_fin_of_mem
 -- name    : GlobalTheory.IntSpanCmp.exists_fin_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:31:33.403282+00:00
 -- url     : https://prove2.me/theorems/fbe502a0-fd8a-50b7-92db-588760d9c92b

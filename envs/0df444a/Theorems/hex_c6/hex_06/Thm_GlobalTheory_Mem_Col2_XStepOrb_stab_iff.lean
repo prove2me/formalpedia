@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_06.Thm_GlobalTheory_Mem_Col2_XStepOrb_stab_iff
 -- name    : GlobalTheory.Mem.Col2.XStepOrb.stab_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:13:29.219484+00:00
 -- url     : https://prove2.me/theorems/c606587d-f8f6-5bd6-8846-3abd0fd00c6f

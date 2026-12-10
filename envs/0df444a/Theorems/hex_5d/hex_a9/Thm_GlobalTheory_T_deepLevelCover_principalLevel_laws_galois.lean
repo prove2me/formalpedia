@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a9.Thm_GlobalTheory_T_deepLevelCover_principalLevel_laws_galois
 -- name    : GlobalTheory.T.deepLevelCover_principalLevel_laws_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:29:26.557531+00:00
 -- url     : https://prove2.me/theorems/5da9086b-a7f0-561c-9e43-00a6a3bf9447

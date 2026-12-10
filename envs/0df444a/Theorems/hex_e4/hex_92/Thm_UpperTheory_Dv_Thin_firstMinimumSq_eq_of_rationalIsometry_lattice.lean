@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_92.Thm_UpperTheory_Dv_Thin_firstMinimumSq_eq_of_rationalIsometry_lattice
 -- name    : UpperTheory.Dv.Thin.firstMinimumSq_eq_of_rationalIsometry_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:39:20.632364+00:00
 -- url     : https://prove2.me/theorems/e4929e2c-fdca-5804-aa81-2caf962040ee

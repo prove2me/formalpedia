@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_1e.Thm_GlobalTheory_PtExt_ChernContr_gv_cocycle
 -- name    : GlobalTheory.PtExt.ChernContr.gv_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:01:08.857523+00:00
 -- url     : https://prove2.me/theorems/861ef723-d153-5d41-afa3-10cc042bfb27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ef.Thm_GlobalTheory_Poinc_Span_dvd_apply_of_coord
 -- name    : GlobalTheory.Poinc.Span.dvd_apply_of_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:00:21.951262+00:00
 -- url     : https://prove2.me/theorems/9fef7fa5-6f8f-5674-afdb-466e348dd67e

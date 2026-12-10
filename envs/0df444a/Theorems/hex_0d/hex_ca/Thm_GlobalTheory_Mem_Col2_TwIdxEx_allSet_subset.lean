@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ca.Thm_GlobalTheory_Mem_Col2_TwIdxEx_allSet_subset
 -- name    : GlobalTheory.Mem.Col2.TwIdxEx.allSet_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:08:11.429559+00:00
 -- url     : https://prove2.me/theorems/0dca2d12-2318-5445-b9af-4451df645202

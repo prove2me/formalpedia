@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d9.Thm_GlobalTheory_PDForm_lie_mem
 -- name    : GlobalTheory.PDForm.lie_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:16:13.702812+00:00
 -- url     : https://prove2.me/theorems/67d95f25-7d3a-5f3b-8169-b6f076083965

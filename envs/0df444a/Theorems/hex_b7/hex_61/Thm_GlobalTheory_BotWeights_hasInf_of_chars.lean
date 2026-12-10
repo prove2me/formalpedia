@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_61.Thm_GlobalTheory_BotWeights_hasInf_of_chars
 -- name    : GlobalTheory.BotWeights.hasInf_of_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:27:59.859894+00:00
 -- url     : https://prove2.me/theorems/b761b318-4a86-5a25-a0d6-0785d5f7382a

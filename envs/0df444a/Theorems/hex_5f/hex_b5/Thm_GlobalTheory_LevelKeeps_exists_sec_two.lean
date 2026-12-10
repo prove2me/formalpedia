@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_b5.Thm_GlobalTheory_LevelKeeps_exists_sec_two
 -- name    : GlobalTheory.LevelKeeps.exists_sec_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:09:55.180961+00:00
 -- url     : https://prove2.me/theorems/5fb594c6-be73-5052-8084-29ec691544f8

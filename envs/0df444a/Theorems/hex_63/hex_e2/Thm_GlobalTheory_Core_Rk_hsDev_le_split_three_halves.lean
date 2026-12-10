@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e2.Thm_GlobalTheory_Core_Rk_hsDev_le_split_three_halves
 -- name    : GlobalTheory.Core.Rk.hsDev_le_split_three_halves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:54:08.449511+00:00
 -- url     : https://prove2.me/theorems/63e2ba38-aaf5-5c9a-9ea3-f88ca695a7c6

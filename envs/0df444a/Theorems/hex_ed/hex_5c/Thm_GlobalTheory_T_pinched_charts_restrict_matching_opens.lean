@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5c.Thm_GlobalTheory_T_pinched_charts_restrict_matching_opens
 -- name    : GlobalTheory.T.pinched_charts_restrict_matching_opens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:09:43.080916+00:00
 -- url     : https://prove2.me/theorems/ed5cba41-dbd1-5f92-ab88-edf7a602fc26

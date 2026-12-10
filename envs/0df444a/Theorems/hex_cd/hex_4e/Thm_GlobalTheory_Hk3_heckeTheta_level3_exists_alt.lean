@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_4e.Thm_GlobalTheory_Hk3_heckeTheta_level3_exists_alt
 -- name    : GlobalTheory.Hk3.heckeTheta_level3_exists_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:25:54.656141+00:00
 -- url     : https://prove2.me/theorems/cd4e7244-620e-5017-a1cd-9b4a67edac03

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_6a.Thm_GlobalTheory_LogCanonicalReflexive_fun_ext_ger_of_dense
 -- name    : GlobalTheory.LogCanonicalReflexive.fun_ext_ger_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:56:33.550302+00:00
 -- url     : https://prove2.me/theorems/d86a63a1-9154-55e3-9e4b-2d4bed5359ee

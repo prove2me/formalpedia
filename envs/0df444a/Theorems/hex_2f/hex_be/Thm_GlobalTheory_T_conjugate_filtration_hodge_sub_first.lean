@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_be.Thm_GlobalTheory_T_conjugate_filtration_hodge_sub_first
 -- name    : GlobalTheory.T.conjugate_filtration_hodge_sub_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:39:32.61878+00:00
 -- url     : https://prove2.me/theorems/2fbe2efc-b20d-5783-b19d-7c1c68844a40

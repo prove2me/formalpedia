@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_4d.Thm_GlobalTheory_SubClosure_mem_range_cell
 -- name    : GlobalTheory.SubClosure.mem_range_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:27:51.19635+00:00
 -- url     : https://prove2.me/theorems/ad4da12a-104d-514d-85a4-2dbeedd78a70

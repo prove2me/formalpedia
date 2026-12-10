@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_94.Thm_GlobalTheory_CompanionTheory_PerfVB_exists_bc_comp
 -- name    : GlobalTheory.CompanionTheory.PerfVB.exists_bc_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:21:55.951148+00:00
 -- url     : https://prove2.me/theorems/d094463d-7fc8-5e9e-9b0d-6b12e1469db4

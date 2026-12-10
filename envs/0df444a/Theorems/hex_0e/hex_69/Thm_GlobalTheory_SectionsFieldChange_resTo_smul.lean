@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_69.Thm_GlobalTheory_SectionsFieldChange_resTo_smul
 -- name    : GlobalTheory.SectionsFieldChange.resTo_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:03:23.309488+00:00
 -- url     : https://prove2.me/theorems/0e697ed9-c36f-5083-bba5-b4ca37e3e81f

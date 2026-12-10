@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0c.Thm_GlobalTheory_BigOn_Exp_TupLe_exists_coord
 -- name    : GlobalTheory.BigOn.Exp.TupLe.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:13:52.479752+00:00
 -- url     : https://prove2.me/theorems/6d0c971d-8ba8-5aaa-b9c6-f54a8e1832ad

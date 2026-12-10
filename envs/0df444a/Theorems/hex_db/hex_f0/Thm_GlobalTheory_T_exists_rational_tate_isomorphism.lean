@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f0.Thm_GlobalTheory_T_exists_rational_tate_isomorphism
 -- name    : GlobalTheory.T.exists_rational_tate_isomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:10:33.382509+00:00
 -- url     : https://prove2.me/theorems/dbf00bf3-9e5b-59af-baec-30280c97b6bc

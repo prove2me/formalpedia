@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_dc.Thm_GlobalTheory_PDivGroup_isConnecting_sum_multDiag
 -- name    : GlobalTheory.PDivGroup.isConnecting_sum_multDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:14:24.205944+00:00
 -- url     : https://prove2.me/theorems/88dc79c4-3a64-57a1-a58d-600484e271ad

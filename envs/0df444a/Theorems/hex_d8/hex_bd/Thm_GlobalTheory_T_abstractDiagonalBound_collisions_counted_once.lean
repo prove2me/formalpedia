@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_bd.Thm_GlobalTheory_T_abstractDiagonalBound_collisions_counted_once
 -- name    : GlobalTheory.T.abstractDiagonalBound_collisions_counted_once
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:05:44.432065+00:00
 -- url     : https://prove2.me/theorems/d8bd3493-b08b-5532-bc4f-4b55b9dba9de

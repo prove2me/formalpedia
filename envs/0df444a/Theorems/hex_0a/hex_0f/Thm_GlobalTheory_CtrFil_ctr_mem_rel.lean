@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_0f.Thm_GlobalTheory_CtrFil_ctr_mem_rel
 -- name    : GlobalTheory.CtrFil.ctr_mem_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:13:43.790811+00:00
 -- url     : https://prove2.me/theorems/0a0f0c86-d735-5139-9323-b2562865d488

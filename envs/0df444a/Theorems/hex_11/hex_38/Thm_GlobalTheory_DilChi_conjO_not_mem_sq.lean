@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_38.Thm_GlobalTheory_DilChi_conjO_not_mem_sq
 -- name    : GlobalTheory.DilChi.conjO_not_mem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:15:31.289327+00:00
 -- url     : https://prove2.me/theorems/1138f0ae-0dd1-52c2-a7b4-5e248a63327b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_4d.Thm_GlobalTheory_ConjNorm_norm_eq_of_inner_conj
 -- name    : GlobalTheory.ConjNorm.norm_eq_of_inner_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:55:44.600868+00:00
 -- url     : https://prove2.me/theorems/c54d27e6-6f51-5385-8ac5-00ec882d5267

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_42.Thm_PositivityTheory_Rg_BcB_E2_conv_eq_of_isROp
 -- name    : PositivityTheory.Rg.BcB.E2.conv_eq_of_isROp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:08:53.014208+00:00
 -- url     : https://prove2.me/theorems/3e426dbf-b1f2-51b5-a596-f75d38a0c831

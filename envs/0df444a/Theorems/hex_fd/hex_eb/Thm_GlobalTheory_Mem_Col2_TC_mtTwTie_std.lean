@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_eb.Thm_GlobalTheory_Mem_Col2_TC_mtTwTie_std
 -- name    : GlobalTheory.Mem.Col2.TC.mtTwTie_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:46:17.117339+00:00
 -- url     : https://prove2.me/theorems/fdebf8cb-f324-5cf6-b922-1a9c60d5059b

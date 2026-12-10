@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_8e.Thm_GlobalTheory_T_rowsLifts_heckeOperators_commute
 -- name    : GlobalTheory.T.rowsLifts_heckeOperators_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:32:58.657854+00:00
 -- url     : https://prove2.me/theorems/688e18cd-6482-53f3-8eb8-f5e06e388c27

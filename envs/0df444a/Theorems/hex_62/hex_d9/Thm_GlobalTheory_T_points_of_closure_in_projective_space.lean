@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d9.Thm_GlobalTheory_T_points_of_closure_in_projective_space
 -- name    : GlobalTheory.T.points_of_closure_in_projective_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:29:00.757595+00:00
 -- url     : https://prove2.me/theorems/62d9cf37-5a9d-5ea6-b52c-cd8ee59bafc9

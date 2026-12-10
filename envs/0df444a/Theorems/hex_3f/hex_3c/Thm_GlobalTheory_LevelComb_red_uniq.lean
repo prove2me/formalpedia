@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_3c.Thm_GlobalTheory_LevelComb_red_uniq
 -- name    : GlobalTheory.LevelComb.red_uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:26:13.636798+00:00
 -- url     : https://prove2.me/theorems/3f3cd155-d922-5332-ba54-253d5c0bf342

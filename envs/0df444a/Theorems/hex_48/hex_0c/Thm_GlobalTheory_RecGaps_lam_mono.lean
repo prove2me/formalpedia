@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_0c.Thm_GlobalTheory_RecGaps_lam_mono
 -- name    : GlobalTheory.RecGaps.lam_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:12:42.626718+00:00
 -- url     : https://prove2.me/theorems/480c4457-ce4b-536b-8dbf-fb8bdc000e8f

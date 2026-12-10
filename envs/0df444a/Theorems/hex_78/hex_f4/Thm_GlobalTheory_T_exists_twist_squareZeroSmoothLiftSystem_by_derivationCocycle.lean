@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f4.Thm_GlobalTheory_T_exists_twist_squareZeroSmoothLiftSystem_by_derivationCocycle
 -- name    : GlobalTheory.T.exists_twist_squareZeroSmoothLiftSystem_by_derivationCocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:06:21.434552+00:00
 -- url     : https://prove2.me/theorems/78f44b1a-7c31-5a9d-984c-05a7e6b5013b

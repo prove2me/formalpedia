@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_0c.Thm_GlobalTheory_T_crystallineCohomology_restrict_affinePointPairs_bijective
 -- name    : GlobalTheory.T.crystallineCohomology_restrict_affinePointPairs_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:32:01.620907+00:00
 -- url     : https://prove2.me/theorems/4e0c89fe-ac2a-549d-a4bd-111df29d1ebd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_5e.Thm_GlobalTheory_CosetTheta_eq_mul_thetaSum_coset
 -- name    : GlobalTheory.CosetTheta.eq_mul_thetaSum_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:44:50.046002+00:00
 -- url     : https://prove2.me/theorems/fd5ea694-36bc-5aa7-8916-f8601190fc80

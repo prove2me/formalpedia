@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a7.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Link_exists_logPeriods_famExp
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Link.exists_logPeriods_famExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:53:34.466059+00:00
 -- url     : https://prove2.me/theorems/aea7cf8d-b55e-5756-a3d5-4588128cfb34

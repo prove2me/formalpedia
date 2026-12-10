@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f1.Thm_GlobalTheory_RelFrobGrp_main
 -- name    : GlobalTheory.RelFrobGrp.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:59:14.50047+00:00
 -- url     : https://prove2.me/theorems/9ef1bfd7-aae5-56c4-bb89-17a05b717f1d

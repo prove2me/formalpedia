@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_6a.Thm_GlobalTheory_AdForm_HeisRead_HV_conj
 -- name    : GlobalTheory.AdForm.HeisRead.HV_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:46:23.875845+00:00
 -- url     : https://prove2.me/theorems/1b6af803-a13e-5440-b799-c176d520b8ba

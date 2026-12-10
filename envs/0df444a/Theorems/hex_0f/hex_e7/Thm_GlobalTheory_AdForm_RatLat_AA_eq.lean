@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e7.Thm_GlobalTheory_AdForm_RatLat_AA_eq
 -- name    : GlobalTheory.AdForm.RatLat.AA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:28:50.92897+00:00
 -- url     : https://prove2.me/theorems/0fe7a31b-cd82-5d2c-939d-c3508ef8edc3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_5d.Thm_GlobalTheory_AtG_rowPin_setDivZ
 -- name    : GlobalTheory.AtG.rowPin_setDivZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:46:29.514491+00:00
 -- url     : https://prove2.me/theorems/005db607-2a72-5181-b0c3-fbf1e71078eb

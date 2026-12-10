@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_91.Thm_GlobalTheory_RelFrobGrp_down_mul
 -- name    : GlobalTheory.RelFrobGrp.down_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:05:09.992279+00:00
 -- url     : https://prove2.me/theorems/5491501e-2ca2-544d-a374-95fa8c0ff42f

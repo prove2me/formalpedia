@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a7.Thm_GlobalTheory_KerTieServed_sum_coefInv_coef
 -- name    : GlobalTheory.KerTieServed.sum_coefInv_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:28:30.912496+00:00
 -- url     : https://prove2.me/theorems/28a753b9-dafb-50d3-9ad3-d45e569ec458

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f2.Thm_GlobalTheory_CompanionTheory_PerfVB_exists_contraction_onto_homology
 -- name    : GlobalTheory.CompanionTheory.PerfVB.exists_contraction_onto_homology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:33:46.141151+00:00
 -- url     : https://prove2.me/theorems/61f20d88-f045-5de6-b229-682e8ee58075

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d0.Thm_GlobalTheory_TwU_AdTie_N_eq
 -- name    : GlobalTheory.TwU.AdTie.N_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:35:13.682293+00:00
 -- url     : https://prove2.me/theorems/26d03588-550c-51aa-8504-32eca194d763

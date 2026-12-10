@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_3e.Thm_GlobalTheory_Mem_Col2_XStepOrb_pt_ext
 -- name    : GlobalTheory.Mem.Col2.XStepOrb.pt_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:41:21.038092+00:00
 -- url     : https://prove2.me/theorems/d33ed2a6-52bb-54c9-83db-11fecf2f6c3b

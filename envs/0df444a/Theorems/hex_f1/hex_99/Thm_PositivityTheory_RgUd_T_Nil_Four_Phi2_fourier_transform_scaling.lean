@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_99.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_fourier_transform_scaling
 -- name    : PositivityTheory.RgUd.T.Nil.Four.Phi2.fourier_transform_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:06:39.226848+00:00
 -- url     : https://prove2.me/theorems/f199cda0-b6aa-578c-a7f5-6f444b337243

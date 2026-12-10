@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f7.Thm_GlobalTheory_CompanionTheory_HopfLe_DnCup_back_val
 -- name    : GlobalTheory.CompanionTheory.HopfLe.DnCup.back_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:08:16.429609+00:00
 -- url     : https://prove2.me/theorems/e8f7c21d-3332-5b52-ad3b-bd77f90c8b02

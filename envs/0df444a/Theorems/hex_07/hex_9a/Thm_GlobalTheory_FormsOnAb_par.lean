@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_9a.Thm_GlobalTheory_FormsOnAb_par
 -- name    : GlobalTheory.FormsOnAb.par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:40:30.940637+00:00
 -- url     : https://prove2.me/theorems/079a06a1-eda4-517a-a254-c304fa6f8772

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_99.Thm_GlobalTheory_HighWtEmb_weight_blockW_mapDomain_of_ne
 -- name    : GlobalTheory.HighWtEmb.weight_blockW_mapDomain_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:22:26.356519+00:00
 -- url     : https://prove2.me/theorems/8b99f081-cffb-5831-8b36-158e78cdd48a

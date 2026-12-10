@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_00.Thm_GlobalTheory_SqLift_NilExp_eq_zero
 -- name    : GlobalTheory.SqLift.NilExp.eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:10:40.300486+00:00
 -- url     : https://prove2.me/theorems/6900ad29-d3af-59d0-953c-1016e5830fb9

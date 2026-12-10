@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c0.Thm_GlobalTheory_ShareOn_Reading_lastPos_kappa
 -- name    : GlobalTheory.ShareOn.Reading.lastPos_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:38:05.023644+00:00
 -- url     : https://prove2.me/theorems/9dc07f7e-872d-5d9d-a6e5-2753c6b4945c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ec.Thm_Formalism_L2_Col_thetaOpen_finIdx
 -- name    : Formalism.L2.Col.thetaOpen_finIdx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:10:52.997862+00:00
 -- url     : https://prove2.me/theorems/eeec59c5-aaf2-5b4d-a3fe-acdf9e60a5b0

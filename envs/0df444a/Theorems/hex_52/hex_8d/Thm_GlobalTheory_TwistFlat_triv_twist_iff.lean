@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_8d.Thm_GlobalTheory_TwistFlat_triv_twist_iff
 -- name    : GlobalTheory.TwistFlat.triv_twist_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:23:50.510557+00:00
 -- url     : https://prove2.me/theorems/528d495e-317c-5620-ae74-957c6f9cd78c

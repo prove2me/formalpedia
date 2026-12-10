@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f1.Thm_GlobalTheory_SplitDec_int_of_norm_one
 -- name    : GlobalTheory.SplitDec.int_of_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:03:55.875012+00:00
 -- url     : https://prove2.me/theorems/67f1f072-9e98-5972-9641-9a2fdfd29a64

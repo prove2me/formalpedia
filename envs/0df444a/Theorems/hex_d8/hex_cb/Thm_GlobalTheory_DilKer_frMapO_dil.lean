@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_cb.Thm_GlobalTheory_DilKer_frMapO_dil
 -- name    : GlobalTheory.DilKer.frMapO_dil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:19:55.225248+00:00
 -- url     : https://prove2.me/theorems/d8cbf2dd-1771-5de0-a6e9-ebde658839c1

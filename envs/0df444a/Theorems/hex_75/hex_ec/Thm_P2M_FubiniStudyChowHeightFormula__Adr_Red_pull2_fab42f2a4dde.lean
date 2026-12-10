@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ec.Thm_P2M_FubiniStudyChowHeightFormula__Adr_Red_pull2_fab42f2a4dde
 -- name    : P2M_FubiniStudyChowHeightFormula__Adr_Red_pull2_fab42f2a4dde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:15:57.424888+00:00
 -- url     : https://prove2.me/theorems/75ecaf90-8a5d-5755-a932-1e9be8ce2e36

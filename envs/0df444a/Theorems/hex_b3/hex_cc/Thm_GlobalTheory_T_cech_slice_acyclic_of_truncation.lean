@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_cc.Thm_GlobalTheory_T_cech_slice_acyclic_of_truncation
 -- name    : GlobalTheory.T.cech_slice_acyclic_of_truncation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:00:36.768322+00:00
 -- url     : https://prove2.me/theorems/b3cca50d-0b3d-5f03-8408-c6b5021953fe

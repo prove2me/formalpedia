@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_01.Thm_GlobalTheory_DualCon_chartAt_of_affine
 -- name    : GlobalTheory.DualCon.chartAt_of_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:47:47.32097+00:00
 -- url     : https://prove2.me/theorems/ba01ddad-c00e-5315-ab01-57ec6e712b8a

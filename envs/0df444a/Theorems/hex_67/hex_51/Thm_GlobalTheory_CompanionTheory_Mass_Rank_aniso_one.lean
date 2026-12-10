@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_51.Thm_GlobalTheory_CompanionTheory_Mass_Rank_aniso_one
 -- name    : GlobalTheory.CompanionTheory.Mass.Rank.aniso_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:38:33.003878+00:00
 -- url     : https://prove2.me/theorems/6751f083-4e41-5e84-8dc9-5b340b75bba8

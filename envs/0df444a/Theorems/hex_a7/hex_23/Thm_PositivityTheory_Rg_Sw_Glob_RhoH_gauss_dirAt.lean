@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_23.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_gauss_dirAt
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.gauss_dirAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:30:39.987324+00:00
 -- url     : https://prove2.me/theorems/a723b5f5-70ce-593c-85b7-f1c0126e1cdb

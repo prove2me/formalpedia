@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d1.Thm_GlobalTheory_IntegralityCompare_twSub_eq_subP
 -- name    : GlobalTheory.IntegralityCompare.twSub_eq_subP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:53:48.990408+00:00
 -- url     : https://prove2.me/theorems/b7d123f8-168a-585f-854a-90b040539b9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ab.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_ext_ee
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.ext_ee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:29:34.387487+00:00
 -- url     : https://prove2.me/theorems/41ab1b8e-0f54-5784-80c6-930277b645bf

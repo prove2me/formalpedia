@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ba.Thm_GlobalTheory_PtExt_NatSec_ext_of_evU
 -- name    : GlobalTheory.PtExt.NatSec.ext_of_evU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:55:45.335662+00:00
 -- url     : https://prove2.me/theorems/52ba62a1-8fce-59bb-bd37-9beafa047c03

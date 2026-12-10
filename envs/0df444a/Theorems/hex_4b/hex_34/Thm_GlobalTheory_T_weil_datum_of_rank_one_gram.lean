@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_34.Thm_GlobalTheory_T_weil_datum_of_rank_one_gram
 -- name    : GlobalTheory.T.weil_datum_of_rank_one_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:04:32.481178+00:00
 -- url     : https://prove2.me/theorems/4b347ea8-c2fe-53e9-b8c4-57ba91ba681e

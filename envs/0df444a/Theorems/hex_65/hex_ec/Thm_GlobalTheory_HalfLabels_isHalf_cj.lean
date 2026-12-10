@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ec.Thm_GlobalTheory_HalfLabels_isHalf_cj
 -- name    : GlobalTheory.HalfLabels.isHalf_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:53:01.460877+00:00
 -- url     : https://prove2.me/theorems/65ec40b8-f154-5eae-ba9a-e0ba5910590b

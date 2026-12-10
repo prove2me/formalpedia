@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_76.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_Pair_lintegral_supP_lt_top
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Pair.lintegral_supP_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:34:41.832971+00:00
 -- url     : https://prove2.me/theorems/0676c5c2-8a8c-5961-8a7e-4ededd60dfb2

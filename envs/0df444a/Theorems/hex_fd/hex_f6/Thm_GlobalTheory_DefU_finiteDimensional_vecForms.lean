@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f6.Thm_GlobalTheory_DefU_finiteDimensional_vecForms
 -- name    : GlobalTheory.DefU.finiteDimensional_vecForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:46:32.950811+00:00
 -- url     : https://prove2.me/theorems/fdf6b04e-dfc1-52f4-96a6-28b3c982bc90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_93.Thm_GlobalTheory_FormTies_leaves_sup_span_lemmaS_of_formTieK
 -- name    : GlobalTheory.FormTies.leaves_sup_span_lemmaS_of_formTieK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:34:30.192551+00:00
 -- url     : https://prove2.me/theorems/1793c204-3f47-529a-b162-1bfbe462875f

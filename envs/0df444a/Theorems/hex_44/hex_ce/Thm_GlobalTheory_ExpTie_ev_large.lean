@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ce.Thm_GlobalTheory_ExpTie_ev_large
 -- name    : GlobalTheory.ExpTie.ev_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:08:23.215705+00:00
 -- url     : https://prove2.me/theorems/44ce3514-efdf-5917-a305-7b9a019c7522

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_90.Thm_GlobalTheory_BlockDecompositionK1_inv_extI_mul_mem
 -- name    : GlobalTheory.BlockDecompositionK1.inv_extI_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:46:18.357481+00:00
 -- url     : https://prove2.me/theorems/37900322-014a-5622-9fe1-0a15087be21e

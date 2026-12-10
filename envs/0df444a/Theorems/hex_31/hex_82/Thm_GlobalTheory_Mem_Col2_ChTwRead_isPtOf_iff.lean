@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_82.Thm_GlobalTheory_Mem_Col2_ChTwRead_isPtOf_iff
 -- name    : GlobalTheory.Mem.Col2.ChTwRead.isPtOf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:35:14.295103+00:00
 -- url     : https://prove2.me/theorems/3182a3f2-167e-50c8-bbcb-f9359bd96bc6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e4.Thm_GlobalTheory_T_doubleMixedModelClass_stable_flat_vacua
 -- name    : GlobalTheory.T.doubleMixedModelClass_stable_flat_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:32:12.675724+00:00
 -- url     : https://prove2.me/theorems/0be4ab41-b3e3-5eb5-b045-0d9da3c34b7f

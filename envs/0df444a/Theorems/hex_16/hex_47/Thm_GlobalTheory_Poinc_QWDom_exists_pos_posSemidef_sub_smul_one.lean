@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_47.Thm_GlobalTheory_Poinc_QWDom_exists_pos_posSemidef_sub_smul_one
 -- name    : GlobalTheory.Poinc.QWDom.exists_pos_posSemidef_sub_smul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:35:57.544485+00:00
 -- url     : https://prove2.me/theorems/1647f049-a07c-5f38-9a11-d2315d39284e

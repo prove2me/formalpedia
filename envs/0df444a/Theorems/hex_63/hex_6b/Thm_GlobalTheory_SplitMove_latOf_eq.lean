@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_6b.Thm_GlobalTheory_SplitMove_latOf_eq
 -- name    : GlobalTheory.SplitMove.latOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:13:56.402164+00:00
 -- url     : https://prove2.me/theorems/636bc481-5f26-567a-8b9d-19a88f9e8f5f

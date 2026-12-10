@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a6.Thm_GlobalTheory_Core_Cls_SelB_Joints_heckeChar_isUnitary_of_joints
 -- name    : GlobalTheory.Core.Cls.SelB.Joints.heckeChar_isUnitary_of_joints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:57:15.123283+00:00
 -- url     : https://prove2.me/theorems/97a675c5-ca01-51f0-8e85-33bc6e792f5f

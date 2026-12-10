@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_15.Thm_GlobalTheory_SplitDec_map_mix_one
 -- name    : GlobalTheory.SplitDec.map_mix_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:01:32.001595+00:00
 -- url     : https://prove2.me/theorems/4115e3e3-c622-50fd-9ea4-addfbdfab6e6

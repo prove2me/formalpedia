@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_af.Thm_GlobalTheory_SeeSmallPf_biLift_eq
 -- name    : GlobalTheory.SeeSmallPf.biLift_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:27:35.75293+00:00
 -- url     : https://prove2.me/theorems/d2afbe09-6f0b-52af-bbcd-43676c95dca0

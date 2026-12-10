@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e4.Thm_GlobalTheory_LocBasisDual_natCast_notMem
 -- name    : GlobalTheory.LocBasisDual.natCast_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:35:11.390505+00:00
 -- url     : https://prove2.me/theorems/77e45c36-3ffc-55f3-af6e-587785ab9cc6

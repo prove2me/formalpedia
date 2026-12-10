@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_26.Thm_GlobalTheory_LBObs_isObU_unique
 -- name    : GlobalTheory.LBObs.isObU_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:46:49.698744+00:00
 -- url     : https://prove2.me/theorems/71260d32-8e98-5073-8345-832351e3d580

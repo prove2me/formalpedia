@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_66.Thm_GlobalTheory_NefWt_decomp
 -- name    : GlobalTheory.NefWt.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:40:35.448115+00:00
 -- url     : https://prove2.me/theorems/38664932-af94-5747-a1f1-5351016bd406

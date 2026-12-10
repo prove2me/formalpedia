@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_04.Thm_GlobalTheory_CompanionTheory_CgMod_integral_cg
 -- name    : GlobalTheory.CompanionTheory.CgMod.integral_cg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:38:17.800587+00:00
 -- url     : https://prove2.me/theorems/26043f1c-7d19-5514-96dc-ab386650c237

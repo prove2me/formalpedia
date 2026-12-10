@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_93.Thm_GlobalTheory_AdForm_toEAf_approx_eq_zero
 -- name    : GlobalTheory.AdForm.toEAf_approx_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:37:41.219554+00:00
 -- url     : https://prove2.me/theorems/ae93ed7e-22bd-5344-977e-ef666001e0b5

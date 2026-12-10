@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_fa.Thm_GlobalTheory_tensor_mem_of_dualAnnihilator
 -- name    : GlobalTheory.tensor_mem_of_dualAnnihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:19:31.062388+00:00
 -- url     : https://prove2.me/theorems/95fa1c36-c849-5c2c-a3d8-4493fd743b66

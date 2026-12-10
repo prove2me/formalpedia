@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_59.Thm_GlobalTheory_LocBasisInt_approx
 -- name    : GlobalTheory.LocBasisInt.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:29:49.979489+00:00
 -- url     : https://prove2.me/theorems/5a591dda-8b64-5a0b-9895-a6fa9d0d10b4

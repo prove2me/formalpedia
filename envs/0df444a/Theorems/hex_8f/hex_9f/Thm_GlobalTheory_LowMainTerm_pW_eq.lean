@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_9f.Thm_GlobalTheory_LowMainTerm_pW_eq
 -- name    : GlobalTheory.LowMainTerm.pW_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:10:33.985465+00:00
 -- url     : https://prove2.me/theorems/8f9fba93-5494-5d84-9f0e-1504e3809bb0

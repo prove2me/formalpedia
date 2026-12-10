@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_31.Thm_GlobalTheory_EvenOnto_UpLift_upSpan
 -- name    : GlobalTheory.EvenOnto.UpLift.upSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:56:27.739311+00:00
 -- url     : https://prove2.me/theorems/073114a6-80ad-50dc-9f87-48b3b00c89a1

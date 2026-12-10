@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_be.Thm_GlobalTheory_Mem_Top_Bl_KPxCond_baseCond_KPx
 -- name    : GlobalTheory.Mem.Top.Bl.KPxCond.baseCond_KPx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:52:48.070708+00:00
 -- url     : https://prove2.me/theorems/4fbea09f-0497-50d9-ae28-4f8d83766fbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_86.Thm_GlobalTheory_BigOn_Exp_Adapt_adapt_at
 -- name    : GlobalTheory.BigOn.Exp.Adapt.adapt_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:20:56.776518+00:00
 -- url     : https://prove2.me/theorems/6d86ca73-1c11-5fbc-b5a5-e98755241dc9

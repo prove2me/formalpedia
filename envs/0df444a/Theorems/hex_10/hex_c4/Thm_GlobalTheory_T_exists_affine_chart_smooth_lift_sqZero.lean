@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c4.Thm_GlobalTheory_T_exists_affine_chart_smooth_lift_sqZero
 -- name    : GlobalTheory.T.exists_affine_chart_smooth_lift_sqZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:13:03.690041+00:00
 -- url     : https://prove2.me/theorems/10c45d15-90ea-5061-84bc-6301e87507b2

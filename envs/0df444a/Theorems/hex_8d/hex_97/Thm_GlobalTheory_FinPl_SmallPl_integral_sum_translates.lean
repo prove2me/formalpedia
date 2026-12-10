@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_97.Thm_GlobalTheory_FinPl_SmallPl_integral_sum_translates
 -- name    : GlobalTheory.FinPl.SmallPl.integral_sum_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:25:34.027477+00:00
 -- url     : https://prove2.me/theorems/8d9740de-ebe7-5d3a-b13e-e38df11da501

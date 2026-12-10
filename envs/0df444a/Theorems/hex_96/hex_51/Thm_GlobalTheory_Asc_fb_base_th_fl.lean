@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_51.Thm_GlobalTheory_Asc_fb_base_th_fl
 -- name    : GlobalTheory.Asc.fb_base_th_fl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:37:11.107+00:00
 -- url     : https://prove2.me/theorems/9651a5b2-be4e-5a8e-9d26-b362cbf91b48

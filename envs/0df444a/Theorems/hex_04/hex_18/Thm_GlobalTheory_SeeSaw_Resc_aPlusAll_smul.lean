@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_18.Thm_GlobalTheory_SeeSaw_Resc_aPlusAll_smul
 -- name    : GlobalTheory.SeeSaw.Resc.aPlusAll_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:11:01.25329+00:00
 -- url     : https://prove2.me/theorems/0418e159-145b-5941-a5c6-5ec0afc36bbf

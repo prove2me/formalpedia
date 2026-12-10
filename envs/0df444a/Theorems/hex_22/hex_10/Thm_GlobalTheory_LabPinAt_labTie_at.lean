@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_10.Thm_GlobalTheory_LabPinAt_labTie_at
 -- name    : GlobalTheory.LabPinAt.labTie_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:34:43.131502+00:00
 -- url     : https://prove2.me/theorems/2210341b-354e-5035-86e1-b713ddbf754b

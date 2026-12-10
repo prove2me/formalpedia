@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_30.Thm_GlobalTheory_MBLow_Cl_exists_normalised_mulPull_fnT
 -- name    : GlobalTheory.MBLow.Cl.exists_normalised_mulPull_fnT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:53:51.00399+00:00
 -- url     : https://prove2.me/theorems/3730cc76-6ef2-5c07-9c20-579b973aa9aa

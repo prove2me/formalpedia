@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b9.Thm_GlobalTheory_VB_injective_of_basis_mem_range
 -- name    : GlobalTheory.VB.injective_of_basis_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:02:59.699318+00:00
 -- url     : https://prove2.me/theorems/bfb9d457-5657-5729-b0da-413fabe69554

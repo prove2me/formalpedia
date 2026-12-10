@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_5a.Thm_GlobalTheory_HighWtEmb_genHom_C
 -- name    : GlobalTheory.HighWtEmb.genHom_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:20:16.680113+00:00
 -- url     : https://prove2.me/theorems/365abc8e-da99-550f-b9d0-3ea7536057b3

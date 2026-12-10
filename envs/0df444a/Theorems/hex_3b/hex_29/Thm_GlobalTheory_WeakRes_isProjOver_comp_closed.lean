@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_29.Thm_GlobalTheory_WeakRes_isProjOver_comp_closed
 -- name    : GlobalTheory.WeakRes.isProjOver_comp_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:41:03.573891+00:00
 -- url     : https://prove2.me/theorems/3b2973a2-df39-523c-afc5-5c8483ae2fae

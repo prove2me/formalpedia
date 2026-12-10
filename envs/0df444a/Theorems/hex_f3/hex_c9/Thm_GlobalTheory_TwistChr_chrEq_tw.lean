@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c9.Thm_GlobalTheory_TwistChr_chrEq_tw
 -- name    : GlobalTheory.TwistChr.chrEq_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:25:40.495854+00:00
 -- url     : https://prove2.me/theorems/f3c972de-0d23-54ff-8ee2-3653e3228f33

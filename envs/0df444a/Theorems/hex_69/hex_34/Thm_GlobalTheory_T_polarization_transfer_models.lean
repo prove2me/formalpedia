@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_34.Thm_GlobalTheory_T_polarization_transfer_models
 -- name    : GlobalTheory.T.polarization_transfer_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:22:07.442985+00:00
 -- url     : https://prove2.me/theorems/6934b689-194a-5685-8cd4-a4a7b3c2dfac

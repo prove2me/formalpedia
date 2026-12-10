@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_2c.Thm_GlobalTheory_VacScalar_heisO_inv
 -- name    : GlobalTheory.VacScalar.heisO_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:31:44.478994+00:00
 -- url     : https://prove2.me/theorems/f62ce54a-3025-5e54-b4a6-14e249541a54

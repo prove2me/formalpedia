@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f9.Thm_GlobalTheory_T_pinched_charts_affine_of_spectra
 -- name    : GlobalTheory.T.pinched_charts_affine_of_spectra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:01:37.730693+00:00
 -- url     : https://prove2.me/theorems/e6f910e4-ba67-5a53-b8ab-36c06afee928

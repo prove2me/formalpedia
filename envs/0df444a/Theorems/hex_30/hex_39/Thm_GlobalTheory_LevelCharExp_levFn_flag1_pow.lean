@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_39.Thm_GlobalTheory_LevelCharExp_levFn_flag1_pow
 -- name    : GlobalTheory.LevelCharExp.levFn_flag1_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:55:05.97348+00:00
 -- url     : https://prove2.me/theorems/303972df-7ff7-59fd-a17c-eb50881d4862

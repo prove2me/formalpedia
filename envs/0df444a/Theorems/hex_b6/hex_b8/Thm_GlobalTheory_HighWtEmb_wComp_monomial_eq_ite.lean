@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b8.Thm_GlobalTheory_HighWtEmb_wComp_monomial_eq_ite
 -- name    : GlobalTheory.HighWtEmb.wComp_monomial_eq_ite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:31:11.052416+00:00
 -- url     : https://prove2.me/theorems/b6b847dd-49d1-5205-a06b-dfd4a89c5d2b

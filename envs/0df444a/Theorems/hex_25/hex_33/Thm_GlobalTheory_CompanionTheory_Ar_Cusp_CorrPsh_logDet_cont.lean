@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_33.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_CorrPsh_logDet_cont
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.CorrPsh.logDet_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:15:57.421981+00:00
 -- url     : https://prove2.me/theorems/25331c11-1d54-5089-b9a3-8e198191c466

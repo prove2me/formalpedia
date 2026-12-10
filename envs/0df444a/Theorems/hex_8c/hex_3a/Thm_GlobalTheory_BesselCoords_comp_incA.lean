@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_3a.Thm_GlobalTheory_BesselCoords_comp_incA
 -- name    : GlobalTheory.BesselCoords.comp_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:14:45.209984+00:00
 -- url     : https://prove2.me/theorems/8c3a9208-4c1a-5b1e-87ed-08f90ce92de1

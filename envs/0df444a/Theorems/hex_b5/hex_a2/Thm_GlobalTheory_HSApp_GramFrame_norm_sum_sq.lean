@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a2.Thm_GlobalTheory_HSApp_GramFrame_norm_sum_sq
 -- name    : GlobalTheory.HSApp.GramFrame.norm_sum_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:32:50.852494+00:00
 -- url     : https://prove2.me/theorems/b5a26848-275a-5a4d-aebe-3ad8a6b6f069

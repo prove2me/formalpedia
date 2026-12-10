@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_f2.Thm_Formalism_L2_Col_tqk_unitV_one
 -- name    : Formalism.L2.Col.tqk_unitV_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:42:42.316938+00:00
 -- url     : https://prove2.me/theorems/f8f2cbae-d201-5ecd-b1d3-6fac575c02e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_be.Thm_GlobalTheory_PullCartier_fnOf_app
 -- name    : GlobalTheory.PullCartier.fnOf_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:07:22.706052+00:00
 -- url     : https://prove2.me/theorems/5abe34cc-d4de-52c1-9b7e-654ccc2a91f8

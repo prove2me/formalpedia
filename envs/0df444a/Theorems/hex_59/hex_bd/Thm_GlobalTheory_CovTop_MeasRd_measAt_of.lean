@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_bd.Thm_GlobalTheory_CovTop_MeasRd_measAt_of
 -- name    : GlobalTheory.CovTop.MeasRd.measAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:40:55.403004+00:00
 -- url     : https://prove2.me/theorems/59bdfa7d-0054-5ff8-a7f7-ea0c9bb819a4

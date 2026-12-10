@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_38.Thm_GlobalTheory_RowDivMem_weight_wZ
 -- name    : GlobalTheory.RowDivMem.weight_wZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:38:01.824833+00:00
 -- url     : https://prove2.me/theorems/85388be7-f36a-5eb7-823a-0a94d63f51ed

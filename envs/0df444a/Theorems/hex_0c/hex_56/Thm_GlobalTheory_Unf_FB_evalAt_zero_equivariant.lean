@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_56.Thm_GlobalTheory_Unf_FB_evalAt_zero_equivariant
 -- name    : GlobalTheory.Unf.FB.evalAt_zero_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:46:36.188242+00:00
 -- url     : https://prove2.me/theorems/0c56d68a-1d95-5bd3-9616-c8be689140c6

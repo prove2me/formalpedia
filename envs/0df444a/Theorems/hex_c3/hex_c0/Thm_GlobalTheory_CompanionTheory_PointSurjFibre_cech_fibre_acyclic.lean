@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c0.Thm_GlobalTheory_CompanionTheory_PointSurjFibre_cech_fibre_acyclic
 -- name    : GlobalTheory.CompanionTheory.PointSurjFibre.cech_fibre_acyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:27:49.016322+00:00
 -- url     : https://prove2.me/theorems/c3c04dcb-42cb-54bd-9792-83c8006c7179

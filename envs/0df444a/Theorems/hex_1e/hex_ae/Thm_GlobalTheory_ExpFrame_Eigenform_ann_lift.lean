@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ae.Thm_GlobalTheory_ExpFrame_Eigenform_ann_lift
 -- name    : GlobalTheory.ExpFrame.Eigenform.ann_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:11:51.418226+00:00
 -- url     : https://prove2.me/theorems/1eae6139-88ef-5850-9edd-6077fcc78222

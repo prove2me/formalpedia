@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_27.Thm_GlobalTheory_CompanionTheory_MM_isPlaces_of_hasRealPar
 -- name    : GlobalTheory.CompanionTheory.MM.isPlaces_of_hasRealPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:46:56.138703+00:00
 -- url     : https://prove2.me/theorems/9627d475-1095-538e-880f-24c355c852ea

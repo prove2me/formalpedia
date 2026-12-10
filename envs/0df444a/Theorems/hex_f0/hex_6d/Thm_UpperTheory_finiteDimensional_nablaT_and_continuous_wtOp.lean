@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6d.Thm_UpperTheory_finiteDimensional_nablaT_and_continuous_wtOp
 -- name    : UpperTheory.finiteDimensional_nablaT_and_continuous_wtOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:09:15.868772+00:00
 -- url     : https://prove2.me/theorems/f06dae45-2715-5930-a67a-2144be94e584

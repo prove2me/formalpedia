@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_c5.Thm_GlobalTheory_AdForm_RdVal_finM_mem
 -- name    : GlobalTheory.AdForm.RdVal.finM_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:40:03.080835+00:00
 -- url     : https://prove2.me/theorems/e9c59fad-2e3c-5cc0-b624-d7937aa3fa6e

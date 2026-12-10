@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_5b.Thm_GlobalTheory_T_weyl_unipotent_iwasawa_height
 -- name    : GlobalTheory.T.weyl_unipotent_iwasawa_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:13:37.031658+00:00
 -- url     : https://prove2.me/theorems/3d5bf2ab-d149-54c2-8cc3-ebe6fab919bc

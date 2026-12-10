@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e1.Thm_GlobalTheory_AdForm_VacRead_hAt_one
 -- name    : GlobalTheory.AdForm.VacRead.hAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:08:18.958284+00:00
 -- url     : https://prove2.me/theorems/d6e1b584-01c6-5b69-a040-354dbd318315

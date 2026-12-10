@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_fa.Thm_GlobalTheory_TopLevelP_toMap_shift
 -- name    : GlobalTheory.TopLevelP.toMap_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:10:36.331477+00:00
 -- url     : https://prove2.me/theorems/59fa00ad-09f7-5b35-817d-d4dc01a97a67

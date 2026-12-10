@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5d.Thm_P2M_GlobalTheory_CompanionTheory_StdChart_inf_iff__e03e10a665a8
 -- name    : P2M_GlobalTheory_CompanionTheory_StdChart_inf_iff__e03e10a665a8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:04:01.151234+00:00
 -- url     : https://prove2.me/theorems/5a5d3ad6-6e48-50e8-b530-dd22e87295cf

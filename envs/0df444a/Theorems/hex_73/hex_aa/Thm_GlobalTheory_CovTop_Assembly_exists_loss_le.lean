@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_aa.Thm_GlobalTheory_CovTop_Assembly_exists_loss_le
 -- name    : GlobalTheory.CovTop.Assembly.exists_loss_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:49:53.959331+00:00
 -- url     : https://prove2.me/theorems/73aab8c1-fe80-50f4-8883-7f8027edb287

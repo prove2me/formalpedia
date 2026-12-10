@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ca.Thm_GlobalTheory_LocBasisChange_norm_det_le_one
 -- name    : GlobalTheory.LocBasisChange.norm_det_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:46:36.275183+00:00
 -- url     : https://prove2.me/theorems/b2ca8d94-0733-553a-80e8-903f56224933

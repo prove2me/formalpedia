@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b2.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Basis_integral_of_torsVal
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Basis.integral_of_torsVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:10:20.693504+00:00
 -- url     : https://prove2.me/theorems/2cb26930-2d30-5683-a450-54a3c964efc4

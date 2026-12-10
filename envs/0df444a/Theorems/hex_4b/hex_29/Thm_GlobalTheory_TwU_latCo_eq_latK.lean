@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_29.Thm_GlobalTheory_TwU_latCo_eq_latK
 -- name    : GlobalTheory.TwU.latCo_eq_latK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:58:22.493485+00:00
 -- url     : https://prove2.me/theorems/4b2998ce-a1ec-566e-9a0c-e690b5139a0d

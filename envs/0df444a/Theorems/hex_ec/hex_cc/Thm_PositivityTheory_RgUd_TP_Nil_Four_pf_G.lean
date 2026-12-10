@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_cc.Thm_PositivityTheory_RgUd_TP_Nil_Four_pf_G
 -- name    : PositivityTheory.RgUd.TP.Nil.Four.pf_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:56:57.78156+00:00
 -- url     : https://prove2.me/theorems/eccc389d-e180-5795-93e8-7f67c89e908e

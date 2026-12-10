@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d9.Thm_GlobalTheory_ExpCancel_isLocalHom_incl
 -- name    : GlobalTheory.ExpCancel.isLocalHom_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:26:00.220391+00:00
 -- url     : https://prove2.me/theorems/e3d9fc55-289d-535c-b27a-603739c8e141

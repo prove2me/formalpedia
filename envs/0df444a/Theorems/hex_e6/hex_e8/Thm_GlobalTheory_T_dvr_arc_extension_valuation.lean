@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e8.Thm_GlobalTheory_T_dvr_arc_extension_valuation
 -- name    : GlobalTheory.T.dvr_arc_extension_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:58:43.846309+00:00
 -- url     : https://prove2.me/theorems/e6e8db80-785d-58ec-958f-fdadc43d44e1

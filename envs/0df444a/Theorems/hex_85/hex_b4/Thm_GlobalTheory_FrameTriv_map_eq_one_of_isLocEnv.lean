@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b4.Thm_GlobalTheory_FrameTriv_map_eq_one_of_isLocEnv
 -- name    : GlobalTheory.FrameTriv.map_eq_one_of_isLocEnv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:43:28.42474+00:00
 -- url     : https://prove2.me/theorems/85b44ae6-36ac-58fb-bbca-b4b0b641fd8c

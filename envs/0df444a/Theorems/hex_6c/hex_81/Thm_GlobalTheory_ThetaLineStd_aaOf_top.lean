@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_81.Thm_GlobalTheory_ThetaLineStd_aaOf_top
 -- name    : GlobalTheory.ThetaLineStd.aaOf_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:38:36.409477+00:00
 -- url     : https://prove2.me/theorems/6c817f95-ccc4-59d5-8916-885ee4c8fefb

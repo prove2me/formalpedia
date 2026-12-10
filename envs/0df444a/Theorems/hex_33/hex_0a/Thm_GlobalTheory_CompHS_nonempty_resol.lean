@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0a.Thm_GlobalTheory_CompHS_nonempty_resol
 -- name    : GlobalTheory.CompHS.nonempty_resol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:57:46.500194+00:00
 -- url     : https://prove2.me/theorems/330a733f-9b7e-5118-af79-cd9a14c14c74

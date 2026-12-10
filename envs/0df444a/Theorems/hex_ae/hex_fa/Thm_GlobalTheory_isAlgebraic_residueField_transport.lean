@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_fa.Thm_GlobalTheory_isAlgebraic_residueField_transport
 -- name    : GlobalTheory.isAlgebraic_residueField_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:06:44.304094+00:00
 -- url     : https://prove2.me/theorems/aeface73-77df-577a-a844-0da745d1618f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_54.Thm_GlobalTheory_TwU_latCo_mul
 -- name    : GlobalTheory.TwU.latCo_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:03:39.981243+00:00
 -- url     : https://prove2.me/theorems/3f548901-e2ee-513a-8176-be8d9e915d6b

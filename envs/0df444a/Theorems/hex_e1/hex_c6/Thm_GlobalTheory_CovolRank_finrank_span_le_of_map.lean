@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_c6.Thm_GlobalTheory_CovolRank_finrank_span_le_of_map
 -- name    : GlobalTheory.CovolRank.finrank_span_le_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:18:25.562515+00:00
 -- url     : https://prove2.me/theorems/e1c68d53-91ed-526b-8c5f-7d5f2e78e4a0

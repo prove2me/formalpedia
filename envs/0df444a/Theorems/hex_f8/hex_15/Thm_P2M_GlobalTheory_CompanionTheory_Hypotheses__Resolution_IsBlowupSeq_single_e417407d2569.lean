@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_15.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Resolution_IsBlowupSeq_single_e417407d2569
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Resolution_IsBlowupSeq_single_e417407d2569
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:01:28.259051+00:00
 -- url     : https://prove2.me/theorems/f8157a92-eda9-567a-8965-224677844d8a

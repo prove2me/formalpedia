@@ -68592,16 +68592,16 @@
 {"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_ExistsRootNotMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ConjTupRefl", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "Formalism.L2.Th1.E.AnaSys.Rd.id", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "Formalism.L2.Th1.F.TaylorWp.T.id", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "Formalism.L2.Th1.E.AnaSys.Rd.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "Formalism.L2.Th1.F.TaylorWp.T.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsNormalisedDataNormalCoefficientFieldStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsNormalisedDataNormalCoefficientField", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_normalisedData_normalCoefficientField", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
 {"parent": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRhoExists", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJA", "via": ["statement"]}
 {"parent": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRhoExists", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRhoFrameLoc", "via": ["statement"]}
 {"parent": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRhoExists", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRhoCapSmooth", "via": ["statement"]}

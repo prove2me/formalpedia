@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bb.Thm_GlobalTheory_Core_Mi_SpanY_itSpans_pk_alt
 -- name    : GlobalTheory.Core.Mi.SpanY.itSpans_pk_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:07:53.200926+00:00
 -- url     : https://prove2.me/theorems/8dbb7cfa-9202-5cd4-bbbe-4c81bbd6f5a4

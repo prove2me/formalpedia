@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_58.Thm_GlobalTheory_EigenDescent_evU_val_restrict
 -- name    : GlobalTheory.EigenDescent.evU_val_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:50:45.740991+00:00
 -- url     : https://prove2.me/theorems/4358d2fe-a573-5a86-a451-90bdfc3a3312

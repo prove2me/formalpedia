@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_25.Thm_GlobalTheory_TraitGen_exists_unit_chart
 -- name    : GlobalTheory.TraitGen.exists_unit_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:11:04.697044+00:00
 -- url     : https://prove2.me/theorems/e125cd30-78ab-5425-affb-c7df04f27309

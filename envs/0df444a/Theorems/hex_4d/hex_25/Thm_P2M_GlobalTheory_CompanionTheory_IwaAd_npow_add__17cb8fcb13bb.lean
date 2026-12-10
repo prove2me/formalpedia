@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_25.Thm_P2M_GlobalTheory_CompanionTheory_IwaAd_npow_add__17cb8fcb13bb
 -- name    : P2M_GlobalTheory_CompanionTheory_IwaAd_npow_add__17cb8fcb13bb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:01:10.735474+00:00
 -- url     : https://prove2.me/theorems/4d25b4f5-44f5-5d70-acd8-2d5be2117630

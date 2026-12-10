@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_1a.Thm_PositivityTheory_Xgp_c_bm_exists_period_isDerivAt0_congr
 -- name    : PositivityTheory.Xgp.c_bm_exists_period.isDerivAt0_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:00:25.418547+00:00
 -- url     : https://prove2.me/theorems/b41ae662-691b-5e80-984d-198c31359bfa

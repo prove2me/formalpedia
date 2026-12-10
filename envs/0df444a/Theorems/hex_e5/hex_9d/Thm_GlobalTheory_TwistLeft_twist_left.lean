@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9d.Thm_GlobalTheory_TwistLeft_twist_left
 -- name    : GlobalTheory.TwistLeft.twist_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:26:22.636719+00:00
 -- url     : https://prove2.me/theorems/e59d2156-9234-5e56-8d6a-f1a8cd6847b3

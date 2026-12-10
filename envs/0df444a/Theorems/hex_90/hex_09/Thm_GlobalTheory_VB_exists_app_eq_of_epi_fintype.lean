@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_09.Thm_GlobalTheory_VB_exists_app_eq_of_epi_fintype
 -- name    : GlobalTheory.VB.exists_app_eq_of_epi_fintype
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:02:40.426637+00:00
 -- url     : https://prove2.me/theorems/90096bb2-b71c-5117-99c7-9ec75ad1039c

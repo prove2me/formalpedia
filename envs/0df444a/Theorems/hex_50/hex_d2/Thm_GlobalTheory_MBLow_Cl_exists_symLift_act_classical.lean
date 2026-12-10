@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d2.Thm_GlobalTheory_MBLow_Cl_exists_symLift_act_classical
 -- name    : GlobalTheory.MBLow.Cl.exists_symLift_act_classical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:51:51.560831+00:00
 -- url     : https://prove2.me/theorems/50d24509-bc01-59d2-bda5-c9367404cc54

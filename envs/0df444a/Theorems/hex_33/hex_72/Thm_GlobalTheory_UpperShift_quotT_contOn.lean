@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_72.Thm_GlobalTheory_UpperShift_quotT_contOn
 -- name    : GlobalTheory.UpperShift.quotT_contOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:01:03.393697+00:00
 -- url     : https://prove2.me/theorems/33729ead-f180-5d26-865f-21e462f27b37

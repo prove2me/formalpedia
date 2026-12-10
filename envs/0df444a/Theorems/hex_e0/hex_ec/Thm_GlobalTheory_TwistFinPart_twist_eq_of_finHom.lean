@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ec.Thm_GlobalTheory_TwistFinPart_twist_eq_of_finHom
 -- name    : GlobalTheory.TwistFinPart.twist_eq_of_finHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:23:09.77225+00:00
 -- url     : https://prove2.me/theorems/e0ecef22-087c-5a24-a512-32483c332253

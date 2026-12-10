@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_1f.Thm_GlobalTheory_CompanionTheory_HopfLe_bi_boxL
 -- name    : GlobalTheory.CompanionTheory.HopfLe.bi_boxL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:24:56.772849+00:00
 -- url     : https://prove2.me/theorems/2d1f2667-634b-5dd6-9899-da5c87c90815

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c0.Thm_GlobalTheory_NPartConj_hcn_of
 -- name    : GlobalTheory.NPartConj.hcn_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:59:08.287028+00:00
 -- url     : https://prove2.me/theorems/b9c0ff95-1438-57a8-afc7-d152645b30f7

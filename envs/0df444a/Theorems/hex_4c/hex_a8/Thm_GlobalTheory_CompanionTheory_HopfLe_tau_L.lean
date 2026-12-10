@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a8.Thm_GlobalTheory_CompanionTheory_HopfLe_tau_L
 -- name    : GlobalTheory.CompanionTheory.HopfLe.tau_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:14:55.358518+00:00
 -- url     : https://prove2.me/theorems/4ca8cd20-19d8-5be0-9d66-ab2bf4dc0b7b

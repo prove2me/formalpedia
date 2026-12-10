@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a3.Thm_GlobalTheory_CovTop_Inhab_exists_cover
 -- name    : GlobalTheory.CovTop.Inhab.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:20:02.514241+00:00
 -- url     : https://prove2.me/theorems/10a313da-349b-5185-8ce8-e6c16591f4fb

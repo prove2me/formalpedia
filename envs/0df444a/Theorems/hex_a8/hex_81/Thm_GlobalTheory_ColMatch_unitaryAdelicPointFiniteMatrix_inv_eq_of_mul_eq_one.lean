@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_81.Thm_GlobalTheory_ColMatch_unitaryAdelicPointFiniteMatrix_inv_eq_of_mul_eq_one
 -- name    : GlobalTheory.ColMatch.unitaryAdelicPointFiniteMatrix_inv_eq_of_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:34:03.417334+00:00
 -- url     : https://prove2.me/theorems/a881c863-49d6-5ea7-a7e6-2ce818e7f63b

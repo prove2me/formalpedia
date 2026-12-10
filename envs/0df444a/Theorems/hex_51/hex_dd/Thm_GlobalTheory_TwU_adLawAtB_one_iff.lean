@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_dd.Thm_GlobalTheory_TwU_adLawAtB_one_iff
 -- name    : GlobalTheory.TwU.adLawAtB_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:59:12.265189+00:00
 -- url     : https://prove2.me/theorems/51dd8413-3b4a-57ce-a4ed-03b64b0e3fc9

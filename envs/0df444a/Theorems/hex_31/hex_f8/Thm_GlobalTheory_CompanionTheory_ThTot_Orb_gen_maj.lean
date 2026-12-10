@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f8.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_gen_maj
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.gen_maj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:45:45.628725+00:00
 -- url     : https://prove2.me/theorems/31f8675e-1d52-531f-b5f1-1cbed20b77fd

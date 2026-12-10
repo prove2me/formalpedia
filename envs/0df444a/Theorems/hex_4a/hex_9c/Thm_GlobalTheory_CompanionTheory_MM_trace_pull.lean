@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_9c.Thm_GlobalTheory_CompanionTheory_MM_trace_pull
 -- name    : GlobalTheory.CompanionTheory.MM.trace_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:34:46.681149+00:00
 -- url     : https://prove2.me/theorems/4a9c0402-0edd-5026-b364-f584fffe034c

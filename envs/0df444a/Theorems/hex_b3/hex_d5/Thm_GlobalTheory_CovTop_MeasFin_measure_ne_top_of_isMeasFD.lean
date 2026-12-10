@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d5.Thm_GlobalTheory_CovTop_MeasFin_measure_ne_top_of_isMeasFD
 -- name    : GlobalTheory.CovTop.MeasFin.measure_ne_top_of_isMeasFD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:12:23.122292+00:00
 -- url     : https://prove2.me/theorems/b3d5572b-455e-5407-a9ff-9449bf0b207c

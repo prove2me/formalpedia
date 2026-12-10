@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_25.Thm_GlobalTheory_FrameProdLoc_isLocEnv_prod
 -- name    : GlobalTheory.FrameProdLoc.isLocEnv_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:33:07.146834+00:00
 -- url     : https://prove2.me/theorems/d22553e9-ee13-5689-ab5b-28c7fdcc5d4c

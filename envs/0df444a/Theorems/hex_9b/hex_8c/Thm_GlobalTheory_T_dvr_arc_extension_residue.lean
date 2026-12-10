@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_8c.Thm_GlobalTheory_T_dvr_arc_extension_residue
 -- name    : GlobalTheory.T.dvr_arc_extension_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:15:41.581647+00:00
 -- url     : https://prove2.me/theorems/9b8cc9a1-465a-50d4-9b31-67d7355d22f1

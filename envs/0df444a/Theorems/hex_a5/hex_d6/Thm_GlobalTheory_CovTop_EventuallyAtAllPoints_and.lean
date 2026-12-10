@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d6.Thm_GlobalTheory_CovTop_EventuallyAtAllPoints_and
 -- name    : GlobalTheory.CovTop.EventuallyAtAllPoints.and
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:15:15.254095+00:00
 -- url     : https://prove2.me/theorems/a5d65917-33b2-568c-8656-db6339cab20e

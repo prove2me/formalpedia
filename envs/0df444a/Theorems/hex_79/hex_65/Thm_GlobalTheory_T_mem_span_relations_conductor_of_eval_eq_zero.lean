@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_65.Thm_GlobalTheory_T_mem_span_relations_conductor_of_eval_eq_zero
 -- name    : GlobalTheory.T.mem_span_relations_conductor_of_eval_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:10:20.20182+00:00
 -- url     : https://prove2.me/theorems/79651fba-1f2b-5356-ba9a-b0376cfdfde5

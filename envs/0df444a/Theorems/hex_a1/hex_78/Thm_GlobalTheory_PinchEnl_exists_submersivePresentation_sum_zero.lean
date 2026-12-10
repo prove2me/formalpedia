@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_78.Thm_GlobalTheory_PinchEnl_exists_submersivePresentation_sum_zero
 -- name    : GlobalTheory.PinchEnl.exists_submersivePresentation_sum_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:14:37.784481+00:00
 -- url     : https://prove2.me/theorems/a178f2de-4e8f-57a4-83b8-60f6d53dccbe

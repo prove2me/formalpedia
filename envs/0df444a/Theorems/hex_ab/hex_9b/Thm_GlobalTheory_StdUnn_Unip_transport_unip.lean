@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_9b.Thm_GlobalTheory_StdUnn_Unip_transport_unip
 -- name    : GlobalTheory.StdUnn.Unip.transport_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:45:50.083504+00:00
 -- url     : https://prove2.me/theorems/ab9ba864-77b8-54ca-bdf4-50d686060503

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_1b.Thm_GlobalTheory_ReadAtBase_map_inv_mul
 -- name    : GlobalTheory.ReadAtBase.map_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:52:52.835911+00:00
 -- url     : https://prove2.me/theorems/da1b6504-6bdc-5281-b1c8-8c99a704605c

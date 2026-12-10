@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_bf.Thm_GlobalTheory_PoinCusp_poin_isCuspFun
 -- name    : GlobalTheory.PoinCusp.poin_isCuspFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:20:22.363508+00:00
 -- url     : https://prove2.me/theorems/37bfd3e6-8349-50d8-87a2-18a1a3f0167a

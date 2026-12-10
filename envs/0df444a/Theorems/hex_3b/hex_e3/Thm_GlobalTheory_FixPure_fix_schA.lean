@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e3.Thm_GlobalTheory_FixPure_fix_schA
 -- name    : GlobalTheory.FixPure.fix_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:49:18.652687+00:00
 -- url     : https://prove2.me/theorems/3be3f2cd-5806-5f49-a41a-aedb9d0e6bec

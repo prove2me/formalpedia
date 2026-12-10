@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_54.Thm_GlobalTheory_ThK_UnifLevel_om_mul
 -- name    : GlobalTheory.ThK.UnifLevel.om_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:06:24.677764+00:00
 -- url     : https://prove2.me/theorems/2454757a-d244-5018-a46d-fcd800accd17

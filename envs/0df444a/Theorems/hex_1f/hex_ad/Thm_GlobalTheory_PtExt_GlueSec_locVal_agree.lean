@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ad.Thm_GlobalTheory_PtExt_GlueSec_locVal_agree
 -- name    : GlobalTheory.PtExt.GlueSec.locVal_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:06:10.746645+00:00
 -- url     : https://prove2.me/theorems/1fad0a1b-ce5a-519b-9c07-825e00e0a258

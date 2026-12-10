@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_48.Thm_GlobalTheory_SupLaw_hkComm_of_ties
 -- name    : GlobalTheory.SupLaw.hkComm_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:19:21.909736+00:00
 -- url     : https://prove2.me/theorems/0848bef4-fdfc-59e6-a7d0-55fa3232df06

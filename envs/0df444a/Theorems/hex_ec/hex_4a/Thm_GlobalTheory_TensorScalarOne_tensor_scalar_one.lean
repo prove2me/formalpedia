@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_4a.Thm_GlobalTheory_TensorScalarOne_tensor_scalar_one
 -- name    : GlobalTheory.TensorScalarOne.tensor_scalar_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:41:47.727105+00:00
 -- url     : https://prove2.me/theorems/ec4af1e9-6872-56c4-a6a5-d67697fcb429

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_42.Thm_GlobalTheory_AbelianBaseChange_core
 -- name    : GlobalTheory.AbelianBaseChange.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:48:00.774547+00:00
 -- url     : https://prove2.me/theorems/57427613-4b02-51b8-ade1-8b2df2d97969

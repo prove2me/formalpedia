@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_bf.Thm_GlobalTheory_Pinch_Aff_pinched_affine_of_spec
 -- name    : GlobalTheory.Pinch.Aff.pinched_affine_of_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:08:35.068735+00:00
 -- url     : https://prove2.me/theorems/53bf406b-46ac-57b5-86f4-31535dfa2b52

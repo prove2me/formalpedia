@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_76.Thm_UpperTheory_isAutFormU_of_vectorValued_invariant
 -- name    : UpperTheory.isAutFormU_of_vectorValued_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:03:35.091535+00:00
 -- url     : https://prove2.me/theorems/d2769df7-822d-5cf2-ac23-fe567bc2abf0

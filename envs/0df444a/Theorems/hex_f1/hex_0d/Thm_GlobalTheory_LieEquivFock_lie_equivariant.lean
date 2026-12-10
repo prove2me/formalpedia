@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_0d.Thm_GlobalTheory_LieEquivFock_lie_equivariant
 -- name    : GlobalTheory.LieEquivFock.lie_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:25:30.418417+00:00
 -- url     : https://prove2.me/theorems/f10ddabc-44bb-570a-8010-ab799fb7988e

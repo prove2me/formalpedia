@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_86.Thm_GlobalTheory_PDForm_smul_mem_closure
 -- name    : GlobalTheory.PDForm.smul_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:22:11.255305+00:00
 -- url     : https://prove2.me/theorems/2086fcf4-39b4-5632-92d0-ed3e0f074d6e

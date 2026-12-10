@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_dc.Thm_Formalism_L2_Ker_Cd_Seam_admissible_of_selfDual_lattices
 -- name    : Formalism.L2.Ker.Cd.Seam.admissible_of_selfDual_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:18:23.548912+00:00
 -- url     : https://prove2.me/theorems/a0dcd640-5a38-533a-85ad-3ac726470010

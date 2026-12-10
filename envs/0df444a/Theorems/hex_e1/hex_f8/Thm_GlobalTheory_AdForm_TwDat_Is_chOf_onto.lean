@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f8.Thm_GlobalTheory_AdForm_TwDat_Is_chOf_onto
 -- name    : GlobalTheory.AdForm.TwDat.Is.chOf_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:26:44.071938+00:00
 -- url     : https://prove2.me/theorems/e1f87cbc-097c-543b-aae3-abe80ef120b2

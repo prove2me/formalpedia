@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_5c.Thm_GlobalTheory_T_weilActions_biTheta_twoVariables_commute
 -- name    : GlobalTheory.T.weilActions_biTheta_twoVariables_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:19:13.899716+00:00
 -- url     : https://prove2.me/theorems/265cb583-1185-502a-a468-323a5adf8c56

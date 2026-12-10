@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ce.Thm_GlobalTheory_ExpFrame_Eigenform_eigenform_of_surviving
 -- name    : GlobalTheory.ExpFrame.Eigenform.eigenform_of_surviving
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:23:17.575587+00:00
 -- url     : https://prove2.me/theorems/20ceb391-d1f1-505c-9662-3acbb8fac140

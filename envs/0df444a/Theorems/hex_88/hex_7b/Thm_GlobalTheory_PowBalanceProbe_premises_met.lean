@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_7b.Thm_GlobalTheory_PowBalanceProbe_premises_met
 -- name    : GlobalTheory.PowBalanceProbe.premises_met
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:44:41.679483+00:00
 -- url     : https://prove2.me/theorems/887bc9c3-c1d8-5b88-ae7e-8d2b99d5daaa

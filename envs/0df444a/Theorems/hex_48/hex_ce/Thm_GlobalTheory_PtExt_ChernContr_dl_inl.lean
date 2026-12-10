@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ce.Thm_GlobalTheory_PtExt_ChernContr_dl_inl
 -- name    : GlobalTheory.PtExt.ChernContr.dl_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:00:47.542427+00:00
 -- url     : https://prove2.me/theorems/48ce711e-e37c-55f8-be52-e65ac5a3629b

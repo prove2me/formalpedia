@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e5.Thm_GlobalTheory_PtExt_exists_isAdd_of_mem_primDR
 -- name    : GlobalTheory.PtExt.exists_isAdd_of_mem_primDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:14:37.72665+00:00
 -- url     : https://prove2.me/theorems/91e5494a-e0cf-5be1-8d28-74662116d260

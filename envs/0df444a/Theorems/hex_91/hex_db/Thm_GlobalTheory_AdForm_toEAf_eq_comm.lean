@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_db.Thm_GlobalTheory_AdForm_toEAf_eq_comm
 -- name    : GlobalTheory.AdForm.toEAf_eq_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:33:05.579639+00:00
 -- url     : https://prove2.me/theorems/91dbb59b-6be3-5ab1-83fd-a91115d6a37c

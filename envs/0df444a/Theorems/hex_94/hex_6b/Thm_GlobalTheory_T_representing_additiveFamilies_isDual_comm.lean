@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6b.Thm_GlobalTheory_T_representing_additiveFamilies_isDual_comm
 -- name    : GlobalTheory.T.representing_additiveFamilies_isDual_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:19:11.955648+00:00
 -- url     : https://prove2.me/theorems/946bf390-886c-5a60-9967-6db11dee03e8

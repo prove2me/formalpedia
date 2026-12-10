@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_fd.Thm_GlobalTheory_Mem_RangeMinors_exists_dual_baseChange
 -- name    : GlobalTheory.Mem.RangeMinors.exists_dual_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:08:20.03497+00:00
 -- url     : https://prove2.me/theorems/50fd3e81-8ca0-5876-aaba-d525584b8d46

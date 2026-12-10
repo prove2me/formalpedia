@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_2e.Thm_GlobalTheory_DualCon_ZarGlue_isChart_of_rep
 -- name    : GlobalTheory.DualCon.ZarGlue.isChart_of_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:13:09.919093+00:00
 -- url     : https://prove2.me/theorems/3c2e00e2-7e0c-5b24-b302-b122982c12db

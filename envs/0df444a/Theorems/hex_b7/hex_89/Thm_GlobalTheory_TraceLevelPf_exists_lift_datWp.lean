@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_89.Thm_GlobalTheory_TraceLevelPf_exists_lift_datWp
 -- name    : GlobalTheory.TraceLevelPf.exists_lift_datWp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:43:25.872111+00:00
 -- url     : https://prove2.me/theorems/b7892da7-2e0c-59d6-9b39-27fa922f8fce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_29.Thm_GlobalTheory_T_flatKernelPairing_rationalPoints_invariant
 -- name    : GlobalTheory.T.flatKernelPairing_rationalPoints_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:23.381404+00:00
 -- url     : https://prove2.me/theorems/2e2939ea-bdef-5d12-b002-90b1185c0aa0

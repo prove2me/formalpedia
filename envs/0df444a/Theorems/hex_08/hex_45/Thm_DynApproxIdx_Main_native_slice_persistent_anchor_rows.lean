@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_45.Thm_DynApproxIdx_Main_native_slice_persistent_anchor_rows
 -- name    : DynApproxIdx.Main.native_slice_persistent_anchor_rows
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T13:44:28.085593+00:00
 -- url     : https://prove2.me/theorems/0845649f-de64-5cbd-af35-724431c22224

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_50.Thm_GlobalTheory_CompanionTheory_Ar_Flat_differentiableAt_of_chart
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.differentiableAt_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:01:57.842658+00:00
 -- url     : https://prove2.me/theorems/2f50f5d0-e74a-5178-a8f4-eb4952d7a3c7

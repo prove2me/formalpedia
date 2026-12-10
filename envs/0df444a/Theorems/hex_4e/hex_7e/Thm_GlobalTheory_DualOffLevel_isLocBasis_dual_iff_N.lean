@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7e.Thm_GlobalTheory_DualOffLevel_isLocBasis_dual_iff_N
 -- name    : GlobalTheory.DualOffLevel.isLocBasis_dual_iff_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:08:02.909001+00:00
 -- url     : https://prove2.me/theorems/4e7e1789-78b8-5b51-80fb-d88263b14618

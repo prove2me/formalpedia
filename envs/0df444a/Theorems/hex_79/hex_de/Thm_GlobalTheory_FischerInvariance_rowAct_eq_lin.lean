@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_de.Thm_GlobalTheory_FischerInvariance_rowAct_eq_lin
 -- name    : GlobalTheory.FischerInvariance.rowAct_eq_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:32:14.380163+00:00
 -- url     : https://prove2.me/theorems/79de75dd-d965-5e42-8b5b-66310d8bdc1e

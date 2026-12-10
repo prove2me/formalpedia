@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_13.Thm_GlobalTheory_StepComb_idem_mem_idAt
 -- name    : GlobalTheory.StepComb.idem_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:09:37.068698+00:00
 -- url     : https://prove2.me/theorems/6113bc7d-dafd-5122-91a2-f340f90d1e26

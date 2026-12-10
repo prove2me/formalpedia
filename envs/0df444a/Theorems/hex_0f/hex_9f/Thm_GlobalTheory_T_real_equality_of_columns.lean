@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_9f.Thm_GlobalTheory_T_real_equality_of_columns
 -- name    : GlobalTheory.T.real_equality_of_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:04:32.293616+00:00
 -- url     : https://prove2.me/theorems/0f9f75e1-3f9b-556f-85aa-c364fd3c4c7c

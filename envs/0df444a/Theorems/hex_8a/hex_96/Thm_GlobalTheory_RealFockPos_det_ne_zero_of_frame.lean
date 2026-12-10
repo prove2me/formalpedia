@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_96.Thm_GlobalTheory_RealFockPos_det_ne_zero_of_frame
 -- name    : GlobalTheory.RealFockPos.det_ne_zero_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:52:31.722901+00:00
 -- url     : https://prove2.me/theorems/8a96c271-455d-5aa2-a649-77a517084c65

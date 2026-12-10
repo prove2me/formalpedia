@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d4.Thm_GlobalTheory_GradedPieces_exists_isGrLB
 -- name    : GlobalTheory.GradedPieces.exists_isGrLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T17:46:11.435536+00:00
 -- url     : https://prove2.me/theorems/dbd400d2-59f2-5bee-9ad9-83ce59c1b2b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b3.Thm_GlobalTheory_T_memberLevelPrime_not_mem_under_levelPrimes
 -- name    : GlobalTheory.T.memberLevelPrime_not_mem_under_levelPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:02:20.941078+00:00
 -- url     : https://prove2.me/theorems/a6b355ec-3827-5f70-9487-5001ae8f6793

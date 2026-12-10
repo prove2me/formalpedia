@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_29.Thm_GlobalTheory_OneMeasDim_two_mul_card_pairs_le
 -- name    : GlobalTheory.OneMeasDim.two_mul_card_pairs_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:22:25.092614+00:00
 -- url     : https://prove2.me/theorems/57295381-f8fc-56b1-9a42-4793325e2d50

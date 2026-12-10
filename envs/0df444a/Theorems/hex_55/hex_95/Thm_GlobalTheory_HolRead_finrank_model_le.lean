@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_95.Thm_GlobalTheory_HolRead_finrank_model_le
 -- name    : GlobalTheory.HolRead.finrank_model_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:17.076533+00:00
 -- url     : https://prove2.me/theorems/55956176-a8bc-58d0-bf88-6f1330021cf2

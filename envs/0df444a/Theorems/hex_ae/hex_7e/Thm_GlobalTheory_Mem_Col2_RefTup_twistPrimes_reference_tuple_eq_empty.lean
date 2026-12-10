@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_7e.Thm_GlobalTheory_Mem_Col2_RefTup_twistPrimes_reference_tuple_eq_empty
 -- name    : GlobalTheory.Mem.Col2.RefTup.twistPrimes_reference_tuple_eq_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:45:40.193892+00:00
 -- url     : https://prove2.me/theorems/ae7e824f-e2ee-5002-9169-a7bb43955203

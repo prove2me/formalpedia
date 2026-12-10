@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ac.Thm_GlobalTheory_DblScal_scalW_main
 -- name    : GlobalTheory.DblScal.scalW_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:54:15.170891+00:00
 -- url     : https://prove2.me/theorems/6fac077c-ae36-58f5-ba38-c2a984efb366

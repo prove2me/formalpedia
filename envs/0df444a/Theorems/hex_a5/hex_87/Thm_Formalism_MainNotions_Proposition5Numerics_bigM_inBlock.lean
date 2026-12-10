@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_87.Thm_Formalism_MainNotions_Proposition5Numerics_bigM_inBlock
 -- name    : Formalism.MainNotions.Proposition5Numerics.bigM_inBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:41:26.183722+00:00
 -- url     : https://prove2.me/theorems/a5873183-aa51-53ce-aa3b-cb8d4548fd95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_72.Thm_GlobalTheory_Mem_ChiDVal_ideles_snd_inv_mul
 -- name    : GlobalTheory.Mem.ChiDVal.ideles_snd_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:31:13.399562+00:00
 -- url     : https://prove2.me/theorems/8b729712-64c9-5ccb-b7a0-7bfa0b411697

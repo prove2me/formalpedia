@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_78.Thm_GlobalTheory_SubClosure_exists_cell
 -- name    : GlobalTheory.SubClosure.exists_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:20:56.15167+00:00
 -- url     : https://prove2.me/theorems/0678802d-81a2-57be-aee3-1af40ca7c3d5

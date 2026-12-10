@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_7e.Thm_GlobalTheory_KJRealOnb_det_inB
 -- name    : GlobalTheory.KJRealOnb.det_inB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:12:46.947553+00:00
 -- url     : https://prove2.me/theorems/237ed0d1-9042-5b0c-b2c7-8f109d673f26

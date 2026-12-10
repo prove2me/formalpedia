@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_2a.Thm_GlobalTheory_SquareAgree_KerPCpt_isHecke_quot
 -- name    : GlobalTheory.SquareAgree.KerPCpt.isHecke_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:38:21.904519+00:00
 -- url     : https://prove2.me/theorems/352a4f2e-d64b-5c8a-9e72-067d55546c75

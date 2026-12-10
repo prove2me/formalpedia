@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_79.Thm_GlobalTheory_CompanionTheory_MM_npow_add_of
 -- name    : GlobalTheory.CompanionTheory.MM.npow_add_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:31:20.554341+00:00
 -- url     : https://prove2.me/theorems/7e799002-8bda-5552-a58f-45f77b134462

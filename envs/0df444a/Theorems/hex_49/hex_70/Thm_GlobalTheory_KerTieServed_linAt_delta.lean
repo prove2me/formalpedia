@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_70.Thm_GlobalTheory_KerTieServed_linAt_delta
 -- name    : GlobalTheory.KerTieServed.linAt_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:21:29.753124+00:00
 -- url     : https://prove2.me/theorems/4970ae0b-e992-5b62-9e9a-ff91e289710b

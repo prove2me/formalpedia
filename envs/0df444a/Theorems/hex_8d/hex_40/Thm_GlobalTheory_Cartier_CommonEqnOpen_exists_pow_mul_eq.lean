@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_40.Thm_GlobalTheory_Cartier_CommonEqnOpen_exists_pow_mul_eq
 -- name    : GlobalTheory.Cartier.CommonEqnOpen.exists_pow_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:52:44.993756+00:00
 -- url     : https://prove2.me/theorems/8d408100-6483-5b1c-9b29-03364ffa6590

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e0.Thm_UpperTheory_exists_invariant_perfect_pairing_nablaSq_dualWeyl
 -- name    : UpperTheory.exists_invariant_perfect_pairing_nablaSq_dualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:08:44.325536+00:00
 -- url     : https://prove2.me/theorems/aae0741b-0cb8-5647-b5c1-404995a5221b

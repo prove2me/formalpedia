@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_d9.Thm_GlobalTheory_CompanionTheory_PerfVB_liftSemi_cT_bijective
 -- name    : GlobalTheory.CompanionTheory.PerfVB.liftSemi_cT_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:07:14.26124+00:00
 -- url     : https://prove2.me/theorems/63d93df5-564c-5d8c-ae49-035eadc9463c

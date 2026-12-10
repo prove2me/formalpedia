@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_cf.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_plMon_Bno
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.plMon_Bno
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:09:25.649698+00:00
 -- url     : https://prove2.me/theorems/7fcfbf61-a2b7-5db7-a1ae-b542cced8b15

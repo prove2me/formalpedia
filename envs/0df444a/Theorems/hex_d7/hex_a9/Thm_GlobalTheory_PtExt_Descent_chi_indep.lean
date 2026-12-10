@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a9.Thm_GlobalTheory_PtExt_Descent_chi_indep
 -- name    : GlobalTheory.PtExt.Descent.chi_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:06:13.908253+00:00
 -- url     : https://prove2.me/theorems/d7a92f02-8361-5743-ba0e-dbb93a72326e

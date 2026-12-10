@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fe.Thm_GlobalTheory_RowDivMem_PSh_rowGen_X
 -- name    : GlobalTheory.RowDivMem.PSh_rowGen_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:02:27.516712+00:00
 -- url     : https://prove2.me/theorems/e6fede82-7da4-5f97-b92e-ce75e62506b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d0.Thm_GlobalTheory_OneKernelSpan_series_level
 -- name    : GlobalTheory.OneKernelSpan.series_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:30:36.338538+00:00
 -- url     : https://prove2.me/theorems/d3d0582a-0c09-5dff-a36f-421d7e25ed1d

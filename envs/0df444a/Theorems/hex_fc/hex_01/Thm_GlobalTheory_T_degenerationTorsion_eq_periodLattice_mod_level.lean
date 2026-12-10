@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_01.Thm_GlobalTheory_T_degenerationTorsion_eq_periodLattice_mod_level
 -- name    : GlobalTheory.T.degenerationTorsion_eq_periodLattice_mod_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:20:27.993427+00:00
 -- url     : https://prove2.me/theorems/fc01922c-dd72-5686-baf0-b034f18b8e3c

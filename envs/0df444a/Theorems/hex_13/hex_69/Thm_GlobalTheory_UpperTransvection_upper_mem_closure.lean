@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_69.Thm_GlobalTheory_UpperTransvection_upper_mem_closure
 -- name    : GlobalTheory.UpperTransvection.upper_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:10:44.173684+00:00
 -- url     : https://prove2.me/theorems/1369e7d4-3bf6-5386-9e30-dd9f0803b30e

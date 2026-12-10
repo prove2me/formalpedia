@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_81.Thm_GlobalTheory_T_picard_group_of_field_trivial
 -- name    : GlobalTheory.T.picard_group_of_field_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:59:58.037798+00:00
 -- url     : https://prove2.me/theorems/4a81f312-1425-5933-80d5-dac6619fd0cb

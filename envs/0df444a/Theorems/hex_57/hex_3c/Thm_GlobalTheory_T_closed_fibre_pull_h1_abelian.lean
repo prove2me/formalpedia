@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3c.Thm_GlobalTheory_T_closed_fibre_pull_h1_abelian
 -- name    : GlobalTheory.T.closed_fibre_pull_h1_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:16:54.687356+00:00
 -- url     : https://prove2.me/theorems/573cc525-2021-533f-af4b-ce4f3c98a9c5

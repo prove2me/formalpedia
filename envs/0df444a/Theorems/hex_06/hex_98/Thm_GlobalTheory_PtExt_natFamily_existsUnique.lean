@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_98.Thm_GlobalTheory_PtExt_natFamily_existsUnique
 -- name    : GlobalTheory.PtExt.natFamily_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:18:20.250162+00:00
 -- url     : https://prove2.me/theorems/0698f9c3-904a-5090-9d63-4a52fe4ad45c

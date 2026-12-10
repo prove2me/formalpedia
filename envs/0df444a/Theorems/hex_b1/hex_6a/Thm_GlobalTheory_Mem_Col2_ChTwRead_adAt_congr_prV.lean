@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_6a.Thm_GlobalTheory_Mem_Col2_ChTwRead_adAt_congr_prV
 -- name    : GlobalTheory.Mem.Col2.ChTwRead.adAt_congr_prV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:27:43.408398+00:00
 -- url     : https://prove2.me/theorems/b16afc7f-525b-5be2-a986-9e1024a1ee53

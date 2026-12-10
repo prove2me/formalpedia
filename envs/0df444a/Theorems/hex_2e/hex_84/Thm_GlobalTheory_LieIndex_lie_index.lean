@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_84.Thm_GlobalTheory_LieIndex_lie_index
 -- name    : GlobalTheory.LieIndex.lie_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:05:19.320489+00:00
 -- url     : https://prove2.me/theorems/2e8456ce-85dc-50ae-b8ad-14e49a0b2158

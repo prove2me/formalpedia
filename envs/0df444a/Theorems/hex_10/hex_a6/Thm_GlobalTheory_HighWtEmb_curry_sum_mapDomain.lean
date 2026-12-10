@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a6.Thm_GlobalTheory_HighWtEmb_curry_sum_mapDomain
 -- name    : GlobalTheory.HighWtEmb.curry_sum_mapDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:36:28.361861+00:00
 -- url     : https://prove2.me/theorems/10a6a843-bb8d-5043-a9c0-931dd2c8435a

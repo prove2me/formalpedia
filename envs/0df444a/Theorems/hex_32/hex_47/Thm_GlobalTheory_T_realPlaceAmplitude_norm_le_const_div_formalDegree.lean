@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_47.Thm_GlobalTheory_T_realPlaceAmplitude_norm_le_const_div_formalDegree
 -- name    : GlobalTheory.T.realPlaceAmplitude_norm_le_const_div_formalDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:57:50.024338+00:00
 -- url     : https://prove2.me/theorems/3247b878-81b8-501e-9312-9b8d2448aae5

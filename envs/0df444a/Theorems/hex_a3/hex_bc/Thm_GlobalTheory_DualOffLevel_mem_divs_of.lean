@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_bc.Thm_GlobalTheory_DualOffLevel_mem_divs_of
 -- name    : GlobalTheory.DualOffLevel.mem_divs_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:15:19.849371+00:00
 -- url     : https://prove2.me/theorems/a3bccac3-bc88-5d7d-89bf-78e48e5c343d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4a.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_hasRes_one
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.hasRes_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:35:16.968426+00:00
 -- url     : https://prove2.me/theorems/b54aa182-6df5-5d56-b4ec-5dcd0bd784de

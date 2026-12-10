@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b3.Thm_GlobalTheory_UkPart_conj_sub
 -- name    : GlobalTheory.UkPart.conj_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:01:00.673719+00:00
 -- url     : https://prove2.me/theorems/67b3ce0b-2510-53c0-8f33-5d8e46c282da

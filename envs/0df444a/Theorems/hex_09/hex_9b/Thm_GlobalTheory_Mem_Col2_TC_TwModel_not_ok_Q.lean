@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9b.Thm_GlobalTheory_Mem_Col2_TC_TwModel_not_ok_Q
 -- name    : GlobalTheory.Mem.Col2.TC.TwModel.not_ok_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:31:09.526207+00:00
 -- url     : https://prove2.me/theorems/099bbf46-a66c-569a-8cf9-63f565c3d9b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_24.Thm_GlobalTheory_SquareAlg_fockVector_product_mem_algebraicVectors
 -- name    : GlobalTheory.SquareAlg.fockVector_product_mem_algebraicVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:25:00.735996+00:00
 -- url     : https://prove2.me/theorems/70242006-df92-5425-9e3b-af60a4cd52be

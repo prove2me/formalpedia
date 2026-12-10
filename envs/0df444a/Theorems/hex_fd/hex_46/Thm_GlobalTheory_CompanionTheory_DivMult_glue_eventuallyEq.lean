@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_46.Thm_GlobalTheory_CompanionTheory_DivMult_glue_eventuallyEq
 -- name    : GlobalTheory.CompanionTheory.DivMult.glue_eventuallyEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:24:56.531724+00:00
 -- url     : https://prove2.me/theorems/fd462db0-e44b-51b3-9656-88d4f095df0b

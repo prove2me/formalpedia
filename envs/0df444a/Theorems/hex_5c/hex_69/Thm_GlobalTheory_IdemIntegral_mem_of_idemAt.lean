@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_69.Thm_GlobalTheory_IdemIntegral_mem_of_idemAt
 -- name    : GlobalTheory.IdemIntegral.mem_of_idemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:49:54.350309+00:00
 -- url     : https://prove2.me/theorems/5c69462c-8479-58a5-bdbb-943e90494d46

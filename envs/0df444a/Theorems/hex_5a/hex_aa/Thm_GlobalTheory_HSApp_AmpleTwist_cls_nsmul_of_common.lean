@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_aa.Thm_GlobalTheory_HSApp_AmpleTwist_cls_nsmul_of_common
 -- name    : GlobalTheory.HSApp.AmpleTwist.cls_nsmul_of_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:55:36.742483+00:00
 -- url     : https://prove2.me/theorems/5aaadc08-b06e-5ed5-a154-25aefc402e04

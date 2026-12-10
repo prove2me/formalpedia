@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c2.Thm_GlobalTheory_BaseChain_levChi_datYt_base
 -- name    : GlobalTheory.BaseChain.levChi_datYt_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:46:01.862006+00:00
 -- url     : https://prove2.me/theorems/17c2ae6e-22fb-558a-bd8b-2b792e06915c

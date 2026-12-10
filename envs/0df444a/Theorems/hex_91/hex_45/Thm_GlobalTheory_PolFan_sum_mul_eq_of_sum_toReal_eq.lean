@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_45.Thm_GlobalTheory_PolFan_sum_mul_eq_of_sum_toReal_eq
 -- name    : GlobalTheory.PolFan.sum_mul_eq_of_sum_toReal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:15:20.395377+00:00
 -- url     : https://prove2.me/theorems/9145129f-f15f-50e4-ba79-06847b33b744

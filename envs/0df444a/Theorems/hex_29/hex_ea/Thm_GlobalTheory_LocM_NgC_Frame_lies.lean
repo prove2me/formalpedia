@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ea.Thm_GlobalTheory_LocM_NgC_Frame_lies
 -- name    : GlobalTheory.LocM.NgC.Frame.lies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:13:42.098897+00:00
 -- url     : https://prove2.me/theorems/29ea8f83-1cc9-5e24-b2ec-865bcc26aa6c

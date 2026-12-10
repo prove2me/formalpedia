@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_fd.Thm_GlobalTheory_HSApp_GramFrame_cnorm_map_conj_mulVec
 -- name    : GlobalTheory.HSApp.GramFrame.cnorm_map_conj_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:57:06.106412+00:00
 -- url     : https://prove2.me/theorems/d4fddc69-5130-5f66-9213-d6e7f1849c45

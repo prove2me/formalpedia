@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_40.Thm_GlobalTheory_ShareOn_Reading_exists_ext_embedding
 -- name    : GlobalTheory.ShareOn.Reading.exists_ext_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:38:01.019234+00:00
 -- url     : https://prove2.me/theorems/2040db1d-1a04-58aa-b8b5-e61eae8345ed

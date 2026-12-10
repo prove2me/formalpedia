@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_93.Thm_GlobalTheory_CompanionTheory_StdChart_conj_unitary
 -- name    : GlobalTheory.CompanionTheory.StdChart.conj_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:56:15.74786+00:00
 -- url     : https://prove2.me/theorems/9393c737-28ca-5077-a6f3-5d14e71f9f25

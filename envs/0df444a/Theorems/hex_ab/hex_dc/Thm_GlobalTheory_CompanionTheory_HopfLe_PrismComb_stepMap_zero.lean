@@ -1,0 +1,31 @@
+-- Prove2me | Theorems.hex_ab.hex_dc.Thm_GlobalTheory_CompanionTheory_HopfLe_PrismComb_stepMap_zero
+-- name    : GlobalTheory.CompanionTheory.HopfLe.PrismComb.stepMap_zero
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-12-10T13:53:45.26535+00:00
+-- url     : https://prove2.me/theorems/abdc86d6-f43c-546a-896d-0833b0e8fa70
+-- title:
+--   Prism Comb: step Map zero
+-- statement:
+--   The Prism Comb construction uses the step Map zero property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ValSuccAbove.lean#L80-L83
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ValSuccAbove.lean#L80-L83
+
+import Mathlib
+import Definitions.hex_08.hex_ec.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BisimplicialActionSecondFactor
+import Definitions.hex_f0.hex_1c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ValSuccAbove
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory TensorProduct GlobalTheory.CatCoh MainStatements.Hodge GlobalTheory.CompanionTheory.HodgeCx GlobalTheory.CompanionTheory.HopfLe
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.HopfLe GlobalTheory.CompanionTheory.HopfLe.PrismComb
+
+theorem GlobalTheory.CompanionTheory.HopfLe.PrismComb.stepMap_zero (q : ℕ) : stepMap q 0 = cst (q + 1) 1 := by sorry

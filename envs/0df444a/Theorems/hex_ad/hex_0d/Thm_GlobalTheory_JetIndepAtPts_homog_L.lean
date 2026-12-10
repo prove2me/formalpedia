@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_0d.Thm_GlobalTheory_JetIndepAtPts_homog_L
 -- name    : GlobalTheory.JetIndepAtPts.homog_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:52:00.895805+00:00
 -- url     : https://prove2.me/theorems/ad0de9f5-1a7b-56c9-8368-0d10f5d5b6bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_89.Thm_GlobalTheory_DilChi_natCast_mem_conjPl
 -- name    : GlobalTheory.DilChi.natCast_mem_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:07:34.474153+00:00
 -- url     : https://prove2.me/theorems/ed890884-5493-5078-a9e5-a4b90b80e411

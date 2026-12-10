@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_03.Thm_GlobalTheory_CompanionTheory_SmallLift_isPullback_second_cohomology_of_eq
 -- name    : GlobalTheory.CompanionTheory.SmallLift.isPullback_second_cohomology_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:15:46.309578+00:00
 -- url     : https://prove2.me/theorems/a1035ff7-6e92-5a25-8ac5-d954a8f2806f

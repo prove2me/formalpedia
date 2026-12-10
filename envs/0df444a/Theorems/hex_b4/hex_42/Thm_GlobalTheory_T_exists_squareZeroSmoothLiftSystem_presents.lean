@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_42.Thm_GlobalTheory_T_exists_squareZeroSmoothLiftSystem_presents
 -- name    : GlobalTheory.T.exists_squareZeroSmoothLiftSystem_presents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:21:18.140705+00:00
 -- url     : https://prove2.me/theorems/b442c4cf-78d8-51d1-b130-bf47454e47bc

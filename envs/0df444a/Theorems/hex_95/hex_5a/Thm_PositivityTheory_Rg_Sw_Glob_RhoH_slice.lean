@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5a.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_slice
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:16:17.720671+00:00
 -- url     : https://prove2.me/theorems/955a8448-d87d-5cd3-8674-9dc8a7a73319

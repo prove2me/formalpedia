@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_bb.Thm_GlobalTheory_T_glue_openCharts_additiveFamilies_representing
 -- name    : GlobalTheory.T.glue_openCharts_additiveFamilies_representing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:23:08.538335+00:00
 -- url     : https://prove2.me/theorems/bcbb83b2-dc8b-5efc-bfdb-9074740550fc

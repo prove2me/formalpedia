@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_08.Thm_GlobalTheory_SplitDec_int_iff
 -- name    : GlobalTheory.SplitDec.int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:28:52.479727+00:00
 -- url     : https://prove2.me/theorems/ad08cc1b-fe3a-597f-9a64-049ba69dd7c3

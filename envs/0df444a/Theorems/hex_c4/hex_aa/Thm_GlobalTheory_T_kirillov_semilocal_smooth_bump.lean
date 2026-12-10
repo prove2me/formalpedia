@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_aa.Thm_GlobalTheory_T_kirillov_semilocal_smooth_bump
 -- name    : GlobalTheory.T.kirillov_semilocal_smooth_bump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:10:27.028975+00:00
 -- url     : https://prove2.me/theorems/c4aa2565-6a85-5a3a-8a30-9b0e9fb70d82

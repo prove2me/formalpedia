@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ec.Thm_GlobalTheory_T_exists_nef_big_of_class_eq_smul_add_smul
 -- name    : GlobalTheory.T.exists_nef_big_of_class_eq_smul_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:58:12.115325+00:00
 -- url     : https://prove2.me/theorems/62ec2237-1467-5046-8c59-2856b30f40a7

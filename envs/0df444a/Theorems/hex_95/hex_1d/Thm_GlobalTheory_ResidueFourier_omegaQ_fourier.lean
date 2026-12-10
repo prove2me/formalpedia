@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_1d.Thm_GlobalTheory_ResidueFourier_omegaQ_fourier
 -- name    : GlobalTheory.ResidueFourier.omegaQ_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:20:27.743667+00:00
 -- url     : https://prove2.me/theorems/951d2b5e-b546-5461-960c-efdd30c3c4c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ca.Thm_GlobalTheory_T_crystallineCocycleCotangentValue_baseChange_natural
 -- name    : GlobalTheory.T.crystallineCocycleCotangentValue_baseChange_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:07:14.198258+00:00
 -- url     : https://prove2.me/theorems/2ecadf4b-0e5e-5e26-bcb2-590db1005600

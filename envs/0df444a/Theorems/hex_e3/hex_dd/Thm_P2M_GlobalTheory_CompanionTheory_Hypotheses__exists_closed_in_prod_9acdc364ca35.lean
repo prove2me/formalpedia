@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_dd.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__exists_closed_in_prod_9acdc364ca35
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__exists_closed_in_prod_9acdc364ca35
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:23:09.232479+00:00
 -- url     : https://prove2.me/theorems/e3dd98c2-72e2-5407-9381-c97fd489bf37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_6b.Thm_GlobalTheory_Mem_Col2_TC_fm_sg_eq
 -- name    : GlobalTheory.Mem.Col2.TC.fm_sg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:18:00.698581+00:00
 -- url     : https://prove2.me/theorems/866badb8-9c7c-5e8d-bf54-0ff7447a2de8

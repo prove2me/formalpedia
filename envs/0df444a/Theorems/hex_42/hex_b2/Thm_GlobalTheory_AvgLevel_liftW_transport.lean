@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b2.Thm_GlobalTheory_AvgLevel_liftW_transport
 -- name    : GlobalTheory.AvgLevel.liftW_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:40:38.125239+00:00
 -- url     : https://prove2.me/theorems/42b29d7c-4e7d-5312-9f54-7c55d9f15554

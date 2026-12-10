@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_76.Thm_GlobalTheory_PtExt_NatGlue_locR_comp
 -- name    : GlobalTheory.PtExt.NatGlue.locR_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:24:13.5724+00:00
 -- url     : https://prove2.me/theorems/b5769cac-9d34-5da9-baac-4c071894acdf

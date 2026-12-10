@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c0.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_LawPf_continuous_S
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.LawPf.continuous_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:58:05.079636+00:00
 -- url     : https://prove2.me/theorems/25c06698-3669-5268-8a88-58a5d94592ae

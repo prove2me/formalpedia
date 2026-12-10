@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_2f.Thm_GlobalTheory_CompanionTheory_KerPull_Kernel_isCommMonObj_of_isKernel
 -- name    : GlobalTheory.CompanionTheory.KerPull.Kernel.isCommMonObj_of_isKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:14:14.895946+00:00
 -- url     : https://prove2.me/theorems/3a2fc0d4-66cc-598e-858e-e4f7955cc845

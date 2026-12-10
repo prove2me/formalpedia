@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_6c.Thm_GlobalTheory_T_nonvanishingLocus_extend_from_big_open
 -- name    : GlobalTheory.T.nonvanishingLocus_extend_from_big_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:20:41.558712+00:00
 -- url     : https://prove2.me/theorems/9a6c0151-9ccb-53d3-b177-c11c7277ccd2

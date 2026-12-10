@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f3.Thm_GlobalTheory_T_polarized_fibre_hermitian_rigid_data
 -- name    : GlobalTheory.T.polarized_fibre_hermitian_rigid_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:25:48.560943+00:00
 -- url     : https://prove2.me/theorems/c9f30cf5-2c49-58c4-b8cd-97b0dff53976

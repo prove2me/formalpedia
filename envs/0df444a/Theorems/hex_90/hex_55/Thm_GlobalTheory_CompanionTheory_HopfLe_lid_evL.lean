@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_55.Thm_GlobalTheory_CompanionTheory_HopfLe_lid_evL
 -- name    : GlobalTheory.CompanionTheory.HopfLe.lid_evL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:19:03.853479+00:00
 -- url     : https://prove2.me/theorems/9055f13f-03bd-5e34-86ee-2c3ce278f970

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5a.Thm_GlobalTheory_CompanionTheory_PerfVB_projective_of_genInverse_of_exact
 -- name    : GlobalTheory.CompanionTheory.PerfVB.projective_of_genInverse_of_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:24:25.782725+00:00
 -- url     : https://prove2.me/theorems/745a2258-8642-5ed3-bbff-f3a78681ad9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_db.Thm_GlobalTheory_RowDivMem_PSh_one
 -- name    : GlobalTheory.RowDivMem.PSh.one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:36:12.968578+00:00
 -- url     : https://prove2.me/theorems/63db8dde-22ca-56cf-852b-a38c2bb0502e

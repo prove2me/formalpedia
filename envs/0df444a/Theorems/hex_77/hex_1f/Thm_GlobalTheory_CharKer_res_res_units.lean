@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_1f.Thm_GlobalTheory_CharKer_res_res_units
 -- name    : GlobalTheory.CharKer.res_res_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:15:49.661638+00:00
 -- url     : https://prove2.me/theorems/771fb305-eb4f-560f-8ffc-3019261915c2

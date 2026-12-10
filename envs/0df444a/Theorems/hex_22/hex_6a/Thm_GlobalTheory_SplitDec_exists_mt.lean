@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_6a.Thm_GlobalTheory_SplitDec_exists_mt
 -- name    : GlobalTheory.SplitDec.exists_mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:57:05.867506+00:00
 -- url     : https://prove2.me/theorems/226ac409-a844-5b97-9224-e1c16328b315

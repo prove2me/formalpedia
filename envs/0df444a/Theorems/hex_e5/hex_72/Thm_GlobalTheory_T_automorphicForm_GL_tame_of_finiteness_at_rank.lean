@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_72.Thm_GlobalTheory_T_automorphicForm_GL_tame_of_finiteness_at_rank
 -- name    : GlobalTheory.T.automorphicForm_GL_tame_of_finiteness_at_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:27:08.143964+00:00
 -- url     : https://prove2.me/theorems/e5722bcf-368a-5000-90ac-5c8f54a2b2c4

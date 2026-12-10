@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e2.Thm_GlobalTheory_T_translate_section_values_bounded_integral_tangent
 -- name    : GlobalTheory.T.translate_section_values_bounded_integral_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:27:11.982334+00:00
 -- url     : https://prove2.me/theorems/56e25730-160b-5753-a094-fb3e37fbf4d1

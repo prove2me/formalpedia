@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_29.Thm_GlobalTheory_Mem_R3_TwistedPlaceExtensions_coe_cO
 -- name    : GlobalTheory.Mem.R3.TwistedPlaceExtensions.coe_cO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:56:50.180037+00:00
 -- url     : https://prove2.me/theorems/ec29be18-128b-5666-a005-fb501dbccfc9

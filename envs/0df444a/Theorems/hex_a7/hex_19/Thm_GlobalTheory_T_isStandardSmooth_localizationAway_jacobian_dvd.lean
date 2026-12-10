@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_19.Thm_GlobalTheory_T_isStandardSmooth_localizationAway_jacobian_dvd
 -- name    : GlobalTheory.T.isStandardSmooth_localizationAway_jacobian_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:16:37.800626+00:00
 -- url     : https://prove2.me/theorems/a719ba8d-f31d-5383-a725-3eae805d9536

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c0.Thm_GlobalTheory_MBLow_TanExp_fst_U
 -- name    : GlobalTheory.MBLow.TanExp.fst_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:19:36.036468+00:00
 -- url     : https://prove2.me/theorems/e3c08fa9-0999-5f8a-918a-358c1900d26b

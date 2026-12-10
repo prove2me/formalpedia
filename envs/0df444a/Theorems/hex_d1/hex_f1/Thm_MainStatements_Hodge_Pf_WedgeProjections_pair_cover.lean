@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f1.Thm_MainStatements_Hodge_Pf_WedgeProjections_pair_cover
 -- name    : MainStatements.Hodge.Pf.WedgeProjections.pair_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:58:34.272358+00:00
 -- url     : https://prove2.me/theorems/d1f1bfab-24fd-529e-91a6-b06c79e921a7

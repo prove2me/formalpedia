@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6f.Thm_GlobalTheory_ProjBlowup_exists_isNBlow
 -- name    : GlobalTheory.ProjBlowup.exists_isNBlow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:11:35.312997+00:00
 -- url     : https://prove2.me/theorems/e46f602d-75de-5af5-93d5-19d460a7212a

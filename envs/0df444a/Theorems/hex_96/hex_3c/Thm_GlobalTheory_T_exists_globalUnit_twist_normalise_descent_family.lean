@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_3c.Thm_GlobalTheory_T_exists_globalUnit_twist_normalise_descent_family
 -- name    : GlobalTheory.T.exists_globalUnit_twist_normalise_descent_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:24:59.378858+00:00
 -- url     : https://prove2.me/theorems/963cba65-7e6e-5756-a143-aa206d4eadc3

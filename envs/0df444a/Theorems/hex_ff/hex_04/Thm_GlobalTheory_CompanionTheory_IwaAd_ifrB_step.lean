@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_04.Thm_GlobalTheory_CompanionTheory_IwaAd_ifrB_step
 -- name    : GlobalTheory.CompanionTheory.IwaAd.ifrB_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:34:41.710487+00:00
 -- url     : https://prove2.me/theorems/ff04ba83-bed6-5b98-b779-4a4315f64de5

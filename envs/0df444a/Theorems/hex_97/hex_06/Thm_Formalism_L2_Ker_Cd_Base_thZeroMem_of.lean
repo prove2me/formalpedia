@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_06.Thm_Formalism_L2_Ker_Cd_Base_thZeroMem_of
 -- name    : Formalism.L2.Ker.Cd.Base.thZeroMem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:09:03.836096+00:00
 -- url     : https://prove2.me/theorems/9706957b-b461-5ca1-8051-a1ba67b371d3

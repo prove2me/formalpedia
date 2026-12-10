@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_fb.Thm_GlobalTheory_PullCocycle_rho_inv_rho
 -- name    : GlobalTheory.PullCocycle.rho_inv_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:36:47.159962+00:00
 -- url     : https://prove2.me/theorems/98fbdaf2-9084-5944-bf26-6921623ff7b3

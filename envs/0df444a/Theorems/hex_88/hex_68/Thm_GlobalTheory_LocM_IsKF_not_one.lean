@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_68.Thm_GlobalTheory_LocM_IsKF_not_one
 -- name    : GlobalTheory.LocM.IsKF.not_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:05:54.148163+00:00
 -- url     : https://prove2.me/theorems/886832ce-de25-50c6-b2e7-3c2bb272047b

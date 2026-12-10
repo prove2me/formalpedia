@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ce.Thm_GlobalTheory_Mem_Top_Bl_LayerTwoModel_tauRec_stages
 -- name    : GlobalTheory.Mem.Top.Bl.LayerTwoModel.tauRec_stages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:58:57.400026+00:00
 -- url     : https://prove2.me/theorems/c5ced82f-add7-5552-a3ea-f5f456008edd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_7a.Thm_Formalism_MainNotions_PairMembershipBlocks_Fdig_mul_ex
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Fdig_mul_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:43:40.666826+00:00
 -- url     : https://prove2.me/theorems/a77a7aa9-7267-5f8b-a4cd-206a7169ad5c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_77.Thm_GlobalTheory_T_isColimit_spec_quotient_complementary_idempotents
 -- name    : GlobalTheory.T.isColimit_spec_quotient_complementary_idempotents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:29:24.339537+00:00
 -- url     : https://prove2.me/theorems/b277eeb5-c159-5dad-b8fe-dff9a0dac02e

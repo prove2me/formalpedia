@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_68.Thm_GlobalTheory_T_places_over_real_subfield_split
 -- name    : GlobalTheory.T.places_over_real_subfield_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:13:20.09848+00:00
 -- url     : https://prove2.me/theorems/3d681354-f662-5ede-b259-83b118476057

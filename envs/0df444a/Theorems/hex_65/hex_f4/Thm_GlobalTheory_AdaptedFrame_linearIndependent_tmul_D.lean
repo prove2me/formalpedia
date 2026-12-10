@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f4.Thm_GlobalTheory_AdaptedFrame_linearIndependent_tmul_D
 -- name    : GlobalTheory.AdaptedFrame.linearIndependent_tmul_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:34:09.668985+00:00
 -- url     : https://prove2.me/theorems/65f4f8c1-2bc4-505a-a23a-6785fcf3da1b

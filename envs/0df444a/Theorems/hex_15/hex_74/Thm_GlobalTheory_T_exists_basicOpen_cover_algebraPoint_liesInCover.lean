@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_74.Thm_GlobalTheory_T_exists_basicOpen_cover_algebraPoint_liesInCover
 -- name    : GlobalTheory.T.exists_basicOpen_cover_algebraPoint_liesInCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:00:59.870147+00:00
 -- url     : https://prove2.me/theorems/157401f2-0174-5d0d-a169-ee5b272e2c5c

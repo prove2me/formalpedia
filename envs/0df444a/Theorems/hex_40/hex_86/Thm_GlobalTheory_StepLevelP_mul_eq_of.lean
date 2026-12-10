@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_86.Thm_GlobalTheory_StepLevelP_mul_eq_of
 -- name    : GlobalTheory.StepLevelP.mul_eq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:43:21.067728+00:00
 -- url     : https://prove2.me/theorems/408654dc-f84c-541a-996f-947558664d07

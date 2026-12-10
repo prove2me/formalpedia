@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e0.Thm_Formalism_MainNotions_PairMembershipBlocks_derLev
 -- name    : Formalism.MainNotions.PairMembershipBlocks.derLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:35:51.343568+00:00
 -- url     : https://prove2.me/theorems/00e0e0b5-71be-5d06-aa19-8298de653b9c

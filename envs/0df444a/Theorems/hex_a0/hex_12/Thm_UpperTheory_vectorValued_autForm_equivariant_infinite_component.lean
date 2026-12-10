@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_12.Thm_UpperTheory_vectorValued_autForm_equivariant_infinite_component
 -- name    : UpperTheory.vectorValued_autForm_equivariant_infinite_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:57:23.719034+00:00
 -- url     : https://prove2.me/theorems/a0124de6-0783-501d-a860-933b33749180

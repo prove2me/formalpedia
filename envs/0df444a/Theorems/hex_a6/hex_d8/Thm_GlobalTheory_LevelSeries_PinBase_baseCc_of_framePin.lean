@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d8.Thm_GlobalTheory_LevelSeries_PinBase_baseCc_of_framePin
 -- name    : GlobalTheory.LevelSeries.PinBase.baseCc_of_framePin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:54:47.273394+00:00
 -- url     : https://prove2.me/theorems/a6d84a1b-e285-5e60-b52f-59a951021d65

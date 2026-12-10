@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_30.Thm_GlobalTheory_Obs_PrimitivePullback_isPullO2_smul
 -- name    : GlobalTheory.Obs.PrimitivePullback.isPullO2_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:32:27.643825+00:00
 -- url     : https://prove2.me/theorems/c1306ccf-0498-5ba7-acee-0bcbb301dc5b

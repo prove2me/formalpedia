@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_5c.Thm_GlobalTheory_CompanionTheory_HopfLe_bisimplicial_action_second_factor
 -- name    : GlobalTheory.CompanionTheory.HopfLe.bisimplicial_action_second_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:33:30.050195+00:00
 -- url     : https://prove2.me/theorems/135c6587-074c-579a-8666-a9a8baf0fa9c

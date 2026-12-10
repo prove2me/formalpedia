@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e6.Thm_GlobalTheory_ValSchur_IsFock_pos
 -- name    : GlobalTheory.ValSchur.IsFock.pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:22:39.35242+00:00
 -- url     : https://prove2.me/theorems/dbe6e56b-d6f9-5f5f-b42c-929ce03d68e7

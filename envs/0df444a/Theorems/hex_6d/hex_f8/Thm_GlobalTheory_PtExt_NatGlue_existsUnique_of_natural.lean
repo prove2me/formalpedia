@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f8.Thm_GlobalTheory_PtExt_NatGlue_existsUnique_of_natural
 -- name    : GlobalTheory.PtExt.NatGlue.existsUnique_of_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:14:10.156195+00:00
 -- url     : https://prove2.me/theorems/6df86fc9-4e0b-5669-b883-d6b6d2f1421d

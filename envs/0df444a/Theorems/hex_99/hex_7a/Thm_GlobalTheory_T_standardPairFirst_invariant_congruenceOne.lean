@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_7a.Thm_GlobalTheory_T_standardPairFirst_invariant_congruenceOne
 -- name    : GlobalTheory.T.standardPairFirst_invariant_congruenceOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:06:44.584086+00:00
 -- url     : https://prove2.me/theorems/997a581c-0b3a-5b62-87ea-886b5bec0881

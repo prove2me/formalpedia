@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ca.Thm_GlobalTheory_twDat_psi_valuesIn_LL
 -- name    : GlobalTheory.twDat_psi_valuesIn_LL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:37:17.322344+00:00
 -- url     : https://prove2.me/theorems/4aca9c45-e36a-5e40-9514-2c9c0c4a2db6

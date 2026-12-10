@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_96.Thm_GlobalTheory_UPoinc_classSum_norm_eq_of_unique_least
 -- name    : GlobalTheory.UPoinc.classSum_norm_eq_of_unique_least
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:38:53.706651+00:00
 -- url     : https://prove2.me/theorems/cb96deb8-9ed9-58df-ad56-8a2cbbd32bf2

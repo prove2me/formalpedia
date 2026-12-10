@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c3.Thm_GlobalTheory_HSApp_modif_residueFieldMap_surjective
 -- name    : GlobalTheory.HSApp.modif_residueFieldMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:57:04.104949+00:00
 -- url     : https://prove2.me/theorems/5dc3779b-1321-5c15-a6dc-906d830ba2fb

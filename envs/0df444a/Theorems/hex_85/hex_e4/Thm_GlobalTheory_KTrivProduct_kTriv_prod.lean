@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e4.Thm_GlobalTheory_KTrivProduct_kTriv_prod
 -- name    : GlobalTheory.KTrivProduct.kTriv_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:53:52.528646+00:00
 -- url     : https://prove2.me/theorems/85e4dde2-b2a2-52af-9c8f-44b85658ddcb

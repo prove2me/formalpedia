@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_cc.Thm_GlobalTheory_CharConjFixed_cA_tmul
 -- name    : GlobalTheory.CharConjFixed.cA_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:50:32.720875+00:00
 -- url     : https://prove2.me/theorems/e8cce7ee-aa02-507f-8a16-000bb147b4f3

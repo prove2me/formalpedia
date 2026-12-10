@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_cf.Thm_GlobalTheory_GenCxPt_genSp_strK
 -- name    : GlobalTheory.GenCxPt.genSp_strK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:51:57.819961+00:00
 -- url     : https://prove2.me/theorems/5fcfbda0-5ed7-5b13-9d88-13ac7c67bffa

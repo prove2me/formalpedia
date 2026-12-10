@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_44.Thm_GlobalTheory_TraceLevelPf_lifts_of_datWp
 -- name    : GlobalTheory.TraceLevelPf.lifts_of_datWp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:46:13.637988+00:00
 -- url     : https://prove2.me/theorems/5a44710b-fdbf-5194-90ae-cbf601e2adb6

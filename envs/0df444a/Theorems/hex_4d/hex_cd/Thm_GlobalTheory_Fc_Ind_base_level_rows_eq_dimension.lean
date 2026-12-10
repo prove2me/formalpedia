@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_cd.Thm_GlobalTheory_Fc_Ind_base_level_rows_eq_dimension
 -- name    : GlobalTheory.Fc.Ind.base_level_rows_eq_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:29:29.271229+00:00
 -- url     : https://prove2.me/theorems/4dcd0510-f133-5158-b455-ccb059054af5

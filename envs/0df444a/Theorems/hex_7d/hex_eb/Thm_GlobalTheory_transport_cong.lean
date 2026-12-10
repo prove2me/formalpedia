@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_eb.Thm_GlobalTheory_transport_cong
 -- name    : GlobalTheory.transport_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:01:43.21715+00:00
 -- url     : https://prove2.me/theorems/7deb8c52-254a-5b6d-adcd-218a545a1bb2

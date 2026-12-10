@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_45.Thm_GlobalTheory_LastRed_integral_automorphic_rankZeroWittEmbedding
 -- name    : GlobalTheory.LastRed.integral_automorphic_rankZeroWittEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:51:27.349655+00:00
 -- url     : https://prove2.me/theorems/a2456647-684c-5b24-a679-745fa82470de

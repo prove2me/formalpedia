@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_5a.Thm_GlobalTheory_BaseRestrict_omPins_base
 -- name    : GlobalTheory.BaseRestrict.omPins_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:19:52.826801+00:00
 -- url     : https://prove2.me/theorems/075aa3f9-9184-579e-a02e-b5fb6dac2b4d

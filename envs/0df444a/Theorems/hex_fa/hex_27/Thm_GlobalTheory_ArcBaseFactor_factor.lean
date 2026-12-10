@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_27.Thm_GlobalTheory_ArcBaseFactor_factor
 -- name    : GlobalTheory.ArcBaseFactor.factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:48:51.136212+00:00
 -- url     : https://prove2.me/theorems/fa27cfbe-40e7-5174-b9fa-41fa7da6cc2a

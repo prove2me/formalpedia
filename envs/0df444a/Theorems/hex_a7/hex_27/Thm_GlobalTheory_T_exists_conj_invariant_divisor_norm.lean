@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_27.Thm_GlobalTheory_T_exists_conj_invariant_divisor_norm
 -- name    : GlobalTheory.T.exists_conj_invariant_divisor_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:15:09.937291+00:00
 -- url     : https://prove2.me/theorems/a727eba4-6783-560e-a348-e4861eb3f827

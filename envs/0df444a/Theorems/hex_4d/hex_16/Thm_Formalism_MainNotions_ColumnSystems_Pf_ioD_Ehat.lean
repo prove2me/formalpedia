@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_16.Thm_Formalism_MainNotions_ColumnSystems_Pf_ioD_Ehat
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ioD_Ehat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:35:53.63054+00:00
 -- url     : https://prove2.me/theorems/4d169bd3-530e-554c-a23c-4c6a727a8b17

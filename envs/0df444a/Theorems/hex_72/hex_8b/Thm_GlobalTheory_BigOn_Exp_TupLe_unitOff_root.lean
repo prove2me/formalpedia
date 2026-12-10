@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_8b.Thm_GlobalTheory_BigOn_Exp_TupLe_unitOff_root
 -- name    : GlobalTheory.BigOn.Exp.TupLe.unitOff_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:15:35.337661+00:00
 -- url     : https://prove2.me/theorems/728b4b1c-a0db-5c2e-baa7-25ab97d22254

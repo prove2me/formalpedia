@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_7f.Thm_GlobalTheory_ConstDescent_exists_fnOf_eq_of_algebraic
 -- name    : GlobalTheory.ConstDescent.exists_fnOf_eq_of_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:47:47.439484+00:00
 -- url     : https://prove2.me/theorems/d87f2fa4-bfe6-5ed9-bfb7-b72ef4b973d8

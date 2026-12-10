@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f5.Thm_GlobalTheory_SecJet_exists_mem_filt_jetFun_ne_zero
 -- name    : GlobalTheory.SecJet.exists_mem_filt_jetFun_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:41:52.029897+00:00
 -- url     : https://prove2.me/theorems/6af50a29-9385-5192-99c9-2e747b8a19d6

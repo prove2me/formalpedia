@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_6a.Thm_GlobalTheory_SumRowType_atN_sumE_up
 -- name    : GlobalTheory.SumRowType.atN_sumE_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:03:21.334902+00:00
 -- url     : https://prove2.me/theorems/de6a57fe-738f-536d-a0b2-b686bb431cf3

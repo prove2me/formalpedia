@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d5.Thm_GlobalTheory_LocBasisInt_norm_le_one_of_cols
 -- name    : GlobalTheory.LocBasisInt.norm_le_one_of_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:37:09.66986+00:00
 -- url     : https://prove2.me/theorems/5ad520d4-cf9f-5508-b399-2bb2be5349af

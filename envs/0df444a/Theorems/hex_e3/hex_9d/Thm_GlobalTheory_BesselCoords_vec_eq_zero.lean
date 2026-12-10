@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_9d.Thm_GlobalTheory_BesselCoords_vec_eq_zero
 -- name    : GlobalTheory.BesselCoords.vec_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:20:12.10959+00:00
 -- url     : https://prove2.me/theorems/e39dcb72-e0f8-57f6-bfa2-c70fc09c5454

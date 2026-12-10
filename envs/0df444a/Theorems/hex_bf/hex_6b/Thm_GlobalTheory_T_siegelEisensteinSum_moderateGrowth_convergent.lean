@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6b.Thm_GlobalTheory_T_siegelEisensteinSum_moderateGrowth_convergent
 -- name    : GlobalTheory.T.siegelEisensteinSum_moderateGrowth_convergent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:22:51.973964+00:00
 -- url     : https://prove2.me/theorems/bf6b2bc3-5e78-58e0-b4f3-0014fc0609d4

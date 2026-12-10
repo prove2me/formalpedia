@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ca.Thm_GlobalTheory_Mem_Top_ReW_gensJ_algebraic
 -- name    : GlobalTheory.Mem.Top.ReW.gensJ_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:52:02.040014+00:00
 -- url     : https://prove2.me/theorems/2ccaeba9-da96-5621-8432-ed794752a6ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c1.Thm_GlobalTheory_IdemSumLoc_mul_mem
 -- name    : GlobalTheory.IdemSumLoc.mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:25:52.979028+00:00
 -- url     : https://prove2.me/theorems/b7c123f4-ef5e-5c77-a291-5566a94de0c2

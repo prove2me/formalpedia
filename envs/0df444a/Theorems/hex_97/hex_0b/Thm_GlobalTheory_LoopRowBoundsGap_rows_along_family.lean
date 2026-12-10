@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_0b.Thm_GlobalTheory_LoopRowBoundsGap_rows_along_family
 -- name    : GlobalTheory.LoopRowBoundsGap.rows_along_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:11:09.325911+00:00
 -- url     : https://prove2.me/theorems/970b2f24-62df-5287-b541-c24174f87799

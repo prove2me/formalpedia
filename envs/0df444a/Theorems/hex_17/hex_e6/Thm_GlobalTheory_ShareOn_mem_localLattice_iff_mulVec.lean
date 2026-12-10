@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e6.Thm_GlobalTheory_ShareOn_mem_localLattice_iff_mulVec
 -- name    : GlobalTheory.ShareOn.mem_localLattice_iff_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:43:11.615852+00:00
 -- url     : https://prove2.me/theorems/17e67b16-01d2-5923-bcd8-3a68ee865470

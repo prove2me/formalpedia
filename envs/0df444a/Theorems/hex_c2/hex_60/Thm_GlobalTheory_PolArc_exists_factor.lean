@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_60.Thm_GlobalTheory_PolArc_exists_factor
 -- name    : GlobalTheory.PolArc.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:40:37.044489+00:00
 -- url     : https://prove2.me/theorems/c2606443-3dc4-53a8-944a-372fd334497e

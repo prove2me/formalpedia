@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_42.Thm_GlobalTheory_TraceTensor_exists_integral_orthogonal
 -- name    : GlobalTheory.TraceTensor.exists_integral_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:04:34.684714+00:00
 -- url     : https://prove2.me/theorems/ec429dc6-84f9-5fa6-92c6-fa62ae9404f0

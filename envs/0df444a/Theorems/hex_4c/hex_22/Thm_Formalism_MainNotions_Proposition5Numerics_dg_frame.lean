@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_22.Thm_Formalism_MainNotions_Proposition5Numerics_dg_frame
 -- name    : Formalism.MainNotions.Proposition5Numerics.dg_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:43:07.400015+00:00
 -- url     : https://prove2.me/theorems/4c22da89-a43c-5f04-8172-7b77a4d519fe

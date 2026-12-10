@@ -42988,7 +42988,7 @@
 {"parent": "GaussMixGated.ExactReal.Supplement.theorem_A_1", "child": "FoundationsRL_DECLower_tvDist", "via": ["statement"]}
 {"parent": "GaussMixGated.ExactReal.Supplement.theorem_A_1", "child": "GaussMixGated_ExactReal_Machine", "via": ["statement"]}
 {"parent": "GaussMixGated.ExactReal.Supplement.theorem_A_1", "child": "GaussMixGated_ExactReal_Supplement_Model", "via": ["statement"]}
-{"parent": "GaussMixGated.ExactReal.corollary_3_3", "child": "GaussMixGated_ExactReal_Jet", "via": ["statement"]}
+{"parent": "GaussMixGated.ExactReal.corollary_3_3", "child": "GaussMixGated_ExactReal_Jet", "via": ["solution", "statement"]}
 {"parent": "GaussMixGated.ExactReal.eq_10", "child": "GaussMixGated_ExactReal_Schedule", "via": ["solution", "statement"]}
 {"parent": "GaussMixGated.ExactReal.eq_12", "child": "GaussMixGated_ExactReal_Schedule", "via": ["solution", "statement"]}
 {"parent": "GaussMixGated.ExactReal.eq_49_50", "child": "GaussMixGated_ExactReal_Filter", "via": ["statement"]}
@@ -45478,24 +45478,24 @@
 {"parent": "GenSort.claim_3_1", "child": "GenSort_distOrd", "via": ["solution", "statement"]}
 {"parent": "GenSort.claim_3_1", "child": "GenSort_k0", "via": ["solution", "statement"]}
 {"parent": "GenSort.claim_3_1", "child": "PunctSketch_coinProb", "via": ["solution", "statement"]}
-{"parent": "GenSort.claim_3_10", "child": "GenSort_AgreesOn", "via": ["statement"]}
-{"parent": "GenSort.claim_3_10", "child": "GenSort_Split", "via": ["statement"]}
-{"parent": "GenSort.claim_3_10", "child": "GenSort_TieRules", "via": ["statement"]}
-{"parent": "GenSort.claim_3_10", "child": "GenSort_TieRules_Valid", "via": ["statement"]}
-{"parent": "GenSort.claim_3_10", "child": "GenSort_dPar", "via": ["statement"]}
-{"parent": "GenSort.claim_3_10", "child": "GenSort_k0", "via": ["statement"]}
-{"parent": "GenSort.claim_3_10", "child": "GenSort_phasePMF", "via": ["statement"]}
-{"parent": "GenSort.claim_3_10", "child": "GenSort_sPar", "via": ["statement"]}
-{"parent": "GenSort.claim_3_10", "child": "GenSort_tPar", "via": ["statement"]}
-{"parent": "GenSort.claim_3_11", "child": "GenSort_AgreesOn", "via": ["statement"]}
+{"parent": "GenSort.claim_3_10", "child": "GenSort_AgreesOn", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_10", "child": "GenSort_Split", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_10", "child": "GenSort_TieRules", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_10", "child": "GenSort_TieRules_Valid", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_10", "child": "GenSort_dPar", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_10", "child": "GenSort_k0", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_10", "child": "GenSort_phasePMF", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_10", "child": "GenSort_sPar", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_10", "child": "GenSort_tPar", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_11", "child": "GenSort_AgreesOn", "via": ["solution", "statement"]}
 {"parent": "GenSort.claim_3_11", "child": "GenSort_Split", "via": ["statement"]}
 {"parent": "GenSort.claim_3_11", "child": "GenSort_TieRules", "via": ["statement"]}
-{"parent": "GenSort.claim_3_11", "child": "GenSort_TieRules_Valid", "via": ["statement"]}
+{"parent": "GenSort.claim_3_11", "child": "GenSort_TieRules_Valid", "via": ["solution", "statement"]}
 {"parent": "GenSort.claim_3_11", "child": "GenSort_dPar", "via": ["statement"]}
 {"parent": "GenSort.claim_3_11", "child": "GenSort_k0", "via": ["statement"]}
-{"parent": "GenSort.claim_3_11", "child": "GenSort_phasePMF", "via": ["statement"]}
+{"parent": "GenSort.claim_3_11", "child": "GenSort_phasePMF", "via": ["solution", "statement"]}
 {"parent": "GenSort.claim_3_11", "child": "GenSort_sPar", "via": ["statement"]}
-{"parent": "GenSort.claim_3_11", "child": "GenSort_tPar", "via": ["statement"]}
+{"parent": "GenSort.claim_3_11", "child": "GenSort_tPar", "via": ["solution", "statement"]}
 {"parent": "GenSort.claim_3_2", "child": "GenSort_Hedges", "via": ["solution", "statement"]}
 {"parent": "GenSort.claim_3_2", "child": "GenSort_Split", "via": ["solution", "statement"]}
 {"parent": "GenSort.claim_3_2", "child": "GenSort_copyVerts", "via": ["solution", "statement"]}
@@ -45554,7 +45554,7 @@
 {"parent": "GenSort.lemma_3_9", "child": "GenSort_TieRules", "via": ["statement"]}
 {"parent": "GenSort.lemma_3_9", "child": "GenSort_TieRules_Valid", "via": ["statement"]}
 {"parent": "GenSort.lemma_3_9", "child": "GenSort_badEdges", "via": ["statement"]}
-{"parent": "GenSort.lemma_3_9", "child": "GenSort_passesPMF", "via": ["statement"]}
+{"parent": "GenSort.lemma_3_9", "child": "GenSort_passesPMF", "via": ["solution", "statement"]}
 {"parent": "GenSort.lemma_3_9", "child": "GenSort_sPar", "via": ["statement"]}
 {"parent": "GenSort.lemma_3_9", "child": "GenSort_tPar", "via": ["statement"]}
 {"parent": "GenSort.prediction_construction", "child": "GenSort_Prediction", "via": ["statement"]}

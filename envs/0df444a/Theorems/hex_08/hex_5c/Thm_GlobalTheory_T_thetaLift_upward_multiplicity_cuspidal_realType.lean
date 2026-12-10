@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_5c.Thm_GlobalTheory_T_thetaLift_upward_multiplicity_cuspidal_realType
 -- name    : GlobalTheory.T.thetaLift_upward_multiplicity_cuspidal_realType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:44:40.258476+00:00
 -- url     : https://prove2.me/theorems/085ce4d6-d4eb-5547-8f20-2c050ae4cebe

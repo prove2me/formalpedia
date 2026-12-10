@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4f.Thm_GlobalTheory_MBLow_TanExp_dualNumber_unit_mul_decomposition
 -- name    : GlobalTheory.MBLow.TanExp.dualNumber_unit_mul_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:11:47.245531+00:00
 -- url     : https://prove2.me/theorems/7d4fbebc-5f4e-50fc-9cb7-4ab773a09012

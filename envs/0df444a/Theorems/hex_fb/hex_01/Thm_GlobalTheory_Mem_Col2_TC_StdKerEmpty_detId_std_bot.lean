@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_01.Thm_GlobalTheory_Mem_Col2_TC_StdKerEmpty_detId_std_bot
 -- name    : GlobalTheory.Mem.Col2.TC.StdKerEmpty.detId_std_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:27:16.705732+00:00
 -- url     : https://prove2.me/theorems/fb0160c0-b396-5b9f-ad68-a2bb22ec65a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_84.Thm_GlobalTheory_CobChi_exists_isAdd_chi_eq
 -- name    : GlobalTheory.CobChi.exists_isAdd_chi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:13:51.940726+00:00
 -- url     : https://prove2.me/theorems/e384ecf8-47ca-5814-9e95-49e3c82b4428

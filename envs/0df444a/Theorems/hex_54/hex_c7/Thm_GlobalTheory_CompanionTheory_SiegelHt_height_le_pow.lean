@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c7.Thm_GlobalTheory_CompanionTheory_SiegelHt_height_le_pow
 -- name    : GlobalTheory.CompanionTheory.SiegelHt.height_le_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:41:22.24004+00:00
 -- url     : https://prove2.me/theorems/54c7d200-4ee9-5394-8e6b-5ca4da5cfb04

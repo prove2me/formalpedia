@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7d.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_gelf_slices_monic_add96f123b56
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_gelf_slices_monic_add96f123b56
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:35:27.384452+00:00
 -- url     : https://prove2.me/theorems/877d4edf-9d00-5a71-b7a7-3bb8295385da

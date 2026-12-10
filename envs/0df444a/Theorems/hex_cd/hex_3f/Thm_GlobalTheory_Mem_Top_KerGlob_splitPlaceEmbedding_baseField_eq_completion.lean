@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_3f.Thm_GlobalTheory_Mem_Top_KerGlob_splitPlaceEmbedding_baseField_eq_completion
 -- name    : GlobalTheory.Mem.Top.KerGlob.splitPlaceEmbedding_baseField_eq_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:39:38.704065+00:00
 -- url     : https://prove2.me/theorems/cd3f7766-2a8b-5739-b994-57f695658e8a

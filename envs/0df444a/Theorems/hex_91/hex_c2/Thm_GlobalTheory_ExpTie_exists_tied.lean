@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c2.Thm_GlobalTheory_ExpTie_exists_tied
 -- name    : GlobalTheory.ExpTie.exists_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:55:10.231815+00:00
 -- url     : https://prove2.me/theorems/91c234cc-112e-5d99-a520-d2c673b722af

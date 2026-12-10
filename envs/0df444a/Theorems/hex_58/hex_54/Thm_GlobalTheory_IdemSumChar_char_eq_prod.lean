@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_54.Thm_GlobalTheory_IdemSumChar_char_eq_prod
 -- name    : GlobalTheory.IdemSumChar.char_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:08:27.180483+00:00
 -- url     : https://prove2.me/theorems/58541b08-68f3-57bc-9fbc-7abca47ed97c

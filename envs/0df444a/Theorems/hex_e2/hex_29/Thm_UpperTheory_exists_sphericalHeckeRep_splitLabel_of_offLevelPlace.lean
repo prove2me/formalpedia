@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_29.Thm_UpperTheory_exists_sphericalHeckeRep_splitLabel_of_offLevelPlace
 -- name    : UpperTheory.exists_sphericalHeckeRep_splitLabel_of_offLevelPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:21:20.444823+00:00
 -- url     : https://prove2.me/theorems/e2299b37-82a8-52f8-9526-5fc02e50ad7c

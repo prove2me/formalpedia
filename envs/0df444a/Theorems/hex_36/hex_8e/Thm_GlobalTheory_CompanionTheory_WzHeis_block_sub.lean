@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_8e.Thm_GlobalTheory_CompanionTheory_WzHeis_block_sub
 -- name    : GlobalTheory.CompanionTheory.WzHeis.block_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:51:21.390523+00:00
 -- url     : https://prove2.me/theorems/368e9b7e-17b5-5bbb-a48e-170d8545e64d

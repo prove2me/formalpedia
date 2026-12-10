@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_2f.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Conj_exists_log_periods_of_root
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Conj.exists_log_periods_of_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:58:35.885547+00:00
 -- url     : https://prove2.me/theorems/d22ff72e-890a-5678-952b-7da3550992c6

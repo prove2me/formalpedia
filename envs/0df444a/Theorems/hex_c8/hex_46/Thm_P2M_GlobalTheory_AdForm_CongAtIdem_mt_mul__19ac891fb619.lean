@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_46.Thm_P2M_GlobalTheory_AdForm_CongAtIdem_mt_mul__19ac891fb619
 -- name    : P2M_GlobalTheory_AdForm_CongAtIdem_mt_mul__19ac891fb619
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:29:09.883222+00:00
 -- url     : https://prove2.me/theorems/c8466704-b9be-5e94-906d-ff3aff7fc35c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_15.Thm_GlobalTheory_LocBasisInt_norm_ev_le_one
 -- name    : GlobalTheory.LocBasisInt.norm_ev_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:29:56.123156+00:00
 -- url     : https://prove2.me/theorems/a615bdac-de6f-54fa-9d8f-65a44ec3f9eb

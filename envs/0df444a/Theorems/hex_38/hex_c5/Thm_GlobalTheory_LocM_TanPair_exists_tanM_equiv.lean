@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c5.Thm_GlobalTheory_LocM_TanPair_exists_tanM_equiv
 -- name    : GlobalTheory.LocM.TanPair.exists_tanM_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:51:07.493788+00:00
 -- url     : https://prove2.me/theorems/38c505f0-81d4-50b3-ad59-b6835d594919

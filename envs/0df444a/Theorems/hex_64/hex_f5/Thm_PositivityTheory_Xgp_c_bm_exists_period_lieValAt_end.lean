@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f5.Thm_PositivityTheory_Xgp_c_bm_exists_period_lieValAt_end
 -- name    : PositivityTheory.Xgp.c_bm_exists_period.lieValAt_end
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:09:33.711908+00:00
 -- url     : https://prove2.me/theorems/64f5bf0a-539f-5f0a-8ea4-e41db4ba5e6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d6.Thm_Formalism_L2_Ker_Cd_hostFacts
 -- name    : Formalism.L2.Ker.Cd.hostFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:53:28.038486+00:00
 -- url     : https://prove2.me/theorems/68d6c081-dc87-55ab-8f92-a75372562e1b

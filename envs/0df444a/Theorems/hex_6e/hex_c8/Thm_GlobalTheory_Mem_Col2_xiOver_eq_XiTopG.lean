@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c8.Thm_GlobalTheory_Mem_Col2_xiOver_eq_XiTopG
 -- name    : GlobalTheory.Mem.Col2.xiOver_eq_XiTopG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:53:01.455311+00:00
 -- url     : https://prove2.me/theorems/6ec80c30-9a11-505d-87d7-e4d9414809af

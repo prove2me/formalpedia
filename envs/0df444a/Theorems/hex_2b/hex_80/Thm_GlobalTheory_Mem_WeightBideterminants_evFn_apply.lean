@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_80.Thm_GlobalTheory_Mem_WeightBideterminants_evFn_apply
 -- name    : GlobalTheory.Mem.WeightBideterminants.evFn_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:33:50.680504+00:00
 -- url     : https://prove2.me/theorems/2b802a3b-1030-5910-aaed-07d86f92b144

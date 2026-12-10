@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f7.Thm_GlobalTheory_PtNorm_isGreatest_nrmSet_compSec
 -- name    : GlobalTheory.PtNorm.isGreatest_nrmSet_compSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:05:58.956584+00:00
 -- url     : https://prove2.me/theorems/2bf75899-d426-5a7b-95cf-703dfb0fe5ec

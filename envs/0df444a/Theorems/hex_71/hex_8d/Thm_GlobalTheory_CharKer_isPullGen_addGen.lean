@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_8d.Thm_GlobalTheory_CharKer_isPullGen_addGen
 -- name    : GlobalTheory.CharKer.isPullGen_addGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:41:41.705931+00:00
 -- url     : https://prove2.me/theorems/718d5833-2fed-52b6-b4d0-1f053cbf723d

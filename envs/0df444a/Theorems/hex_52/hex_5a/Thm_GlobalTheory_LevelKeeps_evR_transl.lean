@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_5a.Thm_GlobalTheory_LevelKeeps_evR_transl
 -- name    : GlobalTheory.LevelKeeps.evR_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:13:04.002324+00:00
 -- url     : https://prove2.me/theorems/525ac9c3-4ec9-5be0-8ee3-539abf188551

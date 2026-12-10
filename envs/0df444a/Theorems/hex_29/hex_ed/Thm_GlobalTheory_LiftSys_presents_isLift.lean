@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ed.Thm_GlobalTheory_LiftSys_presents_isLift
 -- name    : GlobalTheory.LiftSys.presents_isLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:17:01.656642+00:00
 -- url     : https://prove2.me/theorems/29edc481-d841-58f2-8b80-425be316324d

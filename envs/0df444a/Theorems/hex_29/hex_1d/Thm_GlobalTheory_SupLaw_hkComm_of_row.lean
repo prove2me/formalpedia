@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1d.Thm_GlobalTheory_SupLaw_hkComm_of_row
 -- name    : GlobalTheory.SupLaw.hkComm_of_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:40:01.707177+00:00
 -- url     : https://prove2.me/theorems/291d02ea-554b-5fd4-a286-7cc03ad4d86b

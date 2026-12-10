@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_af.Thm_GlobalTheory_TwU_mvL_mul
 -- name    : GlobalTheory.TwU.mvL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:27:43.352005+00:00
 -- url     : https://prove2.me/theorems/37afe641-dccb-5d9c-b775-c6ed79d92ff0

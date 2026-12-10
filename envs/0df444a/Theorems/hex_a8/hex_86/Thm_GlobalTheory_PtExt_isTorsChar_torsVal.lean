@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_86.Thm_GlobalTheory_PtExt_isTorsChar_torsVal
 -- name    : GlobalTheory.PtExt.isTorsChar_torsVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:33:02.705951+00:00
 -- url     : https://prove2.me/theorems/a8865fc0-bcc0-5a67-8ab3-4e8d2df380c1

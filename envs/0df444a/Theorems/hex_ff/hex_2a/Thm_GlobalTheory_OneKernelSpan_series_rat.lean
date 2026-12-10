@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_2a.Thm_GlobalTheory_OneKernelSpan_series_rat
 -- name    : GlobalTheory.OneKernelSpan.series_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:20:02.218281+00:00
 -- url     : https://prove2.me/theorems/ff2a5527-a11c-5746-b971-5393789f1043

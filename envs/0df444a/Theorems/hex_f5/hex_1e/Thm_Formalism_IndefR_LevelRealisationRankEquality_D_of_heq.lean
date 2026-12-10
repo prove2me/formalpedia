@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_1e.Thm_Formalism_IndefR_LevelRealisationRankEquality_D_of_heq
 -- name    : Formalism.IndefR.LevelRealisationRankEquality.D_of_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:13:12.912825+00:00
 -- url     : https://prove2.me/theorems/f51e3589-a755-56a1-9f41-2032e3b7e5f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_02.Thm_GlobalTheory_Branching_detPowMul_sqRep
 -- name    : GlobalTheory.Branching.detPowMul_sqRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:54:25.26206+00:00
 -- url     : https://prove2.me/theorems/2f026e94-a338-5c58-8e71-0c481d46c43b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b6.Thm_GlobalTheory_HighWtEmb_wComp_mul_of_weight_zero
 -- name    : GlobalTheory.HighWtEmb.wComp_mul_of_weight_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:22:22.199917+00:00
 -- url     : https://prove2.me/theorems/6ab64825-9a6f-522f-80dc-0dd6595af84d

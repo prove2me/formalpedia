@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_e4.Thm_GlobalTheory_T_hyperbolicPlane_split_selfDual_hermitian_complement
 -- name    : GlobalTheory.T.hyperbolicPlane_split_selfDual_hermitian_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:21:08.872465+00:00
 -- url     : https://prove2.me/theorems/b1e458fe-7bda-5aa4-9df3-fb60b2dd32c0

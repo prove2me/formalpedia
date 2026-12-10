@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c5.Thm_GlobalTheory_PDivGroup_omega_baseChange_bijective_of_isNilpotent
 -- name    : GlobalTheory.PDivGroup.omega_baseChange_bijective_of_isNilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:34:46.145512+00:00
 -- url     : https://prove2.me/theorems/c0c545c7-febb-5822-ba78-01fef4b57a46

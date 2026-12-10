@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_eb.Thm_Formalism_L2_Col_tb_psi_incl
 -- name    : Formalism.L2.Col.tb_psi_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:12:04.849983+00:00
 -- url     : https://prove2.me/theorems/b3eb269e-fb4f-59f9-8f18-dbced218b3d6

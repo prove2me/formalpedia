@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a9.Thm_GlobalTheory_FlatUnitProd_isBddUnit_zero
 -- name    : GlobalTheory.FlatUnitProd.isBddUnit_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:46:00.065074+00:00
 -- url     : https://prove2.me/theorems/c0a9668a-3f73-55f1-ad93-12901621da12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_66.Thm_GlobalTheory_ShareSection_pair_G
 -- name    : GlobalTheory.ShareSection.pair_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:05:10.736484+00:00
 -- url     : https://prove2.me/theorems/f16606f7-bfa2-5a51-8094-3287476bc223

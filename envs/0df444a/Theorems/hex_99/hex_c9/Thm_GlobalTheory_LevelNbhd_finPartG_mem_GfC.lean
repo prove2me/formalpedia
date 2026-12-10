@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c9.Thm_GlobalTheory_LevelNbhd_finPartG_mem_GfC
 -- name    : GlobalTheory.LevelNbhd.finPartG_mem_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:34:19.003071+00:00
 -- url     : https://prove2.me/theorems/99c93c8b-75ef-504f-a1f4-472235ead43f

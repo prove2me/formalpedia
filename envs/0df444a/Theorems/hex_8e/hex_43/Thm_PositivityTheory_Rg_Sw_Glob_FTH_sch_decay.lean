@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_43.Thm_PositivityTheory_Rg_Sw_Glob_FTH_sch_decay
 -- name    : PositivityTheory.Rg.Sw.Glob.FTH.sch_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:05:37.568925+00:00
 -- url     : https://prove2.me/theorems/8e430ff3-97b0-53d1-8506-ed92aeddd424

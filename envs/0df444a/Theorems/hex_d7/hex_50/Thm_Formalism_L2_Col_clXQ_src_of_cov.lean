@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_50.Thm_Formalism_L2_Col_clXQ_src_of_cov
 -- name    : Formalism.L2.Col.clXQ_src_of_cov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:41:59.28682+00:00
 -- url     : https://prove2.me/theorems/d7501fcc-02cc-5581-a31f-db2ca1f2cfe0

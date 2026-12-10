@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d6.Thm_GlobalTheory_ArcOrder_idlAlong_eq_top_of_abelian
 -- name    : GlobalTheory.ArcOrder.idlAlong_eq_top_of_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:50:14.585083+00:00
 -- url     : https://prove2.me/theorems/bed6f6c0-6278-56b3-a0e2-ad99a43c2337

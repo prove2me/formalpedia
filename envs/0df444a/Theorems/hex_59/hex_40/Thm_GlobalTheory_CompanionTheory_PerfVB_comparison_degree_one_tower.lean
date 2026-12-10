@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_40.Thm_GlobalTheory_CompanionTheory_PerfVB_comparison_degree_one_tower
 -- name    : GlobalTheory.CompanionTheory.PerfVB.comparison_degree_one_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:32:11.666438+00:00
 -- url     : https://prove2.me/theorems/5940ec15-0182-5348-8ff4-3e23f99ae525

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d5.Thm_GlobalTheory_Poinc_qW_polar_eq_sum_add_transpose
 -- name    : GlobalTheory.Poinc.qW_polar_eq_sum_add_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:53:21.941398+00:00
 -- url     : https://prove2.me/theorems/3dd50244-db63-5b9c-8a20-758f05354594

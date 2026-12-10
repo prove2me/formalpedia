@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ff.Thm_GlobalTheory_PolFan_IsCone_reindex
 -- name    : GlobalTheory.PolFan.IsCone.reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:43:34.15447+00:00
 -- url     : https://prove2.me/theorems/f8ff5d03-66de-5147-9976-fc7b643c9865

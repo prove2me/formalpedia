@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_33.Thm_GlobalTheory_NestedStab_conj_int
 -- name    : GlobalTheory.NestedStab.conj_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:50:27.586489+00:00
 -- url     : https://prove2.me/theorems/6a334f16-5c00-55ae-a957-71b8a264b2a8

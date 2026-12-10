@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_84.Thm_MainStatements_Hodge_Pf_WedgeProjections_affInf
 -- name    : MainStatements.Hodge.Pf.WedgeProjections.affInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:10:18.55618+00:00
 -- url     : https://prove2.me/theorems/9b848f7e-fd45-52ca-b5da-724b5588b9d7

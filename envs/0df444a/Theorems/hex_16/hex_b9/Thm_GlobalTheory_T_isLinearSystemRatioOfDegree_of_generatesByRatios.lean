@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b9.Thm_GlobalTheory_T_isLinearSystemRatioOfDegree_of_generatesByRatios
 -- name    : GlobalTheory.T.isLinearSystemRatioOfDegree_of_generatesByRatios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:55:09.152368+00:00
 -- url     : https://prove2.me/theorems/16b93be5-d967-5a6f-81dc-d8fcaf56cb05

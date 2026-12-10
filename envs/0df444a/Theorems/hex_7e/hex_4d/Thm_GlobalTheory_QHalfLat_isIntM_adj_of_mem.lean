@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_4d.Thm_GlobalTheory_QHalfLat_isIntM_adj_of_mem
 -- name    : GlobalTheory.QHalfLat.isIntM_adj_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:06:15.138488+00:00
 -- url     : https://prove2.me/theorems/7e4d216f-6848-5f93-a757-207cf3a77131

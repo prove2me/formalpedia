@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_33.Thm_GlobalTheory_TwU_seamGL_mulVec
 -- name    : GlobalTheory.TwU.seamGL_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:26:19.077574+00:00
 -- url     : https://prove2.me/theorems/463396b0-9196-5b8f-bb56-34fb8000bdb0

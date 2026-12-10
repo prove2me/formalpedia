@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_55.Thm_GlobalTheory_T_exists_haar_finitePoints_fourierJacobi_bessel
 -- name    : GlobalTheory.T.exists_haar_finitePoints_fourierJacobi_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:08:01.376993+00:00
 -- url     : https://prove2.me/theorems/c45542f3-1637-5ccd-abbb-c377548f2193

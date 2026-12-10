@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5d.Thm_GlobalTheory_FrameRead_frames_read
 -- name    : GlobalTheory.FrameRead.frames_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:07:19.295009+00:00
 -- url     : https://prove2.me/theorems/7f5d4474-fee4-51c8-a96f-a1f79cf00d85

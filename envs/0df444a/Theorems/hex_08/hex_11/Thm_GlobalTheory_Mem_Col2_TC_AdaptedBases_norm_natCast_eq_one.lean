@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_11.Thm_GlobalTheory_Mem_Col2_TC_AdaptedBases_norm_natCast_eq_one
 -- name    : GlobalTheory.Mem.Col2.TC.AdaptedBases.norm_natCast_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:46:51.428536+00:00
 -- url     : https://prove2.me/theorems/0811c6bc-bc8d-557a-83e5-388a0c316fd1

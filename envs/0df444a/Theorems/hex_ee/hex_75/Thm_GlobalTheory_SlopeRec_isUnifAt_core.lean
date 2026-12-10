@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_75.Thm_GlobalTheory_SlopeRec_isUnifAt_core
 -- name    : GlobalTheory.SlopeRec.isUnifAt_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:04:08.771118+00:00
 -- url     : https://prove2.me/theorems/ee757aa6-8b7b-5b01-b0ab-932400dce9aa

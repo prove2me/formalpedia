@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_85.Thm_GlobalTheory_CovTop_FromComp_atPoint
 -- name    : GlobalTheory.CovTop.FromComp.atPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:22:25.443999+00:00
 -- url     : https://prove2.me/theorems/5d85a9b2-3f80-51de-a5be-e03c87fac228

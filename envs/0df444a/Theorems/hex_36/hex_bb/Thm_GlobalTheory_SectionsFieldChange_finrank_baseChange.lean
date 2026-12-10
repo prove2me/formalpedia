@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_bb.Thm_GlobalTheory_SectionsFieldChange_finrank_baseChange
 -- name    : GlobalTheory.SectionsFieldChange.finrank_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:51:22.777074+00:00
 -- url     : https://prove2.me/theorems/36bb6beb-adbc-5935-a9ed-b93753f99f31

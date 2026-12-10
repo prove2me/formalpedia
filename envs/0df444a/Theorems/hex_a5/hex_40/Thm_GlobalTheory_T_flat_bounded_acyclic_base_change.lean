@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_40.Thm_GlobalTheory_T_flat_bounded_acyclic_base_change
 -- name    : GlobalTheory.T.flat_bounded_acyclic_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:03:53.440492+00:00
 -- url     : https://prove2.me/theorems/a54020db-9f12-5ae8-8eb1-171fb1a567bd

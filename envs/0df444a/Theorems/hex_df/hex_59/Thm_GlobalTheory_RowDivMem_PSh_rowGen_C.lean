@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_59.Thm_GlobalTheory_RowDivMem_PSh_rowGen_C
 -- name    : GlobalTheory.RowDivMem.PSh_rowGen_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:54:37.882701+00:00
 -- url     : https://prove2.me/theorems/df59d045-80e8-5bdc-acec-462ffcf5f884

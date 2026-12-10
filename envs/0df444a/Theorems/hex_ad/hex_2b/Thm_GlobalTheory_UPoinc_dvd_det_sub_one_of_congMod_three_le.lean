@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_2b.Thm_GlobalTheory_UPoinc_dvd_det_sub_one_of_congMod_three_le
 -- name    : GlobalTheory.UPoinc.dvd_det_sub_one_of_congMod_three_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:39:22.840744+00:00
 -- url     : https://prove2.me/theorems/ad2bd120-0e71-5636-8198-0eb44e33cfa0

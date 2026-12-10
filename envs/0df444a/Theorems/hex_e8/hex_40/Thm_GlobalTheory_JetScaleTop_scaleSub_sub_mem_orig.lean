@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_40.Thm_GlobalTheory_JetScaleTop_scaleSub_sub_mem_orig
 -- name    : GlobalTheory.JetScaleTop.scaleSub_sub_mem_orig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:50:17.038086+00:00
 -- url     : https://prove2.me/theorems/e840173c-21ae-5862-b8e1-aaf0b1f31b7f

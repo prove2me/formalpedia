@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_89.Thm_GlobalTheory_Mem_RowType_row_type
 -- name    : GlobalTheory.Mem.RowType.row_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:31:18.169869+00:00
 -- url     : https://prove2.me/theorems/ee89fd10-c27b-5a85-905a-a2254068b392

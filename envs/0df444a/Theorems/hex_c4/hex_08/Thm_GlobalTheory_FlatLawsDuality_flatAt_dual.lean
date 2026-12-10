@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_08.Thm_GlobalTheory_FlatLawsDuality_flatAt_dual
 -- name    : GlobalTheory.FlatLawsDuality.flatAt_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:47:17.678369+00:00
 -- url     : https://prove2.me/theorems/c40814cb-1e45-5b8d-8401-89b771fa4ffd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_c2.Thm_GlobalTheory_DefConst_not_iso
 -- name    : GlobalTheory.DefConst.not_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:23:53.838164+00:00
 -- url     : https://prove2.me/theorems/e1c28fd0-0284-5965-8eef-3a09c789a3bd

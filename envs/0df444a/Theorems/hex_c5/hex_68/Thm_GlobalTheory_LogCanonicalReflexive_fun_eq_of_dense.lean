@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_68.Thm_GlobalTheory_LogCanonicalReflexive_fun_eq_of_dense
 -- name    : GlobalTheory.LogCanonicalReflexive.fun_eq_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:49:52.468174+00:00
 -- url     : https://prove2.me/theorems/c5681db7-105d-5909-9dba-9f901fb80b0c

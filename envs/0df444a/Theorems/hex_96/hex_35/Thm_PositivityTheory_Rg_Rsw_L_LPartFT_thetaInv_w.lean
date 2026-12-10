@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_35.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_thetaInv_w
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.thetaInv_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:12:27.215703+00:00
 -- url     : https://prove2.me/theorems/9635afd4-dcd5-51dc-9033-7b8822b3c2b7

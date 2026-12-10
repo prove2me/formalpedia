@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_47.Thm_GlobalTheory_T_split_rows_uniform_links_rank
 -- name    : GlobalTheory.T.split_rows_uniform_links_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:22:27.621491+00:00
 -- url     : https://prove2.me/theorems/b24724cc-0993-57e7-9255-55b81df0639d

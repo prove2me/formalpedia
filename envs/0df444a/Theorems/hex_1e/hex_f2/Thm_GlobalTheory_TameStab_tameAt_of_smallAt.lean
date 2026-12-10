@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f2.Thm_GlobalTheory_TameStab_tameAt_of_smallAt
 -- name    : GlobalTheory.TameStab.tameAt_of_smallAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:28:32.810932+00:00
 -- url     : https://prove2.me/theorems/1ef2be04-121c-5d2c-9833-a182d1353d3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_cd.Thm_GlobalTheory_CompanionTheory_FewEq_Dep_smul_eq
 -- name    : GlobalTheory.CompanionTheory.FewEq.Dep.smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:19:52.88641+00:00
 -- url     : https://prove2.me/theorems/62cdfc0c-7bce-5a2a-80ba-2b2bf11b1796

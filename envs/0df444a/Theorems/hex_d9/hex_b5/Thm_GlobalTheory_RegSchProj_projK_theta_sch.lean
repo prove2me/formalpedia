@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b5.Thm_GlobalTheory_RegSchProj_projK_theta_sch
 -- name    : GlobalTheory.RegSchProj.projK_theta_sch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:28:47.915023+00:00
 -- url     : https://prove2.me/theorems/d9b5b9a6-8aa1-5732-8725-5069afd99600

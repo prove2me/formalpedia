@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_99.Thm_GlobalTheory_Mem_Col2_MemLat_std_of_gram
 -- name    : GlobalTheory.Mem.Col2.MemLat.std_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:05:40.963385+00:00
 -- url     : https://prove2.me/theorems/f299d762-8646-5351-be32-aa0ea4f4ab71

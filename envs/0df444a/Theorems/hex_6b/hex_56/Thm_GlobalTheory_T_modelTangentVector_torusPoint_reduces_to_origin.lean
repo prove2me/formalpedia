@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_56.Thm_GlobalTheory_T_modelTangentVector_torusPoint_reduces_to_origin
 -- name    : GlobalTheory.T.modelTangentVector_torusPoint_reduces_to_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:18:49.542699+00:00
 -- url     : https://prove2.me/theorems/6b569d7a-26f0-5ce0-9bf1-3f3fbe6d1582

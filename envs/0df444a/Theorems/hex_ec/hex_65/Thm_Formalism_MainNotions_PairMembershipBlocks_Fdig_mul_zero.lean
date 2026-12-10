@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_65.Thm_Formalism_MainNotions_PairMembershipBlocks_Fdig_mul_zero
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Fdig_mul_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:42:45.116557+00:00
 -- url     : https://prove2.me/theorems/ec6526fb-e701-50e5-86fa-ae4b80f77dea

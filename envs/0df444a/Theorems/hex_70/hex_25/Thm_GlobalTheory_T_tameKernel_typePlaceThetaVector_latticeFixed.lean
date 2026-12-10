@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_25.Thm_GlobalTheory_T_tameKernel_typePlaceThetaVector_latticeFixed
 -- name    : GlobalTheory.T.tameKernel_typePlaceThetaVector_latticeFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:04:31.986096+00:00
 -- url     : https://prove2.me/theorems/7025b62b-87e0-5343-9011-c3e11616c730

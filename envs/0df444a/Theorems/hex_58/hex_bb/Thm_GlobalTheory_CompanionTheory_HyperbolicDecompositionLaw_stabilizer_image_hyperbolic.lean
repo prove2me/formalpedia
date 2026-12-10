@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_bb.Thm_GlobalTheory_CompanionTheory_HyperbolicDecompositionLaw_stabilizer_image_hyperbolic
 -- name    : GlobalTheory.CompanionTheory.HyperbolicDecompositionLaw.stabilizer_image_hyperbolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:01:24.546099+00:00
 -- url     : https://prove2.me/theorems/58bbe838-5219-5aaf-9f55-d1f361dcb9ee

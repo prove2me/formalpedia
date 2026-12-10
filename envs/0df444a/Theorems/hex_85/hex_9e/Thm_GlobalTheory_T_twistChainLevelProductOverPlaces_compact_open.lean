@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9e.Thm_GlobalTheory_T_twistChainLevelProductOverPlaces_compact_open
 -- name    : GlobalTheory.T.twistChainLevelProductOverPlaces_compact_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:21:58.35382+00:00
 -- url     : https://prove2.me/theorems/859e1feb-93ab-53f9-a4ee-8cf73bb5e683

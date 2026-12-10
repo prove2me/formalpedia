@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_45.Thm_GlobalTheory_CovTop_LevelIndex_lev_full
 -- name    : GlobalTheory.CovTop.LevelIndex.lev_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:08:24.875381+00:00
 -- url     : https://prove2.me/theorems/f545647f-96b2-56d5-9d05-d411a58a6c2c

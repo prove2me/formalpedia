@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_50.Thm_GlobalTheory_LocBasisInt_stdLat_of
 -- name    : GlobalTheory.LocBasisInt.stdLat_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:29:28.225+00:00
 -- url     : https://prove2.me/theorems/0450f86e-71a1-56f8-a866-592be28df951

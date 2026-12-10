@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_57.Thm_GlobalTheory_FinPl_VLast_Transport_om_flatBF_rankZero
 -- name    : GlobalTheory.FinPl.VLast.Transport.om_flatBF_rankZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:04:15.241182+00:00
 -- url     : https://prove2.me/theorems/94575b0a-8de9-5fa5-af37-7521bebcf31d

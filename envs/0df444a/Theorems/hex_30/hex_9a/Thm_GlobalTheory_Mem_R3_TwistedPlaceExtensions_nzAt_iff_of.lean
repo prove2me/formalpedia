@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_9a.Thm_GlobalTheory_Mem_R3_TwistedPlaceExtensions_nzAt_iff_of
 -- name    : GlobalTheory.Mem.R3.TwistedPlaceExtensions.nzAt_iff_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:50:17.153486+00:00
 -- url     : https://prove2.me/theorems/309a0574-ba3b-5b39-ba08-241b52a8ef2c

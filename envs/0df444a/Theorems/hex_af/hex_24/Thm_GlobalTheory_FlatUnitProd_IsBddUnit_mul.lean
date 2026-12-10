@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_24.Thm_GlobalTheory_FlatUnitProd_IsBddUnit_mul
 -- name    : GlobalTheory.FlatUnitProd.IsBddUnit.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:51:41.377437+00:00
 -- url     : https://prove2.me/theorems/af243a6e-63aa-59cd-90d2-0de13d0d95f2

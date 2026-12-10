@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_91.Thm_GlobalTheory_PtExt_Descent_descend
 -- name    : GlobalTheory.PtExt.Descent.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:02:20.418113+00:00
 -- url     : https://prove2.me/theorems/9f917749-83cf-5117-a856-95ff22df1d3b

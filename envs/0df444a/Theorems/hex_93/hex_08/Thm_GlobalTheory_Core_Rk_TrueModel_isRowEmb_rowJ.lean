@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_08.Thm_GlobalTheory_Core_Rk_TrueModel_isRowEmb_rowJ
 -- name    : GlobalTheory.Core.Rk.TrueModel.isRowEmb_rowJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:38:09.915646+00:00
 -- url     : https://prove2.me/theorems/93082f17-a7b1-5a80-bf62-336940547ed5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_60.Thm_GlobalTheory_KJReal_om_pureTensorO_onb
 -- name    : GlobalTheory.KJReal.om_pureTensorO_onb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:09:46.578351+00:00
 -- url     : https://prove2.me/theorems/2f601638-4f31-5d29-ba62-a73d7568fe59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_80.Thm_P2M_GlobalTheory_LocM_gPtTo___b34c2f249328
 -- name    : P2M_GlobalTheory_LocM_gPtTo___b34c2f249328
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:08:11.983193+00:00
 -- url     : https://prove2.me/theorems/2080c531-68d2-55b6-9a28-1c895872b410

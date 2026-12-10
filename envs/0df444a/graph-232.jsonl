@@ -57643,12 +57643,12 @@
 {"parent": "GlobalTheory.T.fourierJacobiPeriod_all_data_isTameThetaFunctional", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.fourierJacobiPeriod_all_data_isTameThetaFunctional", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierJacobiPeriodAllDataIsTameThetaFunctional", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.fourierJacobiPeriod_all_data_isTameThetaFunctional", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierJacobiPeriodAllDataIsTameThetaFunctionalStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.pointwiseBound_discreteSeries_coefficients", "child": "Development_AbelianVarietyTheory_PublishedTheorems_BesselIntegrals_BesselXiIntegrable", "via": ["statement"]}
-{"parent": "GlobalTheory.T.pointwiseBound_discreteSeries_coefficients", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_PointwiseBoundDiscreteSeriesCoefficientsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.pointwiseBound_discreteSeries_coefficients", "child": "Development_AbelianVarietyTheory_Statements_DiscreteSeriesShifts_ThmBpDS", "via": ["statement"]}
-{"parent": "GlobalTheory.T.pointwiseBound_discreteSeries_coefficients", "child": "Formalism_HermitianCurvature_HerGenC", "via": ["statement"]}
-{"parent": "GlobalTheory.T.pointwiseBound_discreteSeries_coefficients", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SupWOfSup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.pointwiseBound_discreteSeries_coefficients", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_PointwiseBoundDiscreteSeriesCoefficients", "via": ["statement"]}
+{"parent": "GlobalTheory.T.pointwiseBound_discreteSeries_coefficients", "child": "Development_AbelianVarietyTheory_PublishedTheorems_BesselIntegrals_BesselXiIntegrable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.pointwiseBound_discreteSeries_coefficients", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_PointwiseBoundDiscreteSeriesCoefficientsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.pointwiseBound_discreteSeries_coefficients", "child": "Development_AbelianVarietyTheory_Statements_DiscreteSeriesShifts_ThmBpDS", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.pointwiseBound_discreteSeries_coefficients", "child": "Formalism_HermitianCurvature_HerGenC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.pointwiseBound_discreteSeries_coefficients", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SupWOfSup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.pointwiseBound_discreteSeries_coefficients", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_PointwiseBoundDiscreteSeriesCoefficients", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeExch.sfinite_of_haar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IdeleTop", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeExch.sfinite_of_haar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteParts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeExch.sfinite_of_haar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralBoundLtTop", "via": ["solution", "statement"]}

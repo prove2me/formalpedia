@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e2.Thm_GlobalTheory_UnipModHalf_zpow_sub_one_eq_mul
 -- name    : GlobalTheory.UnipModHalf.zpow_sub_one_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:42:29.566912+00:00
 -- url     : https://prove2.me/theorems/1fe2a6c9-e6eb-5ffa-9e6e-dde5be3422fa

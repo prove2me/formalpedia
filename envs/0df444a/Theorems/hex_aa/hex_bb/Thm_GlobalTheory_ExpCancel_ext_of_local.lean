@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_bb.Thm_GlobalTheory_ExpCancel_ext_of_local
 -- name    : GlobalTheory.ExpCancel.ext_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:33:36.809064+00:00
 -- url     : https://prove2.me/theorems/aabb005e-e1f3-59a5-b137-df4a8e490d6d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_37.Thm_GlobalTheory_TraitGen_tensGen_isGen
 -- name    : GlobalTheory.TraitGen.tensGen_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:00:02.015526+00:00
 -- url     : https://prove2.me/theorems/9137f35a-eb03-52ba-af55-3a8103ccd87d

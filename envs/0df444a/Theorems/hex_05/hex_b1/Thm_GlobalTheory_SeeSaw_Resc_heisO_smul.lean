@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b1.Thm_GlobalTheory_SeeSaw_Resc_heisO_smul
 -- name    : GlobalTheory.SeeSaw.Resc.heisO_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:10:34.303843+00:00
 -- url     : https://prove2.me/theorems/05b1340e-60fe-5374-b447-efd3141a6cb2

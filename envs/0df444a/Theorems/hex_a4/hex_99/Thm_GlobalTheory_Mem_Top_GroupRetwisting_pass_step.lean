@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_99.Thm_GlobalTheory_Mem_Top_GroupRetwisting_pass_step
 -- name    : GlobalTheory.Mem.Top.GroupRetwisting.pass_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:43:07.26386+00:00
 -- url     : https://prove2.me/theorems/a4998d64-502f-54e3-9df1-6f0a27c3a71f

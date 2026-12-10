@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d1.Thm_GlobalTheory_T_liftsAlong_principal_small_extension
 -- name    : GlobalTheory.T.liftsAlong_principal_small_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:26.089333+00:00
 -- url     : https://prove2.me/theorems/80d1cee6-94df-5cd6-a30b-dbe55b7408b4

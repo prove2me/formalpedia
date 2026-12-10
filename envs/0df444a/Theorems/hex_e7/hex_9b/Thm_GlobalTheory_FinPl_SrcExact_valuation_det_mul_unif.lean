@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9b.Thm_GlobalTheory_FinPl_SrcExact_valuation_det_mul_unif
 -- name    : GlobalTheory.FinPl.SrcExact.valuation_det_mul_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:12:25.417394+00:00
 -- url     : https://prove2.me/theorems/e79b4bd6-11aa-5e54-bca2-c44133e264d7

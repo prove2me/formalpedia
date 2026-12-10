@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d2.Thm_GlobalTheory_HodgeSub_Nat_form_eq_fibre
 -- name    : GlobalTheory.HodgeSub.Nat.form_eq_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:44:03.934516+00:00
 -- url     : https://prove2.me/theorems/80d2466b-b358-5ac7-a952-809be8465bf4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_1d.Thm_GlobalTheory_BpDiscreteSeriesTwoInputs_pointwise_bound_discreteSeries
 -- name    : GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:14:15.353116+00:00
 -- url     : https://prove2.me/theorems/d41d4d4e-82fa-5719-a5c7-6b7c9a58712e

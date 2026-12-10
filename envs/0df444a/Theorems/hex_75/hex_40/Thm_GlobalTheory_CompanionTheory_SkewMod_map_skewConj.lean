@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_40.Thm_GlobalTheory_CompanionTheory_SkewMod_map_skewConj
 -- name    : GlobalTheory.CompanionTheory.SkewMod.map_skewConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:54:33.535496+00:00
 -- url     : https://prove2.me/theorems/75401a2a-694c-5fd9-a725-b7da49e0d470

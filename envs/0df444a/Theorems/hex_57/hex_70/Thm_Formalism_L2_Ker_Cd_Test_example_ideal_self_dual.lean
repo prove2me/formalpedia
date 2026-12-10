@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_70.Thm_Formalism_L2_Ker_Cd_Test_example_ideal_self_dual
 -- name    : Formalism.L2.Ker.Cd.Test.example_ideal_self_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:39:42.555563+00:00
 -- url     : https://prove2.me/theorems/5770a8dc-f70a-524f-b915-278650921a12

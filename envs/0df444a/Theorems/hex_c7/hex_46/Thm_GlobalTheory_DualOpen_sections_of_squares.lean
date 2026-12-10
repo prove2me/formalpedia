@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_46.Thm_GlobalTheory_DualOpen_sections_of_squares
 -- name    : GlobalTheory.DualOpen.sections_of_squares
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:12:54.597004+00:00
 -- url     : https://prove2.me/theorems/c746ba60-19a8-5ef5-87d7-0fe1d59b4945

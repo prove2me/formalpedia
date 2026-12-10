@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_4c.Thm_GlobalTheory_T_exists_pow_eq_of_kaehlerD_eq_zero_smooth_affineOpen
 -- name    : GlobalTheory.T.exists_pow_eq_of_kaehlerD_eq_zero_smooth_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:11:33.026795+00:00
 -- url     : https://prove2.me/theorems/954ca2e4-5796-5f50-9556-5f9f8fa94097
